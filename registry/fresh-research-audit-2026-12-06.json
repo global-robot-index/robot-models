@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "scope": "Durable bounded summary of OpenCode temp/gri-fresh-research-audit-20261206.json and relevant gri-fresh-research-inventory-20261206.json. No global absence findings.",
+  "method": "Pinned Git/codeload archive paths intersected with queue; catalogue, docs, registry and review evidence checked. Mesh counts are archive inventories, not dependency closure. Archive URL rule: https://codeload.github.com/{repo}/tar.gz/{pin}.",
+  "inventories": [
+    {"repo": "robotology/icub-models", "pin": "dca8c618c264be70ce285bad38040411725e3551", "archive_sha256": "90cb842e44ae85a7008df3cc5d74a977dce5d9c7aaeba502712d2652b712c04b", "geometry_files": 321, "paths": ["iCub/robots/iCubGazeboV2_7/model.urdf", "iCub/meshes/dae/bb_chest.dae"], "licence_quote": "Attribution-ShareAlike 4.0 International", "result": "No exact iCub queue listing; already named in registry/inventory.json."},
+    {"repo": "open-dynamic-robot-initiative/robot_properties_solo", "pin": "2201f454f4caffa0cad307fa8cbd1d64dd844008", "archive_sha256": "87b402562cd364463f7195fd8cdc35cc0282e515561c146290c180119f6811d7", "geometry_files": 37, "paths": ["src/robot_properties_solo/resources/xacro/solo12.urdf.xacro", "src/robot_properties_solo/resources/meshes/obj/with_foot/solo_body.obj"], "licence_quote": "BSD 3-Clause License\n\nCopyright (c) 2019, New York University and Max Planck Gesellschaft.", "result": "Solo8/Solo12 actual geometry; no exact queue match."},
+    {"repo": "real-stanford/DexUMI", "pin": "acddb8f8a89a8f0186868bbec44306eb7808114a", "archive_sha256": "d19ee1c09ce9a5b58f50a4caeba8efbe0db96ddb80b9e3606b78531d65b3c02d", "geometry_files": 0, "paths": ["linkage_optimization/hardware_design_data/inspire_optimization_results/2025_1_11/finger/index.urdf"], "licence_quote": "MIT License\n\nCopyright (c) 2025 mengdaxu", "result": "Research project, not established as Lingyu maker source. Finger/thumb optimization files do not establish lingyu-dexumi or RH56E2. Software grant not transferred to external CAD."},
+    {"repo": "PetoiCamp/OpenCat", "pin": "314a011944a43ffcc2d61f530b3f0977cbdc3792", "archive_sha256": "8375d55fad487c616f70c477f736e0adc91bdd5dc1075804e2e6034b7b391b4c", "geometry_files": 2, "paths": ["Resources/SimulationModels/bittle_simple.urdf", "ModuleTests/testServo/servoTorqueArm.stl", "pyUI/resources/tool.stl"], "licence_quote": "MIT License\n\nCopyright (c) 2022 Rongzhong Li", "result": "Bittle simulation/tool meshes do not establish Nybble Q. Prior legacy ros_opencat distinction retained."},
+    {"repo": "XenseRobotics/xense-ros", "pin": "c8395f5bc279575e6a19e36181d09d5b6e3804cf", "archive_sha256": "198da79b154655c4c3b4db75b77a16798f9c03eed14135e3aabffb60bb0479a6", "geometry_files": 0, "paths": ["src/xense_ros2/xense_ros2/xense_publisher_ros2.py"], "result": "Sensor publishers, no URDF/Xacro/MJCF or inspected mesh extensions; no Aurora Lite/ELF/GS-PS geometry established."},
+    {"repo": "DexForce/Articulation", "pin": "374bf3eb17f4589f01382425e2466aaa943ddebb", "archive_sha256": "9b603c7bc5d3564669a4b1c09274f0cd9267b104a48fc1bac4185bb60057c873", "geometry_files": 2, "paths": ["vendor/Articraft/src/articraft/sdk/docs/build123d/examples/low_poly_benchy.stl", "vendor/Articraft/src/articraft/sdk/docs/build123d/media/M6-1x12-countersunk-screw.step"], "result": "Tooling examples, not W1 Core hand. No URDF/Xacro/MJCF found."}
+  ],
+  "prior_exclusions": [
+    "review/photos/deep-robotics-lynx/reviews/photo-1.json leaves generic Lynx identity unresolved; live M20 evidence distinguishes M20/M20S.",
+    "review/photos/leju-kuavo/photo.json identifies KUAVO 4Pro; live KUAVO 5 biped_s200055 cannot be remapped to it.",
+    "registry/inventory.json already names iCub, ergoCub and ToddlerBot; index mentions are not queue matches.",
+    "catalog.py and docs/coverage-progress-2026-12-04.md:86 onward retain Petoi version distinctions."
+  ],
+  "unsuccessful_exact_probes": ["robotology/ergocub-software", "Stanford-TML/toddlerbot", "https://github.com/orgs/LinkerBot/repositories?type=all", "https://github.com/orgs/inspire-robots/repositories?type=all"],
+  "limits": "Failed URLs do not prove absence. Search quota exhausted; direct inventories continued. External linked CAD not represented as inspected. Full notices and inventories remain in referenced scratch evidence; no commercial mesh grant asserted for a pending listing.",
+  "selected_exact_pending_matches": [],
+  "ready_candidates": [],
+  "baseline": "218 live / 2142 listings, prior verified census unchanged.",
+  "queue_changes": "None."
+}
