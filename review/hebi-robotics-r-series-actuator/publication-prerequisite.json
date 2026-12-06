@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "scope": "Publication prerequisites only; parent performs model publication. No state transition, gate-policy change or outreach.",
+  "version": "37d8ee140e2f",
+  "evidence_basis": "d66ef11a049e",
+  "model_sha256": "23843526cf726c29b8ea31f0eaff66c21089997601fc4d6dbfcd7cdcbbb0e999",
+  "review_applicability": {
+    "audit": "review-applicability.json",
+    "visual": "visual-1.json pass matches current version and basis.",
+    "evidence": "evidence-1.json pass matches current version and basis.",
+    "preservation": "Both fresh reviews committed byte-for-byte. No stamping, invalidation or rerun. Disclosed supplier simplifications retained.",
+    "visual_sha256": "8cc0fd08bee52c2e7f28cf8e3bb616d666458dfeb4b2f313484382b7b31a79ba",
+    "evidence_sha256": "27216c07d5618fc5847cfc33c0f47b0601ca0ac2f7a4cd8cb635be07e2309a4c"
+  },
+  "toolkit_integration": {
+    "worktree": "/Users/julieng/Projects/GRI/worktrees/models-coverage-batch",
+    "branch": "hebi-r8-candidate",
+    "previous_main": "94bc93bd3567e3224b4fc1217a29498fd801a15f",
+    "prepared_source_commit": "2a433147fc51381a84e9de72e9f90715daa38f34",
+    "candidate_commit": "87fec9ce46f2f9670d80b25a6bffb2273897024d",
+    "review_commit": "04f5ba9bfd2f23e3e1a1becf1080acd2f967a6ad",
+    "method": "Fetched latest main and confirmed ancestor relationship with only two scoped candidate commits ahead. Preserved fresh reviews; git pull --rebase origin main was up to date. Normal fast-forward push to main and hebi-r8-candidate, no forced updates."
+  },
+  "notice": {
+    "slug": "hebi-robotics-r-series-actuator",
+    "generator": "python -m gri_models.licenses to OpenCode temp/hebi-r8-generated-notices.txt",
+    "scoped_generation": "Extracted exact candidate header and complete package licence from generator output, inserted one provenance-labelled section. No replacement of the aggregate generated notice file.",
+    "verification": "Complete package licence bytes retained. Removing only the insertion reconstructs every previous notice byte.",
+    "previous_bytes": 870659,
+    "previous_sha256": "a806a19cb8d51e94316f0f044423f1c6993223e2b9579fe9ea5525513c61732b",
+    "bytes": 895262,
+    "sha256": "d0f80c2258eed2d6102d434c3c689b6056c8c09a830f78e80614631c476d7d9b",
+    "inserted_bytes": 24603,
+    "content": "Full supplier Apache-2.0, GRI Apache-2.0 and GRI NOTICE, exact pinned source/wrapper chain, static R8 straight-connector configuration and disclosed supplier limitations.",
+    "reference_boundary": "Restricted dimensional PDF and maker reference images remain ignored/local; public text contains source information and measurements only. No documentation asset licence transfer.",
+    "scratch_receipts": "OpenCode temp/hebi-r8-notice-verification.json and hebi-r8-notice-section.py"
+  },
+  "site": {
+    "worktree": "/Users/julieng/Projects/GRI/worktrees/models-hebi-r8-notice",
+    "branch": "models-hebi-r8-notice",
+    "base_main": "eb242e6c1824b718a6f78478e9c44981aedb2aa4",
+    "commit": "dea323c2288b3aec15a1e7a5db436cbcb67aedba",
+    "files": ["public/licenses/3d-models.txt"],
+    "integration": "Fresh worktree on current site origin/main; pull --rebase up to date, normal fast-forward push to main. Clean HEAD equals freshly fetched origin/main before deployment.",
+    "runtime": "Matching lockfile verified before reusing installed dependencies and existing Vercel project link from models-rs00-notice. Existing runtime worktrees retained.",
+    "checks": ["pnpm exec tsc --noEmit passed", "git diff --check passed", "exact package notice and all-prior-byte preservation passed"]
+  },
+  "deployment": {
+    "command": "vercel deploy --prod --yes",
+    "execution": "Background; no status polling",
+    "state": "READY",
+    "id": "dpl_76GnhpT1ZtNREPuYi39ZH4kiddVj",
+    "url": "https://global-robot-index-j2bwea85k-sales-mind-ai.vercel.app",
+    "production_alias": "https://globalrobotindex.com",
+    "additional_verified_alias": "https://www.globalrobotindex.com",
+    "verification": "Completed deployment and subsequent vercel inspect confirmed Ready and production aliases.",
+    "live_notice": {
+      "url": "https://globalrobotindex.com/licenses/3d-models.txt",
+      "authenticated_status": 200,
+      "anonymous_status": 429,
+      "anonymous_access": "Anonymous availability not confirmed; request returned HTTP 429.",
+      "exact_committed_bytes": true,
+      "bytes": 895262,
+      "sha256": "d0f80c2258eed2d6102d434c3c689b6056c8c09a830f78e80614631c476d7d9b",
+      "complete_package_license_present": true,
+      "receipts": "OpenCode temp/hebi-r8-live-notice.{txt,headers} and hebi-r8-anonymous-notice.{txt,headers}"
+    }
+  },
+  "gates": {
+    "initial": "Read-only A-G passed; H alone failed because exact-slug public notice was absent.",
+    "updated_notice": "Read-only A-H all pass using models-hebi-r8-notice; ready_to_publish is an evaluation result only.",
+    "post_deployment": "A-H all pass; prerequisite-gates.json records post-deployment read-only evaluation and preservation checks.",
+    "parent_environment": "GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-hebi-r8-notice"
+  },
+  "tests": "47 passed: test_hebi_r8_preparation.py, test_combined_policy.py, test_packet_completeness.py, test_gates.py",
+  "baseline": {"live": 221, "published_listings": 2142, "pending": 1307},
+  "preservation": "Model, manifest, version, evidence basis, passing reviews, queue/counts, source chain and active runtime worktrees unchanged. Restricted references are not tracked.",
+  "handoff": "READY deployment and exact authenticated live notice verified; all read-only gates pass. Anonymous notice request returned 429, not successful anonymous access. Parent handles normal model publication using the new site path. Retain runtime worktrees and local evidence."
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07",
+  "version": "37d8ee140e2f",
+  "evidence_basis": "d66ef11a049e",
+  "operation": "Post-deployment read-only gates.evaluate(key, state.version(key)); no state transition or publication.",
+  "website": "/Users/julieng/Projects/GRI/worktrees/models-hebi-r8-notice",
+  "gates": {"A": true, "B": true, "C": true, "D": true, "E": true, "F": true, "G": true, "H": true},
+  "stage": "ready_to_publish",
+  "reason": "all gates passed",
+  "reviews_glb_manifest_facts_queue_preserved": true,
+  "visual_sha256": "8cc0fd08bee52c2e7f28cf8e3bb616d666458dfeb4b2f313484382b7b31a79ba",
+  "evidence_sha256": "27216c07d5618fc5847cfc33c0f47b0601ca0ac2f7a4cd8cb635be07e2309a4c",
+  "interpretation": "Existing gates pass for the static orbit-only model. Generic gate wording about exploded view does not enable or claim that mode.",
+  "anonymous_access": "429 on the production notice URL; authenticated Vercel request returned 200 with exact committed bytes."
+}
