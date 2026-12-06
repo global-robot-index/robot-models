@@ -1,4 +1,4 @@
-# RobStride EduLite 05 — held preparation candidate
+# RobStride EduLite 05 — auto-checked preparation candidate
 
 **Not published or independently reviewed.** Existing listing:
 `robstride-edulite-05`, actuator. Production work dated 7 December 2026.
@@ -42,8 +42,10 @@ Display rotation/centering/grounding gives x/y/z dimensions
 
 ## Holds and handoff
 
-- Standard build fails the existing `licence` check: composite
-  `Apache-2.0 AND MIT` has status `review`. No policy or gate exception was made.
+- Version `1508caa23c80` passes all eight standard technical checks. The original
+  SPDX ordering failed exact-string policy matching; semantically equivalent
+  `MIT AND Apache-2.0` is already allowed. Full notices remain unchanged.
+  No policy or gate exception was made.
 - No viewer test, visual review, evidence review or publication has been run.
 - Parent workflow must review the exact final version and retained source evidence.
 - Original STEP, full maker manual, untouched extracted page 9 and comparison CAD

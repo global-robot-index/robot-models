@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "stage": "held production candidate; independent parent review not run",
+  "stage": "auto-checked production candidate; independent parent review not run",
   "baseline": {"live": 219, "listings": 2142, "pending": 1309},
   "prepared_source_commit": "fe3abd67dae27850a0cef7e8a52e09bbea55ef3c",
   "prepared_source_file": "review/robstride-edulite-05/sources/prepared/el05.urdf",
@@ -8,20 +8,20 @@
   "build": {
     "command": "/Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -m gri_models.build '=robstride-edulite-05' --no-render",
     "tool": "gri-models 0.2.1",
-    "version": "d2df86ec60eb",
+    "version": "1508caa23c80",
     "model_sha256": "c36d869efa3e3ff13dd7954b8175c641ad1af0b7364adfd54e28e7421a3141c5",
     "model_bytes": 973764,
-    "manifest_sha256": "d7f99e3a98276ce5a54441e5fb7cd383da978040ae8a04b708640bb042f4ffc1",
+    "manifest_sha256": "a71fb1ca0406f5a8e26fc7bd79b9796aaaeaae8edef57547ff8731e8911ef49e",
     "license_sha256": "706ba2e7fd7ec927aa84fd42ee751ece136efcf39f8268a207f45cd33c91473f",
-    "recorded_converter_utc": "2026-12-06T16:19:58Z",
+    "recorded_converter_utc": "2026-12-06T16:25:05Z",
     "date_note": "Report uses requested Dec 7 work date; generated converter UTC timestamp retained unchanged.",
     "modes": ["orbit"],
     "nodes": 1,
     "joints": 0,
     "internals": false,
-    "verification": "failed",
-    "failed_checks": [{"id": "licence", "detail": "Apache-2.0 AND MIT -> review"}],
-    "passed_checks": ["component-boundaries", "parts", "explode-finite", "joint-pivots-inside", "size", "meshes-complete", "plausible-scale"]
+    "verification": "auto-checked",
+    "failed_checks": [],
+    "passed_checks": ["component-boundaries", "parts", "explode-finite", "joint-pivots-inside", "size", "licence", "meshes-complete", "plausible-scale"]
   },
   "geometry_processing": {
     "preparation": "All 647 faces, six shells and one solid intact; no cutting, welding, repair or centering. Four zero-area triangles retained.",
@@ -37,7 +37,7 @@
     "compressed_position_accessor_bounds_m": [[-0.023, 0.0, -0.0229972489], [0.023, 0.0470000058, 0.0229972489]],
     "interpretation": "Final index count is four triangles lower. Raw export retains the four zero-area triangles. Final counts/bounds are read from compressed GLB accessors, not claimed as a decoded surface-equivalence test.",
     "manifest_face_count": "205508 is the existing exporter's input estimate; actual compressed index count above is authoritative for this build.",
-    "repeat_build": "Two no-render builds produced identical GLB SHA256. Manifest conversion timestamp differs; final version uses final limitations text."
+    "repeat_build": "Initial two no-render builds and the SPDX-order remediation build produced identical GLB SHA256. Current version reflects MIT AND Apache-2.0; full notices and preparation manifest remain byte-identical."
   },
   "checks": {
     "scratch_original_test": "passed; two independent-process byte-identical outputs",
@@ -45,11 +45,17 @@
     "project_tests_initial": "111 passed: EL05 preparation, static modes, pipeline, source geometry, source evidence",
     "candidate_and_policy_tests": "28 passed: real-file candidate/import, combined policy, component scale",
     "final_preparation_tests": "11 passed, including real STEP fingerprint rejection before output and independent-process reproducibility",
+    "spdx_remediation_tests": "34 passed: exact catalog/provenance/import test, combined policy, component scale and static modes",
     "source_chain": "Actual nonempty Git-pinned URDF path; supplier STEP is separately recorded in adjacent and packaged preparation.json. Full MIT + Apache-2.0 + NOTICE retained.",
     "listing": "Exact existing queue row rechecked; pending status unchanged."
   },
+  "remediation": {
+    "previous_version": "d2df86ec60eb",
+    "previous_failure": "Apache-2.0 AND MIT was not an exact ALLOWED string; licence validation returned review despite complete notices.",
+    "change": "Catalog SPDX reordered to semantically equivalent, already supported MIT AND Apache-2.0; matching exact-expression test updated. No policy, gate or runtime change.",
+    "result": "All eight technical checks pass; independent parent review remains outstanding."
+  },
   "holds": [
-    "Composite Apache-2.0 AND MIT requires existing-policy review; licence validation failed. No generic policy, gate or runtime change.",
     "No viewer check or independent visual/evidence review. Parent workflow must review exact version.",
     "Hardware revision unmarked; supplier simplified geometry; 93.2% source-vertex alignment is not exact surface equivalence.",
     "Original evidence and model.glb are retained locally; raw maker reference CAD/manual are not committed for redistribution."

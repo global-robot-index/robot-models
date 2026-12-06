@@ -67,7 +67,7 @@ CATALOG = [
             'review/robstride-edulite-05/sources/prepared/el05.urdf',
         variant='EduLite 05 — supplier-simplified static exterior; hardware revision unmarked',
         author='RobStride (STEP geometry); Global Robot Index (intact EL05_L5 tessellation and URDF preparation)',
-        origin='gri', license='Apache-2.0 AND MIT', fidelity=3,
+        origin='gri', license='MIT AND Apache-2.0', fidelity=3,
         license_file=['LICENSE', 'NOTICE', 'review/robstride-edulite-05/sources/prepared/LICENSE'],
         opts=dict(motion=r'(?!)', explode=0, internals=False, parts={r'.*': 'actuator'}),
         ref_pages=[

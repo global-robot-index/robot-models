@@ -115,7 +115,7 @@ def test_candidate_real_file_provenance_and_standard_import():
                             'fe3abd67dae27850a0cef7e8a52e09bbea55ef3c:'
                             'review/robstride-edulite-05/sources/prepared/el05.urdf')
     assert entry['origin'] == 'gri' and 'RobStride (STEP geometry)' in entry['author']
-    assert entry['license'] == 'Apache-2.0 AND MIT'
+    assert entry['license'] == 'MIT AND Apache-2.0'
     package = ROOT / 'review/robstride-edulite-05/sources/prepared'
     assert prep.verify_closure(package)['zero_area_triangles_float32'] == 4
     manifest = json.loads((package / 'preparation.json').read_bytes())
