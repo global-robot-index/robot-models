@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "version": "37d8ee140e2f",
+  "evidence_basis": "d66ef11a049e",
+  "model_sha256": "23843526cf726c29b8ea31f0eaff66c21089997601fc4d6dbfcd7cdcbbb0e999",
+  "visual": {
+    "file": "reviews/visual-1.json",
+    "sha256": "8cc0fd08bee52c2e7f28cf8e3bb616d666458dfeb4b2f313484382b7b31a79ba",
+    "version": "37d8ee140e2f",
+    "evidence_basis": "d66ef11a049e",
+    "verdict": "pass",
+    "applicability": "Valid fresh visual review matches exact current model version; no invalid flag or errors.",
+    "minor_defect_retained": "Simplified/omitted output mounting holes and fasteners, uniform black rather than translucent connector cover, absent labels; disclosed limitations remain unchanged."
+  },
+  "evidence": {
+    "file": "reviews/evidence-1.json",
+    "sha256": "27216c07d5618fc5847cfc33c0f47b0601ca0ac2f7a4cd8cb635be07e2309a4c",
+    "version": "37d8ee140e2f",
+    "evidence_basis": "d66ef11a049e",
+    "verdict": "pass",
+    "applicability": "Valid fresh evidence review matches exact current model version and evidence basis; no invalid flag or errors."
+  },
+  "initial_read_only_gates": "A-G pass. H alone fails: notice listed False. No model/source metadata correction or review rerun required.",
+  "preservation": "Both original review files committed byte-for-byte; no stamping, invalidation, rerun, state transition or publication.",
+  "baseline": {"live": 221, "published_listings": 2142, "pending": 1307},
+  "reference_policy": "Restricted PDF and maker reference images remain ignored local files, not committed or redistributed."
+}

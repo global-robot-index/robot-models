@@ -1,0 +1,222 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "37d8ee140e2f",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_db35f1af6ffeW5eNqSPNZhUBg7",
+ "started": "2026-12-06T18:32:22Z",
+ "seconds": 54,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "grep",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/global-robot-index/robot-models/tree/2a433147fc51/review/hebi-robotics-r-series-actuator/sources/prepared",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.hebi.us/hardware.html#r-series-actuators",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/HebiRobotics/hebi_description/tree/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "SOURCE.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/prepared/preparation.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/prepared/r8.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "source-audit.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "delivery-preservation.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/R8-dimensions.pdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://globalrobotindex.com/en/robots/hebi-robotics-r-series-actuator",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://globalrobotindex.com/en/robots/hebi-robotics-r-series-actuator)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/HebiRobotics/hebi_description/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/HebiRobotics/hebi_description/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/HebiRobotics/hebi_description/git/trees/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145?recursive=1",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "grep",
+   "target": "sources/hebi-description-urdf_components_actuator.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/hebi.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "verify_delivery.py",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "prepare.py",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The listing is for HEBI's R-Series family. The prepared URDF uses R8.stl, and HEBI identifies R8 as an R-Series actuator. The label limits the model to that family member rather than claiming to represent R25."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The rendered connector orientation matches the straight-connector drawing. HEBI's actuator Xacro maps R8 models to the same R8.stl, so leaving the gear ratio unspecified is appropriate."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned HEBI repository describes itself as containing component meshes, and its package.xml declares Apache 2.0. The package LICENSE includes the supplier terms; the restricted dimensional drawing is a comparison reference, not the model source."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache 2.0 section 2 permits public display, derivative works and distribution in source or object form. Section 4 requires licence and applicable notice preservation; the package includes the supplier licence and GRI notice."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured 156 × 78 × 51 mm envelope matches HEBI's R8 straight-connector dimensional drawing, sheet 1."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "HEBI describes a rotating output; the prepared URDF has one link and no joints. GRI discloses the static exterior and absence of shaft motion, enables only orbit, and does not claim zero physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The single actuator group and static exterior agree with the one-link source and disclosed limitations. Comparison with the maker drawing and inspection sheet shows simplified mounting and connector details, which are disclosed; no internals or exploded view are claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "SOURCE.md",
+   "prepare.py",
+   "verify_delivery.py",
+   "delivery-preservation.json",
+   "source-audit.json",
+   "sources/prepared/preparation.json",
+   "sources/prepared/r8.urdf",
+   "sources/hebi-description-urdf_components_actuator.xacro",
+   "sources/hebi.xacro",
+   "sources/R8-dimensions.pdf",
+   "sheet.png",
+   "https://github.com/global-robot-index/robot-models/tree/2a433147fc51/review/hebi-robotics-r-series-actuator/sources/prepared",
+   "https://github.com/HebiRobotics/hebi_description/tree/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145",
+   "https://raw.githubusercontent.com/HebiRobotics/hebi_description/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145/package.xml",
+   "https://raw.githubusercontent.com/HebiRobotics/hebi_description/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145/LICENSE",
+   "https://api.github.com/repos/HebiRobotics/hebi_description/git/trees/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145?recursive=1",
+   "https://docs.hebi.us/hardware.html#r-series-actuators"
+  ],
+  "summary": "The disclosed static R8 exterior matches the R-Series listing and maker dimensions, with permissive source-geometry licensing and no identified critical defect."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The listing is for HEBI's R-Series family. The prepared URDF uses R8.stl, and HEBI identifies R8 as an R-Series actuator. The label limits the model to that family member rather than claiming to represent R25.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The rendered connector orientation matches the straight-connector drawing. HEBI's actuator Xacro maps R8 models to the same R8.stl, so leaving the gear ratio unspecified is appropriate.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned HEBI repository describes itself as containing component meshes, and its package.xml declares Apache 2.0. The package LICENSE includes the supplier terms; the restricted dimensional drawing is a comparison reference, not the model source.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"Apache 2.0 section 2 permits public display, derivative works and distribution in source or object form. Section 4 requires licence and applicable notice preservation; the package includes the supplier licence and GRI notice.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The measured 156 × 78 × 51 mm envelope matches HEBI's R8 straight-connector dimensional drawing, sheet 1.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"HEBI describes a rotating output; the prepared URDF has one link and no joints. GRI discloses the static exterior and absence of shaft motion, enables only orbit, and does not claim zero physical DoF.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The single actuator group and static exterior agree with the one-link source and disclosed limitations. Comparison with the maker drawing and inspection sheet shows simplified mounting and connector details, which are disclosed; no internals or exploded view are claimed.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"SOURCE.md\",\n    \"prepare.py\",\n    \"verify_delivery.py\",\n    \"delivery-preservation.json\",\n    \"source-audit.json\",\n    \"sources/prepared/preparation.json\",\n    \"sources/prepared/r8.urdf\",\n    \"sources/hebi-description-urdf_components_actuator.xacro\",\n    \"sources/hebi.xacro\",\n    \"sources/R8-dimensions.pdf\",\n    \"sheet.png\",\n    \"https://github.com/global-robot-index/robot-models/tree/2a433147fc51/review/hebi-robotics-r-series-actuator/sources/prepared\",\n    \"https://github.com/HebiRobotics/hebi_description/tree/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145\",\n    \"https://raw.githubusercontent.com/HebiRobotics/hebi_description/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145/package.xml\",\n    \"https://raw.githubusercontent.com/HebiRobotics/hebi_description/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145/LICENSE\",\n    \"https://api.github.com/repos/HebiRobotics/hebi_description/git/trees/1e2d56fd2531be7c68c17e41a0a3ffae6d95a145?recursive=1\",\n    \"https://docs.hebi.us/hardware.html#r-series-actuators\"\n  ],\n  \"summary\": \"The disclosed static R8 exterior matches the R-Series listing and maker dimensions, with permissive source-geometry licensing and no identified critical defect.\"\n}",
+ "sandbox": true,
+ "listing_sha": "840d583e67ea",
+ "evidence_basis": "d66ef11a049e"
+}
