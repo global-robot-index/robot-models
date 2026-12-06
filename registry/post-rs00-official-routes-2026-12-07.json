@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "scope": "Persisted bounded findings from OpenCode temp/gri-post-rs00-followup/final-audit.json; three fresh official routes, no queue reclassification.",
+  "release_commit": "cd141b2bf3023c382c603c1b6a61c01f0d229070",
+  "census": {"live": 221, "published_listings": 2142, "pending": 1307, "at": "2026-12-06T18:01:23.634970+00:00"},
+  "novelty": "Prior worktree JSON/Markdown/Python search found no references to the three repository names. Crosschecked registry/actuator-history-drawings-followup-2026-12-06.json; these routes do not resolve earlier ZeroErr ROS2 MoveIt or documentation holds.",
+  "leads": [
+    {
+      "repo": "ZeroErrControl/LLM_Isaac_eRob",
+      "pin": "7f1d6c3526f799920c65a37985758cbd1af12980",
+      "tree_url": "https://api.github.com/repos/ZeroErrControl/LLM_Isaac_eRob/git/trees/7f1d6c3526f799920c65a37985758cbd1af12980?recursive=1",
+      "tree_sha256": "2d4c7b50b7132a8abfcc76722fc708b5ea90c3733c70ae40da504ff31b359cda",
+      "readme_url": "https://raw.githubusercontent.com/ZeroErrControl/LLM_Isaac_eRob/7f1d6c3526f799920c65a37985758cbd1af12980/README.md",
+      "readme_sha256": "76f9113afd1ada3a8cf26be9cc7bee5b4792dc10de06bcfc52d9d883867f151b",
+      "files": 41,
+      "tree_truncated": false,
+      "queue_associations": ["zeroerr-erob-70-i", "zeroerr-erob-80i", "zeroerr-erob-90-i", "zeroerr-erob-110i"],
+      "geometry": "No named CAD/mesh/USD/URDF in tree or four successfully listed TwinCAT archives. Archives contain PLC/project/compiled-library metadata, no nested archive members.",
+      "archives": [
+        {"path": "TwinCAT2Python/TwinCAT2Python/_Boot/CurrentConfig/Untitled1.tpzip", "sha256": "935c32fa6a7e7c62f2887616ae42e4bd88b064e57ac531c998db6aa9d9d5a881"},
+        {"path": "TwinCAT2Python/TwinCAT2Python/_Boot/TwinCAT RT (x64)/CurrentConfig.tszip", "sha256": "5cabad7ccc853036f3033d6019364891042b56232b4c6aa94b496b69a00e6479"},
+        {"path": "TwinCAT2Python/TwinCAT2Python/_Boot/TwinCAT RT (x64)/CurrentConfig/Untitled1.tpzip", "sha256": "14c2a541138f755bb26fa8c56d9be2e450ac3852cee3e3c94a50e0755b7f20d8"},
+        {"path": "TwinCAT2Python/TwinCAT2Python/_Boot/TwinCAT RT (x64)/Plc/Port_851_boot.tizip", "sha256": "e9f6fe0afedaadfc14c621cf420d3cc1b3ffd3395b1f61cef1d19a11a16e1fa0"}
+      ],
+      "closure": "README lines112 and126-127 require external eRob_LLM_TC_MIN.usd from https://github.com/wdb-123/eRob_usd; not fetched under that investigation's direct-official-only constraint.",
+      "identity": "Family-level only; exact queued variant unestablished.",
+      "rights": "No root asset licence found; TrialLicense.tclrs does not establish geometry rights.",
+      "result": "Blocked by missing inspected geometry, unresolved closure, exact identity and rights."
+    },
+    {
+      "repo": "ZeroErrControl/eRob_GravityFrictionCompensator",
+      "pin": "d2e769049011e00afe34f4254c48bd44e8328829",
+      "tree_url": "https://api.github.com/repos/ZeroErrControl/eRob_GravityFrictionCompensator/git/trees/d2e769049011e00afe34f4254c48bd44e8328829?recursive=1",
+      "tree_sha256": "1a39e6f021c3d5c44ed3f50e0f1c8b2ef8db55a394299401bd7e2c7aefe71334",
+      "readme_url": "https://raw.githubusercontent.com/ZeroErrControl/eRob_GravityFrictionCompensator/d2e769049011e00afe34f4254c48bd44e8328829/README.md",
+      "readme_sha256": "73d33be7de49a2de6b5767acd675b9220751a3dc95f420a130c66046c0ff13bb",
+      "files": 92,
+      "tree_truncated": false,
+      "queue_associations": ["zeroerr-erob-70-i", "zeroerr-erob-70-t", "zeroerr-control-co-ltd-erob70-t", "zeroerr-erob-70f"],
+      "identity": "README line27 names eRob 70H100i; equivalence to queued variants not established.",
+      "geometry": "Firmware/control files only; no geometry payload or archive found.",
+      "rights": "No licence-named file or explicit asset grant established.",
+      "closure": "No geometry package available to validate.",
+      "result": "Blocked: no geometry or asset rights; exact listed identity unresolved."
+    },
+    {
+      "repo": "RobStride/RobStrideSPC",
+      "pin": "d8451a447d7265becf71271a008a71f7063b7ecc",
+      "tree_url": "https://api.github.com/repos/RobStride/RobStrideSPC/git/trees/d8451a447d7265becf71271a008a71f7063b7ecc?recursive=1",
+      "tree_sha256": "777344afe04a440b63f6677149a92075f11d3483b2769a20471e96f453d532ff",
+      "readme_url": "https://raw.githubusercontent.com/RobStride/RobStrideSPC/d8451a447d7265becf71271a008a71f7063b7ecc/README.md",
+      "readme_sha256": "219b61a7e2c2f7e9cdbe26b08e083a3bed4cf5e50b4fcd35b3dbb79fc65ba3d6",
+      "files": 156,
+      "tree_truncated": false,
+      "queue_associations": ["robstride-05", "robstride-06", "robstride-robstride-01", "robstride-robstride-02", "robstride-robstride-02-ip67", "robstride-robstride-03", "robstride-robstride-04"],
+      "identity": "README lines5-7 describe family-level STM32 control software.",
+      "geometry": "No CAD, mesh, URDF or geometry archive found.",
+      "rights": "No root asset grant. Nested CMSIS/STM32 licences do not establish actuator geometry rights; MIT protocol is not an asset licence.",
+      "closure": "No geometry package available to validate.",
+      "result": "Blocked: control software only."
+    }
+  ],
+  "decision": "No eligible build candidate. All queue statuses remain unchanged.",
+  "limits": "Bounded tree, README and named archive-member inspection, not proof that makers have no geometry elsewhere. Binary firmware/library contents not treated as geometry.",
+  "scratch_evidence": "OpenCode temp/gri-post-rs00-followup/{final-audit.json,direct-inspection.json,llm-archive-check.json} and corresponding pinned payload receipts.",
+  "preservation": "RS00 version/basis/reviews/source chain and active runtime worktrees preserved. No builds or publication."
+}
