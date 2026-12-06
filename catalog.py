@@ -71,10 +71,36 @@ CATALOG = [
         license_file=['LICENSE', 'NOTICE', 'review/robstride-edulite-05/sources/prepared/LICENSE'],
         opts=dict(motion=r'(?!)', explode=0, internals=False, parts={r'.*': 'actuator'}),
         ref_pages=[
-            'https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb',
             'https://raw.githubusercontent.com/RobStride/Product_Information/'
             '9dcbce6df00bfe5a887fd6839ec1f64b2a230778/'
             'Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf',
+        ],
+        ref_images=[
+            dict(
+                pdf='https://raw.githubusercontent.com/RobStride/Product_Information/'
+                    '9dcbce6df00bfe5a887fd6839ec1f64b2a230778/'
+                    'Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf',
+                pdf_page=0, pdf_full_page=True,
+                page='https://raw.githubusercontent.com/RobStride/Product_Information/'
+                     '9dcbce6df00bfe5a887fd6839ec1f64b2a230778/'
+                     'Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=1',
+                note='Complete maker manual cover, PDF page 1: EDULITE 05 label and standalone actuator '
+                     'product illustration, including a smaller rear view. Not the A3 arm. No cropping. '
+                     'Source PDF SHA256 0497aae0b068d9b13444e1c12464a7613ee3db103adfbc95ca1710e310cbae26.',
+            ),
+            dict(
+                pdf='https://raw.githubusercontent.com/RobStride/Product_Information/'
+                    '9dcbce6df00bfe5a887fd6839ec1f64b2a230778/'
+                    'Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf',
+                pdf_page=8, pdf_full_page=True,
+                page='https://raw.githubusercontent.com/RobStride/Product_Information/'
+                     '9dcbce6df00bfe5a887fd6839ec1f64b2a230778/'
+                     'Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=9',
+                note='Complete maker EL05 manual PDF page 9 (printed page 8), section 1.1: standalone '
+                     'actuator front/side/rear outline and mounting dimensions; diameter 46 mm, housing '
+                     '44 mm plus 3 mm extension. Read with labelled cover. No crop or redraw. '
+                     'Source PDF SHA256 0497aae0b068d9b13444e1c12464a7613ee3db103adfbc95ca1710e310cbae26.',
+            ),
         ],
         claims=[
             'Existing queue listing robstride-edulite-05 is EduLite 05 by Robstride, an actuator. '

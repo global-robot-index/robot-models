@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-07",
+  "purpose": "Replace inadequate repository-card/A3-arm visual references with authoritative standalone EL05 full pages.",
+  "scope": "Candidate reference configuration only; no geometry, policy, gate, runtime or review-record changes.",
+  "model_version_before": "1508caa23c80",
+  "model_version_after": "1508caa23c80",
+  "evidence_basis_before": "0c34449e1795",
+  "evidence_basis_after": "0c34449e1795",
+  "build": "Not needed: reference configuration does not change package metadata or geometry; version verified unchanged.",
+  "source": {
+    "repository": "https://github.com/RobStride/Product_Information",
+    "commit": "9dcbce6df00bfe5a887fd6839ec1f64b2a230778",
+    "url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf",
+    "local": "sources/original/a3-EL05-manual.pdf",
+    "bytes": 1709727,
+    "sha256": "0497aae0b068d9b13444e1c12464a7613ee3db103adfbc95ca1710e310cbae26",
+    "verification": "Fresh pinned download SHA256 matches retained original manual."
+  },
+  "collector": {
+    "supported_fields": "ref_images[].pdf, pdf_page (zero-based), pdf_full_page=true",
+    "implementation": "Existing gri_models/review/references.py full-page rasterisation; unchanged.",
+    "raster": "Complete page, RGB, maximum side 1000 pixels, JPEG quality 88; no crop, redraw or added annotation.",
+    "catalog_change": "Add explicit complete PDF pages 1 and 9; remove A3 repository from ref_pages. Supplier source provenance/claims remain unchanged."
+  },
+  "captures": [
+    {
+      "file": "refs/01-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=1",
+      "pdf_page_zero_based": 0,
+      "size_px": [707, 1000],
+      "sha256": "b6ec2430f778914bc2b3430ce3ecc60b5c7ccea9383b79273b4faac27953eba7",
+      "observed_content": "RobStride-branded manual cover explicitly labelled EDULITE 05, with a large standalone actuator product illustration and smaller rear view; no A3 arm."
+    },
+    {
+      "file": "refs/02-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=9",
+      "pdf_page_zero_based": 8,
+      "size_px": [707, 1000],
+      "sha256": "eb41af1768f2682aacb6ee9b6d52be62e4c3ccdf4f19f3e659e178b49ba47272",
+      "observed_content": "Complete printed page 8, section 1.1 Outline and mounting dimensions: front/side/rear standalone actuator drawings with diameter 46 mm, 44 mm housing and 3 mm extension. Read with the labelled cover; full original PDF retained for fine annotation inspection."
+    }
+  ],
+  "packet": {
+    "workdir": "/Users/julieng/Projects/GRI/worktrees/models-coverage-batch",
+    "command": "PYTHONPATH=/Users/julieng/Projects/GRI/data/pipeline GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-robinw-notice-reconcile /Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -m gri_models.review.run packets '=robstride-edulite-05' --force",
+    "result": "ok; 68 seconds; background job",
+    "initial_attempt": "Stopped because the worktree lacked sibling pipeline database configuration. Corrected using existing pipeline PYTHONPATH; no code/configuration edits or secret copying.",
+    "checks": [
+      "Exactly two references in regenerated refs.json, both explicit standalone maker full pages; repository card and complete A3 arm absent.",
+      "Both actual packet JPEGs opened and content verified.",
+      "Each JPEG is byte-identical to an independent full-page raster of the retained hash-verified original PDF using collector settings.",
+      "Mandatory packet renders valid.",
+      "25 existing PDF-reference/cache tests passed.",
+      "Model version and evidence basis unchanged; both parent review files byte-identical to their pre-refresh snapshots."
+    ]
+  },
+  "existing_reviews_preserved": {
+    "reviews/evidence-1.json": {
+      "verdict": "pass",
+      "sha256": "432cea151ec89eb08d9994bd6f7fdccc0706649e0dbac7dc83468011b68dd8a1"
+    },
+    "reviews/visual-1.json": {
+      "verdict": "uncertain",
+      "sha256": "30d0bddb169d0ad696cd9c1cf85781ba3a34f50fbe55a2506ac902c06915261a"
+    }
+  },
+  "handoff": "Fresh independent visual review is needed because references changed. Evidence pass remains applicable to unchanged basis 0c34449e1795. No reviews rerun by production; no publication.",
+  "local_preservation": "Prior packet/reviews copied before regeneration to OpenCode temp/el05-before-standalone-refs. Parent-owned review records remain untracked and unchanged; refreshed facts/refs remain local packet artifacts."
+}
