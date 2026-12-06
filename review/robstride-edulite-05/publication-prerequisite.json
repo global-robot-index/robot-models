@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-07",
+  "scope": "Publication prerequisites only. No model publication, state transition, outreach or gate change.",
+  "model_version": "1508caa23c80",
+  "evidence_basis": "0c34449e1795",
+  "model_sha256": "c36d869efa3e3ff13dd7954b8175c641ad1af0b7364adfd54e28e7421a3141c5",
+  "toolkit_integration": {
+    "repository": "https://github.com/global-robot-index/robot-models",
+    "worktree": "/Users/julieng/Projects/GRI/worktrees/models-coverage-batch",
+    "local_branch": "models-coverage-batch",
+    "previous_origin_main": "ddc47f9",
+    "integrated_commit": "9ff48d29704f9790d8bec9e6c7a016be3a3e4809",
+    "method": "Fetched current origin/main, verified it was an ancestor with only scoped EL05 commits ahead, git pull --rebase reported up to date, then normal fast-forward push HEAD:main and HEAD:el05-preparation. No force push or branch switch.",
+    "reviews": "All original visual-1, visual-2, evidence-1 and fresh visual-3 preserved and committed with packet facts/notices/checks.",
+    "rerun_audit": "review-rerun-audit.md records the silent-skip cause and exact PYTHONPATH/GRI_WEBSITE/original-venv command with --redo --max 1."
+  },
+  "notice": {
+    "generator_command": "/Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -m gri_models.licenses /private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/el05-generated-notices.txt",
+    "integration": "Added only the generated EL05 complete package notice plus explicit supplier/preparation source chain. Verified every preceding site's notice byte remains unchanged after removing the new section.",
+    "file": "public/licenses/3d-models.txt",
+    "bytes": 855519,
+    "sha256": "61b60159b7eadecdf272a1f4b5e99b75ff7d7c2c7a6463a9aff49806671f2f20",
+    "coverage": "Full RobStride MIT, full GRI Apache-2.0 and GRI NOTICE, unchanged from package LICENSE."
+  },
+  "site": {
+    "repository": "https://github.com/Jul010101/global-robot-index",
+    "worktree": "/Users/julieng/Projects/GRI/worktrees/models-el05-notice",
+    "branch": "models-el05-notice",
+    "base": "47e135a",
+    "commit": "ab8537b6af0a6b99d96b031607db344d1a77270f",
+    "changed_files": ["public/licenses/3d-models.txt"],
+    "main_integration": "Normal fast-forward push after git pull --rebase; current origin/main verified equal to clean worktree HEAD immediately before deployment and again after live checks.",
+    "checks": ["pnpm exec tsc --noEmit passed", "git diff --check passed", "exact previous-notice preservation and generated complete licence equality passed"],
+    "dependencies": "Reused installed node_modules from models-robinw-notice-reconcile after exact pnpm-lock equality check; existing Vercel project link copied.",
+    "runtime_handoff": "Use this updated GRI_WEBSITE path for parent gate evaluation/publication prerequisites. The older models-robinw-notice-reconcile worktree remains untouched and its local licence file does not include the new notice."
+  },
+  "deployment": {
+    "command": "vercel deploy --prod --yes",
+    "execution": "Background job, clean pushed current-origin/main worktree; no status polling",
+    "id": "dpl_3x6w9VVHe6mXHRBKowQAsou9t9Nf",
+    "url": "https://global-robot-index-fhc2jb9t2-sales-mind-ai.vercel.app",
+    "production_alias": "https://globalrobotindex.com",
+    "target": "production",
+    "state": "READY",
+    "verification": "Deployment completion reported READY; one post-completion vercel inspect independently confirmed Ready and production aliases."
+  },
+  "live_check": {
+    "url": "https://globalrobotindex.com/licenses/3d-models.txt",
+    "command": "vercel curl /licenses/3d-models.txt --deployment https://globalrobotindex.com -- --silent --show-error --dump-header <scratch>/el05-live-notice.headers --output <scratch>/el05-live-notice.txt --write-out '%{http_code}\\n'",
+    "http_status": 200,
+    "full_file_byte_equal_to_site_commit": true,
+    "full_el05_package_license_present": true,
+    "sha256": "61b60159b7eadecdf272a1f4b5e99b75ff7d7c2c7a6463a9aff49806671f2f20",
+    "anonymous_http_status": 429,
+    "limitation": "Plain unauthenticated curl was rate-limited/challenged. HTTP200 and byte equality were verified using the existing Vercel authenticated/bypass CLI; no anonymous-success claim.",
+    "local_responses": "OpenCode temp/el05-live-notice.{headers,txt} and el05-anonymous-notice.{headers,txt}"
+  },
+  "gates": {
+    "file": "prerequisite-gates.json",
+    "operation": "Read-only gates.evaluate",
+    "initial": "A-G passed; H failed solely because the public licence notice lacked EL05.",
+    "final": "A-H all pass with updated notice; ready_to_publish. No decide --publish invocation or publication action.",
+    "environment": "PYTHONPATH=.:/Users/julieng/Projects/GRI/data/pipeline GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-el05-notice"
+  },
+  "tests": "43 passed: test_combined_policy.py, test_gates.py, test_packet_completeness.py",
+  "baseline": {"live": 219, "listings": 2142, "pending": 1309},
+  "handoff": "Parent may perform normal model-publication workflow on the unchanged reviewed version. Local generated GLB, full maker evidence and worktrees retained for that handoff."
+}
