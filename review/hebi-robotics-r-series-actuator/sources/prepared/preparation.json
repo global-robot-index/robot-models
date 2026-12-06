@@ -1,0 +1,61 @@
+{
+  "supplier": {
+    "repository": "https://github.com/HebiRobotics/hebi_description",
+    "commit": "1e2d56fd2531be7c68c17e41a0a3ffae6d95a145",
+    "file": "meshes/R8.stl",
+    "sha256": "64afb7a1f6c51b80a62dfd8614dd9df1279ed8fb9e6530bc8737a0204c47b8ea",
+    "license_file": "LICENSE",
+    "license_sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+  },
+  "preparation": "GRI one-link static URDF; supplier STL bytes preserved exactly. No cuts, shell removal, geometry synthesis, joint animation or exploded view.",
+  "units": {
+    "source": "mm",
+    "urdf_scale": 0.001,
+    "display": "m"
+  },
+  "source_material": {
+    "rgba": [
+      0.1,
+      0.1,
+      0.1,
+      1
+    ],
+    "file": "urdf/components/hebi.xacro",
+    "lines": "25-28",
+    "sha256": "703eeff8a1d81c4ee6476a82044c4348a9eb66bdedf7e29a0bb428a51586b457"
+  },
+  "scale_evidence": {
+    "file": "urdf/components/actuator.xacro",
+    "lines": "185-205",
+    "sha256": "ec128d105f94961cf261fc50118f9d18e8e951142a7631fcf3da3f88ebd6da58"
+  },
+  "mesh": {
+    "triangles": 35912,
+    "bytes": 1795684,
+    "bounds_mm": [
+      [
+        -117.0,
+        -39.0,
+        -8.675421295363891e-17
+      ],
+      [
+        39.0,
+        39.0,
+        51.0
+      ]
+    ],
+    "extents_mm": [
+      156.0,
+      78.0,
+      51.0
+    ],
+    "zero_area_triangles": 0
+  },
+  "outputs": {
+    "R8.stl": "64afb7a1f6c51b80a62dfd8614dd9df1279ed8fb9e6530bc8737a0204c47b8ea",
+    "r8.urdf": "871356eeddb322940cdfd1735cb1866d3c0f1e13a3e5b55b328eb12ace2317a7",
+    "LICENSE": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+  },
+  "wrapper_license": "Apache-2.0; repository root LICENSE and NOTICE apply to GRI preparation.",
+  "limitations": "R8 straight-connector member of R-Series, gear ratio unspecified. Static complete supplier mesh, not all R-series sizes. No internal, machining-fit or full-surface-equivalence claim."
+}
