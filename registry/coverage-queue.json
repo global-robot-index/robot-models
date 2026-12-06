@@ -4,10 +4,10 @@
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1312,
+    "source_audit_pending": 1311,
     "live": 218,
     "source_audit_incomplete": 525,
-    "held_asset_rights": 5,
+    "held_asset_rights": 6,
     "manufacturer_source_requested": 30,
     "existing_permission_or_identity_request": 34,
     "held_source_geometry": 11,
@@ -21243,9 +21243,9 @@
       "name": "MPX3500",
       "manufacturer": "Yaskawa Motoman",
       "category": "industrial-arm",
-      "status": "source_audit_pending",
-      "source": null,
-      "blocker": null,
+      "status": "held_asset_rights",
+      "source": "git:https://github.com/ros-industrial/motoman_experimental@04b183e887beaff76c22713a5525b0753796fac1:motoman_mpx3500_support/urdf/mpx3500.xacro",
+      "blocker": "Root Apache-2.0/package BSD terms and complete package notice remain unreconciled; no BSD version or copyright invented. Additional caveat: source is L-type while generic listing does not distinguish mirrored L/R variants, both 2700 mm reach. See registry/mpx3500-resolution-2026-12-06.json. No build.",
       "outreach": null
     },
     {

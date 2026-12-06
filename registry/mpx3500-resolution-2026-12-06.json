@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-06",
+  "slug": "yaskawa-motoman-mpx3500",
+  "status": "held_asset_rights",
+  "source": "git:https://github.com/ros-industrial/motoman_experimental@04b183e887beaff76c22713a5525b0753796fac1:motoman_mpx3500_support/urdf/mpx3500.xacro",
+  "scope": "Durable findings from OpenCode temp/gri-mpx3500-resolution-20261206.json. No build or independent review.",
+  "identity": {
+    "source_quote": "MPX3500-*0* (L-type)",
+    "package_url": "https://github.com/ros-industrial/motoman_experimental/blob/04b183e887beaff76c22713a5525b0753796fac1/motoman_mpx3500_support/package.xml",
+    "manual_url": "https://www.motoman.com/getmedia/ff58cf76-add7-499d-a5af-d7f8e9c9f6ff/174759-1CD",
+    "manual_revision": "HW1482773 rev 14, 174759-1CD, 128 pages. Package cites rev 3; no revision-level geometry equivalence assumed.",
+    "quotes": [
+      {"pdf_page": 1, "quote": "YR-MPX3500-*0** (L-TYPE); YR-MPX3500-*1** (R-TYPE)"},
+      {"pdf_page": 16, "quote": "The contents of this manual are written based on \"YR-MPX3500-*0** (L-TYPE)\"."},
+      {"pdf_page": 16, "quote": "When \"YR-MPX3500-*1** (R-TYPE)\" is used, it is symmetrical with respect to the center of the manipulator."}
+    ],
+    "dimensions": "Manual PDF pages 52/53 (printed 5-4/5-5) both show R2700 envelopes for L/R types.",
+    "listing_id": "7e62a018-071b-4aab-934a-7cd611e2accd",
+    "listing_check": "Published MPX3500, MPX family; description 15 kg and 5095 mm vertical reach. image_url, image_source_url and image_meta all null. No L/R subtype established.",
+    "listing_source": "https://www.motoman.com/en-us/products/robots/industrial/painting-dispensing/mpx-series/mpx3500",
+    "additional_caveat": "L-type is a documented family member, but current listing does not select L rather than mirrored R. Shared name and 2700 mm reach cannot resolve handedness."
+  },
+  "rights": {
+    "root_url": "https://github.com/ros-industrial/motoman_experimental/blob/04b183e887beaff76c22713a5525b0753796fac1/LICENSE",
+    "root": "Complete Apache-2.0 text. Appendix has literal placeholder Copyright {yyyy} {name of copyright owner}; no invented substitution.",
+    "package_quote": "<license>BSD</license>",
+    "asset_scope_quote": "This package contains configuration data, 3D models and launch files for Motoman MPX3500 manipulators.",
+    "readme": "README.md at the same pin advertises Apache-2.0 and BSD-3-Clause badges.",
+    "history": {
+      "original_commit": "bfe8a8cf215c29a4d0a2a8399e418c5b67c37f09",
+      "url": "https://github.com/ros-industrial/motoman_experimental/pull/51",
+      "author": "Eric Marcil <eric.marcil@motoman.com>",
+      "quote": "Added support package for Yaskawa MPX3500 paint robot",
+      "original_package_licence": "BSD",
+      "later_commit": "51f676430f036de4bdba9a6264dcc6e3f4b4120b changes CMake minimum version.",
+      "notice_check": "Ten package non-mesh files inspected; no complete BSD text or copyright notice. Recursive repository tree has only root LICENSE among LICENSE/NOTICE/COPYING paths."
+    },
+    "prior_decision_comparison": "robots/yaskawa-motoman-mpx1950/LICENSE and its evidence review use Yaskawa-Global/motoman_ros2_support_packages@a77f186048bd3c35fc3bb5142f9d9270dbebe69f with explicit BSD-3-Clause package declarations. This different source does not inherit their grant.",
+    "blocker": "Strong permissive asset-scope evidence, but complete package-specific BSD terms and their relation to root Apache grant remain unambiguously unreconciled. Do not invent BSD version, copyright notice or dual-licence operator.",
+    "external_terms": "Maker download-area redistribution restrictions are separate; no geometry from that area used."
+  },
+  "closure": "Fourteen referenced STL payloads (seven visual/seven collision) fetched at pin and SHA-256/triangle-count/byte-length checked; six revolute joints, local macro include and inline materials. Closure is not geometry approval.",
+  "scratch_evidence": ["gri-mpx3500-resolution-20261206.json", "gri-mpx3500-source-evidence-20261206.json", "gri-mpx3500-history-evidence-20261206.json", "mpx3500-174759-1CD.pdf"],
+  "baseline": "218 live / 2142 listings, prior verified census unchanged."
+}
