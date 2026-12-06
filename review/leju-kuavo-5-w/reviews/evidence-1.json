@@ -1,0 +1,131 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "647ee5c51456",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_db52ef6e4ffedon3XTv4Gn5h6j",
+ "started": "2026-12-06T10:05:42Z",
+ "seconds": 36,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/6e79552e3cd2a627419fa4b87a13c401f780f17c/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/6e79552e3cd2a627419fa4b87a13c401f780f17c/src/kuavo_assets/models/biped_s300063/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/6e79552e3cd2a627419fa4b87a13c401f780f17c/src/kuavo_assets/config/kuavo_v300063/kuavo.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/LejuRobotics/kuavo-ros-opensource/tree/6e79552e3cd2/src/kuavo_assets/models/biped_s300063/urdf",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "uncertain",
+  "criteria": {
+   "identity": {
+    "result": "uncertain",
+    "note": "The pinned configuration calls s300063 a wheeled “5W” and selects two qiangnao hands; the maker's MaxB manual describes a wheeled robot with dexterous hands. Neither source explicitly identifies this exact asset or chassis revision as the listed MaxB."
+   },
+   "variant_label": {
+    "result": "uncertain",
+    "note": "The source names include wheels and articulated hands, and the pinned configuration selects qiangnao hands. The MaxB manual links BrainCo hand documentation, but the exact MaxB chassis and hand CAD identity are not established."
+   },
+   "licence_covers_asset": {
+    "result": "uncertain",
+    "note": "The root MIT notice is present, but the model package explicitly describes its 3D models and declares only “BSD,” with authorship marked TODO. The complete package LICENSE contains declarations rather than the applicable BSD terms and does not resolve hand and camera geometry provenance."
+   },
+   "licence_permits_use": {
+    "result": "uncertain",
+    "note": "The root MIT text permits use, modification, publication and distribution with notice. The exact BSD terms, copyright holders and any third-party mesh notice obligations remain unestablished, so permission for the complete converted asset cannot be confirmed."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The shipped folded model measures 1.554 m versus the maker's 2.200 m specification, a 29% difference. The disclosed 2.242 m upright estimate is not a measured or validated pose, and the 790 mm arm-length endpoints have not been reconciled."
+   },
+   "dof_vs_specs": {
+    "result": "uncertain",
+    "note": "The maker specifies 36 physical DoF, including two seven-DoF arms, two head DoF, six per hand, waist, folding support and chassis. The source has corresponding joint entries, but hand and folding coupling are unvalidated. Orbit-only static presentation is disclosed and does not claim zero physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The disclosed viewer is orbit-only, with a single body group and no internals, exploded view or animation. It identifies the model as a candidate and explicitly discloses unvalidated coupling, dimensions and provenance rather than presenting them as established."
+   }
+  },
+  "defects": [
+   {
+    "severity": "major",
+    "issue": "The exact MaxB hardware revision is not independently linked to biped_s300063.",
+    "where": "Variant label and source identity",
+    "fix_hint": "Obtain a maker mapping from the pinned asset and chassis revision to KUAVO 5-W MaxB."
+   },
+   {
+    "severity": "major",
+    "issue": "The applicable BSD terms and copyright notices, and the provenance and notice scope of hand and camera meshes, are unresolved.",
+    "where": "package-LICENSE.txt and source mesh packages",
+    "fix_hint": "Obtain the applicable complete licence texts and permissions for every used mesh, include required notices, and keep the publication hold until verified."
+   },
+   {
+    "severity": "major",
+    "issue": "The displayed folded height differs substantially from the published height; the proposed upright comparison is not validated.",
+    "where": "Model dimensions and visitor limitations",
+    "fix_hint": "Measure a documented upright pose against the maker's height definition and reconcile arm length and footprint where comparable."
+   }
+  ],
+  "sources_checked": [
+   "./facts.json",
+   "./package-LICENSE.txt",
+   "https://github.com/LejuRobotics/kuavo-ros-opensource/tree/6e79552e3cd2/src/kuavo_assets/models/biped_s300063/urdf",
+   "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/6e79552e3cd2a627419fa4b87a13c401f780f17c/src/kuavo_assets/models/biped_s300063/package.xml",
+   "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/6e79552e3cd2a627419fa4b87a13c401f780f17c/src/kuavo_assets/config/kuavo_v300063/kuavo.json",
+   "https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/6e79552e3cd2a627419fa4b87a13c401f780f17c/LICENSE",
+   "https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/"
+  ],
+  "summary": "Publication remains uncertain because the exact MaxB asset identity and complete mesh licensing are not established, and the height comparison remains unvalidated."
+ },
+ "raw": "t MaxB chassis and hand CAD identity are not established.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The root MIT notice is present, but the model package explicitly describes its 3D models and declares only “BSD,” with authorship marked TODO. The complete package LICENSE contains declarations rather than the applicable BSD terms and does not resolve hand and camera geometry provenance.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The root MIT text permits use, modification, publication and distribution with notice. The exact BSD terms, copyright holders and any third-party mesh notice obligations remain unestablished, so permission for the complete converted asset cannot be confirmed.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The shipped folded model measures 1.554 m versus the maker's 2.200 m specification, a 29% difference. The disclosed 2.242 m upright estimate is not a measured or validated pose, and the 790 mm arm-length endpoints have not been reconciled.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The maker specifies 36 physical DoF, including two seven-DoF arms, two head DoF, six per hand, waist, folding support and chassis. The source has corresponding joint entries, but hand and folding coupling are unvalidated. Orbit-only static presentation is disclosed and does not claim zero physical DoF.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The disclosed viewer is orbit-only, with a single body group and no internals, exploded view or animation. It identifies the model as a candidate and explicitly discloses unvalidated coupling, dimensions and provenance rather than presenting them as established.\"\n    }\n  },\n  \"defects\": [\n    {\n      \"severity\": \"major\",\n      \"issue\": \"The exact MaxB hardware revision is not independently linked to biped_s300063.\",\n      \"where\": \"Variant label and source identity\",\n      \"fix_hint\": \"Obtain a maker mapping from the pinned asset and chassis revision to KUAVO 5-W MaxB.\"\n    },\n    {\n      \"severity\": \"major\",\n      \"issue\": \"The applicable BSD terms and copyright notices, and the provenance and notice scope of hand and camera meshes, are unresolved.\",\n      \"where\": \"package-LICENSE.txt and source mesh packages\",\n      \"fix_hint\": \"Obtain the applicable complete licence texts and permissions for every used mesh, include required notices, and keep the publication hold until verified.\"\n    },\n    {\n      \"severity\": \"major\",\n      \"issue\": \"The displayed folded height differs substantially from the published height; the proposed upright comparison is not validated.\",\n      \"where\": \"Model dimensions and visitor limitations\",\n      \"fix_hint\": \"Measure a documented upright pose against the maker's height definition and reconcile arm length and footprint where comparable.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"./package-LICENSE.txt\",\n    \"https://github.com/LejuRobotics/kuavo-ros-opensource/tree/6e79552e3cd2/src/kuavo_assets/models/biped_s300063/urdf\",\n    \"https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/6e79552e3cd2a627419fa4b87a13c401f780f17c/src/kuavo_assets/models/biped_s300063/package.xml\",\n    \"https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/6e79552e3cd2a627419fa4b87a13c401f780f17c/src/kuavo_assets/config/kuavo_v300063/kuavo.json\",\n    \"https://raw.githubusercontent.com/LejuRobotics/kuavo-ros-opensource/6e79552e3cd2a627419fa4b87a13c401f780f17c/LICENSE\",\n    \"https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/\"\n  ],\n  \"summary\": \"Publication remains uncertain because the exact MaxB asset identity and complete mesh licensing are not established, and the height comparison remains unvalidated.\"\n}",
+ "sandbox": true,
+ "listing_sha": "a571dea249a5",
+ "evidence_basis": "813076350075"
+}

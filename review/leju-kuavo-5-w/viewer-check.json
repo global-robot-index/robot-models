@@ -1,0 +1,107 @@
+{
+ "checks": [
+  {
+   "id": "loads",
+   "ok": true,
+   "level": "block",
+   "detail": "1117596 bytes"
+  },
+  {
+   "id": "nodes-present",
+   "ok": true,
+   "level": "block",
+   "detail": "56 meshes; missing none; orphan meshes 0"
+  },
+  {
+   "id": "unique-ids",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "finite-geometry",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "vertex-colours",
+   "ok": true,
+   "level": "block",
+   "detail": "28 meshes use their material colour (no COLOR_0)"
+  },
+  {
+   "id": "scale-matches-manifest",
+   "ok": true,
+   "level": "block",
+   "detail": "GLB 0.825 x 1.554 x 0.718 m vs manifest h 1.554"
+  },
+  {
+   "id": "grounded",
+   "ok": true,
+   "level": "block",
+   "detail": "lowest point y=0.0001 m"
+  },
+  {
+   "id": "centred",
+   "ok": true,
+   "level": "warn",
+   "detail": "centre x=-0.001 z=0.000"
+  },
+  {
+   "id": "duplicate-geometry",
+   "ok": true,
+   "level": "warn",
+   "detail": "0 faces in meshes duplicated at the same place"
+  },
+  {
+   "id": "face-budget",
+   "ok": true,
+   "level": "block",
+   "detail": "219128 faces (budget 250000)"
+  },
+  {
+   "id": "draw-calls",
+   "ok": true,
+   "level": "block",
+   "detail": "56 meshes (budget 400)"
+  },
+  {
+   "id": "selectable",
+   "ok": true,
+   "level": "block",
+   "detail": "0 meshes outside any part; empty parts none"
+  },
+  {
+   "id": "rest-is-original",
+   "ok": true,
+   "level": "block",
+   "detail": "max deviation 0.00e+0"
+  },
+  {
+   "id": "explode-reversible",
+   "ok": true,
+   "level": "block",
+   "detail": "return-to-rest deviation 0.00e+0"
+  },
+  {
+   "id": "mobile-memory",
+   "ok": true,
+   "level": "block",
+   "detail": "5.9 MB estimated GPU buffers"
+  }
+ ],
+ "stats": {
+  "faces": 219128,
+  "verts": 103655,
+  "meshes": 56,
+  "bytes": 1117596,
+  "size": [
+   0.8251010179519653,
+   1.5541776269674301,
+   0.7183923125267029
+  ],
+  "minY": -0.47753119636194324,
+  "gpuMB": 5.9
+ }
+}

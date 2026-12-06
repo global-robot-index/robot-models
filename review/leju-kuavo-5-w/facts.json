@@ -1,0 +1,450 @@
+{
+ "key": "leju-kuavo-5-w",
+ "model_version": "647ee5c51456",
+ "gri_listing": {
+  "slug": "leju-kuavo-5-w",
+  "name": "KUAVO 5-W",
+  "maker": "Leju Robotics",
+  "maker_website": "https://www.lejurobot.com",
+  "family": "KUAVO",
+  "category": "humanoid",
+  "page": "https://globalrobotindex.com/en/robots/leju-kuavo-5-w",
+  "photo_source_page": "https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/"
+ },
+ "gri_specs": [
+  {
+   "field_key": "height_cm",
+   "value_num": 220,
+   "unit": "cm",
+   "grade": "B"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 245,
+   "unit": "kg",
+   "grade": "B"
+  },
+  {
+   "field_key": "dof_total",
+   "value_num": 36,
+   "unit": "DoF",
+   "grade": "B"
+  },
+  {
+   "field_key": "walking_speed_ms",
+   "value_num": 1.5,
+   "unit": "m/s",
+   "grade": "B"
+  },
+  {
+   "field_key": "locomotion",
+   "value_text": "Omnidirectional wheeled base",
+   "unit": "",
+   "grade": "B"
+  },
+  {
+   "field_key": "battery_swappable",
+   "value_text": "Yes",
+   "unit": "",
+   "grade": "B"
+  }
+ ],
+ "asset": {
+  "variant_label": "KUAVO 5-W MaxB-reference candidate with BrainCo hands (biped_s300063; folded source-zero pose; static exterior only)",
+  "options_shown": [],
+  "source_repository": "https://github.com/LejuRobotics/kuavo-ros-opensource",
+  "commit": "6e79552e3cd2a627419fa4b87a13c401f780f17c",
+  "file_in_repository": "src/kuavo_assets/models/biped_s300063/urdf/biped_s300063.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/LejuRobotics/kuavo-ros-opensource/tree/6e79552e3cd2/src/kuavo_assets/models/biped_s300063/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "biped_s300063.urdf",
+   "name_attr": "biped_s300063",
+   "links": [
+    "dummy_link",
+    "base_link",
+    "wheel_left_front",
+    "wheel_right_front",
+    "wheel_left_behind",
+    "wheel_right_behind",
+    "base_to_joint",
+    "knee_link",
+    "leg_link",
+    "waist_link",
+    "waist_yaw_link",
+    "zarm_l1_link",
+    "zarm_l2_link",
+    "zarm_l3_link",
+    "zarm_l4_link",
+    "zarm_l5_link",
+    "zarm_l6_link",
+    "zarm_l7_link",
+    "l_palm",
+    "l_thumb_prox",
+    "l_thumb_dist",
+    "l_index_prox",
+    "l_index_dist",
+    "l_middle_prox",
+    "l_middle_dist",
+    "l_ring_prox",
+    "l_ring_dist",
+    "l_little_prox",
+    "l_little_dist",
+    "l_camera_link",
+    "camera_l_base",
+    "l_d405_camera",
+    "zarm_l7_end_effector",
+    "zarm_l7_end_effector_1",
+    "zarm_l7_end_effector_2",
+    "zarm_r1_link",
+    "zarm_r2_link",
+    "zarm_r3_link",
+    "zarm_r4_link",
+    "zarm_r5_link",
+    "zarm_r6_link",
+    "zarm_r7_link",
+    "r_palm",
+    "r_thumb_prox",
+    "r_thumb_dist",
+    "r_index_prox",
+    "r_index_dist",
+    "r_middle_prox",
+    "r_middle_dist",
+    "r_ring_prox",
+    "r_ring_dist",
+    "r_little_prox",
+    "r_little_dist",
+    "r_camera_link_connect",
+    "camera_r_base",
+    "r_d405_camera",
+    "zarm_r7_end_effector",
+    "zarm_r7_end_effector_1",
+    "zarm_r7_end_effector_2",
+    "zhead_1_link"
+   ],
+   "joints": [
+    "base_link_to_dummy_link (fixed)",
+    "wheel_left_front_joint (continuous)",
+    "wheel_right_front_joint (continuous)",
+    "wheel_left_behind_joint (continuous)",
+    "wheel_right_behind_joint (continuous)",
+    "base_to_joint (fixed)",
+    "knee_joint (revolute)",
+    "leg_joint (revolute)",
+    "waist_pitch_joint (revolute)",
+    "waist_yaw_joint (revolute)",
+    "zarm_l1_joint (revolute)",
+    "zarm_l2_joint (revolute)",
+    "zarm_l3_joint (revolute)",
+    "zarm_l4_joint (revolute)",
+    "zarm_l5_joint (revolute)",
+    "zarm_l6_joint (revolute)",
+    "zarm_l7_joint (revolute)",
+    "l_thumbCMC (revolute)",
+    "l_thumbMCP (revolute)",
+    "l_indexMCP (revolute)",
+    "l_indexPIP (revolute)",
+    "l_middleMCP (revolute)",
+    "l_middlePIP (revolute)",
+    "l_ringMCP (revolute)",
+    "l_ringPIP (revolute)",
+    "l_littleMCP (revolute)",
+    "l_littlePIP (revolute)",
+    "l_palm_fixed_joint (fixed)",
+    "l_camera_link_joint (fixed)",
+    "l_hand_camera_joint (fixed)",
+    "l_d405_camera_joint (fixed)",
+    "zarm_l7_end_effector_joint (fixed)",
+    "zarm_l7_end_effector_1_joint (fixed)",
+    "zarm_l7_end_effector_2_joint (fixed)",
+    "zarm_r1_joint (revolute)",
+    "zarm_r2_joint (revolute)",
+    "zarm_r3_joint (revolute)",
+    "zarm_r4_joint (revolute)",
+    "zarm_r5_joint (revolute)",
+    "zarm_r6_joint (revolute)",
+    "zarm_r7_joint (revolute)",
+    "r_thumbCMC (revolute)",
+    "r_thumbMCP (revolute)",
+    "r_indexMCP (revolute)",
+    "r_indexPIP (revolute)",
+    "r_middleMCP (revolute)",
+    "r_middlePIP (revolute)",
+    "r_ringMCP (revolute)",
+    "r_ringPIP (revolute)",
+    "r_littleMCP (revolute)",
+    "r_littlePIP (revolute)",
+    "r_palm_fixed_joint (fixed)",
+    "r_camera_link_connect_joint (fixed)",
+    "r_hand_camera_joint (fixed)",
+    "r_d405_camera_joint (fixed)",
+    "zarm_r7_end_effector_joint (fixed)",
+    "zarm_r7_end_effector_1_joint (fixed)",
+    "zarm_r7_end_effector_2_joint (fixed)",
+    "zhead_1_joint (revolute)",
+    "zhead_2_joint (revolute)"
+   ]
+  },
+  "import_notes": [
+   "motion: 44 joints are excluded from animation by the package motion filter, which animates only the joints it matches (wheel_left_front_joint, wheel_right_front_joint, wheel_left_behind_joint, wheel_right_behind_joint, knee_joint, leg_joint, ...)"
+  ],
+  "claims_to_verify": [
+   "Read-only live DB confirms published slug leju-kuavo-5-w, UUID 217bfdaf-79fe-4f94-a970-acb6ce58b11a. Description explicitly references MaxB; specs are 2200 mm, 245 kg, 36 physical DoF. Its source photo is the exact MaxB manual image.",
+   "Git commit 6e79552e3cd2a627419fa4b87a13c401f780f17c has tree 3ffc2057c4ebe6d27a277e233f362a01554af0c2. Entry and all 56 STL payloads match Git objects.",
+   "Pinned kuavo_v300063 config selects EndEffectorType=[qiangnao, qiangnao]. MaxB manual links BrainCo/Stark hand documentation and specifies D405 wrist cameras. This is the dexterous-hand wheeled candidate, not s200063 grippers or the 5 biped.",
+   "Source has two seven-joint arms, four wheel centers spaced 477.3 x 477.3 mm, folding support and dexterous hands. No independent maker wheelbase number was obtained.",
+   "Full root MIT text and original BSD-3/BSD package declarations are bundled verbatim. Model packages explicitly mention 3D models but contain TODO authorship. Exact BSD terms and camera/hand upstream notice scope remain unresolved; licence status must stay review.",
+   "Evidence, hashes, full maker manual HTML/text and physical geometry measurements are retained in review/leju-kuavo-5-w/sources/. No source meshes, pose, scale or coupling changed."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "LicenseRef-Leju-MIT-BSD-Unresolved",
+   "status": "review",
+   "file": "LICENSE",
+   "attribution": "Copyright 2026 Leju（Shenzhen）Robotics Co.Ltd."
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nCopyright 2026 Leju（Shenzhen）Robotics Co.Ltd.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n\n\n[...]\n== src/kuavo_assets/package.xml ==\n\n<?xml version=\"1.0\"?>\n<package format=\"2\">\n\n  <name>kuavo_assets</name>\n  <version>10.3.0</version>\n  <description>This package contains all the URDF files need for kuavo.</description>\n  \n  <maintainer email=\"hzc@lejurobot.com\">Farbod Farshidian</maintainer>\n\n  <license>BSD-3</license>\n\n  <buildtool_depend>catkin</buildtool_depend>\n  <build_depend>cmake_clang_tools</build_depend>\n\n</package>\n\n\n[...]\n== src/kuavo_assets/models/biped_s300063/package.xml ==\n\n<package format=\"2\">\n  <name>biped_s300063</name>\n  <version>1.0.0</version>\n  <description>\n    <p>URDF Description package for biped_s300063</p>\n    <p>This package contains configuration data, 3D models and launch files\nfor biped_s300063 robot</p>\n  </description>\n  <author>TODO</author>\n  <maintainer email=\"TODO@email.com\" />\n  <license>BSD</license>\n  <buildtool_depend>catkin</buildtool_depend>\n  <depend>roslaunch</depend>\n  <depend>robot_state_publisher</depend>\n  <depend>rviz</depend>\n  <depend>joint_state_publisher_gui</depend>\n  <depend>gazebo</depend>\n  <export>\n    <architecture_independent />\n  </export>\n</package>\n\n\n[...]\n== src/kuavo_assets/models/biped_s60/package.xml ==\n\n<package format=\"2\">\n  <name>biped_s60</name>\n  <version>1.0.0</version>\n  <description>\n    <p>URDF Description package for biped_s60</p>\n    <p>This package contains configuration data, 3D models and launch files\nfor biped_s60 robot</p>\n  </description>\n  <author>TODO</author>\n  <maintainer email=\"TODO@email.com\" />\n  <license>BSD</license>\n  <buildtool_depend>catkin</buildtool_depend>\n  <depend>roslaunch</depend>\n  <depend>robot_state_publisher</depend>\n  <depend>rviz</depend>\n  <depend>joint_state_publisher_gui</depend>\n  <depend>gazebo</depend>\n  <export>\n    <architecture_independent />\n  </export>\n</package>\n",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit"
+  ],
+  "component_groups": [
+   {
+    "part": "body",
+    "components": 56
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "MaxB-reference candidate only: BrainCo dexterous hands, wheeled folding support and source biped_s300063 configuration. Not a generic KUAVO 5-W configuration or the KUAVO 5 biped. Exact chassis revision and camera/hand CAD provenance scope require independent evidence review.",
+   "Static exterior in the unmodified folded source-zero pose: orbit only, no joint animation, exploded view or internals. Maker specifies 36 physical DoF; zero animated joints does not mean zero hardware DoF. Folding dynamics and finger coupling are unvalidated; no coupling or independent actuator count is invented.",
+   "Unscaled source-zero dimensions are approximately 827 x 720 x 1554 mm. Maker lists 2200 mm height; analytic upright extension is approximately 2242 mm and is not collision-tested or an exact dimensional match. Source inertial sum 205.6 kg differs from listed 245 kg; model inertia completeness is unverified. The maker 790 mm arm-length endpoints have not been reconciled.",
+   "Licence hold: root MIT and original BSD declarations retained. Precise BSD terms/copyright and third-party hand/camera geometry notice scope are unresolved. This candidate is not approved for publication or redistribution."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/leju-kuavo-5-w.png?v=1795964113",
+   "page": "https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://kuavo.lejurobot.com/beta_manual/assets/images/%E4%BA%94%E4%BB%A3_%E7%81%B5%E5%B7%A7%E6%89%8B%E6%9C%BA%E5%99%A8%E4%BA%BA_%E6%B8%B2%E6%9F%93%E5%9B%BE-60fd6bbebf83d60761be4d1952d53a07.jpg",
+   "page": "https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/",
+   "note": "Exact MaxB manual product image and live listing image_meta.source_image. Dexterous hands and wheeled folding support; not the KUAVO 5 biped."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://kuavo.lejurobot.com/beta_manual/assets/images/%E4%BA%94%E4%BB%A3%E8%BD%AE%E8%87%82_%E7%81%B5%E5%B7%A7%E6%89%8B%E6%9C%BA%E5%99%A8%E4%BA%BA_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E5%9B%BE%E7%A4%BA-28063eb08f54c347123fd9e457fd1928.png",
+   "page": "https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/",
+   "note": "Full MaxB product-layout drawing from the same maker manual; local full HTML, article text and drawings retained under review sources."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://opengraph.githubassets.com/2b8db4567ce6166936717b3e709d7a1e61cb14eb76415f52a2b7162cd1678a11/LejuRobotics/kuavo-ros-opensource",
+   "page": "https://github.com/LejuRobotics/kuavo-ros-opensource/blob/6e79552e3cd2a627419fa4b87a13c401f780f17c/src/kuavo_assets/config/kuavo_v300063/kuavo.json",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://github.com/LejuRobotics/kuavo-ros-opensource/raw/main/images/ecmaster-zero.png",
+   "page": "https://github.com/LejuRobotics/kuavo-ros-opensource",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 1.554,
+  "overall_extent_m": [
+   0.827,
+   0.72
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 56,
+  "joint_types": [],
+  "base_footprint_m": [
+   0.717,
+   0.718
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "56 nodes in GLB, 56 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1091 KB"
+   },
+   {
+    "id": "licence",
+    "ok": false,
+    "level": "block",
+    "detail": "LicenseRef-Leju-MIT-BSD-Unresolved -> review"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 44 joints are excluded from animation by the package motion filter, which animates only the joints it matches (wheel_left_front_joint, wheel_right_front_joint, wheel_left_behind_joint, wheel_right_behind_joint, knee_joint, leg_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.554 m (need 0.03 < height < 4.0)"
+   },
+   {
+    "id": "height-vs-spec",
+    "ok": false,
+    "level": "warn",
+    "detail": "model 1.554 m vs GRI spec 2.2 m"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1117596 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "56 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "28 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.825 x 1.554 x 0.718 m vs manifest h 1.554"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0001 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=-0.001 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219128 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "56 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "5.9 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219128,
+   "verts": 103655,
+   "meshes": 56,
+   "bytes": 1117596,
+   "size": [
+    0.8251010179519653,
+    1.5541776269674301,
+    0.7183923125267029
+   ],
+   "minY": -0.47753119636194324,
+   "gpuMB": 5.9
+  }
+ }
+}

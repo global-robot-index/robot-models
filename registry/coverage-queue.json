@@ -4,10 +4,10 @@
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1320,
+    "source_audit_pending": 1319,
     "live": 217,
     "source_audit_incomplete": 520,
-    "held_asset_rights": 4,
+    "held_asset_rights": 5,
     "manufacturer_source_requested": 30,
     "existing_permission_or_identity_request": 34,
     "held_source_geometry": 10,
@@ -13106,9 +13106,9 @@
       "name": "KUAVO 5-W",
       "manufacturer": "Leju Robotics",
       "category": "humanoid",
-      "status": "source_audit_pending",
-      "source": null,
-      "blocker": null,
+      "status": "held_asset_rights",
+      "source": "git:https://github.com/LejuRobotics/kuavo-ros-opensource@6e79552e3cd2a627419fa4b87a13c401f780f17c:src/kuavo_assets/models/biped_s300063/urdf/biped_s300063.urdf",
+      "blocker": "2026-12-06: static candidate built; independent visual review passes, evidence review uncertain. Complete BSD terms/notices and hand/camera mesh provenance unresolved (LicenseRef-Leju-MIT-BSD-Unresolved). Exact MaxB-to-biped_s300063 mapping and documented upright-height comparison also unverified. Folded height 1554 mm is not a validated comparison with upright specifications. Remains unpublished; see review/leju-kuavo-5-w/reviews/.",
       "outreach": null
     },
     {
