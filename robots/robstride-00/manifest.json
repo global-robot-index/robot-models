@@ -1,0 +1,163 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "robstride-00",
+ "robot": "robstride-00",
+ "asset": false,
+ "options": [],
+ "category": "actuator",
+ "variant": "RobStride 00 — supplier-simplified static exterior; hardware revision unmarked",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 1,
+  "faces": 179278,
+  "bytes": 865400
+ },
+ "height_m": 0.052,
+ "size_m": [
+  0.057,
+  0.057,
+  0.052
+ ],
+ "faces": 179278,
+ "bytes": 865400,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "RS00-L1",
+   "part": "actuator",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0,
+    0.0446,
+    -0.0
+   ],
+   "faces": 179278
+  }
+ ],
+ "parts": [
+  {
+   "part": "actuator",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    0.0,
+    0.0446,
+    -0.0
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "global-robot-index/robot-models / prepared",
+ "source_url": "https://github.com/global-robot-index/robot-models/tree/4841d492771d/review/robstride-00/sources/prepared",
+ "license": "MIT AND Apache-2.0: Apache License",
+ "provenance": {
+  "repository": "https://github.com/global-robot-index/robot-models",
+  "commit": "4841d492771d551ad721ea1221779d37445d0dc1",
+  "file": "review/robstride-00/sources/prepared/rs00.urdf",
+  "format": "urdf",
+  "author": "RobStride (STEP geometry); Global Robot Index (intact RS00-L1 tessellation and URDF preparation)",
+  "origin": "gri",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-06T17:28:37Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT AND Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Supplier-simplified static exterior; hardware/protocol revision unmarked. Shallow connector recesses omit sockets/contacts; fasteners, threads, hole depths and internals are simplified. Not manufacturing-fit geometry or exact surface equivalence.",
+   "zh": "供应商简化的静态外观，硬件及协议版本未标注。连接器仅保留浅凹槽，省略插座和触点；紧固件、螺纹、孔深及内部结构均简化。不保证制造配合精度或曲面完全一致。"
+  },
+  {
+   "en": "Uniform grey; no source colours, labels or textures. No shaft motion, exploded view or internals. Preparation retains32 zero-area triangles; standard web compression may remove degenerates.",
+   "zh": "统一灰色，无原始颜色、标签或纹理。无输出轴运动、爆炸图或内部展示。预处理保留32个零面积三角形；标准网页压缩可能移除退化三角形。"
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "845 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT AND Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "max extent 0.057 m (need 0.005 < max < 2.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

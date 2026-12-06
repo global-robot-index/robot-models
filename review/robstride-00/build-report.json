@@ -1,0 +1,40 @@
+{
+  "work_date": "2026-12-07",
+  "candidate": "robstride-00",
+  "version": "3f669a69a79d",
+  "evidence_basis": "89e38a44f73e",
+  "prepared_source_commit": "4841d492771d551ad721ea1221779d37445d0dc1",
+  "build_command": "/Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -u -m gri_models.build '=robstride-00' --no-render",
+  "build_result": "auto-checked; all8 technical checks passed; MIT AND Apache-2.0 allowed",
+  "model_sha256": "1c87014b413b6f1a3877ebd46f9605459441f0bd9d142d2428de308c98de8fb0",
+  "bytes": 865400,
+  "mode": {"modes": ["orbit"], "bodies": 1, "joints": 0, "explode": 0, "internals": false},
+  "geometry": {
+    "prepared_stl": {"triangles": 179278, "zero_area": 32, "extent_mm": [57.00000002980232, 57.00000002980232, 51.999999093823135]},
+    "standard_raw_glb": {"triangles": 179278, "zero_area": 32, "sha256": "3068cc5f49e875a7f9b859f6266fa51c8e38ccee45923b223bc20baf6ef85eea"},
+    "delivered_decoded_glb": {"triangles": 179246, "zero_area": 0, "bounds_m": [[-0.02850000001490116, 0, -0.02850000001490116], [0.02850000001490116, 0.05199999734759331, 0.02850000001490116]]},
+    "processing": "Standard exporter welds vertices/fixes winding and normals; gltfpack compression at requested ratio1.000 removes32 triangles. Raw contains32 zero-area triangles, decoded delivery none; bounds unchanged raw-to-delivered. No manual removal or source preparation repair. Manifest face counts remain toolkit input estimates.",
+    "placement": "Standard z-up to y-up conversion, centering and grounding only; no scale adjustment or comparison transform baked into source."
+  },
+  "packet": {
+    "command": "PYTHONPATH=.:/Users/julieng/Projects/GRI/data/pipeline GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-el05-notice /Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -u -m gri_models.review.run packets '=robstride-00' --jobs 1",
+    "viewer_checks": "15/15 passed, including decoded finite geometry, scale, loading, selection, grounding and face budget",
+    "refs": "Full maker cover, full outline/mounting drawing and standalone maker output-face photo captured from start. Complete original PDF and photos retained locally.",
+    "additional_views": "ops/render_rs00_views.py; eight whole-delivered-model cameras cover output, rear mounting, both connector sides and obliques. No geometry/colour/facts/ref changes. Existing sheet prioritizes these eight plus perspective/parts, full drawing and standalone photo.",
+    "camera_audit": "camera-provenance.json",
+    "independent_review": "NOT RUN",
+    "public_notice": "NOT ADDED; no site changes",
+    "publication": "NOT RUN"
+  },
+  "validation": {
+    "real_preparation": "11 passed in14.62s, including independent-process reproducibility and actual wrong-fingerprint rejection",
+    "candidate_and_regression": "36 passed; includes RS00 static import/notices/reference checks, combined-policy and packet-completeness tests",
+    "reproduction_environment": "Isolated cadquery-ocp8.0.1.1.0, numpy2.5.5, Python3.12.16; original toolkit venv used for all standard build/packet operations",
+    "scope": "Only RS00 preparation/script/tests/docs/catalog/new package and review files; no shared importer/renderer/gate/policy changes",
+    "coverage": "Baseline220/2142 unchanged; no registry or publication-state edits"
+  },
+  "holds": [
+    "Normal independent visual/evidence review must judge the unchanged delivered version and disclosed simplifications.",
+    "Any later publication requires normal public-notice deployment and passing gates; this task does not perform them."
+  ]
+}

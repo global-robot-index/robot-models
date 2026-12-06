@@ -92,3 +92,36 @@ def test_real_preparation_reproducibility_and_tampering(tmp_path):
         (package / 'preparation.json').write_bytes(prep.encoded(manifest))
         with pytest.raises(ValueError, match='URDF/units/closure'):
             prep.verify_closure(package)
+
+
+def test_candidate_pinned_closure_notices_and_static_import():
+    from catalog import CATALOG
+    from gri_models.importers import urdf
+    from gri_models.policy import modes
+    entries = [e for e in CATALOG if e['gri'] == 'robstride-00']
+    assert len(entries) == 1
+    entry = entries[0]
+    assert entry['src'] == ('git:https://github.com/global-robot-index/robot-models@'
+                            '4841d492771d551ad721ea1221779d37445d0dc1:'
+                            'review/robstride-00/sources/prepared/rs00.urdf')
+    assert entry['origin'] == 'gri' and entry['license'] == 'MIT AND Apache-2.0'
+    package = ROOT / 'review/robstride-00/sources/prepared'
+    assert prep.verify_closure(package)['zero_area_triangles_float32'] == 32
+    manifest = json.loads((package / 'preparation.json').read_bytes())
+    assert manifest['converter']['sha256'] == prep.sha((ROOT / 'ops/prepare_rs00.py').read_bytes())
+    for path in entry['license_file']:
+        assert (ROOT / path).is_file()
+    ir = urdf.load(package / 'rs00.urdf')
+    assert len(ir.bodies) == 1 and not ir.joints
+    piece = ir.bodies[0].pieces[0]
+    assert len(piece.f) == 179278
+    triangles = piece.v[piece.f]
+    area = np.linalg.norm(np.cross(triangles[:, 1] - triangles[:, 0],
+                                   triangles[:, 2] - triangles[:, 0]), axis=1)
+    assert np.count_nonzero(area == 0) == 32
+    assert np.allclose(np.r_[piece.v.min(0), piece.v.max(0)] * 1000, prep.BOUNDS_MM, atol=.025)
+    assert entry['opts']['explode'] == 0 and entry['opts']['motion'] == r'(?!)'
+    assert not entry['opts']['internals']
+    assert [m for m in modes(3, 1, 0, False) if m != 'explode'] == ['orbit']
+    assert {r['pdf_page'] for r in entry['ref_images'] if r.get('pdf_full_page')} == {0, 7}
+    assert len([r for r in entry['ref_images'] if r.get('url')]) == 2

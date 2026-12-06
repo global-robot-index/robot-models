@@ -1,0 +1,57 @@
+{
+  "work_date": "2026-12-07",
+  "listing": {"slug": "robstride-00", "id": "0bc49480-10f6-4084-87f7-d2d1a761a4e5", "product": "RobStride 00, 14Nm QDD; no explicit hardware/protocol variant"},
+  "prepared_source": {
+    "commit": "4841d492771d551ad721ea1221779d37445d0dc1",
+    "url": "https://github.com/global-robot-index/robot-models/blob/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/rs00.urdf",
+    "manifest": "sources/prepared/preparation.json",
+    "script": "ops/prepare_rs00.py at the same commit",
+    "license": "MIT AND Apache-2.0; RobStride geometry MIT, GRI preparation code/URDF Apache-2.0",
+    "source_bytes_preserved": true
+  },
+  "supplier": {
+    "url": "https://media.githubusercontent.com/media/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step",
+    "sha256": "1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972",
+    "bytes": 28837491,
+    "local": "sources/original/a3-CAD.step",
+    "license_url": "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE",
+    "license_sha256": "28b230c6ce4c5b518321781b9e673b71badea6552f5e90c588126d28bf897994",
+    "license": "MIT; Copyright(c)2026 RobStride; sole LICENSE in complete pinned tree, no nested exception found",
+    "identity": "Pinned README explicitly identifies RS00 motors at L1-L3 and 14Nm. Unique XCAF free shape RS00-L1; no arbitrary extraction.",
+    "fingerprint": "15f7b2d521ff8a7f513b7ac51484eb5dab6a35b2f4cf68bf3ff0180237360ba6"
+  },
+  "maker_comparison_only": {
+    "manual_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/RS00/RS00User%20Manual260713.pdf",
+    "manual_sha256": "47d0ae5c909df2d989b0485c870d36900b9e17c72e608efeb3e13b6e98953832",
+    "manual_local": "sources/original/rs00-manual.pdf",
+    "drawing": "Full PDF page8/printed7, retained as sources/original/rs00-manual-page8.pdf; packet refs/02-maker.jpg",
+    "cad_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/RS00/RS00-20261117.stp",
+    "cad_sha256": "6e5ff8050df7434047f831b022a1d061fa234d757a2a9c4eb742818c71f3f1ca",
+    "cad_local": "sources/original/rs00-reference.step",
+    "product_page": "https://www.robstride.com/products/robStride00",
+    "photo_url": "https://www.robstride.com/assets/robStride00_menu-a5ea6ab2.png",
+    "photo_sha256": "a5ea6ab2a729429b7ad67b2295f5ab5c9797d3e4d4d03626ece218ddfe5250ab",
+    "photo_local": "sources/original/robStride00_menu-a5ea6ab2.png",
+    "additional_photo_url": "https://www.robstride.com/assets/RobStride00_parameters_img-7b0b5e04.png",
+    "additional_photo_sha256": "7b0b5e04fc140cf3ec8979242f0ef5dc152d9f818b236c9b031107afdd8b5e52",
+    "additional_photo_note": "Original400x222 retained locally; standard reference collector did not include it. No upscale or reference-rule change. The high-resolution standalone output photo and complete manual are in the packet.",
+    "rights_boundary": "Comparison only; no A3 MIT transfer to these reference assets, no geometry copied from detailed reference CAD."
+  },
+  "comparison": {
+    "full_local_audit": "sources/original/rs00-build-readiness.json",
+    "rigid_transform_mm": "x'=x-0.642857142857141; y'=-y; z'=-z-5; determinant1, no scale/deformation",
+    "matching_features": "Diameter57 body, diameter35 pilot, diameter50/38/27 mounting circles; three locating holes and triangular output pockets; named maker provenance.",
+    "dimension_difference": "Front/output planes coincide. Rear cover46.0 versus46.1mm; equal rear-plane area2408.18784860925mm2 and lateral bounds. Body51/51.1mm both fit maker51+/-1mm plus1mm projection; designer's reason unproven.",
+    "surface_distance": "5000 area-weighted samples each direction; source-to-reference91.22% within0.25mm, reverse63.16%; not exact surface equivalence.",
+    "limits": "Shallow source connector recesses without sockets/contacts; simplified fasteners, threads, hole depths, seams and internals. Unmarked hardware/protocol revision. No manufacturing-fit claim.",
+    "measurements": ["sources/original/surface-comparison.json", "sources/original/rigid-comparison.json", "sources/original/feature-bounds.json", "sources/original/feature-rays.json"]
+  },
+  "preparation": {
+    "counts": {"solids": 1, "shells": 6, "faces": 297, "triangles": 179278, "zero_area_triangles_retained": 32},
+    "mesh_sha256": "7b5d1fdbc2bbb8e2709d4017f5ed139df9ee912f67817c5a1e69c69fb14bdd38",
+    "units": "Source metres; OCP explicitly millimetres; STL metre coordinates multiplied0.001 once. Original placement and face locations retained.",
+    "closure": "Only adjacent rs00.stl required by static single-link identity-origin URDF; full MIT retained. Missing meshes in source arm URDF are irrelevant.",
+    "tests": "11 preparation tests passed with real pinned input, including two independent-process byte-identical outputs and rejection of actual changed fingerprint. Subsequent36 checks passed including candidate import/notices/refs and existing policy/packet tests; real integration not redundantly repeated."
+  },
+  "handoff": "Normal independent visual/evidence review remains required; no such review or publication was run. Full local source/reference evidence retained."
+}

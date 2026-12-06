@@ -1,0 +1,168 @@
+{
+  "purpose": "Production-side camera evidence only; no independent completeness verdict",
+  "version": "3f669a69a79d",
+  "model_sha256": "1c87014b413b6f1a3877ebd46f9605459441f0bd9d142d2428de308c98de8fb0",
+  "evidence_basis": "89e38a44f73e",
+  "recipe": {
+    "file": "ops/render_rs00_views.py",
+    "sha256": "40520c76247ac45f7747fdc82e9616213b97f0349428e6f24c1fd16daca12e86",
+    "command": "PYTHONPATH=.:/Users/julieng/Projects/GRI/data/pipeline GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-el05-notice /Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -m ops.render_rs00_views"
+  },
+  "geometry": {
+    "decoded_vertices": 537738,
+    "pieces": 1,
+    "decoded_positions_sha256": "ad17f4159cda1d1d737c7badbeedd2717ac5ef9d394449f0271e1e860989a042",
+    "bounds_m": [
+      [
+        -0.02850000001490116,
+        0.0,
+        -0.02850000001490116
+      ],
+      [
+        0.02850000001490116,
+        0.05199999734759331,
+        0.02850000001490116
+      ]
+    ],
+    "policy": "Unchanged delivered GLB and vertex colours; camera only"
+  },
+  "decoder": {
+    "file": "/Users/julieng/Projects/GRI/worktrees/models-el05-notice/scripts/model-check.ts",
+    "sha256": "5387bd3dab13f48307972b3013adc5f907ca1441a206aed065c039c382207764",
+    "dump_hashes": {
+      "dump.json": "7da75e6b10825cafc63b87e1a0e22fe11119a2f0b02932370c23407a9fd63e81",
+      "dump.bin": "acbd90b6681070176224b651a12a0bef39284e57a0f3d30f0d5cb190b063a400"
+    }
+  },
+  "implementation_sha256": {
+    "gri_models/review/evidence.py": "c461785afd44fa9b3bc224aa36afbd896ce15071ed0c80c504c6896934a971cc",
+    "gri_models/review/raster.py": "508b5521be152ffd4ef94f6251b2ef79f92f7f858772bde811d3cc7c2b2e1961"
+  },
+  "captures": [
+    {
+      "file": "renders/closeup-output.png",
+      "sha256": "ea78dad44e219f1cd76dde35afbd912aae27a0fc3769bb8cd714d8eea313f8db",
+      "yaw_degrees": 0,
+      "pitch_degrees": 90,
+      "direction_toward_camera": [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "framing": "Whole geometry, standard padding; no crop/clipping/selection/explode"
+    },
+    {
+      "file": "renders/closeup-rear-mount.png",
+      "sha256": "86b0e7888525080f46c0371ae1feb27c2f50ba09bb9aa5327342360881b2dc8a",
+      "yaw_degrees": 0,
+      "pitch_degrees": -90,
+      "direction_toward_camera": [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ],
+      "framing": "Whole geometry, standard padding; no crop/clipping/selection/explode"
+    },
+    {
+      "file": "renders/closeup-connector-plus-x.png",
+      "sha256": "14f3191dd67399468eeb1891bb7e7999a983f1e2241327348d4b1b1a3df1cc84",
+      "yaw_degrees": -90,
+      "pitch_degrees": 0,
+      "direction_toward_camera": [
+        1.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "framing": "Whole geometry, standard padding; no crop/clipping/selection/explode"
+    },
+    {
+      "file": "renders/closeup-connector-minus-x.png",
+      "sha256": "ff6148125a4effdf2056411c1577ee379eaab9a43d2e0358d9b08c2a8f3bf870",
+      "yaw_degrees": 90,
+      "pitch_degrees": 0,
+      "direction_toward_camera": [
+        -1.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "framing": "Whole geometry, standard padding; no crop/clipping/selection/explode"
+    },
+    {
+      "file": "renders/closeup-output-oblique.png",
+      "sha256": "4c6fff6087e1b6ebb1f3840eae6a345c2eec7ff8bb8ae66789fd2f254bfa1b7d",
+      "yaw_degrees": -50,
+      "pitch_degrees": 60,
+      "direction_toward_camera": [
+        0.3830222215594891,
+        0.8660254037844386,
+        0.32139380484326974
+      ],
+      "framing": "Whole geometry, standard padding; no crop/clipping/selection/explode"
+    },
+    {
+      "file": "renders/closeup-rear-oblique.png",
+      "sha256": "16cda4f3aebf3d19e763f1a536ea2450d762ed602afbcaa0e696482e2af80cce",
+      "yaw_degrees": 50,
+      "pitch_degrees": -60,
+      "direction_toward_camera": [
+        -0.3830222215594891,
+        -0.8660254037844386,
+        0.32139380484326974
+      ],
+      "framing": "Whole geometry, standard padding; no crop/clipping/selection/explode"
+    },
+    {
+      "file": "renders/closeup-connector-plus-oblique.png",
+      "sha256": "aaf0462ecaf51101313c0356168ad471416b26a0396e053e06bc401bbfd977c4",
+      "yaw_degrees": -65,
+      "pitch_degrees": -15,
+      "direction_toward_camera": [
+        0.875426098065593,
+        -0.25881904510252074,
+        0.40821789367673483
+      ],
+      "framing": "Whole geometry, standard padding; no crop/clipping/selection/explode"
+    },
+    {
+      "file": "renders/closeup-connector-minus-oblique.png",
+      "sha256": "f0c5d7ecffcb8e59bc3f5a58c2ac88aee75d3d84404ac75f6c8800dbe820d7a6",
+      "yaw_degrees": 115,
+      "pitch_degrees": -15,
+      "direction_toward_camera": [
+        -0.8754260980655931,
+        -0.25881904510252074,
+        -0.4082178936767347
+      ],
+      "framing": "Whole geometry, standard padding; no crop/clipping/selection/explode"
+    }
+  ],
+  "sheet_sha256": "69ee3da279e45ab408cdb78502bad189ccc91b4d6e526bfa11e8774ac6250a2d",
+  "maker_references": [
+    {
+      "file": "refs/01-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/RS00/RS00User%20Manual260713.pdf#page=1",
+      "page": "https://www.robstride.com/products/robStride00",
+      "note": "Full maker manual cover: ROBSTRIDE 00, 14N.M integrated motor module. PDF SHA256 47d0ae5c909df2d989b0485c870d36900b9e17c72e608efeb3e13b6e98953832.",
+      "capture_sha256": "49fbb75b4e269dcaaf9aabc106084d9eb61253fc9a0b066b44158b257b0de9e0"
+    },
+    {
+      "file": "refs/02-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/RS00/RS00User%20Manual260713.pdf#page=8",
+      "page": "https://www.robstride.com/products/robStride00",
+      "note": "Full unaltered maker drawing PDF page 8/printed 7: diameter57, body51+/-1mm plus 1mm output projection; front/rear mounting and output pattern. No crop/redraw.",
+      "capture_sha256": "c34312d1062a0f59930ecd9801b91db04ae95033e996e3929f2cec15c23ff4bf"
+    },
+    {
+      "file": "refs/03-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://www.robstride.com/assets/robStride00_menu-a5ea6ab2.png",
+      "page": "https://www.robstride.com/products/robStride00",
+      "note": "Maker standalone RS00 output-face photo; SHA256 a5ea6ab2a729429b7ad67b2295f5ab5c9797d3e4d4d03626ece218ddfe5250ab.",
+      "capture_sha256": "70cf92b873cc781d395fada1e75af7ab1a404beeb25524e3c7a99cab76839a9d"
+    }
+  ],
+  "integration": "Existing closeup-*.png files, candidate ordering prioritizes eight inspection views plus perspective/parts and drawing/photo within standard sheet limits. Cover and standard views remain available separately. Rerun after full packet regeneration.",
+  "protected_files_unchanged": true
+}

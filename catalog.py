@@ -61,6 +61,86 @@ XARM_BOX = dict(en="UFACTORY's model does not include the control box that runs 
 
 CATALOG = [
     dict(
+        gri='robstride-00', cat='actuator',
+        src='git:https://github.com/global-robot-index/robot-models@'
+            '4841d492771d551ad721ea1221779d37445d0dc1:'
+            'review/robstride-00/sources/prepared/rs00.urdf',
+        variant='RobStride 00 — supplier-simplified static exterior; hardware revision unmarked',
+        author='RobStride (STEP geometry); Global Robot Index (intact RS00-L1 tessellation and URDF preparation)',
+        origin='gri', license='MIT AND Apache-2.0', fidelity=3,
+        license_file=['LICENSE', 'NOTICE', 'review/robstride-00/sources/prepared/LICENSE'],
+        opts=dict(motion=r'(?!)', explode=0, internals=False, parts={r'.*': 'actuator'}),
+        ref_pages=[
+            'https://www.robstride.com/products/robStride00',
+            'https://raw.githubusercontent.com/RobStride/Product_Information/'
+            '9dcbce6df00bfe5a887fd6839ec1f64b2a230778/'
+            'Product%20Literature/CAN2.0/RS00/RS00User%20Manual260713.pdf',
+        ],
+        ref_images=[
+            dict(
+                pdf='https://raw.githubusercontent.com/RobStride/Product_Information/'
+                    '9dcbce6df00bfe5a887fd6839ec1f64b2a230778/'
+                    'Product%20Literature/CAN2.0/RS00/RS00User%20Manual260713.pdf',
+                pdf_page=0, pdf_full_page=True,
+                page='https://www.robstride.com/products/robStride00',
+                note='Full maker manual cover: ROBSTRIDE 00, 14N.M integrated motor module. '
+                     'PDF SHA256 47d0ae5c909df2d989b0485c870d36900b9e17c72e608efeb3e13b6e98953832.',
+            ),
+            dict(
+                pdf='https://raw.githubusercontent.com/RobStride/Product_Information/'
+                    '9dcbce6df00bfe5a887fd6839ec1f64b2a230778/'
+                    'Product%20Literature/CAN2.0/RS00/RS00User%20Manual260713.pdf',
+                pdf_page=7, pdf_full_page=True,
+                page='https://www.robstride.com/products/robStride00',
+                note='Full unaltered maker drawing PDF page 8/printed 7: diameter57, body51+/-1mm plus '
+                     '1mm output projection; front/rear mounting and output pattern. No crop/redraw.',
+            ),
+            dict(url='https://www.robstride.com/assets/RobStride00_parameters_img-7b0b5e04.png',
+                 page='https://www.robstride.com/products/robStride00',
+                 note='Maker standalone RS00 product photographs, not A3 arm; SHA256 '
+                      '7b0b5e04fc140cf3ec8979242f0ef5dc152d9f818b236c9b031107afdd8b5e52.'),
+            dict(url='https://www.robstride.com/assets/robStride00_menu-a5ea6ab2.png',
+                 page='https://www.robstride.com/products/robStride00',
+                 note='Maker standalone RS00 output-face photo; SHA256 '
+                      'a5ea6ab2a729429b7ad67b2295f5ab5c9797d3e4d4d03626ece218ddfe5250ab.'),
+        ],
+        claims=[
+            'Existing robstride-00 listing is generic RobStride00, 14Nm QDD, not a specific hardware/protocol revision. '
+            'Maker pinned A3 README names RS00 at L1-L3. Unique intact source-defined RS00-L1 used, not arbitrary cuts.',
+            'Top-level Git-pinned source is GRI-prepared rs00.urdf, not a supplier URDF. Adjacent preparation.json '
+            'records complete supplier STEP chain, selector, converter and output hashes. ops/prepare_rs00.py at '
+            '4841d492771d551ad721ea1221779d37445d0dc1 reproduces the prepared closure.',
+            'Supplier RobStride/EDULITE_A3@088b166cf08ec110c1d6c3af42f0a73468b847cb:hardware/step/Edulite_A3.step, '
+            'SHA256 1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972. '
+            'RS00-L1 fingerprint 15f7b2d521ff8a7f513b7ac51484eb5dab6a35b2f4cf68bf3ff0180237360ba6; '
+            'one valid solid, six shells, all297 faces preserved. Arm URDF missing meshes do not affect closure.',
+            'RobStride geometry is root MIT Copyright(c)2026 RobStride; GRI code/URDF Apache-2.0 with complete notices. '
+            'Product_Information CAD/manual and maker photos are comparison-only, not licensed geometry inputs.',
+            'Isolated OCP8.0.1.1.0, serial deflection0.02mm/0.1rad; source metres -> OCP millimetres -> metre STL once. '
+            'Original placement and face transforms preserved, URDF identity. 179278 triangles including32 zero-area '
+            'triangles retained. STL SHA256 7b5d1fdbc2bbb8e2709d4017f5ed139df9ee912f67817c5a1e69c69fb14bdd38.',
+            'Prepared envelope57x57x52mm; detailed maker CAD57x57x52.1mm. Rigid comparison aligns front/output planes; '
+            'rear cover differs0.1mm. Both body lengths fit maker51+/-1mm plus1mm output drawing; cause of difference '
+            'not proven. Matching output/locating/mounting patterns establish product correspondence, not exact revision.',
+            'Source-to-reference sampled surfaces91.22% within0.25mm, reverse63.16%; not full surface equivalence. '
+            'Source connector recesses omit sockets/contacts. Fasteners, threads, bore depths, seams and internals '
+            'are simplified. No manufacturing-fit accuracy or electronic/protocol revision inferred.',
+            'Standard GLB export can weld vertices, fix winding/normals and drop degenerate triangles during '
+            'compression. Actual delivered counts and bounds are recorded separately in the candidate build report.',
+        ],
+        limits=[
+            dict(en='Supplier-simplified static exterior; hardware/protocol revision unmarked. Shallow connector '
+                    'recesses omit sockets/contacts; fasteners, threads, hole depths and internals are simplified. '
+                    'Not manufacturing-fit geometry or exact surface equivalence.',
+                 zh='供应商简化的静态外观，硬件及协议版本未标注。连接器仅保留浅凹槽，省略插座和触点；'
+                    '紧固件、螺纹、孔深及内部结构均简化。不保证制造配合精度或曲面完全一致。'),
+            dict(en='Uniform grey; no source colours, labels or textures. No shaft motion, exploded view or internals. '
+                    'Preparation retains32 zero-area triangles; standard web compression may remove degenerates.',
+                 zh='统一灰色，无原始颜色、标签或纹理。无输出轴运动、爆炸图或内部展示。'
+                    '预处理保留32个零面积三角形；标准网页压缩可能移除退化三角形。'),
+        ],
+    ),
+    dict(
         gri='robstride-edulite-05', cat='actuator',
         src='git:https://github.com/global-robot-index/robot-models@'
             'fe3abd67dae27850a0cef7e8a52e09bbea55ef3c:'

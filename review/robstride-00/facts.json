@@ -1,0 +1,313 @@
+{
+ "key": "robstride-00",
+ "model_version": "3f669a69a79d",
+ "gri_listing": {
+  "slug": "robstride-00",
+  "name": "RobStride 00",
+  "maker": "Robstride",
+  "maker_website": "https://www.robstride.com",
+  "family": null,
+  "category": "actuator",
+  "page": "https://globalrobotindex.com/en/robots/robstride-00",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "actuator_type",
+   "value_text": "QDD",
+   "grade": "C"
+  },
+  {
+   "field_key": "rated_torque_nm",
+   "value_num": 5.0,
+   "unit": "N·m",
+   "grade": "C"
+  },
+  {
+   "field_key": "peak_torque_nm",
+   "value_num": 14.0,
+   "unit": "N·m",
+   "grade": "C"
+  },
+  {
+   "field_key": "rated_speed_rpm",
+   "value_num": 100.0,
+   "unit": "rpm",
+   "grade": "C"
+  },
+  {
+   "field_key": "gear_ratio",
+   "value_num": 10.0,
+   "grade": "C"
+  },
+  {
+   "field_key": "encoder",
+   "value_text": "Magnetic Encoder",
+   "grade": "C"
+  },
+  {
+   "field_key": "diameter_mm",
+   "value_num": 57.0,
+   "unit": "mm",
+   "grade": "C"
+  }
+ ],
+ "asset": {
+  "variant_label": "RobStride 00 — supplier-simplified static exterior; hardware revision unmarked",
+  "options_shown": [],
+  "source_repository": "https://github.com/global-robot-index/robot-models",
+  "commit": "4841d492771d551ad721ea1221779d37445d0dc1",
+  "file_in_repository": "review/robstride-00/sources/prepared/rs00.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/global-robot-index/robot-models/tree/4841d492771d/review/robstride-00/sources/prepared",
+  "publisher_type": "gri",
+  "names_inside_file": {
+   "file": "rs00.urdf",
+   "name_attr": "robstride-00",
+   "links": [
+    "RS00-L1"
+   ],
+   "joints": []
+  },
+  "import_notes": [
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ],
+  "claims_to_verify": [
+   "Existing robstride-00 listing is generic RobStride00, 14Nm QDD, not a specific hardware/protocol revision. Maker pinned A3 README names RS00 at L1-L3. Unique intact source-defined RS00-L1 used, not arbitrary cuts.",
+   "Top-level Git-pinned source is GRI-prepared rs00.urdf, not a supplier URDF. Adjacent preparation.json records complete supplier STEP chain, selector, converter and output hashes. ops/prepare_rs00.py at 4841d492771d551ad721ea1221779d37445d0dc1 reproduces the prepared closure.",
+   "Supplier RobStride/EDULITE_A3@088b166cf08ec110c1d6c3af42f0a73468b847cb:hardware/step/Edulite_A3.step, SHA256 1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972. RS00-L1 fingerprint 15f7b2d521ff8a7f513b7ac51484eb5dab6a35b2f4cf68bf3ff0180237360ba6; one valid solid, six shells, all297 faces preserved. Arm URDF missing meshes do not affect closure.",
+   "RobStride geometry is root MIT Copyright(c)2026 RobStride; GRI code/URDF Apache-2.0 with complete notices. Product_Information CAD/manual and maker photos are comparison-only, not licensed geometry inputs.",
+   "Isolated OCP8.0.1.1.0, serial deflection0.02mm/0.1rad; source metres -> OCP millimetres -> metre STL once. Original placement and face transforms preserved, URDF identity. 179278 triangles including32 zero-area triangles retained. STL SHA256 7b5d1fdbc2bbb8e2709d4017f5ed139df9ee912f67817c5a1e69c69fb14bdd38.",
+   "Prepared envelope57x57x52mm; detailed maker CAD57x57x52.1mm. Rigid comparison aligns front/output planes; rear cover differs0.1mm. Both body lengths fit maker51+/-1mm plus1mm output drawing; cause of difference not proven. Matching output/locating/mounting patterns establish product correspondence, not exact revision.",
+   "Source-to-reference sampled surfaces91.22% within0.25mm, reverse63.16%; not full surface equivalence. Source connector recesses omit sockets/contacts. Fasteners, threads, bore depths, seams and internals are simplified. No manufacturing-fit accuracy or electronic/protocol revision inferred.",
+   "Standard GLB export can weld vertices, fix winding/normals and drop degenerate triangles during compression. Actual delivered counts and bounds are recorded separately in the candidate build report."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT AND Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Work\n[...]\n== NOTICE ==\n\nGRI robot-models\nCopyright 2026 Julien Gadea (Global Robot Index)\nhttps://globalrobotindex.com/en/3d-models\n\nThis product includes software developed for Global Robot Index\n(https://globalrobotindex.com), the independent index of robots and robot components.\n\nIf you use this toolkit, its data or the models it builds, please credit\n\"Global Robot Index (globalrobotindex.com)\", ideally with a link to the robot's page,\nfor example https://globalrobotindex.com/en/robots/unitree-g1. A nofollow link is fine.\n\nLicences\n- Source code (gri_models/, catalog.py, tests/, ops/): Apache License 2.0, see LICENSE.\n- Data written by Global Robot Index (review/, registry/, spec/, docs/ and the GRI-authored\n  fields of robots/*/manifest.json): Creative Commons Attribution 4.0, see LICENSE-DATA.md.\n- Robot geometry is not ours. Every model keeps its maker's or publisher's licence, shipped as\n  robots/<slug>/LICENSE and listed in each manifest (license_info, provenance). Keep those\n  notices when you redistribute a model.\n\n\n[...]\n== review/robstride-00/sources/prepared/LICENSE ==\n\nMIT License\n\nCopyright (c) 2026 RobStride\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit"
+  ],
+  "component_groups": [
+   {
+    "part": "actuator",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Supplier-simplified static exterior; hardware/protocol revision unmarked. Shallow connector recesses omit sockets/contacts; fasteners, threads, hole depths and internals are simplified. Not manufacturing-fit geometry or exact surface equivalence.",
+   "Uniform grey; no source colours, labels or textures. No shaft motion, exploded view or internals. Preparation retains32 zero-area triangles; standard web compression may remove degenerates."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/RS00/RS00User%20Manual260713.pdf#page=1",
+   "page": "https://www.robstride.com/products/robStride00",
+   "note": "Full maker manual cover: ROBSTRIDE 00, 14N.M integrated motor module. PDF SHA256 47d0ae5c909df2d989b0485c870d36900b9e17c72e608efeb3e13b6e98953832."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/RS00/RS00User%20Manual260713.pdf#page=8",
+   "page": "https://www.robstride.com/products/robStride00",
+   "note": "Full unaltered maker drawing PDF page 8/printed 7: diameter57, body51+/-1mm plus 1mm output projection; front/rear mounting and output pattern. No crop/redraw."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.robstride.com/assets/robStride00_menu-a5ea6ab2.png",
+   "page": "https://www.robstride.com/products/robStride00",
+   "note": "Maker standalone RS00 output-face photo; SHA256 a5ea6ab2a729429b7ad67b2295f5ab5c9797d3e4d4d03626ece218ddfe5250ab."
+  }
+ ],
+ "measured": {
+  "height_m": 0.052,
+  "overall_extent_m": [
+   0.057,
+   0.057
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 1,
+  "joint_types": [],
+  "base_footprint_m": [
+   0.057,
+   0.057
+  ],
+  "base_footprint_note": "width x depth of the root link only (RS00-L1)"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "845 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT AND Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "max extent 0.057 m (need 0.005 < max < 2.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "865400 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.057 x 0.052 x 0.057 m vs manifest h 0.052"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "179246 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "5 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 179246,
+   "verts": 89609,
+   "meshes": 1,
+   "bytes": 865400,
+   "size": [
+    0.05700000002980232,
+    0.05199999734759331,
+    0.05700000002980232
+   ],
+   "minY": 0,
+   "gpuMB": 5
+  }
+ }
+}
