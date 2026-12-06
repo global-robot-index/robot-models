@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-07",
+  "release_commit": "7baea17",
+  "census": {"live": 222, "published_listings": 2142, "pending": 1306},
+  "scope": "Five new maker-hosted routes; direct GitHub API/raw downloads. No builds or publication.",
+  "novelty": "Each exact repository route was absent from tracked catalog.py, registry, docs and review (case-insensitive literal git grep). Existing DH gripper, Hesai ROS2 and Clearpath XT32 routes skipped.",
+  "leads": [
+    {
+      "repo": "HesaiTechnology/dev",
+      "pin": "f0ee9caf69146de3674e36030c5e6e65a85f4b97",
+      "tree_sha256": "a0ea86104c9a37e6368c0c076530f11f80cbce2f8dbf48f6031fbf71aca5f8c7",
+      "queue_associations": ["hesai-pandar128", "hesai-at128", "hesai-ot128"],
+      "result": "920 files, no named geometry/archive. Developer portal only, exact geometry identity unresolved. No root asset grant; JavaScript notices do not license sensor geometry."
+    },
+    {
+      "repo": "HesaiTechnology/HesaiLidar_Swift_ROS",
+      "pin": "284f8b8bae3c81eb7f1e54b9f92d1fa0b82f1ec7",
+      "tree_sha256": "3ebca63d63f6d954a3fd0bc1a7b7f26180ec1199ba7d072255c54bc0ef0d0173",
+      "queue_associations": ["hesai-pandar128"],
+      "result": "Repository description names Pandar128; 93 files, no geometry/archive. README line6 describes UDP/point-cloud driver. COPYING lines5-6 grants Modified BSD to code, not an absent geometry asset."
+    },
+    {
+      "repo": "realsenseai/RealSenseNativeROS",
+      "pin": "d2f6d190f2099e2f2a6b752d397c2e11c0ea7b02",
+      "tree_sha256": "3c1253c34a98cbc0262ed2cc2fd86362f3a6f23b3b6f15685084fd19fae20982",
+      "queue_associations": ["intel-realsense-d555"],
+      "result": "README lines7/43 names D555; Apache-2.0 repository, 21 files, native ROS2 interface documentation/code. No exterior geometry or closure to validate."
+    },
+    {
+      "repo": "realsenseai/realsense-sipl",
+      "pin": "7a0d86b8c586661891da1b25e817217aac4b531c",
+      "tree_sha256": "c12425551df454d4573e944743dd39c8d9a6c22048c21810705b0fb760628ffc",
+      "queue_associations": ["intel-realsense-d457", "intel-realsense-d457-gmsl", "intel-realsense-d555"],
+      "result": "README lines8-9 names D457 GMSL and D555 CoE; Apache-2.0 root, 188 driver/transport files. No geometry. Three returned releases have no attached assets."
+    },
+    {
+      "repo": "realsenseai/d555-firmware",
+      "pin": "71a3235e1c485ee1512abf4878242498db4a1376",
+      "tree_sha256": "df6c696b901774d66c14dff22b8217a3054bd072373edcd6df8b612d9d2a6b03",
+      "queue_associations": ["intel-realsense-d555"],
+      "result": "D555 explicitly identified. Six files: firmware documentation and legal PDFs; no geometry. Firmware legal terms not treated as geometry grant; PDFs not downloaded or redistributed."
+    }
+  ],
+  "sources": "For each repo/pin: https://api.github.com/repos/{repo}/git/trees/{pin}?recursive=1 and pinned raw README/licence. All five trees untruncated. Latest-five release query returned no attached assets; only SIPL had releases.",
+  "scratch_evidence": "OpenCode temp/gri-post-hebi-leads/final-audit.json contains exact source URLs, pins, response SHA256 receipts, queue associations and detailed findings; raw responses and release-inspection.json retained alongside.",
+  "decision": "No next build-ready candidate. No further queue changes. No named exterior geometry found; exact identity, asset rights and dependency closure remain mandatory.",
+  "limits": "Bounded tree/README/licence/release inspection, not proof of no geometry elsewhere. No arbitrary component extraction or software-to-CAD licence transfer."
+}
