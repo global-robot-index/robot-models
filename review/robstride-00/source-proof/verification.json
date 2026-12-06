@@ -1,0 +1,185 @@
+{
+  "source_url": "https://media.githubusercontent.com/media/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step",
+  "source_sha256": "1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972",
+  "source_bytes": 28837491,
+  "prepared_sha256": "7b5d1fdbc2bbb8e2709d4017f5ed139df9ee912f67817c5a1e69c69fb14bdd38",
+  "selection": {
+    "path": [
+      "RS00-L1"
+    ],
+    "name": "RS00-L1",
+    "definition_name": "RS00-L1",
+    "is_reference": false,
+    "instance_transform": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    ]
+  },
+  "root_count": 44,
+  "named_RS00_candidates": [
+    {
+      "path": [
+        "RS00-L1"
+      ],
+      "name": "RS00-L1",
+      "definition_name": "RS00-L1",
+      "is_reference": false,
+      "instance_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "path": [
+        "RS00-L2"
+      ],
+      "name": "RS00-L2",
+      "definition_name": "RS00-L2",
+      "is_reference": false,
+      "instance_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "path": [
+        "RS00-L3"
+      ],
+      "name": "RS00-L3",
+      "definition_name": "RS00-L3",
+      "is_reference": false,
+      "instance_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "topology": {
+    "solid": 1,
+    "shell": 6,
+    "face": 297,
+    "edge_occurrences": 1628,
+    "vertex_occurrences": 3256
+  },
+  "bounds_mm": [
+    -27.857142957142862,
+    -28.5000001,
+    -51.000000100000086,
+    29.14285724285749,
+    28.50000010000035,
+    1.0000001000000194
+  ],
+  "volume_mm3": 127845.07260276127,
+  "shape_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "unique_face_transforms": [
+    "[[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0]]"
+  ],
+  "meshing": {
+    "absolute_deflection_mm": 0.02,
+    "angular_deflection_rad": 0.1,
+    "relative": false,
+    "parallel": false
+  },
+  "faces_tessellated": 297,
+  "triangles_source": 179278,
+  "triangles_prepared": 179278,
+  "exact_float32_triangle_multiset_match": true,
+  "source_only_triangles": 0,
+  "prepared_only_triangles": 0,
+  "mesh_bounds_mm": [
+    [
+      -27.85714285507575,
+      -28.499999217153466,
+      -51.000000000000085
+    ],
+    [
+      29.142857140790035,
+      28.499999217153466,
+      1.0000000000000102
+    ]
+  ],
+  "zero_area_prepared": 32
+}

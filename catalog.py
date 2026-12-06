@@ -107,6 +107,18 @@ CATALOG = [
         claims=[
             'Existing robstride-00 listing is generic RobStride00, 14Nm QDD, not a specific hardware/protocol revision. '
             'Maker pinned A3 README names RS00 at L1-L3. Unique intact source-defined RS00-L1 used, not arbitrary cuts.',
+            'Local independently supplied source-inspection evidence is available inside this review packet: '
+            'source-proof/REPORT.md, source-proof/verify_source.py, source-proof/verification.json, '
+            'source-proof/assembly.json and source-proof/README.pinned.md. source-proof/INTEGRATION.md records '
+            'artifact hashes, provenance, access and limitations. These are inspectable evidence, not approval.',
+            'source-proof/source-views.png is an independently generated render of the pinned supplier STEP '
+            'RS00-L1, NOT an official maker photograph or a render of the prepared STL/GLB. It is a local image '
+            'readable with the reviewer read tool. The unmodified verifier report/script describe how it was made.',
+            'source-proof/verification.json reports source SHA2561a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972, '
+            'unique RS00-L1 with297 faces/six shells and exact179278 float32 triangle-multiset correspondence '
+            'to the prepared STL, including32 zero-area triangles, zero missing/extra. Comparison ignores winding/order '
+            'but retains duplicate multiplicity. Verifier did not read production Python; this does not assess '
+            'normals/winding, delivered GLB, retail revision, maker drawing or manufacturing fit.',
             'Top-level Git-pinned source is GRI-prepared rs00.urdf, not a supplier URDF. Adjacent preparation.json '
             'records complete supplier STEP chain, selector, converter and output hashes. ops/prepare_rs00.py at '
             '4841d492771d551ad721ea1221779d37445d0dc1 reproduces the prepared closure.',

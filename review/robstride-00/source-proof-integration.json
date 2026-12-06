@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "scope": "Integrate independently supplied inspectable source evidence, not approval or a new independent review.",
+  "model_version": {"before": "3f669a69a79d", "after": "3f669a69a79d"},
+  "evidence_basis": {"before": "89e38a44f73e", "after": "18df733aa8ad"},
+  "model_sha256": "1c87014b413b6f1a3877ebd46f9605459441f0bd9d142d2428de308c98de8fb0",
+  "manifest_sha256": "60f4ec29aa2513ec073a401727f365bad82508f7ef8786cd88afa22fc6ef6c70",
+  "facts_change": "Only three catalog claims added through supported review.run facts '=robstride-00'; JSON comparison confirms no other facts fields changed.",
+  "access": {
+    "mechanism": "facts.asset.claims_to_verify contains packet-relative source-proof paths; existing reviewers.sandbox copies regular packet files.",
+    "report": "source-proof/REPORT.md",
+    "source_image": "source-proof/source-views.png",
+    "script": "source-proof/verify_source.py",
+    "results": "source-proof/verification.json",
+    "assembly": "source-proof/assembly.json",
+    "maker_readme": "source-proof/README.pinned.md",
+    "hashes_and_limits": "source-proof/INTEGRATION.md",
+    "test": "Called existing reviewers.sandbox without starting any reviewer. All source-proof files copied byte-identically, mapped report readable and PNG decoded; paths within sandbox; old reviews excluded by existing sandbox behavior.",
+    "test_receipt": "OpenCode temp/rs00-independent-20261207/integration-access-check.json"
+  },
+  "artifact_integrity": "Verifier report/script/results/assembly/README/image copied unchanged. Source STEP, README, script and image hashes checked against supplied report; all preserved artifact hashes recorded in INTEGRATION.md. Independently downloaded STEP and source triangle array retained locally under sources/independent/.",
+  "meaning": "Independent verifier reports unique RS00-L1, 297 faces/six shells, exact179278 float32 triangle multiset including32 degenerates, zero missing/extra, ignoring winding/order but retaining multiplicity. This addresses binary STEP inspection access, not a confirmed geometry defect. No approval inferred.",
+  "limitations": "STL normals/winding and GLB compression/transforms not assessed by this proof; hardware revision unmarked; no independent maker-drawing, manufacturing-fit or current retail-equivalence finding.",
+  "camera_refresh": {
+    "command": "PYTHONPATH=.:/Users/julieng/Projects/GRI/data/pipeline GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-el05-notice /Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -u -m ops.render_rs00_views",
+    "result": "Existing candidate recipe rerun; eight output/rear/connector/oblique captures retained, all image hashes and sheet hash identical to prior packet. Camera audit now records new evidence basis.",
+    "sheet_sha256": "69ee3da279e45ab408cdb78502bad189ccc91b4d6e526bfa11e8774ac6250a2d",
+    "full_packet_regeneration": false,
+    "maker_refs": "refs.json unchanged; independent source image is separate and never labelled maker photo."
+  },
+  "old_reviews_preserved": {
+    "reviews/visual-1.json": "e5aa99133afcac8ee094e9535f1444d3c951eff74a05d4eb46a59254966801b3",
+    "reviews/evidence-1.json": "54d6ebc2f36cf057716d429199d7d83edba6b4be739ffbed015dd1b14aac1a55",
+    "ownership": "Existing parent-created untracked files left untouched and unstaged."
+  },
+  "handoff": {
+    "action": "Parent may run normal evidence rereview on new basis with --redo --max 1; not executed by integrator.",
+    "command": "PYTHONPATH=.:/Users/julieng/Projects/GRI/data/pipeline GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-el05-notice /Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -u -m gri_models.review.run evidence '=robstride-00' --redo --max 1",
+    "history": "Existing README/build-report retain original build-time basis; this integration record and current facts/camera audit identify the new basis.",
+    "unchanged": "Model, source preparation, previous reviews, gates/policy, site and publication state. Baseline220/2142.",
+    "push_target": "origin/rs00-preparation only"
+  }
+}
