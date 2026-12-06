@@ -1,0 +1,216 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "3f669a69a79d",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_db38781b1ffeNUb3JxZd79xKLg",
+ "started": "2026-12-06T17:48:14Z",
+ "seconds": 55,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "source-proof/REPORT.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "source-proof/verification.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.robstride.com/products/robStride00",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "source-proof/source-views.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/global-robot-index/robot-models/tree/4841d492771d/review/robstride-00/sources/prepared",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "source-proof/INTEGRATION.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/preparation.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/rs00.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/NOTICE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/ops/prepare_rs00.py",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned RobStride README identifies L1–L3 as RS00 motors rated at ±14 Nm. The prepared URDF names RS00-L1, and the source-inspection report links that whole STEP component to the prepared STL. The maker manual cover identifies RobStride 00 as a 14 N·m module; the exact hardware revision remains unmarked."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The URDF contains one RS00-L1 link and no joints. The label accurately describes a supplier-simplified static exterior without asserting a hardware revision or options."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The prepared STL is traced to the pinned RobStride STEP file. The supplier repository has a root MIT licence, with no separate licence visible in the hardware or STEP directories; the prepared folder carries the same MIT notice. The GRI preparation code is covered by the repository’s Apache-2.0 licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "MIT permits use, modification, publication and distribution subject to preserving its copyright and permission notice. Apache-2.0 permits public display and distribution of derivatives subject to its notice conditions. Both notices appear in package-LICENSE.txt."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured 57 mm diameter matches the listing’s 57 mm specification. The 52 mm axial extent also agrees with the maker drawing’s approximately 51 mm body plus 1 mm projection."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The prepared URDF has no joints, although the physical motor has a rotating output. This is disclosed as a static exterior with no shaft motion; only orbit mode is enabled, and no physical DoF claim is made."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The display has one actuator group and orbit only, with no internals or articulation claimed. The source-inspection report records an exact triangle-multiset match between the selected supplier component and prepared STL, while explicitly excluding normals and delivered GLB from that comparison. Simplifications and lack of manufacturing-fit accuracy are disclosed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "source-proof/REPORT.md",
+   "source-proof/verification.json",
+   "source-proof/INTEGRATION.md",
+   "source-proof/source-views.png",
+   "refs/01-maker.jpg",
+   "refs/02-maker.jpg",
+   "https://github.com/global-robot-index/robot-models/tree/4841d492771d/review/robstride-00/sources/prepared",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/rs00.urdf",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/preparation.json",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/LICENSE",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/NOTICE",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/ops/prepare_rs00.py",
+   "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb",
+   "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware",
+   "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step",
+   "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step",
+   "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE",
+   "https://www.robstride.com/products/robStride00"
+  ],
+  "summary": "The evidence supports a properly disclosed static RobStride 00 exterior with matching dimensions and permissive source licences, while leaving the exact hardware revision and GLB-level triangle equivalence unverified."
+ },
+ "raw": "identifies RobStride 00 as a 14 N·m module; the exact hardware revision remains unmarked.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The URDF contains one RS00-L1 link and no joints. The label accurately describes a supplier-simplified static exterior without asserting a hardware revision or options.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The prepared STL is traced to the pinned RobStride STEP file. The supplier repository has a root MIT licence, with no separate licence visible in the hardware or STEP directories; the prepared folder carries the same MIT notice. The GRI preparation code is covered by the repository’s Apache-2.0 licence.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"MIT permits use, modification, publication and distribution subject to preserving its copyright and permission notice. Apache-2.0 permits public display and distribution of derivatives subject to its notice conditions. Both notices appear in package-LICENSE.txt.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The measured 57 mm diameter matches the listing’s 57 mm specification. The 52 mm axial extent also agrees with the maker drawing’s approximately 51 mm body plus 1 mm projection.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The prepared URDF has no joints, although the physical motor has a rotating output. This is disclosed as a static exterior with no shaft motion; only orbit mode is enabled, and no physical DoF claim is made.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The display has one actuator group and orbit only, with no internals or articulation claimed. The source-inspection report records an exact triangle-multiset match between the selected supplier component and prepared STL, while explicitly excluding normals and delivered GLB from that comparison. Simplifications and lack of manufacturing-fit accuracy are disclosed.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"source-proof/REPORT.md\",\n    \"source-proof/verification.json\",\n    \"source-proof/INTEGRATION.md\",\n    \"source-proof/source-views.png\",\n    \"refs/01-maker.jpg\",\n    \"refs/02-maker.jpg\",\n    \"https://github.com/global-robot-index/robot-models/tree/4841d492771d/review/robstride-00/sources/prepared\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/rs00.urdf\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/preparation.json\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/LICENSE\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/NOTICE\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/ops/prepare_rs00.py\",\n    \"https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb\",\n    \"https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware\",\n    \"https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step\",\n    \"https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step\",\n    \"https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE\",\n    \"https://www.robstride.com/products/robStride00\"\n  ],\n  \"summary\": \"The evidence supports a properly disclosed static RobStride 00 exterior with matching dimensions and permissive source licences, while leaving the exact hardware revision and GLB-level triangle equivalence unverified.\"\n}",
+ "sandbox": true,
+ "listing_sha": "ac33b20b7a74",
+ "evidence_basis": "18df733aa8ad"
+}

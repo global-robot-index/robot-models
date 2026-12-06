@@ -1,0 +1,189 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "3f669a69a79d",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_db3923cf0ffepmzHKgtius5FUN",
+ "started": "2026-12-06T17:36:31Z",
+ "seconds": 55,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.robstride.com/products/robStride00",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/preparation.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/global-robot-index/robot-models/tree/4841d492771d/review/robstride-00/sources/prepared",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/ops/prepare_rs00.py",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/rs00.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://globalrobotindex.com/en/robots/robstride-00",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://globalrobotindex.com/en/robots/robstride-00)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/blob/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://media.githubusercontent.com/media/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step",
+   "ok": false,
+   "note": "Unsupported fetched file content type: application/octet-stream"
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "uncertain",
+  "criteria": {
+   "identity": {
+    "result": "uncertain",
+    "note": "The maker’s pinned README identifies L1–L3 as RobStride RS00 motors with ±14 Nm limits, matching the listing’s class. The prepared URDF names its link RS00-L1, and preparation.json records extraction from the maker’s STEP. However, GitHub could not display the STEP and the fetch tool could not open it, so the source component’s name and correspondence to the prepared geometry could not be independently verified. Hardware revision is also unmarked."
+   },
+   "variant_label": {
+    "result": "uncertain",
+    "note": "The URDF is a single static visual link with no joints, consistent with the label. The supplier-simplified geometry and unmarked revision are recorded in preparation.json but could not be checked against the actual supplier STEP."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned supplier repository includes STEP hardware files under its root MIT licence; the hardware and STEP folders show no separate restrictive licence. The prepared folder contains the URDF, STL, provenance record and supplier licence. The package also includes the GRI Apache licence and notice."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The supplier MIT licence permits use, modification, publication, distribution and sale with preservation of its copyright and permission notice. Apache-2.0 section 2 expressly permits public display, derivatives and distribution. Both notices are included in package-LICENSE.txt; applicable attribution and change-notice conditions must be observed."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The reported converted diameter is 57 mm, matching the listing’s 57 mm. The 52 mm axial extent is also consistent with the maker drawing in refs/02-maker.jpg, which shows a 51±1 mm body and 1 mm projection."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The maker drawing describes a rotating output shaft; the prepared URDF has one link and no joints. This is an intentionally static exterior, not a claim that the physical actuator has zero DoF: facts.json says only orbit is enabled and visitors are told there is no shaft motion."
+   },
+   "no_fabrication": {
+    "result": "uncertain",
+    "note": "The single actuator group, orbit-only mode and disclosed lack of motion and internals agree with the URDF’s single visual link. The actual STL and supplier STEP geometry could not be visually inspected here, so the claimed omissions and absence of fabricated features cannot be independently confirmed."
+   }
+  },
+  "defects": [
+   {
+    "severity": "major",
+    "issue": "The supplier STEP could not be inspected, leaving the claimed RS00-L1 selection and its correspondence to the prepared mesh unverified independently.",
+    "where": "RobStride EDULITE_A3 hardware/step/Edulite_A3.step and prepared rs00.stl",
+    "fix_hint": "Provide an inspectable, source-derived view or independently verifiable extraction evidence tying the named STEP component and prepared mesh to the maker’s RS00; retain the pinned source and hashes."
+   }
+  ],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "refs/01-maker.jpg",
+   "refs/02-maker.jpg",
+   "https://github.com/global-robot-index/robot-models/tree/4841d492771d/review/robstride-00/sources/prepared",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/preparation.json",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/rs00.urdf",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/ops/prepare_rs00.py",
+   "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb",
+   "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware",
+   "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step",
+   "https://github.com/RobStride/EDULITE_A3/blob/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step",
+   "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE",
+   "https://www.robstride.com/products/robStride00"
+  ],
+  "summary": "The licence and measured scale are consistent, but identity remains uncertain because the underlying supplier STEP component and its conversion could not be independently inspected."
+ },
+ "raw": "l. The supplier-simplified geometry and unmarked revision are recorded in preparation.json but could not be checked against the actual supplier STEP.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned supplier repository includes STEP hardware files under its root MIT licence; the hardware and STEP folders show no separate restrictive licence. The prepared folder contains the URDF, STL, provenance record and supplier licence. The package also includes the GRI Apache licence and notice.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The supplier MIT licence permits use, modification, publication, distribution and sale with preservation of its copyright and permission notice. Apache-2.0 section 2 expressly permits public display, derivatives and distribution. Both notices are included in package-LICENSE.txt; applicable attribution and change-notice conditions must be observed.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The reported converted diameter is 57 mm, matching the listing’s 57 mm. The 52 mm axial extent is also consistent with the maker drawing in refs/02-maker.jpg, which shows a 51±1 mm body and 1 mm projection.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker drawing describes a rotating output shaft; the prepared URDF has one link and no joints. This is an intentionally static exterior, not a claim that the physical actuator has zero DoF: facts.json says only orbit is enabled and visitors are told there is no shaft motion.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The single actuator group, orbit-only mode and disclosed lack of motion and internals agree with the URDF’s single visual link. The actual STL and supplier STEP geometry could not be visually inspected here, so the claimed omissions and absence of fabricated features cannot be independently confirmed.\"\n    }\n  },\n  \"defects\": [\n    {\n      \"severity\": \"major\",\n      \"issue\": \"The supplier STEP could not be inspected, leaving the claimed RS00-L1 selection and its correspondence to the prepared mesh unverified independently.\",\n      \"where\": \"RobStride EDULITE_A3 hardware/step/Edulite_A3.step and prepared rs00.stl\",\n      \"fix_hint\": \"Provide an inspectable, source-derived view or independently verifiable extraction evidence tying the named STEP component and prepared mesh to the maker’s RS00; retain the pinned source and hashes.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"refs/01-maker.jpg\",\n    \"refs/02-maker.jpg\",\n    \"https://github.com/global-robot-index/robot-models/tree/4841d492771d/review/robstride-00/sources/prepared\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/preparation.json\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/rs00.urdf\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/4841d492771d551ad721ea1221779d37445d0dc1/ops/prepare_rs00.py\",\n    \"https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb\",\n    \"https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware\",\n    \"https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step\",\n    \"https://github.com/RobStride/EDULITE_A3/blob/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step\",\n    \"https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE\",\n    \"https://www.robstride.com/products/robStride00\"\n  ],\n  \"summary\": \"The licence and measured scale are consistent, but identity remains uncertain because the underlying supplier STEP component and its conversion could not be independently inspected.\"\n}",
+ "sandbox": true,
+ "listing_sha": "ac33b20b7a74",
+ "evidence_basis": "89e38a44f73e"
+}

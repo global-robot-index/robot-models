@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-07",
+  "model_version": "3f669a69a79d",
+  "current_evidence_basis": "18df733aa8ad",
+  "visual": {
+    "file": "reviews/visual-1.json",
+    "sha256": "e5aa99133afcac8ee094e9535f1444d3c951eff74a05d4eb46a59254966801b3",
+    "version": "3f669a69a79d",
+    "recorded_basis": "89e38a44f73e",
+    "result": "pass",
+    "applicability": "gates.latest selects visual by exact model version, not evidence basis. Model/manifest/official references are unchanged; sourceproof integration changed only facts claims and provided additional source evidence. Existing eight camera captures and sheet remained byte-identical. No visual rerun required by current gates.",
+    "minor_defect_retained": "Simplified/omitted connector sockets and fasteners are disclosed in visitor limitations."
+  },
+  "evidence": {
+    "file": "reviews/evidence-2.json",
+    "sha256": "f7f370b68239cd622ab7cbdcd445f96946739478863685154d385dec20d4f2e0",
+    "version": "3f669a69a79d",
+    "recorded_basis": "18df733aa8ad",
+    "result": "pass",
+    "applicability": "Fresh review matches both current version and evidence basis; no invalid flag or errors."
+  },
+  "preserved_previous_evidence": {
+    "file": "reviews/evidence-1.json",
+    "sha256": "54d6ebc2f36cf057716d429199d7d83edba6b4be739ffbed015dd1b14aac1a55",
+    "note": "Earlier source-inspection uncertainty retained without changing verdict, basis, criteria or timestamps."
+  },
+  "initial_read_only_gate_evaluation": "A-G pass; H alone fails because public notice lacks robstride-00.",
+  "operations": "Preserve and commit all three original review files byte-for-byte. No review stamping, rerun, gate-policy change, state transition or model publication.",
+  "baseline": {"live": 220, "published_listings": 2142}
+}
