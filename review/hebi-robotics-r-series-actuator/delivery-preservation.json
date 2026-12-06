@@ -1,0 +1,36 @@
+{
+  "purpose": "Production-side source preservation check, not independent visual/evidence approval",
+  "version": "37d8ee140e2f",
+  "source_sha256": "64afb7a1f6c51b80a62dfd8614dd9df1279ed8fb9e6530bc8737a0204c47b8ea",
+  "glb_sha256": "23843526cf726c29b8ea31f0eaff66c21089997601fc4d6dbfcd7cdcbbb0e999",
+  "source_triangles": 35912,
+  "delivered_triangles": 35912,
+  "bijective_triangle_correspondence": true,
+  "missing_triangles": 0,
+  "extra_triangles": 0,
+  "max_centroid_distance_m": 3.5769857213885745e-09,
+  "max_corner_distance_m": 4.12157202251944e-09,
+  "tolerance_m": 1e-07,
+  "source_to_display": "[x_mm*0.001+0.039, z_mm*0.001, -y_mm*0.001]; no fitted alignment",
+  "colour_bytes": [
+    [
+      25,
+      25,
+      25
+    ]
+  ],
+  "bounds_m": [
+    [
+      -0.07800000160932541,
+      0.0,
+      -0.039000000804662704
+    ],
+    [
+      0.07800000160932541,
+      0.050999999046325684,
+      0.039000000804662704
+    ]
+  ],
+  "method": "Unique nearest centroid assignment followed by bidirectional three-corner-set comparison for every triangle; ignores winding and ordering, preserves triangle multiplicity.",
+  "limitations": "Does not establish physical-product completeness, exact revision, normals or manufacturing fit. Visible simplified mounting patterns originate in the retained supplier mesh."
+}

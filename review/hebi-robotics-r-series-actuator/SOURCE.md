@@ -61,6 +61,10 @@ separate CAD/documentation content is claimed.
 
 ## Candidate limitations
 
+Inspection views show simplified/omitted output and rear mounting-hole details
+and fasteners relative to maker references. These limitations must remain in
+the visitor label/limitations and independent-review packet.
+
 Static supplier exterior with uniform source black material; no ratio, torque,
 internals, separate shaft motion, disassembly, manufacturing fit or exact
 surface-equivalence claim. Labels, thread detail and surface finishes may differ

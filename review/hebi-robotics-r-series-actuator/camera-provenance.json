@@ -1,0 +1,329 @@
+{
+  "purpose": "Production-side inspection cameras, not an independent review verdict",
+  "version": "37d8ee140e2f",
+  "glb_sha256": "23843526cf726c29b8ea31f0eaff66c21089997601fc4d6dbfcd7cdcbbb0e999",
+  "evidence_basis": "d66ef11a049e",
+  "recipe_file": "review/hebi-robotics-r-series-actuator/render_views.py",
+  "recipe_sha256": "18cc9daa0853c2aa911fa491dd24a705f33e705681ef201ae2d8197fe5e38796",
+  "geometry": {
+    "decoded_vertices": 107736,
+    "pieces": 1,
+    "decoded_positions_sha256": "27f493af99b80d15a86eabb9149fda610af0a88d0c3d0b1e414f003974447d47",
+    "bounds_m": [
+      [
+        -0.07800000160932541,
+        0.0,
+        -0.039000000804662704
+      ],
+      [
+        0.07800000160932541,
+        0.050999999046325684,
+        0.039000000804662704
+      ]
+    ],
+    "source_colours_sha256": "acb93047ed4859b1486da50680d81b6df6d1629e24e944d6f8c04e7bc5ac6609",
+    "policy": "Entire unchanged delivered GLB. Eight source-colour views plus eight explicitly labelled neutral diagnostic views; no geometric modifications."
+  },
+  "decoded_payload_hashes": {
+    "dump.json": "d48602b39edf83c344e7297f56c89d305fe15e53c9584bc07f37f96ac034e8e7",
+    "dump.bin": "165fdab62b9408dd14480a627c7d14154d9e4cfc54ca8d50321a7b0ec086a850"
+  },
+  "viewer_check": {
+    "checks": [
+      {
+        "id": "loads",
+        "ok": true,
+        "level": "block",
+        "detail": "188660 bytes"
+      },
+      {
+        "id": "nodes-present",
+        "ok": true,
+        "level": "block",
+        "detail": "1 meshes; missing none; orphan meshes 0"
+      },
+      {
+        "id": "unique-ids",
+        "ok": true,
+        "level": "block",
+        "detail": ""
+      },
+      {
+        "id": "finite-geometry",
+        "ok": true,
+        "level": "block",
+        "detail": ""
+      },
+      {
+        "id": "vertex-colours",
+        "ok": true,
+        "level": "block",
+        "detail": "0 meshes use their material colour (no COLOR_0)"
+      },
+      {
+        "id": "scale-matches-manifest",
+        "ok": true,
+        "level": "block",
+        "detail": "GLB 0.156 x 0.051 x 0.078 m vs manifest h 0.051"
+      },
+      {
+        "id": "grounded",
+        "ok": true,
+        "level": "block",
+        "detail": "lowest point y=0.0000 m"
+      },
+      {
+        "id": "centred",
+        "ok": true,
+        "level": "warn",
+        "detail": "centre x=0.000 z=0.000"
+      },
+      {
+        "id": "duplicate-geometry",
+        "ok": true,
+        "level": "warn",
+        "detail": "0 faces in meshes duplicated at the same place"
+      },
+      {
+        "id": "face-budget",
+        "ok": true,
+        "level": "block",
+        "detail": "35912 faces (budget 250000)"
+      },
+      {
+        "id": "draw-calls",
+        "ok": true,
+        "level": "block",
+        "detail": "1 meshes (budget 400)"
+      },
+      {
+        "id": "selectable",
+        "ok": true,
+        "level": "block",
+        "detail": "0 meshes outside any part; empty parts none"
+      },
+      {
+        "id": "rest-is-original",
+        "ok": true,
+        "level": "block",
+        "detail": "max deviation 0.00e+0"
+      },
+      {
+        "id": "explode-reversible",
+        "ok": true,
+        "level": "block",
+        "detail": "return-to-rest deviation 0.00e+0"
+      },
+      {
+        "id": "mobile-memory",
+        "ok": true,
+        "level": "block",
+        "detail": "1 MB estimated GPU buffers"
+      }
+    ],
+    "stats": {
+      "faces": 35912,
+      "verts": 18012,
+      "meshes": 1,
+      "bytes": 188660,
+      "size": [
+        0.15600000321865082,
+        0.050999999046325684,
+        0.07800000160932541
+      ],
+      "minY": -0.02820699800842414,
+      "gpuMB": 1
+    }
+  },
+  "captures": [
+    {
+      "file": "renders/closeup-output-face.png",
+      "sha256": "b46a4666c92d0276f22ff7f1971afd7e76fcee3011591a9fec7d142715d70b22",
+      "yaw_degrees": 0,
+      "pitch_degrees": 90,
+      "direction_toward_camera": [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "framing": "Whole geometry; standard padding; no crop, clipping, selection or explode"
+    },
+    {
+      "file": "renders/closeup-output-face-neutral.png",
+      "sha256": "33e31dbd15821b7345be24454dd0c2bb8c32bd0f08adf9022a82723790579c44",
+      "yaw_degrees": 0,
+      "pitch_degrees": 90,
+      "shading": "Diagnostic RGB190,190,190, NOT source material; identical whole geometry",
+      "framing": "Whole geometry; same camera/padding; no crop or clipping"
+    },
+    {
+      "file": "renders/closeup-rear-mounting-face.png",
+      "sha256": "18591d95cdb2f1d18fefd053439b9b6f8db925ca97903bd94f4fd8e6a8b2fad9",
+      "yaw_degrees": 0,
+      "pitch_degrees": -90,
+      "direction_toward_camera": [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ],
+      "framing": "Whole geometry; standard padding; no crop, clipping, selection or explode"
+    },
+    {
+      "file": "renders/closeup-rear-mounting-face-neutral.png",
+      "sha256": "7e50d96736bc496911924c73b96b41e69262eb0f56b11154d26d5e0a1295f3e7",
+      "yaw_degrees": 0,
+      "pitch_degrees": -90,
+      "shading": "Diagnostic RGB190,190,190, NOT source material; identical whole geometry",
+      "framing": "Whole geometry; same camera/padding; no crop or clipping"
+    },
+    {
+      "file": "renders/closeup-connector-end.png",
+      "sha256": "c0c06b0b6d4d72d3293faf24dd33076082427c65c0f0f98e27a5ea53d92a5c1b",
+      "yaw_degrees": 90,
+      "pitch_degrees": 0,
+      "direction_toward_camera": [
+        -1.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "framing": "Whole geometry; standard padding; no crop, clipping, selection or explode"
+    },
+    {
+      "file": "renders/closeup-connector-end-neutral.png",
+      "sha256": "112a3cadf7147204654bc91ab0cb75ec82abd182789da2c0f98e794ca18908f6",
+      "yaw_degrees": 90,
+      "pitch_degrees": 0,
+      "shading": "Diagnostic RGB190,190,190, NOT source material; identical whole geometry",
+      "framing": "Whole geometry; same camera/padding; no crop or clipping"
+    },
+    {
+      "file": "renders/closeup-opposite-end.png",
+      "sha256": "17be435170d36705d67488bbd700d9bdc9577c132d72d8c06d0ea826624bb8d3",
+      "yaw_degrees": -90,
+      "pitch_degrees": 0,
+      "direction_toward_camera": [
+        1.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "framing": "Whole geometry; standard padding; no crop, clipping, selection or explode"
+    },
+    {
+      "file": "renders/closeup-opposite-end-neutral.png",
+      "sha256": "a986d5033304c16fabf9997e8205d489f7660884e97a2f078004cfcea590228d",
+      "yaw_degrees": -90,
+      "pitch_degrees": 0,
+      "shading": "Diagnostic RGB190,190,190, NOT source material; identical whole geometry",
+      "framing": "Whole geometry; same camera/padding; no crop or clipping"
+    },
+    {
+      "file": "renders/closeup-output-connectors-oblique.png",
+      "sha256": "bbd43f22780879f4c68fb9248fb524dffae3194a9db87ab246447fd5014d725f",
+      "yaw_degrees": 55,
+      "pitch_degrees": 40,
+      "direction_toward_camera": [
+        -0.6275068715971331,
+        0.6427876096865393,
+        0.43938504177070503
+      ],
+      "framing": "Whole geometry; standard padding; no crop, clipping, selection or explode"
+    },
+    {
+      "file": "renders/closeup-output-connectors-oblique-neutral.png",
+      "sha256": "9f4535c77f119e5d858878b6d111e18c4eb6cf535c317893f84deb1bfea7f270",
+      "yaw_degrees": 55,
+      "pitch_degrees": 40,
+      "shading": "Diagnostic RGB190,190,190, NOT source material; identical whole geometry",
+      "framing": "Whole geometry; same camera/padding; no crop or clipping"
+    },
+    {
+      "file": "renders/closeup-rear-connectors-oblique.png",
+      "sha256": "5777b32e5230aa3bbec3c5d00e28496777eef3d0d75e23f79b54634cb55fbfad",
+      "yaw_degrees": 55,
+      "pitch_degrees": -40,
+      "direction_toward_camera": [
+        -0.6275068715971331,
+        -0.6427876096865393,
+        0.43938504177070503
+      ],
+      "framing": "Whole geometry; standard padding; no crop, clipping, selection or explode"
+    },
+    {
+      "file": "renders/closeup-rear-connectors-oblique-neutral.png",
+      "sha256": "6664c6935ab39c3183d8431d1d64c808a6a2481d67552021eff0b8a106983ad8",
+      "yaw_degrees": 55,
+      "pitch_degrees": -40,
+      "shading": "Diagnostic RGB190,190,190, NOT source material; identical whole geometry",
+      "framing": "Whole geometry; same camera/padding; no crop or clipping"
+    },
+    {
+      "file": "renders/closeup-side-plus.png",
+      "sha256": "e842f1ba7e15f77e6fc407559f11e0b09d89018d4d37ced266ca982a5c09fb01",
+      "yaw_degrees": 0,
+      "pitch_degrees": 0,
+      "direction_toward_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "framing": "Whole geometry; standard padding; no crop, clipping, selection or explode"
+    },
+    {
+      "file": "renders/closeup-side-plus-neutral.png",
+      "sha256": "9da899b24fdd48174a6c48d6294696896632942e818bbd5a0d6a1fb88f49b0d4",
+      "yaw_degrees": 0,
+      "pitch_degrees": 0,
+      "shading": "Diagnostic RGB190,190,190, NOT source material; identical whole geometry",
+      "framing": "Whole geometry; same camera/padding; no crop or clipping"
+    },
+    {
+      "file": "renders/closeup-side-minus.png",
+      "sha256": "f4ea8264206678abf4b4c9f0f28331dc33db9e6a2701a662d0f3ab52e4fc9781",
+      "yaw_degrees": 180,
+      "pitch_degrees": 0,
+      "direction_toward_camera": [
+        -1.2246467991473532e-16,
+        0.0,
+        -1.0
+      ],
+      "framing": "Whole geometry; standard padding; no crop, clipping, selection or explode"
+    },
+    {
+      "file": "renders/closeup-side-minus-neutral.png",
+      "sha256": "78310f64d708f860f2a0153465daf92166785e7d13c52d849c303ba6cb156224",
+      "yaw_degrees": 180,
+      "pitch_degrees": 0,
+      "shading": "Diagnostic RGB190,190,190, NOT source material; identical whole geometry",
+      "framing": "Whole geometry; same camera/padding; no crop or clipping"
+    }
+  ],
+  "sheet_sha256": "b2e814729fe740666c6ed7226da6c95836d069b2b8ada3bea1791b1ddc8811ad",
+  "maker_references": [
+    {
+      "file": "refs/01-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://docs.hebi.us/_images/resources/r-series/images/R8-R25.jpg",
+      "page": "https://docs.hebi.us/hardware.html#r-series-actuators",
+      "note": "Maker product photograph: R8-9 at lower left, larger R25-40 at upper right. Only R8 geometry is selected, ratio unspecified. SHA256 172637c50591f46df04bbc0b6c42b17716b450a98cba42343082c08b1add069e. Local comparison reference only, not a public Apache-licensed asset.",
+      "capture_sha256": "ba8d3cf779c68025d6a51989cf2d8365796530affc9bbc77741684837d1dee61"
+    },
+    {
+      "file": "refs/02-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://docs.hebi.us/_images/resources/r-series/images/R8_ref-frames.PNG",
+      "page": "https://docs.hebi.us/hardware.html#r-series-ref-frame",
+      "note": "Maker R8 straight-connector coordinate schematic, not a photograph. SHA256 455979f879c15b8cc48d161fc9f9cc9cbe2c2f792570a604132cb483fd5bd3e7. Local comparison only.",
+      "capture_sha256": "74078a1262ab91f640f9c2493783657c613cfead2899ad937c6110b5b45d5c7c"
+    },
+    {
+      "file": "refs/03-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://docs.hebi.us/_images/resources/quickstart_r-series/two-r-actuators.jpg",
+      "page": "https://docs.hebi.us/hardware.html#r-series-actuators",
+      "note": "Maker wiring photograph, R8-9 and R8-16 with connector covers removed and cables. Candidate shows the closed exterior, no internal electronics or cables. SHA256 e1d5091ff9dc2b19951c5990a01f5b5f6bab3850e274d3d3102cb43889a07498. Local comparison only.",
+      "capture_sha256": "97ea00eb1ab7c259ef1b03124272fb9682f9af57711abc1080cec64477e535fc"
+    }
+  ],
+  "protected_files_unchanged": true,
+  "redistribution": "Renders, reference images and composite sheet stay local; public record contains hashes/URLs."
+}

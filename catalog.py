@@ -61,6 +61,82 @@ XARM_BOX = dict(en="UFACTORY's model does not include the control box that runs 
 
 CATALOG = [
     dict(
+        gri='hebi-robotics-r-series-actuator', cat='actuator',
+        src='git:https://github.com/global-robot-index/robot-models@'
+            '2a433147fc51381a84e9de72e9f90715daa38f34:'
+            'review/hebi-robotics-r-series-actuator/sources/prepared/r8.urdf',
+        variant='HEBI R-Series — R8 straight-connector exterior; gear ratio unspecified',
+        author='HEBI Robotics (complete R8 mesh); Global Robot Index (static URDF preparation)',
+        origin='gri', license='Apache-2.0', fidelity=3,
+        license_file=['LICENSE', 'NOTICE', 'review/hebi-robotics-r-series-actuator/sources/prepared/LICENSE'],
+        opts=dict(motion=r'(?!)', explode=0, internals=False, parts={r'.*': 'actuator'}),
+        ref_pages=['https://docs.hebi.us/hardware.html#r-series-actuators'],
+        ref_images=[
+            dict(url='https://docs.hebi.us/_images/resources/r-series/images/R8-R25.jpg',
+                 page='https://docs.hebi.us/hardware.html#r-series-actuators',
+                 note='Maker product photograph: R8-9 at lower left, larger R25-40 at upper right. '
+                      'Only R8 geometry is selected, ratio unspecified. SHA256 '
+                      '172637c50591f46df04bbc0b6c42b17716b450a98cba42343082c08b1add069e. '
+                      'Local comparison reference only, not a public Apache-licensed asset.'),
+            dict(url='https://docs.hebi.us/_images/resources/r-series/images/R8_ref-frames.PNG',
+                 page='https://docs.hebi.us/hardware.html#r-series-ref-frame',
+                 note='Maker R8 straight-connector coordinate schematic, not a photograph. SHA256 '
+                      '455979f879c15b8cc48d161fc9f9cc9cbe2c2f792570a604132cb483fd5bd3e7. '
+                      'Local comparison only.'),
+            dict(url='https://docs.hebi.us/_images/resources/quickstart_r-series/two-r-actuators.jpg',
+                 page='https://docs.hebi.us/hardware.html#r-series-actuators',
+                 note='Maker wiring photograph, R8-9 and R8-16 with connector covers removed and cables. '
+                      'Candidate shows the closed exterior, no internal electronics or cables. SHA256 '
+                      'e1d5091ff9dc2b19951c5990a01f5b5f6bab3850e274d3d3102cb43889a07498. '
+                      'Local comparison only.'),
+        ],
+        claims=[
+            'Read-only existing listing5eb854fc-6e85-4db9-bd7d-e2570b236b43 is R-Series Actuator, HEBI Robotics; '
+            'specs IP67 and100Mbps Ethernet, no size or ratio restriction. Explicit R8 straight-connector '
+            'label selects one documented member of this family, not all R-Series or R25.',
+            'Git-pinned build entry is GRI static r8.urdf, not a maker URDF. Adjacent preparation.json and '
+            'review/hebi-robotics-r-series-actuator/prepare.py at2a433147fc51381a84e9de72e9f90715daa38f34 '
+            'record/reproduce the complete supplier chain. Local SOURCE.md and sources/prepared/ are inspectable.',
+            'Supplier HebiRobotics/hebi_description@1e2d56fd2531be7c68c17e41a0a3ffae6d95a145, meshes/R8.stl, '
+            'SHA25664afb7a1f6c51b80a62dfd8614dd9df1279ed8fb9e6530bc8737a0204c47b8ea. '
+            'Entire1795684-byte mesh retained:35912 triangles,29 connected shells, no degenerate faces. '
+            'No arbitrary cuts, shell removal, shaft split or geometry synthesis.',
+            'Packet-local delivery-preservation.json and verify_delivery.py provide a production-side '
+            'bijective correspondence check for all35912 source/delivered triangles after documented '
+            'units and display placement: zero missing/extra triangles; max corner error4.122e-9m. '
+            'This is inspectable conversion evidence, not independent physical-completeness approval. '
+            'Also inspect source-audit.json, SOURCE.md and sources/prepared/preparation.json.',
+            'Source actuator.xacro maps R8_3/R8_9/R8_16 to the same R8.stl. Static exterior does not identify '
+            'gear ratio. Scale0.001 is explicit in maker actuator.xacro lines185-205; black RGBA0.1,0.1,0.1,1 '
+            'from hebi.xacro lines25-28. Native bounds[-117,-39,0] to[39,39,51]mm retained in source wrapper.',
+            'Full maker Apache-2.0 terms and package.xml declaration cover the description/geometry repository, '
+            'not merely driver code. No mesh override or NOTICE in its untruncated tree. GRI wrapper uses '
+            'repository Apache-2.0 and NOTICE; both source and preparation notices bundled.',
+            'Comparison-only maker R8-Dimensions B.03 sheet1 states156x78x51mm for straight connectors; source '
+            'mesh extents match. Sheet2 is the139mm right-angle version, not shown. PDF SHA256 '
+            '8fb0086d8b7b5bb06c1f2f64ea7c0039824fef76db2b099a1f7c390398531b27. '
+            'Restricted PDF is local sources/R8-dimensions.pdf, not publicly committed or redistributed. '
+            'Source URL and measurements are in SOURCE.md; do not transfer Apache grant to CAD/PDF/photos.',
+            'Uniform source black replaces differing physical finishes and translucent cover appearance. '
+            'Inspection views show simplified/omitted output and rear mounting-hole details and fasteners '
+            'relative to maker references; labels and connector details are simplified. No manufacturing-fit or full '
+            'surface-equivalence claim; visual inspection must compare both faces and connector end. '
+            'Static whole exterior only: no output-shaft motion, internals, cables or exploded view.',
+        ],
+        limits=[
+            dict(en='R8 straight-connector member of the R-Series family only; gear ratio unspecified. '
+                    'Other sizes such as R25 and right-angle connector configurations are not shown.',
+                 zh='仅展示R系列中的R8直出连接器型号外观，减速比未指定；不代表R25等其他尺寸或直角连接器配置。'),
+            dict(en='Simplified static supplier exterior: output/rear mounting-hole details and fasteners are '
+                    'simplified or omitted. Uniform source black does not reproduce the translucent cover, '
+                    'finishes or labels; threads and connector details differ. No internal '
+                    'electronics, cables, shaft motion or exploded view. Not manufacturing-fit geometry.',
+                 zh='供应商简化静态外观模型：输出端和背面的安装孔细节及紧固件被简化或省略。统一黑色不还原'
+                    '半透明罩、表面处理或标签；螺纹及连接器细节与实物不同。'
+                    '不展示内部电子元件、线缆、轴运动或爆炸图，不保证制造配合精度。'),
+        ],
+    ),
+    dict(
         gri='robstride-00', cat='actuator',
         src='git:https://github.com/global-robot-index/robot-models@'
             '4841d492771d551ad721ea1221779d37445d0dc1:'

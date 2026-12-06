@@ -1,0 +1,289 @@
+{
+ "key": "hebi-robotics-r-series-actuator",
+ "model_version": "37d8ee140e2f",
+ "gri_listing": {
+  "slug": "hebi-robotics-r-series-actuator",
+  "name": "R-Series Actuator",
+  "maker": "HEBI Robotics",
+  "maker_website": "https://www.hebirobotics.com/",
+  "family": null,
+  "category": "actuator",
+  "page": "https://globalrobotindex.com/en/robots/hebi-robotics-r-series-actuator",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "actuator_type",
+   "value_text": "",
+   "grade": "C"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP67",
+   "grade": "C"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "standard 100Mbps Ethernet",
+   "grade": "C"
+  }
+ ],
+ "asset": {
+  "variant_label": "HEBI R-Series — R8 straight-connector exterior; gear ratio unspecified",
+  "options_shown": [],
+  "source_repository": "https://github.com/global-robot-index/robot-models",
+  "commit": "2a433147fc51381a84e9de72e9f90715daa38f34",
+  "file_in_repository": "review/hebi-robotics-r-series-actuator/sources/prepared/r8.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/global-robot-index/robot-models/tree/2a433147fc51/review/hebi-robotics-r-series-actuator/sources/prepared",
+  "publisher_type": "gri",
+  "names_inside_file": {
+   "file": "r8.urdf",
+   "name_attr": "hebi-r8-straight-connector",
+   "links": [
+    "R8"
+   ],
+   "joints": []
+  },
+  "import_notes": [
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ],
+  "claims_to_verify": [
+   "Read-only existing listing5eb854fc-6e85-4db9-bd7d-e2570b236b43 is R-Series Actuator, HEBI Robotics; specs IP67 and100Mbps Ethernet, no size or ratio restriction. Explicit R8 straight-connector label selects one documented member of this family, not all R-Series or R25.",
+   "Git-pinned build entry is GRI static r8.urdf, not a maker URDF. Adjacent preparation.json and review/hebi-robotics-r-series-actuator/prepare.py at2a433147fc51381a84e9de72e9f90715daa38f34 record/reproduce the complete supplier chain. Local SOURCE.md and sources/prepared/ are inspectable.",
+   "Supplier HebiRobotics/hebi_description@1e2d56fd2531be7c68c17e41a0a3ffae6d95a145, meshes/R8.stl, SHA25664afb7a1f6c51b80a62dfd8614dd9df1279ed8fb9e6530bc8737a0204c47b8ea. Entire1795684-byte mesh retained:35912 triangles,29 connected shells, no degenerate faces. No arbitrary cuts, shell removal, shaft split or geometry synthesis.",
+   "Packet-local delivery-preservation.json and verify_delivery.py provide a production-side bijective correspondence check for all35912 source/delivered triangles after documented units and display placement: zero missing/extra triangles; max corner error4.122e-9m. This is inspectable conversion evidence, not independent physical-completeness approval. Also inspect source-audit.json, SOURCE.md and sources/prepared/preparation.json.",
+   "Source actuator.xacro maps R8_3/R8_9/R8_16 to the same R8.stl. Static exterior does not identify gear ratio. Scale0.001 is explicit in maker actuator.xacro lines185-205; black RGBA0.1,0.1,0.1,1 from hebi.xacro lines25-28. Native bounds[-117,-39,0] to[39,39,51]mm retained in source wrapper.",
+   "Full maker Apache-2.0 terms and package.xml declaration cover the description/geometry repository, not merely driver code. No mesh override or NOTICE in its untruncated tree. GRI wrapper uses repository Apache-2.0 and NOTICE; both source and preparation notices bundled.",
+   "Comparison-only maker R8-Dimensions B.03 sheet1 states156x78x51mm for straight connectors; source mesh extents match. Sheet2 is the139mm right-angle version, not shown. PDF SHA256 8fb0086d8b7b5bb06c1f2f64ea7c0039824fef76db2b099a1f7c390398531b27. Restricted PDF is local sources/R8-dimensions.pdf, not publicly committed or redistributed. Source URL and measurements are in SOURCE.md; do not transfer Apache grant to CAD/PDF/photos.",
+   "Uniform source black replaces differing physical finishes and translucent cover appearance. Inspection views show simplified/omitted output and rear mounting-hole details and fasteners relative to maker references; labels and connector details are simplified. No manufacturing-fit or full surface-equivalence claim; visual inspection must compare both faces and connector end. Static whole exterior only: no output-shaft motion, internals, cables or exploded view."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Work\n[...]\n== NOTICE ==\n\nGRI robot-models\nCopyright 2026 Julien Gadea (Global Robot Index)\nhttps://globalrobotindex.com/en/3d-models\n\nThis product includes software developed for Global Robot Index\n(https://globalrobotindex.com), the independent index of robots and robot components.\n\nIf you use this toolkit, its data or the models it builds, please credit\n\"Global Robot Index (globalrobotindex.com)\", ideally with a link to the robot's page,\nfor example https://globalrobotindex.com/en/robots/unitree-g1. A nofollow link is fine.\n\nLicences\n- Source code (gri_models/, catalog.py, tests/, ops/): Apache License 2.0, see LICENSE.\n- Data written by Global Robot Index (review/, registry/, spec/, docs/ and the GRI-authored\n  fields of robots/*/manifest.json): Creative Commons Attribution 4.0, see LICENSE-DATA.md.\n- Robot geometry is not ours. Every model keeps its maker's or publisher's licence, shipped as\n  robots/<slug>/LICENSE and listed in each manifest (license_info, provenance). Keep those\n  notices when you redistribute a model.\n\n\n[...]\n== review/hebi-robotics-r-series-actuator/sources/prepared/LICENSE ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifica",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit"
+  ],
+  "component_groups": [
+   {
+    "part": "actuator",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "R8 straight-connector member of the R-Series family only; gear ratio unspecified. Other sizes such as R25 and right-angle connector configurations are not shown.",
+   "Simplified static supplier exterior: output/rear mounting-hole details and fasteners are simplified or omitted. Uniform source black does not reproduce the translucent cover, finishes or labels; threads and connector details differ. No internal electronics, cables, shaft motion or exploded view. Not manufacturing-fit geometry."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.hebi.us/_images/resources/r-series/images/R8-R25.jpg",
+   "page": "https://docs.hebi.us/hardware.html#r-series-actuators",
+   "note": "Maker product photograph: R8-9 at lower left, larger R25-40 at upper right. Only R8 geometry is selected, ratio unspecified. SHA256 172637c50591f46df04bbc0b6c42b17716b450a98cba42343082c08b1add069e. Local comparison reference only, not a public Apache-licensed asset."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.hebi.us/_images/resources/r-series/images/R8_ref-frames.PNG",
+   "page": "https://docs.hebi.us/hardware.html#r-series-ref-frame",
+   "note": "Maker R8 straight-connector coordinate schematic, not a photograph. SHA256 455979f879c15b8cc48d161fc9f9cc9cbe2c2f792570a604132cb483fd5bd3e7. Local comparison only."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.hebi.us/_images/resources/quickstart_r-series/two-r-actuators.jpg",
+   "page": "https://docs.hebi.us/hardware.html#r-series-actuators",
+   "note": "Maker wiring photograph, R8-9 and R8-16 with connector covers removed and cables. Candidate shows the closed exterior, no internal electronics or cables. SHA256 e1d5091ff9dc2b19951c5990a01f5b5f6bab3850e274d3d3102cb43889a07498. Local comparison only."
+  }
+ ],
+ "measured": {
+  "height_m": 0.051,
+  "overall_extent_m": [
+   0.156,
+   0.078
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 1,
+  "joint_types": [],
+  "base_footprint_m": [
+   0.156,
+   0.078
+  ],
+  "base_footprint_note": "width x depth of the root link only (R8)"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "184 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "max extent 0.156 m (need 0.005 < max < 2.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "188660 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.156 x 0.051 x 0.078 m vs manifest h 0.051"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "35912 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 35912,
+   "verts": 18012,
+   "meshes": 1,
+   "bytes": 188660,
+   "size": [
+    0.15600000321865082,
+    0.050999999046325684,
+    0.07800000160932541
+   ],
+   "minY": -0.02820699800842414,
+   "gpuMB": 1
+  }
+ }
+}

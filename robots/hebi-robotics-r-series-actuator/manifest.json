@@ -1,0 +1,163 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "hebi-robotics-r-series-actuator",
+ "robot": "hebi-robotics-r-series-actuator",
+ "asset": false,
+ "options": [],
+ "category": "actuator",
+ "variant": "HEBI R-Series — R8 straight-connector exterior; gear ratio unspecified",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 1,
+  "faces": 35912,
+  "bytes": 188660
+ },
+ "height_m": 0.051,
+ "size_m": [
+  0.156,
+  0.078,
+  0.051
+ ],
+ "faces": 35912,
+ "bytes": 188660,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "R8",
+   "part": "actuator",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0076,
+    0.0197,
+    0.0
+   ],
+   "faces": 35912
+  }
+ ],
+ "parts": [
+  {
+   "part": "actuator",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    0.0076,
+    0.0197,
+    0.0
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "global-robot-index/robot-models / prepared",
+ "source_url": "https://github.com/global-robot-index/robot-models/tree/2a433147fc51/review/hebi-robotics-r-series-actuator/sources/prepared",
+ "license": "Apache-2.0: Apache License",
+ "provenance": {
+  "repository": "https://github.com/global-robot-index/robot-models",
+  "commit": "2a433147fc51381a84e9de72e9f90715daa38f34",
+  "file": "review/hebi-robotics-r-series-actuator/sources/prepared/r8.urdf",
+  "format": "urdf",
+  "author": "HEBI Robotics (complete R8 mesh); Global Robot Index (static URDF preparation)",
+  "origin": "gri",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-06T18:27:41Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "R8 straight-connector member of the R-Series family only; gear ratio unspecified. Other sizes such as R25 and right-angle connector configurations are not shown.",
+   "zh": "仅展示R系列中的R8直出连接器型号外观，减速比未指定；不代表R25等其他尺寸或直角连接器配置。"
+  },
+  {
+   "en": "Simplified static supplier exterior: output/rear mounting-hole details and fasteners are simplified or omitted. Uniform source black does not reproduce the translucent cover, finishes or labels; threads and connector details differ. No internal electronics, cables, shaft motion or exploded view. Not manufacturing-fit geometry.",
+   "zh": "供应商简化静态外观模型：输出端和背面的安装孔细节及紧固件被简化或省略。统一黑色不还原半透明罩、表面处理或标签；螺纹及连接器细节与实物不同。不展示内部电子元件、线缆、轴运动或爆炸图，不保证制造配合精度。"
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "184 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "max extent 0.156 m (need 0.005 < max < 2.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}
