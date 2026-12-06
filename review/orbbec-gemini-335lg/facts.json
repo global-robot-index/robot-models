@@ -1,0 +1,375 @@
+{
+ "key": "orbbec-gemini-335lg",
+ "model_version": "73609b43322c",
+ "gri_listing": {
+  "slug": "orbbec-gemini-335lg",
+  "name": "Gemini 335Lg",
+  "maker": "Orbbec",
+  "maker_website": "https://www.orbbec.com",
+  "family": "Gemini 335",
+  "category": "other-component",
+  "page": "https://globalrobotindex.com/en/robots/orbbec-gemini-335lg",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "power_w",
+   "value_num": 7.5,
+   "unit": "W",
+   "grade": "C"
+  },
+  {
+   "field_key": "component_type",
+   "value_text": "Depth+RGB cameras",
+   "grade": "B"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP65",
+   "grade": "B"
+  },
+  {
+   "field_key": "depth_range_m",
+   "value_text": "0.17m to 20m",
+   "unit": "m",
+   "grade": "D"
+  },
+  {
+   "field_key": "fov_horizontal_deg",
+   "value_num": 90.0,
+   "unit": "deg",
+   "grade": "D"
+  },
+  {
+   "field_key": "fov_vertical_deg",
+   "value_num": 65.0,
+   "unit": "deg",
+   "grade": "D"
+  },
+  {
+   "field_key": "max_depth_range_m",
+   "value_num": 65.0,
+   "unit": "m",
+   "grade": "D"
+  },
+  {
+   "field_key": "max_cable_length_gmsl2_m",
+   "value_num": 15.0,
+   "unit": "m",
+   "grade": "D"
+  },
+  {
+   "field_key": "max_cable_length_usb_m",
+   "value_num": 3.0,
+   "unit": "m",
+   "grade": "D"
+  },
+  {
+   "field_key": "bandwidth_gbps",
+   "value_num": 6.0,
+   "unit": "Gbps",
+   "grade": "D"
+  },
+  {
+   "field_key": "max_devices_sync",
+   "value_num": 16.0,
+   "grade": "D"
+  },
+  {
+   "field_key": "max_operating_hours_per_day",
+   "value_num": 16.0,
+   "unit": "h",
+   "grade": "D"
+  },
+  {
+   "field_key": "certifications",
+   "value_text": "EN61000-6-2 and EN61000-6-4",
+   "grade": "D"
+  }
+ ],
+ "asset": {
+  "variant_label": "Gemini 335Lg — static source exterior; geometry audit hold",
+  "options_shown": [],
+  "source_repository": "https://github.com/orbbec/OrbbecSDK_ROS2",
+  "commit": "ffba347cadc96d0457a91af59fc06cdf86052728",
+  "file_in_repository": "orbbec_description/urdf/test_gemini_335_Lg.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/orbbec/OrbbecSDK_ROS2/tree/ffba347cadc9/orbbec_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "test_gemini_335_Lg.urdf.xacro",
+   "name_attr": "gemini_335_Lg",
+   "links": [
+    "camera_link",
+    "camera_bottom_screw_frame",
+    "camera_left_ir_frame",
+    "camera_left_ir_optical_frame",
+    "camera_color_frame",
+    "camera_color_optical_frame",
+    "camera_right_ir_frame",
+    "camera_right_ir_optical_frame",
+    "camera_imu_frame",
+    "camera_depth_frame",
+    "base_link"
+   ],
+   "joints": [
+    "camera_bottom_screw_joint (fixed)",
+    "camera_left_ir_joint (fixed)",
+    "camera_left_ir_optical_joint (fixed)",
+    "camera_color_joint (fixed)",
+    "camera_color_optical_joint (fixed)",
+    "camera_right_ir_joint (fixed)",
+    "camera_right_ir_optical_joint (fixed)",
+    "camera_imu_joint (fixed)",
+    "camera_depth_joint (fixed)",
+    "base_link_to_camera_link (fixed)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ],
+  "claims_to_verify": [
+   "Exact published DB slug orbbec-gemini-335lg and queue identity checked read-only. Maker Gemini 335Lg page specifies W x H x D = 124 x 29 x 36 mm. DB snapshot, maker-page capture, mesh SHA-256s, transforms/materials and dimension comparison are retained in review/orbbec-gemini-335lg/sources/.",
+   "The maker test_gemini_335_Lg wrapper explicitly includes gemini_335_Lg.urdf.xacro. Shared 335/336 and 335L/336L descriptions are upstream mappings, not a claim that distinct retail variants have identical exterior details or optics.",
+   "Root Apache-2.0 and the orbbec_description package Apache-2.0 declaration cover the official description/meshes; no asset carve-out found. Root NOTICE and both Xacro files are reproduced in LICENSE, retaining the original SolidWorks exporter metadata, including Stephen Brawner where present, without asserting CAD authorship.",
+   "Source STL coordinates are imported in metres with original Xacro transforms and RGBA materials. No dimension-fitting scale, mesh deletion, transform correction or invented internal geometry. Frame-named meshes include real-looking optical/housing geometry and sometimes additional open planar fragments; names are not removal proof.",
+   "Hold: source W/H/D envelope 124.0223/29.0289/36.0001 mm agrees closely with maker dimensions. Source retains duplicated optical-frame lens geometry and an IMU mesh mixing a cuboid, four open triangles and a small disconnected fragment; no whole frame is safe to omit based on its name. CAD materials are not verified physical finishes."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Work\n[...]\n== NOTICE ==\n\nThis project uses code from the following third-party projects, listed here\nwith the full text of their respective licenses.\n\nJSON for Modern C++ (BSD 2 Clause) - https://github.com/nlohmann/json\n\n[...]\n===============================================================================\nMIT License \n\nCopyright (c) 2013-2022 Niels Lohmann\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\nMagic Enum C++ (MIT License) - https://github.com/Neargye/magic_enum\n\n[...]\n===============================================================================\nMIT License\n\nCopyright (c) 2019 - 2022 Daniil Goncharov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n\n[...]\n== orbbec_description/package.xml ==\n\n<?xml version=\"1.0\"?>\n<?xml-model href=\"http://download.ros.org/schema/package_format3.xsd\" schematypens=\"http://www.w3.org/2001/XMLSchema\"?>\n<package format=\"3\">\n  <name>orbbec_description</name>\n  <version>2.10.7</version>\n  <description>TODO: Package description</description>\n  <maintainer email=\"yalian@orbbec.com\">yalian</maintainer>\n  <license>Apache-2.0</license>\n\n  <buildtool_depend>ament_cmake</buildtool_depend>\n\n  <exec_depend>ament_index_python</exec_depend>\n  <exec_depend>launch</exec_depend>\n  <exec_depend>launch_ros</exec_depend>\n  <exec_depend>robot_state_publisher</exec_depend>\n  <exec_depend>rviz2</exec_depend>\n  <exec_depend>xacro</exec_depend>\n\n  <test_depend>ament_lint_auto</test_depend>\n  <test_depend>ament_lint_common</test_depend>\n\n  <export>\n    <build_type>ament_cmake</build_type>\n  </export>\n</package>\n\n\n[...]\n== orbbec_description/urdf/test_gemini_335_Lg.urdf.xacro ==\n\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com)\n     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578\n     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->\n<robot name=\"gemini_335_Lg\" xmlns:xacro=\"http://ros.org/wiki/xacro\">\n    <xacro:include filename=\"gemini_335_Lg.urdf.xacro\"/>\n    <!-- Define a virtual root link -->\n  <link name=\"base_link\"/>\n\n  <!-- Connect the virtual root to the actual base link -->\n  <joint name=\"base_link_to_camera_link\" type=\"fixed\">\n    <parent link=\"base_link\"/>\n    <child link=\"camera_link\"/>\n    <origin xyz=\"0.0117149999999995 0.0475 0.0143111800025738\" rpy=\"0 0 0\"/>\n  </joint>\n</robot>\n\n\n[...]\n== orbbec_description/urdf/gemini_335_Lg.urdf.xacro ==\n\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by\nStephen Brawner (brawner@gmail.com)\n     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578\n     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->\n<robot xmlns:xacro=\"http://ros.org/wiki/xacro\" name=\"gemini_335_Lg\">\n    <xacro:property name=\"mesh_path\" value=\"package://orbbec_description/meshes/gemini335Lg/\" />\n\n    <link\n    name=\"camera_link\">\n    <inertial>\n      <origin\n        xyz=\"-0.00289247601040677 -0.0017677758607654 0.0142809419586764\"\n        rpy=\"0 0 0\" />\n      <mass\n        value=\"0.0325749377048239\" />\n      <inertia\n        ixx=\"4.2090908565379E-05\"\n        ixy=\"-6.50624838746019E-07\"\n        ixz=\"-2.08039071582348E-08\"\n        iyy=\"4.19290333002548E-06\"\n        iyz=\"1.26504526469951E-07\"\n        izz=\"4.0397995330315E-05\" />\n    </inertial>\n    <visual>\n      <origin\n        xyz=\"-0.0117149999999995 -0.0475 -0.0143111800025738\"\n        rpy=\"0 0 0\" />\n      <geometry>\n        <mesh\n          filename=\"${mesh_path}base_link.STL\" />\n      </geometry>\n      <material\n        name=\"\">\n        <color\n          rgba=\"0.749019607843137 0.576470588235294 0.631372549019608 1\" />\n      </material>\n    </visual>\n    <collision>\n      <origin\n        xyz=\"-0.0117149999999995 -0.0475 -0.0143111800025738\"\n        rpy=\"0 0 0\" />\n      <geometry>\n        <mesh\n          filename=\"${mesh_path}base_link.STL\" />\n      </geometry>\n    </collision>\n  </link>\n  <link\n    name=\"camera_bottom_screw_frame\">\n    <inertial>\n      <origin\n        xyz=\"-0.000509549530802827 -0.000723575304053956 0.0135324058538218\"\n        rpy=\"0 0 0\" />\n      <mass\n        value=\"0.00667731245337829\" />\n      <inertia\n        ixx=\"6.28717759812297E-06\"\n        ixy=\"-2.63093402952502E-08\"\n        ixz=\"-3.24406818500365E-10\"\n        iyy=\"3.46547116520772E-07\"\n        iyz=\"9.65620190743408E-08\"\n        izz=\"5.98310336335606E-06\" />\n    </inertial>\n    <visual>\n      <origin\n        xyz=\"0 0 0\"\n        rpy=\"0 0 0\" />\n      <geometry>\n        <mesh\n          filename=\"${mesh_path}camera_bottom_screw_frame.STL\" />\n      </geometry>\n      <material\n        name=\"\">\n        <color\n          rgba=\"0.792156862745098 0.819607843137255 0.933333333333333 1\" />\n      </material>\n    </visual>\n    <collision>\n      <origin\n        xyz=\"0 0 0\"\n        rpy=\"0 0 0\" />\n      <geom",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit"
+  ],
+  "component_groups": [
+   {
+    "part": "body",
+    "components": 10
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Static source exterior candidate only. Joint animation, exploded view and internals are disabled. Zero animated joints does not mean zero physical optics, sensors or electronics. Source CAD colours are not verified retail finishes.",
+   "Hold: source W/H/D envelope 124.0223/29.0289/36.0001 mm agrees closely with maker dimensions. Source retains duplicated optical-frame lens geometry and an IMU mesh mixing a cuboid, four open triangles and a small disconnected fragment; no whole frame is safe to omit based on its name. CAD materials are not verified physical finishes."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://new-orbbec3d-s3.s3.amazonaws.com/wp-content/uploads/2024/10/21010645/Gemini-335lg20241021.png",
+   "page": "https://www.orbbec.com/gemini-335lg/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://opengraph.githubassets.com/65a0dec0a17fbec27b9b8acaed546c7a4b69eb672e3fe9740709a8b6be8bece0/orbbec/OrbbecSDK_ROS2",
+   "page": "https://github.com/orbbec/OrbbecSDK_ROS2/tree/ffba347cadc96d0457a91af59fc06cdf86052728/orbbec_description",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/3w1bMeUvSKs/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=3w1bMeUvSKs",
+   "note": "thumbnail of the video 'Gemini 335Lg  Unboxing &Quick Start with AGX Orin DK' (Orbbec, official channel); may show other robots, people or a mock-up"
+  },
+  {
+   "file": "refs/04-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/SVvlal9IDoI/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=SVvlal9IDoI",
+   "note": "thumbnail of the video 'Orbbec Gemini 335L Unboxing Video' (Orbbec, official channel); may show other robots, people or a mock-up"
+  }
+ ],
+ "measured": {
+  "height_m": 0.029,
+  "overall_extent_m": [
+   0.036,
+   0.124
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 10,
+  "joint_types": [],
+  "base_footprint_m": [
+   0.036,
+   0.124
+  ],
+  "base_footprint_note": "width x depth of the root link only (camera_link)"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "10 nodes in GLB, 10 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "716 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "max extent 0.124 m (need 0.005 < max < 2.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "733448 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "10 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.036 x 0.029 x 0.124 m vs manifest h 0.029"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": false,
+    "level": "block",
+    "detail": "28596 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "172867 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "10 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "4.8 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 172867,
+   "verts": 86295,
+   "meshes": 10,
+   "bytes": 733448,
+   "size": [
+    0.036000125110149384,
+    0.029028913006186485,
+    0.12402230501174927
+   ],
+   "minY": -0.0017265440907065048,
+   "gpuMB": 4.8
+  }
+ }
+}

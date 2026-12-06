@@ -10,8 +10,7 @@
     "held_asset_rights": 4,
     "manufacturer_source_requested": 30,
     "existing_permission_or_identity_request": 34,
-    "held_source_geometry": 4,
-    "in_independent_review": 6,
+    "held_source_geometry": 10,
     "duplicate_reconciliation": 1
   },
   "listings": [
@@ -15205,9 +15204,9 @@
       "name": "Gemini 2",
       "manufacturer": "Orbbec",
       "category": "lidar",
-      "status": "in_independent_review",
+      "status": "held_source_geometry",
       "source": null,
-      "blocker": "Official licensed source converted; visual/evidence review running with duplicate/planar geometry retained and dimensional differences disclosed.",
+      "blocker": "Visual review resumed after quota recovery on 2026-12-06 and failed for optical overlaps/fragments or missing exterior features. No publication. Independent source-versus-conversion diagnosis running; no guessed component removal. See saved visual review defects.",
       "outreach": null
     },
     {
@@ -15215,9 +15214,9 @@
       "name": "Gemini 2 L",
       "manufacturer": "Orbbec",
       "category": "lidar",
-      "status": "in_independent_review",
+      "status": "held_source_geometry",
       "source": null,
-      "blocker": "Official licensed source converted; visual/evidence review running with duplicate/planar geometry retained and dimensional differences disclosed.",
+      "blocker": "Visual review resumed after quota recovery on 2026-12-06 and failed for optical overlaps/fragments or missing exterior features. No publication. Independent source-versus-conversion diagnosis running; no guessed component removal. See saved visual review defects.",
       "outreach": null
     },
     {
@@ -15255,9 +15254,9 @@
       "name": "Gemini 335L",
       "manufacturer": "Orbbec",
       "category": "other-component",
-      "status": "in_independent_review",
+      "status": "held_source_geometry",
       "source": null,
-      "blocker": "Official licensed source converted; visual/evidence review running with duplicate/planar geometry retained and dimensional differences disclosed.",
+      "blocker": "Visual review resumed after quota recovery on 2026-12-06 and failed for optical overlaps/fragments or missing exterior features. No publication. Independent source-versus-conversion diagnosis running; no guessed component removal. See saved visual review defects.",
       "outreach": null
     },
     {
@@ -15265,9 +15264,9 @@
       "name": "Gemini 335Le",
       "manufacturer": "Orbbec",
       "category": "other-component",
-      "status": "in_independent_review",
+      "status": "held_source_geometry",
       "source": null,
-      "blocker": "Official licensed source converted; visual/evidence review running with duplicate/planar geometry retained and dimensional differences disclosed.",
+      "blocker": "Visual review resumed after quota recovery on 2026-12-06 and failed for optical overlaps/fragments or missing exterior features. No publication. Independent source-versus-conversion diagnosis running; no guessed component removal. See saved visual review defects.",
       "outreach": null
     },
     {
@@ -15275,9 +15274,9 @@
       "name": "Gemini 335Lg",
       "manufacturer": "Orbbec",
       "category": "other-component",
-      "status": "in_independent_review",
+      "status": "held_source_geometry",
       "source": null,
-      "blocker": "Official licensed source converted; visual/evidence review running with duplicate/planar geometry retained and dimensional differences disclosed.",
+      "blocker": "Visual review resumed after quota recovery on 2026-12-06 and failed for optical overlaps/fragments or missing exterior features. No publication. Independent source-versus-conversion diagnosis running; no guessed component removal. See saved visual review defects.",
       "outreach": null
     },
     {
@@ -15295,9 +15294,9 @@
       "name": "Gemini 336L",
       "manufacturer": "Orbbec",
       "category": "lidar",
-      "status": "in_independent_review",
+      "status": "held_source_geometry",
       "source": null,
-      "blocker": "Official licensed source converted; visual/evidence review running with duplicate/planar geometry retained and dimensional differences disclosed.",
+      "blocker": "Visual review resumed after quota recovery on 2026-12-06 and failed for optical overlaps/fragments or missing exterior features. No publication. Independent source-versus-conversion diagnosis running; no guessed component removal. See saved visual review defects.",
       "outreach": null
     },
     {

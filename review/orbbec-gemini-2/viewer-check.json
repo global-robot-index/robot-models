@@ -1,0 +1,107 @@
+{
+ "checks": [
+  {
+   "id": "loads",
+   "ok": true,
+   "level": "block",
+   "detail": "516904 bytes"
+  },
+  {
+   "id": "nodes-present",
+   "ok": true,
+   "level": "block",
+   "detail": "9 meshes; missing none; orphan meshes 0"
+  },
+  {
+   "id": "unique-ids",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "finite-geometry",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "vertex-colours",
+   "ok": true,
+   "level": "block",
+   "detail": "0 meshes use their material colour (no COLOR_0)"
+  },
+  {
+   "id": "scale-matches-manifest",
+   "ok": true,
+   "level": "block",
+   "detail": "GLB 0.030 x 0.025 x 0.089 m vs manifest h 0.025"
+  },
+  {
+   "id": "grounded",
+   "ok": true,
+   "level": "block",
+   "detail": "lowest point y=0.0000 m"
+  },
+  {
+   "id": "centred",
+   "ok": true,
+   "level": "warn",
+   "detail": "centre x=0.000 z=0.000"
+  },
+  {
+   "id": "duplicate-geometry",
+   "ok": false,
+   "level": "block",
+   "detail": "21468 faces in meshes duplicated at the same place"
+  },
+  {
+   "id": "face-budget",
+   "ok": true,
+   "level": "block",
+   "detail": "123520 faces (budget 250000)"
+  },
+  {
+   "id": "draw-calls",
+   "ok": true,
+   "level": "block",
+   "detail": "9 meshes (budget 400)"
+  },
+  {
+   "id": "selectable",
+   "ok": true,
+   "level": "block",
+   "detail": "0 meshes outside any part; empty parts none"
+  },
+  {
+   "id": "rest-is-original",
+   "ok": true,
+   "level": "block",
+   "detail": "max deviation 0.00e+0"
+  },
+  {
+   "id": "explode-reversible",
+   "ok": true,
+   "level": "block",
+   "detail": "return-to-rest deviation 0.00e+0"
+  },
+  {
+   "id": "mobile-memory",
+   "ok": true,
+   "level": "block",
+   "detail": "3.5 MB estimated GPU buffers"
+  }
+ ],
+ "stats": {
+  "faces": 123520,
+  "verts": 61678,
+  "meshes": 9,
+  "bytes": 516904,
+  "size": [
+   0.030154721811413765,
+   0.025024697184562683,
+   0.08942684531211853
+  ],
+  "minY": -0.001410552071632155,
+  "gpuMB": 3.5
+ }
+}

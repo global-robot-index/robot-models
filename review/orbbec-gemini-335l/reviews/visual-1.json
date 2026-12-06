@@ -1,0 +1,115 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "30f002aafea5",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_db5422f35ffeO42cIb2YC7KT2B",
+ "started": "2026-12-06T09:44:43Z",
+ "seconds": 17,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/left.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "fail",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The rounded bar housing and arrangement of end cameras and central optics match the product family shown in refs/01-maker.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The elongated housing and spacing of the main optical features are broadly consistent with the maker image."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "Not applicable to this camera; no limbs or wheels are expected."
+   },
+   "completeness": {
+    "result": "uncertain",
+    "note": "The main housing and optical positions are present, but the central features are simplified relative to refs/01-maker.jpg; the visible evidence does not establish whether all physical optical components are represented."
+   },
+   "attachment": {
+    "result": "fail",
+    "note": "Flat fragments project out of the optical features in perspective.png and left.png rather than forming part of the camera exterior."
+   },
+   "mesh_quality": {
+    "result": "fail",
+    "note": "Large flat, open-looking fragments protrude from the lenses in perspective.png and left.png. The supplied duplicate-geometry test also reports coincident faces, although their visual effect is not independently clear in these renders."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "Flat grey is acceptable for this engineering description; the visitor text cautions that source CAD colours are not verified retail finishes."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "The single body label in parts.png reasonably describes the camera assembly, although it does not distinguish individual optical components."
+   },
+   "exploded_view": {
+    "result": "uncertain",
+    "note": "No exploded view is shown; the supplied viewer settings say it is disabled."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "No added motors, boards or other internal hardware are visible; the projecting fragments look like geometry artifacts rather than internal components."
+   }
+  },
+  "defects": [
+   {
+    "severity": "critical",
+    "issue": "Flat, nonphysical fragments protrude from and obscure the optical features. The visitor text acknowledges open fragments and a geometry audit hold, but they remain prominent broken geometry in the assembled model.",
+    "where": "renders/perspective.png and renders/left.png",
+    "fix_hint": "Audit the source meshes and remove or suppress confirmed annotation fragments without deleting physical lens geometry; verify the corrected model in multiple views."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/left.png",
+   "refs/01-maker.jpg"
+  ],
+  "summary": "The camera family is recognizable, but prominent protruding mesh fragments prevent publication; completeness and the disabled exploded view cannot be fully assessed."
+ },
+ "raw": "{\"verdict\":\"fail\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The rounded bar housing and arrangement of end cameras and central optics match the product family shown in refs/01-maker.jpg.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The elongated housing and spacing of the main optical features are broadly consistent with the maker image.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"Not applicable to this camera; no limbs or wheels are expected.\"},\"completeness\":{\"result\":\"uncertain\",\"note\":\"The main housing and optical positions are present, but the central features are simplified relative to refs/01-maker.jpg; the visible evidence does not establish whether all physical optical components are represented.\"},\"attachment\":{\"result\":\"fail\",\"note\":\"Flat fragments project out of the optical features in perspective.png and left.png rather than forming part of the camera exterior.\"},\"mesh_quality\":{\"result\":\"fail\",\"note\":\"Large flat, open-looking fragments protrude from the lenses in perspective.png and left.png. The supplied duplicate-geometry test also reports coincident faces, although their visual effect is not independently clear in these renders.\"},\"materials\":{\"result\":\"pass\",\"note\":\"Flat grey is acceptable for this engineering description; the visitor text cautions that source CAD colours are not verified retail finishes.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"The single body label in parts.png reasonably describes the camera assembly, although it does not distinguish individual optical components.\"},\"exploded_view\":{\"result\":\"uncertain\",\"note\":\"No exploded view is shown; the supplied viewer settings say it is disabled.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"No added motors, boards or other internal hardware are visible; the projecting fragments look like geometry artifacts rather than internal components.\"}},\"defects\":[{\"severity\":\"critical\",\"issue\":\"Flat, nonphysical fragments protrude from and obscure the optical features. The visitor text acknowledges open fragments and a geometry audit hold, but they remain prominent broken geometry in the assembled model.\",\"where\":\"renders/perspective.png and renders/left.png\",\"fix_hint\":\"Audit the source meshes and remove or suppress confirmed annotation fragments without deleting physical lens geometry; verify the corrected model in multiple views.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/left.png\",\"refs/01-maker.jpg\"],\"summary\":\"The camera family is recognizable, but prominent protruding mesh fragments prevent publication; completeness and the disabled exploded view cannot be fully assessed.\"}",
+ "sandbox": true,
+ "listing_sha": "c022ddf1095c",
+ "evidence_basis": "ac7715b1dcfc"
+}

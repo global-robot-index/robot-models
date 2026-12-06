@@ -1,0 +1,21 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "04a15681b7e2",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_dbf1a8e66ffeoah3EhFmoZMn0N",
+ "started": "2026-12-04T11:51:48Z",
+ "seconds": 3,
+ "tools_used": [],
+ "tool_log": [],
+ "errors": [
+  "ChatGPT usage limit reached. Check ChatGPT Settings → Usage for details."
+ ],
+ "result": null,
+ "raw": "",
+ "invalid": "required files not opened: facts.json",
+ "sandbox": true,
+ "listing_sha": "d3d6c30f894e",
+ "evidence_basis": "b354682ca4e9"
+}
