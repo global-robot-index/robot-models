@@ -82,6 +82,16 @@ def test_real_preparation_and_closed_dependencies(tmp_path):
     assert manifest['tessellation']['zero_area_triangles_retained'] == 4
     assert manifest['units'] == {'source': 'm', 'ocp': 'mm', 'mesh': 'm', 'export_scale': 0.001}
     assert manifest['placement']['shape_location_matrix_mm'] == [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0]]
+    # A valid STEP with an unexpected geometric fingerprint must fail before writing.
+    rejected = tmp_path / 'rejected-shape'
+    code = ('import runpy; from pathlib import Path; '
+            f'm = runpy.run_path({str(ROOT / "ops/prepare_el05.py")!r}); '
+            'm["prepare"].__globals__["FINGERPRINT"] = "0" * 64; '
+            f'm["prepare"](Path({str(source / "a3-CAD.step")!r}), '
+            f'Path({str(source / "edulite-LICENSE")!r}), Path({str(rejected)!r}))')
+    failure = subprocess.run([python, '-c', code], capture_output=True, text=True)
+    assert failure.returncode != 0 and 'hash mismatch' in failure.stderr
+    assert not rejected.exists()
     # Even if a manifest's hash is updated, reject a changed scale or external mesh dependency.
     original = (package / 'el05.urdf').read_text()
     for altered in (original.replace('el05.stl', '../outside.stl'),
@@ -91,3 +101,36 @@ def test_real_preparation_and_closed_dependencies(tmp_path):
         (package / 'preparation.json').write_bytes(prep.encoded(manifest))
         with pytest.raises(ValueError, match='URDF/units/closure'):
             prep.verify_closure(package)
+
+
+def test_candidate_real_file_provenance_and_standard_import():
+    from catalog import CATALOG
+    from gri_models.importers import urdf
+    from gri_models.policy import modes
+
+    entries = [e for e in CATALOG if e['gri'] == 'robstride-edulite-05']
+    assert len(entries) == 1
+    entry = entries[0]
+    assert entry['src'] == ('git:https://github.com/global-robot-index/robot-models@'
+                            'fe3abd67dae27850a0cef7e8a52e09bbea55ef3c:'
+                            'review/robstride-edulite-05/sources/prepared/el05.urdf')
+    assert entry['origin'] == 'gri' and 'RobStride (STEP geometry)' in entry['author']
+    assert entry['license'] == 'Apache-2.0 AND MIT'
+    package = ROOT / 'review/robstride-edulite-05/sources/prepared'
+    assert prep.verify_closure(package)['zero_area_triangles_float32'] == 4
+    manifest = json.loads((package / 'preparation.json').read_bytes())
+    assert manifest['converter']['sha256'] == prep.sha((ROOT / 'ops/prepare_el05.py').read_bytes())
+    for notice in entry['license_file']:
+        assert (ROOT / notice).is_file()
+    ir = urdf.load(package / 'el05.urdf')
+    assert len(ir.bodies) == 1 and not ir.joints
+    piece = ir.bodies[0].pieces[0]
+    assert len(piece.f) == 205508
+    triangles = piece.v[piece.f]
+    area = np.linalg.norm(np.cross(triangles[:, 1] - triangles[:, 0],
+                                   triangles[:, 2] - triangles[:, 0]), axis=1)
+    assert np.count_nonzero(area == 0) == 4
+    assert np.allclose(np.r_[piece.v.min(axis=0), piece.v.max(axis=0)] * 1000, prep.BOUNDS_MM, atol=0.025)
+    assert entry['opts']['explode'] == 0 and entry['opts']['motion'] == r'(?!)'
+    assert not entry['opts']['internals']
+    assert [m for m in modes(3, 1, 0, False) if m != 'explode'] == ['orbit']

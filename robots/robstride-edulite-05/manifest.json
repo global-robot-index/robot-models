@@ -1,0 +1,163 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "robstride-edulite-05",
+ "robot": "robstride-edulite-05",
+ "asset": false,
+ "options": [],
+ "category": "actuator",
+ "variant": "EduLite 05 — supplier-simplified static exterior; hardware revision unmarked",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 1,
+  "faces": 205508,
+  "bytes": 973764
+ },
+ "height_m": 0.047,
+ "size_m": [
+  0.046,
+  0.046,
+  0.047
+ ],
+ "faces": 205508,
+ "bytes": 973764,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "EL05_L5",
+   "part": "actuator",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0018,
+    0.0297,
+    -0.0003
+   ],
+   "faces": 205508
+  }
+ ],
+ "parts": [
+  {
+   "part": "actuator",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    0.0018,
+    0.0297,
+    -0.0003
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "global-robot-index/robot-models / prepared",
+ "source_url": "https://github.com/global-robot-index/robot-models/tree/fe3abd67dae2/review/robstride-edulite-05/sources/prepared",
+ "license": "Apache-2.0 AND MIT: Apache License",
+ "provenance": {
+  "repository": "https://github.com/global-robot-index/robot-models",
+  "commit": "fe3abd67dae27850a0cef7e8a52e09bbea55ef3c",
+  "file": "review/robstride-edulite-05/sources/prepared/el05.urdf",
+  "format": "urdf",
+  "author": "RobStride (STEP geometry); Global Robot Index (intact EL05_L5 tessellation and URDF preparation)",
+  "origin": "gri",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-06T16:19:58Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0 AND MIT",
+  "status": "review",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Supplier-simplified static actuator exterior; hardware revision unmarked. Detailed fasteners and internal parts may differ. No shaft motion, exploded view or internals.",
+   "zh": "供应商简化的静态执行器外观，硬件版本未标注。紧固件和内部细节可能不同；无输出轴运动、爆炸图或内部展示。"
+  },
+  {
+   "en": "Uniform grey; no source colours, labels or textures. Vertex alignment is not exact surface equivalence. Preparation retains four zero-area triangles; web export has four fewer triangles after standard processing.",
+   "zh": "统一灰色，无原始颜色、标签或纹理。顶点对齐不代表曲面完全一致。预处理保留四个零面积三角形，标准网页导出处理后减少四个三角形。"
+  }
+ ],
+ "verification": {
+  "status": "failed",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "950 KB"
+   },
+   {
+    "id": "licence",
+    "ok": false,
+    "level": "block",
+    "detail": "Apache-2.0 AND MIT -> review"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "max extent 0.047 m (need 0.005 < max < 2.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

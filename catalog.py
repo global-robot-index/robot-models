@@ -60,6 +60,59 @@ XARM_BOX = dict(en="UFACTORY's model does not include the control box that runs 
                 zh='UFACTORY的模型不包含驱动机械臂的控制箱（交流版，或选配直流版）。')
 
 CATALOG = [
+    dict(
+        gri='robstride-edulite-05', cat='actuator',
+        src='git:https://github.com/global-robot-index/robot-models@'
+            'fe3abd67dae27850a0cef7e8a52e09bbea55ef3c:'
+            'review/robstride-edulite-05/sources/prepared/el05.urdf',
+        variant='EduLite 05 — supplier-simplified static exterior; hardware revision unmarked',
+        author='RobStride (STEP geometry); Global Robot Index (intact EL05_L5 tessellation and URDF preparation)',
+        origin='gri', license='Apache-2.0 AND MIT', fidelity=3,
+        license_file=['LICENSE', 'NOTICE', 'review/robstride-edulite-05/sources/prepared/LICENSE'],
+        opts=dict(motion=r'(?!)', explode=0, internals=False, parts={r'.*': 'actuator'}),
+        ref_pages=[
+            'https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb',
+            'https://raw.githubusercontent.com/RobStride/Product_Information/'
+            '9dcbce6df00bfe5a887fd6839ec1f64b2a230778/'
+            'Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf',
+        ],
+        claims=[
+            'Existing queue listing robstride-edulite-05 is EduLite 05 by Robstride, an actuator. '
+            'No complete A3 arm listing exists. The 106-mm el05_l6.stl arm segment is not used.',
+            'Top-level source is GRI preparation, not a supplier-authored URDF. The actual nonempty Git-pinned '
+            'el05.urdf references exactly one adjacent el05.stl; preparation.json at the same pin records the '
+            'complete supplier STEP chain and converter file/hash. ops/prepare_el05.py at that pin reproduces it.',
+            'Supplier geometry: https://github.com/RobStride/EDULITE_A3 at '
+            '088b166cf08ec110c1d6c3af42f0a73468b847cb, hardware/step/Edulite_A3.step, SHA256 '
+            '1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972. '
+            'Unique supplier XCAF free shape EL05_L5, fingerprint '
+            '09e3d11f0c6f58170a7d4509fcb4b3f10c04ab84e554d43e49512fe05ade306c; '
+            'one valid solid, six shells, all 647 faces retained, no arbitrary cutting or preparation repair.',
+            'Source root MIT includes Copyright (c) 2026 RobStride; full notice retained. GRI preparation code '
+            'and URDF are Apache-2.0. Product_Information CAD is comparison evidence only, not a geometry input.',
+            'Preparation uses isolated cadquery-ocp 8.0.1.1.0, absolute deflection 0.02 mm, angle 0.1 rad, '
+            'serial meshing. STEP metres -> OCCT millimetres -> metre STL once. Original assembly coordinates '
+            'and face transforms remain intact; URDF origin/scale identity. Standard GLB build normalises display pose.',
+            'Prepared STL SHA256 c2d2a37c013ef1a31e9230d15a4e521da75dba21dd31c12101988a0f9a1e3839, '
+            '205508 triangles including four zero-area triangles; no silent preparation repair. Standard exporter '
+            'welds/fixes winding and normals; gltfpack can drop degenerates at ratio 1. See production build report.',
+            'Maker Product_Information at 9dcbce6df00bfe5a887fd6839ec1f64b2a230778, '
+            'Product Literature/CAN2.0/EL05/EL05User Manual260713.pdf page 9: diameter 46 mm, housing 44 mm '
+            'plus 3 mm extension. Full manual and original drawing page retained in local review sources. '
+            'Prepared mesh envelope 46 x 45.994498 x 47.000006 mm, matching CAD envelope within 0.025 mm.',
+            'Supplier shape is simplified: 647 faces / one solid versus reference 1036 faces / 18 solids. '
+            '93.2056% source-vertex alignment (reverse 59.843%) supports correspondence but is not exact surface '
+            'equivalence, complete internals or a marked hardware revision. Independent parent review remains required.',
+        ],
+        limits=[
+            dict(en='Supplier-simplified static actuator exterior; hardware revision unmarked. '
+                    'Detailed fasteners and internal parts may differ. No shaft motion, exploded view or internals.',
+                 zh='供应商简化的静态执行器外观，硬件版本未标注。紧固件和内部细节可能不同；无输出轴运动、爆炸图或内部展示。'),
+            dict(en='Uniform grey; no source colours, labels or textures. Vertex alignment is not exact surface equivalence. '
+                    'Preparation retains four zero-area triangles; web export has four fewer triangles after standard processing.',
+                 zh='统一灰色，无原始颜色、标签或纹理。顶点对齐不代表曲面完全一致。预处理保留四个零面积三角形，标准网页导出处理后减少四个三角形。'),
+        ],
+    ),
     # Unmerged community contributions, not maker publication approval. Original source bytes
     # remain unchanged. PR47's missing /pl80/ path segment is resolved with existing mesh_paths.
     *[dict(
