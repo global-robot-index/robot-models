@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "stage": "production preparation; not independent review",
+  "listing": {"slug": "robstride-edulite-05", "name": "EduLite 05", "manufacturer": "Robstride", "category": "actuator", "queue_status": "source_audit_pending"},
+  "baseline": {"live": 219, "listings": 2142, "pending": 1309},
+  "supplier": {
+    "repository": "https://github.com/RobStride/EDULITE_A3",
+    "commit": "088b166cf08ec110c1d6c3af42f0a73468b847cb",
+    "path": "hardware/step/Edulite_A3.step",
+    "url": "https://media.githubusercontent.com/media/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step/Edulite_A3.step",
+    "sha256": "1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972",
+    "local": "sources/original/a3-CAD.step",
+    "license": "MIT; Copyright (c) 2026 RobStride",
+    "license_sha256": "28b230c6ce4c5b518321781b9e673b71badea6552f5e90c588126d28bf897994",
+    "license_url": "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE",
+    "pointer_local": "sources/original/a3-cad-pointer.txt",
+    "pointer_sha256": "8fc3c2b06641950a226fd4c7f2fbfe13f10acfef357c7a78786aca6ac849752f",
+    "scope": "Root MIT covers inspected A3 distribution; no asset-specific exclusion found. No transfer of this grant to Product_Information."
+  },
+  "maker_reference": {
+    "repository": "https://github.com/RobStride/Product_Information",
+    "commit": "9dcbce6df00bfe5a887fd6839ec1f64b2a230778",
+    "manual_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf",
+    "manual_local": "sources/original/a3-EL05-manual.pdf",
+    "manual_sha256": "0497aae0b068d9b13444e1c12464a7613ee3db103adfbc95ca1710e310cbae26",
+    "page": 9,
+    "page_local": "sources/original/a3-EL05-drawing-page9.pdf",
+    "page_sha256": "2bf84a7a6298d231cd1f55c488fe620f11a51088abf7d4af4e91dcad4d02a856",
+    "page_derivation": "Original drawing page extracted from full manual with pypdf; no crop, redraw or dimension annotation.",
+    "drawing": "Diameter 46 mm; 44 mm housing plus 3 mm extension.",
+    "cad_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/el05.stp",
+    "cad_local": "sources/original/a3-EL05.stp",
+    "cad_sha256": "9c1b24183bbf1dfce6a03e03e2484e6589874cc30a5179122a9eea21d0656033",
+    "rights": "Comparison only. Manual/reference CAD remain local ignored evidence, not geometry redistribution inputs."
+  },
+  "identity_limitations": {
+    "component": "EL05_L5, unique supplier free shape; not combined 106 mm el05_l6.stl",
+    "supplier_shape": "valid, one solid, six shells, 647 faces; 46 x 46 x 47 mm",
+    "reference_shape": "18 solids, 1036 faces; same envelope",
+    "source_vertex_match_percent": 93.20557491289199,
+    "reverse_vertex_match_percent": 59.84296130117779,
+    "comparison": "Bounds-centre translation plus 180-degree Z rotation; no scale change. Vertex correspondence is not exact surface equivalence.",
+    "disclosure": "Supplier-simplified static exterior; unmarked revision; uniform grey; no inferred internals, labels, physics or shaft motion."
+  },
+  "local_audit_files": [
+    "sources/original/a3-final-audit.json",
+    "sources/original/a3-CAD.step.ocp.json",
+    "sources/original/a3-cad-el05-vertex-comparison.json",
+    "sources/original/a3-intersection-and-closure.json",
+    "sources/original/a3-cad-structural-validation.json"
+  ],
+  "prepared_closure": "sources/prepared/preparation.json",
+  "review": "Not run. Parent workflow must independently review exact final version."
+}
