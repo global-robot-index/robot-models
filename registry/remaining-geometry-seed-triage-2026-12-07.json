@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-07",
+  "scope": "Geometry-first discovery triage; zero new exact pending targets identified. Not a five-target payload audit.",
+  "baseline": {"live": 222, "published_listings": 2142, "pending": 1306, "new_census": false},
+  "saved_inventories": {
+    "files": [
+      "OpenCode temp/gri-fresh-research-inventory-20261206.json",
+      "OpenCode temp/gri-arms-grippers-inventory-20261206.json",
+      "OpenCode temp/gri-mobile-research-trees-20261206.json",
+      "OpenCode temp/gri-next5-trees-20261206.json"
+    ],
+    "repository_records": 36,
+    "records_with_geometry_description_paths": 28,
+    "method": "Match normalized pending product names of at least five characters against saved geometry/description paths, then reject false identities. Discovery filter, not exhaustive semantic matching.",
+    "hits_rejected": [
+      "Future Robot Nova 1 versus iCubGenova11 substring",
+      "DexHand021 S versus dexhand021_simplified",
+      "Doosan A0509S versus a0509/scene.xml",
+      "Doosan A0912S versus a0912/scene.xml"
+    ],
+    "prior_evidence": "registry/pending-triage-followup-2026-12-06.json; no unchanged payload reinspection."
+  },
+  "fresh_community_index": {
+    "repository": "https://github.com/robot-descriptions/awesome-robot-descriptions",
+    "pin": "bb41b10929d41f2275d3f2c2100d67b5223f32f3",
+    "url": "https://raw.githubusercontent.com/robot-descriptions/awesome-robot-descriptions/bb41b10929d41f2275d3f2c2100d67b5223f32f3/README.md",
+    "sha256": "b3d26ae3c6bafacbd3bc8fc38d4e0c38564a59d3cd521a41b5b4639f71ea1d51",
+    "bytes": 44104,
+    "access": "Direct GitHub API and pinned raw README succeeded.",
+    "disposition": "Nine lexical overlaps rejected: Franka Panda versus Hesai Pandar128; The Robot Studio DexHand versus DexRobot; old hydraulic Atlas versus current electric Atlas; Hello Robot Stretch versus Boston Dynamics Stretch.",
+    "identity_reference": "docs/source-screening-2026-12-04.md:122 already excludes hydraulic-to-electric Atlas substitution.",
+    "rights_limit": "Index licence labels are discovery only, not complete asset grants. No new robot payload or licence validation claimed."
+  },
+  "decision": "No uninspected exact geometry lead established from these seeds. Stop rather than fabricate another driver-only audit or loop known holds.",
+  "blocker_classes": {
+    "discovery": "Needs search quota reset or a new concrete attributable geometry repository/download URL to expand the exhausted seeds. Direct GitHub access itself works.",
+    "licensing_permission": "Previously geometry-bearing holds such as Leadshine DH116S/DH2116 still need complete asset grants and exact option mapping. No new permission request or rights inspection here.",
+    "unexamined_coverage": "1306 pending does not mean 1306 proven unavailable. Short/non-Latin identifiers, aliases, other repositories and CAD catalogues remain unexhausted; no global absence claim.",
+    "access_holds": "ATI/Commonlands not retried; unchanged RealSense/Hesai/actuator holds excluded."
+  },
+  "scratch_evidence": "OpenCode temp/gri-remaining-geometry-triage-20261207/final-audit.json, saved-inventory-scan.json, index-matches.json, index-receipt.json and pinned index README.",
+  "scratch_audit_sha256": "972577d4e4672092a6ffcccca2b8da78183231ec74052075836070db9ff4ecac",
+  "preservation": "Queue/model/reviews/runtime unchanged. No builds, publication, new listings, browser, outreach, bypass or paid services."
+}
