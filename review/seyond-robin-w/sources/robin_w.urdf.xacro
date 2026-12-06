@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<!-- GRI invocation wrapper only; geometry, material and transforms remain upstream.
+     clearpathrobotics/clearpath_common@93f398c056b501a80f5ba0c623b7a8af9d9c38be -->
+<robot name="seyond_robin_w" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="namespace" default=""/>
+  <xacro:include filename="$(find clearpath_sensors_description)/urdf/seyond_lidar.urdf.xacro"/>
+  <link name="base_link"/>
+  <xacro:seyond_lidar name="robin_w" parent_link="base_link">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:seyond_lidar>
+</robot>

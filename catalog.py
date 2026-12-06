@@ -723,6 +723,66 @@ CATALOG = [
            'https://dl.dropboxusercontent.com/scl/fi/acnphlm73408uh1xbchzk/'
            'HX5-D20-MRT.pdf?rlkey=1yobbj7zbxswjy2muk0u7dqq5&dl=1'))],
     dict(
+        gri='seyond-robin-w', cat='lidar',
+        src='file:review/seyond-robin-w/sources/robin_w.urdf.xacro',
+        variant='ROBIN W — static exterior with connector; hardware revision unmarked',
+        author='Clearpath Robotics (sensor description); GRI (macro invocation only)',
+        origin='lab', license='BSD-3-Clause', fidelity=3,
+        opts=dict(
+            packages={'clearpath_sensors_description':
+                      'git:https://github.com/clearpathrobotics/clearpath_common@'
+                      '93f398c056b501a80f5ba0c623b7a8af9d9c38be:clearpath_sensors_description'},
+            motion=r'(?!)', explode=0, internals=False, parts={r'.*': 'sensor'},
+        ),
+        ref_pages=[
+            'https://seyond.com/products/robin-w/',
+            'https://seyond.com/wp-content/uploads/2025/03/'
+            'Seyond_Robin-W1G-Datasheet_EN_Public_V2.1.2.pdf',
+            'https://seyond.com/wp-content/uploads/2025/06/Robin-W_Non-Automotive_EN_250304.pdf',
+            'https://github.com/clearpathrobotics/clearpath_common/pull/169',
+        ],
+        ref_images=[
+            dict(url='https://seyond.com/wp-content/uploads/2026/08/robin-w-fallback.png',
+                 page='https://seyond.com/products/robin-w/',
+                 note='Full maker ROBIN W reference. The listing has no stored photo; '
+                      'do not treat this as a comparison against a listing photograph.'),
+        ],
+        claims=[
+            'Published listing 273c37aa-0971-41a3-8593-f2949b139622 is Seyond ROBIN W. '
+            'Maker page confirms 120 x 70 degree FOV, 905 nm and 150 m maximum range. '
+            'Robin E1X is a different 30-mm-high, 120 x 20 degree product.',
+            'The local wrapper only invokes the pinned upstream seyond_lidar macro at identity '
+            'parent origin. Standard Xacro/URDF import applies the original visual transform; '
+            'no independently reconstructed transform, rescaling or component repositioning.',
+            'One original STL, 173872 triangles, SHA256 '
+            '1f1036852f56231d8bb499a8b0c71342f7ef547d0da08adf17f5da8e2e6db266; '
+            'visual and collision share it, with inline grey material and no textures.',
+            'Source-transformed depth/width/height are 124.813/104.847/85.242 mm. '
+            'Maker W1G datasheet V2.1.2 page 2 shows 124.8 +/-1.5 mm overall depth '
+            'including connector, 104.8 +/-0.5 mm width and 85 +/-0.5 mm height. '
+            '106.7 mm is connector-excluded body depth, not the full model envelope.',
+            'Root BSD-3-Clause copyright 2023 clearpathrobotics existed at mesh introduction '
+            'fea713e78b3444c52d5e88d28a274033b17d2276 (PR169). The mesh Git blob and '
+            'complete licence remain unchanged at the selected pin. README points to LICENSE; '
+            'CMake installs meshes and urdf together. No Robin W carveout found. '
+            'Full copyright, conditions and disclaimer accompany the imported package.',
+            'Static engineering exterior only, with unmarked hardware revision and approximate '
+            'grey appearance. No optical internals, simulation mass/inertia or scan performance '
+            'are inferred from this display model. Source evidence is retained under '
+            'review/seyond-robin-w/sources/.',
+        ],
+        limits=[
+            dict(en='Static exterior with connector; no animation, exploded view or internals. '
+                    'Approximate uniform grey, absent textures and labels; hardware revision '
+                    'unmarked. The 124.8 mm connector-inclusive depth differs from the '
+                    '106.7 mm nominal body depth. Not a simulation or optical-system model.',
+                 zh='含连接器的静态外观；无关节动画、爆炸图或内部结构。'
+                    '采用近似统一灰色，无贴图和标签，硬件版本未标注。'
+                    '含连接器深度约124.8毫米，区别于106.7毫米标称机身深度。'
+                    '不是仿真或光学系统模型。'),
+        ],
+    ),
+    dict(
         gri='hesai-xt32',
         cat='lidar',
         src='git:https://github.com/clearpathrobotics/clearpath_common@'

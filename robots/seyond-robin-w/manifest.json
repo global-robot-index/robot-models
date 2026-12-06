@@ -1,0 +1,172 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "seyond-robin-w",
+ "robot": "seyond-robin-w",
+ "asset": false,
+ "options": [],
+ "category": "lidar",
+ "variant": "ROBIN W — static exterior with connector; hardware revision unmarked",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 1,
+  "faces": 173872,
+  "bytes": 846228
+ },
+ "height_m": 0.085,
+ "size_m": [
+  0.125,
+  0.105,
+  0.085
+ ],
+ "faces": 173872,
+ "bytes": 846228,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "robin_w_base_link",
+   "part": "sensor",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0258,
+    0.043,
+    -0.0003
+   ],
+   "faces": 173872
+  }
+ ],
+ "parts": [
+  {
+   "part": "sensor",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0258,
+    0.043,
+    -0.0003
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": " / sources",
+ "source_url": "",
+ "license": "BSD-3-Clause: BSD 3-Clause License",
+ "provenance": {
+  "repository": "",
+  "commit": "",
+  "file": "robin_w.urdf.xacro",
+  "format": "xacro",
+  "author": "Clearpath Robotics (sensor description); GRI (macro invocation only)",
+  "origin": "lab",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-06T11:40:17Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "xacro package clearpath_sensors_description taken from https://github.com/clearpathrobotics/clearpath_common at 93f398c056b5",
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ],
+  "packages": [
+   {
+    "name": "clearpath_sensors_description",
+    "repository": "https://github.com/clearpathrobotics/clearpath_common",
+    "commit": "93f398c056b501a80f5ba0c623b7a8af9d9c38be",
+    "path": "clearpath_sensors_description",
+    "license": "BSD-3-Clause",
+    "notices": [
+     "LICENSE"
+    ]
+   }
+  ]
+ },
+ "license_info": {
+  "spdx": "BSD-3-Clause",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "BSD 3-Clause License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Static exterior with connector; no animation, exploded view or internals. Approximate uniform grey, absent textures and labels; hardware revision unmarked. The 124.8 mm connector-inclusive depth differs from the 106.7 mm nominal body depth. Not a simulation or optical-system model.",
+   "zh": "含连接器的静态外观；无关节动画、爆炸图或内部结构。采用近似统一灰色，无贴图和标签，硬件版本未标注。含连接器深度约124.8毫米，区别于106.7毫米标称机身深度。不是仿真或光学系统模型。"
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "826 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "xacro package clearpath_sensors_description taken from https://github.com/clearpathrobotics/clearpath_common at 93f398c056b5; motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "max extent 0.125 m (need 0.005 < max < 2.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}
