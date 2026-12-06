@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-07",
+  "scope": "Five exact pending targets in two new manufacturer clusters, prioritizing geometry download catalogues. No builds/publication or queue reclassification.",
+  "baseline": {"live": 222, "published_listings": 2142, "pending": 1306, "recounted_this_task": false},
+  "inventory_triage": "Saved registry inventory and prior pending priorities contain known variant mismatches or unchanged holds. These were excluded, including RealSense/Hesai/actuator holds. Community geometry remains eligible when attributable, exact and commercially licensed.",
+  "novelty": "Case-insensitive tracked searches for Axia130, Axia90, CIL220 and CIL290 found only coverage-queue and prior census occurrences; no catalog conversion or substantive prior audit.",
+  "ati": {
+    "queue_slugs": ["ati-axia130-m125", "ati-axia130-m300", "ati-axia90-m50"],
+    "model_index": "https://www.ati-ia.com/products/ft/ft_ModelListing.aspx",
+    "model_index_sha256": "7ffee67f7ffe6dad074e259dccdbff293f67a51dc488075b0c25e24876e507bf",
+    "exact_products": [
+      {
+        "name": "Axia130-M125",
+        "url": "https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia130-M125",
+        "status": 200,
+        "page_sha256": "5932f008f932fa33967b814e7b854fdcd3c7d57c3b4477b5fce5361116060edc"
+      },
+      {
+        "name": "Axia130-M300",
+        "url": "https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia130-M300",
+        "status": 200,
+        "page_sha256": "a1400bfac005682cf040d45516f81ba8ef234e90e514bb4655ca19919ce71137"
+      },
+      {
+        "name": "Axia90-M50",
+        "url": "https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia90-M50",
+        "status": 200,
+        "page_sha256": "3cf69251b0f51a931a16efce1e422745affac3ade2506e9b7281e37fb12c539b"
+      }
+    ],
+    "cad_index": "https://www.ati-ia.com/library/pslogin.aspx",
+    "cad_index_sha256": "9313ceb77b7214a08dbb81f711c15a22c61b24d9fb41ad38cbb8a60b3ef8c94e",
+    "cad_index_evidence": "Maker explicitly offers 2D drawings and 3D CAD for most products, downloadable in multiple formats; this does not independently establish payload availability for each exact variant or redistribution rights.",
+    "linked_service": "https://www.3dcontentcentral.com/Syndication/Supplier/ATI%20Industrial%20Automation.aspx",
+    "access_blocker": "Python urllib TLS EOF and one curl transport confirmation: exit35 SSL_ERROR_SYSCALL, HTTP000. No payload, configuration selection or asset licence could be inspected.",
+    "initial_probe_correction": "Unsuffixed Axia130/Axia90 URLs returned HTTP200 error-page redirects. Only exact suffixed pages discovered through the model index are identity evidence.",
+    "geometry_pin_hash_closure": "NOT VERIFIED; page hashes above are not geometry hashes.",
+    "commercial_asset_license": "NOT VERIFIED. Maker invitation to download CAD is not a commercial redistribution/derivative grant."
+  },
+  "commonlands": {
+    "queue_slugs": ["commonlands-cil220", "commonlands-cil290"],
+    "source_discovery": "Read-only current listing/spec-source database query returned the exact maker URLs below.",
+    "product_urls": [
+      "https://commonlands.com/products/m12-fisheye-lens-cil220",
+      "https://commonlands.com/products/200deg-2mm-fisheye-m12-lens"
+    ],
+    "catalogue_probe": "https://commonlands.com/products.json?limit=250",
+    "access_blocker": "HTTP429 on catalogue and each exact product URL. No repeated polling or browser attempted.",
+    "geometry_pin_hash_closure": "NOT VERIFIED; no product/CAD payload retrieved.",
+    "commercial_asset_license": "NOT VERIFIED; no complete asset terms available to inspect."
+  },
+  "decision": "No build-ready candidate from this bounded pass. For these routes, catalogue TLS failure and product HTTP429 prevent geometry and commercial-rights verification. Search quota exhausted and browser/new outreach/paid services disallowed; stop rather than loop known holds.",
+  "limits": "Not a global absence claim, not a claim all community/direct routes are exhausted. All five queue statuses stay pending.",
+  "scratch_evidence": "OpenCode temp/gri-geometry-catalogues-20261207/final-audit.json and saved page/response receipts, exact listing sources and curl error headers.",
+  "scratch_audit_sha256": "e017934d8dc017851ef7d6a49fc61362daf8e3c0cf7e58435435e2298a144185"
+}
