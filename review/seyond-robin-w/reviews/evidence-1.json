@@ -1,0 +1,174 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "6911a558fe87",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_db4d2833bffeIEFb05WjH8DoVr",
+ "started": "2026-12-06T11:46:41Z",
+ "seconds": 74,
+ "tools_used": [
+  "read",
+  "read",
+  "glob",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "glob",
+   "target": "**/*",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://seyond.com/products/robin-w/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/robin_w.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/robinw-datasheet-w1g.pdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/clearpathrobotics/clearpath_common/git/trees/93f398c056b501a80f5ba0c623b7a8af9d9c38be?recursive=1",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (403 GET https://api.github.com/repos/clearpathrobotics/clearpath_common/git/trees/93f398c056b501a80f5ba0c623b7a8af9d9c38be?recursive=1)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/urdf/seyond_lidar.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/meshes",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The local wrapper invokes Clearpath's seyond_lidar macro as robin_w; the pinned macro references seyond_robin_w.stl. Seyond identifies Robin W with the listing's 120° × 70° FOV, 905 nm laser and 150 m maximum range. The exterior and dimensions also match the maker's W1G documentation; the exact hardware revision is not identified."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source is a single exterior mesh with fixed joints; the reviewed renders show a rear connector. The label discloses the static exterior and unmarked revision without claiming a specific option."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned sensor package declares BSD, its mesh directory contains the referenced STL without a separate Robin W licence notice, and the repository README points to the root BSD licence. No mesh exclusion was found in the checked source."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned BSD 3-Clause licence permits redistribution and use with or without modification, subject to notice preservation and non-endorsement. package-LICENSE.txt includes the copyright, conditions and disclaimer."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured 124.813 × 104.847 × 85.242 mm envelope matches the maker W1G drawing's 124.8 × 104.8 × 85 mm, including the connector. The drawing distinguishes the 106.7 mm connector-excluded body depth."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The upstream macro has two fixed joints and no articulated joints; no published physical DoF comparison was found for this lidar. The viewer enables orbit only and explicitly discloses no animation, without claiming hardware DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source contains one visual mesh and the view presents one sensor component. Orbit-only mode and the disclosed absence of animation, exploded view and internals do not claim unsupported hardware; the connector is visible in the render."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "sources/robin_w.urdf.xacro",
+   "sources/robinw-datasheet-w1g.pdf",
+   "sources/README.md",
+   "sheet.png",
+   "https://seyond.com/products/robin-w/",
+   "https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description",
+   "https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/meshes",
+   "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/urdf/seyond_lidar.urdf.xacro",
+   "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/package.xml",
+   "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/README.md",
+   "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/LICENSE"
+  ],
+  "summary": "The evidence supports a licensed, static ROBIN W exterior matching the maker's documented size, with the hardware revision appropriately left unspecified."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The local wrapper invokes Clearpath's seyond_lidar macro as robin_w; the pinned macro references seyond_robin_w.stl. Seyond identifies Robin W with the listing's 120° × 70° FOV, 905 nm laser and 150 m maximum range. The exterior and dimensions also match the maker's W1G documentation; the exact hardware revision is not identified.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The source is a single exterior mesh with fixed joints; the reviewed renders show a rear connector. The label discloses the static exterior and unmarked revision without claiming a specific option.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned sensor package declares BSD, its mesh directory contains the referenced STL without a separate Robin W licence notice, and the repository README points to the root BSD licence. No mesh exclusion was found in the checked source.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned BSD 3-Clause licence permits redistribution and use with or without modification, subject to notice preservation and non-endorsement. package-LICENSE.txt includes the copyright, conditions and disclaimer.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The measured 124.813 × 104.847 × 85.242 mm envelope matches the maker W1G drawing's 124.8 × 104.8 × 85 mm, including the connector. The drawing distinguishes the 106.7 mm connector-excluded body depth.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The upstream macro has two fixed joints and no articulated joints; no published physical DoF comparison was found for this lidar. The viewer enables orbit only and explicitly discloses no animation, without claiming hardware DoF.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source contains one visual mesh and the view presents one sensor component. Orbit-only mode and the disclosed absence of animation, exploded view and internals do not claim unsupported hardware; the connector is visible in the render.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"package-LICENSE.txt\",\"sources/robin_w.urdf.xacro\",\"sources/robinw-datasheet-w1g.pdf\",\"sources/README.md\",\"sheet.png\",\"https://seyond.com/products/robin-w/\",\"https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description\",\"https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/meshes\",\"https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/urdf/seyond_lidar.urdf.xacro\",\"https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/package.xml\",\"https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/README.md\",\"https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/LICENSE\"],\"summary\":\"The evidence supports a licensed, static ROBIN W exterior matching the maker's documented size, with the hardware revision appropriately left unspecified.\"}",
+ "sandbox": true,
+ "listing_sha": "d8315ca5a8aa",
+ "evidence_basis": "8e443fedcf63"
+}

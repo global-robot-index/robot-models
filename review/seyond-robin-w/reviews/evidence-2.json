@@ -1,0 +1,215 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "b7f4dda324ce",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_db4bb5289ffe76BYpKSJhn3rXx",
+ "started": "2026-12-06T12:12:01Z",
+ "seconds": 65,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "glob",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/review/seyond-robin-w/sources/robin_w.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/global-robot-index/robot-models/tree/23ffb71a4af4/review/seyond-robin-w/sources",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://seyond.com/products/robin-w/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/urdf/seyond_lidar.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "glob",
+   "target": "**/*",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/NOTICE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/clearpathrobotics/clearpath_common/git/trees/93f398c056b501a80f5ba0c623b7a8af9d9c38be?recursive=1",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/robinw-datasheet-w1g.pdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/LICENSE-DATA.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/meshes",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned wrapper names seyond_robin_w and invokes Clearpath’s mesh seyond_robin_w.stl. Its exterior and measured size match the Seyond Robin W1G datasheet; the maker’s Robin W page matches the listing’s 120° × 70° field of view, 905 nm wavelength and 150 m maximum range. The specific hardware revision is not established and is disclosed as unmarked."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source contains one exterior mesh and fixed joints. The render shows a rear connector, and the label does not assert a particular hardware revision."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "Clearpath’s pinned package declares BSD, its repository README points to the root BSD licence, and the mesh directory contains no separate Robin W licence. The GRI wrapper and upstream mesh are separately identified in the package notice."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned Apache-2.0 and BSD-3-Clause terms permit commercial display, modification and redistribution subject to their conditions. package-LICENSE.txt includes the Apache licence and NOTICE and the complete Clearpath copyright, conditions and disclaimer."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured approximately 124.8 × 104.8 × 85.2 mm agrees with the W1G datasheet drawing’s connector-inclusive 124.8 × 104.8 × 85 mm. Its 106.7 mm body depth excludes the connector."
+   },
+   "dof_vs_specs": {
+    "result": "uncertain",
+    "note": "The upstream description has two fixed joints and no movable display joints; orbit-only viewing and the static limitation are disclosed. No comparable published physical DoF specification was found, so physical DoF cannot be independently confirmed."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source has one visual mesh; GRI shows one sensor group with orbit only and explicitly disclaims animation, exploded view, internals and simulation fidelity. The source’s simulation parameters are not presented as properties of the display model."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "sheet.png",
+   "refs/01-maker.jpg",
+   "sources/robinw-datasheet-w1g.pdf",
+   "sources/README.md",
+   "https://github.com/global-robot-index/robot-models/tree/23ffb71a4af4/review/seyond-robin-w/sources",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/review/seyond-robin-w/sources/robin_w.urdf.xacro",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/LICENSE",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/NOTICE",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/LICENSE-DATA.md",
+   "https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description",
+   "https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/meshes",
+   "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/urdf/seyond_lidar.urdf.xacro",
+   "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/package.xml",
+   "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/LICENSE",
+   "https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/README.md",
+   "https://api.github.com/repos/clearpathrobotics/clearpath_common/git/trees/93f398c056b501a80f5ba0c623b7a8af9d9c38be?recursive=1",
+   "https://seyond.com/products/robin-w/"
+  ],
+  "summary": "The source and disclosed static exterior match the Robin W listing and carry permissive notices; physical degrees of freedom remain unverified."
+ },
+ "raw": "tches the listing’s 120° × 70° field of view, 905 nm wavelength and 150 m maximum range. The specific hardware revision is not established and is disclosed as unmarked.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The source contains one exterior mesh and fixed joints. The render shows a rear connector, and the label does not assert a particular hardware revision.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"Clearpath’s pinned package declares BSD, its repository README points to the root BSD licence, and the mesh directory contains no separate Robin W licence. The GRI wrapper and upstream mesh are separately identified in the package notice.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned Apache-2.0 and BSD-3-Clause terms permit commercial display, modification and redistribution subject to their conditions. package-LICENSE.txt includes the Apache licence and NOTICE and the complete Clearpath copyright, conditions and disclaimer.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The measured approximately 124.8 × 104.8 × 85.2 mm agrees with the W1G datasheet drawing’s connector-inclusive 124.8 × 104.8 × 85 mm. Its 106.7 mm body depth excludes the connector.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The upstream description has two fixed joints and no movable display joints; orbit-only viewing and the static limitation are disclosed. No comparable published physical DoF specification was found, so physical DoF cannot be independently confirmed.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The source has one visual mesh; GRI shows one sensor group with orbit only and explicitly disclaims animation, exploded view, internals and simulation fidelity. The source’s simulation parameters are not presented as properties of the display model.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"sheet.png\",\n    \"refs/01-maker.jpg\",\n    \"sources/robinw-datasheet-w1g.pdf\",\n    \"sources/README.md\",\n    \"https://github.com/global-robot-index/robot-models/tree/23ffb71a4af4/review/seyond-robin-w/sources\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/review/seyond-robin-w/sources/robin_w.urdf.xacro\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/LICENSE\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/NOTICE\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb/LICENSE-DATA.md\",\n    \"https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description\",\n    \"https://github.com/clearpathrobotics/clearpath_common/tree/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/meshes\",\n    \"https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/urdf/seyond_lidar.urdf.xacro\",\n    \"https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/clearpath_sensors_description/package.xml\",\n    \"https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/LICENSE\",\n    \"https://raw.githubusercontent.com/clearpathrobotics/clearpath_common/93f398c056b501a80f5ba0c623b7a8af9d9c38be/README.md\",\n    \"https://api.github.com/repos/clearpathrobotics/clearpath_common/git/trees/93f398c056b501a80f5ba0c623b7a8af9d9c38be?recursive=1\",\n    \"https://seyond.com/products/robin-w/\"\n  ],\n  \"summary\": \"The source and disclosed static exterior match the Robin W listing and carry permissive notices; physical degrees of freedom remain unverified.\"\n}",
+ "sandbox": true,
+ "listing_sha": "d8315ca5a8aa",
+ "evidence_basis": "746d4d2a5ce7"
+}

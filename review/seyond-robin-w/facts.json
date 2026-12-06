@@ -1,0 +1,329 @@
+{
+ "key": "seyond-robin-w",
+ "model_version": "b7f4dda324ce",
+ "gri_listing": {
+  "slug": "seyond-robin-w",
+  "name": "ROBIN W",
+  "maker": "Seyond",
+  "maker_website": "https://www.seyond.com",
+  "family": null,
+  "category": "lidar",
+  "page": "https://globalrobotindex.com/en/robots/seyond-robin-w",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "fov_h_deg",
+   "value_num": 120.0,
+   "unit": "°",
+   "grade": "C"
+  },
+  {
+   "field_key": "fov_v_deg",
+   "value_num": 70.0,
+   "unit": "°",
+   "grade": "C"
+  },
+  {
+   "field_key": "channels",
+   "value_num": 192.0,
+   "unit": "Lines",
+   "grade": "C"
+  },
+  {
+   "field_key": "wavelength_nm",
+   "value_num": 905.0,
+   "unit": "nm",
+   "grade": "C"
+  },
+  {
+   "field_key": "sensor_type",
+   "value_text": "wide-field-of-view",
+   "grade": "C"
+  },
+  {
+   "field_key": "range_m",
+   "value_num": 150.0,
+   "unit": "m",
+   "grade": "C"
+  }
+ ],
+ "asset": {
+  "variant_label": "ROBIN W — static exterior with connector; hardware revision unmarked",
+  "options_shown": [],
+  "source_repository": "https://github.com/global-robot-index/robot-models",
+  "commit": "23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb",
+  "file_in_repository": "review/seyond-robin-w/sources/robin_w.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/global-robot-index/robot-models/tree/23ffb71a4af4/review/seyond-robin-w/sources",
+  "publisher_type": "lab",
+  "names_inside_file": {
+   "file": "robin_w.urdf.xacro",
+   "name_attr": "seyond_robin_w",
+   "links": [
+    "base_link",
+    "robin_w_base_link",
+    "robin_w_laser"
+   ],
+   "joints": [
+    "robin_w_base_joint (fixed)",
+    "robin_w_sensor_joint (fixed)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "xacro package clearpath_sensors_description taken from https://github.com/clearpathrobotics/clearpath_common at 93f398c056b5",
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ],
+  "geometry_from_other_repositories": [
+   {
+    "name": "clearpath_sensors_description",
+    "repository": "https://github.com/clearpathrobotics/clearpath_common",
+    "commit": "93f398c056b501a80f5ba0c623b7a8af9d9c38be",
+    "path": "clearpath_sensors_description",
+    "license": "BSD-3-Clause",
+    "notices": [
+     {
+      "file": "LICENSE",
+      "text": "== https://github.com/clearpathrobotics/clearpath_common LICENSE (at 93f398c056b5) ==\n\nBSD 3-Clause License\n\nCopyright (c) 2023, clearpathrobotics\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+     }
+    ]
+   }
+  ],
+  "claims_to_verify": [
+   "Published listing 273c37aa-0971-41a3-8593-f2949b139622 is Seyond ROBIN W. Maker page confirms 120 x 70 degree FOV, 905 nm and 150 m maximum range. Robin E1X is a different 30-mm-high, 120 x 20 degree product.",
+   "The Git-pinned Apache-2.0 GRI wrapper only invokes the separately pinned BSD-3-Clause upstream seyond_lidar macro at identity parent origin. Standard Xacro/URDF import applies the original visual transform; no independently reconstructed transform, rescaling or component repositioning.",
+   "One original STL, 173872 triangles, SHA256 1f1036852f56231d8bb499a8b0c71342f7ef547d0da08adf17f5da8e2e6db266; visual and collision share it, with inline grey material and no textures.",
+   "Source-transformed depth/width/height are 124.813/104.847/85.242 mm. Maker W1G datasheet V2.1.2 page 2 shows 124.8 +/-1.5 mm overall depth including connector, 104.8 +/-0.5 mm width and 85 +/-0.5 mm height. 106.7 mm is connector-excluded body depth, not the full model envelope.",
+   "Root BSD-3-Clause copyright 2023 clearpathrobotics existed at mesh introduction fea713e78b3444c52d5e88d28a274033b17d2276 (PR169). The mesh Git blob and complete licence remain unchanged at the selected pin. README points to LICENSE; CMake installs meshes and urdf together. No Robin W carveout found. Full copyright, conditions and disclaimer accompany the imported package.",
+   "Static engineering exterior only, with unmarked hardware revision and approximate grey appearance. No optical internals, simulation mass/inertia or scan performance are inferred from this display model. Source evidence is retained under review/seyond-robin-w/sources/."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0 AND BSD-3-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Work\n[...]\n== NOTICE ==\n\nGRI robot-models\nCopyright 2026 Julien Gadea (Global Robot Index)\nhttps://globalrobotindex.com/en/3d-models\n\nThis product includes software developed for Global Robot Index\n(https://globalrobotindex.com), the independent index of robots and robot components.\n\nIf you use this toolkit, its data or the models it builds, please credit\n\"Global Robot Index (globalrobotindex.com)\", ideally with a link to the robot's page,\nfor example https://globalrobotindex.com/en/robots/unitree-g1. A nofollow link is fine.\n\nLicences\n- Source code (gri_models/, catalog.py, tests/, ops/): Apache License 2.0, see LICENSE.\n- Data written by Global Robot Index (review/, registry/, spec/, docs/ and the GRI-authored\n  fields of robots/*/manifest.json): Creative Commons Attribution 4.0, see LICENSE-DATA.md.\n- Robot geometry is not ours. Every model keeps its maker's or publisher's licence, shipped as\n  robots/<slug>/LICENSE and listed in each manifest (license_info, provenance). Keep those\n  notices when you redistribute a model.\n\n\n[...]\n== https://github.com/clearpathrobotics/clearpath_common LICENSE (at 93f398c056b5) ==\n\nBSD 3-Clause License\n\nCopyright (c) 2023, clearpathrobotics\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit"
+  ],
+  "component_groups": [
+   {
+    "part": "sensor",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Static exterior with connector; no animation, exploded view or internals. Approximate uniform grey, absent textures and labels; hardware revision unmarked. The 124.8 mm connector-inclusive depth differs from the 106.7 mm nominal body depth. Not a simulation or optical-system model."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://seyond.com/wp-content/uploads/2026/08/robin-w-fallback.png",
+   "page": "https://seyond.com/products/robin-w/",
+   "note": "Full maker ROBIN W reference. The listing has no stored photo; do not treat this as a comparison against a listing photograph."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://seyond.com/wp-content/uploads/2024/12/robin-w-img-02.jpg",
+   "page": "https://seyond.com/products/robin-w/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://seyond.com/wp-content/uploads/2024/12/robin-w-img-02-480x322.jpg",
+   "page": "https://seyond.com/products/robin-w/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.085,
+  "overall_extent_m": [
+   0.125,
+   0.105
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 1,
+  "joint_types": [],
+  "base_footprint_m": [
+   0.125,
+   0.105
+  ],
+  "base_footprint_note": "width x depth of the root link only (robin_w_base_link)"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "826 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 AND BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "xacro package clearpath_sensors_description taken from https://github.com/clearpathrobotics/clearpath_common at 93f398c056b5; motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "max extent 0.125 m (need 0.005 < max < 2.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "846228 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.125 x 0.085 x 0.105 m vs manifest h 0.085"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "173872 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "4.9 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 173872,
+   "verts": 88292,
+   "meshes": 1,
+   "bytes": 846228,
+   "size": [
+    0.12481307983398438,
+    0.08524204045534134,
+    0.10484659671783447
+   ],
+   "minY": 0,
+   "gpuMB": 4.9
+  }
+ }
+}

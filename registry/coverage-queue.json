@@ -4,8 +4,8 @@
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1310,
-    "live": 218,
+    "source_audit_pending": 1309,
+    "live": 219,
     "source_audit_incomplete": 525,
     "held_asset_rights": 7,
     "manufacturer_source_requested": 30,
@@ -17788,8 +17788,8 @@
       "name": "ROBIN W",
       "manufacturer": "Seyond",
       "category": "lidar",
-      "status": "source_audit_pending",
-      "source": null,
+      "status": "live",
+      "source": "git:https://github.com/global-robot-index/robot-models@23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb:review/seyond-robin-w/sources/robin_w.urdf.xacro",
       "blocker": null,
       "outreach": null
     },

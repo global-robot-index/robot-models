@@ -1,0 +1,44 @@
+{
+  "slug": "seyond-robin-w",
+  "version": "b7f4dda324ce",
+  "status": "published",
+  "reviews": {
+    "protocol": 5,
+    "visual": "review/seyond-robin-w/reviews/visual-2.json",
+    "evidence": "review/seyond-robin-w/reviews/evidence-2.json",
+    "result": "Both pass; ABCDEFGH passed. dof_vs_specs uncertain retained, not rewritten; uniform grey appearance disclosed."
+  },
+  "publication": "Parent ran decide '=seyond-robin-w' --publish: ready_to_publish ABCDEFGH -> published; smoke ok. Subsequent read-only asset_states query confirms published b7f4dda324ce with all gates true.",
+  "notice": {
+    "commits": ["da445d5", "47e135a5b6c48b0827bedf2a2fb100d8769903ed"],
+    "deployment": "dpl_B7WoEPzvaexcPyDPsRFqEYpDCmqU",
+    "state": "READY",
+    "alias": "https://globalrobotindex.com",
+    "url": "https://globalrobotindex.com/licenses/3d-models.txt",
+    "http_status": 200,
+    "method": "vercel curl authenticated deployment verification",
+    "byte_identical_to_commit": true,
+    "sha256": "4cc181050107ec05db0da3e7faac7833ce963ea9d01fd84e6e43584c23e8303e",
+    "limitation": "Anonymous curl returned HTTP429; anonymous availability not independently confirmed by that check.",
+    "licences": "Full GRI Apache-2.0 text, GRI NOTICE and Clearpath BSD-3-Clause preserved; public notice cross-references already reproduced identical Apache text."
+  },
+  "coverage": {
+    "at": "2026-12-06T12:25:08.316685+00:00",
+    "fresh_published_listings": 2142,
+    "fresh_published_model_rows": 219,
+    "fresh_models_with_glb": 219,
+    "fresh_distinct_published_listings_with_live_model": 219,
+    "added_to_previous_tracked_live": ["seyond-robin-w"],
+    "removed_from_previous_tracked_live": [],
+    "method": "Read-only paginated gri_db.rest_all: published robots ordered by id; published robot_models ordered by robot_id; intersect nonempty GLB robot IDs with published listing IDs.",
+    "raw_snapshot": "OpenCode temp/robinw-release-census.json"
+  },
+  "source": {
+    "wrapper": "global-robot-index/robot-models@23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb:review/seyond-robin-w/sources/robin_w.urdf.xacro",
+    "package": "clearpathrobotics/clearpath_common@93f398c056b501a80f5ba0c623b7a8af9d9c38be:clearpath_sensors_description",
+    "mesh_sha256": "1f1036852f56231d8bb499a8b0c71342f7ef547d0da08adf17f5da8e2e6db266",
+    "glb_sha256": "a1d2980076c4f3f257e4f0bb7cca32b0686c1353e12fae2ccb8300860ede434b"
+  },
+  "download_readme": "Generated using readmes.page(key, manifest, 'Seyond ROBIN W', state.version(key)); not stale readmes._live().",
+  "prior_triage": "registry/pending-triage-followup-2026-12-06.json"
+}

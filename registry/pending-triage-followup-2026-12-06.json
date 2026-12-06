@@ -1,0 +1,28 @@
+{
+  "scope": "Bounded durable summary of OpenCode temp/gri-pending-priorities-20261206.json, gri-pending-triage-20261206.json and gri-triage-new-leads-20261206.json. Original scan covered 1310 then-pending rows, 2159 tracked text files and 36 saved repository inventories. Exact-name hits were discovery only; no global absence claims or bulk reclassification.",
+  "seyond_robin_w": "Previously uninspected Clearpath sensor mesh found in saved mobile inventory; resolved and published separately. See registry/seyond-robin-w-release-2026-12-06.json.",
+  "new_payload_findings": [
+    {
+      "slug": "leadshine-dh116s-series",
+      "source": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+      "result": "Left/right A1 URDFs: 34 referenced STL payloads verified. Generic BSD with TODO attribution; no full licence notice found. Store restriction scope and current sensor-option mapping unresolved. No queue reclassification.",
+      "evidence": "OpenCode temp/gri-triage-new-leads-20261206.json"
+    },
+    {
+      "slug": "leadshine-dh2116-series",
+      "source": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH2116_URDF_Files_2026_3_16.zip?v=12255005810033097259",
+      "result": "Left/right URDFs: 54 referenced STL payloads verified. Generic BSD with TODO attribution and no full notice located. Rights and option identity remain unresolved. No queue reclassification.",
+      "evidence": "OpenCode temp/gri-triage-new-leads-20261206.json"
+    }
+  ],
+  "existing_findings_not_fresh_sources": [
+    {"slug": "inspire-robots-rh56e2", "evidence": "docs/source-screening-2026-12-04.md", "finding": "Existing mesh-rights provenance blocker, not incomplete geometry."},
+    {"slug": "dobot-atom", "evidence": "docs/coverage-progress-2026-12-04.md:111", "finding": "P2/P3/W retail mapping and notices unresolved."},
+    {"slug": "doosan-robotics-a0509f", "evidence": "registry/arms-grippers-audit-2026-12-06.json", "finding": "Unsuffixed A0509 does not establish F/S variant."},
+    {"slug": "techman-tm25s", "evidence": "registry/source-audit-2026-12-06-five-arms.json", "finding": "Previously bounded official repository/OMRON CAD routes."},
+    {"slug": "shadow-robot-dex-ee-chiral", "evidence": "review/shadow-robot-dex-ee/reviews/evidence-2.json", "finding": "Reviewed symmetric standard DEX-EE explicitly not Chiral."},
+    {"slug": "galbot-g1", "evidence": "docs/sources.md:57", "finding": "Known official model is S1, not G1; Unitree G1 index match rejected."},
+    {"slug": "linkerbot-linker-arm-h75", "evidence": "docs/sources.md:29", "finding": "AR5_08 not mapped to H75/P7."}
+  ],
+  "false_matches_rejected": ["DexHand021 simplified is not the S product", "Doosan .sdf paths do not establish S suffix", "iCubGenova11 is not Future Robot Nova 1", "RPLIDAR launch files are not geometry", "Stanford DexUMI package does not establish Lingyu hardware"]
+}
