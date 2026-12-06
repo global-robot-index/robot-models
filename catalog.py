@@ -724,10 +724,13 @@ CATALOG = [
            'HX5-D20-MRT.pdf?rlkey=1yobbj7zbxswjy2muk0u7dqq5&dl=1'))],
     dict(
         gri='seyond-robin-w', cat='lidar',
-        src='file:review/seyond-robin-w/sources/robin_w.urdf.xacro',
+        src='git:https://github.com/global-robot-index/robot-models@'
+            '23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb:'
+            'review/seyond-robin-w/sources/robin_w.urdf.xacro',
         variant='ROBIN W — static exterior with connector; hardware revision unmarked',
         author='Clearpath Robotics (sensor description); GRI (macro invocation only)',
-        origin='lab', license='BSD-3-Clause', fidelity=3,
+        origin='lab', license='Apache-2.0 AND BSD-3-Clause', fidelity=3,
+        license_file=['LICENSE', 'NOTICE'],
         opts=dict(
             packages={'clearpath_sensors_description':
                       'git:https://github.com/clearpathrobotics/clearpath_common@'
@@ -751,7 +754,8 @@ CATALOG = [
             'Published listing 273c37aa-0971-41a3-8593-f2949b139622 is Seyond ROBIN W. '
             'Maker page confirms 120 x 70 degree FOV, 905 nm and 150 m maximum range. '
             'Robin E1X is a different 30-mm-high, 120 x 20 degree product.',
-            'The local wrapper only invokes the pinned upstream seyond_lidar macro at identity '
+            'The Git-pinned Apache-2.0 GRI wrapper only invokes the separately pinned BSD-3-Clause '
+            'upstream seyond_lidar macro at identity '
             'parent origin. Standard Xacro/URDF import applies the original visual transform; '
             'no independently reconstructed transform, rescaling or component repositioning.',
             'One original STL, 173872 triangles, SHA256 '

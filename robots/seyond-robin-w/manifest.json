@@ -67,19 +67,19 @@
   }
  ],
  "joints": [],
- "source": " / sources",
- "source_url": "",
- "license": "BSD-3-Clause: BSD 3-Clause License",
+ "source": "global-robot-index/robot-models / sources",
+ "source_url": "https://github.com/global-robot-index/robot-models/tree/23ffb71a4af4/review/seyond-robin-w/sources",
+ "license": "Apache-2.0 AND BSD-3-Clause: Apache License",
  "provenance": {
-  "repository": "",
-  "commit": "",
-  "file": "robin_w.urdf.xacro",
+  "repository": "https://github.com/global-robot-index/robot-models",
+  "commit": "23ffb71a4af44c4a7e44d3117f8c41bb9ad2ecdb",
+  "file": "review/seyond-robin-w/sources/robin_w.urdf.xacro",
   "format": "xacro",
   "author": "Clearpath Robotics (sensor description); GRI (macro invocation only)",
   "origin": "lab",
   "converted": {
    "tool": "gri-models 0.2.1",
-   "at": "2026-12-06T11:40:17Z"
+   "at": "2026-12-06T11:57:17Z"
   },
   "ai": {
    "used": false
@@ -102,10 +102,10 @@
   ]
  },
  "license_info": {
-  "spdx": "BSD-3-Clause",
+  "spdx": "Apache-2.0 AND BSD-3-Clause",
   "status": "allowed",
   "file": "LICENSE",
-  "attribution": "BSD 3-Clause License"
+  "attribution": "Apache License"
  },
  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
  "limitations": [
@@ -151,7 +151,7 @@
     "id": "licence",
     "ok": true,
     "level": "block",
-    "detail": "BSD-3-Clause -> allowed"
+    "detail": "Apache-2.0 AND BSD-3-Clause -> allowed"
    },
    {
     "id": "meshes-complete",
