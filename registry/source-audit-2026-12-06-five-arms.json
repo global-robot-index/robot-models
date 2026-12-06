@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-06",
+  "scope": "Bounded five-listing official geometry discovery; no worldwide source-absence claim. Condensed from OpenCode temp gri-next-source-audit-20261206.json, with subsequent FANUC licence resolution and release recorded.",
+  "findings": [
+    {
+      "slug": "fanuc-crx-25ia",
+      "status": "live",
+      "version": "ce4b244307ec",
+      "source": "git:https://github.com/FANUC-CORPORATION/fanuc_description@fb40c9803a826ba68c7c8e28ba904a25efa7fcd2:fanuc_crx_description/robot/crx30ia.urdf.xacro",
+      "closure": "Seven visual DAE and seven collision STL payloads checked; six source revolute joints. Hashes preserved in review/fanuc-crx-25ia/sources/build-source-checks.json.",
+      "identity": "Official maintainer explicitly maps CRX-30iA URDF to CRX-25iA, without /L.",
+      "mapping_url": "https://github.com/FANUC-CORPORATION/fanuc_description/issues/10#issuecomment-4250073416",
+      "mapping_docs": "https://github.com/FANUC-CORPORATION/fanuc_driver_doc/blob/e295d229138cb4dd0f0ffa80075f2bcce281c812/docs/environment/supported_models.md",
+      "rights": "Apache-2.0 package grant covers supplied assets absent a carveout. README copyright wording is not a source-code-only exclusion. Initial provisional scope concern was resolved by package/README/full licence/history inspection and independent evidence review.",
+      "release": "Protocol-5 visual and evidence reviews passed; all gates passed; parent published and smoke passed."
+    },
+    {
+      "slug": "techman-tm25s",
+      "queue_status_preserved": "source_audit_pending",
+      "audit_result": "Unresolved exact source; no eligible asset established.",
+      "sources": [
+        "https://github.com/TechmanRobotInc/tmr_ros2/tree/c40bfc0d296337311f311c837861fd6318b00407",
+        "https://github.com/TechmanRobotInc/tmr_ros1/tree/0635a607e82916f2b6715a674fa9740e23f1b012",
+        "https://omron.com.au/products/family/3911/download/cad.html"
+      ],
+      "geometry": "Inspected ROS trees have no exact TM25S path. Indexed OMRON CAD RT6-7001904 labels TM25S, but direct transport failed and no CAD bytes were obtained.",
+      "rights_and_identity": "No exact asset licence/closure established. Repository BSD terms cannot be transferred to external CAD; OMRON/Techman revision equivalence unverified."
+    },
+    {
+      "slug": "rainbow-robotics-rb6-920",
+      "queue_status_preserved": "source_audit_pending",
+      "audit_result": "Unresolved exact source; no eligible asset established.",
+      "sources": [
+        "https://github.com/RainbowRobotics/rbpodo_ros2/tree/5e8294a985e7ce5e20e70564c2681130afc5f502",
+        "https://rainbow-robotics.com/en/download/"
+      ],
+      "geometry": "No 920-labelled asset in the inspected recursive tree; download row RB6-920E is a certificate, not CAD. Second-page request did not establish additional page coverage.",
+      "rights_and_identity": "Package Apache-2.0 does not establish rights for an absent exact asset. RB6-1700 is not a substitute."
+    },
+    {
+      "slug": "hanwha-robotics-hcr-14",
+      "queue_status_preserved": "source_audit_pending",
+      "audit_result": "Unresolved exact source; no eligible asset established.",
+      "sources": ["https://hanwharobotics.com/en/newsroom/download?menuSeq=85"],
+      "geometry": "Eight displayed downloads inspected. CAD explicitly covers second-generation HCR-3A/5A/12A; HCR-14 appears in third-generation manual entry.",
+      "rights_and_identity": "No exact HCR-14 CAD payload or redistribution grant obtained. Older HCR-12A geometry cannot be assumed equivalent."
+    },
+    {
+      "slug": "franka-robotics-diana-7",
+      "queue_status_preserved": "source_audit_pending",
+      "audit_result": "Unresolved exact source; no eligible asset established.",
+      "sources": [
+        "https://github.com/frankarobotics/franka_description/tree/7aeeddc449edf8d62b594f9e36a81da53e7796f9",
+        "https://franka.de/models-and-simulation",
+        "https://franka.de/diana-7"
+      ],
+      "geometry": "No Diana robot entry in inspected official tree or downloadable model table. Product page links brochure/specification PDFs, not an established CAD asset.",
+      "rights_and_identity": "Franka FCI integration does not make Diana 7 an FR3 geometry variant. No exact asset licence/closure established."
+    }
+  ]
+}

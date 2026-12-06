@@ -1,0 +1,201 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "ce4b244307ec",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_db51a5bcdffePiysiIvkQ02sAU",
+ "started": "2026-12-06T10:28:13Z",
+ "seconds": 57,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/robot/crx30ia.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_crx_description/robot",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/issues/10",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanucamerica.com/robot-and-go/cooper-crx25ia-welding-cobot",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (403 GET https://www.fanucamerica.com/robot-and-go/cooper-crx25ia-welding-cobot)"
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/urdf/crx30ia_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx30ia",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://fanuc-corporation.github.io/fanuc_driver_doc/main/docs/environment/supported_models.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "./view.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "./sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx30ia/visual",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/.gitattributes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx30ia/visual/base.dae",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The source is named crx30ia, but FANUC's maintainer explicitly says its CRX-30iA URDF files are the official ones for CRX-25iA. FANUC's supported-models table also maps CRX-30iA (CRX-25iA) to crx30ia."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label discloses that this is the shared CRX-30iA description. The source and render show that model without a gripper or other listed options."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository describes its contents as robot descriptions and meshes and identifies Apache-2.0 as its licence. The CRX macro carries an Apache-2.0 identifier; no separate restrictive mesh notice was found in the checked directories."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The repository's Apache-2.0 text permits public display, derivative works and redistribution in source or object form, subject to its notice and licence conditions. Facts state that a copy of the licence ships in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured 1.376 m is a farthest geometry point from joint 2 in the shipped pose, not maximum rated reach; it cannot be directly compared with the listing's 1.889 m and 1.756 m entries. No comparable height or base-footprint specification was provided."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro has six revolute joints, matching the listing's six axes. The viewer reports six moving joints and uses the source joint limits; its limitations distinguish the geometry viewer from a validated controller."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The macro contains seven visual links and six revolute joints, consistent with the reported component groups and joint mode. The explode note describes link separation rather than internal disassembly, and the rendered model does not show a gripper, controller or pedestal. The source's 0.75 m world attachment is verified, but preservation of the import transform cannot be independently established from the supplied measurements alone."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "view.json",
+   "sheet.png",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_crx_description/robot",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/issues/10",
+   "https://fanuc-corporation.github.io/fanuc_driver_doc/main/docs/environment/supported_models.html",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/robot/crx30ia.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/urdf/crx30ia_urdf_macro.xacro",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx30ia/visual"
+  ],
+  "summary": "FANUC explicitly designates the shared CRX-30iA description for the CRX-25iA, and the checked licence and model evidence support publication, although the reported dimensions are not directly comparable to rated reach."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The source is named crx30ia, but FANUC's maintainer explicitly says its CRX-30iA URDF files are the official ones for CRX-25iA. FANUC's supported-models table also maps CRX-30iA (CRX-25iA) to crx30ia.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The label discloses that this is the shared CRX-30iA description. The source and render show that model without a gripper or other listed options.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository describes its contents as robot descriptions and meshes and identifies Apache-2.0 as its licence. The CRX macro carries an Apache-2.0 identifier; no separate restrictive mesh notice was found in the checked directories.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The repository's Apache-2.0 text permits public display, derivative works and redistribution in source or object form, subject to its notice and licence conditions. Facts state that a copy of the licence ships in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The measured 1.376 m is a farthest geometry point from joint 2 in the shipped pose, not maximum rated reach; it cannot be directly compared with the listing's 1.889 m and 1.756 m entries. No comparable height or base-footprint specification was provided.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source macro has six revolute joints, matching the listing's six axes. The viewer reports six moving joints and uses the source joint limits; its limitations distinguish the geometry viewer from a validated controller.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The macro contains seven visual links and six revolute joints, consistent with the reported component groups and joint mode. The explode note describes link separation rather than internal disassembly, and the rendered model does not show a gripper, controller or pedestal. The source's 0.75 m world attachment is verified, but preservation of the import transform cannot be independently established from the supplied measurements alone.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"view.json\",\n    \"sheet.png\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_crx_description/robot\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/issues/10\",\n    \"https://fanuc-corporation.github.io/fanuc_driver_doc/main/docs/environment/supported_models.html\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/robot/crx30ia.urdf.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/urdf/crx30ia_urdf_macro.xacro\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx30ia/visual\"\n  ],\n  \"summary\": \"FANUC explicitly designates the shared CRX-30iA description for the CRX-25iA, and the checked licence and model evidence support publication, although the reported dimensions are not directly comparable to rated reach.\"\n}",
+ "sandbox": true,
+ "listing_sha": "9820611edc25",
+ "evidence_basis": "3de9dc3382c6"
+}

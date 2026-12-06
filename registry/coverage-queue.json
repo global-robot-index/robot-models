@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-04T08:31:59.463612+00:00",
+  "generated": "2026-12-06T10:38:24.297882+00:00",
   "scope": "All currently published listings, including newly published listings reconciled 2026-12-04. Live models and ten targeted HighLevel requests reconciled. source_audit_pending means not yet audited, NOT that no usable source exists.",
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1319,
-    "live": 217,
+    "source_audit_pending": 1318,
+    "live": 218,
     "source_audit_incomplete": 520,
     "held_asset_rights": 5,
     "manufacturer_source_requested": 30,
@@ -6928,8 +6928,8 @@
       "name": "CRX-25iA",
       "manufacturer": "FANUC",
       "category": "cobot",
-      "status": "source_audit_pending",
-      "source": null,
+      "status": "live",
+      "source": "git:https://github.com/FANUC-CORPORATION/fanuc_description@fb40c9803a826ba68c7c8e28ba904a25efa7fcd2:fanuc_crx_description/robot/crx30ia.urdf.xacro",
       "blocker": null,
       "outreach": null
     },

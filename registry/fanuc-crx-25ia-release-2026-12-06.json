@@ -1,0 +1,36 @@
+{
+  "slug": "fanuc-crx-25ia",
+  "version": "ce4b244307ec",
+  "status": "published",
+  "reviews": {
+    "protocol": 5,
+    "visual": "review/fanuc-crx-25ia/reviews/visual-1.json",
+    "evidence": "review/fanuc-crx-25ia/reviews/evidence-1.json",
+    "result": "Both pass; ABCDEFGH passed."
+  },
+  "publication": "Parent ran decide '=fanuc-crx-25ia' --publish: ready_to_publish ABCDEFGH -> published; smoke ok. Subsequent read-only asset_states retrieval confirms published ce4b244307ec.",
+  "notice": {
+    "commit": "f62d55aff0eeffb93fba2d025a0c24c0bdfaf286",
+    "deployment": "dpl_6maDGtyuvbtxycT36d5JJasGDm8y",
+    "state": "READY",
+    "url": "https://globalrobotindex.com/licenses/3d-models.txt",
+    "http_status": 200,
+    "byte_identical_to_commit": true,
+    "sha256": "23f8b27dfaf7a2b4fe975cb7c3b927e9955ca5cb5facfd1c4193214668827cce"
+  },
+  "coverage": {
+    "at": "2026-12-06T10:38:24.297882+00:00",
+    "tracked_live": 218,
+    "tracked_listings": 2142,
+    "fresh_published_listings": 2142,
+    "fresh_published_model_rows": 218,
+    "fresh_models_with_glb": 218,
+    "fresh_distinct_published_listings_with_live_model": 218,
+    "added_to_tracked": [],
+    "removed_from_tracked": [],
+    "method": "Read-only paginated gri_db.rest_all: published robots ordered by id; published robot_models ordered by robot_id; intersect nonempty GLB robot IDs with published listing IDs.",
+    "raw_snapshot": "OpenCode temp/crx25-release-census.json"
+  },
+  "download_readme": "Generated using readmes.page(key, manifest, 'FANUC CRX-25iA', state.version(key)); not stale readmes._live().",
+  "prior_audit": "registry/source-audit-2026-12-06-five-arms.json"
+}

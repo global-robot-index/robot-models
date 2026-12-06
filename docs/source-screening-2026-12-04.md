@@ -513,3 +513,27 @@ site commit `22a5898`, deployment `dpl_CTsSedRRPqD2yPxQb4GSMdkie7rn`.
 All 290 tests pass. Tracked coverage is now **217 live / 2,142 listings**;
 this is an update within the tracked scope, not a new whole-database census.
 Each model is explicitly static, with physical axis count retained separately.
+
+### FANUC CRX-25iA published — 6 December
+
+Official maker mapping establishes CRX-30iA URDF as the official CRX-25iA
+description, not a guessed variant substitution. Package-wide Apache-2.0
+coverage was confirmed without inventing a per-mesh notice requirement.
+Both protocol-5 reviews passed; version `ce4b244307ec` passed all gates and
+was published by the parent session with successful smoke checks.
+
+Site notice commit `f62d55a`, deployment `dpl_6maDGtyuvbtxycT36d5JJasGDm8y`,
+is READY and production-aliased; the live licence file returned HTTP 200 and
+matched the committed file byte-for-byte. Download README now links the exact
+published version using `readmes.page(..., state.version(key))`.
+
+Tracked coverage is **218 / 2,142**. Fresh read-only paginated database
+reconciliation at 2026-12-06T10:38:24Z independently found **218 published model
+rows with GLBs on 218 distinct published listings / 2,142 published listings**,
+with no additions/removals relative to the tracked listing set.
+Release details: `registry/fanuc-crx-25ia-release-2026-12-06.json`.
+
+The earlier five-arm bounded audit is retained in
+`registry/source-audit-2026-12-06-five-arms.json`. TM25S, RB6-920, HCR-14 and
+Diana 7 remain unresolved source leads, with their existing queue states
+preserved. Those inspected routes do not establish worldwide source absence.

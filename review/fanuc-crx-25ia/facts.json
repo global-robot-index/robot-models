@@ -1,0 +1,372 @@
+{
+ "key": "fanuc-crx-25ia",
+ "model_version": "ce4b244307ec",
+ "gri_listing": {
+  "slug": "fanuc-crx-25ia",
+  "name": "CRX-25iA",
+  "maker": "FANUC",
+  "maker_website": "https://www.fanuc.co.jp",
+  "family": "CRX iA",
+  "category": "cobot",
+  "page": "https://globalrobotindex.com/en/robots/fanuc-crx-25ia",
+  "photo_source_page": "https://www.fanucamerica.com/robot-and-go/cooper-crx25ia-welding-cobot"
+ },
+ "gri_specs": [
+  {
+   "field_key": "payload_kg",
+   "value_num": 30,
+   "value_max": 25,
+   "unit": "kg",
+   "grade": "C"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 1889,
+   "value_max": 1756,
+   "unit": "mm",
+   "grade": "C"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "grade": "C"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP67",
+   "unit": "",
+   "grade": "C"
+  }
+ ],
+ "asset": {
+  "variant_label": "CRX-25iA (official shared CRX-30iA description)",
+  "options_shown": [],
+  "source_repository": "https://github.com/FANUC-CORPORATION/fanuc_description",
+  "commit": "fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+  "file_in_repository": "fanuc_crx_description/robot/crx30ia.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_crx_description/robot",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "crx30ia.urdf.xacro",
+   "name_attr": "crx30ia",
+   "links": [
+    "world",
+    "ee_link",
+    "base_link",
+    "J1_link",
+    "J2_link",
+    "J3_link",
+    "J4_link",
+    "J5_link",
+    "J6_link",
+    "wbase",
+    "flange",
+    "fanuc_flange"
+   ],
+   "joints": [
+    "J1 (revolute)",
+    "J2 (revolute)",
+    "J3 (revolute)",
+    "J4 (revolute)",
+    "J5 (revolute)",
+    "J6 (revolute)",
+    "base_link-wbase (fixed)",
+    "J6-flange (fixed)",
+    "flange-fanuc_flange (fixed)",
+    "base_joint (fixed)",
+    "child_joint (fixed)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [],
+  "claims_to_verify": [
+   "FANUC maintainer fanuc-ros-maintainer01 explicitly states: \"You can use the CRX-30iA URDF files as the official ones for CRX-25iA.\" The pinned supported-models table maps CRX-30iA (CRX-25iA) to crx30ia; neither the listing nor that mapping says CRX-25iA/L.",
+   "The source has seven visual links and six revolute joints. Its world-to-base 0.75 m attachment offset is retained on import; standard grounding translates geometry and joint origins together, without adding a pedestal or altering relative link transforms."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "Apache License\nVersion 2.0, January 2004\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\n\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\n\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\n\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\n\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\n\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\n\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\n\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\n\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, ve"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts",
+   "joints"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 4
+   },
+   {
+    "part": "wrist",
+    "components": 1
+   },
+   {
+    "part": "flange",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "FANUC designates its CRX-30iA model files as the official description for CRX-25iA. This viewer uses that shared description; it does not assign a 30 kg payload rating to this listing.",
+   "The six joints use FANUC's shared description and its published model limits. This is a geometry viewer, not a validated controller or a guarantee of every CRX-25iA production revision's appearance or operating limits. No gripper, controller or pedestal is shown."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/fanuc-crx-25ia.png?v=1795903401",
+   "page": "https://www.fanucamerica.com/robot-and-go/cooper-crx25ia-welding-cobot",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+   "page": "https://github.com/FANUC-CORPORATION/fanuc_description/issues/10#issuecomment-4250073416",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/uKxV8gAzYqk/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=uKxV8gAzYqk",
+   "note": "thumbnail of the video 'Collaborative Palletizing featuring the FANUC CRX-25iA' (FANUC America Corporation, official channel); may show other robots, people or a mock-up"
+  },
+  {
+   "file": "refs/04-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/n7Lil7OGer4/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=n7Lil7OGer4",
+   "note": "thumbnail of the video 'FANUC Cobot Palletizer | CRX-25iA | Collaborative Robot Palletizer | PalletizCRX' (Doosan Robotics Americas / ONExia Solutions); may show other robots, people or a mock-up"
+  }
+ ],
+ "measured": {
+  "height_m": 1.42,
+  "overall_extent_m": [
+   1.118,
+   0.558
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 6,
+  "components": 7,
+  "joint_types": [
+   "revolute"
+  ],
+  "base_footprint_m": [
+   0.329,
+   0.283
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)",
+  "reach_from_joint2_m": 1.376,
+  "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "446 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.42 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "457544 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 1.118 x 1.420 x 0.558 m vs manifest h 1.42"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "91578 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 1.47 m from centre (size 1.42 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "joints-valid",
+    "ok": true,
+    "level": "block",
+    "detail": "6 moving joints; unknown nodes 0"
+   },
+   {
+    "id": "joint-motion-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece while moving 1.16 m"
+   },
+   {
+    "id": "joints-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "2.6 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 91578,
+   "verts": 47874,
+   "meshes": 7,
+   "bytes": 457544,
+   "size": [
+    1.117506504058838,
+    1.4195029735565186,
+    0.5578092932701111
+   ],
+   "minY": -0.09940735875015906,
+   "gpuMB": 2.6
+  }
+ }
+}

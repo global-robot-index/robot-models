@@ -1,0 +1,30 @@
+[
+ {
+  "file": "refs/01-photo.jpg",
+  "kind": "photo",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/fanuc-crx-25ia.png?v=1795903401",
+  "page": "https://www.fanucamerica.com/robot-and-go/cooper-crx25ia-welding-cobot",
+  "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+ },
+ {
+  "file": "refs/02-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+  "page": "https://github.com/FANUC-CORPORATION/fanuc_description/issues/10#issuecomment-4250073416",
+  "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+ },
+ {
+  "file": "refs/03-video.jpg",
+  "kind": "video",
+  "image_url": "https://i.ytimg.com/vi/uKxV8gAzYqk/maxresdefault.jpg",
+  "page": "https://www.youtube.com/watch?v=uKxV8gAzYqk",
+  "note": "thumbnail of the video 'Collaborative Palletizing featuring the FANUC CRX-25iA' (FANUC America Corporation, official channel); may show other robots, people or a mock-up"
+ },
+ {
+  "file": "refs/04-video.jpg",
+  "kind": "video",
+  "image_url": "https://i.ytimg.com/vi/n7Lil7OGer4/maxresdefault.jpg",
+  "page": "https://www.youtube.com/watch?v=n7Lil7OGer4",
+  "note": "thumbnail of the video 'FANUC Cobot Palletizer | CRX-25iA | Collaborative Robot Palletizer | PalletizCRX' (Doosan Robotics Americas / ONExia Solutions); may show other robots, people or a mock-up"
+ }
+]
