@@ -1,0 +1,75 @@
+== LICENSE ==
+
+Copyright 2026 Leju（Shenzhen）Robotics Co.Ltd.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+== src/kuavo_assets/package.xml ==
+
+<?xml version="1.0"?>
+<package format="2">
+
+  <name>kuavo_assets</name>
+  <version>10.3.0</version>
+  <description>This package contains all the URDF files need for kuavo.</description>
+  
+  <maintainer email="hzc@lejurobot.com">Farbod Farshidian</maintainer>
+
+  <license>BSD-3</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>cmake_clang_tools</build_depend>
+
+</package>
+
+== src/kuavo_assets/models/biped_s300063/package.xml ==
+
+<package format="2">
+  <name>biped_s300063</name>
+  <version>1.0.0</version>
+  <description>
+    <p>URDF Description package for biped_s300063</p>
+    <p>This package contains configuration data, 3D models and launch files
+for biped_s300063 robot</p>
+  </description>
+  <author>TODO</author>
+  <maintainer email="TODO@email.com" />
+  <license>BSD</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>roslaunch</depend>
+  <depend>robot_state_publisher</depend>
+  <depend>rviz</depend>
+  <depend>joint_state_publisher_gui</depend>
+  <depend>gazebo</depend>
+  <export>
+    <architecture_independent />
+  </export>
+</package>
+
+== src/kuavo_assets/models/biped_s60/package.xml ==
+
+<package format="2">
+  <name>biped_s60</name>
+  <version>1.0.0</version>
+  <description>
+    <p>URDF Description package for biped_s60</p>
+    <p>This package contains configuration data, 3D models and launch files
+for biped_s60 robot</p>
+  </description>
+  <author>TODO</author>
+  <maintainer email="TODO@email.com" />
+  <license>BSD</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>roslaunch</depend>
+  <depend>robot_state_publisher</depend>
+  <depend>rviz</depend>
+  <depend>joint_state_publisher_gui</depend>
+  <depend>gazebo</depend>
+  <export>
+    <architecture_independent />
+  </export>
+</package>

@@ -1,0 +1,1167 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "leju-kuavo-5-w",
+ "robot": "leju-kuavo-5-w",
+ "asset": false,
+ "options": [],
+ "category": "humanoid",
+ "variant": "KUAVO 5-W MaxB-reference candidate with BrainCo hands (biped_s300063; folded source-zero pose; static exterior only)",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 56,
+  "faces": 220000,
+  "bytes": 1117596
+ },
+ "height_m": 1.554,
+ "size_m": [
+  0.827,
+  0.72,
+  1.554
+ ],
+ "faces": 220000,
+ "bytes": 1117596,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "body",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0413,
+    0.2504,
+    0.0057
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n1",
+   "name": "wheel_left_front",
+   "part": "body",
+   "parent": "n0",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2924,
+    0.1293,
+    -0.2384
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n2",
+   "name": "wheel_right_front",
+   "part": "body",
+   "parent": "n0",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2921,
+    0.1292,
+    0.2387
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n3",
+   "name": "wheel_left_behind",
+   "part": "body",
+   "parent": "n0",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.1851,
+    0.1303,
+    -0.2384
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n4",
+   "name": "wheel_right_behind",
+   "part": "body",
+   "parent": "n0",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.1848,
+    0.1303,
+    0.2387
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n5",
+   "name": "base_to_joint",
+   "part": "body",
+   "parent": "n0",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1522,
+    0.4084,
+    0.0012
+   ],
+   "faces": 19999
+  },
+  {
+   "node": "n6",
+   "name": "knee_link",
+   "part": "body",
+   "parent": "n5",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.1756,
+    0.5448,
+    0.0036
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n7",
+   "name": "leg_link",
+   "part": "body",
+   "parent": "n6",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0095,
+    0.6847,
+    -0.0061
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n8",
+   "name": "waist_link",
+   "part": "body",
+   "parent": "n7",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1665,
+    0.8303,
+    0.0007
+   ],
+   "faces": 19999
+  },
+  {
+   "node": "n9",
+   "name": "waist_yaw_link",
+   "part": "body",
+   "parent": "n8",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.169,
+    1.143,
+    0.0039
+   ],
+   "faces": 79996
+  },
+  {
+   "node": "n10",
+   "name": "zarm_l1_link",
+   "part": "body",
+   "parent": "n9",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1705,
+    1.2037,
+    -0.2391
+   ],
+   "faces": 19999
+  },
+  {
+   "node": "n11",
+   "name": "zarm_l2_link",
+   "part": "body",
+   "parent": "n10",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1579,
+    1.1593,
+    -0.2527
+   ],
+   "faces": 36784
+  },
+  {
+   "node": "n12",
+   "name": "zarm_l3_link",
+   "part": "body",
+   "parent": "n11",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1768,
+    1.0045,
+    -0.2539
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n13",
+   "name": "zarm_l4_link",
+   "part": "body",
+   "parent": "n12",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1721,
+    0.8544,
+    -0.2536
+   ],
+   "faces": 19999
+  },
+  {
+   "node": "n14",
+   "name": "zarm_l5_link",
+   "part": "body",
+   "parent": "n13",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1633,
+    0.7394,
+    -0.2527
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n15",
+   "name": "zarm_l6_link",
+   "part": "body",
+   "parent": "n14",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1699,
+    0.6689,
+    -0.2599
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n16",
+   "name": "zarm_l7_link",
+   "part": "body",
+   "parent": "n15",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1694,
+    0.6367,
+    -0.2631
+   ],
+   "faces": 18742
+  },
+  {
+   "node": "n17",
+   "name": "l_palm",
+   "part": "body",
+   "parent": "n16",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1702,
+    0.5516,
+    -0.2541
+   ],
+   "faces": 59508
+  },
+  {
+   "node": "n18",
+   "name": "l_thumb_prox",
+   "part": "body",
+   "parent": "n17",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2003,
+    0.5738,
+    -0.2256
+   ],
+   "faces": 2969
+  },
+  {
+   "node": "n19",
+   "name": "l_thumb_dist",
+   "part": "body",
+   "parent": "n18",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2402,
+    0.5519,
+    -0.2214
+   ],
+   "faces": 19612
+  },
+  {
+   "node": "n20",
+   "name": "l_index_prox",
+   "part": "body",
+   "parent": "n17",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1991,
+    0.4887,
+    -0.2499
+   ],
+   "faces": 7632
+  },
+  {
+   "node": "n21",
+   "name": "l_index_dist",
+   "part": "body",
+   "parent": "n20",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2,
+    0.4552,
+    -0.247
+   ],
+   "faces": 12714
+  },
+  {
+   "node": "n22",
+   "name": "l_middle_prox",
+   "part": "body",
+   "parent": "n17",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1773,
+    0.4806,
+    -0.2532
+   ],
+   "faces": 7238
+  },
+  {
+   "node": "n23",
+   "name": "l_middle_dist",
+   "part": "body",
+   "parent": "n22",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1774,
+    0.4444,
+    -0.2496
+   ],
+   "faces": 12726
+  },
+  {
+   "node": "n24",
+   "name": "l_ring_prox",
+   "part": "body",
+   "parent": "n17",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1554,
+    0.4824,
+    -0.2536
+   ],
+   "faces": 7238
+  },
+  {
+   "node": "n25",
+   "name": "l_ring_dist",
+   "part": "body",
+   "parent": "n24",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1545,
+    0.4501,
+    -0.251
+   ],
+   "faces": 13012
+  },
+  {
+   "node": "n26",
+   "name": "l_little_prox",
+   "part": "body",
+   "parent": "n17",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1343,
+    0.4932,
+    -0.2498
+   ],
+   "faces": 7632
+  },
+  {
+   "node": "n27",
+   "name": "l_little_dist",
+   "part": "body",
+   "parent": "n26",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1324,
+    0.4632,
+    -0.2475
+   ],
+   "faces": 12916
+  },
+  {
+   "node": "n28",
+   "name": "l_camera_link",
+   "part": "body",
+   "parent": "n16",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2261,
+    0.5999,
+    -0.2451
+   ],
+   "faces": 1688
+  },
+  {
+   "node": "n29",
+   "name": "camera_l_base",
+   "part": "body",
+   "parent": "n16",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2903,
+    0.5665,
+    -0.2384
+   ],
+   "faces": 3536
+  },
+  {
+   "node": "n30",
+   "name": "l_d405_camera",
+   "part": "body",
+   "parent": "n29",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2811,
+    0.5667,
+    -0.2396
+   ],
+   "faces": 2352
+  },
+  {
+   "node": "n31",
+   "name": "zarm_r1_link",
+   "part": "body",
+   "parent": "n9",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.169,
+    1.2038,
+    0.2394
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n32",
+   "name": "zarm_r2_link",
+   "part": "body",
+   "parent": "n31",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1579,
+    1.1593,
+    0.2527
+   ],
+   "faces": 36848
+  },
+  {
+   "node": "n33",
+   "name": "zarm_r3_link",
+   "part": "body",
+   "parent": "n32",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1767,
+    1.0052,
+    0.2536
+   ],
+   "faces": 19999
+  },
+  {
+   "node": "n34",
+   "name": "zarm_r4_link",
+   "part": "body",
+   "parent": "n33",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1721,
+    0.8541,
+    0.2535
+   ],
+   "faces": 19999
+  },
+  {
+   "node": "n35",
+   "name": "zarm_r5_link",
+   "part": "body",
+   "parent": "n34",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1633,
+    0.7398,
+    0.2528
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n36",
+   "name": "zarm_r6_link",
+   "part": "body",
+   "parent": "n35",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1691,
+    0.669,
+    0.2611
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n37",
+   "name": "zarm_r7_link",
+   "part": "body",
+   "parent": "n36",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1696,
+    0.6375,
+    0.2646
+   ],
+   "faces": 16630
+  },
+  {
+   "node": "n38",
+   "name": "r_palm",
+   "part": "body",
+   "parent": "n37",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1703,
+    0.5516,
+    0.2541
+   ],
+   "faces": 59508
+  },
+  {
+   "node": "n39",
+   "name": "r_thumb_prox",
+   "part": "body",
+   "parent": "n38",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2003,
+    0.5719,
+    0.2272
+   ],
+   "faces": 2970
+  },
+  {
+   "node": "n40",
+   "name": "r_thumb_dist",
+   "part": "body",
+   "parent": "n39",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2402,
+    0.5498,
+    0.2245
+   ],
+   "faces": 19612
+  },
+  {
+   "node": "n41",
+   "name": "r_index_prox",
+   "part": "body",
+   "parent": "n38",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.199,
+    0.4888,
+    0.2573
+   ],
+   "faces": 7632
+  },
+  {
+   "node": "n42",
+   "name": "r_index_dist",
+   "part": "body",
+   "parent": "n41",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2,
+    0.4552,
+    0.2568
+   ],
+   "faces": 12764
+  },
+  {
+   "node": "n43",
+   "name": "r_middle_prox",
+   "part": "body",
+   "parent": "n38",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1773,
+    0.481,
+    0.2612
+   ],
+   "faces": 7244
+  },
+  {
+   "node": "n44",
+   "name": "r_middle_dist",
+   "part": "body",
+   "parent": "n43",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1774,
+    0.4444,
+    0.2602
+   ],
+   "faces": 12764
+  },
+  {
+   "node": "n45",
+   "name": "r_ring_prox",
+   "part": "body",
+   "parent": "n38",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1554,
+    0.4829,
+    0.2615
+   ],
+   "faces": 7244
+  },
+  {
+   "node": "n46",
+   "name": "r_ring_dist",
+   "part": "body",
+   "parent": "n45",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1545,
+    0.4504,
+    0.2613
+   ],
+   "faces": 13032
+  },
+  {
+   "node": "n47",
+   "name": "r_little_prox",
+   "part": "body",
+   "parent": "n38",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1343,
+    0.4932,
+    0.257
+   ],
+   "faces": 7632
+  },
+  {
+   "node": "n48",
+   "name": "r_little_dist",
+   "part": "body",
+   "parent": "n47",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1324,
+    0.4631,
+    0.2569
+   ],
+   "faces": 12948
+  },
+  {
+   "node": "n49",
+   "name": "r_camera_link_connect",
+   "part": "body",
+   "parent": "n37",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2257,
+    0.6,
+    0.2451
+   ],
+   "faces": 1700
+  },
+  {
+   "node": "n50",
+   "name": "camera_r_base",
+   "part": "body",
+   "parent": "n37",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2903,
+    0.5659,
+    0.2405
+   ],
+   "faces": 3536
+  },
+  {
+   "node": "n51",
+   "name": "r_d405_camera",
+   "part": "body",
+   "parent": "n50",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2811,
+    0.5667,
+    0.2396
+   ],
+   "faces": 2352
+  },
+  {
+   "node": "n52",
+   "name": "zhead_1_link",
+   "part": "body",
+   "parent": "n9",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1697,
+    1.3704,
+    0.0012
+   ],
+   "faces": 20000
+  },
+  {
+   "node": "n53",
+   "name": "zhead_2_link",
+   "part": "body",
+   "parent": "n52",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2001,
+    1.451,
+    0.0003
+   ],
+   "faces": 19999
+  },
+  {
+   "node": "n54",
+   "name": "camera_base",
+   "part": "body",
+   "parent": "n53",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.2732,
+    1.4618,
+    0.0019
+   ],
+   "faces": 5000
+  },
+  {
+   "node": "n55",
+   "name": "radar",
+   "part": "body",
+   "parent": "n52",
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.1729,
+    1.4953,
+    -0.0002
+   ],
+   "faces": 27654
+  }
+ ],
+ "parts": [
+  {
+   "part": "body",
+   "nodes": [
+    "n0",
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15",
+    "n16",
+    "n17",
+    "n18",
+    "n19",
+    "n20",
+    "n21",
+    "n22",
+    "n23",
+    "n24",
+    "n25",
+    "n26",
+    "n27",
+    "n28",
+    "n29",
+    "n30",
+    "n31",
+    "n32",
+    "n33",
+    "n34",
+    "n35",
+    "n36",
+    "n37",
+    "n38",
+    "n39",
+    "n40",
+    "n41",
+    "n42",
+    "n43",
+    "n44",
+    "n45",
+    "n46",
+    "n47",
+    "n48",
+    "n49",
+    "n50",
+    "n51",
+    "n52",
+    "n53",
+    "n54",
+    "n55"
+   ],
+   "anchor": [
+    0.0095,
+    0.6847,
+    -0.0061
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "LejuRobotics/kuavo-ros-opensource / biped_s300063",
+ "source_url": "https://github.com/LejuRobotics/kuavo-ros-opensource/tree/6e79552e3cd2/src/kuavo_assets/models/biped_s300063/urdf",
+ "license": "LicenseRef-Leju-MIT-BSD-Unresolved: Copyright 2026 Leju（Shenzhen）Robotics Co.Ltd.",
+ "provenance": {
+  "repository": "https://github.com/LejuRobotics/kuavo-ros-opensource",
+  "commit": "6e79552e3cd2a627419fa4b87a13c401f780f17c",
+  "file": "src/kuavo_assets/models/biped_s300063/urdf/biped_s300063.urdf",
+  "format": "urdf",
+  "author": "Leju Robotics (kuavo-ros-opensource)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-06T09:58:15Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "motion: 44 joints are excluded from animation by the package motion filter, which animates only the joints it matches (wheel_left_front_joint, wheel_right_front_joint, wheel_left_behind_joint, wheel_right_behind_joint, knee_joint, leg_joint, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "LicenseRef-Leju-MIT-BSD-Unresolved",
+  "status": "review",
+  "file": "LICENSE",
+  "attribution": "Copyright 2026 Leju（Shenzhen）Robotics Co.Ltd."
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "MaxB-reference candidate only: BrainCo dexterous hands, wheeled folding support and source biped_s300063 configuration. Not a generic KUAVO 5-W configuration or the KUAVO 5 biped. Exact chassis revision and camera/hand CAD provenance scope require independent evidence review.",
+   "zh": "仅为MaxB参考候选：BrainCo灵巧手、轮式折叠支撑及biped_s300063配置；不是所有5-W配置或双足KUAVO 5的通用替代。底盘版本及相机/手部CAD来源范围待独立审核。"
+  },
+  {
+   "en": "Static exterior in the unmodified folded source-zero pose: orbit only, no joint animation, exploded view or internals. Maker specifies 36 physical DoF; zero animated joints does not mean zero hardware DoF. Folding dynamics and finger coupling are unvalidated; no coupling or independent actuator count is invented.",
+   "zh": "原始折叠零位静态外观，仅支持旋转查看，无关节动画、爆炸图或内部视图。厂家标注36个物理自由度；零动画关节不代表硬件零自由度。未验证折叠动力学或手指耦合。"
+  },
+  {
+   "en": "Unscaled source-zero dimensions are approximately 827 x 720 x 1554 mm. Maker lists 2200 mm height; analytic upright extension is approximately 2242 mm and is not collision-tested or an exact dimensional match. Source inertial sum 205.6 kg differs from listed 245 kg; model inertia completeness is unverified. The maker 790 mm arm-length endpoints have not been reconciled.",
+   "zh": "未缩放零位尺寸约827×720×1554毫米；厂家高度2200毫米，解析直立估计2242毫米，未作碰撞验证或精确尺寸匹配。模型惯性质量约205.6千克，与标注245千克不同；惯性完整性及790毫米臂长端点尚未核实。"
+  },
+  {
+   "en": "Licence hold: root MIT and original BSD declarations retained. Precise BSD terms/copyright and third-party hand/camera geometry notice scope are unresolved. This candidate is not approved for publication or redistribution.",
+   "zh": "许可暂缓：保留根目录MIT全文和原始BSD声明；具体BSD条款、版权及第三方手部/相机几何通知范围未明确。本候选未获发布或再分发批准。"
+  }
+ ],
+ "verification": {
+  "status": "failed",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "56 nodes in GLB, 56 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1091 KB"
+   },
+   {
+    "id": "licence",
+    "ok": false,
+    "level": "block",
+    "detail": "LicenseRef-Leju-MIT-BSD-Unresolved -> review"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 44 joints are excluded from animation by the package motion filter, which animates only the joints it matches (wheel_left_front_joint, wheel_right_front_joint, wheel_left_behind_joint, wheel_right_behind_joint, knee_joint, leg_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.554 m (need 0.03 < height < 4.0)"
+   },
+   {
+    "id": "height-vs-spec",
+    "ok": false,
+    "level": "warn",
+    "detail": "model 1.554 m vs GRI spec 2.2 m"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

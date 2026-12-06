@@ -1946,6 +1946,98 @@ CATALOG += [
                  LEJU_MANUAL + ": 'KUAVO机器人5代进阶版包含头、躯干、手臂、腿部，腰部全身总共29个自由度（不含末端）' and "
                  "'手臂标配末端二指爪'; the file has 29 body joints (leg_l1-6, leg_r1-6, waist_yaw, zarm_l1-7, zarm_r1-7, "
                  "zhead_1-2) plus 8 gripper linkage joints."]),
+    dict(
+        gri='leju-kuavo-5-w', cat='humanoid',
+        src='git:https://github.com/LejuRobotics/kuavo-ros-opensource@'
+            '6e79552e3cd2a627419fa4b87a13c401f780f17c:'
+            'src/kuavo_assets/models/biped_s300063/urdf/biped_s300063.urdf',
+        variant='KUAVO 5-W MaxB-reference candidate with BrainCo hands '
+                '(biped_s300063; folded source-zero pose; static exterior only)',
+        author='Leju Robotics (kuavo-ros-opensource)', origin='maker', fidelity=3,
+        # Preserve actual declarations without inventing a BSD version or copyright.
+        # This unresolved identifier intentionally remains review under existing policy.
+        license='LicenseRef-Leju-MIT-BSD-Unresolved',
+        license_file=[
+            'LICENSE',
+            'src/kuavo_assets/package.xml',
+            'src/kuavo_assets/models/biped_s300063/package.xml',
+            'src/kuavo_assets/models/biped_s60/package.xml',
+        ],
+        opts=dict(motion=r'(?!)', explode=0.0, internals=False, parts={r'.*': 'body'}),
+        ref_pages=[
+            'https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/'
+            '1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/'
+            'Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/',
+            'https://github.com/LejuRobotics/kuavo-ros-opensource/blob/'
+            '6e79552e3cd2a627419fa4b87a13c401f780f17c/src/kuavo_assets/config/kuavo_v300063/kuavo.json',
+        ],
+        ref_images=[
+            dict(
+                url='https://kuavo.lejurobot.com/beta_manual/assets/images/'
+                    '%E4%BA%94%E4%BB%A3_%E7%81%B5%E5%B7%A7%E6%89%8B%E6%9C%BA%E5%99%A8%E4%BA%BA_'
+                    '%E6%B8%B2%E6%9F%93%E5%9B%BE-60fd6bbebf83d60761be4d1952d53a07.jpg',
+                page='https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/'
+                     '1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/'
+                     'Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/',
+                note='Exact MaxB manual product image and live listing image_meta.source_image. '
+                     'Dexterous hands and wheeled folding support; not the KUAVO 5 biped.',
+            ),
+            dict(
+                url='https://kuavo.lejurobot.com/beta_manual/assets/images/'
+                    '%E4%BA%94%E4%BB%A3%E8%BD%AE%E8%87%82_%E7%81%B5%E5%B7%A7%E6%89%8B%E6%9C%BA%E5%99%A8%E4%BA%BA_'
+                    '%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E5%9B%BE%E7%A4%BA-28063eb08f54c347123fd9e457fd1928.png',
+                page='https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/'
+                     '1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E8%BD%AE%E8%87%82%E4%BA%A7%E5%93%81/'
+                     'Kuavo%205-W%20MAX%20B%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/',
+                note='Full MaxB product-layout drawing from the same maker manual; '
+                     'local full HTML, article text and drawings retained under review sources.',
+            ),
+        ],
+        claims=[
+            'Read-only live DB confirms published slug leju-kuavo-5-w, UUID '
+            '217bfdaf-79fe-4f94-a970-acb6ce58b11a. Description explicitly references MaxB; '
+            'specs are 2200 mm, 245 kg, 36 physical DoF. Its source photo is the exact MaxB manual image.',
+            'Git commit 6e79552e3cd2a627419fa4b87a13c401f780f17c has tree '
+            '3ffc2057c4ebe6d27a277e233f362a01554af0c2. Entry and all 56 STL payloads match Git objects.',
+            'Pinned kuavo_v300063 config selects EndEffectorType=[qiangnao, qiangnao]. '
+            'MaxB manual links BrainCo/Stark hand documentation and specifies D405 wrist cameras. '
+            'This is the dexterous-hand wheeled candidate, not s200063 grippers or the 5 biped.',
+            'Source has two seven-joint arms, four wheel centers spaced 477.3 x 477.3 mm, '
+            'folding support and dexterous hands. No independent maker wheelbase number was obtained.',
+            'Full root MIT text and original BSD-3/BSD package declarations are bundled verbatim. '
+            'Model packages explicitly mention 3D models but contain TODO authorship. Exact BSD terms '
+            'and camera/hand upstream notice scope remain unresolved; licence status must stay review.',
+            'Evidence, hashes, full maker manual HTML/text and physical geometry measurements are '
+            'retained in review/leju-kuavo-5-w/sources/. No source meshes, pose, scale or coupling changed.',
+        ],
+        limits=(
+            dict(en='MaxB-reference candidate only: BrainCo dexterous hands, wheeled folding support '
+                    'and source biped_s300063 configuration. Not a generic KUAVO 5-W configuration '
+                    'or the KUAVO 5 biped. Exact chassis revision and camera/hand CAD provenance '
+                    'scope require independent evidence review.',
+                 zh='仅为MaxB参考候选：BrainCo灵巧手、轮式折叠支撑及biped_s300063配置；'
+                    '不是所有5-W配置或双足KUAVO 5的通用替代。底盘版本及相机/手部CAD来源范围待独立审核。'),
+            dict(en='Static exterior in the unmodified folded source-zero pose: orbit only, no '
+                    'joint animation, exploded view or internals. Maker specifies 36 physical DoF; '
+                    'zero animated joints does not mean zero hardware DoF. Folding dynamics and '
+                    'finger coupling are unvalidated; no coupling or independent actuator count is invented.',
+                 zh='原始折叠零位静态外观，仅支持旋转查看，无关节动画、爆炸图或内部视图。'
+                    '厂家标注36个物理自由度；零动画关节不代表硬件零自由度。未验证折叠动力学或手指耦合。'),
+            dict(en='Unscaled source-zero dimensions are approximately 827 x 720 x 1554 mm. '
+                    'Maker lists 2200 mm height; analytic upright extension is approximately 2242 mm '
+                    'and is not collision-tested or an exact dimensional match. Source inertial sum '
+                    '205.6 kg differs from listed 245 kg; model inertia completeness is unverified. '
+                    'The maker 790 mm arm-length endpoints have not been reconciled.',
+                 zh='未缩放零位尺寸约827×720×1554毫米；厂家高度2200毫米，解析直立估计2242毫米，'
+                    '未作碰撞验证或精确尺寸匹配。模型惯性质量约205.6千克，与标注245千克不同；'
+                    '惯性完整性及790毫米臂长端点尚未核实。'),
+            dict(en='Licence hold: root MIT and original BSD declarations retained. Precise BSD '
+                    'terms/copyright and third-party hand/camera geometry notice scope are unresolved. '
+                    'This candidate is not approved for publication or redistribution.',
+                 zh='许可暂缓：保留根目录MIT全文和原始BSD声明；具体BSD条款、版权及第三方手部/相机'
+                    '几何通知范围未明确。本候选未获发布或再分发批准。'),
+        ),
+    ),
     # Shadow Robot (sr_common): the Lite hands are Shadow's "hand_g" (fixed wrist, 4-joint thumb, 4-joint
     # fingers). Shadow relicensed the repository from GPL-2.0 to BSD-3-Clause in Sept 2022 (commit bda95932
     # replaced LICENSE; the xacros carry BSD headers); sr_description/package.xml still has an old 'GPL' tag.
