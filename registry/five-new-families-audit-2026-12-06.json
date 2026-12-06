@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-06",
+  "scope": "Bounded findings preserved from OpenCode temp/gri-fresh-five-after-cr6al-retraction-20261206.json. No worldwide absence claim. Catalogue and tracked audits/reviews checked before selection; unchanged Galbot, LinkerBot, Petoi and LUD identity/rights routes excluded.",
+  "coverage": "Prior fresh census 218/2142, not rerun.",
+  "ready_candidate": null,
+  "common_result": "For all five: no exact complete geometry package obtained, commercial mesh redistribution rights and dependency closure unverified. No source pin/path can be recommended. Software licences and simulation claims are not transferred to missing assets.",
+  "findings": [
+    {
+      "slug": "engineered-arts-ameca",
+      "sources": ["https://engineeredarts.com/downloads", "https://engineeredarts.com/robots/ameca/specs", "https://github.com/engineeredarts/tritium_remote/tree/85c516e3b359a9d019278371a31fe729841af5a6"],
+      "finding": "Downloads indexed documents/briefs; direct fetch unusable. Specs: full-size generation 2.6, 1870 mm, 61 DoF. Seven maker repositories listed; nontruncated tritium_remote tree has MIT/Apache licence filenames but no URDF/MJCF filename matches.",
+      "identity": "Existing photo reference generation 1 is not automatically equivalent to generation 2.6 or desktop."
+    },
+    {
+      "slug": "lumos-robotics-lumos-mos-2",
+      "sources": ["https://www.lumosbot.tech/products/mos", "https://github.com/lumos-open", "https://github.com/lumos-open/lumos_sdk/tree/17e4610c555df50d8649a0559f23eb175f988ccb", "https://github.com/lumos-open/st_gym/tree/2fb8f539f594b44933eec6a9f47c9390648d4f4f"],
+      "finding": "Maker MOS 2: 1650 mm, 22 DoF, seven-DoF dual arms. Ten repositories listed. Nontruncated SDK/st_gym trees inspected; exts/legged_robots/legged_robots/assets/lumos.py references external LUS2/LUSL1 USD files, not MOS 2.",
+      "identity": "LUS configurations cannot substitute for MOS 2. BSD-3-Clause code header is not proof of MOS 2 mesh rights."
+    },
+    {
+      "slug": "paxini-double-one",
+      "sources": ["https://paxini.com/en/robot", "https://paxini.com/cn/robot/doubleOne", "https://paxini.com/cn/developer"],
+      "finding": "Maker Double One: modular omnidirectional/obstacle-crossing chassis, up to 52 joints, interchangeable hands. Generic robot page is TORA ONE. Developer route exposes SN-code lookup. These routes and targeted GitHub search yielded no verified complete geometry.",
+      "identity": "Chassis/hand configuration unresolved; no TORA ONE substitution."
+    },
+    {
+      "slug": "sanctuary-ai-phoenix",
+      "sources": ["https://sanctuary.ai/news/sanctuary-ai-unveils-phoenix-a-humanoid-general-purpose-robot-designed-for-work", "https://sanctuary.ai/"],
+      "finding": "Maker announcement: sixth generation, 5 ft 7 in, 155 lb; links seventh/eighth generations. Targeted GitHub search found third-party directories/API descriptions, not an established maker geometry package.",
+      "identity": "Exact listing-to-asset generation unresolved."
+    },
+    {
+      "slug": "xiaomi-cyberone",
+      "sources": ["https://mi.com/global/discover/article?id=2754", "https://api.github.com/users/XiaomiRobotics/repos?per_page=100", "https://api.github.com/users/MiRoboticsLab/repos?per_page=100", "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U0/tree/e722003980958f242203af265718ee980b834deb", "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1/tree/47cac37fb9df1d219e2dfaa6d4445a429737bd32", "https://github.com/MiRoboticsLab/model_files/tree/6b4c8ea9b012e5c3b52077fa54f2750f1d3ae8de"],
+      "finding": "Maker article indexed 21-DoF CyberOne; fetch returned navigation. Account listings retrieved (four/thirty repositories). Nontruncated U0/U1/model_files trees had no CyberOne/URDF/MJCF filename matches.",
+      "identity": "CyberDog, AI models and other embodiments cannot substitute."
+    }
+  ]
+}

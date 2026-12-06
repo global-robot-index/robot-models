@@ -4,9 +4,9 @@
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1317,
+    "source_audit_pending": 1312,
     "live": 218,
-    "source_audit_incomplete": 520,
+    "source_audit_incomplete": 525,
     "held_asset_rights": 5,
     "manufacturer_source_requested": 30,
     "existing_permission_or_identity_request": 34,
@@ -6129,9 +6129,9 @@
       "name": "Ameca",
       "manufacturer": "Engineered Arts",
       "category": "humanoid",
-      "status": "source_audit_pending",
+      "status": "source_audit_incomplete",
       "source": null,
-      "blocker": null,
+      "blocker": "Maker spec/download routes and tritium_remote tree did not establish exact licensed complete geometry; generation equivalence unresolved. Bounded audit: registry/five-new-families-audit-2026-12-06.json.",
       "outreach": null
     },
     {
@@ -13724,9 +13724,9 @@
       "name": "Lumos MOS 2",
       "manufacturer": "LUMOS ROBOTICS",
       "category": "mobile-manipulator",
-      "status": "source_audit_pending",
+      "status": "source_audit_incomplete",
       "source": null,
-      "blocker": null,
+      "blocker": "Inspected SDK/st_gym trees reference LUS configurations, not verified MOS 2 geometry. Exact mesh rights and closure unresolved. Bounded audit: registry/five-new-families-audit-2026-12-06.json.",
       "outreach": null
     },
     {
@@ -15544,9 +15544,9 @@
       "name": "DOUBLE ONE",
       "manufacturer": "PaXini",
       "category": "humanoid",
-      "status": "source_audit_pending",
+      "status": "source_audit_incomplete",
       "source": null,
-      "blocker": null,
+      "blocker": "Maker product/support routes and targeted GitHub search did not establish complete geometry, chassis/hand mapping or mesh rights. Bounded audit: registry/five-new-families-audit-2026-12-06.json.",
       "outreach": null
     },
     {
@@ -17578,9 +17578,9 @@
       "name": "Phoenix",
       "manufacturer": "Sanctuary AI",
       "category": "humanoid",
-      "status": "source_audit_pending",
+      "status": "source_audit_incomplete",
       "source": null,
-      "blocker": null,
+      "blocker": "Maker announcements and targeted GitHub search did not establish exact generation geometry, mesh rights or closure. Bounded audit: registry/five-new-families-audit-2026-12-06.json.",
       "outreach": null
     },
     {
@@ -20652,9 +20652,9 @@
       "name": "CyberOne",
       "manufacturer": "Xiaomi Robotics",
       "category": "humanoid",
-      "status": "source_audit_pending",
+      "status": "source_audit_incomplete",
       "source": null,
-      "blocker": null,
+      "blocker": "Official account listings and pinned U0/U1/model_files trees did not establish exact CyberOne geometry or mesh rights/closure. Bounded audit: registry/five-new-families-audit-2026-12-06.json.",
       "outreach": null
     },
     {
