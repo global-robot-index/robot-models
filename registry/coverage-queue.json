@@ -4,13 +4,13 @@
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1318,
+    "source_audit_pending": 1317,
     "live": 218,
     "source_audit_incomplete": 520,
     "held_asset_rights": 5,
     "manufacturer_source_requested": 30,
     "existing_permission_or_identity_request": 34,
-    "held_source_geometry": 10,
+    "held_source_geometry": 11,
     "duplicate_reconciliation": 1
   },
   "listings": [
@@ -4054,9 +4054,9 @@
       "name": "CR6AL",
       "manufacturer": "Dobot",
       "category": "cobot",
-      "status": "source_audit_pending",
-      "source": null,
-      "blocker": null,
+      "status": "held_source_geometry",
+      "source": "git:https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4@7807ef8fb31e8f86a76cd474a4a9cddffef6eca9:dobot_rviz/urdf/cr6al_robot.urdf",
+      "blocker": "All seven CR6AL STL files are SHA-256 identical to CR10 meshes at the same pin despite different joint offsets/frame rotations; existing catalogue hold records floating links. Prior eligibility recommendation retracted. See registry/dobot-cr6al-source-hold-2026-12-06.json. Corrected maker geometry or evidence resolving the hold required; no repair or build.",
       "outreach": null
     },
     {

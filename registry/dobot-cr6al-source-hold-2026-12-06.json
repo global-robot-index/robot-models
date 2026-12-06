@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-06",
+  "slug": "dobot-cr6al",
+  "status": "held_source_geometry",
+  "source": "git:https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4@7807ef8fb31e8f86a76cd474a4a9cddffef6eca9:dobot_rviz/urdf/cr6al_robot.urdf",
+  "retraction": "The prior eligibility conclusion in OpenCode temp/gri-next-source-audit-after-crx25-20261206.json and the accompanying report was incorrect and is explicitly retracted. Names, licence and mesh closure were checked but the existing catalogue geometry hold was missed. No candidate was built.",
+  "evidence": {
+    "original_record": "review/dobot-cr6al/sources/conversion-blocker-2026-12-06.json (ignored source evidence; findings preserved here durably)",
+    "prior_hold": "catalog.py:2232-2233 records independent visual review on 2 December 2026: CR10 mesh copies and incompatible joint offsets produce floating links.",
+    "verification": "Seven CR10 STL payloads freshly fetched at the specified pin and SHA-256 compared with previously fetched, binary-STL-validated CR6AL payloads. All seven match.",
+    "directories_compared": ["dobot_rviz/meshes/cr6al/", "dobot_rviz/meshes/cr10/"],
+    "shared_sha256": {
+      "base_link.STL": "61b77d2a997b90b95a6d417f7d105e7e0bafd8a385c59b6a994a9f4cad45fc29",
+      "Link1.STL": "3441d1c7dcca338a4d6dcbf12de70f672d95bd028575da29f334f74e2a382a9a",
+      "Link2.STL": "d0bd5fb6c5effaaaa5b4203c0c7d03a687379eb0a667f1828204108141ce2d15",
+      "Link3.STL": "f07d54821bd9f0e819ae46b75ce22008e3e016ab65e0f7c91a7c4655d39b1cb0",
+      "Link4.STL": "280b4f38a8c8f5ef3b6285b815ff68ae5b1692c5dbda132d344d500aee50a7e2",
+      "Link5.STL": "4bb4eb850c98f4e5604982ed14e2ca57ffa8bab81e038e1d9cf2679877e7df3b",
+      "Link6.STL": "ebbd54c1a761519f7cbd43e949150e2c59c1d2a3fb4a8a896087de44e4809e04"
+    },
+    "cr6al_joint3_xyz_m": [0, -0.015001, 0.88304],
+    "cr6al_joint4_xyz_m": [0, -0.0171, 0.79198],
+    "cr10_joint3_xyz_m": [-0.607, 0, 0],
+    "cr10_joint4_xyz_m": [-0.568, 0, 0.191],
+    "frame_note": "CR6AL joint origins have zero RPY; CR10 uses different frame rotations."
+  },
+  "source_limits": {
+    "lower_rad": [-6.2832, -6.2832, -2.9671, -6.2832, -6.2832, -6.2832],
+    "upper_rad": [6.2832, 6.2832, 2.9671, 6.2832, 6.2832, 6.2832],
+    "velocity_rad_s": [2.6180, 2.6180, 3.1416, 3.8931, 3.8931, 3.8931],
+    "effort": [300, 300, 300, 300, 300, 300]
+  },
+  "maker": {
+    "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+    "working_radius_mm": 1800,
+    "payload_kg": 6,
+    "weight_kg": 41.5,
+    "comparison": "Source angular limits approximately match maker J3 +/-170 degrees and other joints +/-360 degrees. Neither the pose envelope nor numerical maximum reach was validated; joint offsets alone do not validate geometry."
+  },
+  "rights": "Root maker MIT and README support the package TODO interpretation; no new restrictive licence finding. Geometry is the blocker.",
+  "fresh_listing_check": {
+    "id": "26c2af1f-3419-4fe3-8603-c22235faa805",
+    "status": "published",
+    "robot_model_rows": []
+  },
+  "coverage": "Queue reconciliation only: live remains 218 of 2142, matching the prior fresh census. No new census claimed.",
+  "resolution": "Corrected maker geometry or evidence resolving the existing hold required. No guessed repair, rescaling, rebuild or publication."
+}
