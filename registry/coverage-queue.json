@@ -4,8 +4,8 @@
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1307,
-    "live": 221,
+    "source_audit_pending": 1306,
+    "live": 222,
     "source_audit_incomplete": 525,
     "held_asset_rights": 7,
     "manufacturer_source_requested": 30,
@@ -8471,8 +8471,8 @@
       "name": "R-Series Actuator",
       "manufacturer": "HEBI Robotics",
       "category": "actuator",
-      "status": "source_audit_pending",
-      "source": null,
+      "status": "live",
+      "source": "git:https://github.com/global-robot-index/robot-models@2a433147fc51381a84e9de72e9f90715daa38f34:review/hebi-robotics-r-series-actuator/sources/prepared/r8.urdf",
       "blocker": null,
       "outreach": null
     },

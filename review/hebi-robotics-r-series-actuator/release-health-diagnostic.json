@@ -1,0 +1,139 @@
+{
+  "started_at": "2026-12-06T18:42:44Z",
+  "mechanism": "gri_models/review/run.py:232-255",
+  "threshold_seconds": 8,
+  "timeout_seconds": 25,
+  "requests": [
+    {
+      "url": "https://globalrobotindex.com/en",
+      "timeout_seconds": 25,
+      "existing_health_header_present": true,
+      "status": 200,
+      "seconds_to_headers": 3.4820477962493896,
+      "headers": {
+        "server": "Vercel",
+        "x-vercel-id": "hnd1::sin1::5gct5-1796582564630-b77ced052ef8",
+        "x-vercel-cache": "MISS",
+        "age": "0",
+        "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "server-timing": "sentry-trace;desc=\"dc86be2e9c6a4151a16b1436b6d39427-bb6cc758bc31596c\", baggage;desc=\"sentry-environment=production,sentry-public_key=45b9e4dff59a62068f53d1fe80efacdf,sentry-trace_id=dc86be2e9c6a4151a16b1436b6d39427,sentry-org_id=4512509877026816\""
+      }
+    },
+    {
+      "url": "https://globalrobotindex.com/en/robots/unitree-g1",
+      "timeout_seconds": 25,
+      "existing_health_header_present": true,
+      "status": 200,
+      "seconds_to_headers": 2.256885051727295,
+      "headers": {
+        "server": "Vercel",
+        "x-vercel-id": "hnd1::sin1::7vcjw-1796582568237-287e1bf7b0c9",
+        "x-vercel-cache": "MISS",
+        "age": "0",
+        "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "server-timing": "sentry-trace;desc=\"751d955ef103430fb469377f385e17bd-a10a748312a147ff\", baggage;desc=\"sentry-environment=production,sentry-public_key=45b9e4dff59a62068f53d1fe80efacdf,sentry-trace_id=751d955ef103430fb469377f385e17bd,sentry-org_id=4512509877026816\""
+      }
+    },
+    {
+      "url": "https://globalrobotindex.com/en",
+      "timeout_seconds": 25,
+      "existing_health_header_present": false,
+      "status": 403,
+      "seconds_to_headers": 0.4396941661834717,
+      "headers": {
+        "server": "Vercel",
+        "x-vercel-id": "hnd1::z868d-1796582570809-b928386ddebf",
+        "cache-control": "private, no-store, max-age=0",
+        "x-vercel-mitigated": "deny"
+      }
+    }
+  ],
+  "policy": "One unchanged healthy() call; no retry, sleep, threshold change, new credential or configuration change.",
+  "health_problem": null,
+  "health_passes": true,
+  "candidate_state": {
+    "key": "hebi-robotics-r-series-actuator",
+    "kind": "model",
+    "robot_id": "5eb854fc-6e85-4db9-bd7d-e2570b236b43",
+    "stage": "ready_to_publish",
+    "version": "37d8ee140e2f",
+    "gates": {
+      "A": {
+        "by": [
+          "openai/gpt-6.1-terra",
+          "openai/gpt-6.1-terra"
+        ],
+        "note": "evidence reviewer: pass; visual reviewer: pass",
+        "pass": true
+      },
+      "B": {
+        "by": [
+          "pipeline",
+          "openai/gpt-6.1-terra"
+        ],
+        "note": "policy Apache-2.0 -> allowed; reviewer coverage/use/source ('pass', 'pass'); source integrity OK (completeness requires reviewer)",
+        "pass": true
+      },
+      "C": {
+        "by": [
+          "pipeline",
+          "openai/gpt-6.1-terra"
+        ],
+        "note": "visual: {'proportions': 'pass', 'limb_count': 'pass', 'completeness': 'pass', 'attachment': 'pass', 'mesh_quality': 'pass', 'materials': 'pass'}; accepted minor: The output-face mounting holes and fasteners visible in the maker reference are omitted or simplified; the connector cover is uniformly black rather than translucent, and labels are absent. These limitations are disclosed.",
+        "pass": true
+      },
+      "D": {
+        "by": [
+          "pipeline",
+          "openai/gpt-6.1-terra"
+        ],
+        "note": "viewer test passed; visual exploded view pass",
+        "pass": true
+      },
+      "E": {
+        "by": [
+          "openai/gpt-6.1-terra",
+          "openai/gpt-6.1-terra"
+        ],
+        "note": "evidence: {'variant_label': 'pass', 'dimensions_vs_specs': 'pass', 'dof_vs_specs': 'pass', 'no_fabrication': 'pass'}; visual internals: pass",
+        "pass": true
+      },
+      "F": {
+        "by": [
+          "openai/gpt-6.1-terra",
+          "openai/gpt-6.1-terra"
+        ],
+        "note": "visual openai/gpt-6.1-terra pass; evidence openai/gpt-6.1-terra pass",
+        "pass": true
+      },
+      "G": {
+        "by": [
+          "pipeline"
+        ],
+        "note": "184 KB, 35912 faces",
+        "pass": true
+      },
+      "H": {
+        "by": [
+          "pipeline"
+        ],
+        "note": "source, commit, licence, fidelity label and public licence notice present",
+        "pass": true
+      }
+    },
+    "attempts": 0,
+    "reason": "all gates passed",
+    "updated_at": "2026-12-06T18:41:30+00:00"
+  },
+  "listing": [
+    {
+      "id": "5eb854fc-6e85-4db9-bd7d-e2570b236b43",
+      "slug": "hebi-robotics-r-series-actuator",
+      "status": "published"
+    }
+  ],
+  "robot_models": [],
+  "model_assets": [],
+  "local_version": "37d8ee140e2f",
+  "completed_at": "2026-12-06T18:42:54Z"
+}

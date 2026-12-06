@@ -1,0 +1,48 @@
+{
+  "slug": "hebi-robotics-r-series-actuator",
+  "version": "37d8ee140e2f",
+  "evidence_basis": "d66ef11a049e",
+  "status": "published",
+  "publication": {
+    "parent_report": "Retry succeeded: ready_to_publish ABCDEFGH -> published; smoke ok.",
+    "independent_readback": "Fresh read-only asset_states confirms published version; published robot_models contains exact versioned GLB.",
+    "smoke": "ok as reported by parent; not rerun by release-record task"
+  },
+  "reviews": {
+    "visual_sha256": "8cc0fd08bee52c2e7f28cf8e3bb616d666458dfeb4b2f313484382b7b31a79ba",
+    "evidence_sha256": "27216c07d5618fc5847cfc33c0f47b0601ca0ac2f7a4cd8cb635be07e2309a4c",
+    "preservation": "Both fresh passing reviews retained byte-for-byte; version and evidence basis unchanged."
+  },
+  "notice": {
+    "commit": "dea323c2288b3aec15a1e7a5db436cbcb67aedba",
+    "deployment": "dpl_76GnhpT1ZtNREPuYi39ZH4kiddVj",
+    "state": "READY",
+    "authenticated_status": 200,
+    "anonymous_status": 429,
+    "verification": "Previously verified authenticated live notice equals committed 895262 bytes; no anonymous-success claim.",
+    "sha256": "d0f80c2258eed2d6102d434c3c689b6056c8c09a830f78e80614631c476d7d9b",
+    "audit": "review/hebi-robotics-r-series-actuator/publication-prerequisite.json"
+  },
+  "health": {
+    "initial": "Parent publication stopped on /en: slow (10 s to first byte).",
+    "recheck": "One unchanged healthy() call passed: /en 200 in 3.48s; /en/robots/unitree-g1 200 in 2.26s. Existing configured health-access header used.",
+    "threshold_seconds": 8,
+    "timeout_seconds": 25,
+    "anonymous_control": "/en returned 403 in 0.44s with x-vercel-mitigated: deny; separate from earlier anonymous notice 429.",
+    "cause": "Prior slowdown not reproduced; cold start not established. Both successful responses cache MISS.",
+    "evidence": "review/hebi-robotics-r-series-actuator/release-health-diagnostic.json"
+  },
+  "coverage": {
+    "at": "2026-12-06T18:46:54Z",
+    "published_listings": 2142,
+    "published_model_rows": 222,
+    "distinct_published_listings_with_live_glb": 222,
+    "added": ["hebi-robotics-r-series-actuator"],
+    "removed": [],
+    "pending_after_reconciliation": 1306,
+    "method": "Fresh paginated gri_db.rest_all: published robots ordered by id; published robot_models ordered by robot_id; intersect nonempty GLB rows with published robot IDs and count distinct slugs.",
+    "snapshot": "OpenCode temp/hebi-release-census.json"
+  },
+  "readme": "Generated with readmes.page(key, manifest, listing name, state.version(key)); trailing whitespace trimmed. Generic generator prose does not override orbit-only manifest or explicit limitations.",
+  "preservation": "Manifest, GLB, source chain, passing reviews, evidence basis and runtime worktrees unchanged; restricted references remain local/ignored."
+}
