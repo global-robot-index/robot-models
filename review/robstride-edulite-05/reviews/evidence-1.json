@@ -1,0 +1,197 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "1508caa23c80",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_db3d061beffeKv1iZtrE24MpSb",
+ "started": "2026-12-06T16:28:38Z",
+ "seconds": 51,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.robstride.com",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/global-robot-index/robot-models/tree/fe3abd67dae2/review/robstride-edulite-05/sources/prepared",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "preparation-evidence.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/preparation.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/el05.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/ops/prepare_el05.py",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/original/a3-cad-el05-vertex-comparison.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/original/a3-EL05-drawing-page9.pdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The prepared URDF names one EL05_L5 link; the pinned RobStride A3 README identifies L5 as EL05/RS05. The 46 mm model diameter and exterior correspond to the EL05 maker drawing. The particular hardware revision is not established and is disclosed as unmarked."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The URDF contains one mesh and no joints. The label describes a simplified static exterior with an unmarked revision, rather than claiming an articulated or revision-specific model."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The supplier's pinned repository includes the STEP under hardware/step and has a root MIT licence; no separate restriction was found in the inspected hardware and STEP directories. The prepared mesh carries the same MIT notice."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The supplier MIT licence permits modification, publication, distribution and sale with notice preservation. The package LICENSE includes the RobStride copyright and MIT permission notice, as well as Apache-2.0 and the GRI NOTICE."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured diameter is 46 mm, matching the listing and maker drawing. The 47 mm axial envelope is consistent with the drawing's 44 mm housing and 3 mm extension."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The maker manual describes clockwise/counterclockwise shaft operation. The URDF has no joints, but the viewer only enables orbit and explicitly says there is no shaft motion; it does not claim the physical actuator has zero DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The single actuator group matches the one-link URDF. The viewer discloses the simplified exterior, absent internals and shaft motion, and non-equivalence of the vertex comparison; no optional equipment or invented articulated components are claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "preparation-evidence.json",
+   "sources/original/a3-EL05-drawing-page9.pdf",
+   "sources/original/a3-cad-el05-vertex-comparison.json",
+   "sheet.png",
+   "https://github.com/global-robot-index/robot-models/tree/fe3abd67dae2/review/robstride-edulite-05/sources/prepared",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/el05.urdf",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/preparation.json",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/LICENSE",
+   "https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/ops/prepare_el05.py",
+   "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb",
+   "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware",
+   "https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step",
+   "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE"
+  ],
+  "summary": "The evidence supports publication as a disclosed, simplified static EduLite 05 exterior, with the supplier's MIT notice retained and the hardware revision explicitly unmarked."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The prepared URDF names one EL05_L5 link; the pinned RobStride A3 README identifies L5 as EL05/RS05. The 46 mm model diameter and exterior correspond to the EL05 maker drawing. The particular hardware revision is not established and is disclosed as unmarked.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The URDF contains one mesh and no joints. The label describes a simplified static exterior with an unmarked revision, rather than claiming an articulated or revision-specific model.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The supplier's pinned repository includes the STEP under hardware/step and has a root MIT licence; no separate restriction was found in the inspected hardware and STEP directories. The prepared mesh carries the same MIT notice.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The supplier MIT licence permits modification, publication, distribution and sale with notice preservation. The package LICENSE includes the RobStride copyright and MIT permission notice, as well as Apache-2.0 and the GRI NOTICE.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The measured diameter is 46 mm, matching the listing and maker drawing. The 47 mm axial envelope is consistent with the drawing's 44 mm housing and 3 mm extension.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker manual describes clockwise/counterclockwise shaft operation. The URDF has no joints, but the viewer only enables orbit and explicitly says there is no shaft motion; it does not claim the physical actuator has zero DoF.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The single actuator group matches the one-link URDF. The viewer discloses the simplified exterior, absent internals and shaft motion, and non-equivalence of the vertex comparison; no optional equipment or invented articulated components are claimed.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"preparation-evidence.json\",\n    \"sources/original/a3-EL05-drawing-page9.pdf\",\n    \"sources/original/a3-cad-el05-vertex-comparison.json\",\n    \"sheet.png\",\n    \"https://github.com/global-robot-index/robot-models/tree/fe3abd67dae2/review/robstride-edulite-05/sources/prepared\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/el05.urdf\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/preparation.json\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/LICENSE\",\n    \"https://raw.githubusercontent.com/global-robot-index/robot-models/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/ops/prepare_el05.py\",\n    \"https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb\",\n    \"https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware\",\n    \"https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb/hardware/step\",\n    \"https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE\"\n  ],\n  \"summary\": \"The evidence supports publication as a disclosed, simplified static EduLite 05 exterior, with the supplier's MIT notice retained and the hardware revision explicitly unmarked.\"\n}",
+ "sandbox": true,
+ "listing_sha": "d6e41cdbd232",
+ "evidence_basis": "0c34449e1795"
+}

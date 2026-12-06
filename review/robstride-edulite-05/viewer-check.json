@@ -1,0 +1,107 @@
+{
+ "checks": [
+  {
+   "id": "loads",
+   "ok": true,
+   "level": "block",
+   "detail": "973764 bytes"
+  },
+  {
+   "id": "nodes-present",
+   "ok": true,
+   "level": "block",
+   "detail": "1 meshes; missing none; orphan meshes 0"
+  },
+  {
+   "id": "unique-ids",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "finite-geometry",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "vertex-colours",
+   "ok": true,
+   "level": "block",
+   "detail": "0 meshes use their material colour (no COLOR_0)"
+  },
+  {
+   "id": "scale-matches-manifest",
+   "ok": true,
+   "level": "block",
+   "detail": "GLB 0.046 x 0.047 x 0.046 m vs manifest h 0.047"
+  },
+  {
+   "id": "grounded",
+   "ok": true,
+   "level": "block",
+   "detail": "lowest point y=0.0000 m"
+  },
+  {
+   "id": "centred",
+   "ok": true,
+   "level": "warn",
+   "detail": "centre x=0.000 z=0.000"
+  },
+  {
+   "id": "duplicate-geometry",
+   "ok": true,
+   "level": "warn",
+   "detail": "0 faces in meshes duplicated at the same place"
+  },
+  {
+   "id": "face-budget",
+   "ok": true,
+   "level": "block",
+   "detail": "205504 faces (budget 250000)"
+  },
+  {
+   "id": "draw-calls",
+   "ok": true,
+   "level": "block",
+   "detail": "1 meshes (budget 400)"
+  },
+  {
+   "id": "selectable",
+   "ok": true,
+   "level": "block",
+   "detail": "0 meshes outside any part; empty parts none"
+  },
+  {
+   "id": "rest-is-original",
+   "ok": true,
+   "level": "block",
+   "detail": "max deviation 0.00e+0"
+  },
+  {
+   "id": "explode-reversible",
+   "ok": true,
+   "level": "block",
+   "detail": "return-to-rest deviation 0.00e+0"
+  },
+  {
+   "id": "mobile-memory",
+   "ok": true,
+   "level": "block",
+   "detail": "5.8 MB estimated GPU buffers"
+  }
+ ],
+ "stats": {
+  "faces": 205504,
+  "verts": 102684,
+  "meshes": 1,
+  "bytes": 973764,
+  "size": [
+   0.04600000008940697,
+   0.04700000584125519,
+   0.04599449783563614
+  ],
+  "minY": 0,
+  "gpuMB": 5.8
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "key": "robstride-edulite-05",
+ "model_version": "1508caa23c80",
+ "gri_listing": {
+  "slug": "robstride-edulite-05",
+  "name": "EduLite 05",
+  "maker": "Robstride",
+  "maker_website": "https://www.robstride.com",
+  "family": null,
+  "category": "actuator",
+  "page": "https://globalrobotindex.com/en/robots/robstride-edulite-05",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "actuator_type",
+   "value_text": "QDD",
+   "grade": "C"
+  },
+  {
+   "field_key": "rated_torque_nm",
+   "value_num": 1.8,
+   "unit": "N.m",
+   "grade": "C"
+  },
+  {
+   "field_key": "peak_torque_nm",
+   "value_num": 6.0,
+   "unit": "N.m",
+   "grade": "C"
+  },
+  {
+   "field_key": "rated_speed_rpm",
+   "value_num": 100.0,
+   "unit": "rpm",
+   "grade": "C"
+  },
+  {
+   "field_key": "gear_ratio",
+   "value_num": 9.0,
+   "grade": "C"
+  },
+  {
+   "field_key": "encoder",
+   "value_text": "2pcs Magnetic Encoder",
+   "grade": "C"
+  },
+  {
+   "field_key": "diameter_mm",
+   "value_num": 46.0,
+   "unit": "mm",
+   "grade": "C"
+  }
+ ],
+ "asset": {
+  "variant_label": "EduLite 05 — supplier-simplified static exterior; hardware revision unmarked",
+  "options_shown": [],
+  "source_repository": "https://github.com/global-robot-index/robot-models",
+  "commit": "fe3abd67dae27850a0cef7e8a52e09bbea55ef3c",
+  "file_in_repository": "review/robstride-edulite-05/sources/prepared/el05.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/global-robot-index/robot-models/tree/fe3abd67dae2/review/robstride-edulite-05/sources/prepared",
+  "publisher_type": "gri",
+  "names_inside_file": {
+   "file": "el05.urdf",
+   "name_attr": "robstride-edulite-05",
+   "links": [
+    "EL05_L5"
+   ],
+   "joints": []
+  },
+  "import_notes": [
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ],
+  "claims_to_verify": [
+   "Existing queue listing robstride-edulite-05 is EduLite 05 by Robstride, an actuator. No complete A3 arm listing exists. The 106-mm el05_l6.stl arm segment is not used.",
+   "Top-level source is GRI preparation, not a supplier-authored URDF. The actual nonempty Git-pinned el05.urdf references exactly one adjacent el05.stl; preparation.json at the same pin records the complete supplier STEP chain and converter file/hash. ops/prepare_el05.py at that pin reproduces it.",
+   "Supplier geometry: https://github.com/RobStride/EDULITE_A3 at 088b166cf08ec110c1d6c3af42f0a73468b847cb, hardware/step/Edulite_A3.step, SHA256 1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972. Unique supplier XCAF free shape EL05_L5, fingerprint 09e3d11f0c6f58170a7d4509fcb4b3f10c04ab84e554d43e49512fe05ade306c; one valid solid, six shells, all 647 faces retained, no arbitrary cutting or preparation repair.",
+   "Source root MIT includes Copyright (c) 2026 RobStride; full notice retained. GRI preparation code and URDF are Apache-2.0. Product_Information CAD is comparison evidence only, not a geometry input.",
+   "Preparation uses isolated cadquery-ocp 8.0.1.1.0, absolute deflection 0.02 mm, angle 0.1 rad, serial meshing. STEP metres -> OCCT millimetres -> metre STL once. Original assembly coordinates and face transforms remain intact; URDF origin/scale identity. Standard GLB build normalises display pose.",
+   "Prepared STL SHA256 c2d2a37c013ef1a31e9230d15a4e521da75dba21dd31c12101988a0f9a1e3839, 205508 triangles including four zero-area triangles; no silent preparation repair. Standard exporter welds/fixes winding and normals; gltfpack can drop degenerates at ratio 1. See production build report.",
+   "Maker Product_Information at 9dcbce6df00bfe5a887fd6839ec1f64b2a230778, Product Literature/CAN2.0/EL05/EL05User Manual260713.pdf page 9: diameter 46 mm, housing 44 mm plus 3 mm extension. Full manual and original drawing page retained in local review sources. Prepared mesh envelope 46 x 45.994498 x 47.000006 mm, matching CAD envelope within 0.025 mm.",
+   "Supplier shape is simplified: 647 faces / one solid versus reference 1036 faces / 18 solids. 93.2056% source-vertex alignment (reverse 59.843%) supports correspondence but is not exact surface equivalence, complete internals or a marked hardware revision. Independent parent review remains required."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT AND Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Work\n[...]\n== NOTICE ==\n\nGRI robot-models\nCopyright 2026 Julien Gadea (Global Robot Index)\nhttps://globalrobotindex.com/en/3d-models\n\nThis product includes software developed for Global Robot Index\n(https://globalrobotindex.com), the independent index of robots and robot components.\n\nIf you use this toolkit, its data or the models it builds, please credit\n\"Global Robot Index (globalrobotindex.com)\", ideally with a link to the robot's page,\nfor example https://globalrobotindex.com/en/robots/unitree-g1. A nofollow link is fine.\n\nLicences\n- Source code (gri_models/, catalog.py, tests/, ops/): Apache License 2.0, see LICENSE.\n- Data written by Global Robot Index (review/, registry/, spec/, docs/ and the GRI-authored\n  fields of robots/*/manifest.json): Creative Commons Attribution 4.0, see LICENSE-DATA.md.\n- Robot geometry is not ours. Every model keeps its maker's or publisher's licence, shipped as\n  robots/<slug>/LICENSE and listed in each manifest (license_info, provenance). Keep those\n  notices when you redistribute a model.\n\n\n[...]\n== review/robstride-edulite-05/sources/prepared/LICENSE ==\n\nMIT License\n\nCopyright (c) 2026 RobStride\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit"
+  ],
+  "component_groups": [
+   {
+    "part": "actuator",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Supplier-simplified static actuator exterior; hardware revision unmarked. Detailed fasteners and internal parts may differ. No shaft motion, exploded view or internals.",
+   "Uniform grey; no source colours, labels or textures. Vertex alignment is not exact surface equivalence. Preparation retains four zero-area triangles; web export has four fewer triangles after standard processing."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=1",
+   "page": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=1",
+   "note": "Complete maker manual cover, PDF page 1: EDULITE 05 label and standalone actuator product illustration, including a smaller rear view. Not the A3 arm. No cropping. Source PDF SHA256 0497aae0b068d9b13444e1c12464a7613ee3db103adfbc95ca1710e310cbae26."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=9",
+   "page": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=9",
+   "note": "Complete maker EL05 manual PDF page 9 (printed page 8), section 1.1: standalone actuator front/side/rear outline and mounting dimensions; diameter 46 mm, housing 44 mm plus 3 mm extension. Read with labelled cover. No crop or redraw. Source PDF SHA256 0497aae0b068d9b13444e1c12464a7613ee3db103adfbc95ca1710e310cbae26."
+  }
+ ],
+ "measured": {
+  "height_m": 0.047,
+  "overall_extent_m": [
+   0.046,
+   0.046
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 1,
+  "joint_types": [],
+  "base_footprint_m": [
+   0.046,
+   0.046
+  ],
+  "base_footprint_note": "width x depth of the root link only (EL05_L5)"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "950 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT AND Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "max extent 0.047 m (need 0.005 < max < 2.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "973764 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.046 x 0.047 x 0.046 m vs manifest h 0.047"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "205504 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "5.8 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 205504,
+   "verts": 102684,
+   "meshes": 1,
+   "bytes": 973764,
+   "size": [
+    0.04600000008940697,
+    0.04700000584125519,
+    0.04599449783563614
+   ],
+   "minY": 0,
+   "gpuMB": 5.8
+  }
+ }
+}
