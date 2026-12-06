@@ -2259,6 +2259,26 @@ CATALOG += [
             '(J2), joint1 is the vertical lift (J3) and joint4 the end shaft (J4); GRI applies these ranges because the file marks the '
             'three rotary joints as continuous.']))],
     # FANUC (fanuc_description, Apache-2.0; REUSE layout with LICENSES/)
+    dict(gri='fanuc-crx-25ia', cat='cobot', src=FANUC + 'crx30ia.urdf.xacro',
+         variant='CRX-25iA (official shared CRX-30iA description)',
+         author='FANUC (fanuc_description)', origin='maker',
+         license='Apache-2.0', license_file='LICENSES/Apache-2.0.txt',
+         ref_pages=[
+             'https://github.com/FANUC-CORPORATION/fanuc_description/issues/10#issuecomment-4250073416',
+             'https://github.com/FANUC-CORPORATION/fanuc_driver_doc/blob/e295d229138cb4dd0f0ffa80075f2bcce281c812/docs/environment/supported_models.md',
+         ],
+         claims=[
+             'FANUC maintainer fanuc-ros-maintainer01 explicitly states: "You can use the CRX-30iA URDF files as the official ones for CRX-25iA." '
+             'The pinned supported-models table maps CRX-30iA (CRX-25iA) to crx30ia; neither the listing nor that mapping says CRX-25iA/L.',
+             'The source has seven visual links and six revolute joints. Its world-to-base 0.75 m attachment offset is retained on import; '
+             'standard grounding translates geometry and joint origins together, without adding a pedestal or altering relative link transforms.',
+         ],
+         limits=[
+             dict(en="FANUC designates its CRX-30iA model files as the official description for CRX-25iA. This viewer uses that shared description; it does not assign a 30 kg payload rating to this listing.",
+                  zh='FANUC 指定 CRX-30iA 模型文件作为 CRX-25iA 的官方描述。本视图采用该共享模型，并不据此将本产品的额定负载认定为 30 千克。'),
+             dict(en="The six joints use FANUC's shared description and its published model limits. This is a geometry viewer, not a validated controller or a guarantee of every CRX-25iA production revision's appearance or operating limits. No gripper, controller or pedestal is shown.",
+                  zh='六个关节采用 FANUC 共享模型及其模型关节限位。本视图用于展示几何结构，并非经验证的控制器，也不保证对应所有 CRX-25iA 生产版本的外观或运行限位。模型不含夹爪、控制柜或底座支架。'),
+         ]),
     *[dict(gri=f'fanuc-{g}', cat='cobot', src=FANUC + f'{f}.urdf.xacro', variant=v, author='FANUC (fanuc_description)', origin='maker',
            license='Apache-2.0', license_file='LICENSES/Apache-2.0.txt')
       for g, f, v in (('crx-10ia', 'crx10ia', 'CRX-10iA'), ('crx-10ia-l', 'crx10ia_l', 'CRX-10iA/L'), ('crx-20ia-l', 'crx20ia_l', 'CRX-20iA/L'),

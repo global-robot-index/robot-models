@@ -1,0 +1,28 @@
+FANUC CRX-25iA — official shared CRX-30iA description
+
+Source: FANUC-CORPORATION/fanuc_description
+Commit: fb40c9803a826ba68c7c8e28ba904a25efa7fcd2
+Entry: fanuc_crx_description/robot/crx30ia.urdf.xacro
+Licence: Apache-2.0; full unchanged text in LICENSE.
+
+Copyright notices retained from the source package and macro:
+SPDX-FileCopyrightText: 2025-2026, FANUC America Corporation
+SPDX-FileCopyrightText: 2025-2026, FANUC CORPORATION
+SPDX-License-Identifier: Apache-2.0
+
+README notices:
+SPDX-FileCopyrightText: 2025 FANUC America Corp.
+SPDX-FileCopyrightText: 2025 FANUC CORPORATION
+
+Changes by Global Robot Index, 2026-12-06:
+Expanded the official Xacro; converted all seven supplied visual meshes to
+meshopt-compressed glTF; applied the standard metres/y-up/grounded coordinate
+normalization equally to geometry and joint origins; added part labels,
+documented-link separation vectors and six source-joint viewer controls.
+No custom scaling, replacement geometry, pedestal or end effector was added.
+The original 0.75 m world attachment is removed from the display by ordinary
+grounding, not by a robot-specific transform patch.
+
+FANUC expressly maps the CRX-30iA description to CRX-25iA:
+https://github.com/FANUC-CORPORATION/fanuc_description/issues/10#issuecomment-4250073416
+This mapping is not a new 30 kg payload claim or FANUC endorsement of GRI.
