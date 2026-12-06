@@ -1,55 +1,36 @@
-# RobStride EduLite 05 — auto-checked preparation candidate
+# RobStride EduLite 05 3D model
 
-**Not published or independently reviewed.** Existing listing:
-`robstride-edulite-05`, actuator. Production work dated 7 December 2026.
+**Model shown:** EduLite 05 — supplier-simplified static exterior; hardware revision unmarked
+Interactive 3D, specs and sources: [RobStride EduLite 05 on Global Robot Index](https://globalrobotindex.com/en/robots/robstride-edulite-05#model3d).
 
-## Source chain
+## Original source (credit)
 
-- Prepared URDF/STL: Global Robot Index, commit
-  `fe3abd67dae27850a0cef7e8a52e09bbea55ef3c`,
-  `review/robstride-edulite-05/sources/prepared/el05.urdf`.
-  This is the actual nonempty source file in top-level package provenance.
-- Supplier: [RobStride/EDULITE_A3](https://github.com/RobStride/EDULITE_A3/tree/088b166cf08ec110c1d6c3af42f0a73468b847cb),
-  commit `088b166cf08ec110c1d6c3af42f0a73468b847cb`,
-  `hardware/step/Edulite_A3.step`, SHA256
-  `1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972`.
-- Original source-defined product `EL05_L5`; all 647 faces / six shells / one
-  valid solid retained. Original geometry placement and units recorded in
-  [`preparation.json`](preparation.json), copied byte-for-byte from the pinned source.
-- Preparation code and URDF: GRI Apache-2.0. Geometry: RobStride MIT,
-  Copyright (c) 2026 RobStride. [`LICENSE`](LICENSE) includes both complete licences
-  and GRI NOTICE. The reference CAD from Product_Information is not an input.
+| | |
+|---|---|
+| Geometry by | RobStride (STEP geometry); Global Robot Index (intact EL05_L5 tessellation and URDF preparation) |
+| Published as | gri |
+| Repository | [global-robot-index/robot-models](https://github.com/global-robot-index/robot-models) at commit [`fe3abd67dae2`](https://github.com/global-robot-index/robot-models/tree/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c) |
+| File | [`review/robstride-edulite-05/sources/prepared/el05.urdf`](https://github.com/global-robot-index/robot-models/blob/fe3abd67dae27850a0cef7e8a52e09bbea55ef3c/review/robstride-edulite-05/sources/prepared/el05.urdf) (URDF) |
+| Licence | MIT AND Apache-2.0: full text and every notice in [LICENSE](LICENSE) |
 
-This is a supplier-simplified static exterior, not the combined 106-mm arm STL.
-Hardware revision is unmarked. Detailed internals and fasteners may differ from
-the reference 18-solid maker CAD. 93.2% source-vertex alignment is **not exact
-surface equivalence**. Uniform grey, no labels, textures, inferred physical
-properties or motion. Orbit only, no exploded view or internal presentation.
+All credit for the geometry goes to the authors above. If you reuse this model, keep the [LICENSE](LICENSE) file with it.
 
-## Preparation versus standard web build
+## What Global Robot Index changed
 
-The isolated OCP preparation preserves 205,508 triangles, including four zero-area
-triangles. The original toolkit's standard exporter welds vertices and fixes
-winding/normals; gltfpack then optimises/compresses at requested ratio 1.000.
-Raw GLB still has 205,508 triangles and four zero-area triangles. Compressed GLB
-index accessor declares **205,504 triangles**. This reduction is disclosed, not
-silently attributed to the supplier or claimed as exact surface preservation.
-The package manifest's face count is the toolkit's input estimate.
+- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Links grouped into 1 component groups (actuator) for the 3D viewer; 0 documented joints kept.
+- Motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()
+- Exploded view: Visual separation of the documented links; not a disassembly procedure.
 
-Prepared envelope: 46.000000 × 45.994498 × 47.000006 mm.
-Display rotation/centering/grounding gives x/y/z dimensions
-46.000000 × 47.000006 × 45.994498 mm; no scale change.
+**Known limitations:** Supplier-simplified static actuator exterior; hardware revision unmarked. Detailed fasteners and internal parts may differ. No shaft motion, exploded view or internals. Uniform grey; no source colours, labels or textures. Vertex alignment is not exact surface equivalence. Preparation retains four zero-area triangles; web export has four fewer triangles after standard processing.
 
-## Holds and handoff
+## Package
 
-- Version `1508caa23c80` passes all eight standard technical checks. The original
-  SPDX ordering failed exact-string policy matching; semantically equivalent
-  `MIT AND Apache-2.0` is already allowed. Full notices remain unchanged.
-  No policy or gate exception was made.
-- No viewer test, visual review, evidence review or publication has been run.
-- Parent workflow must review the exact final version and retained source evidence.
-- Original STEP, full maker manual, untouched extracted page 9 and comparison CAD
-  are saved locally under `review/robstride-edulite-05/sources/original/`.
-  Pinned URLs and hashes are in `review/robstride-edulite-05/preparation-evidence.json`.
-- Build observations/version: `review/robstride-edulite-05/build-report.json`.
-  Reproduction instructions: [`docs/el05-preparation.md`](../../docs/el05-preparation.md).
+- [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/robstride-edulite-05--1508caa23c80.glb) (version `1508caa23c80`), or rebuild it with `python -m gri_models.build =robstride-edulite-05`.
+- Size: 0.047 m tall, 205508 triangles, 951 KB.
+- Fidelity: level 3, engineering description.
+- Independent review records: [`review/robstride-edulite-05/`](../../review/robstride-edulite-05/).
+
+---
+Part of [GRI robot-models](../../README.md), the open-source 3D library behind [Global Robot Index](https://globalrobotindex.com).

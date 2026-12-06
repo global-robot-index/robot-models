@@ -4,8 +4,8 @@
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1309,
-    "live": 219,
+    "source_audit_pending": 1308,
+    "live": 220,
     "source_audit_incomplete": 525,
     "held_asset_rights": 7,
     "manufacturer_source_requested": 30,
@@ -16952,8 +16952,8 @@
       "name": "EduLite 05",
       "manufacturer": "Robstride",
       "category": "actuator",
-      "status": "source_audit_pending",
-      "source": null,
+      "status": "live",
+      "source": "git:https://github.com/global-robot-index/robot-models@fe3abd67dae27850a0cef7e8a52e09bbea55ef3c:review/robstride-edulite-05/sources/prepared/el05.urdf",
       "blocker": null,
       "outreach": null
     },

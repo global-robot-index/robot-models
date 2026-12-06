@@ -1,0 +1,52 @@
+{
+  "slug": "robstride-edulite-05",
+  "robot_id": "228d08ff-cd9d-40ed-a179-ae701251e3f4",
+  "version": "1508caa23c80",
+  "evidence_basis": "0c34449e1795",
+  "status": "published",
+  "reviews": {
+    "visual": "review/robstride-edulite-05/reviews/visual-3.json",
+    "evidence": "review/robstride-edulite-05/reviews/evidence-1.json",
+    "result": "Both pass; ABCDEFGH passed. Earlier uncertain visual records remain unchanged.",
+    "rerun_audit": "review/robstride-edulite-05/review-rerun-audit.md"
+  },
+  "publication": {
+    "parent_report": "ready_to_publish ABCDEFGH -> published; smoke ok",
+    "independent_readback": "Fresh read-only asset_states and published robot_models confirm published version 1508caa23c80 and all gates true.",
+    "state_updated_at": "2026-12-06T16:57:42.872+00:00",
+    "smoke": "ok, as reported by the parent publication command; not rerun by this release-record task"
+  },
+  "notice": {
+    "commit": "ab8537b6af0a6b99d96b031607db344d1a77270f",
+    "deployment": "dpl_3x6w9VVHe6mXHRBKowQAsou9t9Nf",
+    "state": "READY",
+    "url": "https://globalrobotindex.com/licenses/3d-models.txt",
+    "http_status": 200,
+    "method": "Prior deployment verification via authenticated Vercel curl; full live bytes equal committed notice.",
+    "sha256": "61b60159b7eadecdf272a1f4b5e99b75ff7d7c2c7a6463a9aff49806671f2f20",
+    "limitation": "Anonymous curl returned HTTP429; no anonymous-success claim.",
+    "licences": "Complete RobStride MIT, GRI Apache-2.0 and GRI NOTICE preserved.",
+    "audit": "review/robstride-edulite-05/publication-prerequisite.json"
+  },
+  "coverage": {
+    "at": "2026-12-06T17:02:24.188809+00:00",
+    "fresh_published_listings": 2142,
+    "fresh_published_model_rows": 220,
+    "fresh_models_with_glb": 220,
+    "fresh_distinct_published_listings_with_live_model": 220,
+    "added_to_previous_tracked_live": ["robstride-edulite-05"],
+    "removed_from_previous_tracked_live": [],
+    "pending_after_queue_reconciliation": 1308,
+    "method": "Read-only paginated gri_db.rest_all: published robots ordered by id; published robot_models ordered by robot_id; intersect nonempty GLB robot IDs with published listing IDs. Assert unique IDs and exact live-slug delta.",
+    "raw_snapshot": "OpenCode temp/el05-release-census.json"
+  },
+  "source": {
+    "prepared": "global-robot-index/robot-models@fe3abd67dae27850a0cef7e8a52e09bbea55ef3c:review/robstride-edulite-05/sources/prepared/el05.urdf",
+    "supplier": "RobStride/EDULITE_A3@088b166cf08ec110c1d6c3af42f0a73468b847cb:hardware/step/Edulite_A3.step",
+    "component": "EL05_L5",
+    "step_sha256": "1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972",
+    "glb_sha256": "c36d869efa3e3ff13dd7954b8175c641ad1af0b7364adfd54e28e7421a3141c5"
+  },
+  "download_readme": "Generated with readmes.page(key, manifest, 'RobStride EduLite 05', state.version(key)); trailing Markdown hard-break whitespace trimmed for diff check; not stale readmes._live().",
+  "preservation": "Manifest, GLB, preparation source chain, all review records and evidence basis unchanged. Runtime worktrees retained."
+}
