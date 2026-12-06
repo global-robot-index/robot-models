@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-06",
+  "baseline": {"live": 219, "published_listings": 2142, "pending": 1309, "new_census": false},
+  "previous_audit": "registry/actuator-direct-source-audit-2026-12-06.json",
+  "scope": "Bounded official history, distribution and dimensional follow-up. No build, queue change, publication or outreach. Missing per-mesh notices are not a rejection criterion.",
+  "zeroerr": {
+    "repo": "ZeroErrControl/eRob_ROS2_MoveIt",
+    "pin": "d90eade4d6dc994a6918ea61863eebf4fe1cd012",
+    "licence_assessment": "The package-level MIT declaration is affirmative licensing evidence for the description package, not absence of a licence. No inspected exclusion specifically removes its meshes. Template maintainer fields alone do not nullify the declaration. A supplier-complete copyright/permission notice was not located in the bounded checks below; no copyright holder/year or additional terms are invented. Geometry/revision limitations are independently recorded.",
+    "exact_package_quote": "<license>MIT</license>",
+    "package_source": "https://raw.githubusercontent.com/ZeroErrControl/eRob_ROS2_MoveIt/d90eade4d6dc994a6918ea61863eebf4fe1cd012/erob_description/package.xml",
+    "history": {
+      "original_import": "96637de634dc3adbfac1ac3991b974577ec28165",
+      "original_package": "https://raw.githubusercontent.com/ZeroErrControl/eRob_ROS2_MoveIt/96637de634dc3adbfac1ac3991b974577ec28165/erob_descripton/package.xml",
+      "original_package_sha256": "20a6fa90c25ad4cdd2acb57ad179d7f00e25ea831bae5514ba5da1c4d1976222",
+      "author": "ZeroErrControl <overseas_dpt@zeroerr.cn>",
+      "import_date": "2025-12-01T08:46:08Z",
+      "commit_message_quote": "add eRobo5|eRobo10 & eRob_description",
+      "rename": "d90eade4d6dc994a6918ea61863eebf4fe1cd012 renames erob_descripton to erob_description. API records package.xml and selected URDFs as renamed, not an independently relicensed distribution.",
+      "queries": [
+        "https://api.github.com/repos/ZeroErrControl/eRob_ROS2_MoveIt/commits?path=erob_description/package.xml&per_page=100",
+        "https://api.github.com/repos/ZeroErrControl/eRob_ROS2_MoveIt/commits?path=erob_descripton/package.xml&per_page=100",
+        "https://api.github.com/repos/ZeroErrControl/eRob_ROS2_MoveIt/commits/d90eade4d6dc994a6918ea61863eebf4fe1cd012",
+        "https://api.github.com/repos/ZeroErrControl/eRob_ROS2_MoveIt/commits/96637de634dc3adbfac1ac3991b974577ec28165"
+      ]
+    },
+    "notice_checks": {
+      "metadata": "Repository is not a fork; no GitHub parent distribution. Only main branch returned. Releases endpoint returned an empty array.",
+      "root_history": "Exact-path commit queries for LICENSE, LICENSE.md, LICENSE.txt, COPYING and NOTICE each returned empty arrays.",
+      "tree_snapshots": ["ce01e00c61a61c75554d9fe142bd24fbf7b4fdca", "96637de634dc3adbfac1ac3991b974577ec28165", "d90eade4d6dc994a6918ea61863eebf4fe1cd012"],
+      "tree_finding": "No full licence/notice file found in these untruncated snapshots; copyright-test file is not a CAD-package permission notice.",
+      "official_docs": "ZeroErrControl/zeroerrcontrol.github.io@b264c26515e79f29ab6aad0ff6e6125740830ae1 untruncated tree has no licence/notice/copyright-named file.",
+      "distribution": "Maker 70T/80T/110T drawing bundles were downloaded and their nested member inventories inspected. Members are engineering CAD/PDF files; no MIT licence/notice file supplied there.",
+      "limitation": "These are named-path history and selected-tree checks, not a claim that every historical blob or every external official distribution has been exhausted."
+    },
+    "maker_drawings_page": "https://www.zeroerr.com/support/download/drawings/eRob2D3D",
+    "drawing_notice_quote": "This drawing contains PROPRIETATY information and is the property of ZeroErr. This drawing may not be copied or used without prior written approval of ZeroErr.",
+    "drawing_notice_scope": "Quote occurs on page 1 of the downloaded maker drawing PDFs. It governs those drawings; it is not automatically transferred to invalidate a separate repository MIT declaration. The bundles do not provide the sought MIT notice or a replacement open CAD grant.",
+    "geometry_method": "Existing six hashed STL payloads, unmodified URDF zero-pose transforms. Union of vertex bounds; axes are axial length X, bracket-inclusive height Y, body diameter Z. No scaling or geometry edits. Dependency closure remains verified.",
+    "models": [
+      {
+        "slug": "zeroerr-erob-70-t",
+        "urdf_name_quote": "70T简化版",
+        "archive_url": "https://dl.zeroerr.cn/static/download/20250321/eRob70T%202D%263D.zip",
+        "archive_sha256": "eb674a07f256e826e03e1388058faebcaf97566ad0c508b5ddcc55848d45b081",
+        "drawing_ids": ["eRob70H××T-XX-18XX_V3 / MC1A.XX.XX", "eRob70H××T-XX-18XX_V4 / MC2B.XX.XX"],
+        "drawing_quotes": ["OD*Length(mm) 73*99", "DIMENSIONS ARE MEASURED AT 20℃"],
+        "drawing_dimensions_mm": {"length": 99, "height_with_bracket": 85, "diameter": 73},
+        "mesh_dimensions_mm": {"length": 98.464884, "height_with_bracket": 85.000001, "diameter": 72.972596},
+        "finding": "Length is 0.535116 mm short; the drawing gives unspecified 30-120 mm tolerance of +/-0.3 mm. The discrepancy is not passed off as verified exact geometry. V3 and V4 share these envelope dimensions; import/name does not identify intentional revision.",
+        "decision": "Not ready: explain simplified rear/end geometry discrepancy and establish represented revision or documented revision-independent exterior."
+      },
+      {
+        "slug": "zeroerr-erob-80-t",
+        "urdf_name_quote": "80T简化版",
+        "archive_url": "https://dl.zeroerr.cn/static/download/20250321/eRob80T%202D%263D.zip",
+        "archive_sha256": "2025ea22bba272e401e760cf1bda2cfb50f243fb9deef513a2efeeeba9d57655",
+        "drawing_ids": ["eRob80H××T-XX-18XX_V3 / MC1A.XX.XX", "eRob80H××T-XX-18XX_V5 / MC2D.XX.XX"],
+        "drawing_quote": "OD*Length(mm) 85*111.8",
+        "drawing_dimensions_mm": {"length": 111.8, "height_with_bracket": 97, "diameter": 85},
+        "mesh_dimensions_mm": {"length": 111.789757, "height_with_bracket": 96.965533, "diameter": 85.000001},
+        "finding": "Envelope agreement is strong, within the cited drawing's dimensional tolerances. V3 and V5 share the exterior envelope but have different motor specifications. Neither import message nor simplified URDF names a revision; bounding-box agreement does not verify detailed holes, covers or intended revision.",
+        "decision": "Strongest geometric follow-up lead, not ready: verify detailed common exterior or explicit revision mapping, and resolve supplier notice provenance without inventing attribution."
+      },
+      {
+        "slug": "zeroerr-erob-110-t",
+        "urdf_name_quote": "110T简化版",
+        "archive_url": "https://dl.zeroerr.cn/static/download/20250321/eRob110T%202D%263D.zip",
+        "archive_sha256": "41d0831cd500a7af453c84f648f077d58b6388034eb237e1250a00241e122bf9",
+        "drawing_ids": ["eRob110H××T-XX-18XX_V3 / MC1A.XX.XX", "eRob110H××T-XX-18XX_V4 / MC2B.9X.XX", "eRob110H××T-XX-18XX_V4 / MC2B.AX.XX", "eRob110H××T-XX-18XX_V4 / MC2B.BX.XX"],
+        "drawing_quote": "OD*Length(mm) 116*147.5",
+        "drawing_dimensions_mm": {"length": 147.5, "height_with_bracket": 133, "diameter": 116},
+        "mesh_dimensions_mm": {"length": 147.456778, "height_with_bracket": 132.952966, "diameter": 115.999997},
+        "finding": "Envelope agreement is strong, within drawing tolerances. Multiple V3/V4 configurations share it; intended revision not specified in import/URDF. No I-to-T substitution.",
+        "download_note": "Initial transfer timed out; resumed successfully to 139317154 bytes and entire ZIP CRC verified. Initial partial SHA is not used as complete-archive evidence.",
+        "decision": "Not ready: detailed exterior/revision mapping and supplier notice provenance remain open, not a per-mesh-notice rejection."
+      }
+    ]
+  },
+  "robstride": {
+    "repo": "RobStride/Product_Information",
+    "pin": "9dcbce6df00bfe5a887fd6839ec1f64b2a230778",
+    "checks": [
+      "Pinned main tree, README and original RS01/RS02-IP67 STEP metadata from prior audit.",
+      "Root LICENSE path history returned empty; dev branch at dbc80653b358e40381c5b35b601f91d267096876 has no licence/notice path.",
+      "Eight releases returned; descriptions concern firmware updates and listed assets are firmware/configuration/update PDFs, not a scoped CAD permission grant.",
+      "Official website and its referenced JS bundle fetched; website links official EDULITE_A3 and other repositories. MIT comments in web-library code are not a grant for Product_Information CAD.",
+      "Pinned RS01 and RS02-IP67 manuals downloaded and text inspected for copyright/licence/permission terms. Read/write permission and MIT motor-protocol references are not redistribution grants."
+    ],
+    "manual_urls": [
+      "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/RS01/RS01User%20Manual260713.pdf",
+      "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/RS02/RS02-IP67User%20Manual260713.pdf"
+    ],
+    "metadata_quotes": [
+      "FILE_NAME('3_1_02_067_0006_ASM_A_SW0001','2026-10-30T15:38:37',('guhai'),(''),",
+      "FILE_NAME('RS02-IP67_ASM','2026-10-13T11:54:33',('jianglinjun'),(''),"
+    ],
+    "finding": "Creator/export fields are not permission statements. No explicit commercial redistribution grant for these two STEP files found in this bounded set; do not borrow MIT from sibling repositories.",
+    "limitation": "Repository metadata request timed out mid-response and was excluded. No global absence-of-grant claim."
+  },
+  "next_new_route": {
+    "repo": "RobStride/EDULITE_A3",
+    "pin": "088b166cf08ec110c1d6c3af42f0a73468b847cb",
+    "reason_new": "Official account inventory listed it, but no prior substantive inspection. Exact EDULITE_A3/RobStride/EDULITE_A3 scan over all tracked text records returned zero hits before this task. Maker website JS links it explicitly. Pinned untruncated tree confirms hardware STEP and URDF/STL assets.",
+    "queue_targets": ["robstride-edulite-05", "robstride-05", "robstride-00"],
+    "licence_url": "https://raw.githubusercontent.com/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/LICENSE",
+    "licence_quotes": ["MIT License", "Copyright (c) 2026 RobStride", "Permission is hereby granted, free of charge, to any person obtaining a copy", "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell"],
+    "licence_sha256": "28b230c6ce4c5b518321781b9e673b71badea6552f5e90c588126d28bf897994",
+    "rights_assessment": "Complete root MIT notice supplied for this repository; no demand for separate per-mesh notice. Grant is not transferred to Product_Information files.",
+    "readme_quote": "| **Motors** | Robstride RS00 ×3 (L1-L3) + EL05/RS05 ×4 (L4-L7) |",
+    "payload": "el_a3_ros/el_a3_description/meshes/el05_l6.stl",
+    "payload_url": "https://media.githubusercontent.com/media/RobStride/EDULITE_A3/088b166cf08ec110c1d6c3af42f0a73468b847cb/el_a3_ros/el_a3_description/meshes/el05_l6.stl",
+    "payload_sha256": "2e5d449e43bd9c3ee8d63773a25a412526e4ccc83cc7e90de6b3476c19459b4d",
+    "closure_check": "LFS payload fetched, 899384 bytes, 17986 binary STL triangles; correct 84+50*N size. The inspected mesh is self-contained, but full arm closure was not claimed or needed for this standalone actuator screening.",
+    "geometry_extent_mm": [45.997631, 46.965707, 105.999997],
+    "urdf_link_quote": "<link name=\"l5_l6_urdf_asm\">",
+    "finding": "URDF uses el05_l6.stl plus jaw.stl on an arm-subassembly link. README allows EL05/RS05 alternatives. This does not establish a complete standalone exact EduLite 05 actuator; no mesh cutting or variant substitution proposed.",
+    "decision": "Productive new source with resolved root licence, but exact pending standalone component geometry not established."
+  },
+  "ready_candidates": [],
+  "ready_candidate_instructions": null,
+  "scratch_directory": "OpenCode temp/gri-actuator-followup/",
+  "scratch_evidence": ["*.source.json URL/status/SHA records", "zero-nested-drawings.json", "drawing-texts.json", "geometry-comparison.json", "zero-110t-resumed-verification.json"],
+  "remaining": "219 live / 2142 published listings and 1309 pending unchanged. eRob80T/110T family-envelope evidence improved materially; unresolved exact exterior/revision mapping and notice provenance are explicit. No blanket licence-absence or source-exhaustion conclusion."
+}
