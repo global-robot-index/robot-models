@@ -1,0 +1,140 @@
+{
+  "purpose": "Production-side additional camera evidence; no completeness verdict",
+  "model_version": "1508caa23c80",
+  "model_sha256": "c36d869efa3e3ff13dd7954b8175c641ad1af0b7364adfd54e28e7421a3141c5",
+  "evidence_basis": "0c34449e1795",
+  "recipe": {
+    "file": "ops/render_el05_output.py",
+    "sha256": "9df85471bd4146672f9a6d3be755a0d005618e9a6df2b6dceb41994f813c9781",
+    "command": "GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-robinw-notice-reconcile /Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -m ops.render_el05_output"
+  },
+  "implementation_sha256": {
+    "gri_models/review/evidence.py": "c461785afd44fa9b3bc224aa36afbd896ce15071ed0c80c504c6896934a971cc",
+    "gri_models/review/raster.py": "508b5521be152ffd4ef94f6251b2ef79f92f7f858772bde811d3cc7c2b2e1961"
+  },
+  "decoder": {
+    "file": "/Users/julieng/Projects/GRI/worktrees/models-robinw-notice-reconcile/scripts/model-check.ts",
+    "sha256": "5387bd3dab13f48307972b3013adc5f907ca1441a206aed065c039c382207764",
+    "dump_hashes": {
+      "dump.json": "0df1915eddf5b5937e521061e9e3941e80d8a712caea3420e5a644a5d0d23daf",
+      "dump.bin": "a441ad4ea48000ecf8b82e7affb43da0898ee7ab4c460eab4594221d89a84c3d"
+    }
+  },
+  "geometry": {
+    "decoded_vertices": 616512,
+    "pieces": 1,
+    "decoded_positions_sha256": "f84670f7978a07e2dd508969a480317432b21fe92de91bbbd4aa21f797c6db3f",
+    "bounds_m": [
+      [
+        -0.023000000044703484,
+        0.0,
+        -0.02299724891781807
+      ],
+      [
+        0.023000000044703484,
+        0.04700000584125519,
+        0.02299724891781807
+      ]
+    ],
+    "policy": "Whole unmodified delivered GLB; no model rotation, rescale, selection, repair, clipping, explosion or geometry edits. Camera projection only. Existing rasterizer ignores zero-area triangles and uses z-buffer occlusion."
+  },
+  "captures": [
+    {
+      "file": "renders/closeup-output-bottom.png",
+      "sha256": "e10efb77886e6238988938a3c3d0e7fa8f588f6e8a7e9d60fa51904616c618c7",
+      "camera": {
+        "projection": "orthographic",
+        "yaw_degrees": 0,
+        "pitch_degrees": -90,
+        "world_direction_toward_camera": [
+          0.0,
+          -1.0,
+          6.123233995736766e-17
+        ],
+        "world_to_view_row_vector_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ],
+        "framing": "all projected model vertices, standard 6% padding; no crop"
+      },
+      "size_px": [
+        800,
+        800
+      ]
+    },
+    {
+      "file": "renders/closeup-output-oblique.png",
+      "sha256": "f6511e731277d6e0dcf0a9096d21394d1969427a2557221bc94c7a57d2135683",
+      "camera": {
+        "projection": "orthographic",
+        "yaw_degrees": -50,
+        "pitch_degrees": -60,
+        "world_direction_toward_camera": [
+          0.3830222215594891,
+          -0.8660254037844386,
+          0.32139380484326974
+        ],
+        "world_to_view_row_vector_matrix": [
+          [
+            0.6427876096865394,
+            0.6634139481689384,
+            0.3830222215594891
+          ],
+          [
+            0.0,
+            0.5000000000000001,
+            -0.8660254037844386
+          ],
+          [
+            -0.766044443118978,
+            0.5566703992264194,
+            0.32139380484326974
+          ]
+        ],
+        "framing": "all projected model vertices, standard 6% padding; no crop"
+      },
+      "size_px": [
+        800,
+        800
+      ]
+    }
+  ],
+  "sheet_sha256": "7e45ce607da7685725a6c569638ef7504143374e0a19e1944183c0406af833d3",
+  "maker_references": [
+    {
+      "file": "refs/01-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=1",
+      "page": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=1",
+      "note": "Complete maker manual cover, PDF page 1: EDULITE 05 label and standalone actuator product illustration, including a smaller rear view. Not the A3 arm. No cropping. Source PDF SHA256 0497aae0b068d9b13444e1c12464a7613ee3db103adfbc95ca1710e310cbae26.",
+      "capture_sha256": "b6ec2430f778914bc2b3430ce3ecc60b5c7ccea9383b79273b4faac27953eba7"
+    },
+    {
+      "file": "refs/02-maker.jpg",
+      "kind": "maker",
+      "image_url": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=9",
+      "page": "https://raw.githubusercontent.com/RobStride/Product_Information/9dcbce6df00bfe5a887fd6839ec1f64b2a230778/Product%20Literature/CAN2.0/EL05/EL05User%20Manual260713.pdf#page=9",
+      "note": "Complete maker EL05 manual PDF page 9 (printed page 8), section 1.1: standalone actuator front/side/rear outline and mounting dimensions; diameter 46 mm, housing 44 mm plus 3 mm extension. Read with labelled cover. No crop or redraw. Source PDF SHA256 0497aae0b068d9b13444e1c12464a7613ee3db103adfbc95ca1710e310cbae26.",
+      "capture_sha256": "eb41af1768f2682aacb6ee9b6d52be62e4c3ccdf4f19f3e659e178b49ba47272"
+    }
+  ],
+  "reviews_unchanged": {
+    "reviews/visual-1.json": "30d0bddb169d0ad696cd9c1cf85781ba3a34f50fbe55a2506ac902c06915261a",
+    "reviews/evidence-1.json": "432cea151ec89eb08d9994bd6f7fdccc0706649e0dbac7dc83468011b68dd8a1",
+    "reviews/visual-2.json": "eb0853337d9ee6c149434bd469e4c474c73296a51b06f6abe0cc6d12bb177c36"
+  },
+  "integration": "renders/closeup-*.png files are included by the existing refresh_refs sheet mechanism. This candidate script builds that same sheet list without network reference changes. After a full packets --force regeneration, rerun this recipe to restore the additional sheet views."
+}
