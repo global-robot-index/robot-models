@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-07",
+  "scope": "Publication prerequisites only; no model publication, state transition, gate change or outreach.",
+  "model_version": "3f669a69a79d",
+  "evidence_basis": "18df733aa8ad",
+  "model_sha256": "1c87014b413b6f1a3877ebd46f9605459441f0bd9d142d2428de308c98de8fb0",
+  "reviews": {
+    "applicability_audit": "review-applicability.json",
+    "visual": "visual-1.json pass matches exact unchanged model version; visual applicability is version-based, not evidence-basis-based.",
+    "evidence": "evidence-2.json pass matches exact current version and evidence basis.",
+    "preservation": "All three original reviews, including earlier evidence-1 uncertainty, committed byte-for-byte. Hashes rechecked after deployment. No stamping or rerun."
+  },
+  "toolkit_integration": {
+    "previous_main": "dfc0f82",
+    "integrated_commit": "81b6b41",
+    "source_branch": "origin/rs00-preparation",
+    "method": "Fetched main; verified ancestor with only three scoped RS00 commits ahead. Added preserved reviews/applicability audit. git pull --rebase was up to date; normal fast-forward push to main and rs00-preparation. No forced update.",
+    "worktree": "/Users/julieng/Projects/GRI/worktrees/models-coverage-batch"
+  },
+  "notice": {
+    "generator_command": "/Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -m gri_models.licenses /private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/rs00-generated-notices.txt",
+    "file": "public/licenses/3d-models.txt",
+    "content": "Complete unchanged RS00 package LICENSE containing RobStride MIT, GRI Apache-2.0 and GRI NOTICE; additional explicit supplier/preparation source chain and conversion limitations.",
+    "verification": "Exact package notice present in generator output and new section. Removing only new section reconstructs every previous notice byte.",
+    "bytes": 870659,
+    "sha256": "a806a19cb8d51e94316f0f044423f1c6993223e2b9579fe9ea5525513c61732b"
+  },
+  "site": {
+    "worktree": "/Users/julieng/Projects/GRI/worktrees/models-rs00-notice",
+    "branch": "models-rs00-notice",
+    "base_main": "ab8537b6af0a6b99d96b031607db344d1a77270f",
+    "commit": "eb242e6c1824b718a6f78478e9c44981aedb2aa4",
+    "changed_files": ["public/licenses/3d-models.txt"],
+    "integration": "Fresh dedicated worktree on latest origin/main; pull --rebase up to date, normal fast-forward push to site main. Clean HEAD verified equal freshly fetched origin/main before deployment and again after live verification.",
+    "runtime": "Matching pnpm-lock verified before reusing models-el05-notice installed dependencies and existing Vercel project link.",
+    "checks": ["pnpm exec tsc --noEmit passed", "git diff --check passed", "exact previous-notice preservation and complete generated licence equality passed"]
+  },
+  "deployment": {
+    "command": "vercel deploy --prod --yes",
+    "execution": "Background; no status polling",
+    "id": "dpl_BJS8qi5jHL5XvUAdQceaRgcpXchF",
+    "url": "https://global-robot-index-1dxvy6hya-sales-mind-ai.vercel.app",
+    "alias": "https://globalrobotindex.com",
+    "target": "production",
+    "state": "READY",
+    "verification": "Completion reported READY and alias; one post-completion vercel inspect confirmed Ready and production aliases."
+  },
+  "live_check": {
+    "url": "https://globalrobotindex.com/licenses/3d-models.txt",
+    "method": "vercel curl /licenses/3d-models.txt --deployment https://globalrobotindex.com",
+    "http_status": 200,
+    "byte_identical_to_site_commit": true,
+    "complete_package_notice_present": true,
+    "sha256": "a806a19cb8d51e94316f0f044423f1c6993223e2b9579fe9ea5525513c61732b",
+    "anonymous_http_status": 429,
+    "limitation": "Plain unauthenticated curl returned429. HTTP200/byte equality verified through existing authenticated Vercel CLI; no anonymous-success claim.",
+    "receipts": "OpenCode temp/rs00-live-notice.{headers,txt} and rs00-anonymous-notice.{headers,txt}"
+  },
+  "gates": {
+    "audit": "prerequisite-gates.json",
+    "initial": "A-G passed; H alone failed for absent RS00 public notice.",
+    "final": "Post-deployment read-only A-H all pass; ready_to_publish evaluation result only, no state transition.",
+    "parent_environment": "GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-rs00-notice"
+  },
+  "tests": "43 passed: test_combined_policy.py, test_gates.py, test_packet_completeness.py",
+  "baseline": {"live": 220, "published_listings": 2142},
+  "handoff": "Parent handles normal publication. Updated notice worktree, original source/evidence, GLB and all reviews retained. Earlier site runtime worktrees untouched; use new GRI_WEBSITE for local notice gate."
+}

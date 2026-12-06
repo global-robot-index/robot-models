@@ -1,0 +1,72 @@
+{
+  "operation": "Post-deployment read-only gates.evaluate; no state transition/publication",
+  "version": "3f669a69a79d",
+  "evidence_basis": "18df733aa8ad",
+  "gates": {
+    "A": {
+      "pass": true,
+      "note": "evidence reviewer: pass; visual reviewer: pass",
+      "by": [
+        "openai/gpt-6.1-terra",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "B": {
+      "pass": true,
+      "note": "policy MIT AND Apache-2.0 -> allowed; reviewer coverage/use/source ('pass', 'pass'); source integrity OK (completeness requires reviewer)",
+      "by": [
+        "pipeline",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "C": {
+      "pass": true,
+      "note": "visual: {'proportions': 'pass', 'limb_count': 'pass', 'completeness': 'pass', 'attachment': 'pass', 'mesh_quality': 'pass', 'materials': 'pass'}; accepted minor: Connector socket details and fasteners visible in the maker reference are simplified or omitted; the visitor limitations disclose these simplifications.",
+      "by": [
+        "pipeline",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "D": {
+      "pass": true,
+      "note": "viewer test passed; visual exploded view pass",
+      "by": [
+        "pipeline",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "E": {
+      "pass": true,
+      "note": "evidence: {'variant_label': 'pass', 'dimensions_vs_specs': 'pass', 'dof_vs_specs': 'pass', 'no_fabrication': 'pass'}; visual internals: pass",
+      "by": [
+        "openai/gpt-6.1-terra",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "F": {
+      "pass": true,
+      "note": "visual openai/gpt-6.1-terra pass; evidence openai/gpt-6.1-terra pass",
+      "by": [
+        "openai/gpt-6.1-terra",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "G": {
+      "pass": true,
+      "note": "845 KB, 179246 faces",
+      "by": [
+        "pipeline"
+      ]
+    },
+    "H": {
+      "pass": true,
+      "note": "source, commit, licence, fidelity label and public licence notice present",
+      "by": [
+        "pipeline"
+      ]
+    }
+  },
+  "stage": "ready_to_publish",
+  "reason": "all gates passed",
+  "notice_file": "/Users/julieng/Projects/GRI/worktrees/models-rs00-notice/public/licenses/3d-models.txt"
+}
