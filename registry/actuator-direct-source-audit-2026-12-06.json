@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-06",
+  "baseline": {"live": 219, "published_listings": 2142, "pending": 1309, "new_census": false},
+  "scope": "Five fresh actuator source leads, not five eligible models. Direct repository APIs and pinned raw payloads only. No camera-route retries, builds, publication, outreach or queue reclassification.",
+  "selection": {
+    "manufacturer_clusters": {"Robstride": 9, "ZeroErr": 13, "Hesai": 13},
+    "saved_triage": "OpenCode temp/gri-pending-triage-20261206.json",
+    "prior_check": "OpenCode temp/gri-actuator-route-prior-checks-20261206.json",
+    "tracked_text_files_scanned": 4612,
+    "method": "Checked catalogue comments and all tracked readable .json/.py/.md/.txt/.csv/.yaml/.yml/.rst records. Exact repository routes had zero hits; selected slugs occurred only in queue and census. Broader manufacturer scan found no substantive Robstride or ZeroErr record. Each selected row in saved 1310-row triage had no evidence_hits or saved_inventory_hits. This establishes uninspected routes within those records, not global novelty.",
+    "prior_slug_locations": {
+      "robstride-robstride-01": ["registry/coverage-queue.json:16961", "registry/live-coverage-census-2026-12-04.json:6346"],
+      "robstride-robstride-02-ip67": ["registry/coverage-queue.json:16981", "registry/live-coverage-census-2026-12-04.json:5983"],
+      "zeroerr-erob-70-t": ["registry/coverage-queue.json:21672", "registry/live-coverage-census-2026-12-04.json:17214"],
+      "zeroerr-erob-80-t": ["registry/coverage-queue.json:21692", "registry/live-coverage-census-2026-12-04.json:14046"],
+      "zeroerr-erob-110-t": ["registry/coverage-queue.json:21612", "registry/live-coverage-census-2026-12-04.json:22736"]
+    },
+    "saved_inventory_first": "Screened geometry paths in saved arms/grippers, mobile, next-five and fresh-research inventories against current pending names. No new exact pending geometry match established. Rejected lexical hits: DexHand021 simplified versus S; Ouster halo versus Luminar Halo; forearm_plus versus Kenqing Plus; bracket_horizontal versus Standard Bots Thor; torso core versus Standard Bots Core.",
+    "duplicate_routes_skipped": ["D436/D456/D585 follow-ups in registry/post-robinw-bounded-audit-2026-12-06.json", "DH-Robotics/dh_gripper_ros at f59f9c2f4bc8eb116448b1d798791424bf64e337, already registry/arms-grippers-audit-2026-12-06.json", "Inspire RH56 rights finding and failed exact repository probes already in docs/source-screening-2026-12-04.md and registry/fresh-research-audit-2026-12-06.json"],
+    "new_route_reason": "Direct account repository listings revealed previously unrecorded product-information and actuator-description repositories. Recursive pinned trees then showed actual STEP and STL/URDF assets before payload selection. No changed branch/release of a previously audited repository was used."
+  },
+  "repositories": [
+    {
+      "repo": "RobStride/Product_Information",
+      "pin": "9dcbce6df00bfe5a887fd6839ec1f64b2a230778",
+      "inventory_url": "https://api.github.com/repos/RobStride/Product_Information/git/trees/9dcbce6df00bfe5a887fd6839ec1f64b2a230778?recursive=1",
+      "truncated": false,
+      "provenance": "RobStride account Product_Information README links www.robstride.com and identifies RS01 and RS02-IP67 separately. Current README download paths are stale; payloads were obtained from the actual pinned tree.",
+      "rights": "No licence/notice/copyright path in inspected full tree; README supplies specifications/downloads but no commercial redistribution grant. GitHub repository metadata reports no detected licence. No grant inferred from public availability.",
+      "notice_status": "No full redistribution licence or attribution notice established.",
+      "reason_new": "No repository-route or substantive Robstride match in prior tracked records; selected slugs only queue/census."
+    },
+    {
+      "repo": "ZeroErrControl/eRob_ROS2_MoveIt",
+      "pin": "d90eade4d6dc994a6918ea61863eebf4fe1cd012",
+      "inventory_url": "https://api.github.com/repos/ZeroErrControl/eRob_ROS2_MoveIt/git/trees/d90eade4d6dc994a6918ea61863eebf4fe1cd012?recursive=1",
+      "truncated": false,
+      "provenance": "GitHub account identifies ZeroErr Inc. and www.zeroerr.com; maker homepage links zeroerrcontrol.github.io/docs/intro. The account listing supplies this repository.",
+      "rights": "erob_description/package.xml declares MIT, but retains Your Name/you@example.com and describes eRob80I V6 while containing multiple models. Package README also retains template placeholders. Full tree contains no LICENSE or NOTICE file; only a copyright-test filename. No complete MIT copyright/permission notice established for selected CAD exports.",
+      "website_terms": "https://www.zeroerr.com/about_us/terms-of-use restricts website content to personal non-commercial information use absent consent. Scope over separately hosted GitHub exports is unresolved; do not treat website terms as automatically overriding an explicit repository grant or infer that template MIT settles CAD rights.",
+      "reason_new": "No repository-route or substantive ZeroErr match in prior tracked records; selected slugs only queue/census.",
+      "closure": "All six unique STL dependencies for the three selected URDFs fetched and SHA256 recorded. Two links and one joint per model; inline materials, no textures or Xacro includes. Binary STL lengths exactly equal 84 + 50 * triangle_count."
+    }
+  ],
+  "leads": [
+    {
+      "slug": "robstride-robstride-01",
+      "repo": "RobStride/Product_Information",
+      "path": "Product Literature/CAN2.0/RS01/RS01-20261030.stp",
+      "sha256": "9b3f3f2a70a231f55297a55672acf713aaaa3f15d7c7d436af8989b9a0f6cb05",
+      "geometry": "26660 STEP entities; one BREP_WITH_VOIDS, six CLOSED_SHELL entities, 779 ADVANCED_FACE entities. No undefined entity references after excluding string literals; no external-reference keywords; valid STEP terminator.",
+      "identity": "README maps RS01 as distinct from RS02; pinned product directory identifies RS01. STEP internal name is a CAD assembly code. Independent dimensional/exterior confirmation remains outstanding.",
+      "decision": "Not eligible: redistribution grant absent; STEP topology not CAD-kernel validated and exact exterior not independently verified."
+    },
+    {
+      "slug": "robstride-robstride-02-ip67",
+      "repo": "RobStride/Product_Information",
+      "path": "Product Literature/CAN2.0/RS02/RS02-ip67-20261013.stp",
+      "sha256": "59798674deddd0147362cbe7be3db26501d90820786ccfe112dfdac760dd840d",
+      "geometry": "9223 STEP entities; five MANIFOLD_SOLID_BREP and CLOSED_SHELL entities, 230 ADVANCED_FACE entities. No undefined entity references after excluding string literals; no external-reference keywords; valid STEP terminator.",
+      "identity": "Internal FILE_NAME is RS02-IP67_ASM; README separately identifies 490 g IP67 model versus 380 g unsuffixed RS02. No substitution with unsuffixed geometry.",
+      "decision": "Not eligible: redistribution grant absent; topology and current product exterior not independently verified."
+    },
+    {
+      "slug": "zeroerr-erob-70-t",
+      "repo": "ZeroErrControl/eRob_ROS2_MoveIt",
+      "path": "erob_description/urdf/erob70t/erob70t.urdf",
+      "robot_name": "70T简化版",
+      "mesh_triangles": {"base_link.STL": 95072, "revolute_link.STL": 21392},
+      "mesh_sha256": {"base_link.STL": "da2eec67bd25e649f28a06459ec29099cb81862220286c5b90047c7eebe354d5", "revolute_link.STL": "a60b3d44060acfea3df4e0a8ee553b472c96f8012eeb73abde14663b07317710"},
+      "decision": "Dependency closure verified, not eligible. Simplified 70T naming does not verify exterior completeness, gear ratio or revision; complete redistribution notice unresolved."
+    },
+    {
+      "slug": "zeroerr-erob-80-t",
+      "repo": "ZeroErrControl/eRob_ROS2_MoveIt",
+      "path": "erob_description/urdf/erob80t/erob80t.urdf",
+      "robot_name": "80T简化版",
+      "mesh_triangles": {"base_link.STL": 40002, "revolute_link.STL": 19994},
+      "mesh_sha256": {"base_link.STL": "bc91eaed49fd17fdf084bf94659af4d80d68d4e5d5f42aa092ac18bf1e8659ed", "revolute_link.STL": "0ce216f0f348eb07d7e983bae855b6b4b9c5e9fa29cf7a0f700f981e25310c6a"},
+      "decision": "Dependency closure verified, not eligible. Simplified 80T not substituted for I/F models; exact exterior/revision and complete redistribution notice unresolved."
+    },
+    {
+      "slug": "zeroerr-erob-110-t",
+      "repo": "ZeroErrControl/eRob_ROS2_MoveIt",
+      "path": "erob_description/urdf/erob110t/erob110t.urdf",
+      "robot_name": "110T简化版",
+      "mesh_triangles": {"base_link.STL": 34462, "revolute_link.STL": 58414},
+      "mesh_sha256": {"base_link.STL": "d26507a4f9669fbd65b74ce8694aa12985ec12bd4fedf27139a21cb2fa11a024", "revolute_link.STL": "9a43ea753e98295465b8cb2644d4b53ff89ec9e331cd4d8141f00b5ed4a8e5f4"},
+      "decision": "Dependency closure verified, not eligible. Simplified 110T not substituted for 110I; exact exterior/revision and complete redistribution notice unresolved."
+    }
+  ],
+  "other_bounded_checks": [
+    {"repo": "HesaiTechnology/HesaiLidar_ROS_2.0", "pin": "3d54078a3d770004ef30ec2cacc26673f4172b22", "reason_new": "Exact repository absent from tracked records; previous Hesai evidence concerns Clearpath XT32.", "finding": "Untruncated tree contained no inspected STEP/STL/DAE/OBJ/USD/URDF/Xacro geometry; no model recommendation and no global absence claim."},
+    {"repo": "ZeroErrControl/eRob_usd_file", "pin": "181b61bbe737d33688f76c76b77a6ba7c6b215a5", "reason_new": "Exact repository absent from tracked records; discovered in account listing.", "finding": "Small USD scene and README fetched; no selected exact T-series dependency/variant approval. Preferred explicit named actuator URDFs in separate ROS2 repository."}
+  ],
+  "scratch_evidence": [
+    "gri-actuator-route-prior-checks-20261206.json",
+    "gri-cluster-prior-checks-20261206.json",
+    "gri-cluster-org-RobStride.json",
+    "gri-cluster-org-ZeroErrControl.json",
+    "gri-cluster-org-HesaiTechnology.json",
+    "gri-cluster-tree-RobStride-Product_Information.json",
+    "gri-cluster-tree-ZeroErrControl-eRob_ROS2_MoveIt.json",
+    "gri-cluster-payload-downloads.json",
+    "gri-zeroerr-mesh-closure-20261206.json",
+    "gri-actuator-geometry-validation-20261206.json",
+    "gri-cluster-maker-checks.json",
+    "gri-maker-zeroerr-terms.html"
+  ],
+  "eligible_candidates": [],
+  "remaining": "1309 pending is unchanged. This batch establishes new payload-bearing routes, not exhaustion of all official sources. Further builds require verified redistribution terms/notices and exact exterior mapping; more downloads of the same unresolved variants would not remove those blockers."
+}

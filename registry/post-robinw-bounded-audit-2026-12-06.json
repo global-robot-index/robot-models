@@ -1,0 +1,22 @@
+{
+  "scope": "Preserved post-Robin-W follow-up, not new camera discoveries. D436/D456/D585 overlap earlier camera work and are excluded from unchanged-route retries.",
+  "release_commit": "ae00857",
+  "baseline": {"live": 219, "published_listings": 2142, "pending": 1309, "fresh_census": false},
+  "census_reference": "registry/seyond-robin-w-release-2026-12-06.json",
+  "original_scratch_audit": "OpenCode temp/gri-post-robinw-audit-20261206.json",
+  "previous_camera_findings": [
+    {"slug": "intel-realsense-d436", "references": ["docs/coverage-audit-2026-12-03.md:87", "review/intel-realsense-d435/reviews/evidence-1.json", "review/intel-realsense-d435i/reviews/visual-1.json"], "finding": "D436 Xacro references D435 geometry. Separate D436 filename does not authorize mesh substitution."},
+    {"slug": "intel-realsense-d456", "references": ["OpenCode temp/gri-post-robinw-audit-20261206.json", "OpenCode temp/gri-mobile-research-trees-20261206.json"], "finding": "Previously inspected Clearpath D456 macro uses D455 geometry; maker-confirmed exact exterior equivalence remains unresolved."},
+    {"slug": "intel-realsense-d585-pro-series", "references": ["OpenCode temp/gri-post-robinw-audit-20261206.json", "review/photos/intel-realsense-d585-pro-series/photo.json", "review/photos/intel-realsense-d585-pro-series/reviews/photo-1.json"], "finding": "Photo identity does not establish mesh identity. Previously inspected upstream evaluation case nominally 182 x 43 x 93.1 mm conflicts with current maker 130 x 40 x 40 mm; mesh download failed."}
+  ],
+  "sources": [
+    {"repo": "realsenseai/realsense-ros", "pin": "960306819f45006ca3f903aa046bed32c509679a", "url": "https://api.github.com/repos/realsenseai/realsense-ros/git/trees/960306819f45006ca3f903aa046bed32c509679a?recursive=1", "truncated": false, "rights": "Apache-2.0 root licence and description-package declaration; root NOTICE.md and RealSense Copyright retrieved. Payload and identity limitations remain.", "download_evidence": "OpenCode temp/gri-realsense-downloads.json", "closure": "36 of 41 initial package/licence downloads succeeded. D415/D435/D436/D585/L515 meshes failed; no complete closure asserted."},
+    {"repo": "clearpathrobotics/clearpath_common", "pin": "93f398c056b501a80f5ba0c623b7a8af9d9c38be", "path": "clearpath_sensors_description/urdf/intel/d456.urdf.xacro"},
+    {"repo": "ouster-lidar/ouster-ros", "pin": "bbe9a890012226f7d9354250bbe212852b2443f2", "url": "https://api.github.com/repos/ouster-lidar/ouster-ros/git/trees/bbe9a890012226f7d9354250bbe212852b2443f2?recursive=1", "truncated": false, "finding": "No STL/DAE/OBJ/URDF/Xacro paths in this tree only."},
+    {"repo": "Livox-SDK/livox_ros_driver2", "pin": "21445540f0d100dc86a7e6df312dd70bbdb4afdf", "url": "https://api.github.com/repos/Livox-SDK/livox_ros_driver2/git/trees/21445540f0d100dc86a7e6df312dd70bbdb4afdf?recursive=1", "truncated": false, "finding": "No STL/DAE/OBJ/URDF/Xacro paths in this tree only."}
+  ],
+  "maker_reference": "https://www.realsenseai.com/product-family/pro-series/",
+  "eligible_candidates": [],
+  "limitations": ["No global source-absence conclusion.", "Initial combined inventory timed out without saving; subsequent individual API inventories succeeded.", "No model build, queue status change or publication."],
+  "cleanup": "Active runtime worktree retained. models-a3-notice retained because f5a82c1 was not reachable from remote refs."
+}
