@@ -4,8 +4,8 @@
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1308,
-    "live": 220,
+    "source_audit_pending": 1307,
+    "live": 221,
     "source_audit_incomplete": 525,
     "held_asset_rights": 7,
     "manufacturer_source_requested": 30,
@@ -16922,8 +16922,8 @@
       "name": "RobStride 00",
       "manufacturer": "Robstride",
       "category": "actuator",
-      "status": "source_audit_pending",
-      "source": null,
+      "status": "live",
+      "source": "git:https://github.com/global-robot-index/robot-models@4841d492771d551ad721ea1221779d37445d0dc1:review/robstride-00/sources/prepared/rs00.urdf",
       "blocker": null,
       "outreach": null
     },

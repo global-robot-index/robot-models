@@ -1,0 +1,49 @@
+{
+  "slug": "robstride-00",
+  "version": "3f669a69a79d",
+  "evidence_basis": "18df733aa8ad",
+  "status": "published",
+  "publication": {
+    "parent_report": "ready_to_publish ABCDEFGH -> published; smoke ok",
+    "independent_readback": "Fresh read-only asset_states confirms published version3f669a69a79d with all eight gates true; published robot_models contains live GLB.",
+    "state_updated_at": "2026-12-06T17:58:28.263+00:00",
+    "smoke": "ok as reported by parent; not rerun by release-record task"
+  },
+  "reviews": {
+    "visual": "review/robstride-00/reviews/visual-1.json",
+    "evidence": "review/robstride-00/reviews/evidence-2.json",
+    "preservation": "Passing reviews and earlier evidence-1 uncertainty retained unchanged; source-proof and source chain preserved."
+  },
+  "notice": {
+    "commit": "eb242e6c1824b718a6f78478e9c44981aedb2aa4",
+    "deployment": "dpl_BJS8qi5jHL5XvUAdQceaRgcpXchF",
+    "state": "READY",
+    "url": "https://globalrobotindex.com/licenses/3d-models.txt",
+    "http_status": 200,
+    "method": "Prior authenticated Vercel curl verification; live file byte-identical to committed complete MIT/Apache-2.0/GRI NOTICE.",
+    "sha256": "a806a19cb8d51e94316f0f044423f1c6993223e2b9579fe9ea5525513c61732b",
+    "anonymous_http_status": 429,
+    "limitation": "No anonymous-success claim; exact bytes verified through authenticated Vercel CLI.",
+    "audit": "review/robstride-00/publication-prerequisite.json"
+  },
+  "coverage": {
+    "at": "2026-12-06T18:01:23.634970+00:00",
+    "published_listings": 2142,
+    "published_model_rows": 221,
+    "distinct_published_listings_with_live_glb": 221,
+    "added": ["robstride-00"],
+    "removed": [],
+    "pending_after_reconciliation": 1307,
+    "method": "Fresh read-only paginated gri_db.rest_all: published robots ordered by id; published robot_models ordered by robot_id; intersect nonempty GLB rows with published robot IDs and count distinct slugs.",
+    "snapshot": "OpenCode temp/rs00-release-census.json"
+  },
+  "source": {
+    "prepared": "global-robot-index/robot-models@4841d492771d551ad721ea1221779d37445d0dc1:review/robstride-00/sources/prepared/rs00.urdf",
+    "supplier": "RobStride/EDULITE_A3@088b166cf08ec110c1d6c3af42f0a73468b847cb:hardware/step/Edulite_A3.step",
+    "component": "RS00-L1",
+    "step_sha256": "1a24c540e9e21a51c3f5e89fa2203010b9b942d7ed791a98eba6c2e06befc972",
+    "glb_sha256": "1c87014b413b6f1a3877ebd46f9605459441f0bd9d142d2428de308c98de8fb0"
+  },
+  "readme": "Generated with readmes.page(key, manifest, 'RobStride 00', state.version(key)); trailing Markdown whitespace trimmed. Not stale _live().",
+  "preservation": "Manifest, GLB, all reviews, evidence basis, source preparation and active runtime worktrees unchanged."
+}

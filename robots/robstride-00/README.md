@@ -1,50 +1,36 @@
-# RobStride 00 — auto-checked preparation candidate
+# RobStride 00 3D model
 
-**Not independently reviewed or published.** Existing listing `robstride-00`.
-Version `3f669a69a79d`; evidence basis `89e38a44f73e`. Work dated 7 December 2026.
+**Model shown:** RobStride 00 — supplier-simplified static exterior; hardware revision unmarked
+Interactive 3D, specs and sources: [RobStride 00 on Global Robot Index](https://globalrobotindex.com/en/robots/robstride-00#model3d).
 
-## Provenance and licence
+## Original source (credit)
 
-GRI-prepared source: [rs00.urdf at 4841d492771d551ad721ea1221779d37445d0dc1](https://github.com/global-robot-index/robot-models/blob/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/rs00.urdf),
-with adjacent mesh, full supplier MIT and preparation manifest.
-Supplier geometry: RobStride/EDULITE_A3 at
-`088b166cf08ec110c1d6c3af42f0a73468b847cb`, `hardware/step/Edulite_A3.step`.
-The unique intact `RS00-L1` retains all 297 faces, six shells and original placement.
-No arbitrary extraction, cutting, repair or neighbour substitution.
+| | |
+|---|---|
+| Geometry by | RobStride (STEP geometry); Global Robot Index (intact RS00-L1 tessellation and URDF preparation) |
+| Published as | gri |
+| Repository | [global-robot-index/robot-models](https://github.com/global-robot-index/robot-models) at commit [`4841d492771d`](https://github.com/global-robot-index/robot-models/tree/4841d492771d551ad721ea1221779d37445d0dc1) |
+| File | [`review/robstride-00/sources/prepared/rs00.urdf`](https://github.com/global-robot-index/robot-models/blob/4841d492771d551ad721ea1221779d37445d0dc1/review/robstride-00/sources/prepared/rs00.urdf) (URDF) |
+| Licence | MIT AND Apache-2.0: full text and every notice in [LICENSE](LICENSE) |
 
-`MIT AND Apache-2.0`: RobStride geometry MIT; GRI preparation code/URDF Apache-2.0.
-Complete notices, including GRI NOTICE, are in [LICENSE](LICENSE).
-Detailed maker CAD/manual/photos are comparison references, not geometry inputs.
+All credit for the geometry goes to the authors above. If you reuse this model, keep the [LICENSE](LICENSE) file with it.
 
-## Geometry and limitations
+## What Global Robot Index changed
 
-Static orbit-only supplier-simplified exterior. Hardware/protocol revision unmarked.
-Shallow connector recesses omit sockets/contacts; fasteners, threads, hole depths,
-seams and internals are simplified. Uniform grey; no inferred labels/textures,
-motion, exploded view, internal presentation or manufacturing-fit accuracy.
-Rigid feature correspondence is **not full surface equivalence**.
+- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Links grouped into 1 component groups (actuator) for the 3D viewer; 0 documented joints kept.
+- Motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()
+- Exploded view: Visual separation of the documented links; not a disassembly procedure.
 
-Prepared extent: approximately **57 × 57 × 52 mm**. The detailed reference's
-52.1-mm envelope differs at the rear cover; both body lengths fit the maker's
-51±1-mm drawing plus 1-mm output projection. Designer intent is unproven.
+**Known limitations:** Supplier-simplified static exterior; hardware/protocol revision unmarked. Shallow connector recesses omit sockets/contacts; fasteners, threads, hole depths and internals are simplified. Not manufacturing-fit geometry or exact surface equivalence. Uniform grey; no source colours, labels or textures. No shaft motion, exploded view or internals. Preparation retains32 zero-area triangles; standard web compression may remove degenerates.
 
-Preparation retains **179,278 triangles, including 32 zero-area triangles**.
-The standard raw GLB retains those counts. Standard compression yields
-**179,246 triangles and zero degenerate triangles**, with unchanged raw/delivered
-bounds. The manifest's face count is the toolkit input estimate.
+## Package
 
-## Checks and handoff
+- [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/robstride-00--3f669a69a79d.glb) (version `3f669a69a79d`), or rebuild it with `python -m gri_models.build =robstride-00`.
+- Size: 0.052 m tall, 179278 triangles, 845 KB.
+- Fidelity: level 3, engineering description.
+- Independent review records: [`review/robstride-00/`](../../review/robstride-00/).
 
-All eight technical build checks and 15 viewer checks pass. Real-source
-reproducibility/rejection tests pass. This is not independent review approval.
-Full maker drawing, cover and standalone photo are captured; candidate cameras
-show output, rear and both connectors without changing the delivered GLB.
-
-- [Preparation instructions](../../docs/rs00-preparation.md)
-- [Source/identity evidence](../../review/robstride-00/preparation-evidence.json)
-- [Build observations](../../review/robstride-00/build-report.json)
-- [Camera provenance](../../review/robstride-00/camera-provenance.json)
-
-GLB SHA256: `1c87014b413b6f1a3877ebd46f9605459441f0bd9d142d2428de308c98de8fb0`.
-Local GLB and original references are retained for parent review.
-No site notice, independent review or publication was performed.
+---
+Part of [GRI robot-models](../../README.md), the open-source 3D library behind [Global Robot Index](https://globalrobotindex.com).
