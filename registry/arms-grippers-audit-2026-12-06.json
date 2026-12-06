@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "scope": "Durable bounded findings from OpenCode temp/gri-arms-grippers-audit-20261206.json and gri-arms-grippers-inventory-20261206.json. No worldwide absence claims.",
+  "inventories": [
+    {"repo": "MitsubishiElectric/melfa_ros2_driver", "pin": "72a0430e2190f4e7ef243e4bc91ca0afbd01ced6", "example": "melfa_description/urdf/rv7frl/rv7frl.urdf", "result": "Actual RH/RV geometry; no pending Mitsubishi listing."},
+    {"repo": "Epson-Robots/epson-robot-ros2", "pin": "7ead19a7189e052ab7fb49fdc6922f484f893cdd", "example": "epson_robot_description/models/C12-C1401C/urdf/epson_robot.urdf.xacro", "result": "Actual model directories; no pending Epson listing. GX8 already live."},
+    {"repo": "DH-Robotics/dh_gripper_ros", "pin": "f59f9c2f4bc8eb116448b1d798791424bf64e337", "example": "dh_pgc140_urdf/urdf/dh_pgc140_urdf.urdf", "result": "DH3/PGC140/AG145/AG95; unchanged source in docs/source-screening-2026-12-04.md:400. No pending AG100/PGC50/PGE-family substitutions."},
+    {"repo": "DoosanRobotics/doosan-robot2", "pin": "8a17c43590f30ed21b229fa9beb0047e66def641", "example": "dsr_description2/urdf/a0509.urdf", "result": "Unsuffixed/colour A0509/A0912 files do not resolve F/S variants; prior docs/coverage-progress-2026-12-04.md:141-149 exclusion retained."},
+    {"repo": "DexRobot/dexrobot_urdf", "pin": "eb5ecde3c71d5e88964d4bc37685bdaafea8e949", "example": "urdf/dexhand021_left.urdf", "result": "Mapped to live Mass Production by catalogue and reviews; not Concept/S."},
+    {"repo": "shadow-robot/sr_common", "pin": "172c3d9c3715ee75eb10dfe4ee57e26a342b4529", "example": "sr_description/robots/sr_hand.urdf.xacro", "result": "Standard/Lite/Extra Lite already live. Super Lite finger undocumented (docs/sources.md:61); Chiral not established. Alternate generic slug requires duplicate reconciliation."},
+    {"repo": "ros-industrial/robotiq", "pin": "45196f6558fe8ba9d89bc8a105396c68c3e7e892", "example": "robotiq_2f_85_gripper_visualization/urdf/robotiq_arg2f_85_model.xacro", "result": "2F/3F/force sensors do not establish TSF-85, PowerPick Multi or complete application-kit variants."}
+  ],
+  "prior_routes_not_repeated": {
+    "DENSO": "HS035A1-N is not HSR065A1-N32; previous inventory at 2805694999b0375861e632426b5abc484d9a9936.",
+    "Techman_Omron": "TM25S already bounded in registry/source-audit-2026-12-06-five-arms.json; no transfer from other TM models or external CAD.",
+    "Yaskawa": "Exact MPX3500 held in registry/mpx3500-resolution-2026-12-06.json; other established matches live.",
+    "ABB_KUKA": "No pending rows; existing registry/abb-source-audit-2026-12-04.json and kuka-source-audit-2026-12-04.json retained."
+  },
+  "failed_probe": "inspire-robots/inspire_hand exact Git URL failed; not global absence.",
+  "new_lead": "leadshine-dh116-series: actual official archive pursued through 34 STL checks, package notices, store terms and live listing. See registry/leadshine-dh116-evidence-2026-12-06.json.",
+  "result": "No build-ready candidate. Only DH116 queue status reconciled separately; no invented holds for no-match inventories."
+}

@@ -4,10 +4,10 @@
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1311,
+    "source_audit_pending": 1310,
     "live": 218,
     "source_audit_incomplete": 525,
-    "held_asset_rights": 6,
+    "held_asset_rights": 7,
     "manufacturer_source_requested": 30,
     "existing_permission_or_identity_request": 34,
     "held_source_geometry": 11,
@@ -13036,9 +13036,9 @@
       "name": "DH116 Series",
       "manufacturer": "Leadshine",
       "category": "dexterous-hand",
-      "status": "source_audit_pending",
-      "source": null,
-      "blocker": null,
+      "status": "held_asset_rights",
+      "source": "https://store.leadshine.com/cdn/shop/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+      "blocker": "Generic BSD declaration with TODO attribution and no full terms/notice; store terms prohibit copying/distribution without written permission, with no established geometry exception. Additional A1/current sensor-option mapping uncertainty. No BSD version inferred. Archive hash and 34 mesh hashes: registry/leadshine-dh116-evidence-2026-12-06.json.",
       "outreach": null
     },
     {

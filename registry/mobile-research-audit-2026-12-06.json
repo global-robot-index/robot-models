@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-06",
+  "scope": "Condensed durable record of OpenCode temp/gri-mobile-research-audit-20261206.json and gri-mobile-research-trees-20261206.json. Repository-first bounded inventory, not global absence.",
+  "method": "GitHub API rate limited; git ls-remote and exact-pin codeload archive inventories used. Queue intersection before selection; 4038 tracked catalogue/docs/registry/review files scanned for model/maker terms.",
+  "inventories": [
+    {"repo": "clearpathrobotics/clearpath_common", "pin": "93f398c056b501a80f5ba0c623b7a8af9d9c38be", "meshes": 157, "path": "clearpath_platform_description/urdf/a300/a300.urdf.xacro", "result": "Queued Dingo/Husky A300/Warthog already live."},
+    {"repo": "pal-robotics/tiago_robot", "pin": "734095ca1844d989c50033833b90c44f6a9264b1", "meshes": 47, "path": "tiago_description/robots/tiago.urdf.xacro", "result": "TIAGo live; Pro arm/OMNI Base distinct and also live."},
+    {"repo": "pal-robotics/talos_robot", "pin": "79709aa4f4f453ec18a5e467e65f84ff58ea24d0", "meshes": 71, "path": "talos_description/robots/talos_full_v2.urdf.xacro", "result": "No exact TALOS queue listing established."},
+    {"repo": "ROBOTIS-GIT/turtlebot3", "pin": "c5b08c4e58327617071a9438c8dca7d289fe480a", "meshes": 8, "path": "turtlebot3_description/urdf/turtlebot3_burger.urdf", "result": "Burger/Waffle/Waffle Pi paths; no exact queue match."},
+    {"repo": "Interbotix/interbotix_ros_rovers", "pin": "b1b5a180d31316636c58521419e0405eb5c0e249", "meshes": 52, "path": "interbotix_ros_xslocobots/interbotix_xslocobot_descriptions/urdf/locobot.urdf.xacro", "result": "Create3/Kobuki configurations; no exact pending LoCoBot listing."},
+    {"repo": "Interbotix/interbotix_ros_manipulators", "pin": "0bb2b0e6d0e619bff02cf74dbd5af5681dcf80c9", "meshes": 159, "path": "interbotix_ros_xsarms/interbotix_xsarm_descriptions/urdf/px100.urdf.xacro", "result": "PX/RX/WX/VX/UXarm inventory; no exact pending match established."},
+    {"repo": "neobotix/neo_simulation2", "pin": "832041452c1a0199afea1e9b65adf37381e96214", "meshes": 41, "path": "robots/mpo_700/mpo_700.urdf.xacro", "result": "MP400/500 and MPO500/700; no exact queue match. HAMPO camera substring hits rejected."},
+    {"repo": "ROBOTIS-GIT/ROBOTIS-OP3", "pin": "3bc2bd514e8ee6054e9726d23c8c0b13236f84f0", "meshes": 0, "result": "No URDF/Xacro/mesh paths in inspected archive; no exact queue match."},
+    {"repo": "Slamtec/rplidar_ros", "pin": "3cd94febf0ad7710a3115d57f6063a0c8f6f5bb2", "meshes": 0, "result": "Sensor driver, not complete robot geometry."}
+  ],
+  "failed_exact_url_probes": ["hello-robot/stretch_description", "segwayrobotics/segway_v3", "nasa-jsc-robotics/val_description", "ROBOTIS-GIT/robotis_op3_common"],
+  "exclusions": "catalog.py Clearpath/PAL entries and TIAGo family exclusions; docs/coverage-progress-2026-12-04.md Clearpath/PAL releases; prior Boxer and sensor-only routes. Failed Git URLs do not prove global absence. Navimow is not Segway RMP; Boston Dynamics Stretch is not Hello Robot Stretch.",
+  "result": "Zero new exact pending candidates. No new rights/closure claims or queue holds. Mesh counts are archive inventory counts, not per-robot closure.",
+  "baseline": "218/2142 prior verified census, not rerun."
+}
