@@ -1,0 +1,468 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "techman-tm25s",
+ "robot": "techman-tm25s",
+ "asset": false,
+ "options": [],
+ "category": "cobot",
+ "variant": "TM25S standard (camera, no FT sensor)",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 7,
+  "faces": 91226,
+  "bytes": 471516
+ },
+ "height_m": 2.188,
+ "size_m": [
+  0.256,
+  0.621,
+  2.188
+ ],
+ "faces": 91226,
+ "bytes": 471516,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts",
+  "joints"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0492,
+    0.0422,
+    -0.105
+   ],
+   "faces": 8638
+  },
+  {
+   "node": "n1",
+   "name": "link_1",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.0549,
+    0.2437,
+    0.0101
+   ],
+   "c": [
+    0.0139,
+    0.3222,
+    -0.0934
+   ],
+   "faces": 10400
+  },
+  {
+   "node": "n2",
+   "name": "link_2",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.0548,
+    0.4377,
+    0.1678
+   ],
+   "c": [
+    0.0136,
+    0.6764,
+    0.1946
+   ],
+   "faces": 24296
+  },
+  {
+   "node": "n3",
+   "name": "link_3",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.0546,
+    0.6647,
+    0.0631
+   ],
+   "c": [
+    0.0133,
+    1.159,
+    -0.028
+   ],
+   "faces": 9086
+  },
+  {
+   "node": "n4",
+   "name": "link_4",
+   "part": "arm",
+   "parent": "n3",
+   "ex": [
+    0.0546,
+    0.9146,
+    0.0679
+   ],
+   "c": [
+    0.0134,
+    1.907,
+    -0.0137
+   ],
+   "faces": 11828
+  },
+  {
+   "node": "n5",
+   "name": "link_5",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    0.0539,
+    0.9709,
+    -0.117
+   ],
+   "c": [
+    0.0126,
+    1.9633,
+    -0.1986
+   ],
+   "faces": 8616
+  },
+  {
+   "node": "n6",
+   "name": "link_6",
+   "part": "flange",
+   "parent": "n5",
+   "ex": [
+    0.0512,
+    1.1246,
+    -0.1683
+   ],
+   "c": [
+    0.01,
+    2.117,
+    -0.2499
+   ],
+   "faces": 18362
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0492,
+    0.0422,
+    -0.105
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+   ],
+   "anchor": [
+    0.0133,
+    1.159,
+    -0.028
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n5"
+   ],
+   "anchor": [
+    0.0126,
+    1.9633,
+    -0.1986
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  },
+  {
+   "part": "flange",
+   "nodes": [
+    "n6"
+   ],
+   "anchor": [
+    0.01,
+    2.117,
+    -0.2499
+   ],
+   "fields": [
+    "payload_kg",
+    "reach_mm"
+   ]
+  }
+ ],
+ "joints": [
+  {
+   "name": "joint_1",
+   "type": "revolute",
+   "origin": [
+    0.0134,
+    0.235,
+    -0.1047
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "limit": [
+    -6.2832,
+    6.2832
+   ],
+   "depth": 1,
+   "child": "n1",
+   "moves": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_2",
+   "type": "revolute",
+   "origin": [
+    0.0134,
+    0.235,
+    -0.1047
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "limit": [
+    -6.2832,
+    6.2832
+   ],
+   "depth": 2,
+   "child": "n2",
+   "moves": [
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_3",
+   "type": "revolute",
+   "origin": [
+    0.0134,
+    1.185,
+    -0.0347
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "limit": [
+    -2.8972,
+    2.8972
+   ],
+   "depth": 3,
+   "child": "n3",
+   "moves": [
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_4",
+   "type": "revolute",
+   "origin": [
+    0.0134,
+    1.985,
+    -0.0347
+   ],
+   "axis": [
+    -0.0,
+    1.0,
+    -0.0
+   ],
+   "limit": [
+    -6.2832,
+    6.2832
+   ],
+   "depth": 4,
+   "child": "n4",
+   "moves": [
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_5",
+   "type": "revolute",
+   "origin": [
+    0.0134,
+    1.985,
+    -0.2049
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "limit": [
+    -6.2832,
+    6.2832
+   ],
+   "depth": 5,
+   "child": "n5",
+   "moves": [
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_6",
+   "type": "revolute",
+   "origin": [
+    0.0134,
+    2.1379,
+    -0.2049
+   ],
+   "axis": [
+    -0.0,
+    1.0,
+    -0.0
+   ],
+   "limit": [
+    -6.2832,
+    6.2832
+   ],
+   "depth": 6,
+   "child": "n6",
+   "moves": [
+    "n6"
+   ]
+  }
+ ],
+ "source": "TechmanRobotInc/TM_Cobots_ROS2_Description / tm25s_description",
+ "source_url": "https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description/tree/377e2aacd953/tm_description/cobot_s/tm25s_description/xacro",
+ "license": "BSD-3-Clause: BSD 3-Clause License",
+ "provenance": {
+  "repository": "https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description",
+  "commit": "377e2aacd95318903bc293bf694a044801e78128",
+  "file": "tm_description/cobot_s/tm25s_description/xacro/tm25s.urdf.xacro",
+  "format": "xacro",
+  "author": "TECHMAN ROBOT INC. (TM_Cobots_ROS2_Description)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-07T11:55:38Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": []
+ },
+ "license_info": {
+  "spdx": "BSD-3-Clause",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "BSD 3-Clause License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  "Pinned standard TM25S description includes the eye-in-hand camera geometry in the tool link; not the X, FT or XFT variants.",
+  "The listed retail TM25S and archived maker specifications advertise standard force sensing; this source distinguishes a separate TM25SFT variant. Standard-source build retained as requested; retail variant equivalence remains held.",
+  "Arm and integral base only; no external mounting pedestal, controller, pendant, gripper or workcell accessories. No invented geometry or dimensional rescaling.",
+  "Source nominal zero pose and dimensions are retained. Reach is a workspace specification, not the displayed pose bounding-box height; independent dimensional and appearance review remains pending."
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "460 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "2.188 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

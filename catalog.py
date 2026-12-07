@@ -2504,6 +2504,18 @@ CATALOG += [
       for m in ('m1013', 'm0617', 'm1509', 'm0609', 'h2017', 'h2515', 'a0509', 'a0912', 'e0509')],
     dict(gri='doosan-robotics-p3020', cat='industrial-arm', src=DOOSAN + 'p3020.urdf', variant='P3020', author='Doosan Robotics (doosan-robot2)', origin='maker'),
     # Techman Robot (tmr_ros2 nominal kinematics, BSD-3-Clause)
+    dict(gri='techman-tm25s', cat='cobot',
+         src='git:https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description@377e2aacd95318903bc293bf694a044801e78128:tm_description/cobot_s/tm25s_description/xacro/tm25s.urdf.xacro',
+         variant='TM25S standard (camera, no FT sensor)',
+         author='TECHMAN ROBOT INC. (TM_Cobots_ROS2_Description)', origin='maker',
+         license='BSD-3-Clause', license_file='LICENSE',
+         opts=dict(xacro_args=dict(ns='', prefix='', color='emeraldgreen', dae_parse_gzskin='false')),
+         limits=[
+             'Pinned standard TM25S description includes the eye-in-hand camera geometry in the tool link; not the X, FT or XFT variants.',
+             'The listed retail TM25S and archived maker specifications advertise standard force sensing; this source distinguishes a separate TM25SFT variant. Standard-source build retained as requested; retail variant equivalence remains held.',
+             'Arm and integral base only; no external mounting pedestal, controller, pendant, gripper or workcell accessories. No invented geometry or dimensional rescaling.',
+             'Source nominal zero pose and dimensions are retained. Reach is a workspace specification, not the displayed pose bounding-box height; independent dimensional and appearance review remains pending.',
+         ]),
     *[dict(gri=f'techman-robot-{m}', cat='cobot', src=TM + f'{m}-nominal.urdf', variant=v, author='Techman Robot (tmr_ros2)', origin='maker')
       for m, v in (('tm5-700', 'TM5-700'), ('tm5-900', 'TM5-900'), ('tm12', 'TM12'), ('tm14', 'TM14'), ('tm16', 'TM16'), ('tm20', 'TM20'))],
     # Dobot (DOBOT_6Axis_ROS2_V4, MIT) - README: "CR Series: CR3, CR5, CR7, CR10, CR12, CR16, CR20, CR30H"

@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-07",
+  "slug": "techman-tm25s",
+  "version": "153d9e91e567",
+  "state": "built_no_render_held_variant_equivalence",
+  "cache_recovery": "Initial filtered Git clone failed with curl18/early EOF; one restore attempt failed TLS. Recovered the new task-local sparse cache by inserting the 23 previously downloaded SHA256-verified payloads with git hash-object -w, checking each resulting blob against the pinned Git tree, then restoring that exact pin. No upstream payload edits or toolkit changes. The normal build then succeeded.",
+  "source": {
+    "repository": "https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description",
+    "commit": "377e2aacd95318903bc293bf694a044801e78128",
+    "file": "tm_description/cobot_s/tm25s_description/xacro/tm25s.urdf.xacro",
+    "variant": "standard camera-equipped TM25S, no FT module",
+    "source_hashes": {
+      "LICENSE": {
+        "sha256": "34c2be1c207fc2e40a154365ad8b9e6d83d6712fa98f1a4833b22531336450ca",
+        "bytes": 1525,
+        "git_blob_verified": true
+      },
+      "README.md": {
+        "sha256": "aa3c3da8719b0650f76230da13f3f4a9f02b67bcfc663ea7baa9dedff05612bb",
+        "bytes": 7286,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/collision/link0_c.stl": {
+        "sha256": "88445c9380e4749974308719327e5c54673a309d0cfc201e083272f0fb379fac",
+        "bytes": 21684,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/collision/link1_c.stl": {
+        "sha256": "c1c3dc8f8b63eb835c5eba12acb39f86096d4035ade5e4298a005ec5fdc56ae1",
+        "bytes": 85184,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/collision/link2_c.stl": {
+        "sha256": "393350d6472cccc8904c84ecbe47ab1e19efa57a2904bcc58e7fed5a7e9300c7",
+        "bytes": 109984,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/collision/link3_c.stl": {
+        "sha256": "a800128628756b13af211bbf0ee6d5b4dd3178978a238302a37f58daccbf5f66",
+        "bytes": 64884,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/collision/link4_c.stl": {
+        "sha256": "4b7818b48408c8c74c01a4e88003f7b3b133cf23130ee3e04cec4942dbf34c97",
+        "bytes": 49584,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/collision/link5_c.stl": {
+        "sha256": "618406acda8c663b84fa63eba0a299562c75174dca45aecda0c1b1e83d048ce6",
+        "bytes": 54384,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/collision/link6_c.stl": {
+        "sha256": "73203672cb8e7ab6f7232181f358c290b17dd31c21dc3fa8ae1b83802e2a599c",
+        "bytes": 44884,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link0.dae": {
+        "sha256": "9f277f1c78893317aaf865b4467fe999e48297cc523073ea7c6d9b085ceb7274",
+        "bytes": 1378884,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link1.dae": {
+        "sha256": "dd3915abfac3102e521c14c0e65b63db5b05d71f626ec0ed257a276412264311",
+        "bytes": 1641194,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link2.dae": {
+        "sha256": "1ce63cbfabab59d55cf254d857db5d4f4316da99c852a04ab202b90cad6c06ba",
+        "bytes": 3809694,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link3.dae": {
+        "sha256": "6edf73970896cb4cbcb80fa31a360fffba04e91b466dd53482bd788fea552549",
+        "bytes": 1441593,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link4.dae": {
+        "sha256": "b20dc0bb85c9f004676d53201bed84317d60bd77bdc11b88531ff0665c16ac0a",
+        "bytes": 1842769,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link5.dae": {
+        "sha256": "b0f08dcbc20d80aca8498b72c909d162609d138b1a2571981ccddddd4a19890c",
+        "bytes": 1376877,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link6.dae": {
+        "sha256": "f7e6dac5b744ab025408ec47833d094760c143964e84bb364b6b4eaaccb59130",
+        "bytes": 3181866,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/package.xml": {
+        "sha256": "76f5bf20f13d591b1ec42eed2392d099656ec7fa1fca30b94289e60054525937",
+        "bytes": 881,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/xacro/macro.colors.xacro": {
+        "sha256": "2d9fb0f7ec3a4d9144b40e67f8687ecf5d77bef1ee6a808478241f6ef167c04c",
+        "bytes": 1495,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/xacro/macro.inertial.xacro": {
+        "sha256": "3f674b938118bcbadd386bee04cc0159ee0dd8ba602d24325ba451aa3c16bb22",
+        "bytes": 1863,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/xacro/macro.materials.xacro": {
+        "sha256": "80e70491a0302ff8adf4b9001f0e49ad7fc444057c0339db62d5b7629fbb39f1",
+        "bytes": 4507,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/xacro/macro.tm25s-nominal.urdf.xacro": {
+        "sha256": "c52845584174ae1e93484261adddcf69d63155205a47ceba420151cf2ba72e53",
+        "bytes": 21086,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/xacro/macro.transmission.xacro": {
+        "sha256": "2750595dbd4f693122aa886cda2050876c044b45210d463d05a3ba043650bc32",
+        "bytes": 2262,
+        "git_blob_verified": true
+      },
+      "tm_description/cobot_s/tm25s_description/xacro/tm25s.urdf.xacro": {
+        "sha256": "d007a009c28123ef8ac585e9e2bd3e53753c94cb9be3770086678c6c5cb960c6",
+        "bytes": 1041,
+        "git_blob_verified": true
+      }
+    }
+  },
+  "correction": {
+    "prior_audit": "registry/source-audit-2026-12-06-five-arms.json",
+    "finding": "Earlier official tmr_ros1/tmr_ros2 trees lacked an exact TM25S path. This different official TM_Cobots_ROS2_Description pin contains the standard model and supersedes geometry absence only. Retail FT equivalence remains unresolved.",
+    "existing_live_catalogue": "TM5-700/TM5-900/TM12/TM14/TM16/TM20 keep tmr_ros2@c40bfc0d296337311f311c837861fd6318b00407; not changed."
+  },
+  "build": {
+    "command": "PYTHONPATH=.:/Users/julieng/Projects/GRI/data/pipeline GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-hebi-r8-notice /Users/julieng/Projects/GRI/data/robot-models/.venv/bin/python -m gri_models.build '=techman-tm25s' --no-render",
+    "geometry_scale": 1.0,
+    "repairs": [],
+    "source_visuals": [
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link0.dae",
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link1.dae",
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link2.dae",
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link3.dae",
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link4.dae",
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link5.dae",
+      "tm_description/cobot_s/tm25s_description/meshes/tm25s/visual/link6.dae"
+    ],
+    "expanded_urdf_sha256": "f44cf18870af5904cdd487c8dc5f2e27d02e0e2ff23394b8b2c7d3ccef123da3",
+    "joints": [
+      {
+        "name": "joint_1",
+        "type": "revolute",
+        "origin": {
+          "rpy": "0.000000 0.000000 0.000000",
+          "xyz": "0.000000 0.000000 0.235000"
+        },
+        "limits": {
+          "effort": "1070",
+          "lower": "-6.283185307179586",
+          "upper": "6.283185307179586",
+          "velocity": "1.7453292519943295"
+        }
+      },
+      {
+        "name": "joint_2",
+        "type": "revolute",
+        "origin": {
+          "rpy": "-1.570796 -1.570796 0.000000",
+          "xyz": "0.000000 0.000000 0.000000"
+        },
+        "limits": {
+          "effort": "1070",
+          "lower": "-6.283185307179586",
+          "upper": "6.283185307179586",
+          "velocity": "1.7453292519943295"
+        }
+      },
+      {
+        "name": "joint_3",
+        "type": "revolute",
+        "origin": {
+          "rpy": "0.000000 0.000000 1.570796",
+          "xyz": "0.950000 0.000000 -0.070000"
+        },
+        "limits": {
+          "effort": "459",
+          "lower": "-2.897246558310587",
+          "upper": "2.897246558310587",
+          "velocity": "2.2689280275926285"
+        }
+      },
+      {
+        "name": "joint_4",
+        "type": "revolute",
+        "origin": {
+          "rpy": "1.570796 0.000000 0.000000",
+          "xyz": "0.000000 -0.800000 0.000000"
+        },
+        "limits": {
+          "effort": "304",
+          "lower": "-6.283185307179586",
+          "upper": "6.283185307179586",
+          "velocity": "3.4033920413889427"
+        }
+      },
+      {
+        "name": "joint_5",
+        "type": "revolute",
+        "origin": {
+          "rpy": "-1.570796 0.000000 0.000000",
+          "xyz": "0.000000 0.170200 0.000000"
+        },
+        "limits": {
+          "effort": "157",
+          "lower": "-6.283185307179586",
+          "upper": "6.283185307179586",
+          "velocity": "3.6651914291880923"
+        }
+      },
+      {
+        "name": "joint_6",
+        "type": "revolute",
+        "origin": {
+          "rpy": "1.570796 0.000000 0.000000",
+          "xyz": "0.000000 -0.152950 0.000000"
+        },
+        "limits": {
+          "effort": "54",
+          "lower": "-6.283185307179586",
+          "upper": "6.283185307179586",
+          "velocity": "3.9269908169872414"
+        }
+      },
+      {
+        "name": "link_6-ft_frame",
+        "type": "fixed",
+        "origin": {
+          "rpy": "0.000000 0.000000 0.000000",
+          "xyz": "0.000000 0.000000 0.000000"
+        },
+        "limits": null
+      },
+      {
+        "name": "base_link-base",
+        "type": "fixed",
+        "origin": {
+          "rpy": "0.000000 0.000000 0.000000",
+          "xyz": "0.000000 0.000000 0.000000"
+        },
+        "limits": null
+      },
+      {
+        "name": "joint_6-flange",
+        "type": "fixed",
+        "origin": {
+          "rpy": "0.000000 0.000000 0.000000",
+          "xyz": "0.000000 0.000000 0.000000"
+        },
+        "limits": null
+      },
+      {
+        "name": "flange-tool0",
+        "type": "fixed",
+        "origin": {
+          "rpy": "0.000000 0.000000 0.000000",
+          "xyz": "0.000000 0.000000 0.000000"
+        },
+        "limits": null
+      }
+    ],
+    "bounds_size_m": [
+      0.256,
+      0.621,
+      2.188
+    ],
+    "model": {
+      "file": "model.glb",
+      "format": "glb",
+      "compression": "EXT_meshopt_compression",
+      "units": "m",
+      "up": "+y",
+      "ground": "y=0",
+      "nodes": 7,
+      "faces": 91226,
+      "bytes": 471516
+    },
+    "verification": {
+      "status": "auto-checked",
+      "checks": [
+        {
+          "id": "component-boundaries",
+          "ok": true,
+          "level": "block",
+          "detail": "7 nodes in GLB, 7 in manifest"
+        },
+        {
+          "id": "parts",
+          "ok": true,
+          "level": "block",
+          "detail": "4 parts"
+        },
+        {
+          "id": "explode-finite",
+          "ok": true,
+          "level": "block",
+          "detail": ""
+        },
+        {
+          "id": "joint-pivots-inside",
+          "ok": true,
+          "level": "warn",
+          "detail": ""
+        },
+        {
+          "id": "size",
+          "ok": true,
+          "level": "block",
+          "detail": "460 KB"
+        },
+        {
+          "id": "licence",
+          "ok": true,
+          "level": "block",
+          "detail": "BSD-3-Clause -> allowed"
+        },
+        {
+          "id": "meshes-complete",
+          "ok": true,
+          "level": "block",
+          "detail": ""
+        },
+        {
+          "id": "plausible-scale",
+          "ok": true,
+          "level": "block",
+          "detail": "2.188 m (need 0.03 < height < 4.0)"
+        }
+      ],
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
+  },
+  "checks": {
+    "source_hashes_match_sweep": true,
+    "visual_dae_count": 7,
+    "collision_stl_count": 7,
+    "dependency_closure": true,
+    "six_revolute_joints": true,
+    "joint_limits_match_maker_catalogue": true,
+    "full_bsd_notice_preserved": true,
+    "no_scale_override": true,
+    "no_render": true
+  },
+  "spec_comparison": {
+    "payload_kg": {
+      "listing": 25,
+      "maker": 25,
+      "geometry_cannot_validate_load_rating": true
+    },
+    "reach_mm": {
+      "listing": 1902,
+      "maker": 1902,
+      "note": "Workspace reach, not zero-pose bounding-box dimension; no rescale. Source major nominal offsets: 235mm base-to-J1, 950mm upper arm, 800mm forearm, 170.2mm wrist offset, 152.95mm distal offset."
+    },
+    "weight_kg": {
+      "listing": 82.1,
+      "maker": 82.1,
+      "source_inertial_sum": 79.20100000000001,
+      "note": "Nominal simulation inertial total retained; not tuned to retail weight."
+    },
+    "repeatability_mm": {
+      "listing": 0.03,
+      "maker_catalogue": 0.05,
+      "status": "discrepancy recorded; database unchanged"
+    },
+    "dimensions": {
+      "listing_overall_or_footprint": null,
+      "captured_maker_overall_or_footprint": null,
+      "source_zero_pose_bounds_m": [
+        0.256,
+        0.621,
+        2.188
+      ],
+      "status": "Independent dimension comparison unavailable; no guessed footprint or rescaling."
+    },
+    "force_sensing": {
+      "listing_and_maker": "Standard force sensing",
+      "source": "Standard TM25S excludes FT; separate tm25sft model exists",
+      "status": "held; user requested standard source, no substitution"
+    }
+  },
+  "camera_and_accessories": {
+    "camera": "Maker source guide explicitly includes eye-in-hand camera in standard configuration; standard/X DAE link0..5 identical, link6 differs. Integrated in tool-link visual, no independent camera body/joint.",
+    "base": "Integral mounting base included; no separate pedestal/workcell base accessory geometry.",
+    "absent": "Controller, pendant, gripper, external stand and FT module.",
+    "ft_frame": "Fixed coordinate frame only, not sensor geometry."
+  },
+  "references": [
+    {
+      "path": "review/techman-tm25s/sources/listing-snapshot.json",
+      "url": null,
+      "bytes": 2055,
+      "sha256": "e2be8098ba0990746ccfeb0e3e16a1662151bc8c69f88c0bb568d0a03fc03d49",
+      "use": "Local source evidence; maker media not relicensed as BSD."
+    },
+    {
+      "path": "review/techman-tm25s/sources/maker-product-page-20260215.html",
+      "url": "https://web.archive.org/web/20260215175519id_/https://www.tm-robot.com/en/tm25s/",
+      "bytes": 709161,
+      "sha256": "4ef5590ffb2fa63326902559b83344ae885c59ce2857f2aaacbb61184238f115",
+      "use": "Local source evidence; maker media not relicensed as BSD."
+    },
+    {
+      "path": "review/techman-tm25s/sources/maker-catalog-251017-p10-p11.pdf",
+      "url": "https://web.archive.org/web/20260119124650id_/https://www.tm-robot.com/TMdownload/5056/en/131861/tm-robot-catalog_251017en_p10-p11.pdf",
+      "bytes": 316556,
+      "sha256": "34c231d47e8838c70ea807cc00f1e0d58f616f9fcf1c2930f977c89fe9e1586b",
+      "use": "Local source evidence; maker media not relicensed as BSD."
+    },
+    {
+      "path": "review/techman-tm25s/sources/maker-product.png",
+      "url": "https://tm-robot.oss-cn-hongkong.aliyuncs.com/wp-content/uploads/2025/12/Product-TM25S_img.png",
+      "bytes": 237579,
+      "sha256": "a9a6be523a63d3a0c5b76fd06e192bb86f726bbf08dbb401b76fe35480f3d6c7",
+      "use": "Local source evidence; maker media not relicensed as BSD."
+    },
+    {
+      "path": "review/techman-tm25s/sources/source-usage.md",
+      "url": "https://raw.githubusercontent.com/TechmanRobotInc/TM_Cobots_ROS2_Description/377e2aacd95318903bc293bf694a044801e78128/tm_description/TM_Cobots_ROS2_Description.md",
+      "bytes": 8277,
+      "sha256": "89d2ada0cdc980a0590f3c52c91bf66264a8fd26a3889322c6562a71c023b345",
+      "use": "Local source evidence; maker media not relicensed as BSD."
+    },
+    {
+      "path": "review/techman-tm25s/sources/sweep-verification.json",
+      "url": null,
+      "bytes": 17926,
+      "sha256": "6fffbdcd1ff187f6549631d6fd82083b5814f55b0cb4c08cb7df810af176a97b",
+      "use": "Local source evidence; maker media not relicensed as BSD."
+    }
+  ],
+  "reference_access": "Current /en/tm25s/ and original catalogue URL return404; archived exact maker page and linked PDF captured, plus original maker-hosted product illustration. Media remain local evidence, not BSD assets.",
+  "holds": [
+    "Retail standard force-sensing versus source non-FT variant unresolved",
+    "Listing repeatability conflicts with maker catalogue",
+    "Independent bounding/footprint dimensions unavailable",
+    "No visual/evidence reviews performed"
+  ],
+  "preservation": "No gate/runtime/site changes, reviews, publication, outreach or database edits.",
+  "package_hashes": {
+    "model.glb": "276748db9399fd92f60976b7311da61f0df3814ffc4d0054eacba0dc4772fcff",
+    "manifest.json": "96167d1b1e97437b9656223f37fec1f95c92a0599083a91da955ad61befee6ee",
+    "LICENSE": "34c2be1c207fc2e40a154365ad8b9e6d83d6712fa98f1a4833b22531336450ca"
+  }
+}
