@@ -2511,10 +2511,33 @@ CATALOG += [
          license='BSD-3-Clause', license_file='LICENSE',
          opts=dict(xacro_args=dict(ns='', prefix='', color='emeraldgreen', dae_parse_gzskin='false')),
          limits=[
-             'Pinned standard TM25S description includes the eye-in-hand camera geometry in the tool link; not the X, FT or XFT variants.',
-             'The listed retail TM25S and archived maker specifications advertise standard force sensing; this source distinguishes a separate TM25SFT variant. Standard-source build retained as requested; retail variant equivalence remains held.',
-             'Arm and integral base only; no external mounting pedestal, controller, pendant, gripper or workcell accessories. No invented geometry or dimensional rescaling.',
-             'Source nominal zero pose and dimensions are retained. Reach is a workspace specification, not the displayed pose bounding-box height; independent dimensional and appearance review remains pending.',
+             dict(en='This model shows the standard source configuration with its eye-in-hand camera integrated into the tool-link geometry, rather than the X, FT or XFT configuration.',
+                  zh='本模型展示源文件中的标准配置，手眼相机包含在末端连杆几何中，而非 X、FT 或 XFT 配置。'),
+             dict(en='Techman advertises standard force sensing on the retail TM25S, while its model files provide a separate FT configuration with a 39 mm longer distal joint offset. The available documentation does not establish that the non-FT model shown here has the same tool-end exterior as the retail robot.',
+                  zh='达明的在售 TM25S 标注标配力感测，但其模型文件另设 FT 配置，末端关节偏移长度增加 39 毫米。现有文档未能确认此处展示的非 FT 模型与在售机器人的末端外形相同。'),
+             dict(en='Only the arm and its integral mounting base are shown. The external pedestal, controller, pendant, gripper and workcell accessories are not included.',
+                  zh='仅展示机械臂及其一体式安装底座，不包含外部立柱、控制器、示教器、夹爪或工作站附件。'),
+             dict(en='Original source dimensions and the nominal zero pose are retained without rescaling. The 1,902 mm reach describes the workspace, not the height of the model in this pose.',
+                  zh='保留源文件尺寸和标称零位姿态，未调整比例。1,902 毫米臂展描述工作范围，并非模型在此姿态下的高度。'),
+             dict(en='The listing gives 0.03 mm repeatability, whereas the captured maker catalogue gives ±0.05 mm. Source simulation masses total about 79.2 kg, versus 82.1 kg in the listing and maker specifications; these source masses are not a verified product weight.',
+                  zh='本页面列出的重复定位精度为 0.03 毫米，所保存的厂商目录则标为 ±0.05 毫米。源文件仿真质量合计约 79.2 千克，页面及厂商规格为 82.1 千克；仿真质量不代表经核实的产品重量。'),
+         ],
+         claims=[
+             'Pinned source guide tm_description/TM_Cobots_ROS2_Description.md: '
+             '"Standard Configuration: Base robot model equipped with the integrated Eye-in-Hand Camera module"; '
+             '"FT Configuration: Advanced variant featuring both the Eye-in-Hand Camera and an integrated Force-Torque (FT) Sensor." '
+             'It does not identify retail standard force sensing as internal joint sensing.',
+             'Pinned standard/FT macros set joint_6 origin xyz to "0.000000 -0.152950 0.000000" / '
+             '"0.000000 -0.191950 0.000000", respectively: a 39 mm distal offset difference. '
+             'Both contain a fixed ft_frame; that frame alone does not establish sensor geometry. '
+             'FT uses its own tm25sft mesh directory.',
+             'Captured maker page says "Equipped with a built-in Force Torque Sensor at the end of the robot"; '
+             'catalogue p10 (first PDF page) says "Force Sensing Standard" for TM25S. '
+             'Neither identifies this as internal/joint-only sensing or establishes equivalence to the non-FT source. '
+             'External add-on versus built-in tool-end integration is not resolved; do not infer exterior equivalence.',
+             'Evidence quotes and hashes: robots/techman-tm25s/ft-evidence.md and '
+             'review/techman-tm25s/sources/. Repeatability 0.03 vs 0.05 mm and source mass 79.2 vs 82.1 kg '
+             'are disclosed discrepancies only; no listing specs or simulation masses were edited.',
          ]),
     *[dict(gri=f'techman-robot-{m}', cat='cobot', src=TM + f'{m}-nominal.urdf', variant=v, author='Techman Robot (tmr_ros2)', origin='maker')
       for m, v in (('tm5-700', 'TM5-700'), ('tm5-900', 'TM5-900'), ('tm12', 'TM12'), ('tm14', 'TM14'), ('tm16', 'TM16'), ('tm20', 'TM20'))],

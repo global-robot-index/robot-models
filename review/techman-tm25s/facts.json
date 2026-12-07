@@ -1,0 +1,396 @@
+{
+ "key": "techman-tm25s",
+ "model_version": "fea5ef0e29a6",
+ "gri_listing": {
+  "slug": "techman-tm25s",
+  "name": "TM25S",
+  "maker": "Techman Robot",
+  "maker_website": "https://www.tm-robot.com",
+  "family": "TM",
+  "category": "cobot",
+  "page": "https://globalrobotindex.com/en/robots/techman-tm25s",
+  "photo_source_page": "https://www.tm-robot.com"
+ },
+ "gri_specs": [
+  {
+   "field_key": "payload_kg",
+   "value_num": 25,
+   "unit": "kg",
+   "grade": "C"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 1902,
+   "unit": "mm",
+   "grade": "C"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 82.1,
+   "unit": "kg",
+   "grade": "C"
+  },
+  {
+   "field_key": "max_tcp_speed_ms",
+   "value_num": 5.2,
+   "unit": "m/s",
+   "grade": "C"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.03,
+   "unit": "mm",
+   "grade": "C"
+  },
+  {
+   "field_key": "force_sensing",
+   "value_text": "Built-in force-torque sensor at the tool end",
+   "unit": "",
+   "grade": "C"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "Up to 31 TÜV-certified safety functions (PL d, Cat. 3)",
+   "unit": "",
+   "grade": "C"
+  }
+ ],
+ "asset": {
+  "variant_label": "TM25S standard (camera, no FT sensor)",
+  "options_shown": [],
+  "source_repository": "https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description",
+  "commit": "377e2aacd95318903bc293bf694a044801e78128",
+  "file_in_repository": "tm_description/cobot_s/tm25s_description/xacro/tm25s.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description/tree/377e2aacd953/tm_description/cobot_s/tm25s_description/xacro",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "tm25s.urdf.xacro",
+   "name_attr": "tm25s",
+   "links": [
+    "base_link",
+    "link_1",
+    "link_2",
+    "link_3",
+    "link_4",
+    "link_5",
+    "link_6",
+    "ft_frame",
+    "base",
+    "flange",
+    "tool0"
+   ],
+   "joints": [
+    "joint_1 (revolute)",
+    "joint_2 (revolute)",
+    "joint_3 (revolute)",
+    "joint_4 (revolute)",
+    "joint_5 (revolute)",
+    "joint_6 (revolute)",
+    "link_6-ft_frame (fixed)",
+    "base_link-base (fixed)",
+    "joint_6-flange (fixed)",
+    "flange-tool0 (fixed)"
+   ],
+   "xacro_arguments_used": {
+    "ns": "",
+    "prefix": "",
+    "color": "emeraldgreen",
+    "dae_parse_gzskin": "false"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [],
+  "claims_to_verify": [
+   "Pinned source guide tm_description/TM_Cobots_ROS2_Description.md: \"Standard Configuration: Base robot model equipped with the integrated Eye-in-Hand Camera module\"; \"FT Configuration: Advanced variant featuring both the Eye-in-Hand Camera and an integrated Force-Torque (FT) Sensor.\" It does not identify retail standard force sensing as internal joint sensing.",
+   "Pinned standard/FT macros set joint_6 origin xyz to \"0.000000 -0.152950 0.000000\" / \"0.000000 -0.191950 0.000000\", respectively: a 39 mm distal offset difference. Both contain a fixed ft_frame; that frame alone does not establish sensor geometry. FT uses its own tm25sft mesh directory.",
+   "Captured maker page says \"Equipped with a built-in Force Torque Sensor at the end of the robot\"; catalogue p10 (first PDF page) says \"Force Sensing Standard\" for TM25S. Neither identifies this as internal/joint-only sensing or establishes equivalence to the non-FT source. External add-on versus built-in tool-end integration is not resolved; do not infer exterior equivalence.",
+   "Evidence quotes and hashes: robots/techman-tm25s/ft-evidence.md and review/techman-tm25s/sources/. Repeatability 0.03 vs 0.05 mm and source mass 79.2 vs 82.1 kg are disclosed discrepancies only; no listing specs or simulation masses were edited."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "BSD-3-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "BSD 3-Clause License"
+  },
+  "licence_file_excerpt": "BSD 3-Clause License\n\nCopyright (c) 2026, TECHMAN ROBOT INC.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts",
+   "joints"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 4
+   },
+   {
+    "part": "wrist",
+    "components": 1
+   },
+   {
+    "part": "flange",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "This model shows the standard source configuration with its eye-in-hand camera integrated into the tool-link geometry, rather than the X, FT or XFT configuration.",
+   "Techman advertises standard force sensing on the retail TM25S, while its model files provide a separate FT configuration with a 39 mm longer distal joint offset. The available documentation does not establish that the non-FT model shown here has the same tool-end exterior as the retail robot.",
+   "Only the arm and its integral mounting base are shown. The external pedestal, controller, pendant, gripper and workcell accessories are not included.",
+   "Original source dimensions and the nominal zero pose are retained without rescaling. The 1,902 mm reach describes the workspace, not the height of the model in this pose.",
+   "The listing gives 0.03 mm repeatability, whereas the captured maker catalogue gives ±0.05 mm. Source simulation masses total about 79.2 kg, versus 82.1 kg in the listing and maker specifications; these source masses are not a verified product weight."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/techman-tm25s.png?v=1795891767",
+   "page": "https://www.tm-robot.com",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://web.archive.org/web/20260215175519im_/https://tm-robot.oss-cn-hongkong.aliyuncs.com/wp-content/uploads/2023/06/TMS_Flexible_figure-1.png",
+   "page": "https://web.archive.org/web/20260215175519/https://www.tm-robot.com/en/tm25s/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/mEg3o6u9GXY/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=mEg3o6u9GXY",
+   "note": "thumbnail of the video 'TM Collaborative Robots Tutorial 1 - Unboxing and Initial Set Up' (Omron Industrial Automation EMEA, official channel); may show other robots, people or a mock-up"
+  },
+  {
+   "file": "refs/04-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/kf6f_REUl0k/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=kf6f_REUl0k",
+   "note": "thumbnail of the video 'Game-Changer 25KG Cobot with 1900mm reach! - OMRON and Techman (TM25S)' (Allan Leung); may show other robots, people or a mock-up"
+  }
+ ],
+ "measured": {
+  "height_m": 2.188,
+  "overall_extent_m": [
+   0.256,
+   0.621
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 6,
+  "components": 7,
+  "joint_types": [
+   "revolute"
+  ],
+  "base_footprint_m": [
+   0.256,
+   0.23
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)",
+  "reach_from_joint2_m": 1.964,
+  "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "460 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "2.188 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "471516 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.256 x 2.188 x 0.621 m vs manifest h 2.188"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "91225 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 2.19 m from centre (size 2.19 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "joints-valid",
+    "ok": true,
+    "level": "block",
+    "detail": "6 moving joints; unknown nodes 0"
+   },
+   {
+    "id": "joint-motion-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece while moving 1.40 m"
+   },
+   {
+    "id": "joints-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "2.6 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 91225,
+   "verts": 45671,
+   "meshes": 7,
+   "bytes": 471516,
+   "size": [
+    0.2563219964504242,
+    2.188499927520752,
+    0.6205559968948364
+   ],
+   "minY": -0.21516822497950974,
+   "gpuMB": 2.6
+  }
+ }
+}

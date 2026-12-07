@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "slug": "techman-tm25s",
-  "version": "153d9e91e567",
+  "version": "fea5ef0e29a6",
   "state": "built_no_render_held_variant_equivalence",
   "cache_recovery": "Initial filtered Git clone failed with curl18/early EOF; one restore attempt failed TLS. Recovered the new task-local sparse cache by inserting the 23 previously downloaded SHA256-verified payloads with git hash-object -w, checking each resulting blob against the pinned Git tree, then restoring that exact pin. No upstream payload edits or toolkit changes. The normal build then succeeded.",
   "source": {
@@ -449,7 +449,65 @@
   "preservation": "No gate/runtime/site changes, reviews, publication, outreach or database edits.",
   "package_hashes": {
     "model.glb": "276748db9399fd92f60976b7311da61f0df3814ffc4d0054eacba0dc4772fcff",
-    "manifest.json": "96167d1b1e97437b9656223f37fec1f95c92a0599083a91da955ad61befee6ee",
+    "manifest.json": "d3be5a72575c39fbb916c2e8de6a1990aee11c2eb1688387de7f6356511a4a8a",
     "LICENSE": "34c2be1c207fc2e40a154365ad8b9e6d83d6712fa98f1a4833b22531336450ca"
+  },
+  "previous_version": "153d9e91e567",
+  "limitation_schema_correction": "TM25S catalogue entry only: visitor-facing en/zh dictionaries; evidence.py unchanged.",
+  "ft_evidence": "robots/techman-tm25s/ft-evidence.md",
+  "ft_finding": "Integrated FT sensor in source guide; separate FT macro increases distal joint offset by39mm. Retail maker calls sensing built-in at robot end. No evidence identifies retail sensing as joint-only/internal without geometry; exterior equivalence remains ambiguous.",
+  "packet_regeneration": {
+    "force": true,
+    "version": "fea5ef0e29a6",
+    "fresh": true,
+    "renders_valid": true,
+    "render_dimensions": {
+      "closeup-flange.png": [
+        800,
+        800
+      ],
+      "closeup-wrist.png": [
+        800,
+        800
+      ],
+      "exploded-front.png": [
+        800,
+        800
+      ],
+      "exploded-perspective.png": [
+        800,
+        800
+      ],
+      "front.png": [
+        800,
+        800
+      ],
+      "left.png": [
+        800,
+        800
+      ],
+      "parts.png": [
+        800,
+        800
+      ],
+      "perspective-rear.png": [
+        800,
+        800
+      ],
+      "perspective.png": [
+        800,
+        800
+      ],
+      "rear.png": [
+        800,
+        800
+      ],
+      "right.png": [
+        800,
+        800
+      ]
+    },
+    "facts_sha256": "b2f3a92212c934848cfe2bc9c26e5df98cc06162933b936479bf2fff943d824c",
+    "reviewers_run": false
   }
 }

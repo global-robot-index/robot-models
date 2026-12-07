@@ -57,14 +57,17 @@ assembly. It is a maker product illustration, not a verified physical photograph
 
 ## State
 
-Version **`153d9e91e567`**: seven bodies, six joints, 91,226 faces,
+Version **`fea5ef0e29a6`**: seven bodies, six joints, 91,226 faces,
 471,516-byte GLB. All eight automatic build checks passed.
 Zero-pose bounds (width, depth, height): **0.256 × 0.621 × 2.188 m**.
 Source inertial sum: **79.201 kg**, versus the maker/listing's 82.1 kg;
 neither inertial data nor geometry was adjusted.
 
-Built with the original toolkit venv and `--no-render`. No rendered review,
-reviewer inference, gate/runtime/site change or publication is authorized by
-this package. Keep held for the variant/specification differences and future
+Built with the original toolkit venv and `--no-render`. Bilingual visitor
+limitations replace the original invalid string entries; GLB bytes are unchanged.
+Packet renders are generated separately for future review. No reviewer inference,
+gate/runtime/site change or publication is authorized by this package.
+See `ft-evidence.md` for exact FT quotes and the 39 mm distal-offset difference.
+Keep held for the variant/specification differences and future
 independent visual/evidence review. Raw maker reference files stay locally in
 `review/techman-tm25s/sources/`; their URLs and hashes are tracked in the audit.
