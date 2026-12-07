@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T10:38:24.297882+00:00",
+  "generated": "2026-12-07T13:05:04.369379+00:00",
   "scope": "All currently published listings, including newly published listings reconciled 2026-12-04. Live models and ten targeted HighLevel requests reconciled. source_audit_pending means not yet audited, NOT that no usable source exists.",
   "counts": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1306,
-    "live": 222,
+    "source_audit_pending": 1305,
+    "live": 223,
     "source_audit_incomplete": 525,
     "held_asset_rights": 7,
     "manufacturer_source_requested": 30,
@@ -19178,8 +19178,8 @@
       "name": "TM25S",
       "manufacturer": "Techman Robot",
       "category": "cobot",
-      "status": "source_audit_pending",
-      "source": null,
+      "status": "live",
+      "source": "git:https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description@377e2aacd95318903bc293bf694a044801e78128:tm_description/cobot_s/tm25s_description/xacro/tm25sft.urdf.xacro",
       "blocker": null,
       "outreach": null
     },

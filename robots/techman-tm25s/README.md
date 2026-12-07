@@ -1,77 +1,35 @@
-# Techman TM25S — official FT configuration candidate
+# TM25S 3D model
 
-No-render build of the official **TM25S FT configuration**, with its eye-in-hand
-camera and integrated force-torque sensor, from `TechmanRobotInc/TM_Cobots_ROS2_Description` at
-`377e2aacd95318903bc293bf694a044801e78128`.
-Entry: `tm_description/cobot_s/tm25s_description/xacro/tm25sft.urdf.xacro`.
-The seven original DAE visuals, nominal transforms and six revolute joints
-are retained. The package uses the complete maker BSD-3-Clause notice in
-`LICENSE`. Source evidence and build checks are recorded in `source-audit.json`.
+**Model shown:** TM25S — official FT configuration (camera and integrated force-torque sensor)
+Interactive 3D, specs and sources: [TM25S on Global Robot Index](https://globalrobotindex.com/en/robots/techman-tm25s#model3d).
 
-## Correction to the earlier source search
+## Original source (credit)
 
-`registry/source-audit-2026-12-06-five-arms.json` found no exact TM25S in the
-then-inspected `tmr_ros1` and `tmr_ros2` repositories. This **different official
-repository and pinned standard TM25S package** supersede that geometry-absence
-finding. Existing live TM models retain their previous `tmr_ros2` pin.
-The discovery audit established source availability, not retail-variant
-equivalence or approval to publish.
+| | |
+|---|---|
+| Geometry by | TECHMAN ROBOT INC. (TM_Cobots_ROS2_Description) |
+| Published as | the manufacturer's own model files |
+| Repository | [TechmanRobotInc/TM_Cobots_ROS2_Description](https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description) at commit [`377e2aacd953`](https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description/tree/377e2aacd95318903bc293bf694a044801e78128) |
+| File | [`tm_description/cobot_s/tm25s_description/xacro/tm25sft.urdf.xacro`](https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description/blob/377e2aacd95318903bc293bf694a044801e78128/tm_description/cobot_s/tm25s_description/xacro/tm25sft.urdf.xacro) (Xacro) |
+| Licence | BSD-3-Clause: full text and every notice in [LICENSE](LICENSE) |
 
-## Identity and specification differences
+All credit for the geometry goes to the authors above. If you reuse this model, keep the [LICENSE](LICENSE) file with it.
 
-The archived maker TM25S page and its linked October 2025 catalogue agree with
-the listing on **25 kg payload, 1,902 mm reach and 82.1 kg weight**. The
-catalogue states **±0.05 mm repeatability**, while the listing stores 0.03 mm.
-The catalogue and product page specify force sensing as standard for retail
-TM25S. However, the pinned source guide explicitly distinguishes:
+## What Global Robot Index changed
 
-- `tm25s`: standard, integrated camera, no FT module;
-- `tm25sx`: no camera;
-- `tm25sft`: camera plus FT module;
-- `tm25sxft`: FT module without camera.
+- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Links grouped into 4 component groups (base, arm, wrist, flange) for the 3D viewer; 6 documented joints kept.
+- Exploded view: Visual separation of the documented links; not a disassembly procedure.
 
-This build replaces the earlier plain configuration with the complete official
-`tm25sft` entry and meshes, per the user's equipment-match decision.
-Camera plus integrated FT sensor matches the maker's retail description.
-Techman's documents do not explicitly tie the retail SKU to this file name;
-that caveat remains disclosed. A fixed `ft_frame` alone is not proof of sensor
-geometry; the FT guide, macro and meshes establish the selected configuration.
-The database has not been edited.
+**Known limitations:** Modelled from Techman's official FT configuration: an arm with an eye-in-hand camera and integrated force-torque sensor. This equipment matches the maker's description of the TM25S as having built-in force sensing. Techman's documents do not explicitly tie the retail TM25S SKU to the tm25sft file name. The FT source's distal joint offset is 39 mm longer than the plain source's; the original FT geometry and dimensions are retained. Only the arm and its integral mounting base are shown. The external pedestal, controller, pendant, gripper and workcell accessories are not included. Original source dimensions and the nominal zero pose are retained without rescaling. The 1,902 mm reach describes the workspace, not the height of the model in this pose. The listing gives 0.03 mm repeatability, whereas the captured maker catalogue gives ±0.05 mm. Source simulation masses total about 79.8 kg for this FT model (79.2 kg for the earlier plain model), versus the listed and maker-specified 82.1 kg. Simulation masses are not a verified product weight.
 
-No retail overall bounding dimensions or mounting-footprint dimensions were
-located in the captured product page/catalogue, and the listing has no such
-fields. Source dimensions and the built zero-pose bounds are recorded without
-rescaling. Arm reach is not interchangeable with pose bounding-box height.
-Inertial masses in a simulation description are not a verified product weight.
+## Package
 
-## Camera and accessories
+- [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/techman-tm25s--37324076ffb3.glb) (version `37324076ffb3`), or rebuild it with `python -m gri_models.build =techman-tm25s`.
+- Size: 2.188 m tall, 98548 triangles, 495 KB.
+- Fidelity: level 3, engineering description.
+- Independent review records: [`review/techman-tm25s/`](../../review/techman-tm25s/).
 
-The maker's pinned source guide identifies FT as including the eye-in-hand
-camera and integrated force-torque sensor. These are retained in the FT
-tool-link geometry, not exposed as additional active joints.
-The arm's integral mounting base is included. No external
-pedestal, controller, pendant, gripper or workcell accessory is modelled.
-Nothing has been cut out, repaired speculatively or added.
-
-The captured maker product image shows a camera and tool-end assembly; it is
-reference evidence, not an independent visual review of this build.
-It is a maker product illustration, not a verified physical photograph.
-
-## State
-
-Version **`37324076ffb3`**: seven bodies, six joints, 98,548 faces,
-506,504-byte GLB. All eight automatic build checks passed.
-Zero-pose bounds (width, depth, height): **0.256 × 0.621 × 2.188 m**.
-FT source inertial sum: **79.772 kg** (earlier plain source: 79.201 kg),
-versus the maker/listing's 82.1 kg;
-neither inertial data nor geometry was adjusted.
-
-Built with the original toolkit venv and `--no-render`. Bilingual visitor
-limitations remain `{en, zh}` dictionaries and describe the selected FT equipment.
-Packet renders are generated separately for future review. No reviewer inference,
-gate/runtime/site change or publication is authorized by this package.
-See `ft-evidence.md` for exact FT quotes and the 39 mm distal-offset difference.
-Candidate only, pending independent visual/evidence review; the SKU/file
-mapping caveat and specification discrepancies are disclosed.
-Raw maker reference files stay locally in
-`review/techman-tm25s/sources/`; their URLs and hashes are tracked in the audit.
+---
+Part of [GRI robot-models](../../README.md), the open-source 3D library behind [Global Robot Index](https://globalrobotindex.com).

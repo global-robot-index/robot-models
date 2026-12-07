@@ -1,0 +1,81 @@
+{
+  "slug": "techman-tm25s",
+  "version": "37324076ffb3",
+  "evidence_basis": "af3b9d0b8ce4",
+  "status": "published",
+  "publication": {
+    "parent_report": "ready_to_publish ABCDEFGH -> published; smoke ok",
+    "independent_readback": "Fresh paginated published robot_models includes exact versioned GLB; asset_states confirms published version and all A-H pass.",
+    "smoke": "ok as reported by parent; not rerun"
+  },
+  "reviews": {
+    "hashes": {
+      "review/techman-tm25s/reviews/visual-1.json": "a4d4ea7a32d69cd5f9a0d883dfd75e17b421aba20164e612a6b1ee06eff72e85",
+      "review/techman-tm25s/reviews/evidence-1.json": "7b9299fa74f8f09d7159940585385e5031c7c6f51ff0a5bf1bd3e75000b88913"
+    },
+    "preserved_byte_for_byte": true
+  },
+  "notice": {
+    "commit": "16aef27",
+    "deployment": "dpl_3awQYAAVEE53M4oFbD4h6txiDMbK",
+    "state": "READY",
+    "authenticated_status": 200,
+    "anonymous_status": 429,
+    "audit": "review/techman-tm25s/publication-prerequisite.json",
+    "qualification": "Previously verified authenticated exact notice bytes; anonymous request returned429, not successful access."
+  },
+  "identity": "Official FT configuration is an equipment-level match to retail camera plus built-in end force sensing; missing explicit retail SKU-to-FT-file crosswalk disclosed to visitors. No specification edits.",
+  "coverage": {
+    "at": "2026-12-07T13:05:04.369379+00:00",
+    "published_listings": 2142,
+    "published_model_rows": 223,
+    "distinct_published_listings_with_live_glb": 223,
+    "added": [
+      "techman-tm25s"
+    ],
+    "removed": [],
+    "pending_after_reconciliation": 1305,
+    "pagination": [
+      {
+        "path": "robots?select=id,slug,name_en,company_id,category_slug&status=eq.published&order=id.asc",
+        "offset": 0,
+        "limit": 500,
+        "returned": 500
+      },
+      {
+        "path": "robots?select=id,slug,name_en,company_id,category_slug&status=eq.published&order=id.asc",
+        "offset": 500,
+        "limit": 500,
+        "returned": 500
+      },
+      {
+        "path": "robots?select=id,slug,name_en,company_id,category_slug&status=eq.published&order=id.asc",
+        "offset": 1000,
+        "limit": 500,
+        "returned": 500
+      },
+      {
+        "path": "robots?select=id,slug,name_en,company_id,category_slug&status=eq.published&order=id.asc",
+        "offset": 1500,
+        "limit": 500,
+        "returned": 500
+      },
+      {
+        "path": "robots?select=id,slug,name_en,company_id,category_slug&status=eq.published&order=id.asc",
+        "offset": 2000,
+        "limit": 500,
+        "returned": 142
+      },
+      {
+        "path": "robot_models?select=*&status=eq.published&order=robot_id.asc",
+        "offset": 0,
+        "limit": 500,
+        "returned": 223
+      }
+    ],
+    "snapshot": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-tm25s-release-sweep-20261207/fresh-census.json",
+    "snapshot_sha256": "3ef87855a70b43a66d4a8d49d07f1e864ec862abbcf1800029780d57427a2002"
+  },
+  "readme": "Generated using readmes.page(key, manifest, listing name, state.version(key)); trailing whitespace trimmed.",
+  "preservation": "Model, manifest, basis and passing reviews unchanged. No model publication or outreach performed by this task."
+}
