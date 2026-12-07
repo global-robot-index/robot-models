@@ -1,5 +1,53 @@
 # TM25S force-sensing evidence — unresolved exterior equivalence
 
+## Retail-standard identity recheck
+
+**Retail equipment is not ambiguous:** the captured TM25S product page gives
+25 kg payload and 1,902 mm reach and explicitly describes a built-in force/
+torque sensor at the robot end. The linked catalogue's TM25S column gives the
+same payload/reach, an eye-in-hand camera, and “Force Sensing Standard.”
+Thus the advertised retail product includes end-of-arm force/torque sensing;
+the evidence does not support replacing that statement with joint-only sensing.
+
+**The source-to-retail revision mapping is still unestablished.** The pinned
+README labels its table “Xacro Model Name,” with the following TM25S series row;
+the usage guide repeats it in lowercase:
+
+| Repository configuration heading | README name | Entry file |
+|---|---|---|
+| Standard | TM25S | `tm25s.urdf.xacro` |
+| Standard-X | TM25SX | `tm25sx.urdf.xacro` |
+| FT | TM25SFT | `tm25sft.urdf.xacro` |
+| FT-X | TM25SXFT | `tm25sxft.urdf.xacro` |
+
+“XFT” refers to the file-name suffix `sxft`; the documentation calls this
+configuration “FT-X.” The guide defines FT as camera plus integrated FT sensor
+and FT-X as FT sensor without camera. Therefore **tm25sft is the strongest
+equipment-level candidate for the advertised camera-equipped retail TM25S**;
+tm25sxft would omit its camera. That is an inference from features, not an
+explicit maker crosswalk between the catalogue's retail SKU/revision and
+these nominal model files. The README also explicitly names the non-FT
+source “Standard / TM25S,” so its “Standard” heading must not be silently
+equated with the catalogue's “Force Sensing Standard.”
+
+Both entry files expose only `ns`, `prefix`, `color` and `dae_parse_gzskin`.
+There is **no FT toggle argument** on `tm25s.urdf.xacro`. The FT entry directly
+includes `macro.tm25sft-nominal.urdf.xacro` and calls `xacro:tm25sft`; a switch
+would select a different description and geometry, including the 39 mm
+distal change below.
+
+**Disposition:** retain version `fea5ef0e29a6` as the plain-source candidate,
+with the existing visitor disclosures unchanged. It is **held for retail
+identity**, not asserted to match the retail exterior. No FT build, packet
+regeneration or reviews were performed in this recheck. The previous source
+discovery resolved geometry availability only. An authoritative product/revision
+crosswalk or matching dimensioned flange drawing is still needed before
+asserting that either nominal exterior represents the advertised retail SKU.
+
+Additional retained file: `review/techman-tm25s/sources/tm25sft.urdf.xacro`,
+retrieved from the same pinned repository path; SHA256
+`d98c07d48a33930c15cf452da294ab08e98e14695fa1b8d2d6077b9780140da2`.
+
 ## Pinned source meaning
 
 Repository `TechmanRobotInc/TM_Cobots_ROS2_Description`, commit
