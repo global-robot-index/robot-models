@@ -2505,22 +2505,22 @@ CATALOG += [
     dict(gri='doosan-robotics-p3020', cat='industrial-arm', src=DOOSAN + 'p3020.urdf', variant='P3020', author='Doosan Robotics (doosan-robot2)', origin='maker'),
     # Techman Robot (tmr_ros2 nominal kinematics, BSD-3-Clause)
     dict(gri='techman-tm25s', cat='cobot',
-         src='git:https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description@377e2aacd95318903bc293bf694a044801e78128:tm_description/cobot_s/tm25s_description/xacro/tm25s.urdf.xacro',
-         variant='TM25S standard (camera, no FT sensor)',
+         src='git:https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description@377e2aacd95318903bc293bf694a044801e78128:tm_description/cobot_s/tm25s_description/xacro/tm25sft.urdf.xacro',
+         variant='TM25S — official FT configuration (camera and integrated force-torque sensor)',
          author='TECHMAN ROBOT INC. (TM_Cobots_ROS2_Description)', origin='maker',
          license='BSD-3-Clause', license_file='LICENSE',
          opts=dict(xacro_args=dict(ns='', prefix='', color='emeraldgreen', dae_parse_gzskin='false')),
          limits=[
-             dict(en='This model shows the standard source configuration with its eye-in-hand camera integrated into the tool-link geometry, rather than the X, FT or XFT configuration.',
-                  zh='本模型展示源文件中的标准配置，手眼相机包含在末端连杆几何中，而非 X、FT 或 XFT 配置。'),
-             dict(en='Techman advertises standard force sensing on the retail TM25S, while its model files provide a separate FT configuration with a 39 mm longer distal joint offset. The available documentation does not establish that the non-FT model shown here has the same tool-end exterior as the retail robot.',
-                  zh='达明的在售 TM25S 标注标配力感测，但其模型文件另设 FT 配置，末端关节偏移长度增加 39 毫米。现有文档未能确认此处展示的非 FT 模型与在售机器人的末端外形相同。'),
+             dict(en="Modelled from Techman's official FT configuration: an arm with an eye-in-hand camera and integrated force-torque sensor. This equipment matches the maker's description of the TM25S as having built-in force sensing.",
+                  zh='模型来自达明官方 FT 配置，包含机械臂、手眼相机及集成式力／力矩传感器。该硬件配置与厂商对 TM25S 内置力感测功能的描述一致。'),
+             dict(en="Techman's documents do not explicitly tie the retail TM25S SKU to the tm25sft file name. The FT source's distal joint offset is 39 mm longer than the plain source's; the original FT geometry and dimensions are retained.",
+                  zh='达明文档未明确将零售 TM25S 型号与 tm25sft 文件名对应。FT 源文件的末端关节偏移长度比普通配置增加 39 毫米；本模型保留原始 FT 几何与尺寸。'),
              dict(en='Only the arm and its integral mounting base are shown. The external pedestal, controller, pendant, gripper and workcell accessories are not included.',
                   zh='仅展示机械臂及其一体式安装底座，不包含外部立柱、控制器、示教器、夹爪或工作站附件。'),
              dict(en='Original source dimensions and the nominal zero pose are retained without rescaling. The 1,902 mm reach describes the workspace, not the height of the model in this pose.',
                   zh='保留源文件尺寸和标称零位姿态，未调整比例。1,902 毫米臂展描述工作范围，并非模型在此姿态下的高度。'),
-             dict(en='The listing gives 0.03 mm repeatability, whereas the captured maker catalogue gives ±0.05 mm. Source simulation masses total about 79.2 kg, versus 82.1 kg in the listing and maker specifications; these source masses are not a verified product weight.',
-                  zh='本页面列出的重复定位精度为 0.03 毫米，所保存的厂商目录则标为 ±0.05 毫米。源文件仿真质量合计约 79.2 千克，页面及厂商规格为 82.1 千克；仿真质量不代表经核实的产品重量。'),
+             dict(en='The listing gives 0.03 mm repeatability, whereas the captured maker catalogue gives ±0.05 mm. Source simulation masses total about 79.8 kg for this FT model (79.2 kg for the earlier plain model), versus the listed and maker-specified 82.1 kg. Simulation masses are not a verified product weight.',
+                  zh='本页面列出的重复定位精度为 0.03 毫米，所保存的厂商目录则标为 ±0.05 毫米。此 FT 模型的源文件仿真质量合计约 79.8 千克（先前普通模型为 79.2 千克），页面及厂商规格为 82.1 千克。仿真质量不代表经核实的产品重量。'),
          ],
          claims=[
              'Pinned source guide tm_description/TM_Cobots_ROS2_Description.md: '
@@ -2533,10 +2533,11 @@ CATALOG += [
              'FT uses its own tm25sft mesh directory.',
              'Captured maker page says "Equipped with a built-in Force Torque Sensor at the end of the robot"; '
              'catalogue p10 (first PDF page) says "Force Sensing Standard" for TM25S. '
-             'Neither identifies this as internal/joint-only sensing or establishes equivalence to the non-FT source. '
-             'External add-on versus built-in tool-end integration is not resolved; do not infer exterior equivalence.',
+             'The official camera-plus-FT configuration is selected as the equipment-level match to this retail description. '
+             'No explicit retail SKU-to-file-name crosswalk is supplied; this limitation is disclosed, not silently resolved.',
              'Evidence quotes and hashes: robots/techman-tm25s/ft-evidence.md and '
-             'review/techman-tm25s/sources/. Repeatability 0.03 vs 0.05 mm and source mass 79.2 vs 82.1 kg '
+             'review/techman-tm25s/sources/. Repeatability 0.03 vs 0.05 mm and FT source mass 79.772 vs 82.1 kg '
+             '(prior plain source 79.201 kg) '
              'are disclosed discrepancies only; no listing specs or simulation masses were edited.',
          ]),
     *[dict(gri=f'techman-robot-{m}', cat='cobot', src=TM + f'{m}-nominal.urdf', variant=v, author='Techman Robot (tmr_ros2)', origin='maker')

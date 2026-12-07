@@ -4,7 +4,7 @@
    "id": "loads",
    "ok": true,
    "level": "block",
-   "detail": "471516 bytes"
+   "detail": "506504 bytes"
   },
   {
    "id": "nodes-present",
@@ -58,7 +58,7 @@
    "id": "face-budget",
    "ok": true,
    "level": "block",
-   "detail": "91225 faces (budget 250000)"
+   "detail": "98547 faces (budget 250000)"
   },
   {
    "id": "draw-calls",
@@ -118,20 +118,20 @@
    "id": "mobile-memory",
    "ok": true,
    "level": "block",
-   "detail": "2.6 MB estimated GPU buffers"
+   "detail": "2.8 MB estimated GPU buffers"
   }
  ],
  "stats": {
-  "faces": 91225,
-  "verts": 45671,
+  "faces": 98547,
+  "verts": 49304,
   "meshes": 7,
-  "bytes": 471516,
+  "bytes": 506504,
   "size": [
    0.2563219964504242,
    2.188499927520752,
    0.6205559968948364
   ],
-  "minY": -0.21516822497950974,
-  "gpuMB": 2.6
+  "minY": -0.2143069939837939,
+  "gpuMB": 2.8
  }
 }

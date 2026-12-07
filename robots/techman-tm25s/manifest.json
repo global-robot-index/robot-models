@@ -5,7 +5,7 @@
  "asset": false,
  "options": [],
  "category": "cobot",
- "variant": "TM25S standard (camera, no FT sensor)",
+ "variant": "TM25S — official FT configuration (camera and integrated force-torque sensor)",
  "model": {
   "file": "model.glb",
   "format": "glb",
@@ -14,8 +14,8 @@
   "up": "+y",
   "ground": "y=0",
   "nodes": 7,
-  "faces": 91226,
-  "bytes": 471516
+  "faces": 98548,
+  "bytes": 506504
  },
  "height_m": 2.188,
  "size_m": [
@@ -23,8 +23,8 @@
   0.621,
   2.188
  ],
- "faces": 91226,
- "bytes": 471516,
+ "faces": 98548,
+ "bytes": 506504,
  "fidelity": {
   "level": 3,
   "key": "engineering-description",
@@ -145,16 +145,16 @@
    "part": "flange",
    "parent": "n5",
    "ex": [
-    0.0512,
-    1.1246,
-    -0.1683
+    0.0522,
+    1.1301,
+    -0.1643
    ],
    "c": [
-    0.01,
-    2.117,
-    -0.2499
+    0.0109,
+    2.1225,
+    -0.2459
    ],
-   "faces": 18362
+   "faces": 25684
   }
  ],
  "parts": [
@@ -213,9 +213,9 @@
     "n6"
    ],
    "anchor": [
-    0.01,
-    2.117,
-    -0.2499
+    0.0109,
+    2.1225,
+    -0.2459
    ],
    "fields": [
     "payload_kg",
@@ -359,7 +359,7 @@
    "type": "revolute",
    "origin": [
     0.0134,
-    2.1379,
+    2.1769,
     -0.2049
    ],
    "axis": [
@@ -384,13 +384,13 @@
  "provenance": {
   "repository": "https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description",
   "commit": "377e2aacd95318903bc293bf694a044801e78128",
-  "file": "tm_description/cobot_s/tm25s_description/xacro/tm25s.urdf.xacro",
+  "file": "tm_description/cobot_s/tm25s_description/xacro/tm25sft.urdf.xacro",
   "format": "xacro",
   "author": "TECHMAN ROBOT INC. (TM_Cobots_ROS2_Description)",
   "origin": "maker",
   "converted": {
    "tool": "gri-models 0.2.1",
-   "at": "2026-12-07T12:09:17Z"
+   "at": "2026-12-07T12:26:09Z"
   },
   "ai": {
    "used": false
@@ -406,12 +406,12 @@
  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
  "limitations": [
   {
-   "en": "This model shows the standard source configuration with its eye-in-hand camera integrated into the tool-link geometry, rather than the X, FT or XFT configuration.",
-   "zh": "本模型展示源文件中的标准配置，手眼相机包含在末端连杆几何中，而非 X、FT 或 XFT 配置。"
+   "en": "Modelled from Techman's official FT configuration: an arm with an eye-in-hand camera and integrated force-torque sensor. This equipment matches the maker's description of the TM25S as having built-in force sensing.",
+   "zh": "模型来自达明官方 FT 配置，包含机械臂、手眼相机及集成式力／力矩传感器。该硬件配置与厂商对 TM25S 内置力感测功能的描述一致。"
   },
   {
-   "en": "Techman advertises standard force sensing on the retail TM25S, while its model files provide a separate FT configuration with a 39 mm longer distal joint offset. The available documentation does not establish that the non-FT model shown here has the same tool-end exterior as the retail robot.",
-   "zh": "达明的在售 TM25S 标注标配力感测，但其模型文件另设 FT 配置，末端关节偏移长度增加 39 毫米。现有文档未能确认此处展示的非 FT 模型与在售机器人的末端外形相同。"
+   "en": "Techman's documents do not explicitly tie the retail TM25S SKU to the tm25sft file name. The FT source's distal joint offset is 39 mm longer than the plain source's; the original FT geometry and dimensions are retained.",
+   "zh": "达明文档未明确将零售 TM25S 型号与 tm25sft 文件名对应。FT 源文件的末端关节偏移长度比普通配置增加 39 毫米；本模型保留原始 FT 几何与尺寸。"
   },
   {
    "en": "Only the arm and its integral mounting base are shown. The external pedestal, controller, pendant, gripper and workcell accessories are not included.",
@@ -422,8 +422,8 @@
    "zh": "保留源文件尺寸和标称零位姿态，未调整比例。1,902 毫米臂展描述工作范围，并非模型在此姿态下的高度。"
   },
   {
-   "en": "The listing gives 0.03 mm repeatability, whereas the captured maker catalogue gives ±0.05 mm. Source simulation masses total about 79.2 kg, versus 82.1 kg in the listing and maker specifications; these source masses are not a verified product weight.",
-   "zh": "本页面列出的重复定位精度为 0.03 毫米，所保存的厂商目录则标为 ±0.05 毫米。源文件仿真质量合计约 79.2 千克，页面及厂商规格为 82.1 千克；仿真质量不代表经核实的产品重量。"
+   "en": "The listing gives 0.03 mm repeatability, whereas the captured maker catalogue gives ±0.05 mm. Source simulation masses total about 79.8 kg for this FT model (79.2 kg for the earlier plain model), versus the listed and maker-specified 82.1 kg. Simulation masses are not a verified product weight.",
+   "zh": "本页面列出的重复定位精度为 0.03 毫米，所保存的厂商目录则标为 ±0.05 毫米。此 FT 模型的源文件仿真质量合计约 79.8 千克（先前普通模型为 79.2 千克），页面及厂商规格为 82.1 千克。仿真质量不代表经核实的产品重量。"
   }
  ],
  "verification": {
@@ -457,7 +457,7 @@
     "id": "size",
     "ok": true,
     "level": "block",
-    "detail": "460 KB"
+    "detail": "494 KB"
    },
    {
     "id": "licence",

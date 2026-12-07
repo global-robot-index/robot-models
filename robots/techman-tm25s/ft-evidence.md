@@ -1,4 +1,4 @@
-# TM25S force-sensing evidence — unresolved exterior equivalence
+# TM25S force-sensing evidence — official FT configuration selected
 
 ## Retail-standard identity recheck
 
@@ -36,13 +36,13 @@ includes `macro.tm25sft-nominal.urdf.xacro` and calls `xacro:tm25sft`; a switch
 would select a different description and geometry, including the 39 mm
 distal change below.
 
-**Disposition:** retain version `fea5ef0e29a6` as the plain-source candidate,
-with the existing visitor disclosures unchanged. It is **held for retail
-identity**, not asserted to match the retail exterior. No FT build, packet
-regeneration or reviews were performed in this recheck. The previous source
-discovery resolved geometry availability only. An authoritative product/revision
-crosswalk or matching dimensioned flange drawing is still needed before
-asserting that either nominal exterior represents the advertised retail SKU.
+**Decision:** replace the earlier plain-source candidate `fea5ef0e29a6` with
+the complete official `tm25sft.urdf.xacro` configuration at the same pin.
+Camera plus integrated FT sensor is the equipment-level match to the maker's
+retail description. This selection follows the user's explicit decision.
+The absent retail SKU-to-file-name crosswalk remains a visitor disclosure;
+it is not presented as an explicit maker certification of the mapping.
+No X variant is used. No reviews or publication are performed.
 
 Additional retained file: `review/techman-tm25s/sources/tm25sft.urdf.xacro`,
 retrieved from the same pinned repository path; SHA256
@@ -74,7 +74,8 @@ The FT source uses a distinct `meshes/tm25sft/` directory and has a **39 mm
 longer distal offset**. This is a geometrically distinct tool-end
 configuration, not merely a software flag. Both descriptions contain the
 fixed `ft_frame`; that frame alone proves neither sensing nor sensor geometry.
-No FT geometry was substituted into the standard model.
+The whole FT entry and its original FT mesh directory replace the plain entry;
+no individual component is spliced into a plain model.
 
 ## Retail claim
 
@@ -92,16 +93,18 @@ sensing without tool-end geometry. “Built-in” and “integrated” do not es
 that the retail robot uses the shorter non-FT source exterior.
 
 **Conclusion:** FT denotes an integrated force/torque-sensor configuration
-with a changed distal offset. The evidence does not establish “retail internal
-joint sensing versus optional external FT accessory.” Consequently standard
-source-to-retail exterior equivalence remains unresolved, disclosed to
-visitors and retained as an evidence hold. No guessed interpretation.
+with a changed distal offset, matching the described retail equipment.
+There is no basis for an internal-joint-sensing versus external-accessory
+distinction. The official FT model is selected, with the missing explicit
+SKU/file crosswalk disclosed. This is candidate preparation, not review approval.
 
 ## Other discrepancies (disclosure only)
 
 - Repeatability: listing 0.03 mm; maker catalogue ±0.05 mm.
-- Mass: source nominal inertial sum 79.201 kg (about 79.2 kg);
-  listing and maker 82.1 kg. Simulation inertia is not measured retail weight.
+- Mass: FT nominal inertial sum **79.772 kg** (about 79.8 kg), versus the
+  earlier plain source's 79.201 kg (about 79.2 kg); listing and maker 82.1 kg.
+  The FT `mass_6` is 1.291 kg instead of 0.720 kg. Simulation inertia is not
+  measured retail weight.
 - No listing/spec, inertial or scale edits.
 
 ## Retained evidence hashes (SHA256)
@@ -115,4 +118,6 @@ Files are in `review/techman-tm25s/sources/`:
 | `maker-catalog-251017-p10-p11.pdf` | `34c231d47e8838c70ea807cc00f1e0d58f616f9fcf1c2930f977c89fe9e1586b` |
 | `macro.tm25sft-nominal.urdf.xacro` | `9dbe16bd65ceb39b268f034b0cdcce54b28c64bc7ce6c4230cb5582a72962228` |
 
-The standard macro hash is already recorded in `source-audit.json`.
+FT mesh, entry, macro and shared-dependency hashes are recorded in
+`source-audit.json`; local download receipts are in
+`review/techman-tm25s/sources/ft-payload-receipts.json`.
