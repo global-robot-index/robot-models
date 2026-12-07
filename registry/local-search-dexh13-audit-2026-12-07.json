@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-07",
+  "baseline": {"live": 222, "published_listings": 2142, "pending": 1306, "new_census": false},
+  "local_search": {
+    "repository": "/Users/julieng/Projects/GRI/data/searxng",
+    "readme": "README.rst describes the metasearch service; data/STATUS.md:664 warns upstream search is mostly blocked.",
+    "service": "com.globalrobotindex.searxng",
+    "initial_state": "Already running under launchd, PID949; no restart or installation needed.",
+    "working_directory": "/Users/julieng/Projects/GRI/data/searxng",
+    "exact_process_command": "SEARXNG_SETTINGS_PATH=/Users/julieng/Projects/GRI/data/searxng-conf/settings.yml /Users/julieng/Projects/GRI/data/searxng/.venv/bin/python -m searx.webapp",
+    "existing_launchd_start_command_if_loaded_but_stopped": "launchctl start com.globalrobotindex.searxng",
+    "start_command_executed_this_task": false,
+    "port": 8888,
+    "bind": "127.0.0.1",
+    "general_engine_result": "HTTP200 with zero results: Bing parsing error; Brave too many requests; DuckDuckGo CAPTCHA; Google/Qwant access denied. No bypass or repeated attempts.",
+    "github_engine_result": "HTTP200 usable repository discovery: XHand urdf returned actual URDF repositories. Results still require maker/variant validation. Torch hand returned unrelated PyTorch results.",
+    "availability": "Partial: local GitHub repository search works; general web search is not restored. Direct GitHub API also works without cloud search quota.",
+    "left_running": "Existing launchd service retained; no new daemon, Docker container, account, dependency installation or search configuration change."
+  },
+  "queries": [
+    {"n": 1, "method": "SearXNG general engines", "q": "\"TORCH HAND 1\" URDF MJCF github", "result": "Zero results; upstream errors"},
+    {"n": 2, "method": "SearXNG github", "q": "torch hand", "result": "Unrelated PyTorch repositories; no exact hardware hit"},
+    {"n": 3, "method": "SearXNG github", "q": "XHand urdf", "result": "roboterax/xhand1-pro-u and Dennis-JwWeng/GraspXL_dev; not verified Yue Quan X-Hand M1. RobotEra route already audited and excluded"},
+    {"n": 4, "method": "GitHub repository API", "q": "YHand urdf", "result": "0 repositories"},
+    {"n": 5, "method": "GitHub repository API", "q": "MagicHand", "result": "92 total, first10 inspected; no exact MagicLab S01 geometry match established"},
+    {"n": 6, "method": "GitHub repository API", "q": "DexH13", "result": "4 repositories; two geometry-bearing sources inspected below"},
+    {"n": 7, "method": "GitHub repository API", "q": "heymandex", "result": "One VLA data-engineering repository; no exact pending hardware geometry established"},
+    {"n": 8, "method": "GitHub repository API", "q": "Lumen U1 robot", "result": "0 repositories"}
+  ],
+  "novelty": "Prior catalog/docs/registry crosscheck found no maniptrans-dexh13 or dual_diana7_dexh13 route. RobotEra XHAND1 Pro-U was a known exclusion; no unchanged payload reinspection. No ATI/Commonlands retries.",
+  "candidate": {
+    "slug": "paxini-dexh13",
+    "status": "source_audit_pending unchanged",
+    "source": "https://github.com/Fendyman/maniptrans-dexh13",
+    "pin": "56ecdb9232db211800e2859520ee9bdd6d7f5882",
+    "tree_sha256": "3d0c229c0d0800c8e7b0c5e66627cef343cdf82b709f0324b2f8981cce987a61",
+    "tree_truncated": false,
+    "left": {
+      "path": "maniptrans_envs/assets/dexh13_hand/dexh13_hand_left.urdf",
+      "sha256": "5892c543eae7093f284645b7264f5c862de27a42696897924ea88d37aead5da7"
+    },
+    "right": {
+      "path": "maniptrans_envs/assets/dexh13_hand/dexh13_hand_right.urdf",
+      "sha256": "3ef3c2005022ff2fa076c09bf5958e6b3e70aa3bde4ad69a0e4a6ee5b23e234b"
+    },
+    "payload": "Downloaded 59 files, 23803360 bytes: two URDFs, 56 STLs and nested LICENSE. Every Git blob verified against pinned tree, SHA256 recorded, STL binary/ASCII envelope checked, no LFS pointers.",
+    "closure": "Each URDF resolves 27 unique mesh references, zero missing dependencies and zero textures; 28 links, 27 joints, 16 revolute joints and no mimic tags.",
+    "identity": "Four-finger DH13 filenames and structure are consistent with current DexH13 maker page, not sufficient alone to establish exact hardware revision.",
+    "maker_url": "https://www.paxini.com/en/dex/gen2",
+    "maker_page_sha256": "35860828a8e8b05fcf899652f099d9877e77815d5a8db2341012a310132e574f",
+    "maker_evidence": "Current page explicitly states four fingers, 1140 ITPU units, 16 DoF (13 active +3 passive), 5kg payload. Existing listing agrees on active/total DoF.",
+    "motion_hold": "Source gives all16 revolute joints without passive/coupled identification. Do not advertise16 independent active axes or invent coupling. Revision and exact passive-joint mapping require evidence.",
+    "licensing": "Complete identical GPLv3 texts present at root and maniptrans_envs/LICENSE, SHA2563972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986. GPL permits commercial use subject to obligations; not rejected merely for copyleft. README grants GPL to codebase, warns some other hand assets require authorization, and supplies no DexH13-specific provenance. Addition commit says it adds dexh13 URDF files; exporter comment credits exporter software, not geometry author. Complete asset-scope/attribution chain remains unconfirmed.",
+    "payload_audit_sha256": "95e74613c944a0e63d80d16a9c4da96a6499dd09355f11581d1a0cb85c3e3a37",
+    "decision": "Real inspectable geometry lead, not build-ready until exact revision/passive mapping and commercial asset scope/provenance are resolved. No build instructions asserting eligibility."
+  },
+  "alternate_step": {
+    "source": "https://github.com/Lychan1/dual_diana7_dexh13",
+    "pin": "69adf46859d696fbf400f0adedc76825bf89f028",
+    "path": "902-all多维触觉灵巧手DexH13外观结构V1.0_右手(1).STEP",
+    "bytes": 35967681,
+    "sha256": "2047af900d06b4b662605fadf340125c9a29afff72610a7f2af3e14f778a6666",
+    "payload_check": "Git blob verified; STEP AP214 envelope valid; zero matching external-reference entities in text scan. No CAD kernel import or topology completeness claim.",
+    "identity": "Named V1.0 whole right-hand exterior; retail revision mapping not established. Dual-arm README separately notes unresolved flange mating pose; do not cut components from that assembly.",
+    "rights": "No LICENSE/COPYING/NOTICE found in untruncated repository tree; no commercial asset grant established.",
+    "decision": "Held; complete named exterior retained in scratch only, no redistribution/build."
+  },
+  "shadow_review": {
+    "state": "DESIGN ONLY; never enabled, no inference or benchmark run",
+    "plan": "docs/local-reviewer-shadow-validation-2026-12-07.md",
+    "historical_records": 998,
+    "packet_directories": 270,
+    "all_roles": {"pass": 773, "fail": 96, "uncertain": 111, "invalid_or_error": 18},
+    "preliminary_current_visual": {"pass": 36, "fail": 9, "uncertain": 7},
+    "preliminary_current_evidence": {"pass": 39, "fail": 1, "uncertain": 8},
+    "qualification": "Current facts version/basis and render/reference presence only; historical snapshots and independent human gold not yet reconstructed. Insufficient negatives for proposed validation thresholds."
+  },
+  "scratch": "OpenCode temp/gri-local-search-shadow-20261207/ contains eight raw search responses/receipts, source trees, hashes, all URDF/STL payloads, named STEP, maker evidence, full review file lists and Ollama metadata.",
+  "preservation": "No source publication, builds, queue changes, new listings, outreach, browser, paid service or gate/runtime change. Existing SearXNG remains running; no shadow reviewer started."
+}
