@@ -1,0 +1,129 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "37324076ffb3",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_daf824af3ffeCG3yTH2xeSn08r",
+ "started": "2026-12-07T12:32:25Z",
+ "seconds": 20,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/closeup-flange.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The tapered links, cylindrical joint housings, wrist flange and adjacent camera housing in perspective.png and closeup-flange.png are consistent with the robot family in refs/01-photo.jpg. The pose differs."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative link and joint sizes are plausible against refs/01-photo.jpg, allowing for its bent pose."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "front.png shows one serial robot arm, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The arm, integral base, wrist, flange and camera housing are visible. The external pedestal in refs/01-photo.jpg is omitted, as disclosed to visitors."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The links and camera housing appear connected in perspective.png and closeup-flange.png."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are evident in the opened views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The model is uniformly dark green rather than the dark grey and silver of refs/01-photo.jpg; this is a cosmetic color difference, not a bright or obscured rendering."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "parts.png assigns base, arm, wrist and flange labels to sensible regions, although the flange group also includes the camera housing."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "exploded-perspective.png separates recognizable links along the assembly without an unrelated displaced piece."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The opened assembled and exploded views show exterior link geometry, with no apparent added internal hardware."
+   }
+  },
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The external pedestal shown in the listing photo is omitted; the visitor limitation explicitly discloses this.",
+    "where": "renders/perspective.png; refs/01-photo.jpg",
+    "fix_hint": "Keep the omission disclosed, or add the pedestal if the intended model scope expands."
+   },
+   {
+    "severity": "minor",
+    "issue": "The uniform dark green rendering differs from the reference's dark grey and silver finish.",
+    "where": "renders/front.png; refs/01-photo.jpg",
+    "fix_hint": "Consider a neutral grey material closer to the reference while retaining the simplified engineering appearance."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/closeup-flange.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model visually matches the robot family and is assembled coherently, with a disclosed pedestal omission and a minor color difference."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The tapered links, cylindrical joint housings, wrist flange and adjacent camera housing in perspective.png and closeup-flange.png are consistent with the robot family in refs/01-photo.jpg. The pose differs.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative link and joint sizes are plausible against refs/01-photo.jpg, allowing for its bent pose.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"front.png shows one serial robot arm, with no duplicated limb.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The arm, integral base, wrist, flange and camera housing are visible. The external pedestal in refs/01-photo.jpg is omitted, as disclosed to visitors.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The links and camera housing appear connected in perspective.png and closeup-flange.png.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are evident in the opened views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The model is uniformly dark green rather than the dark grey and silver of refs/01-photo.jpg; this is a cosmetic color difference, not a bright or obscured rendering.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"parts.png assigns base, arm, wrist and flange labels to sensible regions, although the flange group also includes the camera housing.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"exploded-perspective.png separates recognizable links along the assembly without an unrelated displaced piece.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The opened assembled and exploded views show exterior link geometry, with no apparent added internal hardware.\"}},\"defects\":[{\"severity\":\"minor\",\"issue\":\"The external pedestal shown in the listing photo is omitted; the visitor limitation explicitly discloses this.\",\"where\":\"renders/perspective.png; refs/01-photo.jpg\",\"fix_hint\":\"Keep the omission disclosed, or add the pedestal if the intended model scope expands.\"},{\"severity\":\"minor\",\"issue\":\"The uniform dark green rendering differs from the reference's dark grey and silver finish.\",\"where\":\"renders/front.png; refs/01-photo.jpg\",\"fix_hint\":\"Consider a neutral grey material closer to the reference while retaining the simplified engineering appearance.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/closeup-flange.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\"],\"summary\":\"The model visually matches the robot family and is assembled coherently, with a disclosed pedestal omission and a minor color difference.\"}",
+ "sandbox": true,
+ "listing_sha": "1ea804acdb4e",
+ "evidence_basis": "af3b9d0b8ce4"
+}
