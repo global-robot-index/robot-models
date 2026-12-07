@@ -3,8 +3,8 @@
   "baseline": {
     "published_listings": 2142,
     "held_variant_identity": 6,
-    "source_audit_pending": 1306,
-    "live": 222,
+    "source_audit_pending": 1305,
+    "live": 223,
     "source_audit_incomplete": 525,
     "held_asset_rights": 7,
     "manufacturer_source_requested": 30,
@@ -12,7 +12,7 @@
     "held_source_geometry": 11,
     "duplicate_reconciliation": 1
   },
-  "queue_sha256": "0c5735b0f0344c078edfdef208cf6b854c295a7ada7361d38b3e4ef3b0992993",
+  "queue_sha256": "fa0ef9438df112a228103e0fcfc4628024363e5c33f172a7d772fb163c23ac0f",
   "total_pending_manufacturers": 253,
   "manufacturers": [
     {
@@ -6171,7 +6171,9 @@
           "slug": "techman-tm25s",
           "name": "TM25S",
           "category": "cobot",
-          "excluded_hold": false
+          "excluded_hold": true,
+          "current_status": "live",
+          "exclusion_reason": "Published; do not revisit source."
         }
       ],
       "known_maker_owners": [
@@ -12379,9 +12381,54 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Luminar\" urdf OR \"Luminar\" description OR \"Luminar\" mjcf OR \"Luminar\" cad OR \"Luminar\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Luminar%22+urdf+OR+%22Luminar%22+description+OR+%22Luminar%22+mjcf+OR+%22Luminar%22+cad+OR+%22Luminar%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:13Z",
+            "status": 200,
+            "file": "responses/f2c3b1b747d7f99f4bf1.json",
+            "sha256": "d1ac8444c10fee4c93876de6badb8988a1b8c75fd472b64257025d109ab3375a",
+            "bytes": 5310,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 1,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [
+        {
+          "repository": "snwagbata/luminar",
+          "url": "https://github.com/snwagbata/luminar",
+          "description": "Flutter app for Sengled Bluetooth Mesh bulbs",
+          "fork": false,
+          "archived": false,
+          "repository_size_kb": 4732,
+          "geometry": false,
+          "pin": "a408d04ae0562d2266d7a01d785f77a87150f202",
+          "status": "tree_checked",
+          "truncated": false,
+          "files": 232,
+          "license_paths": [
+            "LICENSE"
+          ],
+          "readme_paths": [
+            "README.md",
+            "ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md"
+          ],
+          "cache_key": "snwagbata/luminar",
+          "geometry_file_count": 0
+        }
+      ],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:19Z"
     },
     {
       "manufacturer": "Robstride",
@@ -12431,10 +12478,133 @@
           "excluded_hold": false
         }
       ],
-      "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "known_maker_owners": [
+        "RobStride"
+      ],
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Robstride\" urdf OR \"Robstride\" description OR \"Robstride\" mjcf OR \"Robstride\" cad OR \"Robstride\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Robstride%22+urdf+OR+%22Robstride%22+description+OR+%22Robstride%22+mjcf+OR+%22Robstride%22+cad+OR+%22Robstride%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:11Z",
+            "status": 200,
+            "file": "responses/4d5089839481164d4520.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        },
+        {
+          "owner": "RobStride",
+          "receipt": {
+            "url": "https://api.github.com/users/RobStride/repos?per_page=100&sort=updated",
+            "requested_at": "2026-12-07T13:07:12Z",
+            "status": 200,
+            "file": "responses/f4bc52957c0417488ece.json",
+            "sha256": "7088b2e19b0f4f77edcdf064692c6cc54881e981fe1a4335773574045c6ac5e7",
+            "bytes": 60319,
+            "rate": {
+              "x-ratelimit-limit": "5000",
+              "x-ratelimit-remaining": "4999",
+              "x-ratelimit-reset": "1796652432",
+              "x-ratelimit-resource": "core"
+            }
+          },
+          "first_page_only": true,
+          "possible_truncation": false
+        }
+      ],
+      "repositories": [
+        {
+          "repository": "RobStride/EDULITE_A3",
+          "status": "skipped_known_source_route",
+          "geometry": null,
+          "reason": "Existing source route already audited; metadata enumerated, no payload revisited.",
+          "prior_audits": [
+            "catalog.py",
+            "docs/el05-preparation.md",
+            "registry/actuator-history-drawings-followup-2026-12-06.json"
+          ]
+        },
+        {
+          "repository": "RobStride/Product_Information",
+          "status": "skipped_known_source_route",
+          "geometry": null,
+          "reason": "Existing source route already audited; metadata enumerated, no payload revisited.",
+          "prior_audits": [
+            "registry/actuator-direct-source-audit-2026-12-06.json",
+            "registry/actuator-history-drawings-followup-2026-12-06.json"
+          ]
+        },
+        {
+          "repository": "RobStride/SampleProgram",
+          "status": "metadata_screened_no_geometry_signal",
+          "geometry": null,
+          "reason": "Official-owner repository metadata lacks geometry terms; contents not inspected."
+        },
+        {
+          "repository": "RobStride/robstride_ros_sample",
+          "status": "metadata_screened_no_geometry_signal",
+          "geometry": null,
+          "reason": "Official-owner repository metadata lacks geometry terms; contents not inspected."
+        },
+        {
+          "repository": "RobStride/RobStrideSPC",
+          "status": "skipped_known_source_route",
+          "geometry": null,
+          "reason": "Existing source route already audited; metadata enumerated, no payload revisited.",
+          "prior_audits": [
+            "registry/post-rs00-official-routes-2026-12-07.json"
+          ]
+        },
+        {
+          "repository": "RobStride/MotorStudio",
+          "status": "metadata_screened_no_geometry_signal",
+          "geometry": null,
+          "reason": "Official-owner repository metadata lacks geometry terms; contents not inspected."
+        },
+        {
+          "repository": "RobStride/Python_Sample",
+          "status": "metadata_screened_no_geometry_signal",
+          "geometry": null,
+          "reason": "Official-owner repository metadata lacks geometry terms; contents not inspected."
+        },
+        {
+          "repository": "RobStride/EL_A3_VLA_Deploy",
+          "status": "metadata_screened_no_geometry_signal",
+          "geometry": null,
+          "reason": "Official-owner repository metadata lacks geometry terms; contents not inspected."
+        },
+        {
+          "repository": "RobStride/EL_A3_Data_Collection",
+          "status": "metadata_screened_no_geometry_signal",
+          "geometry": null,
+          "reason": "Official-owner repository metadata lacks geometry terms; contents not inspected."
+        },
+        {
+          "repository": "RobStride/robstride_actuator_bridge",
+          "status": "metadata_screened_no_geometry_signal",
+          "geometry": null,
+          "reason": "Official-owner repository metadata lacks geometry terms; contents not inspected."
+        },
+        {
+          "repository": "RobStride/CAN-USB-data-conversion",
+          "status": "metadata_screened_no_geometry_signal",
+          "geometry": null,
+          "reason": "Official-owner repository metadata lacks geometry terms; contents not inspected."
+        }
+      ],
+      "official_owner_evidence": "catalog.py supplier geometry https://github.com/RobStride/EDULITE_A3; prior released official supplier source.",
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:13Z"
     },
     {
       "manufacturer": "Shandong Future Robot Co., Ltd",
@@ -12485,9 +12655,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Future Robot\" urdf OR \"Future Robot\" description OR \"Future Robot\" mjcf OR \"Future Robot\" cad OR \"Future Robot\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Future+Robot%22+urdf+OR+%22Future+Robot%22+description+OR+%22Future+Robot%22+mjcf+OR+%22Future+Robot%22+cad+OR+%22Future+Robot%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:19Z",
+            "status": 200,
+            "file": "responses/97ba8b67d72351e7a362.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:21Z"
     },
     {
       "manufacturer": "Shenzhen Kenqing Technology Co.,Ltd.",
@@ -12538,9 +12730,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Kenqing\" urdf OR \"Kenqing\" description OR \"Kenqing\" mjcf OR \"Kenqing\" cad OR \"Kenqing\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Kenqing%22+urdf+OR+%22Kenqing%22+description+OR+%22Kenqing%22+mjcf+OR+%22Kenqing%22+cad+OR+%22Kenqing%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:22Z",
+            "status": 200,
+            "file": "responses/aba0eec4550f071ab1d6.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:23Z"
     },
     {
       "manufacturer": "TOYO Automation",
@@ -12591,9 +12805,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Toyo\" urdf OR \"Toyo\" description OR \"Toyo\" mjcf OR \"Toyo\" cad OR \"Toyo\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Toyo%22+urdf+OR+%22Toyo%22+description+OR+%22Toyo%22+mjcf+OR+%22Toyo%22+cad+OR+%22Toyo%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:24Z",
+            "status": 200,
+            "file": "responses/1bf38a22b7d8e6b41426.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "25",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:25Z"
     },
     {
       "manufacturer": "杭州良质关节科技有限公司",
@@ -12644,9 +12880,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"良质关节\" urdf OR \"良质关节\" description OR \"良质关节\" mjcf OR \"良质关节\" cad OR \"良质关节\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22%E8%89%AF%E8%B4%A8%E5%85%B3%E8%8A%82%22+urdf+OR+%22%E8%89%AF%E8%B4%A8%E5%85%B3%E8%8A%82%22+description+OR+%22%E8%89%AF%E8%B4%A8%E5%85%B3%E8%8A%82%22+mjcf+OR+%22%E8%89%AF%E8%B4%A8%E5%85%B3%E8%8A%82%22+cad+OR+%22%E8%89%AF%E8%B4%A8%E5%85%B3%E8%8A%82%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:26Z",
+            "status": 200,
+            "file": "responses/7da27a3670712aca7b5b.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "24",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:27Z"
     },
     {
       "manufacturer": "Bessemer (Shanghai) Technology Co., Ltd.",
@@ -12691,9 +12949,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Bessemer\" urdf OR \"Bessemer\" description OR \"Bessemer\" mjcf OR \"Bessemer\" cad OR \"Bessemer\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Bessemer%22+urdf+OR+%22Bessemer%22+description+OR+%22Bessemer%22+mjcf+OR+%22Bessemer%22+cad+OR+%22Bessemer%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:28Z",
+            "status": 200,
+            "file": "responses/d49ba696bdb5cabb6a62.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "23",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:29Z"
     },
     {
       "manufacturer": "Hubei Shengma Electronics Co., Ltd.",
@@ -12738,9 +13018,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Shengma\" urdf OR \"Shengma\" description OR \"Shengma\" mjcf OR \"Shengma\" cad OR \"Shengma\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Shengma%22+urdf+OR+%22Shengma%22+description+OR+%22Shengma%22+mjcf+OR+%22Shengma%22+cad+OR+%22Shengma%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:31Z",
+            "status": 200,
+            "file": "responses/b925034b27f55e0af8ce.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "22",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:31Z"
     },
     {
       "manufacturer": "Hypershell",
@@ -12785,9 +13087,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Hypershell\" urdf OR \"Hypershell\" description OR \"Hypershell\" mjcf OR \"Hypershell\" cad OR \"Hypershell\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Hypershell%22+urdf+OR+%22Hypershell%22+description+OR+%22Hypershell%22+mjcf+OR+%22Hypershell%22+cad+OR+%22Hypershell%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:33Z",
+            "status": 200,
+            "file": "responses/973c4adb2af2f0765f75.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "21",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:34Z"
     },
     {
       "manufacturer": "Innok Robotics",
@@ -12832,9 +13156,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Innok Robotics\" urdf OR \"Innok Robotics\" description OR \"Innok Robotics\" mjcf OR \"Innok Robotics\" cad OR \"Innok Robotics\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Innok+Robotics%22+urdf+OR+%22Innok+Robotics%22+description+OR+%22Innok+Robotics%22+mjcf+OR+%22Innok+Robotics%22+cad+OR+%22Innok+Robotics%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:35Z",
+            "status": 200,
+            "file": "responses/1c3cb4abc6ed3d6b1c44.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "20",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:36Z"
     },
     {
       "manufacturer": "Inxpect SPA",
@@ -12879,9 +13225,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Inxpect\" urdf OR \"Inxpect\" description OR \"Inxpect\" mjcf OR \"Inxpect\" cad OR \"Inxpect\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Inxpect%22+urdf+OR+%22Inxpect%22+description+OR+%22Inxpect%22+mjcf+OR+%22Inxpect%22+cad+OR+%22Inxpect%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:37Z",
+            "status": 200,
+            "file": "responses/90875837ae2ea71e69f7.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "19",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:38Z"
     },
     {
       "manufacturer": "Leaderdrive",
@@ -12926,9 +13294,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Leaderdrive\" urdf OR \"Leaderdrive\" description OR \"Leaderdrive\" mjcf OR \"Leaderdrive\" cad OR \"Leaderdrive\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Leaderdrive%22+urdf+OR+%22Leaderdrive%22+description+OR+%22Leaderdrive%22+mjcf+OR+%22Leaderdrive%22+cad+OR+%22Leaderdrive%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:39Z",
+            "status": 200,
+            "file": "responses/dbb9fe1eb920bbb2b061.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "18",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:40Z"
     },
     {
       "manufacturer": "LUMOS ROBOTICS",
@@ -12973,9 +13363,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Lumos Robotics\" urdf OR \"Lumos Robotics\" description OR \"Lumos Robotics\" mjcf OR \"Lumos Robotics\" cad OR \"Lumos Robotics\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Lumos+Robotics%22+urdf+OR+%22Lumos+Robotics%22+description+OR+%22Lumos+Robotics%22+mjcf+OR+%22Lumos+Robotics%22+cad+OR+%22Lumos+Robotics%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:42Z",
+            "status": 200,
+            "file": "responses/789f4b94c04d33c06a87.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "17",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:42Z"
     },
     {
       "manufacturer": "Quasi Robotics",
@@ -13020,9 +13432,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Quasi Robotics\" urdf OR \"Quasi Robotics\" description OR \"Quasi Robotics\" mjcf OR \"Quasi Robotics\" cad OR \"Quasi Robotics\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Quasi+Robotics%22+urdf+OR+%22Quasi+Robotics%22+description+OR+%22Quasi+Robotics%22+mjcf+OR+%22Quasi+Robotics%22+cad+OR+%22Quasi+Robotics%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:44Z",
+            "status": 200,
+            "file": "responses/bcaf0a6571a83aff49ef.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "16",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:45Z"
     },
     {
       "manufacturer": "Roborock",
@@ -13067,9 +13501,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Roborock\" urdf OR \"Roborock\" description OR \"Roborock\" mjcf OR \"Roborock\" cad OR \"Roborock\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Roborock%22+urdf+OR+%22Roborock%22+description+OR+%22Roborock%22+mjcf+OR+%22Roborock%22+cad+OR+%22Roborock%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:46Z",
+            "status": 200,
+            "file": "responses/7122b9d3657702082989.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "15",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:47Z"
     },
     {
       "manufacturer": "Shenzhen Dafang Intelligent Technology Co.,Ltd",
@@ -13114,9 +13570,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Dafang\" urdf OR \"Dafang\" description OR \"Dafang\" mjcf OR \"Dafang\" cad OR \"Dafang\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Dafang%22+urdf+OR+%22Dafang%22+description+OR+%22Dafang%22+mjcf+OR+%22Dafang%22+cad+OR+%22Dafang%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:48Z",
+            "status": 200,
+            "file": "responses/eafe19d9368b9657293c.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "14",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:49Z"
     },
     {
       "manufacturer": "Suzhou Vaxor-motor CO.,LTD.",
@@ -13161,9 +13639,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Vaxor-motor\" urdf OR \"Vaxor-motor\" description OR \"Vaxor-motor\" mjcf OR \"Vaxor-motor\" cad OR \"Vaxor-motor\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Vaxor-motor%22+urdf+OR+%22Vaxor-motor%22+description+OR+%22Vaxor-motor%22+mjcf+OR+%22Vaxor-motor%22+cad+OR+%22Vaxor-motor%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:50Z",
+            "status": 200,
+            "file": "responses/77f57526835c6ae312b5.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "13",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:51Z"
     },
     {
       "manufacturer": "ULS ROBOTICS",
@@ -13208,9 +13708,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Uls Robotics\" urdf OR \"Uls Robotics\" description OR \"Uls Robotics\" mjcf OR \"Uls Robotics\" cad OR \"Uls Robotics\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Uls+Robotics%22+urdf+OR+%22Uls+Robotics%22+description+OR+%22Uls+Robotics%22+mjcf+OR+%22Uls+Robotics%22+cad+OR+%22Uls+Robotics%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:53Z",
+            "status": 200,
+            "file": "responses/0b043b81eb95511f950f.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "12",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:53Z"
     },
     {
       "manufacturer": "Zhanjiang PadBot Technology Ltd.",
@@ -13255,9 +13777,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Zhanjiang PadBot\" urdf OR \"Zhanjiang PadBot\" description OR \"Zhanjiang PadBot\" mjcf OR \"Zhanjiang PadBot\" cad OR \"Zhanjiang PadBot\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Zhanjiang+PadBot%22+urdf+OR+%22Zhanjiang+PadBot%22+description+OR+%22Zhanjiang+PadBot%22+mjcf+OR+%22Zhanjiang+PadBot%22+cad+OR+%22Zhanjiang+PadBot%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:55Z",
+            "status": 200,
+            "file": "responses/8c6cf9cff95686505d3a.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "11",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:56Z"
     },
     {
       "manufacturer": "Zhejiang Interface Transmission Co.,Ltd",
@@ -13302,9 +13846,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Interface Transmission\" urdf OR \"Interface Transmission\" description OR \"Interface Transmission\" mjcf OR \"Interface Transmission\" cad OR \"Interface Transmission\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Interface+Transmission%22+urdf+OR+%22Interface+Transmission%22+description+OR+%22Interface+Transmission%22+mjcf+OR+%22Interface+Transmission%22+cad+OR+%22Interface+Transmission%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:57Z",
+            "status": 200,
+            "file": "responses/8801ffb20d6b68bdb73e.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "10",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:07:58Z"
     },
     {
       "manufacturer": "AChip Technology Co., Ltd.",
@@ -13343,9 +13909,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"AChip\" urdf OR \"AChip\" description OR \"AChip\" mjcf OR \"AChip\" cad OR \"AChip\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22AChip%22+urdf+OR+%22AChip%22+description+OR+%22AChip%22+mjcf+OR+%22AChip%22+cad+OR+%22AChip%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:07:59Z",
+            "status": 200,
+            "file": "responses/f63ef4cc03715ad53dcb.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "9",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:08:01Z"
     },
     {
       "manufacturer": "ATI Industrial Automation",
@@ -13384,9 +13972,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"ATI Industrial Automation\" urdf OR \"ATI Industrial Automation\" description OR \"ATI Industrial Automation\" mjcf OR \"ATI Industrial Automation\" cad OR \"ATI Industrial Automation\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22ATI+Industrial+Automation%22+urdf+OR+%22ATI+Industrial+Automation%22+description+OR+%22ATI+Industrial+Automation%22+mjcf+OR+%22ATI+Industrial+Automation%22+cad+OR+%22ATI+Industrial+Automation%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:08:01Z",
+            "status": 200,
+            "file": "responses/8c489e7bf1b8fb32ae03.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "8",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:08:03Z"
     },
     {
       "manufacturer": "Bright International LLC, dba VidoAir Pneumatics",
@@ -13425,9 +14035,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"Bright International LLC dba VidoAir P\" urdf OR \"Bright International LLC dba VidoAir P\" description OR \"Bright International LLC dba VidoAir P\" mjcf OR \"Bright International LLC dba VidoAir P\" cad OR \"Bright International LLC dba VidoAir P\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Bright+International+LLC+dba+VidoAir+P%22+urdf+OR+%22Bright+International+LLC+dba+VidoAir+P%22+description+OR+%22Bright+International+LLC+dba+VidoAir+P%22+mjcf+OR+%22Bright+International+LLC+dba+VidoAir+P%22+cad+OR+%22Bright+International+LLC+dba+VidoAir+P%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:08:04Z",
+            "status": 200,
+            "file": "responses/341fd59c5e665170c63b.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "7",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:08:05Z"
     },
     {
       "manufacturer": "DexForce Technology",
@@ -13466,9 +14098,31 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"DexForce\" urdf OR \"DexForce\" description OR \"DexForce\" mjcf OR \"DexForce\" cad OR \"DexForce\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22DexForce%22+urdf+OR+%22DexForce%22+description+OR+%22DexForce%22+mjcf+OR+%22DexForce%22+cad+OR+%22DexForce%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:08:06Z",
+            "status": 200,
+            "file": "responses/89ce335643a314f0e8d7.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "6",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:08:08Z"
     },
     {
       "manufacturer": "DJI",
@@ -13507,9 +14161,189 @@
         }
       ],
       "known_maker_owners": [],
-      "status": "not_swept",
-      "queries": [],
-      "repositories": []
+      "status": "swept",
+      "queries": [
+        {
+          "query": "\"DJI\" urdf OR \"DJI\" description OR \"DJI\" mjcf OR \"DJI\" cad OR \"DJI\" meshes",
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22DJI%22+urdf+OR+%22DJI%22+description+OR+%22DJI%22+mjcf+OR+%22DJI%22+cad+OR+%22DJI%22+meshes&per_page=100",
+            "requested_at": "2026-12-07T13:08:08Z",
+            "status": 200,
+            "file": "responses/584ccd61bfd4d44d2b26.json",
+            "sha256": "81145238deedb24e449a1b1549152097f27759de33ecade54c45c120de56dd41",
+            "bytes": 49000,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "5",
+              "x-ratelimit-reset": "1796648891",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 8,
+          "incomplete_results": false
+        }
+      ],
+      "repositories": [
+        {
+          "repository": "3rdEyeOperation/WhisperCatchSentinel",
+          "url": "https://github.com/3rdEyeOperation/WhisperCatchSentinel",
+          "description": "Headless tactical SIGINT & C-UAS sensor node engineered for ARM64 edge devices. Features multi-channel P25/DMR digital trunking decryption, local Whisper voice transcription, Direct Remote ID/DJI DroneID tracking, and 5.8GHz analog FPV video interception. Integrates seamlessly with Iron Patriot mesh networks and ATAK via REST APIs.",
+          "fork": false,
+          "archived": false,
+          "repository_size_kb": 227,
+          "geometry": false,
+          "pin": "3d0fd81ecac199cc744a0616839e47588ede15df",
+          "status": "tree_checked",
+          "truncated": false,
+          "files": 45,
+          "license_paths": [],
+          "readme_paths": [
+            "README.md"
+          ],
+          "cache_key": "3rdeyeoperation/whispercatchsentinel",
+          "geometry_file_count": 0
+        },
+        {
+          "repository": "htnk-lab/dji_mesh_feedback_coverage",
+          "url": "https://github.com/htnk-lab/dji_mesh_feedback_coverage",
+          "description": "5D mesh feedback coverage control for dji drone",
+          "fork": false,
+          "archived": false,
+          "repository_size_kb": 115098,
+          "geometry": false,
+          "pin": "1e3d42936c5c5084dce510d26c2a343d85991366",
+          "status": "tree_checked",
+          "truncated": false,
+          "files": 36,
+          "license_paths": [],
+          "readme_paths": [
+            "README.md"
+          ],
+          "cache_key": "htnk-lab/dji_mesh_feedback_coverage",
+          "geometry_file_count": 0
+        },
+        {
+          "repository": "itaim18/avata360-viewer",
+          "url": "https://github.com/itaim18/avata360-viewer",
+          "description": "DJI Avata 360 flights as Gaussian splats, meshes and point clouds, with the flight path",
+          "fork": false,
+          "archived": false,
+          "repository_size_kb": 144434,
+          "geometry": false,
+          "pin": "1943acfc8fd8bb25b8043f6b2b9cd3ac59566759",
+          "status": "tree_checked",
+          "truncated": false,
+          "files": 24,
+          "license_paths": [],
+          "readme_paths": [
+            "README.md"
+          ],
+          "cache_key": "itaim18/avata360-viewer",
+          "geometry_file_count": 0
+        },
+        {
+          "repository": "Jerfynn/DJI-Osmo-Mobile-6",
+          "url": "https://github.com/Jerfynn/DJI-Osmo-Mobile-6",
+          "description": "ROS 2 and Gazebo simulation model of the DJI Osmo Mobile 6 3-axis handheld gimbal, featuring URDF/Xacro descriptions, isolated axis meshes, IMU sensor simulation, and closed-loop active stabilization control.",
+          "fork": false,
+          "archived": false,
+          "repository_size_kb": 18543,
+          "geometry": true,
+          "pin": "049f7df72904f377d453acf682d5b3b9db01a8c3",
+          "status": "tree_checked",
+          "truncated": false,
+          "files": 29,
+          "license_paths": [],
+          "readme_paths": [
+            "README.md",
+            "dji_osmo_mobile_6/README.md"
+          ],
+          "cache_key": "jerfynn/dji-osmo-mobile-6",
+          "geometry_file_count": 11
+        },
+        {
+          "repository": "jimothy-dev/centennial-park-point-cloud",
+          "url": "https://github.com/jimothy-dev/centennial-park-point-cloud",
+          "description": "Interactive Three.js viewer for a georeferenced textured mesh of the Centennial Park boat launch and moorage, from a DJI Mini SE survey (UTM 10N, meshopt-compressed glTF).",
+          "fork": false,
+          "archived": false,
+          "repository_size_kb": 57293,
+          "geometry": true,
+          "pin": "d7b145de72b9d53d156a97e5a3033778e8a8baf0",
+          "status": "tree_checked",
+          "truncated": false,
+          "files": 7,
+          "license_paths": [
+            "LICENSE"
+          ],
+          "readme_paths": [
+            "README.md"
+          ],
+          "cache_key": "jimothy-dev/centennial-park-point-cloud",
+          "geometry_file_count": 1
+        },
+        {
+          "repository": "lukhashka/AeroPath-NBV-Drone-Flight-Path-Optimization-Mesh-Reconstruction",
+          "url": "https://github.com/lukhashka/AeroPath-NBV-Drone-Flight-Path-Optimization-Mesh-Reconstruction",
+          "description": "Automated 3D pipeline optimizing drone flight paths for photogrammetry gap closing. Analyzes SfM dense point clouds via KD-Tree & DBSCAN, solves Next-Best-View (NBV), and applies Poisson Mesh Reconstruction. Features Tensor-based raycasting for collision avoidance and exports native DJI WPML (.kmz) and QGroundControl (.plan) missions.",
+          "fork": false,
+          "archived": false,
+          "repository_size_kb": 31712,
+          "geometry": false,
+          "pin": "7550f5dd83f550fb526f58c18dbd94b52ca22cf4",
+          "status": "tree_checked",
+          "truncated": false,
+          "files": 20,
+          "license_paths": [],
+          "readme_paths": [
+            "README.md"
+          ],
+          "cache_key": "lukhashka/aeropath-nbv-drone-flight-path-optimization-mesh-reconstruction",
+          "geometry_file_count": 0
+        },
+        {
+          "repository": "nsicart/MosaicEarth-Connector-DJITerra",
+          "url": "https://github.com/nsicart/MosaicEarth-Connector-DJITerra",
+          "description": "DJI Terra Watch Folder daemon, GUI & CLI connector to auto-publish Orthomosaics, DSMs, 3D Tiles (terra_b3dm), LiDAR/dense point clouds, meshes & PDF reports to MosaicEarth.",
+          "fork": false,
+          "archived": false,
+          "repository_size_kb": 26,
+          "geometry": false,
+          "pin": "a62dd2957609d4cd5d8cc702cc37a876aa476061",
+          "status": "tree_checked",
+          "truncated": false,
+          "files": 8,
+          "license_paths": [
+            "LICENSE"
+          ],
+          "readme_paths": [
+            "README.md"
+          ],
+          "cache_key": "nsicart/mosaicearth-connector-djiterra",
+          "geometry_file_count": 0
+        },
+        {
+          "repository": "SomeGuy-dev/SNIPR",
+          "url": "https://github.com/SomeGuy-dev/SNIPR",
+          "description": "SNIPR (Snapshot Network Imagery Protocol Relay) — resilient low-bandwidth image transport over Meshtastic LoRa, with FEC recovery and RTSP output for ATAK. It is designed off the DJI Mini 4 Pro platform using rtmp livestreaming. For network infrastructe I am using NATAK MESH Nucleus nodes.",
+          "fork": false,
+          "archived": false,
+          "repository_size_kb": 56,
+          "geometry": false,
+          "pin": "0ee62a02034bff2bb3cdffb8f1117a788153f377",
+          "status": "tree_checked",
+          "truncated": false,
+          "files": 18,
+          "license_paths": [],
+          "readme_paths": [
+            "README.md"
+          ],
+          "cache_key": "someguy-dev/snipr",
+          "geometry_file_count": 0
+        }
+      ],
+      "search_result_truncated": false,
+      "completed_at": "2026-12-07T13:08:36Z"
     },
     {
       "manufacturer": "Hangzhou Hangmo Robot Co., Ltd.",
@@ -62585,6 +63419,508 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "snwagbata/luminar": {
+      "repository": "snwagbata/luminar",
+      "url": "https://github.com/snwagbata/luminar",
+      "description": "Flutter app for Sengled Bluetooth Mesh bulbs",
+      "fork": false,
+      "archived": false,
+      "repository_size_kb": 4732,
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/snwagbata/luminar/commits/main",
+          "requested_at": "2026-12-07T13:07:14Z",
+          "status": 200,
+          "file": "responses/3de1e943e95f82b35e4b.json",
+          "sha256": "b800d7d242a43b33f4c4933a20e67b60b7646d877105c2f0d3973f7644aac6e1",
+          "bytes": 141308,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4998",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/snwagbata/luminar/git/trees/a408d04ae0562d2266d7a01d785f77a87150f202?recursive=1",
+          "requested_at": "2026-12-07T13:07:18Z",
+          "status": 200,
+          "file": "responses/19c91b7b6e3467be629d.json",
+          "sha256": "52a3203a88d758b8c413b00c7e06f533e7fac3a70d1935a1050f271c19ae76d9",
+          "bytes": 83459,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4997",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "a408d04ae0562d2266d7a01d785f77a87150f202",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 232,
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md"
+      ]
+    },
+    "3rdeyeoperation/whispercatchsentinel": {
+      "repository": "3rdEyeOperation/WhisperCatchSentinel",
+      "url": "https://github.com/3rdEyeOperation/WhisperCatchSentinel",
+      "description": "Headless tactical SIGINT & C-UAS sensor node engineered for ARM64 edge devices. Features multi-channel P25/DMR digital trunking decryption, local Whisper voice transcription, Direct Remote ID/DJI DroneID tracking, and 5.8GHz analog FPV video interception. Integrates seamlessly with Iron Patriot mesh networks and ATAK via REST APIs.",
+      "fork": false,
+      "archived": false,
+      "repository_size_kb": 227,
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/3rdEyeOperation/WhisperCatchSentinel/commits/main",
+          "requested_at": "2026-12-07T13:08:13Z",
+          "status": 200,
+          "file": "responses/f83569e0fc436726c347.json",
+          "sha256": "a82b4e8de1f91e117f587e586481f3dd5f02abf931befcf01f6337c4f2a5e704",
+          "bytes": 162261,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4996",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/3rdEyeOperation/WhisperCatchSentinel/git/trees/3d0fd81ecac199cc744a0616839e47588ede15df?recursive=1",
+          "requested_at": "2026-12-07T13:08:17Z",
+          "status": 200,
+          "file": "responses/a1599760a148ce86159a.json",
+          "sha256": "9b0422b1f23ea0a7da37516ab027d5ac39c70f4a30c431b3fe88be699ea53690",
+          "bytes": 14551,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4995",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "3d0fd81ecac199cc744a0616839e47588ede15df",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 45,
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "htnk-lab/dji_mesh_feedback_coverage": {
+      "repository": "htnk-lab/dji_mesh_feedback_coverage",
+      "url": "https://github.com/htnk-lab/dji_mesh_feedback_coverage",
+      "description": "5D mesh feedback coverage control for dji drone",
+      "fork": false,
+      "archived": false,
+      "repository_size_kb": 115098,
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/htnk-lab/dji_mesh_feedback_coverage/commits/main",
+          "requested_at": "2026-12-07T13:08:19Z",
+          "status": 200,
+          "file": "responses/ddc154a41c8c3688c421.json",
+          "sha256": "629b6eb2302536e130bf7fcff3e223b2059ef24671dbed40a99f523278e18ef5",
+          "bytes": 8657,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4994",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/htnk-lab/dji_mesh_feedback_coverage/git/trees/1e3d42936c5c5084dce510d26c2a343d85991366?recursive=1",
+          "requested_at": "2026-12-07T13:08:20Z",
+          "status": 200,
+          "file": "responses/27280739b507dbc18b77.json",
+          "sha256": "16bad5bad9cd976832ce17e3f50ee11935d55fc77a62ccbc5df5a672cc4750a3",
+          "bytes": 11720,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4993",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "1e3d42936c5c5084dce510d26c2a343d85991366",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 36,
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "itaim18/avata360-viewer": {
+      "repository": "itaim18/avata360-viewer",
+      "url": "https://github.com/itaim18/avata360-viewer",
+      "description": "DJI Avata 360 flights as Gaussian splats, meshes and point clouds, with the flight path",
+      "fork": false,
+      "archived": false,
+      "repository_size_kb": 144434,
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/itaim18/avata360-viewer/commits/main",
+          "requested_at": "2026-12-07T13:08:21Z",
+          "status": 200,
+          "file": "responses/d1142d7364b40f097e24.json",
+          "sha256": "2f68f86549993fcba7091b3a87c1251e878c579044d580858bc6607d0be8128b",
+          "bytes": 33516,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4992",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/itaim18/avata360-viewer/git/trees/1943acfc8fd8bb25b8043f6b2b9cd3ac59566759?recursive=1",
+          "requested_at": "2026-12-07T13:08:22Z",
+          "status": 200,
+          "file": "responses/7e30651daf1443134de7.json",
+          "sha256": "94358c9ac4769c89178e4dea9aca9570b69ccd76f83e7acae1d8a43b6fad160d",
+          "bytes": 7819,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4991",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "1943acfc8fd8bb25b8043f6b2b9cd3ac59566759",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 24,
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "jerfynn/dji-osmo-mobile-6": {
+      "repository": "Jerfynn/DJI-Osmo-Mobile-6",
+      "url": "https://github.com/Jerfynn/DJI-Osmo-Mobile-6",
+      "description": "ROS 2 and Gazebo simulation model of the DJI Osmo Mobile 6 3-axis handheld gimbal, featuring URDF/Xacro descriptions, isolated axis meshes, IMU sensor simulation, and closed-loop active stabilization control.",
+      "fork": false,
+      "archived": false,
+      "repository_size_kb": 18543,
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Jerfynn/DJI-Osmo-Mobile-6/commits/main",
+          "requested_at": "2026-12-07T13:08:24Z",
+          "status": 200,
+          "file": "responses/0aa8990f1f52e9e4a15b.json",
+          "sha256": "a09d1fa163582a250de43af4d1cd8d07e0d1cb7b707ee4cd96e3603183837a85",
+          "bytes": 16515,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4990",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Jerfynn/DJI-Osmo-Mobile-6/git/trees/049f7df72904f377d453acf682d5b3b9db01a8c3?recursive=1",
+          "requested_at": "2026-12-07T13:08:25Z",
+          "status": 200,
+          "file": "responses/b5ad517fba7f1e19185a.json",
+          "sha256": "dd01756866b3f403ef6a20f2a069779b04ef071bc5f40076a4281a4d75433fc3",
+          "bytes": 10698,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4989",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "049f7df72904f377d453acf682d5b3b9db01a8c3",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 29,
+      "geometry_files": [
+        {
+          "path": "dji_osmo_mobile_6/meshes/dae/base_link.dae",
+          "git_blob": "e421426158337b6bc3ac813858550ba436a24964",
+          "bytes": 3227888
+        },
+        {
+          "path": "dji_osmo_mobile_6/meshes/dae/pitch_link.dae",
+          "git_blob": "f98dc8f33d7fce12814b2a69f4f6687bcf3109be",
+          "bytes": 4286318
+        },
+        {
+          "path": "dji_osmo_mobile_6/meshes/dae/roll_link.dae",
+          "git_blob": "53dc1768e77abb619eca88d6a0a038be23cdf025",
+          "bytes": 872418
+        },
+        {
+          "path": "dji_osmo_mobile_6/meshes/dae/yaw_link.dae",
+          "git_blob": "3e066ee9cb5858dbbad750cf7e8ae1f49ae9b951",
+          "bytes": 823080
+        },
+        {
+          "path": "dji_osmo_mobile_6/meshes/stl/base_link.stl",
+          "git_blob": "f201e7bfd4c1109cfa1ae885ece8d37bed2c5e07",
+          "bytes": 1737684
+        },
+        {
+          "path": "dji_osmo_mobile_6/meshes/stl/pitch_link.stl",
+          "git_blob": "e8ca610854ec83db675cf1b6d217540cd6f95e64",
+          "bytes": 2159534
+        },
+        {
+          "path": "dji_osmo_mobile_6/meshes/stl/roll_link.stl",
+          "git_blob": "2de4c3de83976099719e6031ee2ba9c3e201e0e6",
+          "bytes": 523184
+        },
+        {
+          "path": "dji_osmo_mobile_6/meshes/stl/yaw_link.stl",
+          "git_blob": "9a0cf00511c66dac21ecf655c9eb49a8ba1f45c7",
+          "bytes": 494184
+        },
+        {
+          "path": "dji_osmo_mobile_6/urdf/osmo_mobile_6.urdf",
+          "git_blob": "14b334466816d812902db4fc414519f1af6728af",
+          "bytes": 8446
+        },
+        {
+          "path": "dji_osmo_mobile_6/urdf/osmo_mobile_6.urdf.xacro",
+          "git_blob": "dbe36a2d630e88f1ccd453017905676b66c8fc83",
+          "bytes": 7051
+        },
+        {
+          "path": "source/OSMO Mobile 6/OSMO Mobile 6/OSMO Mobile 6.gltf",
+          "git_blob": "b51f297015d95296bef118db8e649aa26d0fed0a",
+          "bytes": 98911
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "dji_osmo_mobile_6/README.md"
+      ]
+    },
+    "jimothy-dev/centennial-park-point-cloud": {
+      "repository": "jimothy-dev/centennial-park-point-cloud",
+      "url": "https://github.com/jimothy-dev/centennial-park-point-cloud",
+      "description": "Interactive Three.js viewer for a georeferenced textured mesh of the Centennial Park boat launch and moorage, from a DJI Mini SE survey (UTM 10N, meshopt-compressed glTF).",
+      "fork": false,
+      "archived": false,
+      "repository_size_kb": 57293,
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/jimothy-dev/centennial-park-point-cloud/commits/main",
+          "requested_at": "2026-12-07T13:08:26Z",
+          "status": 200,
+          "file": "responses/cb586ff2e15763bb9b00.json",
+          "sha256": "45b0745c6d26ef3c6637262af18e2196c2c378e40d8c3282e3afd6692953ad30",
+          "bytes": 4768,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4988",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/jimothy-dev/centennial-park-point-cloud/git/trees/d7b145de72b9d53d156a97e5a3033778e8a8baf0?recursive=1",
+          "requested_at": "2026-12-07T13:08:27Z",
+          "status": 200,
+          "file": "responses/ca3a138575fdf015a187.json",
+          "sha256": "45fc02d8b87c9e19c709eafe01368519d451c626012bded1a38017f5b0d55b7f",
+          "bytes": 1883,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4987",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d7b145de72b9d53d156a97e5a3033778e8a8baf0",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 7,
+      "geometry_files": [
+        {
+          "path": "model.glb",
+          "git_blob": "3e77a568844b0e8277d4628263f2077ef52d695f",
+          "bytes": 11217592
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "lukhashka/aeropath-nbv-drone-flight-path-optimization-mesh-reconstruction": {
+      "repository": "lukhashka/AeroPath-NBV-Drone-Flight-Path-Optimization-Mesh-Reconstruction",
+      "url": "https://github.com/lukhashka/AeroPath-NBV-Drone-Flight-Path-Optimization-Mesh-Reconstruction",
+      "description": "Automated 3D pipeline optimizing drone flight paths for photogrammetry gap closing. Analyzes SfM dense point clouds via KD-Tree & DBSCAN, solves Next-Best-View (NBV), and applies Poisson Mesh Reconstruction. Features Tensor-based raycasting for collision avoidance and exports native DJI WPML (.kmz) and QGroundControl (.plan) missions.",
+      "fork": false,
+      "archived": false,
+      "repository_size_kb": 31712,
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/lukhashka/AeroPath-NBV-Drone-Flight-Path-Optimization-Mesh-Reconstruction/commits/main",
+          "requested_at": "2026-12-07T13:08:28Z",
+          "status": 200,
+          "file": "responses/4c0b457a0d9608c0dab9.json",
+          "sha256": "66c293c024fbdb62c9e24fb169f4f833bf5f719cbbfbe3473da2dc29e7fdc75c",
+          "bytes": 5147,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4986",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/lukhashka/AeroPath-NBV-Drone-Flight-Path-Optimization-Mesh-Reconstruction/git/trees/7550f5dd83f550fb526f58c18dbd94b52ca22cf4?recursive=1",
+          "requested_at": "2026-12-07T13:08:29Z",
+          "status": 200,
+          "file": "responses/dd7b997b0765a48f839a.json",
+          "sha256": "23e920f8590399af7a8ff21a47f6a45d7a5ef27dfca625be53224d8c2803ea07",
+          "bytes": 7338,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4985",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7550f5dd83f550fb526f58c18dbd94b52ca22cf4",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 20,
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "nsicart/mosaicearth-connector-djiterra": {
+      "repository": "nsicart/MosaicEarth-Connector-DJITerra",
+      "url": "https://github.com/nsicart/MosaicEarth-Connector-DJITerra",
+      "description": "DJI Terra Watch Folder daemon, GUI & CLI connector to auto-publish Orthomosaics, DSMs, 3D Tiles (terra_b3dm), LiDAR/dense point clouds, meshes & PDF reports to MosaicEarth.",
+      "fork": false,
+      "archived": false,
+      "repository_size_kb": 26,
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/nsicart/MosaicEarth-Connector-DJITerra/commits/main",
+          "requested_at": "2026-12-07T13:08:30Z",
+          "status": 200,
+          "file": "responses/ecf5cbe5ab369a6ae7b7.json",
+          "sha256": "2708624464a80db5df7ba7ccb8123d1722a4c17d5fb3ac3320e1e9e1725302da",
+          "bytes": 94049,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4984",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/nsicart/MosaicEarth-Connector-DJITerra/git/trees/a62dd2957609d4cd5d8cc702cc37a876aa476061?recursive=1",
+          "requested_at": "2026-12-07T13:08:32Z",
+          "status": 200,
+          "file": "responses/e1fe36a82e3c725e8bc6.json",
+          "sha256": "9c7a18f9605506eb92b68e9ba4a8d0998bfec4036b5a638fc52f267ffa55f813",
+          "bytes": 2468,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4983",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "a62dd2957609d4cd5d8cc702cc37a876aa476061",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 8,
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "someguy-dev/snipr": {
+      "repository": "SomeGuy-dev/SNIPR",
+      "url": "https://github.com/SomeGuy-dev/SNIPR",
+      "description": "SNIPR (Snapshot Network Imagery Protocol Relay) — resilient low-bandwidth image transport over Meshtastic LoRa, with FEC recovery and RTSP output for ATAK. It is designed off the DJI Mini 4 Pro platform using rtmp livestreaming. For network infrastructe I am using NATAK MESH Nucleus nodes.",
+      "fork": false,
+      "archived": false,
+      "repository_size_kb": 56,
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/SomeGuy-dev/SNIPR/commits/main",
+          "requested_at": "2026-12-07T13:08:32Z",
+          "status": 200,
+          "file": "responses/6b483b98e6a8d58576bd.json",
+          "sha256": "9ab71b30baa8bd6a3f98500ed63912bfa0b70b6f89c8bf6f8cb22eae26fe1297",
+          "bytes": 123176,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4982",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/SomeGuy-dev/SNIPR/git/trees/0ee62a02034bff2bb3cdffb8f1117a788153f377?recursive=1",
+          "requested_at": "2026-12-07T13:08:34Z",
+          "status": 200,
+          "file": "responses/1a8be80231841d370b01.json",
+          "sha256": "99d9b121b308f5b63d06e2e22866cf61383cfb13552109ebd4eb3f7aa343fbd7",
+          "bytes": 5549,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4981",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0ee62a02034bff2bb3cdffb8f1117a788153f377",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 18,
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "ranked_candidates": [
@@ -62670,9 +64006,9 @@
         "LICENSE"
       ],
       "score": 90,
-      "status": "source_ready",
+      "status": "published_existing_route",
       "caution": "Filename/repo overlap is not exact product identity or asset licence approval.",
-      "disposition": "Official standard TM25S explicitly distinguished from X/FT variants; pinned real geometry, static source closure and complete maker BSD-3-Clause terms verified. Build/review/publication not performed."
+      "disposition": "TM25S FT published at version37324076ffb3; standard route was replaced. No reinspection in this batch."
     },
     {
       "manufacturer": "Robotiq",
@@ -62814,9 +64150,9 @@
       "known_maker_owner": true,
       "license_paths": [],
       "score": 80,
-      "status": "not_verified_stop_at_ready_candidate",
+      "status": "published_existing_route",
       "caution": "Filename/repo overlap is not exact product identity or asset licence approval.",
-      "disposition": "Lower-ranked source not substantively verified before stopping."
+      "disposition": "TM25S FT published at version37324076ffb3; standard route was replaced. No reinspection in this batch."
     },
     {
       "manufacturer": "Dobot",
@@ -62853,26 +64189,27 @@
   ],
   "method": "One maker/brand repository search with five geometry keywords (OR); first100 results. Known maker owners enumerated through direct user repos API (first100). All returned new nonempty repos tree-checked; known source routes and DexH13 skipped. No rate-limit bypass; authenticated API with pacing and reset waits. Owner enumeration metadata-screens repositories; only geometry-signalling metadata or search hits receive tree inspection. Geometry is unknown for metadata-only and prior-route skips.",
   "limits": "A bounded discovery sweep, not global absence proof. Query aliases, search truncation, known-route skips and every error are explicit. GitHub search does not index every geometry path; other sources and aliases may remain unexamined.",
-  "stop_reason": "Source-ready standard Techman TM25S found; user requested stop at first eligible candidate. Own sweep process stopped; no discovery job remains running.",
+  "stop_reason": "Next25-manufacturer batch complete; no new eligible exact-listing candidate. 170 manufacturers remain unswept.",
   "coverage_summary": {
-    "manufacturers_swept": 58,
+    "manufacturers_swept": 83,
     "manufacturers_total": 253,
-    "manufacturers_unswept": 195,
+    "manufacturers_unswept": 170,
     "search_errors": 0,
-    "distinct_repositories_recorded": 598,
+    "distinct_repositories_recorded": 618,
     "repository_status_counts": {
-      "metadata_screened_no_geometry_signal": 509,
-      "tree_checked": 77,
+      "metadata_screened_no_geometry_signal": 517,
+      "tree_checked": 86,
       "empty_repository": 1,
-      "skipped_known_source_route": 11
+      "skipped_known_source_route": 14
     },
     "repository_geometry_states": {
-      "unknown": 520,
-      "no": 32,
-      "yes": 46
+      "unknown": 531,
+      "no": 39,
+      "yes": 48
     },
     "substantive_candidate_verifications": 3,
-    "qualification": "Bounded query coverage, not exhaustive manufacturer or GitHub absence. First100 caps and metadata-only skips are explicit. Geometry yes denotes filename/tree presence until payload verification; no means no recognized geometry in inspected untruncated tree or empty repo. No repositories returned does not prove absence."
+    "qualification": "Bounded query coverage, not exhaustive manufacturer or GitHub absence. First100 caps and metadata-only skips are explicit. Geometry yes denotes filename/tree presence until payload verification; no means no recognized geometry in inspected untruncated tree or empty repo. No repositories returned does not prove absence.",
+    "substantive_candidate_verifications_note": "3 historical payload verifications retained; this batch0 exact-listing payload verifications because both new geometry repositories failed product/subject identity screening."
   },
   "verification": [
     {
@@ -63055,7 +64392,7 @@
     {
       "repository": "TechmanRobotInc/TM_Cobots_ROS2_Description",
       "slug": "techman-tm25s",
-      "status": "source_ready",
+      "status": "historical_plain_source_audit_superseded_by_published_ft",
       "reason": "Official standard TM25S explicitly distinguished from X/FT variants; pinned real geometry, static source closure and complete maker BSD-3-Clause terms verified. Build/review/publication not performed.",
       "source_documents_and_payload_hashes": {
         "LICENSE": {
@@ -63376,19 +64713,176 @@
       },
       "licence_text": "BSD 3-Clause License\n\nCopyright (c) 2026, TECHMAN ROBOT INC.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
       "build_instructions": "docs/tm25s-source-ready-2026-12-07.md",
-      "prior_hold_superseded_only_for_this_new_source": "registry/source-audit-2026-12-06-five-arms.json checked other ROS repositories and inaccessible OMRON CAD."
+      "prior_hold_superseded_only_for_this_new_source": "registry/source-audit-2026-12-06-five-arms.json checked other ROS repositories and inaccessible OMRON CAD.",
+      "historical_status": "source_ready",
+      "current_release_record": "registry/tm25s-release-2026-12-07.json",
+      "current_source": "tm_description/cobot_s/tm25s_description/xacro/tm25sft.urdf.xacro",
+      "current_version": "37324076ffb3"
     }
   ],
   "preservation": {
-    "baseline_live": 222,
+    "baseline_live": 223,
     "published_listings": 2142,
-    "pending": 1306,
-    "queue_changed": false,
+    "pending": 1305,
+    "queue_changed": "Exact TM25S row reconciled to parent publication in separate release record; no sweep-driven queue changes.",
     "models_reviews_changed": false,
     "build_publication_outreach_browser": false,
     "dexh13": "Explicitly held and excluded; no payload revisited.",
     "searxng": "Pre-existing launchd service left running at 127.0.0.1:8888; this sweep used authenticated GitHub API.",
     "shadow_reviewer": "Not enabled or run."
   },
-  "raw_evidence": "OpenCode temp/gri-maker-sweep-20261207/responses and verification. Tracked receipts include URL, timestamp and SHA256; no authentication headers."
+  "raw_evidence": "OpenCode temp/gri-maker-sweep-20261207/responses and verification. Tracked receipts include URL, timestamp and SHA256; no authentication headers.",
+  "continuation": {
+    "starting_coverage": 58,
+    "batch_limit": 25,
+    "previous_queue_sha256": "0c5735b0f0344c078edfdef208cf6b854c295a7ada7361d38b3e4ef3b0992993",
+    "previous_baseline": {
+      "published_listings": 2142,
+      "held_variant_identity": 6,
+      "source_audit_pending": 1306,
+      "live": 222,
+      "source_audit_incomplete": 525,
+      "held_asset_rights": 7,
+      "manufacturer_source_requested": 30,
+      "existing_permission_or_identity_request": 34,
+      "held_source_geometry": 11,
+      "duplicate_reconciliation": 1
+    },
+    "reason": "TM25S published; continue next batch of195 previously unswept manufacturers",
+    "release_record": "registry/tm25s-release-2026-12-07.json",
+    "completed": true,
+    "manufacturers": [
+      "Robstride",
+      "Luminar",
+      "Shandong Future Robot Co., Ltd",
+      "Shenzhen Kenqing Technology Co.,Ltd.",
+      "TOYO Automation",
+      "杭州良质关节科技有限公司",
+      "Bessemer (Shanghai) Technology Co., Ltd.",
+      "Hubei Shengma Electronics Co., Ltd.",
+      "Hypershell",
+      "Innok Robotics",
+      "Inxpect SPA",
+      "Leaderdrive",
+      "LUMOS ROBOTICS",
+      "Quasi Robotics",
+      "Roborock",
+      "Shenzhen Dafang Intelligent Technology Co.,Ltd",
+      "Suzhou Vaxor-motor CO.,LTD.",
+      "ULS ROBOTICS",
+      "Zhanjiang PadBot Technology Ltd.",
+      "Zhejiang Interface Transmission Co.,Ltd",
+      "AChip Technology Co., Ltd.",
+      "ATI Industrial Automation",
+      "Bright International LLC, dba VidoAir Pneumatics",
+      "DexForce Technology",
+      "DJI"
+    ],
+    "pending_listings_in_batch": 151,
+    "repositories_recorded": 20,
+    "new_geometry_repositories": 2,
+    "exact_listing_candidates": 0,
+    "identity_screens": 2,
+    "eligible_candidates": 0,
+    "ranking": "Official known RobStride owner first, then pending-listing count descending. Remaining25-maker batch records contain exact query aliases and bounded results.",
+    "findings": "RobStride Product_Information and EDULITE_A3 are prior audited routes and not revisited; Luminar repo has no recognized geometry; DJI gimbal and surveyed scenery are wrong products.",
+    "limits": "One first100 five-keyword OR search per maker; official owner first100 enumeration. Metadata-only/skipped repositories remain unknown, not geometry-negative. Zero search hits is not a global absence proof.",
+    "actual_publication": "TM25S FT published by parent; no publication/build by this sweep."
+  },
+  "batch_verification": [
+    {
+      "manufacturer": "DJI",
+      "repository": "Jerfynn/DJI-Osmo-Mobile-6",
+      "pin": "049f7df72904f377d453acf682d5b3b9db01a8c3",
+      "status": "rejected_wrong_product",
+      "reason": "Repository describes Osmo Mobile6 handheld gimbal; pending DJI listings are AgrasT100, Matrice5T, Mavic4Pro, ROMOA2 and ROMOP2. No exact listing match. No LICENSE/COPYING/NOTICE found in tree.",
+      "payload_verification": "Not pursued after product identity mismatch; no eligibility or dependency-closure claim.",
+      "tree_receipts": [
+        {
+          "url": "https://api.github.com/repos/Jerfynn/DJI-Osmo-Mobile-6/commits/main",
+          "requested_at": "2026-12-07T13:08:24Z",
+          "status": 200,
+          "file": "responses/0aa8990f1f52e9e4a15b.json",
+          "sha256": "a09d1fa163582a250de43af4d1cd8d07e0d1cb7b707ee4cd96e3603183837a85",
+          "bytes": 16515,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4990",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Jerfynn/DJI-Osmo-Mobile-6/git/trees/049f7df72904f377d453acf682d5b3b9db01a8c3?recursive=1",
+          "requested_at": "2026-12-07T13:08:25Z",
+          "status": 200,
+          "file": "responses/b5ad517fba7f1e19185a.json",
+          "sha256": "dd01756866b3f403ef6a20f2a069779b04ef071bc5f40076a4281a4d75433fc3",
+          "bytes": 10698,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4989",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "geometry_paths": [
+        "dji_osmo_mobile_6/meshes/dae/base_link.dae",
+        "dji_osmo_mobile_6/meshes/dae/pitch_link.dae",
+        "dji_osmo_mobile_6/meshes/dae/roll_link.dae",
+        "dji_osmo_mobile_6/meshes/dae/yaw_link.dae",
+        "dji_osmo_mobile_6/meshes/stl/base_link.stl",
+        "dji_osmo_mobile_6/meshes/stl/pitch_link.stl",
+        "dji_osmo_mobile_6/meshes/stl/roll_link.stl",
+        "dji_osmo_mobile_6/meshes/stl/yaw_link.stl",
+        "dji_osmo_mobile_6/urdf/osmo_mobile_6.urdf",
+        "dji_osmo_mobile_6/urdf/osmo_mobile_6.urdf.xacro",
+        "source/OSMO Mobile 6/OSMO Mobile 6/OSMO Mobile 6.gltf"
+      ],
+      "pending_listing_match": false
+    },
+    {
+      "manufacturer": "DJI",
+      "repository": "jimothy-dev/centennial-park-point-cloud",
+      "pin": "d7b145de72b9d53d156a97e5a3033778e8a8baf0",
+      "status": "rejected_not_product_geometry",
+      "reason": "model.glb is a surveyed Centennial Park boat-launch/moorage scene captured with a DJI MiniSE, not DJI robot geometry.",
+      "payload_verification": "Not pursued after subject mismatch; no commercial asset-scope or dependency-closure claim.",
+      "tree_receipts": [
+        {
+          "url": "https://api.github.com/repos/jimothy-dev/centennial-park-point-cloud/commits/main",
+          "requested_at": "2026-12-07T13:08:26Z",
+          "status": 200,
+          "file": "responses/cb586ff2e15763bb9b00.json",
+          "sha256": "45b0745c6d26ef3c6637262af18e2196c2c378e40d8c3282e3afd6692953ad30",
+          "bytes": 4768,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4988",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/jimothy-dev/centennial-park-point-cloud/git/trees/d7b145de72b9d53d156a97e5a3033778e8a8baf0?recursive=1",
+          "requested_at": "2026-12-07T13:08:27Z",
+          "status": 200,
+          "file": "responses/ca3a138575fdf015a187.json",
+          "sha256": "45fc02d8b87c9e19c709eafe01368519d451c626012bded1a38017f5b0d55b7f",
+          "bytes": 1883,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4987",
+            "x-ratelimit-reset": "1796652432",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "geometry_paths": [
+        "model.glb"
+      ],
+      "pending_listing_match": false
+    }
+  ]
 }
