@@ -1,0 +1,73 @@
+{
+  "version": "37324076ffb3",
+  "evidence_basis": "af3b9d0b8ce4",
+  "evaluation": "read-only; no state transition or publication",
+  "site": "/Users/julieng/Projects/GRI/worktrees/models-tm25s-notice",
+  "gates": {
+    "A": {
+      "pass": true,
+      "note": "evidence reviewer: pass; visual reviewer: pass",
+      "by": [
+        "openai/gpt-6.1-terra",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "B": {
+      "pass": true,
+      "note": "policy BSD-3-Clause -> allowed; reviewer coverage/use/source ('pass', 'pass'); source integrity OK (completeness requires reviewer)",
+      "by": [
+        "pipeline",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "C": {
+      "pass": true,
+      "note": "visual: {'proportions': 'pass', 'limb_count': 'pass', 'completeness': 'pass', 'attachment': 'pass', 'mesh_quality': 'pass', 'materials': 'pass'}; accepted minor: The external pedestal shown in the listing photo is omitted; the visitor limitation explicitly discloses this.; minor: The uniform dark green rendering differs from the reference's dark grey and silver finish.",
+      "by": [
+        "pipeline",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "D": {
+      "pass": true,
+      "note": "viewer test passed; visual exploded view pass",
+      "by": [
+        "pipeline",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "E": {
+      "pass": true,
+      "note": "evidence: {'variant_label': 'pass', 'dimensions_vs_specs': 'pass', 'dof_vs_specs': 'pass', 'no_fabrication': 'pass'}; visual internals: pass",
+      "by": [
+        "openai/gpt-6.1-terra",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "F": {
+      "pass": true,
+      "note": "visual openai/gpt-6.1-terra pass; evidence openai/gpt-6.1-terra pass",
+      "by": [
+        "openai/gpt-6.1-terra",
+        "openai/gpt-6.1-terra"
+      ]
+    },
+    "G": {
+      "pass": true,
+      "note": "494 KB, 98547 faces",
+      "by": [
+        "pipeline"
+      ]
+    },
+    "H": {
+      "pass": true,
+      "note": "source, commit, licence, fidelity label and public licence notice present",
+      "by": [
+        "pipeline"
+      ]
+    }
+  },
+  "stage": "ready_to_publish",
+  "reason": "all gates passed",
+  "preservation": "Model, manifest, facts, queue and both review hashes match initial snapshot."
+}

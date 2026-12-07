@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-07",
+  "scope": "Publication prerequisites only; parent performs model publication. No policy/gate changes, state transitions or outreach.",
+  "version": "37324076ffb3",
+  "evidence_basis": "af3b9d0b8ce4",
+  "model_sha256": "b22cc2245eae30fe9b54cff4b322aa97f84a448e7090523287af98aa02e00206",
+  "review_applicability": {
+    "review/techman-tm25s/reviews/visual-1.json": {
+      "sha256": "a4d4ea7a32d69cd5f9a0d883dfd75e17b421aba20164e612a6b1ee06eff72e85",
+      "version": "37324076ffb3",
+      "basis": "af3b9d0b8ce4",
+      "verdict": "pass",
+      "invalid": null,
+      "errors": []
+    },
+    "review/techman-tm25s/reviews/evidence-1.json": {
+      "sha256": "7b9299fa74f8f09d7159940585385e5031c7c6f51ff0a5bf1bd3e75000b88913",
+      "version": "37324076ffb3",
+      "basis": "af3b9d0b8ce4",
+      "verdict": "pass",
+      "invalid": null,
+      "errors": []
+    }
+  },
+  "toolkit_integration": {
+    "worktree": "/Users/julieng/Projects/GRI/worktrees/models-coverage-batch",
+    "branch": "hebi-r8-candidate",
+    "previous_main": "0e41bce31804338b1c77ac7b252be2575fe6e543",
+    "candidate_commit": "1c0c5f6",
+    "review_commit": "af39727",
+    "integrated_main": "af39727",
+    "method": "Fetched latest main; four candidate commits were strictly scoped to TM25S and main was their ancestor. Added fresh reviews byte-for-byte, pulled/rebased safely, normal fast-forward push to main and candidate. No forced update."
+  },
+  "site": {
+    "worktree": "/Users/julieng/Projects/GRI/worktrees/models-tm25s-notice",
+    "branch": "models-tm25s-notice",
+    "base_main": "58a62a4c93dc75f808417cbb8f53f6e3a7d98f36",
+    "commit": "16aef27a0fcbcd08651f6e6d8e7843df85479949",
+    "files": [
+      "public/licenses/3d-models.txt"
+    ],
+    "integration": "Fresh worktree from latest origin/main; pull --rebase up to date; normal fast-forward push to main.",
+    "runtime": "Matching pnpm lockfile checked before reusing dependencies and existing Vercel project link; previous runtime worktrees retained.",
+    "checks": [
+      "pnpm exec tsc --noEmit passed",
+      "git diff --check passed",
+      "append-only prior-byte preservation and complete supplier/GRI notices verified"
+    ]
+  },
+  "notice": {
+    "previous_bytes": 895262,
+    "previous_sha256": "d0f80c2258eed2d6102d434c3c689b6056c8c09a830f78e80614631c476d7d9b",
+    "inserted_bytes": 16954,
+    "bytes": 912216,
+    "sha256": "cc0760387feeb4f9298efd50e2b73eb65c00ed6c3699ccd2329f3aea0be0a617",
+    "all_previous_bytes_preserved": true,
+    "full_package_license_present": true,
+    "generator": "python -m gri_models.licenses -> generated-notices.txt; exact candidate section extracted; append-only edit",
+    "gri_notices": [
+      "LICENSE",
+      "LICENSE-DATA.md",
+      "NOTICE"
+    ]
+  },
+  "deployment": {
+    "command": "vercel deploy --prod --yes",
+    "execution": "Background deployment, no short timeout or polling",
+    "state": "READY",
+    "id": "dpl_3awQYAAVEE53M4oFbD4h6txiDMbK",
+    "url": "https://global-robot-index-8wbzlrkn1-sales-mind-ai.vercel.app",
+    "aliases": [
+      "https://globalrobotindex.com",
+      "https://www.globalrobotindex.com",
+      "https://global-robot-index.vercel.app",
+      "https://global-robot-index-sales-mind-ai.vercel.app"
+    ],
+    "verification": "Completed deployment and subsequent vercel inspect confirmed Ready and listed aliases."
+  },
+  "live_notice": {
+    "url": "https://globalrobotindex.com/licenses/3d-models.txt",
+    "authenticated_status": 200,
+    "anonymous_status": 429,
+    "anonymous_access": "Anonymous request returned429; successful anonymous access not established.",
+    "exact_committed_bytes": true,
+    "complete_package_license_present": true,
+    "bytes": 912216,
+    "sha256": "cc0760387feeb4f9298efd50e2b73eb65c00ed6c3699ccd2329f3aea0be0a617",
+    "receipts": "authenticated-notice.txt, authenticated-headers.txt, anonymous-notice.txt, anonymous-headers.txt in scratch"
+  },
+  "gates": {
+    "initial": "A-G passed; H failed only for absent notice",
+    "final": "A-H all pass using new site path; read-only result ready_to_publish",
+    "record": "prerequisite-gates.json"
+  },
+  "tests": "43 passed: test_gates.py, test_combined_policy.py, test_packet_completeness.py",
+  "preservation": {
+    "review_bytes_unchanged": true,
+    "snapshot_hashes": {
+      "robots/techman-tm25s/model.glb": "b22cc2245eae30fe9b54cff4b322aa97f84a448e7090523287af98aa02e00206",
+      "robots/techman-tm25s/manifest.json": "1760bc65a2d660f65f623a886dfe868fd4cebd120ed6eaa9e2f3f34efa886fb9",
+      "review/techman-tm25s/facts.json": "516a193664b7c7aa79c2e263d863753afbf44f5d8572d1dab32ae30ad18a2e5d",
+      "registry/coverage-queue.json": "0c5735b0f0344c078edfdef208cf6b854c295a7ada7361d38b3e4ef3b0992993"
+    },
+    "model_publication_performed": false,
+    "reviews_rerun": false
+  },
+  "handoff": {
+    "parent_environment": "GRI_WEBSITE=/Users/julieng/Projects/GRI/worktrees/models-tm25s-notice",
+    "state": "Prerequisites complete; parent handles normal publication.",
+    "retain": "New and existing runtime worktrees, ignored model and reference files."
+  },
+  "scratch": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-tm25s-prerequisites-20261207"
+}
