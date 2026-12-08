@@ -15,6 +15,16 @@ ROOT = Path(__file__).resolve().parent.parent
 from . import WEBSITE
 OUT = WEBSITE / 'public' / 'licenses' / '3d-models.txt'
 BAR = '=' * 66
+# modification notice (e.g. Apache-2.0 4(b), OpenAtom Open Hardware Licence 3.1(3))
+CHANGES = ('Changes: modified by Global Robot Index - converted to glTF (GLB), meshes simplified and '
+           'compressed, colours taken from the source materials, shown in a documented joint pose, '
+           'links grouped (and in a few models split, or tiny construction shapes removed) for the 3D viewer.')
+
+
+def render_section(source, url, slugs, text):
+    """Lines of one licence section; the file is these lines joined by newlines."""
+    return [BAR, f'{source}  ({url})', 'Used for: ' + ', '.join(slugs), CHANGES, BAR,
+            text or '(licence text not found)', '']
 
 
 def sections():
@@ -47,13 +57,8 @@ def main():
         'Conversion (format, simplification, compression) by Global Robot Index (gri-models).',
         '',
     ]
-    # modification notice (e.g. Apache-2.0 4(b), OpenAtom Open Hardware Licence 3.1(3))
-    changes = ('Changes: modified by Global Robot Index - converted to glTF (GLB), meshes simplified and '
-               'compressed, colours taken from the source materials, shown in a documented joint pose, '
-               'links grouped (and in a few models split, or tiny construction shapes removed) for the 3D viewer.')
     for (source, url, text), slugs in sections().items():
-        parts += [BAR, f'{source}  ({url})', 'Used for: ' + ', '.join(slugs), changes, BAR,
-                  text or '(licence text not found)', '']
+        parts += render_section(source, url, slugs, text)
     out.write_text('\n'.join(parts) + '\n')
     print(f'{out}: {len(sections())} sections')
 

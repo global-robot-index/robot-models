@@ -178,6 +178,22 @@ the closest model, base model reviewed).
   GRI listing went public since. One package failing in that pass does not stop the others; it
   is tried again the next day.
 
+## Unattended nightly run
+
+`ops/nightly.py` (launchd agent `com.gri.models.nightly`, daily 03:30, `ops/nightly.sh install|pause|resume|status|dry`)
+processes packages that agents have staged (asset_states `awaiting_review` / `ready_to_publish`, built package in the
+checkout the agent is installed from). It never discovers or builds. Order: preflight (lock, toolkit current with
+origin/main and gate code unmodified, Mac idle, site healthy, database, publication token, reviewer CLI) ->
+packets, visual and evidence reviews that are missing for the current version -> licence notice (only through a
+fresh site worktree from origin/main, scoped commit, normal push, `vercel deploy --prod`, READY, live file equal to
+the committed one) -> `decide --publish` for packages whose gates A-H all pass and whose notice is live (the gate code,
+canary, batches, smoke test and rollback are unchanged) -> release records (queue row live and counts,
+`readmes.page`, index row, release record, review records) as one scoped commit pushed fast-forward over HTTP/1.1
+from a fresh worktree. Any doubt records `blocked: <reason>` and stops that part; nothing is forced.
+Status: `~/.local/share/gri-models/status.md` and `status.json` (`status-dry.*` for `--dry`), log `nightly.log`
+(rotating), history `history.jsonl`. Kill switch: create `~/.local/share/gri-models/PAUSE`. `GRI_MODELS_HOME`
+moves that folder (tests).
+
 ## Listing checks (photos, sizes, reach)
 
 The 3D review also checks the GRI listing a model belongs to, because a correct model next to
