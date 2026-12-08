@@ -1,0 +1,35 @@
+{
+  "slug": "neuromeka-moby-rp",
+  "channel": "github_issue",
+  "maker": "Neuromeka",
+  "repo": "neuromeka-robotics/moby-ros2",
+  "title": "Mapping of moby_rp_v3 to Moby-RP (V3.3) and sensor mesh provenance",
+  "product": "Moby-RP",
+  "listings": [
+    {
+      "label": "Moby-RP on Global Robot Index",
+      "url": "https://globalrobotindex.com/en/robots/neuromeka-moby-rp"
+    },
+    {
+      "label": "Moby-Agri on Global Robot Index",
+      "url": "https://globalrobotindex.com/en/robots/neuromeka-moby-agri"
+    }
+  ],
+  "source": [
+    "neuromeka-robotics/moby-ros2 @ 8bd5c2a52d155e883e329f294fb87a6930f2aaaa",
+    "moby_description/urdf/moby.urdf.xacro (configuration moby_rp_v3, with Indy7)"
+  ],
+  "facts": [
+    "MIT, copyright 2023 Neuromeka."
+  ],
+  "question": "Does `moby_rp_v3` with Indy7 correspond to the \"Moby-RP (V3.3)\" in your Company Profile v.250731 (ENG, page 23)?",
+  "options": [
+    "A) Yes, it is Moby-RP (V3.3)",
+    "B) No, label it as: ___",
+    "C) Please contact someone else"
+  ],
+  "also": [
+    "`Realsense_d435.stl` and `Sick_Tim771S.stl` have no upstream attribution: are they your own models, or derived from Intel/SICK files? We would credit or omit them accordingly.",
+    "Moby-Agri meshes (`neuromeka-robotics/moby-ros`, `src/moby_description/meshes/moby_agri/`): if they are the current Moby-Agri, a one-line confirmation is enough."
+  ]
+}

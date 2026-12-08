@@ -1,0 +1,38 @@
+{
+  "slug": "ghost-robotics-vision-60",
+  "channel": "email",
+  "maker": "Ghost Robotics",
+  "company": "Ghost Robotics",
+  "skip_who": true,
+  "to": "support@ghostrobotics.io",
+  "subject": "Follow-up, no robot support needed: Vision 60 3D model licence question — Global Robot Index",
+  "preface": [
+    "Thank you for the automatic support-ticket reply (it asks for videos, software versions and a shipping address) to my email of 8 December, \"Vision 60 3D model: revision and permission\". No robot support is needed: none of that applies.",
+    "This is a single question for whoever handles model/CAD licensing at Ghost Robotics. Could you forward it to them?"
+  ],
+  "product": "Vision 60",
+  "listings": [
+    {
+      "label": "Vision 60 on Global Robot Index",
+      "url": "https://globalrobotindex.com/en/robots/ghost-robotics-vision-60"
+    }
+  ],
+  "source": [
+    "GhostSDK (github.com/SafeRoboticsLab/GhostSDK) @ b67ae68ca1b2b1eab65b6e34e59a1631f6260a24",
+    "ghost_description/urdf/vision60.urdf.xacro"
+  ],
+  "facts": [
+    "Public Apache-2.0 package, a V4 base-platform description (not the proprietary V5 files).",
+    "We are an independent robot directory: the 3D model would be published free, credited to Ghost Robotics and the original licence. This is not an endorsement request."
+  ],
+  "question": "Which Vision 60 revision does that V4 description represent, and may we publish it labelled with that revision and credited to Ghost Robotics?",
+  "options": [
+    "A) Yes: it is revision ___, publish it with that label",
+    "B) No",
+    "C) Please contact someone else (name or email)"
+  ],
+  "also": [
+    "An official, current exterior model you are happy for us to publish instead would be even better."
+  ],
+  "file": "ghost-robotics-vision-60.followup"
+}

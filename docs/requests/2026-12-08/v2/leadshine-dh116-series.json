@@ -1,0 +1,54 @@
+{
+  "slug": "leadshine-dh116-series",
+  "channel": "email",
+  "maker": "Leadshine",
+  "company": "Leadshine",
+  "to": "store@leadshine.com",
+  "subject": "Permission to publish the DH116 URDF/MJCF files from your download centre — Global Robot Index / 关于 DH116 URDF/MJCF 文件的使用许可",
+  "product": "DH116 dexterous hand",
+  "listings": [
+    {
+      "label": "DH116 on Global Robot Index",
+      "url": "https://globalrobotindex.com/en/robots/leadshine-dh116-series"
+    }
+  ],
+  "source": [
+    "store.leadshine.com/pages/download-center: DH116_URDF_MJCF_Files_2026_4_9.7z",
+    "DH116-L000-A1.urdf and DH116-R000-A1.urdf (17 STL meshes each)"
+  ],
+  "facts": [
+    "The package.xml files declare only `<license>BSD</license>` with author \"TODO\"; the archive has no LICENSE or copyright notice.",
+    "Section 8 of the store Terms of Service says content may not be copied or distributed without prior written permission."
+  ],
+  "question": "May Global Robot Index convert these meshes to a web 3D model and publish it, with Leadshine attribution and the licence text?",
+  "options": [
+    "A) Yes, under these full BSD terms (variant and copyright line): ___",
+    "B) No",
+    "C) Please contact someone else"
+  ],
+  "also": [
+    "Do the \"A1\" left/right files represent the current DH116, or also DH116S and DH2116 (separate products in our directory)?"
+  ],
+  "zh": {
+    "maker": "雷赛智能",
+    "greeting": "您好，雷赛智能团队：",
+    "product": "DH116 灵巧手",
+    "source": [
+      "store.leadshine.com/pages/download-center：DH116_URDF_MJCF_Files_2026_4_9.7z",
+      "DH116-L000-A1.urdf 与 DH116-R000-A1.urdf（各 17 个 STL 网格）"
+    ],
+    "facts": [
+      "package.xml 仅声明 `<license>BSD</license>`，作者为 \"TODO\"；压缩包内没有 LICENSE 或版权声明。",
+      "商店服务条款第 8 条规定：未经书面许可，不得复制或分发内容。"
+    ],
+    "question": "是否同意我们把这些网格转换为网页 3D 模型，并在署名雷赛、附带许可证文本的前提下公开发布？",
+    "options": [
+      "A) 同意，请保留以下完整 BSD 条款（版本与版权行）：___",
+      "B) 不同意",
+      "C) 请联系其他同事"
+    ],
+    "also": [
+      "\"A1\" 左右手文件是否对应当前 DH116，是否也适用于 DH116S 和 DH2116（我们的目录中它们是独立产品）？"
+    ]
+  }
+}

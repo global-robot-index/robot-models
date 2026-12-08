@@ -1,0 +1,31 @@
+{
+  "slug": "hebi-robotics-h-series-actuator",
+  "channel": "email",
+  "maker": "HEBI",
+  "company": "HEBI Robotics",
+  "to": "support@hebirobotics.com",
+  "subject": "Licence for the public hebi-cad H-series files — Global Robot Index",
+  "product": "H-Series Actuator",
+  "listings": [
+    {
+      "label": "H-Series Actuator on Global Robot Index",
+      "url": "https://globalrobotindex.com/en/robots/hebi-robotics-h-series-actuator"
+    }
+  ],
+  "source": [
+    "github.com/HebiRobotics/hebi-cad @ e5e60dcd41c112154abb19b598df7427ae06891a",
+    "A-2488-25-XX_H25_Actuator/A-2488-25-XX.STL"
+  ],
+  "facts": [
+    "Your public repository has the H25 actuator. Its README has no licence or reuse terms, so we have not used the files."
+  ],
+  "question": "Under which terms may we convert and publish the H-series CAD from hebi-cad, with attribution to HEBI Robotics?",
+  "options": [
+    "A) Yes, under this licence: ___ (a line such as \"free to reuse with attribution\" or a LICENSE file is enough)",
+    "B) No",
+    "C) Please contact someone else"
+  ],
+  "also": [
+    "Is the part number suffix \"XX\" in A-2488-25-XX the generic H-Series Actuator, or one specific variant (and which)?"
+  ]
+}

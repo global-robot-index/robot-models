@@ -1,0 +1,33 @@
+{
+  "slug": "ghost-robotics-vision-60",
+  "channel": "email",
+  "maker": "Ghost Robotics",
+  "company": "Ghost Robotics",
+  "to": "support@ghostrobotics.io",
+  "subject": "Vision 60 3D model: revision and permission — Global Robot Index",
+  "product": "Vision 60",
+  "listings": [
+    {
+      "label": "Vision 60 on Global Robot Index",
+      "url": "https://globalrobotindex.com/en/robots/ghost-robotics-vision-60"
+    }
+  ],
+  "source": [
+    "GhostSDK (github.com/SafeRoboticsLab/GhostSDK) @ b67ae68ca1b2b1eab65b6e34e59a1631f6260a24",
+    "ghost_description/urdf/vision60.urdf.xacro"
+  ],
+  "facts": [
+    "Public package, Apache-2.0; it is a V4 base-platform description.",
+    "Rigid frame 980.6 mm long vs 950 mm in the current specification; lower legs, feet and housing differ from the current Vision 60 (5.4C) photos on your site.",
+    "We have not used the V5 files, which we understand are proprietary."
+  ],
+  "question": "Which Vision 60 revision does that V4 description represent, and may we publish it labelled with that revision and credited to Ghost Robotics?",
+  "options": [
+    "A) Yes: it is revision ___, publish it with that label",
+    "B) No",
+    "C) Please contact someone else (name or email)"
+  ],
+  "also": [
+    "An official, current exterior model you are happy for us to publish instead would be even better."
+  ]
+}

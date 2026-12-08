@@ -1,0 +1,31 @@
+{
+  "slug": "petoi-bittle-x-v2-robot-dog",
+  "channel": "github_issue",
+  "maker": "Petoi",
+  "repo": "PetoiCamp/ros_opencat",
+  "title": "Licence of bittle_description meshes and Bittle X (V2) match",
+  "product": "Bittle X V2",
+  "listings": [
+    {
+      "label": "Bittle X V2 on Global Robot Index",
+      "url": "https://globalrobotindex.com/en/robots/petoi-bittle-x-v2-robot-dog"
+    }
+  ],
+  "source": [
+    "PetoiCamp/ros_opencat @ 85962928970ee47f38d53cad56f8e304863a87f5",
+    "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/ (87 STL meshes)"
+  ],
+  "facts": [
+    "The repo's MIT licences (`LICENSE`, and `bittle_description/LICENSE` \"Copyright (c) 2018 Toshinori Kitamura\") look like they cover the URDF generator code; `package.xml` has `<license>TODO</license>`.",
+    "Petoi's printable-part files carry separate non-commercial terms, so we do not want to assume the MIT grant covers your geometry."
+  ],
+  "question": "May the Bittle meshes in `bittle_description/meshes` be converted and shown on a commercial website (free for visitors, attributed to Petoi), and under which licence?",
+  "options": [
+    "A) Yes, under this licence: ___",
+    "B) No (non-commercial use only)",
+    "C) Please contact someone else"
+  ],
+  "also": [
+    "Do these meshes represent the Bittle X V2 body, or the original Bittle?"
+  ]
+}
