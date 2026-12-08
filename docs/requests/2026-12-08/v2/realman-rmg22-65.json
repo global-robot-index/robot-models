@@ -1,0 +1,42 @@
+{
+  "slug": "realman-rmg22-65",
+  "channel": "github_issue",
+  "maker": "RealMan Robotics",
+  "repo": "RealManRobot/Dev_Center",
+  "title": "Licence for RMG22-65 3D model, URDF and STEP files / RMG22-65 三维模型与 URDF 的许可证",
+  "product": "RealMan RMG22-65 gripper",
+  "listings": [
+    {"label": "RMG22-65", "url": "https://globalrobotindex.com/en/robots/rmg22-65"}
+  ],
+  "source": [
+    "RealManRobot/Dev_Center @ 95ce7d63955d73e3d4c26602f2e5f2c5e6adcd13",
+    "endeffector/rmg22_65/3D模型-夹爪本体-RMG22-65-20260625.step, endeffector/rmg22_65/URDF-RMG22-65-20261103.zip"
+  ],
+  "facts": [
+    "The repository has no LICENSE file for these files (README.md is 30 bytes), so we do not know the terms for the STEP and URDF."
+  ],
+  "question": "May we publish a free, converted exterior 3D model of the RMG22-65 from these files, credited to RealMan Robotics, with a link back to your repository?",
+  "options": [
+    "A) Yes, under this licence: ___ (adding a LICENSE file would settle it for everyone)",
+    "B) No",
+    "C) Please contact someone else (name or email)"
+  ],
+  "zh": {
+    "maker": "睿尔曼智能科技",
+    "greeting": "你好，睿尔曼团队：",
+    "product": "RMG22-65 夹爪",
+    "source": [
+      "RealManRobot/Dev_Center @ 95ce7d63955d73e3d4c26602f2e5f2c5e6adcd13",
+      "endeffector/rmg22_65/3D模型-夹爪本体-RMG22-65-20260625.step、endeffector/rmg22_65/URDF-RMG22-65-20261103.zip"
+    ],
+    "facts": [
+      "这些文件在仓库中没有 LICENSE（README.md 仅 30 字节），因此我们不清楚 STEP 和 URDF 的使用条款。"
+    ],
+    "question": "我们能否基于这些文件免费发布 RMG22-65 的转换后外观三维模型，署名睿尔曼并链接回你们的仓库？",
+    "options": [
+      "A) 可以，许可证为：___（在仓库中加入 LICENSE 文件即可一次说明清楚）",
+      "B) 不可以",
+      "C) 请联系其他同事（姓名或邮箱）"
+    ]
+  }
+}

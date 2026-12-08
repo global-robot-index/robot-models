@@ -16422,10 +16422,10 @@
       "name": "RMG22-65",
       "manufacturer": "睿尔曼智能科技（北京）股份有限公司",
       "category": "dexterous-hand",
-      "status": "source_audit_pending",
+      "status": "held_asset_licence",
       "source": null,
-      "blocker": null,
-      "outreach": null
+      "blocker": "Official STEP+URDF in RealManRobot/Dev_Center@95ce7d63 verified, but no licence file; permission requested https://github.com/RealManRobot/Dev_Center/issues/1",
+      "outreach": "https://github.com/RealManRobot/Dev_Center/issues/1"
     },
     {
       "slug": "rml63",
