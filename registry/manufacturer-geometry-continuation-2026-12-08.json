@@ -792,6 +792,76 @@
       "repository_search_complete": true,
       "owner_discovery_complete": true,
       "complete": true
+    },
+    {
+      "manufacturer": "Hubei Kofon Transmission Equipment",
+      "pending_count": 43,
+      "queries": [
+        {
+          "kind": "repository_search",
+          "page": 6,
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Kofon+Transmission%22+urdf+OR+%22Kofon+Transmission%22+description+OR+%22Kofon+Transmission%22+mjcf+OR+%22Kofon+Transmission%22+cad+OR+%22Kofon+Transmission%22+meshes&per_page=100&page=6",
+            "requested_at": "2026-12-08T12:08:24Z",
+            "status": 200,
+            "file": "responses/8bad576b9c8a5c6b4219.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796731765",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Kofon Transmission\" type:org",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Kofon+Transmission%22+type%3Aorg&per_page=100&page=1",
+            "requested_at": "2026-12-08T12:08:26Z",
+            "status": 200,
+            "file": "responses/10eb07ab272aa8d88de0.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796731765",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Kofon Transmission\" type:user",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Kofon+Transmission%22+type%3Auser&per_page=100&page=1",
+            "requested_at": "2026-12-08T12:08:28Z",
+            "status": 200,
+            "file": "responses/a0c216f7421ccf29af51.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796731765",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        }
+      ],
+      "owners": [],
+      "repositories": [],
+      "repository_search_complete": true,
+      "owner_discovery_complete": true,
+      "complete": true
     }
   ],
   "repositories": {
