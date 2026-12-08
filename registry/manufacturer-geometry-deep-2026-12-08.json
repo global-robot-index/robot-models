@@ -16,10 +16,10 @@
   "source_sha256": "1e94ccd0d719b1db4dfb9b9294a88606cb2bbd11378ce77f5d726eb5a3ba29fe",
   "queue_sha256": "fa0ef9438df112a228103e0fcfc4628024363e5c33f172a7d772fb163c23ac0f",
   "steps": {
-    "1_unknown_trees": "complete_with_explicit_residuals",
+    "1_unknown_trees": "complete_zero_residual_unknowns",
     "2_search_pages": "complete_with_explicit_limits",
     "3_aggregators": "complete_with_explicit_limits",
-    "4_cad_portals": "not_started"
+    "4_cad_portals": "complete_with_explicit_limits"
   },
   "unknown_repositories": [
     {
@@ -255578,6 +255578,1381 @@
         "cart_soft_suspension/Readme.md",
         "trisphere_cycle/Readme.md"
       ]
+    },
+    "petoicamp/noncodefiles": {
+      "repository": "PetoiCamp/NonCodeFiles",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/PetoiCamp/NonCodeFiles/commits/HEAD",
+          "requested_at": "2026-12-08T11:57:28Z",
+          "status": 200,
+          "file": "responses/4609b763b6ad85cc5030.json",
+          "sha256": "a61c0acbcf8e0c6d5b312aa5dd6b447cffd7cc4daed874467a269e76cb2b1ad2",
+          "bytes": 5467,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4388",
+            "x-ratelimit-reset": "1796731186",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/PetoiCamp/NonCodeFiles/git/trees/1e9c260e547c1973a64b0dfab10032c93ff1393c?recursive=1",
+          "requested_at": "2026-12-08T11:57:29Z",
+          "status": 200,
+          "file": "responses/cec9e30dddcabd2ad075.json",
+          "sha256": "72dc2e14b1389c94c0ba69af97a8f8014f4c8712187e592bff2f40d649445102",
+          "bytes": 46830,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4387",
+            "x-ratelimit-reset": "1796731186",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "1e9c260e547c1973a64b0dfab10032c93ff1393c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 160,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "stl/Bittle & BittleX/BittleBeetleHorn/1Base.stl",
+          "git_blob": "33d8655346079c5a47093b6e5dae7d02db13a80f",
+          "bytes": 1299484
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleBeetleHorn/2Cover.stl",
+          "git_blob": "4343fbd88d10dc10274edf28b35d54c23a555493",
+          "bytes": 465484
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleBeetleHorn/3horn.stl",
+          "git_blob": "77996fda6830870d5259325235ace797528ee628",
+          "bytes": 3541584
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleBeetleHorn/4servoArm.stl",
+          "git_blob": "c4d620f1b27c4f2a7a7fcf9dcd1d86f54e044599",
+          "bytes": 319784
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleCover/Bittle_Cover.stl",
+          "git_blob": "125c977b6f70e08887439fe459b6c412e53afbef",
+          "bytes": 3159784
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleCover/Bittle_Cover_with_hole_for_Pi.stl",
+          "git_blob": "d8021af1f7f96ab17834c3e681af64b45f360bd8",
+          "bytes": 3162984
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleFoxHead/fox.stl",
+          "git_blob": "7b9958ca1f60d274aae6959368e0381f8ec5e25f",
+          "bytes": 2777984
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleHighbarHooks/HighbarHook-reverse.stl",
+          "git_blob": "d571245ec1d8a95250f17b9b0f2dc028302deed0",
+          "bytes": 127084
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleHighbarHooks/HighbarHook.stl",
+          "git_blob": "6c908e9da5dd96eecd16930de5654e2e443cb2b8",
+          "bytes": 125684
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleHighbarHooks/hookRegular2mm.stl",
+          "git_blob": "68bc962ba30b65bb2ccb4c2003cf890cafc534c6",
+          "bytes": 1588484
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleLegoCover/bittle lego cover.stl",
+          "git_blob": "4e50c173518525002f11a924be0848d83d741f3e",
+          "bytes": 657884
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleLegoCover/lego test block 2x2.stl",
+          "git_blob": "1c1096994554c925e9685b7459baa1079e798937",
+          "bytes": 25484
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleNeckLock/StrongLock/0StrongLock.stl",
+          "git_blob": "9af099961e30922031b0d21b5c3b45ccef06e31a",
+          "bytes": 353584
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleNeckLock/StrongLock/1StrongLock.stl",
+          "git_blob": "d3b2d9989604deac7db54196fdf11e97a1b70ca1",
+          "bytes": 778784
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleNeckLock/StrongLock/allInOne.stl",
+          "git_blob": "052c0c816b2944695d3cf8e388cba8d72349af81",
+          "bytes": 954084
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleNeckLock/StrongLock/neck.step",
+          "git_blob": "52d1f51eb5b8a144a1a4da627d4ef6f3de845570",
+          "bytes": 1301831
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleNeckLock/StrongLock/neck.stl",
+          "git_blob": "871f198bebc77b21e14c5ac9b187c859b7630bac",
+          "bytes": 699884
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleNeckLock/neckLockLarge.stl",
+          "git_blob": "6e056fe5e6970927fd1f5dcec71f1a80065d529d",
+          "bytes": 1689884
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleNeckLock/neckLockSmall.stl",
+          "git_blob": "2a556c820634a272d4020094c34d8bf1e46c2f6e",
+          "bytes": 2564984
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleNeckLock/neckLockSmall_reoriented.stl",
+          "git_blob": "80a64296b5ec552f03bf9430d1666effc458945c",
+          "bytes": 13358038
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleStand/standWithCalibration.stl",
+          "git_blob": "6ecaee6571f6ff1db2ede4279ccabafccab6b1c8",
+          "bytes": 3251984
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleWideFeet/files/BittleFeetV2.stl",
+          "git_blob": "c2940897c6859bccb3527280df26282bed1965d0",
+          "bytes": 1145520
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_BatteryCase.stl",
+          "git_blob": "561ecbdba94c72e86c75309cb75228a3f223d98b",
+          "bytes": 4352484
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_BatteryLid.stl",
+          "git_blob": "98fc7dd62cfc72b7d3281439683bb3b23bed15e6",
+          "bytes": 380284
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_BatteryTrack.stl",
+          "git_blob": "7871ff9cbff438563daebf00e10f504942091dee",
+          "bytes": 2188284
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_FrontPlate.stl",
+          "git_blob": "739ed5d7eb15e06531402ad8d422cc580e62e5ba",
+          "bytes": 2810984
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_HeadGroup.step",
+          "git_blob": "c5bb29afdc8ea06bd5be165db6b699e67d7a0e26",
+          "bytes": 8709664
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_HeadTwoParts.stl",
+          "git_blob": "842d8a06cec17c0e8fe3109e75cd6c25a9a3df21",
+          "bytes": 23161984
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_SideShoulder.stl",
+          "git_blob": "0c468aea5c9fa7ed0d897676424571d993e57e2d",
+          "bytes": 1103384
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_VL53L_Series_ToF_Distance_Sensor_Mount/Bittle_VL53L_Series_ToF_Distance_Sensor_Mount_v1.06.stl",
+          "git_blob": "57a715e31b90de36c2a160331e9f5b98e61a6785",
+          "bytes": 29884
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_bone/Bittle_bone.stl",
+          "git_blob": "740a2e26e23a9d3cf29b57db603876cc85f4363e",
+          "bytes": 2730884
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_headChin.stl",
+          "git_blob": "ac56f7bf852a247df3d6d646b3264e88882a536e",
+          "bytes": 3058484
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_hookForCarryingCargoUnderBelly.stl",
+          "git_blob": "70e6c0e335f59795250a84ad4c300641ab024ad6",
+          "bytes": 2314884
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_magToe.stl",
+          "git_blob": "305dc7abe8cd5cf266a584fa9bf71b8bed51351e",
+          "bytes": 815184
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_neck.stl",
+          "git_blob": "f0b13e012a0defe90096d334f851f3355c5d8979",
+          "bytes": 283384
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_shank.stl",
+          "git_blob": "cc8958724ea26c365c520fdfe7e8febfbbf57453",
+          "bytes": 1289084
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_tail.stl",
+          "git_blob": "76f3688d9456ae4a628f04676258c806cfa9c102",
+          "bytes": 3377484
+        },
+        {
+          "path": "stl/Bittle & BittleX/Bittle_thigh.stl",
+          "git_blob": "24866f6c1ba71eee98c637cc0e9172aa48ad1940",
+          "bytes": 1002984
+        },
+        {
+          "path": "stl/Bittle & BittleX/RaspberryPiStandOff/Pi3A_standOff.stl",
+          "git_blob": "3b4f7f721e540d5a60aa756fda23d4061fc4db65",
+          "bytes": 1352984
+        },
+        {
+          "path": "stl/Bittle & BittleX/RaspberryPiStandOff/Pi_StandOffRegular.stl",
+          "git_blob": "e92f9083e1e491686296de9947491f9e1fa2e463",
+          "bytes": 9015684
+        },
+        {
+          "path": "stl/Gadgets/AiVisionCameraCase/AiCamera250116-down.stl",
+          "git_blob": "d1db577f89cfc272556cf607e994683474e9e1ec",
+          "bytes": 232284
+        },
+        {
+          "path": "stl/Gadgets/AiVisionCameraCase/AiCamera250116-up.stl",
+          "git_blob": "0b7a47e7ccdaabd362cbe551093374bec13aa494",
+          "bytes": 421084
+        },
+        {
+          "path": "stl/Gadgets/MuIntelligentCamera_mount.stl",
+          "git_blob": "349f2bc84c98f626b051ebe4695ba8d4c0cc3b94",
+          "bytes": 482684
+        },
+        {
+          "path": "stl/Gadgets/PetoiRobot.stl",
+          "git_blob": "23a1bc71072afa05a9fc107346f8dead8eeee2ef",
+          "bytes": 312584
+        },
+        {
+          "path": "stl/Gadgets/springInstaller.stl",
+          "git_blob": "821b021cd3406a92fb43e7b218f69c16a279a7b4",
+          "bytes": 978884
+        },
+        {
+          "path": "stl/NybbleQ/Ny Fdm tail.stl",
+          "git_blob": "1c403557c7420a9201c39a921ea7023275dc7df4",
+          "bytes": 4007384
+        },
+        {
+          "path": "stl/NybbleQ/backShell.stl",
+          "git_blob": "8bf624733141e9d456f21d9354b5bc7e8101d6c6",
+          "bytes": 4511584
+        },
+        {
+          "path": "stl/NybbleQ/bafix.stl",
+          "git_blob": "b6dd8d5a402a48c07b4f6b0253ced6d9c96335d8",
+          "bytes": 2673884
+        },
+        {
+          "path": "stl/NybbleQ/base.stl",
+          "git_blob": "472ef0831789a53e7a8d201c8b6eb1069068870c",
+          "bytes": 5378764
+        },
+        {
+          "path": "stl/NybbleQ/leg.stl",
+          "git_blob": "c3ccb6702eacc0187c16ccad137cb28822d83601",
+          "bytes": 4376184
+        },
+        {
+          "path": "stl/NybbleQ/neckDown.stl",
+          "git_blob": "bcdf8b1bc533e70284303ed207c835367ba2deed",
+          "bytes": 1026784
+        },
+        {
+          "path": "stl/NybbleQ/nose.stl",
+          "git_blob": "58b8f57e2a42b6f5203ecf6a30502ca186a680b1",
+          "bytes": 2519584
+        },
+        {
+          "path": "stl/NybbleQ/shoulder.stl",
+          "git_blob": "d7fb7c7eee3939914e292dbfc49cdfc130d2c7b1",
+          "bytes": 3363384
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_Belly/Nybble_BellyForBittleBattery.stl",
+          "git_blob": "9a969add211dcce807c271d682189813924959c4",
+          "bytes": 414284
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_Belly/Nybble_BellyForBittleBatteryAndVoice.stl",
+          "git_blob": "c8da920a947068ed8ad82e73bf4cce33df3ac000",
+          "bytes": 629884
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_Shank.stl",
+          "git_blob": "c2cd0c5a82d950a5d0b4ffb013ca7f87cff5bee0",
+          "bytes": 114084
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_ThighSurface.stl",
+          "git_blob": "901ba18af38bf85220bd22667cde9b6101f60312",
+          "bytes": 532084
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_ThighTrack.stl",
+          "git_blob": "4cb526a31fc6e2c23a76ddacdb04c0f0de683365",
+          "bytes": 948284
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_base.stl",
+          "git_blob": "215c424d2080a3d141fc3dbc1be0af55fdc67f02",
+          "bytes": 191284
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_chin.stl",
+          "git_blob": "0f89050c97bf32ab40286595b04d679ec7ca3892",
+          "bytes": 48284
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_ear.stl",
+          "git_blob": "08e3b309415e9e9a1898722e4259a8f39c4bacd9",
+          "bytes": 125684
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_eye.stl",
+          "git_blob": "acac8222585c5ffda040699efe7089f4ecd932a3",
+          "bytes": 171884
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_headAxis.stl",
+          "git_blob": "fbd32a6a34f844ffbe42ad0b43ba64b0cd324aeb",
+          "bytes": 475884
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_midNose.stl",
+          "git_blob": "e7e466423aba853f0cd2eb64ee2a4f41978d1831",
+          "bytes": 133684
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_mouth.stl",
+          "git_blob": "eeeca242f9b99e5366a88d2b6f4f367aa76c9e85",
+          "bytes": 502284
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_neck.stl",
+          "git_blob": "410a46fdce1f00aa1e8358a8dc304414f426043e",
+          "bytes": 93484
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_neckLock.stl",
+          "git_blob": "edffc62f157e0ab73d326f2509ecaa902e48cdce",
+          "bytes": 43084
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_ring.stl",
+          "git_blob": "6a2a3f9e29e613e44dd4927b70bfd2f77526ffa3",
+          "bytes": 140084
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_spine.stl",
+          "git_blob": "71762c1574fbb70ae783d20231f78276e5b5be62",
+          "bytes": 51684
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_tuner.stl",
+          "git_blob": "74c0cb5a6bf3b861cab1700e8634fd2e8e32aeb1",
+          "bytes": 433384
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_xPlate.stl",
+          "git_blob": "b88264ecdebc6d4587c04ed49e375912747f14d6",
+          "bytes": 82784
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_xPlateForPi.stl",
+          "git_blob": "5e802a042d5170a80cf7773c0982ae3c8eb4dd92",
+          "bytes": 79784
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_xPlate_1hole.stl",
+          "git_blob": "24bf46958b4f684393acca3dde1a19f8b7fab95a",
+          "bytes": 79484
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_y1.stl",
+          "git_blob": "66957641fe4ce1c8c5b9bd3449033645cadde997",
+          "bytes": 110684
+        },
+        {
+          "path": "stl/NybbleWood/Nybble_y1Pi.stl",
+          "git_blob": "db0914098a4da2f63eeee316cc6329079d3a80bc",
+          "bytes": 95484
+        }
+      ],
+      "license_paths": [
+        "stl/Bittle & BittleX/BittleWideFeet/LICENSE.txt"
+      ],
+      "readme_paths": [
+        "stl/Bittle & BittleX/BittleBeetleHorn/readme.md",
+        "stl/Bittle & BittleX/BittleFoxHead/readme.md",
+        "stl/Bittle & BittleX/BittleLegoCover/Readme.md",
+        "stl/Bittle & BittleX/BittleNeckLock/StrongLock/ReadMe",
+        "stl/Bittle & BittleX/BittleNeckLock/readme.md",
+        "stl/Bittle & BittleX/BittleWideFeet/README.txt",
+        "stl/README.md"
+      ]
+    },
+    "petoicamp/ros_opencat": {
+      "repository": "PetoiCamp/ros_opencat",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/PetoiCamp/ros_opencat/commits/HEAD",
+          "requested_at": "2026-12-08T11:58:12Z",
+          "status": 200,
+          "file": "responses/84749ec8878b69bef0d9.json",
+          "sha256": "1ec30adadb3c4bbed53b08782a65bc332a32531da000c39051f6e167f2310c38",
+          "bytes": 25105,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4386",
+            "x-ratelimit-reset": "1796731186",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/PetoiCamp/ros_opencat/git/trees/85962928970ee47f38d53cad56f8e304863a87f5?recursive=1",
+          "requested_at": "2026-12-08T11:58:13Z",
+          "status": 200,
+          "file": "responses/a121671e9d56563ec96d.json",
+          "sha256": "eb036f8a399ac437602ec3cd8a34cbe00fef28e8dbce060261a1415531767741",
+          "bytes": 88032,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4385",
+            "x-ratelimit-reset": "1796731186",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "85962928970ee47f38d53cad56f8e304863a87f5",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 276,
+      "submodules": [
+        "serial"
+      ],
+      "geometry_files": [
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/a_1.stl",
+          "git_blob": "af72cdb0eba90f970550f25085f3897627b5c257",
+          "bytes": 21084
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/b__1.stl",
+          "git_blob": "808b1ffc5586923c4d7b30541836794b7bb7a208",
+          "bytes": 33084
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/base_link.stl",
+          "git_blob": "d826b8b0a626061300747576a886c4e950a53809",
+          "bytes": 1159684
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/battery_1.stl",
+          "git_blob": "00d56878b681324f29585faf4f5755f6cf67b819",
+          "bytes": 1043484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_1.stl",
+          "git_blob": "ccef3707374cf67ddef1917a95500e3756117f49",
+          "bytes": 26084
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_neck__1.stl",
+          "git_blob": "3ea3fc3f22036c1be4155ce5f022995ca313d92b",
+          "bytes": 119684
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_thlf_1.stl",
+          "git_blob": "bd12cf000cbc356420a0d412b6e992b93d10353e",
+          "bytes": 758984
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_thlr_1.stl",
+          "git_blob": "7e8816b158c81b2e443ddd67749a5dc93b69f75b",
+          "bytes": 758984
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_tholf_1.stl",
+          "git_blob": "52a6105e1c2dfa5568767364b258da17456ebd77",
+          "bytes": 758484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_tholr__1.stl",
+          "git_blob": "edd13e3d7510dc505750c3f086527671e014ab31",
+          "bytes": 758484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_thorf_1.stl",
+          "git_blob": "065b2a575ae5e8f8a61b7555a0f4397bc2a71a6c",
+          "bytes": 758484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_thorr_1.stl",
+          "git_blob": "b58db1b0395eee16c0c888cb2b65f947589fb5ce",
+          "bytes": 758484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_thrf__1.stl",
+          "git_blob": "65e6609d4aa1e8f74840fe19eb22b31de4119426",
+          "bytes": 758984
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/c_thrr_1.stl",
+          "git_blob": "cd98e7eedf8d4acd4983a7070c50aa5a2015ff90",
+          "bytes": 758984
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/cover_1.stl",
+          "git_blob": "a25c45ce325a8a26cadb7577e84d351531c3a591",
+          "bytes": 1009084
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/d_1.stl",
+          "git_blob": "5496b1497f3793230316271dd3d027786edd1083",
+          "bytes": 31884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/e_1.stl",
+          "git_blob": "26e5ae782ed8002cd3e4929977c78600497f2e98",
+          "bytes": 9884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/f_1.stl",
+          "git_blob": "294bad3f3abbcce17ae3f9bb57c83a6113335169",
+          "bytes": 17484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/front__1.stl",
+          "git_blob": "1bef8da7b57e2b69a40f091c015e292f3ff43232",
+          "bytes": 507384
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/g_1.stl",
+          "git_blob": "47740b1641318ddbd661b9312aa91636bfd66def",
+          "bytes": 21084
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/h__1.stl",
+          "git_blob": "4ba1c839907c7feb4f71c8f5882075eb8066f67b",
+          "bytes": 33084
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/head__1.stl",
+          "git_blob": "52c06e9183d5d5268f27d0d2d2f96350ac71dd7a",
+          "bytes": 1023784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/i_1.stl",
+          "git_blob": "eaea6d7dfcd9445d7e9a18944a4d0011a4f1c81e",
+          "bytes": 26084
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/j__1.stl",
+          "git_blob": "5678aa6832328bdb73f4a916648a8e323954c01b",
+          "bytes": 31884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/jaw_1.stl",
+          "git_blob": "52ccbd0d8b0c3abfba7c0c5bb0b6818bbd54b5c2",
+          "bytes": 616084
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/k_1.stl",
+          "git_blob": "3863adc9256aa44dc7fbc390f230e9ffe9f0b2ac",
+          "bytes": 9884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/l_1.stl",
+          "git_blob": "f7edbd0c548033e21041041531509d027b7c81a0",
+          "bytes": 17484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/logo_1_1.stl",
+          "git_blob": "1cfab20b812c3b0bc1b41aba2518159c00265416",
+          "bytes": 25484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/logo_2_1.stl",
+          "git_blob": "995d7eacc1df736859be18be0a3d556b24a6d733",
+          "bytes": 38484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/logo_3_1.stl",
+          "git_blob": "97951a9d6e981b8c9d2eedbdbea5ba59c4d555f2",
+          "bytes": 47884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/logo_4_1.stl",
+          "git_blob": "e924f7f42b74d44ba3c490af163d88f7fbb0c1c1",
+          "bytes": 15884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/logo_5_1.stl",
+          "git_blob": "3e98cfa66a25a2e62c6898b2dc0def51f545cfb5",
+          "bytes": 63884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/rear__1.stl",
+          "git_blob": "20d72f0e47720f7f65aeba9771960f833bafd0c7",
+          "bytes": 507384
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_10_1.stl",
+          "git_blob": "cee47d93f9bbcd4d87c0db71ca9f0f6c7c24725c",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_11_1.stl",
+          "git_blob": "821107f060a07d0547e4d1710047207dbf3c9bcb",
+          "bytes": 740284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_12_1.stl",
+          "git_blob": "7906eccf61b723e59bbbf644af9f0662b774487c",
+          "bytes": 740284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_13_1.stl",
+          "git_blob": "18db9eaec07a56198ad793b41c7ea744afe925b3",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_14_1.stl",
+          "git_blob": "4d5c48121bc0988179b44407930e9cfd7dbd0dc6",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_15_1.stl",
+          "git_blob": "a9f99dd1be7778b52c47faf9cc395ca460cacee4",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_16_1.stl",
+          "git_blob": "1bbd397a1d53eec0f94b0722df483237a829484a",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_17_1.stl",
+          "git_blob": "48b06605f6d07019b9cd1e26968a48d49d9d9996",
+          "bytes": 727784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_18_1.stl",
+          "git_blob": "e5aeb36c4dce5f87bbb16e51954541de8380c787",
+          "bytes": 762484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_19_1.stl",
+          "git_blob": "a1f3d95584af72384e40da6f5d47fb17504fe638",
+          "bytes": 740284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_1_1.stl",
+          "git_blob": "291a554d09bdfac4c71277d404424e182691c16a",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_20_1.stl",
+          "git_blob": "59bab27fd4626012017152f7b83c2462f78a6803",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_21_1.stl",
+          "git_blob": "072be271c00df2548ac726f3b2517fa2132f2673",
+          "bytes": 727784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_2_1.stl",
+          "git_blob": "e7875e608fd6bb678d97e08c0467b9edd02f4114",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_3_1.stl",
+          "git_blob": "9bbdfd2d460174b6173aca80ce1de42f0d927cc1",
+          "bytes": 740284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_4_1.stl",
+          "git_blob": "d60e10501b6b51e25c7e668c934148c7381db9f3",
+          "bytes": 779984
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_5_1.stl",
+          "git_blob": "6ec059047ccbf71831e03dbc894c1e831b21de9f",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_6_1.stl",
+          "git_blob": "84f4cbe3c377a428bd48f725ce930f3989fae651",
+          "bytes": 750784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_7_1.stl",
+          "git_blob": "18d9a3109864e509bf2e95a2a15c5d9999b7c103",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_8_1.stl",
+          "git_blob": "753d2d0e452603bd740d909e658b8e712e914c54",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screw_9_1.stl",
+          "git_blob": "4e05fb318ca810479a68d0f34a894e0b00330cae",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screwm_1_1.stl",
+          "git_blob": "b5205578341552207f9a9b4d30b2bf461debe3b5",
+          "bytes": 746284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screwm_2_1.stl",
+          "git_blob": "496641d5a595dff2a6078a4030f8490b7f6f90c6",
+          "bytes": 746284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screwm_3_1.stl",
+          "git_blob": "2a40e01e3538372a05d95073e57a600952172599",
+          "bytes": 751184
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screwm_4_1.stl",
+          "git_blob": "61688e9e1aafb57ae588be1dec9508c53c002785",
+          "bytes": 751184
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screwm_5_1.stl",
+          "git_blob": "339253eed2ea1525eaca9351ad484703305a2850",
+          "bytes": 751184
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screwm_6_1.stl",
+          "git_blob": "6ee4798d02df43f3396d1434ecc53773e71a4efd",
+          "bytes": 751184
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screwm_7_1.stl",
+          "git_blob": "5979b5cc02183bbddb558f85854a43d24ebfbb24",
+          "bytes": 746284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/screwm_8_1.stl",
+          "git_blob": "9c4c61759440c15ea358a283bb9f105b26bffc7c",
+          "bytes": 746284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/servo_lfs_1.stl",
+          "git_blob": "16dc932135b10a3fdcfb39cf9846ce439160bed5",
+          "bytes": 25884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/servo_lrs__1.stl",
+          "git_blob": "0dd7cc386d678b39fc8d105b1989cebe94caeac0",
+          "bytes": 25884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/servo_neck__1.stl",
+          "git_blob": "0260923598d4b7b77fb32e2c3f0c3d66f2c43315",
+          "bytes": 25884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/servo_rfs_1.stl",
+          "git_blob": "5925fb9239a487666e5b350ae2c27e7f2e7d16a5",
+          "bytes": 25884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/servo_rrs__1.stl",
+          "git_blob": "61d787b89c62a479fb4c8de7406c68290e12a09e",
+          "bytes": 25884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/servos_lf_1.stl",
+          "git_blob": "b0c886c55811d7389992cc57fda59d2a6dee583b",
+          "bytes": 27484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/servos_lr_1.stl",
+          "git_blob": "c8d26ed66a9604a87931300f50cdc432b50ee06d",
+          "bytes": 27484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/servos_rf_1.stl",
+          "git_blob": "8b7de4a7617bc1355aa45f29cbe1c3119977d30e",
+          "bytes": 27484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/servos_rr_1.stl",
+          "git_blob": "273e308b20e60600e4db97a2b3944cbaa9c4c7fa",
+          "bytes": 27484
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/shank_lf_1.stl",
+          "git_blob": "a46d9a7d19601053b7de41d0d9284503f2ccf806",
+          "bytes": 333684
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/shank_lr_1.stl",
+          "git_blob": "54ab963b4ecd234e8cc395b5f3f4ade34f69e5c7",
+          "bytes": 333684
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/shank_rf_1.stl",
+          "git_blob": "fdeda0b986ae386b497c2f6e6a7227e3926acc04",
+          "bytes": 333684
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/shank_rr_1.stl",
+          "git_blob": "23b85b21b559fa0bc9466660b77b5eeb7b3c080d",
+          "bytes": 333684
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/th_lf_1.stl",
+          "git_blob": "b9e6cd6429c8b9418c9d25c6b485c95b093f6fde",
+          "bytes": 258784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/th_lr__1.stl",
+          "git_blob": "8f241ba83c465dcd276be0dcdf0d2f7ae57e86e6",
+          "bytes": 258784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/th_rf_1.stl",
+          "git_blob": "a92f2d7836fc55a1964b7bf2428fe53912e9faa8",
+          "bytes": 258784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/th_rr_1.stl",
+          "git_blob": "35ad6712b1ee91879d4b153593e35ab147b78ce3",
+          "bytes": 258784
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/tho_lf_1.stl",
+          "git_blob": "f0414cc7717a5ed3efefafbdc3a70da0683b82a6",
+          "bytes": 258884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/tho_lr_1.stl",
+          "git_blob": "109b69f1ce74d481f10856a906540d04fdab5096",
+          "bytes": 258884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/tho_rf__1.stl",
+          "git_blob": "545d135e83388932e33489d8e0396a6fcd8bfb43",
+          "bytes": 258884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/tho_rr_1.stl",
+          "git_blob": "854a2cb3bbfce7c47fcacac475647697298b4f85",
+          "bytes": 258884
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/tube__1.stl",
+          "git_blob": "22bce555575f36e564a300acf354b913190e6075",
+          "bytes": 287284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/tube_lf_1.stl",
+          "git_blob": "6f9f7f28c6447a29579e196b3ffa95ac50917d7e",
+          "bytes": 287284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/tube_lr_1.stl",
+          "git_blob": "8b4851de5057e06df159784bec6f26db9839a569",
+          "bytes": 287284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/meshes/tube_rr_1.stl",
+          "git_blob": "d2a96b9ae83cd948305609fe3c94653825342a7a",
+          "bytes": 287284
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/urdf/bittle.xacro",
+          "git_blob": "9e3cecbefaefa78350a9b50806b5d3af338df416",
+          "bytes": 78656
+        },
+        {
+          "path": "petoi_ROS_model_docs/bittle_ros/bittle_description/urdf/materials.xacro",
+          "git_blob": "b52c6f9e182fda9ec7ce0c2245c0583b9e866b4e",
+          "bytes": 180
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/base_link.stl",
+          "git_blob": "cdde8b33705504c28dedcb1a90473d209154ed72",
+          "bytes": 1318484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/battery_1.stl",
+          "git_blob": "2fa54f3dd4fb5790243c488a5f1abe8c056a800c",
+          "bytes": 44484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/head__1.stl",
+          "git_blob": "8c4834aa3bf8dc63a65c3f494f29a4aaf50de5b3",
+          "bytes": 282484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_10_1.stl",
+          "git_blob": "65bc0b01d52ee75aca0bea5c48cda8e6ed4bfbc5",
+          "bytes": 605684
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_1__1.stl",
+          "git_blob": "2d1c287e9457ce6fe1fd1a2279014561a6900ede",
+          "bytes": 1167884
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_2__1.stl",
+          "git_blob": "d2dded8b348179f6f86072bf39cf5d4fd404cc77",
+          "bytes": 1151484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_3_1.stl",
+          "git_blob": "b90f2e98769fdf3ae7b209ebdafcef491f7fd785",
+          "bytes": 1167884
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_4_1.stl",
+          "git_blob": "1b8d846eb801db60895771b2567cfaa8295cbbee",
+          "bytes": 1151484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_5_1.stl",
+          "git_blob": "9418090e30775c1b53b5f694cce1cc708d894c49",
+          "bytes": 1124784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_6_1.stl",
+          "git_blob": "771dab603c3a2f26575f01cf3f717297e20c4dff",
+          "bytes": 1194784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_7__1.stl",
+          "git_blob": "e910db6986983e63495b9242906bb07ff63bc460",
+          "bytes": 1194784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_8_1.stl",
+          "git_blob": "4dc83d5da44a550aeee1173421566ef25cf83fb4",
+          "bytes": 1124784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/horn_9_1.stl",
+          "git_blob": "20f43aa4388021c4c534332878b3be1d3e9fafe9",
+          "bytes": 546484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/neck__1.stl",
+          "git_blob": "5c3102685528b89b00fa4f9e7cff4bed86738018",
+          "bytes": 107684
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/neck_horn_1.stl",
+          "git_blob": "831dd3c690b1f214e8347a0f5793be154017ecb8",
+          "bytes": 332084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/pcb__1.stl",
+          "git_blob": "1fa97243cd14a29137d43cb9366c76eb7687fe03",
+          "bytes": 888284
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screw_8_1.stl",
+          "git_blob": "caddbdab6c4827a560199cd759d5208acdeef815",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screw_9_1.stl",
+          "git_blob": "1fb0ee1118848ce3d82b1c92fb48a4775d066311",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screw_bat_1.stl",
+          "git_blob": "34bb9a4004543b980ce2c124453c021df40447b6",
+          "bytes": 558784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screw_batt_1.stl",
+          "git_blob": "d360b4f43eb6015d6eb2f4b51c58c94a6b5c0e57",
+          "bytes": 558784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screw_head_2.stl",
+          "git_blob": "8e7e93f5c31d0481f26b264d5b80f0f319970ea8",
+          "bytes": 587784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screw_headd__1.stl",
+          "git_blob": "daf0335c566ef7a714dc1e0bb7137148988a5b40",
+          "bytes": 587784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screw_neck_1.stl",
+          "git_blob": "e40dd5dcb9aedb0e2190b0023ec432732f6f2cf7",
+          "bytes": 535384
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screw_neckk_1.stl",
+          "git_blob": "f412c91714599dda140bfba8379ec044bd96bd9b",
+          "bytes": 535384
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_10_1.stl",
+          "git_blob": "cca6834e17784f07c2dee38d676fc640bef38809",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_11_1.stl",
+          "git_blob": "bcdffbbdcae710bb5e816fc771fda716bddbe2b4",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_12_1.stl",
+          "git_blob": "d029a976f536e9dc29c96625486387855203fc2e",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_13_1.stl",
+          "git_blob": "3a6663f89103b0146fa69058f35f23aefe2d5f4b",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_14_1.stl",
+          "git_blob": "352930f092e560a4c60df36317af7f33be92d823",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_15_1.stl",
+          "git_blob": "eda35889e6bb5d52ca7e9c9d2eb6cecd8a4dc65b",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_16_1.stl",
+          "git_blob": "95ce71f15d03a342c78bf1e44103a2cef078d7da",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_17_1.stl",
+          "git_blob": "2edf935a415352c28b6520b7b19f3eb0a2ea8d47",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_18_1.stl",
+          "git_blob": "293a04d205e1de23de4c02582f4d934594df1d10",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_19_1.stl",
+          "git_blob": "11e73f8b50331567b33221aa8d27bcfd3672f62e",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_1_1.stl",
+          "git_blob": "2676d39dce56e0f5b7a8a535f056352a418cd823",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_20_1.stl",
+          "git_blob": "9454eea49fc8967f0b507bc95ded4965894be15d",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_21_1.stl",
+          "git_blob": "9abcb792b360e6cb488c1e91ffd2c2a3b18c52b7",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_22_1.stl",
+          "git_blob": "ac51199877d1d8e6232d2509ffad39b334555760",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_23_1.stl",
+          "git_blob": "1f3fc4b4fe34d72a7acce77cf11bde1c99b2673c",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_24_1.stl",
+          "git_blob": "bbd87a8f9a0e9a6942320012e511796212f7c5ef",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_2_1.stl",
+          "git_blob": "5e82bb025021a0a18df5a4e30b21fd0b82f45ce2",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_3_1.stl",
+          "git_blob": "e08017c6d155ac68879abf66f5f17d23159d7801",
+          "bytes": 699084
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_4_1.stl",
+          "git_blob": "5df2e898fb1f2a958c7e0b0758b4e12bb5bf2fd8",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_5_1.stl",
+          "git_blob": "eca85965a6c0ecb48cf060bc5384f992d3037923",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_6_1.stl",
+          "git_blob": "1d949afbc17930ad9df1d3a4bee5f0a37667e65a",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_7_1.stl",
+          "git_blob": "8c46b64301080adc75d09fcce10b5e5d0a1fd424",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_8_1.stl",
+          "git_blob": "2e098f94ed4699dabdd33150575e2ebade9c3e6b",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwb_9_1.stl",
+          "git_blob": "5c56fdf2d0f68847063449d79354da023d44b5c0",
+          "bytes": 708584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_10_1.stl",
+          "git_blob": "6c19a7a072975d6f504b0b5e94e195a3d7dff0c8",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_11_1.stl",
+          "git_blob": "3ac9267c90ea17435418464f5c9160d4b3adbe32",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_12_1.stl",
+          "git_blob": "35aa76c17bb49eed70c271faca789ce736f83dea",
+          "bytes": 728584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_13_1.stl",
+          "git_blob": "8f80334c590527bbb13d2ee457c4fb61086dde2f",
+          "bytes": 731784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_14_1.stl",
+          "git_blob": "e40ab9e261dc193928b4dc823c39948c1b6076ae",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_15_1.stl",
+          "git_blob": "1a358b0b463dbda8bbbfd77f052471765ea2fabf",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_16_1.stl",
+          "git_blob": "f175c0caa66e67acb4a6b8d8dbd887f15c28da85",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_17_1.stl",
+          "git_blob": "f2c5c53fbdb0e79ab9ec42f7f61481cedab50929",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_18_1.stl",
+          "git_blob": "89dd8ac6179ed16dc0f447d7ffb9366f87e2d2ad",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_19_1.stl",
+          "git_blob": "2fb272d8b969b10382d1f93a8cc1135a28115b67",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_1_1.stl",
+          "git_blob": "3b4a9eb0b98a36f740ad6d32c98934e2588680ab",
+          "bytes": 728584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_20_1.stl",
+          "git_blob": "5ee50d9e017a291b10a987072d10d025c6ce18e1",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_21_1.stl",
+          "git_blob": "cfaff896bb6caf9fe9726eff8799285ff5d2a886",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_2_1.stl",
+          "git_blob": "38adc16040817bae127a01c7c9d522d6989c4bfd",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_3_1.stl",
+          "git_blob": "defd099de4188868094377684476f38c2d37905e",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_4_1.stl",
+          "git_blob": "f66fce18feff34442088f6af9c6c5e6c57cd42f3",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_5_1.stl",
+          "git_blob": "b447932bf71ed86b04c09e323762993d4d4ac848",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_6_1.stl",
+          "git_blob": "fa9b26c245f4e66b91a2c872f68fff68c8ac7ebf",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/screwr_7_1.stl",
+          "git_blob": "e0e19d412122672a272b4776ec33eae5323fbffa",
+          "bytes": 738784
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_head__1.stl",
+          "git_blob": "87224683dabfa405412c644368b604fa62d58ecb",
+          "bytes": 41684
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_lfs__1.stl",
+          "git_blob": "53c6a6538c85542976cdf86ddaf9d08889f4d1a5",
+          "bytes": 39184
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_lft_1.stl",
+          "git_blob": "d044005db376efe8f9457dbdd7b23f11f24c5073",
+          "bytes": 39484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_lrs__1.stl",
+          "git_blob": "ef17f886ebc3fbd421056c7884c17e94a32e9e91",
+          "bytes": 39184
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_lrt__1.stl",
+          "git_blob": "522da7b70c6a69e1044a4a0cb872f96eccba9fec",
+          "bytes": 39484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_neck__1.stl",
+          "git_blob": "8d7605f790d3424a8b9ebc87dc430b9f46e3de53",
+          "bytes": 39584
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_rfs__1.stl",
+          "git_blob": "998d6fee14e00d21722a3a81e1592d6d9a167ebf",
+          "bytes": 39184
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_rft_1.stl",
+          "git_blob": "d397e5863412a0723d469316e9e4f2ac0d6e7c27",
+          "bytes": 39484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_rrs__1.stl",
+          "git_blob": "f688ae057e85940d56be92346a2f0560957fcdaf",
+          "bytes": 39184
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_rrt_1.stl",
+          "git_blob": "8ec86e1e419783b61fa35e67fd3d9afcf5868467",
+          "bytes": 39484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/servo_tail__1.stl",
+          "git_blob": "7e1b25993004def4af3b5b2cf0dbdec8308cb410",
+          "bytes": 39484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/shank_lf__1.stl",
+          "git_blob": "aace69d54a2d8519be2d9623499fea9977413115",
+          "bytes": 37284
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/shank_lr_1.stl",
+          "git_blob": "18164f92f91e184ca08ccce802389233a1f1148c",
+          "bytes": 37284
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/shank_rf_1.stl",
+          "git_blob": "b05fe30498432e11080d96942afd2c6e56a8c017",
+          "bytes": 37284
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/shank_rr_1.stl",
+          "git_blob": "fbdab99af1dbe09292b8ba22d4f76ade5984ab61",
+          "bytes": 37284
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/tail_1.stl",
+          "git_blob": "d975aa933cd19d323622bf65f3efa4c1af00bf5f",
+          "bytes": 116484
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/thigh_lf__1.stl",
+          "git_blob": "185e8a20b63b734d134c2b785e6422234cbfabb1",
+          "bytes": 255684
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/thigh_lr__1.stl",
+          "git_blob": "1f5f3ff8eeb6be5ab19287937149e7afd944bcc3",
+          "bytes": 255684
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/thigh_rf_1.stl",
+          "git_blob": "fca921de3b74e0aaba66eacb6a6f7437bf66bbf8",
+          "bytes": 255684
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/thigh_rr_1.stl",
+          "git_blob": "f61d5577b5bef7b6f3b6772a9d18b591a00c88a0",
+          "bytes": 255684
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/meshes/ultrasonic__1.stl",
+          "git_blob": "b8022cfb61414189b22436a6d83e4e62dc4d7ddb",
+          "bytes": 23884
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/urdf/materials.xacro",
+          "git_blob": "c235aca86f32b7af5af61a4d80543adcb9b49e9c",
+          "bytes": 180
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/urdf/nybble.xacro",
+          "git_blob": "dcefbbc5ff629fd5ec6b401fddef907f21d187fa",
+          "bytes": 80379
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "petoi_ROS_model_docs/bittle_ros/bittle_description/LICENSE",
+        "petoi_ROS_model_docs/nybble_ros/nybble_description/LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "petoi_ROS_model_docs/README.md"
+      ]
     }
   },
   "candidates": [
@@ -257945,6 +259320,36 @@
         "pending_tree_checks": 0,
         "errors": 0
       }
+    },
+    {
+      "label": "maker_portal_http_pass",
+      "at": "2026-12-08T11:55:39Z",
+      "summary": {
+        "unknown_at_start": 485,
+        "processed": 485,
+        "resolved_yes": 116,
+        "resolved_no": 369,
+        "still_unknown": 0,
+        "pending_tree_checks": 0,
+        "errors": 0
+      }
+    },
+    {
+      "label": "maker_portal_followup",
+      "at": "2026-12-08T11:57:33Z",
+      "summary": {
+        "unknown_at_start": 485,
+        "processed": 485,
+        "resolved_yes": 116,
+        "resolved_no": 369,
+        "still_unknown": 0,
+        "pending_tree_checks": 0,
+        "errors": 0
+      }
+    },
+    {
+      "label": "final_portal_dispositions_and_receipt_validation",
+      "date": "2026-12-08"
     }
   ],
   "exclusions": {
@@ -356751,5 +358156,1471 @@
     },
     "fuel_limit": "OpenRobotics Fuel first500 models only; pages beyond5 unexamined.",
     "hf_limits": "26 selected asset-bearing repositories tree-enumerated at pinned revisions, up to5 pages1000 entries each. Policy-weight repos, dataset parquet/archive contents and other HF repos remain unexamined."
+  },
+  "cad_portals": {
+    "portals": [
+      {
+        "url": "https://www.ati-ia.com/products/ft/ft_ModelListing.aspx",
+        "status": 200,
+        "final_url": "https://www.ati-ia.com/products/ft/ft_ModelListing.aspx",
+        "content_type": "text/html; charset=utf-8",
+        "file": "responses/portal-79d82546e3380f5c4854.txt",
+        "sha256": "7ffee67f7ffe6dad074e259dccdbff293f67a51dc488075b0c25e24876e507bf",
+        "bytes": 103312,
+        "body_cap": false,
+        "manufacturer": "ATI Industrial Automation",
+        "request_policy": "One bounded retry of previously blocked route; no further access attempts.",
+        "exact_product_label_hits": [
+          {
+            "slug": "ati-axia130-m125",
+            "name": "Axia130-M125",
+            "direct_file_links": []
+          },
+          {
+            "slug": "ati-axia130-m300",
+            "name": "Axia130-M300",
+            "direct_file_links": []
+          },
+          {
+            "slug": "ati-axia90-m50",
+            "name": "Axia90-M50",
+            "direct_file_links": []
+          }
+        ],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [
+          "https://www.novanta.com/purchase-terms-conditions/",
+          "https://www.novanta.com/terms-conditions/"
+        ],
+        "disposition": "Access recovered; three exact Axia product pages link CAD to pslogin.aspx. Login-gated assets unexamined."
+      },
+      {
+        "url": "https://commonlands.com/products.json?limit=250",
+        "status": 429,
+        "error": "HTTP Error 429: Too Many Requests",
+        "manufacturer": "Commonlands",
+        "request_policy": "One bounded retry of previously blocked route; no further access attempts.",
+        "exact_product_label_hits": [],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [],
+        "disposition": "Single bounded retry returned HTTP429; no further retry. Assets unexamined."
+      },
+      {
+        "url": "https://www.denso-wave.com/en/robot/download/cad/",
+        "status": 200,
+        "final_url": "https://www.denso-wave.com/en/robot/download/cad/",
+        "content_type": "text/html; charset=UTF-8",
+        "file": "responses/portal-8bfbcab4e1a7bff753e9.txt",
+        "sha256": "bcf9accc9ffaffc41ac1040112799ed1e8f9a9caaa8870e8f9f1ed424ffd208d",
+        "bytes": 60851,
+        "body_cap": false,
+        "manufacturer": "Denso Robotics",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [],
+        "disposition": "CAD entry page requires login; exact HS035A1-N asset unexamined."
+      },
+      {
+        "url": "https://hanwharobotics.com/en/newsroom/download?menuSeq=85",
+        "status": 200,
+        "final_url": "https://hanwharobotics.com/en/newsroom/download?menuSeq=85",
+        "content_type": "text/html;charset=UTF-8",
+        "file": "responses/portal-81c9dea3f26069f29032.txt",
+        "sha256": "bf620b90c1fa8d58f91bfa6d16886168cd1d2c02b699eea9af99a0e6b36bf2dd",
+        "bytes": 56341,
+        "body_cap": false,
+        "manufacturer": "Hanwha Robotics",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [
+          {
+            "slug": "hanwha-robotics-hcr-10l",
+            "name": "HCR-10L",
+            "direct_file_links": []
+          },
+          {
+            "slug": "hanwha-robotics-hcr-14",
+            "name": "HCR-14",
+            "direct_file_links": []
+          },
+          {
+            "slug": "hanwha-robotics-hcr-32",
+            "name": "HCR-32",
+            "direct_file_links": []
+          },
+          {
+            "slug": "hanwha-robotics-hcr-5w",
+            "name": "HCR-5W",
+            "direct_file_links": []
+          }
+        ],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [
+          "https://hanwharobotics.com/resources/en/etc/legal.html"
+        ],
+        "disposition": "Public page accessible, but inspected vendor terms do not establish commercial redistribution rights; no eligible payload."
+      },
+      {
+        "url": "https://rainbow-robotics.com/en/download/",
+        "status": 200,
+        "final_url": "https://rainbow-robotics.com/en/download/",
+        "content_type": "text/html; charset=UTF-8",
+        "file": "responses/portal-dfc727324e3ef238d63f.txt",
+        "sha256": "e901ba5ab3a2d3dc318709946e1c12d98bb045a0bf8ba9904efa0b48e1d8e635",
+        "bytes": 439404,
+        "body_cap": false,
+        "manufacturer": "Rainbow Robotics",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [
+          {
+            "slug": "rainbow-robotics-rb6-920",
+            "name": "RB6-920",
+            "direct_file_links": []
+          }
+        ],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [
+          "https://rainbow-robotics.com/en/terms-of-use/"
+        ],
+        "disposition": "Public page accessible, but inspected vendor terms do not establish commercial redistribution rights; no eligible payload."
+      },
+      {
+        "url": "https://store.leadshine.com/pages/download-center",
+        "status": 200,
+        "final_url": "https://store.leadshine.com/pages/download-center",
+        "content_type": "text/html; charset=utf-8",
+        "file": "responses/portal-bcc9b11c497bdb6741b1.txt",
+        "sha256": "cbba90c9d041ed5195e6c5811ab53380bcced0d7e33259a3d84b32a4667f0922",
+        "bytes": 1552122,
+        "body_cap": false,
+        "manufacturer": "Leadshine",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [
+          {
+            "slug": "leadshine-dh2116-series",
+            "name": "DH2116 Series",
+            "direct_file_links": []
+          },
+          {
+            "slug": "leadshine-hj2-series",
+            "name": "HJ2 Series",
+            "direct_file_links": []
+          },
+          {
+            "slug": "leadshine-pj3-series",
+            "name": "PJ3 Series",
+            "direct_file_links": []
+          }
+        ],
+        "direct_geometry_or_archive_links": [
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9_50071851-b0a2-42bb-b8e5-d31adb3b7b86.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/lhandpro_ws_DH116S_2026_1_6.zip?v=3890057946857993904",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9_50071851-b0a2-42bb-b8e5-d31adb3b7b86.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/lhandpro_ws_DH116S_2026_1_6.zip?v=3890057946857993904",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9_50071851-b0a2-42bb-b8e5-d31adb3b7b86.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/lhandpro_ws_DH116S_2026_1_6.zip?v=3890057946857993904",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9_50071851-b0a2-42bb-b8e5-d31adb3b7b86.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/lhandpro_ws_DH116S_2026_1_6.zip?v=3890057946857993904",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9_50071851-b0a2-42bb-b8e5-d31adb3b7b86.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/lhandpro_ws_DH116S_2026_1_6.zip?v=3890057946857993904",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9_50071851-b0a2-42bb-b8e5-d31adb3b7b86.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/lhandpro_ws_DH116S_2026_1_6.zip?v=3890057946857993904",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9_50071851-b0a2-42bb-b8e5-d31adb3b7b86.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/lhandpro_ws_DH116S_2026_1_6.zip?v=3890057946857993904",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9_50071851-b0a2-42bb-b8e5-d31adb3b7b86.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/lhandpro_ws_DH116S_2026_1_6.zip?v=3890057946857993904",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH2116_URDF_Files_2026_3_16_ad7f6462-7111-45ec-aa71-8b406dd1f838.zip?v=12255005810033097259",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH2116_URDF_Files_2026_3_16.zip?v=12255005810033097259",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH2116_URDF_Files_2026_3_16_ad7f6462-7111-45ec-aa71-8b406dd1f838.zip?v=12255005810033097259",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH2116_URDF_Files_2026_3_16.zip?v=12255005810033097259",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/PJ3-60xx29_260304.stp?v=7430582179441849546",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/PJ3-60xx29_260304.stp?v=7430582179441849546",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-05008_3D.zip?v=9149234691043233317",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-05014_3D.zip?v=655216102439778949",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-06008_3D.zip?v=14950922519669062527",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-06011_3D.zip?v=12786667885005768368",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-07010_3D.zip?v=12598642140218128196",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-07018_3D.zip?v=15090807468006153699",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-08513_3D.zip?v=12083803788870039249",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-08523_3D.zip?v=7619464692468152753",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-04308.stp?v=17423990961406456783",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-07013.stp?v=3026873558203870283",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+            "title": "Download"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+            "title": "Download"
+          }
+        ],
+        "terms_links": [
+          "https://store.leadshine.com/policies/terms-of-service"
+        ],
+        "disposition": "Public page accessible, but inspected vendor terms do not establish commercial redistribution rights; no eligible payload.",
+        "inventory_limits": "Initial extractor detected200 geometry/archive links but retained only first150. RAR links were omitted. Cached HTML preserved; neither count is an exhaustive asset inventory."
+      },
+      {
+        "url": "https://www.e-mechatronics.com/product/robot/",
+        "status": 200,
+        "final_url": "https://www.e-mechatronics.com/product/robot/",
+        "content_type": "text/html; charset=UTF-8",
+        "file": "responses/portal-5ae6169ece14877aae00.txt",
+        "sha256": "9c35ef1a2db33591a8b2922109e16af849b1cbb7b6c9183ede05df3752689f86",
+        "bytes": 66970,
+        "body_cap": false,
+        "manufacturer": "Yaskawa Motoman",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [],
+        "disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined."
+      },
+      {
+        "url": "https://www.e-mechatronics.com/product/robot/assembly/lineup/gp600/cad.html",
+        "status": 200,
+        "final_url": "https://www.e-mechatronics.com/product/robot/assembly/index.html",
+        "content_type": "text/html; charset=UTF-8",
+        "file": "responses/portal-43f8891cfca78ad449ee.txt",
+        "sha256": "74e19fa28d40ec955a2ea3d22cb3521cc518a18c925f70b24cd18deecaf4c0ad",
+        "bytes": 87079,
+        "body_cap": false,
+        "manufacturer": "Yaskawa Motoman",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [
+          {
+            "slug": "yaskawa-motoman-gp10",
+            "name": "GP10",
+            "direct_file_links": []
+          },
+          {
+            "slug": "yaskawa-motoman-gp110b",
+            "name": "GP110B",
+            "direct_file_links": []
+          },
+          {
+            "slug": "yaskawa-motoman-gp200s",
+            "name": "GP200S",
+            "direct_file_links": []
+          },
+          {
+            "slug": "yaskawa-motoman-gp280",
+            "name": "GP280",
+            "direct_file_links": []
+          },
+          {
+            "slug": "yaskawa-motoman-gp280l",
+            "name": "GP280L",
+            "direct_file_links": []
+          },
+          {
+            "slug": "yaskawa-motoman-gp400",
+            "name": "GP400",
+            "direct_file_links": []
+          }
+        ],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [],
+        "disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined."
+      },
+      {
+        "url": "https://ozobot.com/pages/3d-cad-library",
+        "status": 200,
+        "final_url": "https://ozobot.com/pages/3d-cad-library",
+        "content_type": "text/html; charset=utf-8",
+        "file": "responses/portal-b037115b0869a22d7b42.txt",
+        "sha256": "72e52ea09250bf125c0b1295bcb4bfd8fb49a54123d71880e84b07e30c494b8f",
+        "bytes": 791826,
+        "body_cap": false,
+        "manufacturer": "Ozobot",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [],
+        "direct_geometry_or_archive_links": [
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/8b57806d-bowling-pin_3.zip?v=1775674102",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/77eeae5b-cradle-stand-20241108t051042z-001.zip?v=1775674553",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/Ozobot-evo-arms-3d-cad-library.zip?v=1775674679",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/evo-pen-holder.zip?v=1775674842",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/evo-dozer.zip?v=1775675175",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/evo-hockey-stick.zip?v=1775675259",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/evo-trailer.zip?v=1775675410",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/b8636067-evo-hats.zip?v=1778699947",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/748ae229-evo-case.zip?v=1778700037",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/6dd8929e-evo-puck.zip?v=1778700091",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/Boxes_Barrels.zip?v=1780105345",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/4a51f37b-steps.zip?v=1778700195",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/ari-trailer-3d-cad-library.zip?v=1778700283",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/Ari-hockey-stick-3d-cad-library.zip?v=1778700351",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/ari-pen-holder-3d-cad-library.zip?v=1778700422",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/ari-arms-challenge-mats-3d-cad-library.zip?v=1778700490",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-calibration-tool-3d-cad-library.zip?v=1778700580",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-cylinder-holder-3d-cad-library.zip?v=1778700704",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-flat-jaw-3d-cad-library.zip?v=1778700782",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-pointed-jaw-3d-cad-library.zip?v=1778700842",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-ev-cylinder-jaw-3d-cad-library.zip?v=1778700953",
+            "title": "Download Files"
+          },
+          {
+            "url": "https://cdn.shopify.com/s/files/1/1059/8266/files/Ozobot-bit-case-3d-cad-library.zip?v=1778701017",
+            "title": "Download Files"
+          }
+        ],
+        "terms_links": [
+          "https://ozobot.com/pages/terms-of-use"
+        ],
+        "disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined."
+      },
+      {
+        "url": "https://onrobot.com/en/downloads",
+        "status": 200,
+        "final_url": "https://onrobot.com/en/downloads",
+        "content_type": "text/html",
+        "file": "responses/portal-35342c6a1edc1c023d3c.txt",
+        "sha256": "b013f5d0d839b1287a6b14384a8ea3bd0dcd4a5a71f82cc47990c426b416b7e3",
+        "bytes": 140081,
+        "body_cap": false,
+        "manufacturer": "OnRobot",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [
+          "https://onrobot.com/en/terms-of-use"
+        ],
+        "disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined."
+      },
+      {
+        "url": "https://www.zeroerr.com/support/download/drawings/eRob2D3D",
+        "status": 200,
+        "final_url": "https://www.zeroerr.com/support/download/drawings/eRob2D3D",
+        "content_type": "text/html; charset=utf-8",
+        "file": "responses/portal-34a19e479381c057c578.txt",
+        "sha256": "f5da54b2d8402e6abdae27a9c15748e681f4e67f85a8654d0faf21c8ad9b7ecb",
+        "bytes": 65613,
+        "body_cap": false,
+        "manufacturer": "ZeroErr",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [
+          {
+            "slug": "zeroerr-erob-110-t",
+            "name": "eRob 110 T",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20250321/eRob110T 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-110i",
+            "name": "eRob 110I",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20240929/eRob110I 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-142-i",
+            "name": "eRob 142 I",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20240929/eRob142I 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-142-t",
+            "name": "eRob 142 T",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20250321/eRob142T 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-170-i",
+            "name": "eRob 170 I",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20240929/eRob170I 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-70-i",
+            "name": "eRob 70 I",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20240929/eRob70I 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-70-t",
+            "name": "eRob 70 T",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20250321/eRob70T 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-70f",
+            "name": "eRob 70F",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20260330/eRob70F 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-80-t",
+            "name": "eRob 80 T",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20250321/eRob80T 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-80i",
+            "name": "eRob 80I",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20250428/eRob80I 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-90-i",
+            "name": "eRob 90 I",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20250428/eRob90I 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          },
+          {
+            "slug": "zeroerr-erob-90-t",
+            "name": "eRob 90 T",
+            "direct_file_links": [
+              {
+                "url": "https://dl.zeroerr.cn/static/download/20250321/eRob90T 2D&3D.zip",
+                "title": ""
+              }
+            ]
+          }
+        ],
+        "direct_geometry_or_archive_links": [
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20260330/eRob70F 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20240929/eRob70I 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20250428/eRob80I 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20250428/eRob90I 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20240929/eRob110I 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20240929/eRob142I 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20240929/eRob170I 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20250321/eRob70T 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20250321/eRob80T 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20250321/eRob90T 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20250321/eRob110T 2D&3D.zip",
+            "title": ""
+          },
+          {
+            "url": "https://dl.zeroerr.cn/static/download/20250321/eRob142T 2D&3D.zip",
+            "title": ""
+          }
+        ],
+        "terms_links": [
+          "https://www.zeroerr.com/about_us/terms-of-use"
+        ],
+        "disposition": "Public page accessible, but inspected vendor terms do not establish commercial redistribution rights; no eligible payload."
+      },
+      {
+        "url": "https://www.petoi.com/pages/3d-printed-robot-dog-robot-cat",
+        "status": 200,
+        "final_url": "https://www.petoi.com/pages/3d-printed-robot-dog-robot-cat",
+        "content_type": "text/html; charset=utf-8",
+        "file": "responses/portal-bd0f192a42dd7d0735a6.txt",
+        "sha256": "2e4c698e60394ff6a9d4d5d124796069911e7a46bb19b37ce84df6b1ffdddc4c",
+        "bytes": 431063,
+        "body_cap": false,
+        "manufacturer": "Petoi",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [
+          {
+            "slug": "petoi-nybble-q-robot-cat",
+            "name": "Nybble Q Robot Cat",
+            "direct_file_links": []
+          }
+        ],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [
+          "https://github.com/PetoiCamp/NonCodeFiles/tree/master/stl#license",
+          "https://www.petoi.com/policies/terms-of-service"
+        ],
+        "disposition": "Printable source noncommercial; alternate MIT ROS Nybble model does not establish Nybble Q identity."
+      },
+      {
+        "url": "https://engineeredarts.com/downloads",
+        "status": 200,
+        "final_url": "https://engineeredarts.com/downloads",
+        "content_type": "text/html; charset=utf-8",
+        "file": "responses/portal-4e6c6836af896da5b329.txt",
+        "sha256": "2807671aa4b4657ae8a4d40932942e9b9972fe5e8ced311df9d8fd20088c07eb",
+        "bytes": 6072,
+        "body_cap": false,
+        "manufacturer": "Engineered Arts",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [],
+        "disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined."
+      },
+      {
+        "url": "https://www.aitenrobot.com/downloads",
+        "status": 200,
+        "final_url": "https://www.aitenrobot.com/downloads",
+        "content_type": "text/html; charset=utf-8",
+        "file": "responses/portal-f0bfc739cb0a8fe2b0c0.txt",
+        "sha256": "8dec17f8e66a17a03bb08d3a3935a498ee42f278cb60f666eb9650f3848f2fae",
+        "bytes": 178592,
+        "body_cap": false,
+        "manufacturer": "Suzhou AiTEN Intelligent Technology",
+        "request_policy": "One read-only HTTP request; no bypass or account access.",
+        "exact_product_label_hits": [
+          {
+            "slug": "aiten-tp30",
+            "name": "TP30",
+            "direct_file_links": []
+          },
+          {
+            "slug": "aiten-tp60",
+            "name": "TP60",
+            "direct_file_links": []
+          }
+        ],
+        "direct_geometry_or_archive_links": [],
+        "terms_links": [],
+        "disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined."
+      }
+    ],
+    "scope": "Previously recorded maker CAD/download portal routes relevant to pending listings; plain HTTP client with normal HTTPS redirects, no browser/login/form submission.",
+    "limits": "No crawl of every maker website. JavaScript-only, account-gated and blocked downloads remain unexamined. Public availability does not grant asset redistribution rights.",
+    "followups": [
+      {
+        "label": "ATI Axia130-M125",
+        "url": "https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia130-M125",
+        "status": 200,
+        "final_url": "https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia130-M125",
+        "file": "responses/portal-follow-ea02eb353b18e1dfdd0f.html",
+        "sha256": "5932f008f932fa33967b814e7b854fdcd3c7d57c3b4477b5fce5361116060edc",
+        "bytes": 70089,
+        "cad_links": [
+          "https://www.ati-ia.com/library/pslogin.aspx",
+          "https://www.ati-ia.com/library/pslogin.aspx"
+        ],
+        "rights_excerpts": []
+      },
+      {
+        "label": "ATI Axia130-M300",
+        "url": "https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia130-M300",
+        "status": 200,
+        "final_url": "https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia130-M300",
+        "file": "responses/portal-follow-4f8fd8db7ff0db801cd3.html",
+        "sha256": "a1400bfac005682cf040d45516f81ba8ef234e90e514bb4655ca19919ce71137",
+        "bytes": 69762,
+        "cad_links": [
+          "https://www.ati-ia.com/library/pslogin.aspx",
+          "https://www.ati-ia.com/library/pslogin.aspx"
+        ],
+        "rights_excerpts": []
+      },
+      {
+        "label": "ATI Axia90-M50",
+        "url": "https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia90-M50",
+        "status": 200,
+        "final_url": "https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia90-M50",
+        "file": "responses/portal-follow-da280c1044b47fb0c771.html",
+        "sha256": "3cf69251b0f51a931a16efce1e422745affac3ade2506e9b7281e37fb12c539b",
+        "bytes": 70055,
+        "cad_links": [
+          "https://www.ati-ia.com/library/pslogin.aspx",
+          "https://www.ati-ia.com/library/pslogin.aspx"
+        ],
+        "rights_excerpts": []
+      },
+      {
+        "label": "Leadshine terms",
+        "url": "https://store.leadshine.com/policies/terms-of-service",
+        "status": 200,
+        "final_url": "https://store.leadshine.com/policies/terms-of-service",
+        "file": "responses/portal-follow-5a86207a3e3249ddfcac.html",
+        "sha256": "e9e64e9dcd5f923add4356b807375db8800836cbbe07c015d6d60de636cf2e5e",
+        "bytes": 309753,
+        "cad_links": [],
+        "rights_excerpts": [
+          "\"${{amount}}\"},\"pricing\":{\"features\":{\"bulkOrderForm\":false,\"cartForm\":false,\"fileUpload\":20,\"removeCopyright\":false,\"restrictedEmailDomains\":false,\"metrics\":false}},\"settings\":{\"copyright\":\"Powered by PowerfulForm Form Builder \",\"hideWaterMark\":false,\"reCaptcha\":{\"recaptchaType\":\"v2\",\"siteKey\":false,\"languageCode\":\"en\"},\"hCaptcha\":{\"siteKey\":false},\"scrollTop\":false,\"customCssCode\":\"\",\"customCssEnabled\":false,\"additionalColumns\":[]},\"encryption_form_id\":1,\"url\":\"https://app.powerfulform.com/\",\"shop_url\"",
+          "ileUpload\":20,\"removeCopyright\":false,\"restrictedEmailDomains\":false,\"metrics\":false}},\"settings\":{\"copyright\":\"Powered by PowerfulForm Form Builder \",\"hideWaterMark\":false,\"reCaptcha\":{\"recaptchaType\":\"v2\",\"siteKey\":false,\"languageCode\":\"en\"},\"hCaptcha\":{\"siteKey\":false},\"scrollTop\":false,\"customCssCode\":\"\",\"customCssEnabled\":false,\"additionalColumns\":[]},\"encryption_form_id\":1,\"url\":\"https://app.powerfulform.com/\",\"shop_url\":\"leadshine.myshopify.com\",\"CDN_URL\":\"https://dnhcnb9q6pxc3.cloudfront.net\",\"fl",
+          "Store or its licensors and is protected by applicable intellectual property laws. You may not copy, reproduce, distribute, or use any content without prior written permission. 9. Prohibited Uses You agree not to use the Site for any unlawful or prohibited activities, including: Fraudulent transactions Unauthorized access to systems or data Interference with Site security or functionality Scraping, reverse engineering, or automated data extraction Use of bots or automated purchasing systems Misrepresenta",
+          "al property laws. You may not copy, reproduce, distribute, or use any content without prior written permission. 9. Prohibited Uses You agree not to use the Site for any unlawful or prohibited activities, including: Fraudulent transactions Unauthorized access to systems or data Interference with Site security or functionality Scraping, reverse engineering, or automated data extraction Use of bots or automated purchasing systems Misrepresentation of identity or affiliation We reserve the right to suspend or"
+        ]
+      },
+      {
+        "label": "Rainbow terms",
+        "url": "https://rainbow-robotics.com/en/terms-of-use/",
+        "status": 200,
+        "final_url": "https://rainbow-robotics.com/en/terms-of-use/",
+        "file": "responses/portal-follow-eaf9b0b472c7450aaeaf.html",
+        "sha256": "f0ae0338ab152e248eebb7af3ac2047528668020830f5596198f222d7f46324a",
+        "bytes": 350287,
+        "cad_links": [],
+        "rights_excerpts": [
+          "r programs) other than the information designated by the “Company” 4. Any other infringement of the copyright or other intellectual property rights of a third party 5. Any other act that damages the reputation of a third party or interferes with their business 6. Disclosing or posting on the User Space obscene or violent messages, images, audio, or other information contrary to public order and good morals Article 14 (Ownership of Copyright and Restrictions on Use) 1. Copyright and other intellectual pro",
+          "ages, audio, or other information contrary to public order and good morals Article 14 (Ownership of Copyright and Restrictions on Use) 1. Copyright and other intellectual property rights in the “User Space” works created by the Company belong to the “Company”. 2. Users shall not use for commercial purposes, or allow a third party to use, information obtained through the use of the “User Space” in which intellectual property rights belong to the “Company”, by means of reproduction, transmission, publicati",
+          "rary to public order and good morals Article 14 (Ownership of Copyright and Restrictions on Use) 1. Copyright and other intellectual property rights in the “User Space” works created by the Company belong to the “Company”. 2. Users shall not use for commercial purposes, or allow a third party to use, information obtained through the use of the “User Space” in which intellectual property rights belong to the “Company”, by means of reproduction, transmission, publication, distribution, broadcasting or any ",
+          " use of the “User Space” in which intellectual property rights belong to the “Company”, by means of reproduction, transmission, publication, distribution, broadcasting or any other method, without the prior consent of the “Company”. 3. Where the “Company” uses a copyright belonging to a user under an agreement, it shall notify the user concerned. Products Collaborative Robots Mobile Humanoid Mobile Robots Quadruped Robots SI & Solution Robot Solutions Industrial Automation Robot Applications AI for Robo",
+          "ting or any other method, without the prior consent of the “Company”. 3. Where the “Company” uses a copyright belonging to a user under an agreement, it shall notify the user concerned. Products Collaborative Robots Mobile Humanoid Mobile Robots Quadruped Robots SI & Solution Robot Solutions Industrial Automation Robot Applications AI for Robotics Customer Support Technical Support Resources Training Support Contact Us Partners News PR Tech Brief Newsletter Event Company Company IR Ethical Management Com"
+        ]
+      },
+      {
+        "label": "Hanwha terms",
+        "url": "https://hanwharobotics.com/resources/en/etc/legal.html",
+        "status": 200,
+        "final_url": "https://hanwharobotics.com/resources/en/etc/legal.html",
+        "file": "responses/portal-follow-b13c135c9dfaae39e4f7.html",
+        "sha256": "30cb3f4c76f38b64b82111631ac420121846cc76d5a8da907ab34816d0afc1e1",
+        "bytes": 2918,
+        "cad_links": [],
+        "rights_excerpts": [
+          "wha Robotics has invested considerable time, effort, and budget in this information, which includes copyright, trademark rights, technical descriptions, and appears in various forms such as text, graphics, audio, video, links, source codes, etc. Hanwha Robotics owns all rights to such diverse forms of information. All forms of information are provided for the convenience of Hanwha Robotics customers, but it is important to note that the provision of information does not grant customers any rights or lice",
+          "ut it is important to note that the provision of information does not grant customers any rights or licenses to use the information. (While it can be used for personal purposes, linking to other internet sites and commercial uses are prohibited). Under no circumstances can you use this “property and data” for any purpose other than personal use. Hanwha Robotics does not guarantee the accuracy, completeness, or reliability of all information, data, etc., contained on the website or servers outside the w",
+          "e the information. (While it can be used for personal purposes, linking to other internet sites and commercial uses are prohibited). Under no circumstances can you use this “property and data” for any purpose other than personal use. Hanwha Robotics does not guarantee the accuracy, completeness, or reliability of all information, data, etc., contained on the website or servers outside the website. Therefore, we advise customers not to rely solely on information or data outside the website unless explicitly gu",
+          "prohibited). Under no circumstances can you use this “property and data” for any purpose other than personal use. Hanwha Robotics does not guarantee the accuracy, completeness, or reliability of all information, data, etc., contained on the website or servers outside the website. Therefore, we advise customers not to rely solely on information or data outside the website unless explicitly guaranteed in writing, and refrain from using this information or data as material for securities transactions. "
+        ]
+      },
+      {
+        "label": "ZeroErr terms",
+        "url": "https://www.zeroerr.com/about_us/terms-of-use",
+        "status": 200,
+        "final_url": "https://www.zeroerr.com/about_us/terms-of-use",
+        "file": "responses/portal-follow-2536b5d2fef326e7f297.html",
+        "sha256": "7abf896898919a4c16ed911b93eb0f1eb0fe9d3bfca6b975701ce7f079839778",
+        "bytes": 52181,
+        "cad_links": [],
+        "rights_excerpts": [
+          "t as expressly provided in these Terms of Use, no part of the Website and no Content may be copied, reproduced, republished, uploaded, posted, publicly displayed, encoded, translated, transmitted, or distributed in any way (including \"mirroring\") to any other computer, server, website, or other medium for publication or distribution or for any commercial enterprise, without our express prior written consent. You may use information about our products and services (such as data sheets, knowledge base art",
+          "y notice language in all copies of such documents, (2) use such information only for your personal, non-commercial informational purpose, and do not copy or post such information on any networked computer or broadcast it in any media, (3) make no modifications to any such information, and (4) do not make any additional representations or warranties relating to such documents. Use of the Website You may not use any \"deep-link\", \"page-scrape\", \"robot\", \"spider\", or other automatic devices, programs, algorithms,",
+          "cess, to access, acquire, copy, or monitor any portion of the Website or any Content, or in any way reproduce or circumvent the navigational structure or presentation of the Website or any Content, to obtain or attempt to obtain any materials, documents, or information through any means not purposely made available through the Website. We reserve the right to bar any such activity. You may not attempt to gain unauthorized access to any portion or feature of the Website, or any other systems or networks ",
+          "t restriction. The information contained on this website is subject to change without prior notice. Copyright © Shenzhen Zero-Range Cloud Control Technology Co., Ltd. All rights reserved. .contact{ display:flex; flex-direction:row; justify-content:center; padding: 3rem 3rem 0rem 3rem; } .contact h2{ font-family: Roboto, Helvetica, sans-serif!important; line-height: 1.25em!important; font-weight: font-weight; font-size: 40px; color: #00a1e9; margin:0 0 20px 0; } .contact p{ font-family: Roboto, Helvetica,",
+          "ter_contact address, .web_footer_contact p, .web_footer_addr, .web_footer_nav_lists li, .web_footer_copyright { font-family: \"Open Sans\", \"harmonyos sans sc\", sans-serif; font-style: normal; font-size: .9em; margin: 5px 0; } .web_footer_copyright { margin: 0; } .web_footer_icons { align-self: end; display: flex; justify-content: end; font-family:'iconfont'!important; flex-direction:column; } .reddit,.pinterest,.instagram,.linked,.facebook,.pinterests,.twitter { background-color: #595757; -webkit-mask-ima",
+          " \"harmonyos sans sc\", sans-serif; font-style: normal; font-size: .9em; margin: 5px 0; } .web_footer_copyright { margin: 0; } .web_footer_icons { align-self: end; display: flex; justify-content: end; font-family:'iconfont'!important; flex-direction:column; } .reddit,.pinterest,.instagram,.linked,.facebook,.pinterests,.twitter { background-color: #595757; -webkit-mask-image: url(https://cdn.zeroerr.com/static/img/reddit.svg); -webkit-mask-position: center; -webkit-mask-size: cover; width: 30px; height: 30p",
+          "-color: #008bcd; } .web_footer_title { font-size: 1em; } .web_quote { padding-top: 0; } .web_footer_copyright{ font-size:16px; } .web_footer_copyright a{ display:inline-block; padding:0 10px 0 0; color: #6f6e6e; font-family: 'Open Sans'; font-size: 15px; } .qrimg { display: none; } .qrimg.show { display: block; } i.iconfont.icon-whatsapp:before { content: \"\\ea07\"; } .wp-image img{ vertical-align: middle; display: inline-block; width:68px; } .element-icon-list-text{ width: 25%; color: #6f6e6e; font-family",
+          "nt-size: 1em; } .web_quote { padding-top: 0; } .web_footer_copyright{ font-size:16px; } .web_footer_copyright a{ display:inline-block; padding:0 10px 0 0; color: #6f6e6e; font-family: 'Open Sans'; font-size: 15px; } .qrimg { display: none; } .qrimg.show { display: block; } i.iconfont.icon-whatsapp:before { content: \"\\ea07\"; } .wp-image img{ vertical-align: middle; display: inline-block; width:68px; } .element-icon-list-text{ width: 25%; color: #6f6e6e; font-family: 'Open Sans'; font-size: 15px; line-heig",
+          "em; padding: 10px; text-align:left; } .element-icon-list-text li{ list-style: inside; } .web_footer_copyright a:hover{ color:#00a1e9!important; transition: all .3s } Copyright © 2026 ZeroErr Inc All rights reserved. Privacy Policy | Terms of Use | EU DECLARATION OF CONFORMITY .flex-right { position: fixed; top: 35%; right: 1%; z-index: 3; } .flex-right .links { background: #efefef; border-radius: 5px; box-shadow: 2px 2px 15px #888888; text-align: center; font-size: .8em; font-family: ui-sans-serif; } .fl",
+          "list-style: inside; } .web_footer_copyright a:hover{ color:#00a1e9!important; transition: all .3s } Copyright © 2026 ZeroErr Inc All rights reserved. Privacy Policy | Terms of Use | EU DECLARATION OF CONFORMITY .flex-right { position: fixed; top: 35%; right: 1%; z-index: 3; } .flex-right .links { background: #efefef; border-radius: 5px; box-shadow: 2px 2px 15px #888888; text-align: center; font-size: .8em; font-family: ui-sans-serif; } .flex-right .link:not(:last-child) { border-bottom: 1px solid #aaaaaa",
+          "ointer; } p.web_footer_conts_title:hover { color: #36b7f5; } @media (max-width: 767px){ .web_footer_copyright { text-align: left; line-height: 30px; } .web_footer_copyright a { font-size: 12px !important; } .web_erob_container .title { font-size: 18px!important; } } $('p.web_footer_conts_title').hover(function(e) { let c = e.target.dataset.id let img = $('.qrcode img.qrimg[data-for='+c+']') img.siblings('.qrimg').removeClass('show') img.addClass('show') }) var _hmt = _hmt || []; (function() { var hm = do",
+          "edia (max-width: 767px){ .web_footer_copyright { text-align: left; line-height: 30px; } .web_footer_copyright a { font-size: 12px !important; } .web_erob_container .title { font-size: 18px!important; } } $('p.web_footer_conts_title').hover(function(e) { let c = e.target.dataset.id let img = $('.qrcode img.qrimg[data-for='+c+']') img.siblings('.qrimg').removeClass('show') img.addClass('show') }) var _hmt = _hmt || []; (function() { var hm = document.createElement(\"script\"); hm.src = \"https://hm.baidu.com/"
+        ]
+      }
+    ],
+    "petoi_source": {
+      "repository": "PetoiCamp/NonCodeFiles",
+      "pin": "1e9c260e547c1973a64b0dfab10032c93ff1393c",
+      "status": "held_noncommercial_terms",
+      "documents": [
+        {
+          "path": "stl/README.md",
+          "url": "https://raw.githubusercontent.com/PetoiCamp/NonCodeFiles/1e9c260e547c1973a64b0dfab10032c93ff1393c/stl/README.md",
+          "file": "responses/petoi-2bbb335168d79ce2553e.txt",
+          "sha256": "d25c798fde6adc9d7a733b7058dad75637eb199ed43d98ecc7435b72fd6981d1"
+        },
+        {
+          "path": "stl/Bittle & BittleX/BittleWideFeet/LICENSE.txt",
+          "url": "https://raw.githubusercontent.com/PetoiCamp/NonCodeFiles/1e9c260e547c1973a64b0dfab10032c93ff1393c/stl/Bittle%20%26%20BittleX/BittleWideFeet/LICENSE.txt",
+          "file": "responses/petoi-c0048cd3360895e2a1d0.txt",
+          "sha256": "95f378cab79e72f0eedc7ab36533fa00a28f6639edc18b031181520b8bc5b4a4"
+        }
+      ],
+      "nybble_q_geometry": [
+        {
+          "path": "stl/NybbleQ/Ny Fdm tail.stl",
+          "git_blob": "1c403557c7420a9201c39a921ea7023275dc7df4",
+          "bytes": 4007384
+        },
+        {
+          "path": "stl/NybbleQ/backShell.stl",
+          "git_blob": "8bf624733141e9d456f21d9354b5bc7e8101d6c6",
+          "bytes": 4511584
+        },
+        {
+          "path": "stl/NybbleQ/bafix.stl",
+          "git_blob": "b6dd8d5a402a48c07b4f6b0253ced6d9c96335d8",
+          "bytes": 2673884
+        },
+        {
+          "path": "stl/NybbleQ/base.stl",
+          "git_blob": "472ef0831789a53e7a8d201c8b6eb1069068870c",
+          "bytes": 5378764
+        },
+        {
+          "path": "stl/NybbleQ/leg.stl",
+          "git_blob": "c3ccb6702eacc0187c16ccad137cb28822d83601",
+          "bytes": 4376184
+        },
+        {
+          "path": "stl/NybbleQ/neckDown.stl",
+          "git_blob": "bcdf8b1bc533e70284303ed207c835367ba2deed",
+          "bytes": 1026784
+        },
+        {
+          "path": "stl/NybbleQ/nose.stl",
+          "git_blob": "58b8f57e2a42b6f5203ecf6a30502ca186a680b1",
+          "bytes": 2519584
+        },
+        {
+          "path": "stl/NybbleQ/shoulder.stl",
+          "git_blob": "d7fb7c7eee3939914e292dbfc49cdfc130d2c7b1",
+          "bytes": 3363384
+        }
+      ],
+      "disposition": "Printable source README explicitly prohibits commercial use. Alternate ROS package assessed separately."
+    },
+    "petoi_ros_followup": {
+      "repository": "PetoiCamp/ros_opencat",
+      "pin": "85962928970ee47f38d53cad56f8e304863a87f5",
+      "licence_paths": [
+        "LICENSE",
+        "petoi_ROS_model_docs/bittle_ros/bittle_description/LICENSE",
+        "petoi_ROS_model_docs/nybble_ros/nybble_description/LICENSE"
+      ],
+      "geometry_count": 179,
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/PetoiCamp/ros_opencat/85962928970ee47f38d53cad56f8e304863a87f5/LICENSE",
+          "file": "responses/petoi-final-430193150fbd56a7e10f.txt",
+          "sha256": "8d9bca5f1cc24256a6dfe1b8f25485e9f030c35c74d6342c3a3d3ca667fa2deb"
+        },
+        {
+          "path": "petoi_ROS_model_docs/nybble_ros/nybble_description/LICENSE",
+          "url": "https://raw.githubusercontent.com/PetoiCamp/ros_opencat/85962928970ee47f38d53cad56f8e304863a87f5/petoi_ROS_model_docs/nybble_ros/nybble_description/LICENSE",
+          "file": "responses/petoi-final-9475494f641ad017b17f.txt",
+          "sha256": "25843f9143b800e5a2f3657e6e5fa2ec1856e489848abdd7a2a0da3265bd4866"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/PetoiCamp/ros_opencat/85962928970ee47f38d53cad56f8e304863a87f5/README.md",
+          "file": "responses/petoi-final-c42de3c98265629c049d.txt",
+          "sha256": "7eb343e0359ad311ad74a7b08e2840975e94c36537a16d02c2bf365bdb769196"
+        },
+        {
+          "path": "petoi_ROS_model_docs/README.md",
+          "url": "https://raw.githubusercontent.com/PetoiCamp/ros_opencat/85962928970ee47f38d53cad56f8e304863a87f5/petoi_ROS_model_docs/README.md",
+          "file": "responses/petoi-model-readme.txt",
+          "sha256": "1888b13fabcc3f8c48b2cf1ff6592c1b762195e980297b7b28bc14851bc1cb78"
+        }
+      ],
+      "status": "held_exact_variant_identity",
+      "disposition": "Root MIT notice copyright 2022 cc and model-package MIT notice copyright 2018 Toshinori Kitamura are present. Readmes identify Nybble, not Nybble Q. Exact Nybble Q exterior equivalence is not established; no payload closure approval claimed."
+    }
+  },
+  "unexamined_scope": [
+    "GitHub search beyond page5; ambiguous/nonselected owner accounts. First30 SearXNG maker queries combined URDF and CAD; later30 used separate terms.",
+    "Unselected aggregator repositories; HF search beyond100 results/query, asset trees beyond5x1000 entries, policy-weight repositories, compressed archives and parquet/data-shard interiors.",
+    "OpenRobotics Fuel beyond pages1-5 (500 entries) and other Fuel owners.",
+    "Maker portals outside14 selected entry URLs; account-gated/JavaScript download flows, some linked assets, Leadshine links beyond retained150 and RAR links.",
+    "Tree-positive sources without exact pending-product evidence were not exhaustively payload-verified. Held candidates retain any explicitly unverified closure, provenance, rights or variant gates."
+  ],
+  "final_verification": {
+    "retained_file_receipts_verified": 2248,
+    "queue_and_source_hashes_unchanged": true,
+    "baseline": {
+      "live": 223,
+      "published_listings": 2142,
+      "pending": 1305
+    },
+    "eligible_candidates": 0,
+    "unknown_repositories": {
+      "unknown_at_start": 485,
+      "processed": 485,
+      "resolved_yes": 116,
+      "resolved_no": 369,
+      "still_unknown": 0,
+      "pending_tree_checks": 0,
+      "errors": 0
+    },
+    "selected_owners": 38,
+    "top_makers": 60,
+    "hf_asset_trees": 26,
+    "portal_entry_urls": 14,
+    "candidate_route_status_counts": {
+      "prior_hold_tree_only": 12,
+      "held_asset_licence": 20,
+      "held_variant_identity": 4,
+      "rejected_no_visual_geometry": 3,
+      "rejected_accessory_not_complete_robot": 5
+    },
+    "result": "Bounded deeper discovery complete; no fully eligible exact-product candidate. No build, outreach, browser, paid service or publication performed."
   }
 }
