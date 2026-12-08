@@ -1688,8 +1688,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "fe3e8316438a21572611b30a7ebd6610f8d48821"
     },
     {
       "repository": "shadow-robot/bio_ik",
@@ -1697,8 +1698,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "0686daeb56d5a0cb014201a46a73102bf12a9ed9"
     },
     {
       "repository": "shadow-robot/blockly",
@@ -1706,8 +1708,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "e3d8af414f205385a36c29b3c7e05325ec666aeb"
     },
     {
       "repository": "shadow-robot/build-servers-check",
@@ -1715,8 +1718,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "7332868a7923d0539b125ac2307cdf70774d900c"
     },
     {
       "repository": "shadow-robot/build-servers-check-release",
@@ -1724,8 +1728,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "849b185311e36a9691d6ff8a82bbd42c9ee4c87c"
     },
     {
       "repository": "shadow-robot/cob_control",
@@ -1733,8 +1738,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "9dac57a1a6f4c9edddd2125c5f8b9409526a26bf"
     },
     {
       "repository": "shadow-robot/common_resources",
@@ -1742,8 +1748,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "ef996796c721eacb373aeceb85b8e00c62746384"
     },
     {
       "repository": "shadow-robot/copilot-slack-bot",
@@ -1751,8 +1758,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "a79e5705c2e86c210eb9f43bd092928e4e08e161"
     },
     {
       "repository": "shadow-robot/denso",
@@ -1760,8 +1768,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "67eb2e09e3755dc864bfd6ae5ff52c2a2eaa8f77"
     },
     {
       "repository": "shadow-robot/DRO-Grasp",
@@ -1769,8 +1778,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "b312055b4a20f73ddfeb3ffc8a1a6c80d48bbe31"
     },
     {
       "repository": "shadow-robot/dx_common",
@@ -1778,8 +1788,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "bd4c293109250f9ed0969d11a89193e450b4cdaa"
     },
     {
       "repository": "shadow-robot/dx_system",
@@ -1787,8 +1798,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "31c04ec1a98fedea1c9ee67e2cf0eaf59c188a21"
     },
     {
       "repository": "shadow-robot/eml",
@@ -1796,8 +1808,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "4f6b6365c58786f92f086187e5466aa19eb47d1c"
     },
     {
       "repository": "shadow-robot/ethercat_driver",
@@ -1805,8 +1818,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "7548ec06581ebb19911d25d7a352dd37cfc7c17d"
     },
     {
       "repository": "shadow-robot/ethercat_grant",
@@ -1814,8 +1828,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "8f1d26c9285b05e5af672d47933bfee1a31c1c97"
     },
     {
       "repository": "shadow-robot/ethercat_grant-release",
@@ -1823,8 +1838,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "3dd1a40d7e30170989b50a63ea5e8ffa1f3b800e"
     },
     {
       "repository": "shadow-robot/FlashSAC",
@@ -1832,8 +1848,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "87edc9061150ae9e962dd84e6544e27a1554b3ab"
     },
     {
       "repository": "shadow-robot/geometry2",
@@ -1841,8 +1858,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "fe0457fe0d761a1dcc9182f9cc09912b3a4a8e2d"
     },
     {
       "repository": "shadow-robot/gzweb",
@@ -1850,8 +1868,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "5781220babcd95b217b28e69f6f8b6542be014b9"
     },
     {
       "repository": "shadow-robot/IsaacLab",
@@ -1859,8 +1878,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "27cec08c79eccad9943fbd155b907df48ef5718e"
     },
     {
       "repository": "shadow-robot/leap_motion",
@@ -1868,8 +1888,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "eb0972ca37dac86abb4ac1838497a0e6776d051a"
     },
     {
       "repository": "shadow-robot/modular_benchmarking_framework",
@@ -1877,8 +1898,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "3b74c3962bd2c4a8a26e2c0256629da0fad540f6"
     },
     {
       "repository": "shadow-robot/moveit",
@@ -1886,8 +1908,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "550d5a83f67e757270a1f068c2c35b00543dffa6"
     },
     {
       "repository": "shadow-robot/moveit_msgs",
@@ -1895,8 +1918,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "e08da644d659399dd7c5e64e10f86a36e4df0eb2"
     },
     {
       "repository": "shadow-robot/moveit_resources",
@@ -1904,8 +1928,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "fe8cfface147656265e99b12a1c7c4c74afa0f07"
     },
     {
       "repository": "shadow-robot/moveit_ros",
@@ -1913,8 +1938,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "937a6f0bbaa90b32c544709e709de14f542a8895"
     },
     {
       "repository": "shadow-robot/moveit_tutorials",
@@ -1922,8 +1948,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "c4685c342fa2362e0c62048aae1181b7b6cb15cd"
     },
     {
       "repository": "shadow-robot/OmniIsaacGymEnvs",
@@ -1931,8 +1958,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "220d34c6b68d3f7518c4aa008ae009d13cc60c03"
     },
     {
       "repository": "shadow-robot/optoforce",
@@ -1940,8 +1968,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "fe3c086a2b765a787e31a5fb40eafdc7ca6aa4d5"
     },
     {
       "repository": "shadow-robot/PlotJuggler",
@@ -1949,8 +1978,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "59ef84afaf3551742de22e9449037f8e572812df"
     },
     {
       "repository": "shadow-robot/polhemus_ros_driver",
@@ -1958,8 +1988,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "b90c19aa4e44f78ce1e2201a638013745322139b"
     },
     {
       "repository": "shadow-robot/pydub",
@@ -1967,8 +1998,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "8b03a5459dee6989ae75450b4317af8eac1f3c9e"
     },
     {
       "repository": "shadow-robot/realtime_tools",
@@ -1976,8 +2008,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "a92157f54d0762e734afc230d5124a3923b67a95"
     },
     {
       "repository": "shadow-robot/robots.ros.org",
@@ -1985,8 +2018,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "17725c93f84f9453b3ef93914cbc7c79ed2488a2"
     },
     {
       "repository": "shadow-robot/ros1_bridge",
@@ -1994,8 +2028,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "3d5328dc21564d2130b4ded30afe5cd1c41cf033"
     },
     {
       "repository": "shadow-robot/ros_control_robot",
@@ -2003,8 +2038,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "d3e1db9b85182b54d1c6c993ecf1b0f8c1887d9c"
     },
     {
       "repository": "shadow-robot/ros_controllers",
@@ -2012,8 +2048,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "45486f82a509a1e8af588d23844ba01e7685cf96"
     },
     {
       "repository": "shadow-robot/ros_ethercat",
@@ -2021,8 +2058,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "e0717bc84a507c1ac8dad1c1435ab9149545cb5b"
     },
     {
       "repository": "shadow-robot/ros_ethercat_eml",
@@ -2030,8 +2068,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "4141289773a9eefe7de20ad3b0f91986999eb76b"
     },
     {
       "repository": "shadow-robot/ros_ethercat_eml-release",
@@ -2039,8 +2078,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "18b19a7a1747f78eaca9a9eac0bd04fb20f584e7"
     },
     {
       "repository": "shadow-robot/rosbridgecpp",
@@ -2048,8 +2088,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "cb87f6966a1debe4af70a38ae56f988d99645d3b"
     },
     {
       "repository": "shadow-robot/rosdistro",
@@ -2057,8 +2098,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "87b820c886f8f791ad1eb22afcaad1c584b1ea8c"
     },
     {
       "repository": "shadow-robot/roslaunch_to_dot",
@@ -2066,8 +2108,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "c9f25bc6844db74298bc5e3fa52de5010436ea4d"
     },
     {
       "repository": "shadow-robot/rviz_interactive_tf",
@@ -2075,8 +2118,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "fa4ae99754a0fa7b7bb616ff24c018e6b71f449d"
     },
     {
       "repository": "shadow-robot/shadow-robot",
@@ -2084,8 +2128,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "4cfcd6332e5a0f90670465b7d1c215b51e0cf127"
     },
     {
       "repository": "shadow-robot/simox_ros",
@@ -2093,8 +2138,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "7054f20de9df30c9630ee076f43e30c10d7ccfa4"
     },
     {
       "repository": "shadow-robot/smart_grasping_sandbox",
@@ -2102,8 +2148,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "6f8de0600126bcbd38c38c1fcc8b97c6a868ad8d"
     },
     {
       "repository": "shadow-robot/sr-build-tools",
@@ -2111,8 +2158,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "d442be04385a3039601a71f6b19fdeb807de3c40"
     },
     {
       "repository": "shadow-robot/sr-buildbot",
@@ -2120,8 +2168,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "f5bc0b4f7bdb96b5068d586ee693e6a5136bd991"
     },
     {
       "repository": "shadow-robot/sr-config",
@@ -2129,8 +2178,9 @@
         "Shadow Robot"
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "75f9ca01a26f3377b88f911976ab2b10f8e4f8fa"
     },
     {
       "repository": "shadow-robot/sr-demo",
@@ -42051,6 +42101,4058 @@
         "docker/molecule/ec2/focal/README.md",
         "docker/molecule/ec2/jammy/README.md"
       ]
+    },
+    "shadow-robot/basler_camera": {
+      "repository": "shadow-robot/basler_camera",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/basler_camera/commits/HEAD",
+          "requested_at": "2026-12-08T10:18:59Z",
+          "status": 200,
+          "file": "responses/be328fcbd75464ad7769.json",
+          "sha256": "e3111d45cf6c9e6393e16b6d9e3646d276c06a1a2496b6852420af68db233ed4",
+          "bytes": 7560,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4617",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/basler_camera/git/trees/fe3e8316438a21572611b30a7ebd6610f8d48821?recursive=1",
+          "requested_at": "2026-12-08T10:19:00Z",
+          "status": 200,
+          "file": "responses/57bff9095002f52e3ec8.json",
+          "sha256": "7345d305c065a1547a1a87dcca7829365a0975ff6328064fe9a92ff9e5cf8b9f",
+          "bytes": 4893,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4616",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fe3e8316438a21572611b30a7ebd6610f8d48821",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 16,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/bio_ik": {
+      "repository": "shadow-robot/bio_ik",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/bio_ik/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:01Z",
+          "status": 200,
+          "file": "responses/fada54c2ba6595d1445f.json",
+          "sha256": "091006467e02253e942e81c3894c232009d5cef6374625b78b5e06ca03db7684",
+          "bytes": 9761,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4615",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/bio_ik/git/trees/0686daeb56d5a0cb014201a46a73102bf12a9ed9?recursive=1",
+          "requested_at": "2026-12-08T10:19:02Z",
+          "status": 200,
+          "file": "responses/fd834a0bc9eb572769a4.json",
+          "sha256": "02c041cd3835ac8217965bf6540e0e404123b8ff1af3ce9cf5c43b50f53ba51a",
+          "bytes": 7864,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4614",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0686daeb56d5a0cb014201a46a73102bf12a9ed9",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 29,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENCE.txt"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/blockly": {
+      "repository": "shadow-robot/blockly",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/blockly/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:03Z",
+          "status": 200,
+          "file": "responses/5aa6129c847a218022b9.json",
+          "sha256": "c888e43b702860fdea7c295f987b030243765bf18e950a5c23f43fe117dfebf0",
+          "bytes": 13302,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4613",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/blockly/git/trees/e3d8af414f205385a36c29b3c7e05325ec666aeb?recursive=1",
+          "requested_at": "2026-12-08T10:19:05Z",
+          "status": 200,
+          "file": "responses/b0f631fb65d7d68c0778.json",
+          "sha256": "243573b659f7e8de5dc62e602f8e7107a2f6aca3e9cc2ba6c053f5445b015514",
+          "bytes": 117695,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4612",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "e3d8af414f205385a36c29b3c7e05325ec666aeb",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 470,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "COPYING",
+        "demos/plane/soy/COPYING"
+      ],
+      "readme_paths": [
+        "README.md",
+        "appengine/README.txt",
+        "demos/plane/README.txt",
+        "demos/plane/soy/README"
+      ]
+    },
+    "shadow-robot/build-servers-check": {
+      "repository": "shadow-robot/build-servers-check",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/build-servers-check/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:06Z",
+          "status": 200,
+          "file": "responses/c43811de1af6c59b85a3.json",
+          "sha256": "16da04d19c55217e153fd2e18f3f35528815f0894e8b947ad3fca5075c37f12a",
+          "bytes": 4999,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4611",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/build-servers-check/git/trees/7332868a7923d0539b125ac2307cdf70774d900c?recursive=1",
+          "requested_at": "2026-12-08T10:19:08Z",
+          "status": 200,
+          "file": "responses/45b2821f29b2380acce7.json",
+          "sha256": "ad78efc2222b970cb4769c3c482a7a48707a1af399c79b1a467f5da904e1621d",
+          "bytes": 12846,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4610",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7332868a7923d0539b125ac2307cdf70774d900c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 33,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/build-servers-check-release": {
+      "repository": "shadow-robot/build-servers-check-release",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/build-servers-check-release/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:09Z",
+          "status": 200,
+          "file": "responses/cce9e7c4ae21e2f5583c.json",
+          "sha256": "76588b5d4579e1626c0542b22af203121fc5a1f28002f3f13995d30972755832",
+          "bytes": 4515,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4609",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/build-servers-check-release/git/trees/849b185311e36a9691d6ff8a82bbd42c9ee4c87c?recursive=1",
+          "requested_at": "2026-12-08T10:19:10Z",
+          "status": 200,
+          "file": "responses/d84e7ce26b9cb95b2318.json",
+          "sha256": "688a3d3484377a767b4d48bf2ee91bb535671a1b81b51cd0dd11afd17072e1e1",
+          "bytes": 2952,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4608",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "849b185311e36a9691d6ff8a82bbd42c9ee4c87c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 10,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/cob_control": {
+      "repository": "shadow-robot/cob_control",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/cob_control/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:11Z",
+          "status": 200,
+          "file": "responses/6b8236b60f04857797bb.json",
+          "sha256": "f648c087e5cabfb8ae9be87ffb941f06f268145dc84c8ba66ce54529c69ef2da",
+          "bytes": 77023,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4607",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/cob_control/git/trees/9dac57a1a6f4c9edddd2125c5f8b9409526a26bf?recursive=1",
+          "requested_at": "2026-12-08T10:19:13Z",
+          "status": 200,
+          "file": "responses/c504e2c2a7daf61e0b46.json",
+          "sha256": "145d8b14f5df0823a707b6f743dfe849fa13d7f26b1cf1fc05f31804c2938ddf",
+          "bytes": 77635,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4606",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9dac57a1a6f4c9edddd2125c5f8b9409526a26bf",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 198,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "cob_model_identifier/README"
+      ]
+    },
+    "shadow-robot/common_resources": {
+      "repository": "shadow-robot/common_resources",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/common_resources/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:14Z",
+          "status": 200,
+          "file": "responses/f8a9e685d70eedadfb4d.json",
+          "sha256": "e5ff2d7a57c0ebd0e3f7b37d7e2129a361cd4c2b3b85c907c5a4d444558742c9",
+          "bytes": 6616,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4605",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/common_resources/git/trees/ef996796c721eacb373aeceb85b8e00c62746384?recursive=1",
+          "requested_at": "2026-12-08T10:19:16Z",
+          "status": 200,
+          "file": "responses/7f0233d7c066eef60a09.json",
+          "sha256": "df584cbc9501bdfb89229b1b5a8735fca64239cae95a286027355f5b85da9d14",
+          "bytes": 131316,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4604",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "ef996796c721eacb373aeceb85b8e00c62746384",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 353,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "sr_description_common/meshes/stand_link.stl",
+          "git_blob": "ac9a120f38f0d1a1c351aeef435f44be0007ea9c",
+          "bytes": 299084
+        },
+        {
+          "path": "sr_description_common/meshes/table_link.stl",
+          "git_blob": "508b269a3b4d8147ed47b554b664414f8bdb9c88",
+          "bytes": 7484
+        },
+        {
+          "path": "sr_description_common/models/ar_marker_a4/meshes/ar_marker_a4.dae",
+          "git_blob": "f2edc33134a17c6aca728cd52606e289f93ae882",
+          "bytes": 6247
+        },
+        {
+          "path": "sr_description_common/models/ar_marker_a4/model-1_4.sdf",
+          "git_blob": "a113eddad52423c6027283ca7ab5ed199b9696f7",
+          "bytes": 989
+        },
+        {
+          "path": "sr_description_common/models/ar_marker_a4/model-1_5.sdf",
+          "git_blob": "3576a4f1349a99382321b2501613543250746c3f",
+          "bytes": 989
+        },
+        {
+          "path": "sr_description_common/models/ar_marker_a4/model.sdf",
+          "git_blob": "888e6b8509f8bece533446e4f8a2198e7a8a87ff",
+          "bytes": 989
+        },
+        {
+          "path": "sr_description_common/models/bare_metal_table/meshes/bare_metal_table.stl",
+          "git_blob": "2f5108fa9ba94fd1fb06ca8006671353674d1904",
+          "bytes": 684
+        },
+        {
+          "path": "sr_description_common/models/bare_metal_table/model.sdf",
+          "git_blob": "3106f909cec1cecf6b78d41237b9496a37334d4e",
+          "bytes": 1323
+        },
+        {
+          "path": "sr_description_common/models/base_plate/model.sdf",
+          "git_blob": "84e7bd474ee25efe96afa60845dcf7c6798dfec1",
+          "bytes": 1302
+        },
+        {
+          "path": "sr_description_common/models/big_table/model.sdf",
+          "git_blob": "01c1517b0556ee664257bf21b7be8b47017a8cf3",
+          "bytes": 1295
+        },
+        {
+          "path": "sr_description_common/models/bimanual_combined_table/meshes/bimanual_combined_table.stl",
+          "git_blob": "186155246a9821d7274b5d1e4df78f5b96b44166",
+          "bytes": 684
+        },
+        {
+          "path": "sr_description_common/models/bimanual_combined_table/model.sdf",
+          "git_blob": "bff51e72546e252e949cc77fac6733c2e8929dfd",
+          "bytes": 1358
+        },
+        {
+          "path": "sr_description_common/models/bimanual_stand/model.sdf",
+          "git_blob": "a43ccfc6c9212672f5223bd8c9e56b0a6b5e7d53",
+          "bytes": 1443
+        },
+        {
+          "path": "sr_description_common/models/duplo_2x2x1/meshes/duplo_2x2x1.stl",
+          "git_blob": "1bacd93c9751785da793107de79502b91d0215a1",
+          "bytes": 966484
+        },
+        {
+          "path": "sr_description_common/models/duplo_2x2x1/meshes/duplo_2x2x1_simplified.stl",
+          "git_blob": "be4f1c1e023199502512193c6d5902daffe883c5",
+          "bytes": 40584
+        },
+        {
+          "path": "sr_description_common/models/duplo_2x2x1/model.sdf",
+          "git_blob": "6d188ea5c4ea8b1a0a21bb8f4649378862d94743",
+          "bytes": 1430
+        },
+        {
+          "path": "sr_description_common/models/duplo_2x4x1/meshes/duplo_2x4x1.stl",
+          "git_blob": "cc58712238ea56c385920ffe99f43cd0e100f679",
+          "bytes": 155084
+        },
+        {
+          "path": "sr_description_common/models/duplo_2x4x1/meshes/duplo_2x4x1_simplified.stl",
+          "git_blob": "7fc38ec1503b71f3f07af690bfa1e993a45b125d",
+          "bytes": 126984
+        },
+        {
+          "path": "sr_description_common/models/duplo_2x4x1/model.sdf",
+          "git_blob": "6e027cc4532842a1645289fd76d722f6d72b6541",
+          "bytes": 1430
+        },
+        {
+          "path": "sr_description_common/models/duplo_2x4x1/model_simplified.sdf",
+          "git_blob": "99338c8ac6c46bcaa090cadb2a0cef68045004c0",
+          "bytes": 1234
+        },
+        {
+          "path": "sr_description_common/models/filling_line/meshes/filling_line.stl",
+          "git_blob": "25efba743193c61c11c6587e6ff9bdadcec051eb",
+          "bytes": 4884
+        },
+        {
+          "path": "sr_description_common/models/filling_line/model.sdf",
+          "git_blob": "cc99949dc3825a33c43dc3c30ceb50568076041f",
+          "bytes": 1303
+        },
+        {
+          "path": "sr_description_common/models/filling_line_boxes/model.sdf",
+          "git_blob": "870a65d0fd3d549e8cebf22e30b373f58368d1fe",
+          "bytes": 3074
+        },
+        {
+          "path": "sr_description_common/models/folding_table/model.sdf",
+          "git_blob": "7a3cea495ac7c9f797d925fae052da1107b16fac",
+          "bytes": 1306
+        },
+        {
+          "path": "sr_description_common/models/ground/model.sdf",
+          "git_blob": "b92a7de8f31d8256e9f1c1a2c6423f877325a755",
+          "bytes": 1120
+        },
+        {
+          "path": "sr_description_common/models/ground_large/model.sdf",
+          "git_blob": "f3b9f99f5233b9ae923b946c8dc0c3b510cffe1b",
+          "bytes": 1126
+        },
+        {
+          "path": "sr_description_common/models/human/model.sdf",
+          "git_blob": "73849693c705cc5564df83fc7fce07b5d013a6ad",
+          "bytes": 1286
+        },
+        {
+          "path": "sr_description_common/models/human_protection_wall/meshes/human_protection_wall.stl",
+          "git_blob": "a3e04c4912e8d7c44d7b017b53dac461d5dddfd6",
+          "bytes": 684
+        },
+        {
+          "path": "sr_description_common/models/human_protection_wall/model.sdf",
+          "git_blob": "88397d186a26100771e32e0162139270cd5063e5",
+          "bytes": 1348
+        },
+        {
+          "path": "sr_description_common/models/lab_table/model.sdf",
+          "git_blob": "7de4bd5f7b0bd15e39cb6aa417d0f89b8a6accaa",
+          "bytes": 4274
+        },
+        {
+          "path": "sr_description_common/models/laminar_flow/meshes/laminar_flow.stl",
+          "git_blob": "7ce59d0476537f569a9683b100ec44671df69d50",
+          "bytes": 11284
+        },
+        {
+          "path": "sr_description_common/models/laminar_flow/model.sdf",
+          "git_blob": "969845b42e338134fca95c4227aaf6d196b63f7a",
+          "bytes": 1688
+        },
+        {
+          "path": "sr_description_common/models/laminar_flow_boxes/model.sdf",
+          "git_blob": "5864537945ef6264930a8a1ef7619e20a26521bc",
+          "bytes": 2132
+        },
+        {
+          "path": "sr_description_common/models/laminar_flow_cylinder/model.sdf",
+          "git_blob": "9ab7be828023bb26bf6f9362f5b001925f9029b0",
+          "bytes": 1227
+        },
+        {
+          "path": "sr_description_common/models/lego_baseplate_32x32/meshes/lego_baseplate_32x32.stl",
+          "git_blob": "ff58f1f9990a4e29c2b95cb493b5807f01796743",
+          "bytes": 5120684
+        },
+        {
+          "path": "sr_description_common/models/lego_baseplate_32x32/model.sdf",
+          "git_blob": "5170790173ff6d8b371126724f618c7c0fda97ab",
+          "bytes": 1475
+        },
+        {
+          "path": "sr_description_common/models/mobile_base_rob@work4/model.sdf",
+          "git_blob": "afcf8032acd3cb5b8e4cd6f5b692f69c87d00c92",
+          "bytes": 1136
+        },
+        {
+          "path": "sr_description_common/models/pcb/meshes/pcb.stl",
+          "git_blob": "9f61c691fc42beb8e98bec1ceabe11ec3f832cc3",
+          "bytes": 7906034
+        },
+        {
+          "path": "sr_description_common/models/pcb/model.sdf",
+          "git_blob": "ab9bac4192961bfd957a0ef917b932546084c91d",
+          "bytes": 1258
+        },
+        {
+          "path": "sr_description_common/models/pringles/meshes/pringles.stl",
+          "git_blob": "116d0960ed72fa0bfe49644b4e4d918fb3197c92",
+          "bytes": 59884
+        },
+        {
+          "path": "sr_description_common/models/pringles/model.sdf",
+          "git_blob": "00a671d7b017932cef48751d8767b2e23a3bea6b",
+          "bytes": 1257
+        },
+        {
+          "path": "sr_description_common/models/robot_safe_store/model.sdf",
+          "git_blob": "43dc830be3718e3c590d3e40a905d983696cace4",
+          "bytes": 1319
+        },
+        {
+          "path": "sr_description_common/models/server_rack/meshes/server_rack.stl",
+          "git_blob": "f976cf43b2f4f08a30aafb8f3c438f3d02c51fe7",
+          "bytes": 3084
+        },
+        {
+          "path": "sr_description_common/models/server_rack/model.sdf",
+          "git_blob": "d482f866acb5e4a67eb880ffb83bd6ab22b251b6",
+          "bytes": 3154
+        },
+        {
+          "path": "sr_description_common/models/shadow_table_2017_full/meshes/shadow_table_2017_full.stl",
+          "git_blob": "d5acfbaf49c040cb0eb198df345a129b619d75d1",
+          "bytes": 1231184
+        },
+        {
+          "path": "sr_description_common/models/shadow_table_2017_full/model.sdf",
+          "git_blob": "a53be576e01c902b7000b75c174cf6cd3eb71134",
+          "bytes": 1353
+        },
+        {
+          "path": "sr_description_common/models/shadow_table_2017_full_simplified/meshes/shadow_table_2017_full_simplified.stl",
+          "git_blob": "3ddcfcd0cad87bb30a1e79e82d4b1d30f1fcf26b",
+          "bytes": 684
+        },
+        {
+          "path": "sr_description_common/models/shadow_table_2017_full_simplified/model.sdf",
+          "git_blob": "01d8910b737943e8e92a07bac6644b726ddded3f",
+          "bytes": 1412
+        },
+        {
+          "path": "sr_description_common/models/simpleBox/model.sdf",
+          "git_blob": "62c05772d0df75a873f958c0749fe02a71663d38",
+          "bytes": 1702
+        },
+        {
+          "path": "sr_description_common/models/square_stand/model.sdf",
+          "git_blob": "92c324b2b1b6a12549ad8482fde6815bce3766fc",
+          "bytes": 1723
+        },
+        {
+          "path": "sr_description_common/models/stand/model.sdf",
+          "git_blob": "dace43d1396fdb592291f2fe8f4b1fda4cac7743",
+          "bytes": 1290
+        },
+        {
+          "path": "sr_description_common/models/stand_box/model.sdf",
+          "git_blob": "e34f504d4e10e54d21598cb5071f7e797c5533d3",
+          "bytes": 1720
+        },
+        {
+          "path": "sr_description_common/models/stand_small/meshes/stand_small.STL",
+          "git_blob": "ff0dcae6c51ccf8f6ce6639de79601ed70c89cda",
+          "bytes": 99484
+        },
+        {
+          "path": "sr_description_common/models/stand_small/model.sdf",
+          "git_blob": "2cce9064d55c4ee843b3b27f3c5520fa90cbdd26",
+          "bytes": 1302
+        },
+        {
+          "path": "sr_description_common/models/tote/meshes/tote.stl",
+          "git_blob": "a9f2a5e940d346399e4697166f2426913a872b4b",
+          "bytes": 1484
+        },
+        {
+          "path": "sr_description_common/models/tote/model.sdf",
+          "git_blob": "fb2dab2d675067ed1a6fc993648ceefc6f81f9bf",
+          "bytes": 1460
+        },
+        {
+          "path": "sr_description_common/models/trash_bin/meshes/trash_bin.stl",
+          "git_blob": "407c1538de89e9a2549cf547da94f5c57d8f9f57",
+          "bytes": 161184
+        },
+        {
+          "path": "sr_description_common/models/trash_bin/model.sdf",
+          "git_blob": "45720e6acbd2695b0b8ca25d9585500e47f93b20",
+          "bytes": 1485
+        },
+        {
+          "path": "sr_description_common/models/wall/model.sdf",
+          "git_blob": "38f825032965ba1f7133c124d6d1413d221699b0",
+          "bytes": 1279
+        },
+        {
+          "path": "sr_description_common/models/wall_with_hole/meshes/wall_with_hole.stl",
+          "git_blob": "a9fba110f400dc292fd5ca723c4cf9c0550a90ad",
+          "bytes": 7684
+        },
+        {
+          "path": "sr_description_common/models/wall_with_hole/model.sdf",
+          "git_blob": "f3133a83ceb2a8fca8b6f07ebea6274fd548c59c",
+          "bytes": 1313
+        },
+        {
+          "path": "sr_description_common/models/xprize_base/model.sdf",
+          "git_blob": "1bbe00bd86068b1a37119d2a3d96415c27d368ea",
+          "bytes": 1302
+        },
+        {
+          "path": "sr_description_common/models/xprize_camera_stand/model.sdf",
+          "git_blob": "4fc813eba2a6d48cebef2ff083cdcf26a79b332b",
+          "bytes": 1324
+        },
+        {
+          "path": "sr_description_common/models/xprize_ceiling/model.sdf",
+          "git_blob": "d0977d99772c6ff03a896408984a2716e6ae57c8",
+          "bytes": 1297
+        },
+        {
+          "path": "sr_description_common/models/xprize_table/model.sdf",
+          "git_blob": "9ae271814f99997d0529f1d6dfd1c3586445546b",
+          "bytes": 1297
+        },
+        {
+          "path": "sr_description_common/models/ycb_orange/melissa_doug_farm_fresh_fruit_orange/meshes/poisson_mesh.stl",
+          "git_blob": "3dab486b4b976651d8392800bae7db75e44cfc99",
+          "bytes": 503084
+        },
+        {
+          "path": "sr_description_common/models/ycb_orange/melissa_doug_farm_fresh_fruit_orange/meshes/tsdf_mesh.stl",
+          "git_blob": "acc6831a4e95bde87d4ac37d9fb45e001bac96ea",
+          "bytes": 608634
+        },
+        {
+          "path": "sr_description_common/models/ycb_orange/orange.sdf",
+          "git_blob": "f92741c1750e9151d415769d4127f2622dd4b2dd",
+          "bytes": 1284
+        },
+        {
+          "path": "sr_description_common/models/ycb_pringles/pringles.sdf",
+          "git_blob": "2bb94ee447a80b66d2dcf371992c16d645ebdffe",
+          "bytes": 1310
+        },
+        {
+          "path": "sr_description_common/models/ycb_pringles/pringles_original/meshes/poisson_mesh.stl",
+          "git_blob": "d660073e628781ecb551ac9bee8b7bd3600cbbf1",
+          "bytes": 1453084
+        },
+        {
+          "path": "sr_description_common/models/ycb_pringles/pringles_original/meshes/tsdf_mesh.stl",
+          "git_blob": "c755a2c2a5124d206d535dbf002bfb03d24746ec",
+          "bytes": 2127784
+        },
+        {
+          "path": "sr_description_common/models/ycb_red_cup/red_cup.sdf",
+          "git_blob": "5f7d7bd6cbfbe8c4fd123f27fe5643dea5047bd6",
+          "bytes": 1772
+        },
+        {
+          "path": "sr_description_common/models/ycb_red_cup/red_metal_cup_white_speckles/meshes/poisson_mesh.stl",
+          "git_blob": "23c79eeebd84e6c30f194901d2b3c9caccbdbec0",
+          "bytes": 1167084
+        },
+        {
+          "path": "sr_description_common/models/ycb_red_cup/red_metal_cup_white_speckles/meshes/tsdf_mesh.stl",
+          "git_blob": "a15b5d58c25dec4f92578063c6ab185f813b8f3a",
+          "bytes": 1517134
+        },
+        {
+          "path": "sr_description_common/models/ycb_tomato_soup/campbells_condensed_tomato_soup/meshes/poisson_mesh.stl",
+          "git_blob": "25e98e666dea95fc8e275168e5ed1b152db1fe5b",
+          "bytes": 819184
+        },
+        {
+          "path": "sr_description_common/models/ycb_tomato_soup/campbells_condensed_tomato_soup/meshes/tsdf_mesh.stl",
+          "git_blob": "8b61cf87790666f2edc3057b8522d0702acda047",
+          "bytes": 814134
+        },
+        {
+          "path": "sr_description_common/models/ycb_tomato_soup/tomato_soup.sdf",
+          "git_blob": "a622529d067c9a13ca27c1df103855e4813051c1",
+          "bytes": 1330
+        },
+        {
+          "path": "sr_description_common/sensors/astra.gazebo.xacro",
+          "git_blob": "5ec3ddb6923dbb1d931de6b287054c152d44acbf",
+          "bytes": 2259
+        },
+        {
+          "path": "sr_description_common/sensors/astra.urdf.xacro",
+          "git_blob": "a57792cde0ca3d03399367b5b7b148f6af757e08",
+          "bytes": 2832
+        },
+        {
+          "path": "sr_description_common/sensors/ensenso.gazebo.xacro",
+          "git_blob": "f68fc160904aa4dda0930c37030419fbf211b7cd",
+          "bytes": 6204
+        },
+        {
+          "path": "sr_description_common/sensors/ensenso.urdf.xacro",
+          "git_blob": "681a07f02ad1f9e1e18e04fbc022ad77fd99c76a",
+          "bytes": 3475
+        },
+        {
+          "path": "sr_description_common/sensors/kinect.dae",
+          "git_blob": "8176e0c8b5903dcf76a2e34aafc725c2788842a8",
+          "bytes": 900872
+        },
+        {
+          "path": "sr_description_common/sensors/kinect.gazebo.xacro",
+          "git_blob": "0807ad40440e9d415d8118227c00e539a831fe7a",
+          "bytes": 2264
+        },
+        {
+          "path": "sr_description_common/sensors/kinect.urdf.xacro",
+          "git_blob": "c4d7d5c8def00953d33381514fa529ab0044d476",
+          "bytes": 2833
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "sr_controllers_tools/README.md",
+        "sr_description_common/models/duplo_2x4x1/README.md",
+        "sr_run_trajectories/README.md",
+        "sr_speech_control/README.md",
+        "sr_tests_template/README.md",
+        "sr_ur_arm_calibration_loader/README.md",
+        "sr_utilities_common/README.md",
+        "sr_watchdog/README.md",
+        "sr_wear_logger/README.md"
+      ]
+    },
+    "shadow-robot/copilot-slack-bot": {
+      "repository": "shadow-robot/copilot-slack-bot",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/copilot-slack-bot/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:17Z",
+          "status": 200,
+          "file": "responses/82b40547559116cc7dc4.json",
+          "sha256": "2ea13988968d30cc22186ce4671b8a84be04f7c056a216cb1a6641dfd00b9c45",
+          "bytes": 4313,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4603",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/copilot-slack-bot/git/trees/a79e5705c2e86c210eb9f43bd092928e4e08e161?recursive=1",
+          "requested_at": "2026-12-08T10:19:18Z",
+          "status": 200,
+          "file": "responses/6d1baab37b6ca31aa5a3.json",
+          "sha256": "4cf905e7e8e292c0b32a8b611c538ee9db4fba09ad4a5c120f35335e0ad10258",
+          "bytes": 1601,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4602",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "a79e5705c2e86c210eb9f43bd092928e4e08e161",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 4,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/denso": {
+      "repository": "shadow-robot/denso",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/denso/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:20Z",
+          "status": 200,
+          "file": "responses/6aca4b0cd93561c647b7.json",
+          "sha256": "15c73a4d8a9e9f0b4b559a9c9393873f80d389ed663055ffa95867dd905d1de7",
+          "bytes": 6682,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4601",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/denso/git/trees/67eb2e09e3755dc864bfd6ae5ff52c2a2eaa8f77?recursive=1",
+          "requested_at": "2026-12-08T10:19:21Z",
+          "status": 200,
+          "file": "responses/418cc4f812e2b3c3ed41.json",
+          "sha256": "0d80d3ef9db198e32fc9af61ac15bbcf310fa928c5515f7b43fa242e7dfc9dd6",
+          "bytes": 8708,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4600",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "67eb2e09e3755dc864bfd6ae5ff52c2a2eaa8f77",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 25,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "denso_arm/model/denso_arm.urdf.xacro",
+          "git_blob": "61bf38c2ec4430a17bc3407f9ea5f3d679ed19d1",
+          "bytes": 3587
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "shadow-robot/dro-grasp": {
+      "repository": "shadow-robot/DRO-Grasp",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/DRO-Grasp/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:22Z",
+          "status": 200,
+          "file": "responses/f10e16ad6678204067c9.json",
+          "sha256": "8a3cd6ad53482eaf0411cdc0c6a358e13e877d8c1fde4deb4c9694d69af29c15",
+          "bytes": 6347,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4599",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/DRO-Grasp/git/trees/b312055b4a20f73ddfeb3ffc8a1a6c80d48bbe31?recursive=1",
+          "requested_at": "2026-12-08T10:19:24Z",
+          "status": 200,
+          "file": "responses/3f008c8891fe5633a21a.json",
+          "sha256": "698145dfb0cb63f0ae94f3d89eacfdebd575881126d346ebea92dcca28e30991",
+          "bytes": 14362,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4598",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "b312055b4a20f73ddfeb3ffc8a1a6c80d48bbe31",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 53,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE.txt"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/dx_common": {
+      "repository": "shadow-robot/dx_common",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/dx_common/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:25Z",
+          "status": 200,
+          "file": "responses/c00cf26363b958bf9c90.json",
+          "sha256": "442e3011955fa5d678b8752d9766e8efb29a061763dac0f4ec358176ebc4a4c6",
+          "bytes": 9626,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4597",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/dx_common/git/trees/bd4c293109250f9ed0969d11a89193e450b4cdaa?recursive=1",
+          "requested_at": "2026-12-08T10:19:26Z",
+          "status": 200,
+          "file": "responses/ab65d1c8db733f541b5b.json",
+          "sha256": "bc74145340fd13de596a476dd4de5cd75139473b9bddf5d88bd3d62d503b270d",
+          "bytes": 23306,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4596",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "bd4c293109250f9ed0969d11a89193e450b4cdaa",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 72,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "dx_description/meshes/distals/collision/magtac.stl",
+          "git_blob": "806063be0a3f8bc95d298b4bd8d0f5bbfa0db829",
+          "bytes": 18284
+        },
+        {
+          "path": "dx_description/meshes/distals/collision/sparkle.stl",
+          "git_blob": "8e1fd6bbab694b21224956cc5722bbb8efc8cfac",
+          "bytes": 16284
+        },
+        {
+          "path": "dx_description/meshes/distals/magtac.dae",
+          "git_blob": "566b3da07328ed8ee2d94d284926da27b31f2814",
+          "bytes": 462871
+        },
+        {
+          "path": "dx_description/meshes/distals/sparkle.dae",
+          "git_blob": "dfefc1eb4ac6b87ca12bd0e18094c65f41bcd244",
+          "bytes": 749695
+        },
+        {
+          "path": "dx_description/meshes/dx_e3r3_finger/F0_J0_link.dae",
+          "git_blob": "dedeb7d0c3024cda9fad2edad83358d54483ffda",
+          "bytes": 514768
+        },
+        {
+          "path": "dx_description/meshes/dx_e3r3_finger/F0_base.dae",
+          "git_blob": "7d8b7faa3ec6f229a11a222b39c8be7c1d480239",
+          "bytes": 1861698
+        },
+        {
+          "path": "dx_description/meshes/dx_e3r3_finger/F0_middle.dae",
+          "git_blob": "43ee8c7a408366cd834cd3ced963e46912ec283f",
+          "bytes": 629481
+        },
+        {
+          "path": "dx_description/meshes/dx_e3r3_finger/F0_proximal.dae",
+          "git_blob": "ed13d50dc9bddf877d56928ac754e32baace2837",
+          "bytes": 545282
+        },
+        {
+          "path": "dx_description/meshes/dx_e3r3_finger/collision/F0_J0_link.stl",
+          "git_blob": "db4aa00d7b635d990b041ff98e9ba7308afbf5fb",
+          "bytes": 227534
+        },
+        {
+          "path": "dx_description/meshes/dx_e3r3_finger/collision/F0_base.stl",
+          "git_blob": "100cc547f4c1c74e50c61c1c6d067cc6dbe0df15",
+          "bytes": 9084
+        },
+        {
+          "path": "dx_description/meshes/dx_e3r3_finger/collision/F0_middle.stl",
+          "git_blob": "ee6b7197d5338e7fa66247996f8f04ed50318eaa",
+          "bytes": 114034
+        },
+        {
+          "path": "dx_description/meshes/dx_e3r3_finger/collision/F0_proximal.stl",
+          "git_blob": "4bfc80fe195f614869a002b8241f9a8c2b16087e",
+          "bytes": 635634
+        },
+        {
+          "path": "dx_description/meshes/extras/Finger_blank.dae",
+          "git_blob": "d8c2025781810312b23ef42df36a4e2f032bb713",
+          "bytes": 3920327
+        },
+        {
+          "path": "dx_description/meshes/extras/collision/Finger_blank.stl",
+          "git_blob": "f8fcf12ad1299bf2feedf11355c7ea45a869cd81",
+          "bytes": 20284
+        },
+        {
+          "path": "dx_description/meshes/hand_bases/Config_1_Hand_Base.dae",
+          "git_blob": "ea255db207ec3114100e160bf7b087c48ca4bfe8",
+          "bytes": 2884663
+        },
+        {
+          "path": "dx_description/meshes/hand_bases/Config_2_Left_Hand_Base.dae",
+          "git_blob": "f36534a675efa732ccff21a920cfae8ffb9d1c83",
+          "bytes": 3298617
+        },
+        {
+          "path": "dx_description/meshes/hand_bases/Config_2_Right_Hand_Base.dae",
+          "git_blob": "ec30032af95a4d5d86b9c3ccd19a39cd40344a2a",
+          "bytes": 3309518
+        },
+        {
+          "path": "dx_description/meshes/hand_bases/collision/Config_1_Hand_Base.stl",
+          "git_blob": "aa1550786254e3050ddb0d5eb489913087566af3",
+          "bytes": 362184
+        },
+        {
+          "path": "dx_description/meshes/hand_bases/collision/Config_2_Left_Hand_Base.stl",
+          "git_blob": "14643e3f3c83bc06581b1c2a4db360494b087c06",
+          "bytes": 102484
+        },
+        {
+          "path": "dx_description/meshes/hand_bases/collision/Config_2_Right_Hand_Base.stl",
+          "git_blob": "fab4487579c2ff50c71cdfe9c45349859481cb2f",
+          "bytes": 102384
+        },
+        {
+          "path": "dx_description/meshes/mounting_plates/G-SHW063_Tool_change_plate/G-SHW063_Tool_change_plate_base.dae",
+          "git_blob": "324d665a80ccdff04189d6a8256ff107746e18a2",
+          "bytes": 8957164
+        },
+        {
+          "path": "dx_description/meshes/mounting_plates/G-SHW063_Tool_change_plate/G-SHW063_Tool_change_plate_top.dae",
+          "git_blob": "3dbb4c2a48a7f4ae60d7454448b4deff2df6b9c6",
+          "bytes": 6870937
+        },
+        {
+          "path": "dx_description/meshes/mounting_plates/G-SHW063_Tool_change_plate/collision/G-SHW063_Tool_change_plate_base.stl",
+          "git_blob": "3696403b8f20a251252766fab746e3531e013cd6",
+          "bytes": 157284
+        },
+        {
+          "path": "dx_description/meshes/mounting_plates/G-SHW063_Tool_change_plate/collision/G-SHW063_Tool_change_plate_top.stl",
+          "git_blob": "781a595858c92cf1e0494d3f04b0db3cdfd005dd",
+          "bytes": 66784
+        },
+        {
+          "path": "dx_description/robot/0x02000105.urdf.xacro",
+          "git_blob": "d267b05868ccffae857cbb07edbe07b4f0edee3b",
+          "bytes": 2363
+        },
+        {
+          "path": "dx_description/robot/0x02000105.xacro",
+          "git_blob": "d7d1e1bed328b15c3639eef60c4a63b6761d7bbe",
+          "bytes": 3756
+        },
+        {
+          "path": "dx_description/robot/0x02000106.urdf.xacro",
+          "git_blob": "d44771013b85eb833b120dba2ecbe217f058c81c",
+          "bytes": 2364
+        },
+        {
+          "path": "dx_description/robot/0x02000106.xacro",
+          "git_blob": "80e7b299bd4fa3fec116d4f2a580fb3c62d03164",
+          "bytes": 3843
+        },
+        {
+          "path": "dx_description/robot/0x02000107.urdf.xacro",
+          "git_blob": "abae2956bca9239822e6fc7bb3192a072a95ecef",
+          "bytes": 2375
+        },
+        {
+          "path": "dx_description/robot/0x02000107.xacro",
+          "git_blob": "aef8e40213d6cb49fc2fc283218fcebe07072981",
+          "bytes": 4040
+        },
+        {
+          "path": "dx_description/robot/0x02000109.urdf.xacro",
+          "git_blob": "4cc95c1aa22feca0e9a5941a89be2800ebec4fd6",
+          "bytes": 2374
+        },
+        {
+          "path": "dx_description/robot/0x02000109.xacro",
+          "git_blob": "414b754aa5bd5e43bb79746f8b8030440404066a",
+          "bytes": 4035
+        },
+        {
+          "path": "dx_description/xacros/distals/magtac.xacro",
+          "git_blob": "57e62cff323f3f063f41a0e3b2ca81be2b4ccf98",
+          "bytes": 3340
+        },
+        {
+          "path": "dx_description/xacros/distals/sparkle.xacro",
+          "git_blob": "822ec19ea036def690d9b74006f4532dff0d2d52",
+          "bytes": 3322
+        },
+        {
+          "path": "dx_description/xacros/dx_e3r3_finger.xacro",
+          "git_blob": "e9e9a765081316dbe24072ba69835dd48629cca8",
+          "bytes": 9478
+        },
+        {
+          "path": "dx_description/xacros/finger_blank.xacro",
+          "git_blob": "9a2211ccf1c69801966a6a61dc1e3601cc8b5138",
+          "bytes": 2934
+        },
+        {
+          "path": "dx_description/xacros/mounting_plates/G-SHW063_Tool_change_plate.xacro",
+          "git_blob": "dff0bdf9fd49980ca51cd94df6d00d06e459d84d",
+          "bytes": 4559
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/dx_system": {
+      "repository": "shadow-robot/dx_system",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/dx_system/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:27Z",
+          "status": 200,
+          "file": "responses/2aad419bebed1711e8a7.json",
+          "sha256": "995116d6971a8d377a5877b719ad0684e4f030983fba77fe0466a45e99eac281",
+          "bytes": 6538,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4595",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/dx_system/git/trees/31c04ec1a98fedea1c9ee67e2cf0eaf59c188a21?recursive=1",
+          "requested_at": "2026-12-08T10:19:29Z",
+          "status": 200,
+          "file": "responses/79ca368f6871db6cff67.json",
+          "sha256": "a22bc52a5cd46e08951ed55930abe88b15f1ccb89d9bd089ebb43af1ce6a9f2d",
+          "bytes": 96168,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4594",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "31c04ec1a98fedea1c9ee67e2cf0eaf59c188a21",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 311,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "dx_dexee_0_moveit_config/config/gazebo_e3_r3_hand.urdf",
+          "git_blob": "b4b6e781dcad45e9e08b14230c187aa5f8ccbbf3",
+          "bytes": 33134
+        },
+        {
+          "path": "dx_dexee_0_ur_moveit_config/config/gazebo_ur_dex.urdf",
+          "git_blob": "af364a37527ca4ad6e3c83ff787622324d7b8f05",
+          "bytes": 49543
+        },
+        {
+          "path": "dx_dexee_config_2_lh_moveit_config/config/gazebo_dexee_config_2_left_hand.urdf",
+          "git_blob": "1eef4d65e63a3eafb2f02d3ae7b06052ae1c288f",
+          "bytes": 33158
+        },
+        {
+          "path": "dx_dexee_config_2_rh_moveit_config/config/gazebo_dexee_config_2_right_hand.urdf",
+          "git_blob": "6eb8a568017cd24d751f0a035047889ff7a6c6d4",
+          "bytes": 33161
+        },
+        {
+          "path": "dx_launch/description/0x02000105.urdf.xacro",
+          "git_blob": "7cefd1378ca8a7879b674f5bfc6ab2eefd020a68",
+          "bytes": 2531
+        },
+        {
+          "path": "dx_launch/description/0x02000107.urdf.xacro",
+          "git_blob": "81b3f3eb69c88d7e69a936c665bed1d1353b6ce9",
+          "bytes": 2537
+        },
+        {
+          "path": "dx_launch/description/0x02000109.urdf.xacro",
+          "git_blob": "1008593972868a8b7fc93e81f7cc604d0361a948",
+          "bytes": 2535
+        },
+        {
+          "path": "dx_launch/description/bimanual_dexee_ur.urdf.xacro",
+          "git_blob": "f621f3aedb76b203e96b53e782d69bb27bd6d8b7",
+          "bytes": 9379
+        },
+        {
+          "path": "dx_launch/description/dexee_ur.urdf.xacro",
+          "git_blob": "2bc937a23840389e7273fcf3c9b075307d959965",
+          "bytes": 7242
+        },
+        {
+          "path": "dx_launch/description/ur.urdf.xacro",
+          "git_blob": "39baebec5f866419307f13f55a42a3afb286050c",
+          "bytes": 4123
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/eml": {
+      "repository": "shadow-robot/eml",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/eml/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:30Z",
+          "status": 200,
+          "file": "responses/63c3e893414d262f100c.json",
+          "sha256": "03234abab4c3bf54f70e80f51268bd1c49d71eaf94c95dc72b68c3a7b50c4ac2",
+          "bytes": 5186,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4593",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/eml/git/trees/4f6b6365c58786f92f086187e5466aa19eb47d1c?recursive=1",
+          "requested_at": "2026-12-08T10:19:31Z",
+          "status": 200,
+          "file": "responses/d066d800baa56768a040.json",
+          "sha256": "bfc00be0e29fe82f411a1a34b5f9b9778428f22d0a9395cd6f609112fddea05d",
+          "bytes": 9733,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4592",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4f6b6365c58786f92f086187e5466aa19eb47d1c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 38,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/ethercat_driver": {
+      "repository": "shadow-robot/ethercat_driver",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ethercat_driver/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:33Z",
+          "status": 200,
+          "file": "responses/a1254f3cefd6f8ea6445.json",
+          "sha256": "d7360d1ca895fe73b2709937c9692eb6f377d4ac87e7a098ae5375a905e9467e",
+          "bytes": 374504,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4591",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ethercat_driver/git/trees/7548ec06581ebb19911d25d7a352dd37cfc7c17d?recursive=1",
+          "requested_at": "2026-12-08T10:19:35Z",
+          "status": 200,
+          "file": "responses/7d0b39c7f13a6a738179.json",
+          "sha256": "1dba6c76c9318d946718612759b6911abc05148a36ebf5fb4b3cf10c96f8258f",
+          "bytes": 14739,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4590",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7548ec06581ebb19911d25d7a352dd37cfc7c17d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 43,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "dexterous_hand_driver/README.md",
+        "ethercat_hardware/README.md"
+      ]
+    },
+    "shadow-robot/ethercat_grant": {
+      "repository": "shadow-robot/ethercat_grant",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ethercat_grant/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:36Z",
+          "status": 200,
+          "file": "responses/25248cdc5bd32ae9c79f.json",
+          "sha256": "7d2b6efa8bec804c41a0621a7a7ccaba16b84a9d7a53a48c0edaecb7a16f6217",
+          "bytes": 3161,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4589",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ethercat_grant/git/trees/8f1d26c9285b05e5af672d47933bfee1a31c1c97?recursive=1",
+          "requested_at": "2026-12-08T10:19:37Z",
+          "status": 200,
+          "file": "responses/0d296f91a4f04d612b0e.json",
+          "sha256": "f241b1c11cc3febbfbf0f2bdfbc3776d77f275a63c6d9c0c0b7eeae797e242c4",
+          "bytes": 2465,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4588",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "8f1d26c9285b05e5af672d47933bfee1a31c1c97",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 8,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/ethercat_grant-release": {
+      "repository": "shadow-robot/ethercat_grant-release",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ethercat_grant-release/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:38Z",
+          "status": 200,
+          "file": "responses/04ba2f1cb4415f5173e2.json",
+          "sha256": "6f5a980692bca91e0cf291110bc4c9ce043118520098a6d9db2b4d798c2a9498",
+          "bytes": 3135,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4587",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ethercat_grant-release/git/trees/3dd1a40d7e30170989b50a63ea5e8ffa1f3b800e?recursive=1",
+          "requested_at": "2026-12-08T10:19:39Z",
+          "status": 200,
+          "file": "responses/ac7704a65d3107b9234c.json",
+          "sha256": "b3cefc9f5bcdc14bacc1281bb4c2b44ef62e9eb81cd18c19a8a5e3b0c4c189b6",
+          "bytes": 676,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4586",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "3dd1a40d7e30170989b50a63ea5e8ffa1f3b800e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/flashsac": {
+      "repository": "shadow-robot/FlashSAC",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/FlashSAC/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:41Z",
+          "status": 200,
+          "file": "responses/9b61194e690c119feb14.json",
+          "sha256": "a102cc6541354ac84e9210430c8356622d843a5ce04b5983648c53e169d96726",
+          "bytes": 6075,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4585",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/FlashSAC/git/trees/87edc9061150ae9e962dd84e6544e27a1554b3ab?recursive=1",
+          "requested_at": "2026-12-08T10:19:42Z",
+          "status": 200,
+          "file": "responses/e8c1db863a2972899302.json",
+          "sha256": "dad7ee71fae62432d304d82820915f354dadafd953f1ad297003ce7ddb2389df",
+          "bytes": 53117,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4584",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "87edc9061150ae9e962dd84e6544e27a1554b3ab",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 180,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "docs/README.md"
+      ]
+    },
+    "shadow-robot/geometry2": {
+      "repository": "shadow-robot/geometry2",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/geometry2/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:43Z",
+          "status": 200,
+          "file": "responses/e39618ad22ee61f994eb.json",
+          "sha256": "f64c87c1c4a386c171f05a5c71d914577da8f7bd8a14704ecb8431170a0d1c2f",
+          "bytes": 4370,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4583",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/geometry2/git/trees/fe0457fe0d761a1dcc9182f9cc09912b3a4a8e2d?recursive=1",
+          "requested_at": "2026-12-08T10:19:45Z",
+          "status": 200,
+          "file": "responses/bd6f66f25eaa251f43e3.json",
+          "sha256": "f14d2dcfe20226a0cf0b80a8b65c5fe84a61346e5aeb0d1422a3df62cd214d3c",
+          "bytes": 53929,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4582",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fe0457fe0d761a1dcc9182f9cc09912b3a4a8e2d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 168,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "shadow-robot/gzweb": {
+      "repository": "shadow-robot/gzweb",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/gzweb/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:46Z",
+          "status": 200,
+          "file": "responses/be214c08bf508859d62f.json",
+          "sha256": "4f07d617f4d28eacfd3913590624d30a74eafe38f9c27b83b830dcdf0dab721e",
+          "bytes": 4817,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4581",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/gzweb/git/trees/5781220babcd95b217b28e69f6f8b6542be014b9?recursive=1",
+          "requested_at": "2026-12-08T10:19:47Z",
+          "status": 200,
+          "file": "responses/804a20f3d29c5d6ccb98.json",
+          "sha256": "8cd04e72bcf8a74e4b13af58c8c00c42fd0cca034fcca5632346285e9e5b03cc",
+          "bytes": 46264,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4580",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "5781220babcd95b217b28e69f6f8b6542be014b9",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 160,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "gz3d/test/utils/beer/model.sdf",
+          "git_blob": "d51c4ac5b6ca51cf6aa4061da831a38e4b28295f",
+          "bytes": 1048
+        },
+        {
+          "path": "gz3d/test/utils/house_2/meshes/house_2.dae",
+          "git_blob": "6e138ee656f59a40caab28b979fd27f4c3b2d9bb",
+          "bytes": 196804
+        },
+        {
+          "path": "gz3d/test/utils/house_2/meshes/house_2_coarse.dae",
+          "git_blob": "f92334defa7b797dcbb5ea13b8e30dfb22fff192",
+          "bytes": 81380
+        },
+        {
+          "path": "gz3d/test/utils/house_2/model.sdf",
+          "git_blob": "17f44355bb1473a1a0a625b7a2d164de7f2d8993",
+          "bytes": 963
+        },
+        {
+          "path": "gz3d/test/utils/husky/model.sdf",
+          "git_blob": "e449e041dfc848bb11c0ba9866ea3eb03ef4d83e",
+          "bytes": 9865
+        },
+        {
+          "path": "gz3d/test/utils/walkway_metal_straight/meshes/mesh.obj",
+          "git_blob": "8940caf2f3d39f01e434c5f4a0b024ab66bee3f3",
+          "bytes": 1450
+        },
+        {
+          "path": "gz3d/test/utils/walkway_metal_straight/model.sdf",
+          "git_blob": "ba325e956e4a3651d001be3f744afa05a19dd1a1",
+          "bytes": 619
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/isaaclab": {
+      "repository": "shadow-robot/IsaacLab",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/IsaacLab/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:49Z",
+          "status": 200,
+          "file": "responses/d4bf01bfd47ac53847da.json",
+          "sha256": "4a7a0b33aaf3988517aa7ab74a6d348ccd0ee523f58c05aed8f0dec9bb8eeb52",
+          "bytes": 73112,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4579",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/IsaacLab/git/trees/27cec08c79eccad9943fbd155b907df48ef5718e?recursive=1",
+          "requested_at": "2026-12-08T10:19:50Z",
+          "status": 200,
+          "file": "responses/cf21054066eeeee6e240.json",
+          "sha256": "b20daaefeb223ad6f77e78244648d8737d05551f22ff7d8d39b00c6a3750d109",
+          "bytes": 404078,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4578",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "27cec08c79eccad9943fbd155b907df48ef5718e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1208,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "source/isaaclab/isaaclab/controllers/config/data/lula_franka_gen.urdf",
+          "git_blob": "2d00a71e12d5ef85e0d20d64aea2be49539a6b1a",
+          "bytes": 14972
+        },
+        {
+          "path": "source/isaaclab/test/sensors/urdfs/simple_2_link.urdf",
+          "git_blob": "7c09e1b82c048471eb10045c605ff68eeac2994e",
+          "bytes": 2771
+        }
+      ],
+      "license_paths": [
+        ".github/LICENSE_HEADER.txt",
+        ".github/LICENSE_HEADER_MIMIC.txt",
+        "LICENSE",
+        "LICENSE-mimic",
+        "docs/licenses/assets/anymal_b-license.txt",
+        "docs/licenses/assets/anymal_c-license.txt",
+        "docs/licenses/assets/franka-license.txt",
+        "docs/licenses/assets/kinova-license.txt",
+        "docs/licenses/assets/robotiq-license.txt",
+        "docs/licenses/assets/unitree-license.txt",
+        "docs/licenses/dependencies/autodocsumm-license.txt",
+        "docs/licenses/dependencies/black-license.txt",
+        "docs/licenses/dependencies/codespell-license.txt",
+        "docs/licenses/dependencies/einops-license.txt",
+        "docs/licenses/dependencies/flake8-license.txt",
+        "docs/licenses/dependencies/gym-license.txt",
+        "docs/licenses/dependencies/gymnasium-license.txt",
+        "docs/licenses/dependencies/h5py-license.txt",
+        "docs/licenses/dependencies/hidapi-license.txt",
+        "docs/licenses/dependencies/hydra-license.txt",
+        "docs/licenses/dependencies/isaacsim-license.txt",
+        "docs/licenses/dependencies/isort-license.txt",
+        "docs/licenses/dependencies/legged-gym-license.txt",
+        "docs/licenses/dependencies/matplotlib-license.txt",
+        "docs/licenses/dependencies/moviepy-license.txt",
+        "docs/licenses/dependencies/myst-parser-license.txt",
+        "docs/licenses/dependencies/numpy-license.txt",
+        "docs/licenses/dependencies/onnx-license.txt",
+        "docs/licenses/dependencies/open3d-license.txt",
+        "docs/licenses/dependencies/pillow-license.txt",
+        "docs/licenses/dependencies/pre-commit-hooks-license.txt",
+        "docs/licenses/dependencies/pre-commit-license.txt",
+        "docs/licenses/dependencies/prettytable-license.txt",
+        "docs/licenses/dependencies/protobuf-license.txt",
+        "docs/licenses/dependencies/pyglet-license.txt",
+        "docs/licenses/dependencies/pygrep-hooks-license.txt",
+        "docs/licenses/dependencies/pyright-license.txt",
+        "docs/licenses/dependencies/pytorch3d-license.txt",
+        "docs/licenses/dependencies/pyupgrade-license.txt",
+        "docs/licenses/dependencies/ray-license.txt",
+        "docs/licenses/dependencies/rl_games-license.txt",
+        "docs/licenses/dependencies/robomimc-license.txt",
+        "docs/licenses/dependencies/rsl_rl-license.txt",
+        "docs/licenses/dependencies/setuptools-license.txt",
+        "docs/licenses/dependencies/skrl-license.txt",
+        "docs/licenses/dependencies/sphinx-book-theme-license.txt",
+        "docs/licenses/dependencies/sphinx-copybutton-license.txt",
+        "docs/licenses/dependencies/sphinx-design-license.txt",
+        "docs/licenses/dependencies/sphinx-icon-license.txt",
+        "docs/licenses/dependencies/sphinx-license.txt",
+        "docs/licenses/dependencies/sphinx-multiversion-license.txt",
+        "docs/licenses/dependencies/sphinx-tabs-license.txt",
+        "docs/licenses/dependencies/sphinxcontrib-bibtex-license.txt",
+        "docs/licenses/dependencies/sphinxemoji-license.txt",
+        "docs/licenses/dependencies/stable-baselines3-license.txt",
+        "docs/licenses/dependencies/tensorboard-license.txt",
+        "docs/licenses/dependencies/tensordict-license.txt",
+        "docs/licenses/dependencies/toml-license.txt",
+        "docs/licenses/dependencies/torch-license.txt",
+        "docs/licenses/dependencies/torchvision-license.txt",
+        "docs/licenses/dependencies/transformers-license.txt",
+        "docs/licenses/dependencies/trimesh-license.txt",
+        "docs/licenses/dependencies/walk-these-ways-license.txt",
+        "docs/licenses/dependencies/wandb-license.txt",
+        "docs/licenses/dependencies/warp-license.txt",
+        "docs/source/refs/license.rst"
+      ],
+      "readme_paths": [
+        "README.md",
+        "docs/README.md",
+        "source/isaaclab/docs/README.md",
+        "source/isaaclab_assets/docs/README.md",
+        "source/isaaclab_tasks/docs/README.md",
+        "source/isaaclab_tasks/isaaclab_tasks/direct/humanoid_amp/motions/README.md",
+        "source/isaaclab_tasks/isaaclab_tasks/manager_based/locomotion/velocity/config/spot/README.md"
+      ]
+    },
+    "shadow-robot/leap_motion": {
+      "repository": "shadow-robot/leap_motion",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/leap_motion/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:52Z",
+          "status": 200,
+          "file": "responses/1b31daeff611179bb129.json",
+          "sha256": "4f471301bdbb026133ce5802bc1fe897a67685d1df5b90b55fcd4a9531180b7c",
+          "bytes": 8897,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4577",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/leap_motion/git/trees/eb0972ca37dac86abb4ac1838497a0e6776d051a?recursive=1",
+          "requested_at": "2026-12-08T10:19:54Z",
+          "status": 200,
+          "file": "responses/0e626010ab916b92d1c7.json",
+          "sha256": "3182c482d4d68ee486d7550640f00833b33fa7ac8fc1eb1b6a102efc1b45143f",
+          "bytes": 15781,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4576",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "eb0972ca37dac86abb4ac1838497a0e6776d051a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 53,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/modular_benchmarking_framework": {
+      "repository": "shadow-robot/modular_benchmarking_framework",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/modular_benchmarking_framework/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:55Z",
+          "status": 200,
+          "file": "responses/78c53dab996baf89ab4a.json",
+          "sha256": "a69e7e87a5936e345fba40ee2c7657db923f76c3a0f6a41fd62eda0623051f3a",
+          "bytes": 5109,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4575",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/modular_benchmarking_framework/git/trees/3b74c3962bd2c4a8a26e2c0256629da0fad540f6?recursive=1",
+          "requested_at": "2026-12-08T10:19:56Z",
+          "status": 200,
+          "file": "responses/f4c6dc8b8c13b751e856.json",
+          "sha256": "607b691f150b583facee7d8b51a0dc67faf1e06aeb25ecad1687a086d172f574",
+          "bytes": 41912,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4574",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "3b74c3962bd2c4a8a26e2c0256629da0fad540f6",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 114,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/moveit": {
+      "repository": "shadow-robot/moveit",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit/commits/HEAD",
+          "requested_at": "2026-12-08T10:19:57Z",
+          "status": 200,
+          "file": "responses/ffddee1a45557ac399f7.json",
+          "sha256": "75e91c44d6332a46e13a8334c0e85e08bae29a6a2fdf5dae14e342993f9e43f3",
+          "bytes": 2434,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4573",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit/git/trees/550d5a83f67e757270a1f068c2c35b00543dffa6?recursive=1",
+          "requested_at": "2026-12-08T10:19:58Z",
+          "status": 200,
+          "file": "responses/042b1561a0afc2f4e944.json",
+          "sha256": "8b118a0246b99e67e61604162cbc6e73a6d2f559ac6b8858bafc943b66d9da95",
+          "bytes": 411100,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4572",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "550d5a83f67e757270a1f068c2c35b00543dffa6",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1025,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "moveit_planners/chomp/chomp_interface/test/rrbot.xacro",
+          "git_blob": "52597d39d322ac7290865a8ddd6d3ebeaa5cb5bb",
+          "bytes": 4216
+        },
+        {
+          "path": "moveit_ros/robot_interaction/resources/access-denied.dae",
+          "git_blob": "593599e9893c28bf82544b335a4e1cf1196780c8",
+          "bytes": 24136
+        },
+        {
+          "path": "moveit_ros/robot_interaction/resources/access-denied.stl",
+          "git_blob": "6dc88f22925134c47cf9c3129c46c31baa0baad4",
+          "bytes": 15084
+        }
+      ],
+      "license_paths": [
+        "LICENSE.txt"
+      ],
+      "readme_paths": [
+        ".docker/README.md",
+        "README.md",
+        "moveit/scripts/README.md",
+        "moveit_commander/README.md",
+        "moveit_core/README.md",
+        "moveit_core/collision_detection_bullet/README.md",
+        "moveit_experimental/README.md",
+        "moveit_kinematics/cached_ik_kinematics_plugin/README.md",
+        "moveit_kinematics/ikfast_kinematics_plugin/README.md",
+        "moveit_planners/README.md",
+        "moveit_planners/chomp/README.md",
+        "moveit_planners/trajopt/README.md",
+        "moveit_plugins/README.md",
+        "moveit_plugins/moveit_fake_controller_manager/README.md",
+        "moveit_plugins/moveit_ros_control_interface/README.md",
+        "moveit_ros/README.md",
+        "moveit_ros/benchmarks/README.md",
+        "moveit_ros/moveit_servo/README.md",
+        "moveit_ros/planning/planning_components_tools/README.md",
+        "moveit_setup_assistant/README.md"
+      ]
+    },
+    "shadow-robot/moveit_msgs": {
+      "repository": "shadow-robot/moveit_msgs",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit_msgs/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:00Z",
+          "status": 200,
+          "file": "responses/2a27b93876d8d95232d7.json",
+          "sha256": "efe0b1f8785652f8e31bc41f2fa4e8c83291abc6b5f58042b184bc330e3e7f61",
+          "bytes": 5046,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4571",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit_msgs/git/trees/e08da644d659399dd7c5e64e10f86a36e4df0eb2?recursive=1",
+          "requested_at": "2026-12-08T10:20:02Z",
+          "status": 200,
+          "file": "responses/a631c30b96897bdee8b6.json",
+          "sha256": "e4a110abeeba84b6e110cd530c90b9030248b6c4a142ef4c2a86245792f53c0d",
+          "bytes": 15090,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4570",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "e08da644d659399dd7c5e64e10f86a36e4df0eb2",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 59,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/moveit_resources": {
+      "repository": "shadow-robot/moveit_resources",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit_resources/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:03Z",
+          "status": 200,
+          "file": "responses/e3fe1668747dd3158e23.json",
+          "sha256": "48c5f33dde36a7cb410dbc699d6007838b87c472fee76281c7e0a177f87054c1",
+          "bytes": 5048,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4569",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit_resources/git/trees/fe8cfface147656265e99b12a1c7c4c74afa0f07?recursive=1",
+          "requested_at": "2026-12-08T10:20:04Z",
+          "status": 200,
+          "file": "responses/66ff4c88587f9a5edf61.json",
+          "sha256": "752a828a7a6af0cbba2b575e9496a82995584b713e8ccdcdae3c28aa0c075d98",
+          "bytes": 99057,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4568",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fe8cfface147656265e99b12a1c7c4c74afa0f07",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 322,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "fanuc_description/meshes/collision/base_link.stl",
+          "git_blob": "db29171bdf15bff8e85c8f4cde20e6d4c910bf5e",
+          "bytes": 20684
+        },
+        {
+          "path": "fanuc_description/meshes/collision/link_1.stl",
+          "git_blob": "a44604826f478be25e546a30ad2bb9b95f8a5c77",
+          "bytes": 45184
+        },
+        {
+          "path": "fanuc_description/meshes/collision/link_2.stl",
+          "git_blob": "4ebbae76b374bcd43af379f86bb72d7f6f3d405e",
+          "bytes": 73284
+        },
+        {
+          "path": "fanuc_description/meshes/collision/link_3.stl",
+          "git_blob": "6cdf90925cfec90c51b6863c384bd0346c6b10ec",
+          "bytes": 53084
+        },
+        {
+          "path": "fanuc_description/meshes/collision/link_4.stl",
+          "git_blob": "4a91addc3294d6609d47989eeb3ed3dc34e9ae37",
+          "bytes": 77784
+        },
+        {
+          "path": "fanuc_description/meshes/collision/link_5.stl",
+          "git_blob": "80c56920d4203a18fabd44628ada9909afb3841f",
+          "bytes": 58384
+        },
+        {
+          "path": "fanuc_description/meshes/collision/link_6.stl",
+          "git_blob": "fb69f3321edd0b0241e300ae61ca23e02c330863",
+          "bytes": 18884
+        },
+        {
+          "path": "fanuc_description/meshes/visual/base_link.stl",
+          "git_blob": "db29171bdf15bff8e85c8f4cde20e6d4c910bf5e",
+          "bytes": 20684
+        },
+        {
+          "path": "fanuc_description/meshes/visual/link_1.stl",
+          "git_blob": "a44604826f478be25e546a30ad2bb9b95f8a5c77",
+          "bytes": 45184
+        },
+        {
+          "path": "fanuc_description/meshes/visual/link_2.stl",
+          "git_blob": "4ebbae76b374bcd43af379f86bb72d7f6f3d405e",
+          "bytes": 73284
+        },
+        {
+          "path": "fanuc_description/meshes/visual/link_3.stl",
+          "git_blob": "6cdf90925cfec90c51b6863c384bd0346c6b10ec",
+          "bytes": 53084
+        },
+        {
+          "path": "fanuc_description/meshes/visual/link_4.stl",
+          "git_blob": "4a91addc3294d6609d47989eeb3ed3dc34e9ae37",
+          "bytes": 77784
+        },
+        {
+          "path": "fanuc_description/meshes/visual/link_5.stl",
+          "git_blob": "80c56920d4203a18fabd44628ada9909afb3841f",
+          "bytes": 58384
+        },
+        {
+          "path": "fanuc_description/meshes/visual/link_6.stl",
+          "git_blob": "fb69f3321edd0b0241e300ae61ca23e02c330863",
+          "bytes": 18884
+        },
+        {
+          "path": "fanuc_description/urdf/fanuc.urdf",
+          "git_blob": "a9c1a9b74588d2ab52f63bc9d33f9cf4b01ebb56",
+          "bytes": 5970
+        },
+        {
+          "path": "pr2_description/kinect.dae",
+          "git_blob": "a5551233868fc1f31491a0b581eee4c22aca4a8e",
+          "bytes": 900245
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/base.dae",
+          "git_blob": "77dedf3d8620c13b2021203b5e3b5e98e9e4b390",
+          "bytes": 94674
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/base.stl",
+          "git_blob": "b1fb02b5b4dc945846b81b94a6907fd5ce0da345",
+          "bytes": 58284
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/base_L.stl",
+          "git_blob": "6698fc107da3bdcb3fd2c6977c98dfa55455d7e1",
+          "bytes": 4884
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/caster.stl",
+          "git_blob": "a1e509a99468f3431ac35e7a06dafba4a22c862f",
+          "bytes": 50084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/caster_L.stl",
+          "git_blob": "821ec23ecb4425bb87aff958fad99f9b4b5a56f5",
+          "bytes": 9484
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/convex/base.dae",
+          "git_blob": "afb6dd808b6a7805d4a701c2e07d78b8358c6dda",
+          "bytes": 46243
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/convex/base_L.dae",
+          "git_blob": "3669f21e9fb90c869c2be726a2235fb1a742996a",
+          "bytes": 26707
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/convex/caster.dae",
+          "git_blob": "fe93a74b7db00cefce672e921617bdbda744972b",
+          "bytes": 33398
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/convex/caster_L.dae",
+          "git_blob": "50a8123e61e1953635de8882f20642911d7998b5",
+          "bytes": 33277
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/convex/pr2_wheel.dae",
+          "git_blob": "209420ecac0816c010a2ef5600daf7495071e8c7",
+          "bytes": 17538
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/convex/wheel.dae",
+          "git_blob": "fe9665b448ecb2b6a2bef017849ff830ad206ec1",
+          "bytes": 7994
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/pr2_wheel.stl",
+          "git_blob": "e49e59c27865455e8ba285d1c264caa5f1466319",
+          "bytes": 69084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/wheel.dae",
+          "git_blob": "dd9fe27eff33ce621a7f477e5a2cdaf1523e0e43",
+          "bytes": 78311
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/wheel.stl",
+          "git_blob": "1a2e92bbebd7def8e495b30a092077cd66583693",
+          "bytes": 50084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/base_v0/wheel_h.dae",
+          "git_blob": "3f1a380b912910e6b2afeaa5aa055d086543aeae",
+          "bytes": 1594136
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/convex/forearm.dae",
+          "git_blob": "f307e49c7a8c1cf3525fa47224008a4637d1ff16",
+          "bytes": 37703
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/convex/wrist_flex.dae",
+          "git_blob": "b7ed177e8f28b5bcde24ca8afd00b29c7a233e7c",
+          "bytes": 8111
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/convex/wrist_roll.dae",
+          "git_blob": "6496d0485cbd6c01d4b81fc3576dfc4d380ffdba",
+          "bytes": 8075
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/convex/wrist_roll_L.dae",
+          "git_blob": "a2b45d1020c522408b34c2c7c484069a74e82db5",
+          "bytes": 8082
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/forearm.dae",
+          "git_blob": "66085d430faa95f459ce3f04d3ab70c32c68cb7d",
+          "bytes": 130163
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/forearm.stl",
+          "git_blob": "35e8a7dda815c1b7381969ae9485b5c389e4daae",
+          "bytes": 85084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/wrist_flex.dae",
+          "git_blob": "7949b060da1f8904f9250d4797b98831a7d83e89",
+          "bytes": 75498
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/wrist_flex.stl",
+          "git_blob": "1a5fbf4e29a099a937ee3f6fad1cfe13e6145121",
+          "bytes": 49384
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/wrist_roll.stl",
+          "git_blob": "61ef6f20fb736b09bdba7e1c29b4a1c0f3518b45",
+          "bytes": 49984
+        },
+        {
+          "path": "pr2_description/urdf/meshes/forearm_v0/wrist_roll_L.stl",
+          "git_blob": "a8dfa6c6b97765ed11c03319c5493da291ab9b38",
+          "bytes": 7584
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/finger_tip_l.dae",
+          "git_blob": "54071aefa09e8112519041ef594b4bffbcf72109",
+          "bytes": 11460
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/finger_tip_pad2_l.dae",
+          "git_blob": "609cb6184ec6d4f4b9f25734e28a85a35d9539da",
+          "bytes": 8175
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/finger_tip_pad2_r.dae",
+          "git_blob": "634b11e265ec7e9979e411adba86311fecceec17",
+          "bytes": 8151
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/finger_tip_r.dae",
+          "git_blob": "6e37149f900353899db8fbbf132b99cf1f8e3b2f",
+          "bytes": 11383
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/gripper_palm.dae",
+          "git_blob": "db2021cd26cbcd5d7c594c86a79db20fdef29068",
+          "bytes": 8153
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/l_finger.dae",
+          "git_blob": "c50ddf75da2c2dac4a70393598887796926ef5a4",
+          "bytes": 8072
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/l_finger_tip.dae",
+          "git_blob": "3ec2466960f2847de082a6c7b61dcb6229f26714",
+          "bytes": 8114
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/l_floating.dae",
+          "git_blob": "af5c945a46be1add9f29042c591b0570393e5b52",
+          "bytes": 8066
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/upper_finger_l.dae",
+          "git_blob": "a0292cba4143d600ea9d404e1810b6b7be4dc2a9",
+          "bytes": 8139
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/convex/upper_finger_r.dae",
+          "git_blob": "fee477086f35f310fa35a25292f17f0763314df7",
+          "bytes": 8168
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/finger_H_UV_100430.dae",
+          "git_blob": "f3b32b0738aa767b7219f5439f9711243b2e67d8",
+          "bytes": 2338678
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/finger_tip_H_UV_100430.dae",
+          "git_blob": "12fc63c5d55188ddf7d2e2a9b6db4df826c6d473",
+          "bytes": 1938133
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/finger_tip_l.stl",
+          "git_blob": "9a4535e19a476fe28d2a06535500ef228876bb33",
+          "bytes": 44484
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/finger_tip_pad2_l.stl",
+          "git_blob": "95395477fa79b7af960d8af9e5526b9e09a2fd86",
+          "bytes": 6984
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/finger_tip_pad2_r.stl",
+          "git_blob": "07d2407f93590df662a53fd5edf7bd88019e78ed",
+          "bytes": 6984
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/finger_tip_r.stl",
+          "git_blob": "91b6d9def0cf899468f804e737548a80e4167f46",
+          "bytes": 44484
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/float_H_UV_100430.dae",
+          "git_blob": "e8011df3c63c45420d3d16ed00462b6855052617",
+          "bytes": 1623179
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/gripper_palm.dae",
+          "git_blob": "4a26faf26f9345cca1a6a534507f2088283d35b8",
+          "bytes": 78406
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/gripper_palm.stl",
+          "git_blob": "e8bec361f4c3371c54be50e7fe6106381cc45f40",
+          "bytes": 50084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/l_finger.dae",
+          "git_blob": "c254958f129cbfbe551125ea94e7c727377528ac",
+          "bytes": 145735
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/l_finger.stl",
+          "git_blob": "32dfd604c1d4194e1dec634f7f5399cefca61b08",
+          "bytes": 93234
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/l_finger_tip.dae",
+          "git_blob": "66b94fcb3d32589e27f8f4d0c5ed1af92e842f54",
+          "bytes": 78078
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/l_finger_tip.stl",
+          "git_blob": "f557c5a317564c6855f5956857542a4a3b972e48",
+          "bytes": 49984
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/l_float.dae",
+          "git_blob": "6246cd6c91b130594ee71941d7551b58dc02c3ee",
+          "bytes": 77694
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/l_floating.stl",
+          "git_blob": "d55f32c05992b7d32b5cfb1d02a08323fe9eada0",
+          "bytes": 48584
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/palm_H_UV_100430.dae",
+          "git_blob": "5b6dd88d92644f9e00ff23978add4caaa8acfcd3",
+          "bytes": 969820
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/upper_finger_l.stl",
+          "git_blob": "ce2b1aab953334a403f0882beb09a2e233e7f2ad",
+          "bytes": 11084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/gripper_v0/upper_finger_r.stl",
+          "git_blob": "32235788376f23046bc33ee70f551dd36c4ac4dd",
+          "bytes": 11084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/convex/head_pan.dae",
+          "git_blob": "35b55ec4de76543ad308e319d60abc3bdf948c57",
+          "bytes": 33859
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/convex/head_pan_L.dae",
+          "git_blob": "b7f56c6d8f9f570966fdd6d05a6b1851c21f18ac",
+          "bytes": 21276
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/convex/head_tilt.dae",
+          "git_blob": "1a4e520504dd34365138d6e4021a895be277362d",
+          "bytes": 27800
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/convex/head_tilt_L.dae",
+          "git_blob": "297c3d6ceb1f941a4acb3f70f3f90fd73d6a865a",
+          "bytes": 24078
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/head_pan.dae",
+          "git_blob": "e8c5c7f659a43feeee20e568e784319cf6185ec6",
+          "bytes": 80860
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/head_pan.stl",
+          "git_blob": "600b28e99eea887cc96ba65094e0ec490eb211f2",
+          "bytes": 50084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/head_pan_L.stl",
+          "git_blob": "4528d0788f4176adb26259c3f9572fe8ebee2a7e",
+          "bytes": 11084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/head_tilt.dae",
+          "git_blob": "15d92ae7129a851c9d1db707e72e87288968d453",
+          "bytes": 85089
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/head_tilt.stl",
+          "git_blob": "eff8efb072cea6829879101dcf9521ec43b32b26",
+          "bytes": 52684
+        },
+        {
+          "path": "pr2_description/urdf/meshes/head_v0/head_tilt_L.stl",
+          "git_blob": "fd9c3cc6fe131d107c2d5af292d72d9a1fca10e4",
+          "bytes": 5384
+        },
+        {
+          "path": "pr2_description/urdf/meshes/sensors/kinect_prosilica_v0/115x100_swept_back--coarse.STL",
+          "git_blob": "ef6a6a5e3ad932bb8fc3b578dd97663e7c1d9df0",
+          "bytes": 916084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/sensors/kinect_prosilica_v0/115x100_swept_back_no_sensors--coarse.STL",
+          "git_blob": "dcb11ad423b5c10c35d11a64908d71bfcb7f2615",
+          "bytes": 639884
+        },
+        {
+          "path": "pr2_description/urdf/meshes/sensors/kinect_prosilica_v0/115x100_swept_fwd--coarse.STL",
+          "git_blob": "b08af1bb667324360dab7c72856e96f3b404bd1d",
+          "bytes": 916084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/sensors/kinect_prosilica_v0/115x100_swept_fwd_no_sensors--coarse.STL",
+          "git_blob": "2e8300a749bc6614bbc7f896e33f449731e33173",
+          "bytes": 603884
+        },
+        {
+          "path": "pr2_description/urdf/meshes/sensors/kinect_prosilica_v0/68-04546_Kinect_Sensor--coarse.STL",
+          "git_blob": "fc4447ba7bdf58001970f63607c6a859fc58eeef",
+          "bytes": 81484
+        },
+        {
+          "path": "pr2_description/urdf/meshes/sensors/kinect_prosilica_v0/Prosilica_w_Lens--coarse.STL",
+          "git_blob": "f813b96e659f6e90989729e90f89ed36e56a0bd5",
+          "bytes": 1318334
+        },
+        {
+          "path": "pr2_description/urdf/meshes/sensors/kinect_v0/kinect.dae",
+          "git_blob": "0a8bbb4572d97ab2f72904765f52bf51c149cb5f",
+          "bytes": 164201
+        },
+        {
+          "path": "pr2_description/urdf/meshes/sensors/kinect_v0/kinect_mount.stl",
+          "git_blob": "4f83b8fdddc504f794129357a89295333bb95638",
+          "bytes": 150084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/convex/shoulder_lift.dae",
+          "git_blob": "39a2eb2406717ecc0b905f5a499a56091f2b677d",
+          "bytes": 41830
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/convex/shoulder_pan.dae",
+          "git_blob": "6def73f8d9f8c6a18c035be4e160074778ccdc14",
+          "bytes": 21657
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/convex/shoulder_yaw.dae",
+          "git_blob": "b8b0aeeecf30e2a3b22cd032508c9b37b97d32f8",
+          "bytes": 21657
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/convex/upper_arm_roll.dae",
+          "git_blob": "f6032cae01e7715c44ae1575d5c9f8e2451328aa",
+          "bytes": 14933
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/convex/upper_arm_roll_L.dae",
+          "git_blob": "5e5cba68a754e1d56a7be4f45a398e7cf0112279",
+          "bytes": 25004
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/shoulder_lift.dae",
+          "git_blob": "5eada4f929be0ff3ef74ea46801f02fbc69ba4e6",
+          "bytes": 78266
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/shoulder_lift.stl",
+          "git_blob": "636ad5ad0a999040a9127fa3bf68bec85d0e497d",
+          "bytes": 48334
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/shoulder_pan.dae",
+          "git_blob": "1bd7ca44e2feab6b6e217b2e230bdd0f6c7d4988",
+          "bytes": 74998
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/shoulder_pan.stl",
+          "git_blob": "d8687bccbd2ef8b003a1c1d6f7130b31488308a6",
+          "bytes": 50084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/shoulder_yaw.stl",
+          "git_blob": "d8687bccbd2ef8b003a1c1d6f7130b31488308a6",
+          "bytes": 50084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/upper_arm_roll.dae",
+          "git_blob": "143b16d6685454c65e29769586c17c3855eeeda3",
+          "bytes": 79717
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/upper_arm_roll.stl",
+          "git_blob": "d0f781baf0af0bf78bfc10d60601146d254341aa",
+          "bytes": 49884
+        },
+        {
+          "path": "pr2_description/urdf/meshes/shoulder_v0/upper_arm_roll_L.stl",
+          "git_blob": "c031164657b59720ea0c340df9862f7f0deb77ad",
+          "bytes": 5084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/tilting_laser_v0/convex/hok_tilt.dae",
+          "git_blob": "88fda4593d478e31c620eefd96eb4a7dc6f7a167",
+          "bytes": 21291
+        },
+        {
+          "path": "pr2_description/urdf/meshes/tilting_laser_v0/convex/tilting_hokuyo.dae",
+          "git_blob": "b0dc16c22247158d5ca9ee5cdeb6d18d643812c4",
+          "bytes": 8281
+        },
+        {
+          "path": "pr2_description/urdf/meshes/tilting_laser_v0/convex/tilting_hokuyo_L.dae",
+          "git_blob": "1588c1f56b40903a2c0e93ed3260f6f59dbfc8cf",
+          "bytes": 24956
+        },
+        {
+          "path": "pr2_description/urdf/meshes/tilting_laser_v0/hok_tilt.stl",
+          "git_blob": "c74df19a490a4247b4db16f2f5ecfd8548e7724b",
+          "bytes": 25884
+        },
+        {
+          "path": "pr2_description/urdf/meshes/tilting_laser_v0/tilting_hokuyo.dae",
+          "git_blob": "0ab8baf02cf8c1561877a4c242aed60a03adee84",
+          "bytes": 76426
+        },
+        {
+          "path": "pr2_description/urdf/meshes/tilting_laser_v0/tilting_hokuyo.stl",
+          "git_blob": "a68f2ae382cc89df110dfcb7fc1a5c6322910d99",
+          "bytes": 49984
+        },
+        {
+          "path": "pr2_description/urdf/meshes/tilting_laser_v0/tilting_hokuyo_L.stl",
+          "git_blob": "d849219275afefecf5d54a712c009e5ad11ca46d",
+          "bytes": 4584
+        },
+        {
+          "path": "pr2_description/urdf/meshes/torso_v0/convex/torso.dae",
+          "git_blob": "09c27bd8681d119dbbd189addc3f7592986c819b",
+          "bytes": 21072
+        },
+        {
+          "path": "pr2_description/urdf/meshes/torso_v0/convex/torso_lift.dae",
+          "git_blob": "add279a6c0cd0e59f7abf9918f69c621c18677a1",
+          "bytes": 27801
+        },
+        {
+          "path": "pr2_description/urdf/meshes/torso_v0/convex/torso_lift_L.dae",
+          "git_blob": "6b811c76f9ce080fcb76c31094209f4d85abb4af",
+          "bytes": 21162
+        },
+        {
+          "path": "pr2_description/urdf/meshes/torso_v0/torso.stl",
+          "git_blob": "0645895586178356b50a944fec53409750b92a2d",
+          "bytes": 104684
+        },
+        {
+          "path": "pr2_description/urdf/meshes/torso_v0/torso_lift.dae",
+          "git_blob": "7cb512ac255530801aa158f9d0340e41ca2f163f",
+          "bytes": 77731
+        },
+        {
+          "path": "pr2_description/urdf/meshes/torso_v0/torso_lift.stl",
+          "git_blob": "2345fdd4a5127c58b492ad8a2143d6bad3e6099e",
+          "bytes": 39834
+        },
+        {
+          "path": "pr2_description/urdf/meshes/torso_v0/torso_lift_L.stl",
+          "git_blob": "10df9bb548a0e866643df9e6df692d1622b0e585",
+          "bytes": 7584
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/convex/elbow_flex.dae",
+          "git_blob": "cc658fffbac31996cf60760dcb6198944aed20cf",
+          "bytes": 31558
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/convex/forearm_roll.dae",
+          "git_blob": "10fefbdb8eff58184def6c29dbdc74d753c53928",
+          "bytes": 21501
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/convex/forearm_roll_L.dae",
+          "git_blob": "ab14f3ed8e5d46ed77f49fffc695de3b04036971",
+          "bytes": 21597
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/convex/upper_arm.dae",
+          "git_blob": "4fbfe74ba32bd43ad59ac937ef07fa6252b4eeb5",
+          "bytes": 44862
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/elbow_flex.dae",
+          "git_blob": "f22117c5f1022d54c254c4c28395e7cad9ceeeac",
+          "bytes": 78712
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/elbow_flex.stl",
+          "git_blob": "cbef804cef73ecacaeb55014983a2ddd3155c2b1",
+          "bytes": 50084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/forearm_roll.stl",
+          "git_blob": "bf15d74cb5dcfd0bb0dfb2151bb73d11a9922fa1",
+          "bytes": 49734
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/forearm_roll_L.stl",
+          "git_blob": "38205d3203e45f9ba68c6a1334a4c31e6f683237",
+          "bytes": 10084
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/upper_arm.dae",
+          "git_blob": "85cd43909a65a053a4929b3a935a331e55b0afdc",
+          "bytes": 123139
+        },
+        {
+          "path": "pr2_description/urdf/meshes/upper_arm_v0/upper_arm.stl",
+          "git_blob": "55ffd262c15e0ae9c81523ca85f286c6a32e6458",
+          "bytes": 80084
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/moveit_ros": {
+      "repository": "shadow-robot/moveit_ros",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit_ros/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:06Z",
+          "status": 200,
+          "file": "responses/46e2c613b1c7920e85ef.json",
+          "sha256": "bda4cde5827e187ea3bfdaae3e3b4b46d7ff07811416cdb206e9421a6cd7ed4d",
+          "bytes": 6448,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4567",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit_ros/git/trees/937a6f0bbaa90b32c544709e709de14f542a8895?recursive=1",
+          "requested_at": "2026-12-08T10:20:07Z",
+          "status": 200,
+          "file": "responses/cbf89819e2ed7c4b1c0c.json",
+          "sha256": "3651bef0b4263647d02e69806b75124fe8c234f6cc7027ffacdcc68c73806a98",
+          "bytes": 150636,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4566",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "937a6f0bbaa90b32c544709e709de14f542a8895",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 363,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "robot_interaction/resources/access-denied.dae",
+          "git_blob": "593599e9893c28bf82544b335a4e1cf1196780c8",
+          "bytes": 24136
+        },
+        {
+          "path": "robot_interaction/resources/access-denied.stl",
+          "git_blob": "6dc88f22925134c47cf9c3129c46c31baa0baad4",
+          "bytes": 15084
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/moveit_tutorials": {
+      "repository": "shadow-robot/moveit_tutorials",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit_tutorials/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:09Z",
+          "status": 200,
+          "file": "responses/5726d9832801d46f3a66.json",
+          "sha256": "a998c9693e95f517a9054115a33a990b27ece11e1136a019ab6595acf5f32f90",
+          "bytes": 7180,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4565",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/moveit_tutorials/git/trees/c4685c342fa2362e0c62048aae1181b7b6cb15cd?recursive=1",
+          "requested_at": "2026-12-08T10:20:10Z",
+          "status": 200,
+          "file": "responses/c51464f00a1aa564727b.json",
+          "sha256": "43707ca464d8591e9b1890262d26ae0c60c9b52f05315445692de6bbe9477342",
+          "bytes": 39225,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4564",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "c4685c342fa2362e0c62048aae1181b7b6cb15cd",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 117,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/omniisaacgymenvs": {
+      "repository": "shadow-robot/OmniIsaacGymEnvs",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/OmniIsaacGymEnvs/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:11Z",
+          "status": 200,
+          "file": "responses/bfcd74fccb2ce0bda66b.json",
+          "sha256": "008222a8440d39e6c199348e8a046a914febe385351d9db21ad04efe66aa7e09",
+          "bytes": 7429,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4563",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/OmniIsaacGymEnvs/git/trees/220d34c6b68d3f7518c4aa008ae009d13cc60c03?recursive=1",
+          "requested_at": "2026-12-08T10:20:13Z",
+          "status": 200,
+          "file": "responses/35087f2fe06e4dab65bf.json",
+          "sha256": "2cdaa963e3520608c9fe3f2c297d9a8ccbf7a072f7e5f9ba02added746559ef9",
+          "bytes": 40700,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4562",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "220d34c6b68d3f7518c4aa008ae009d13cc60c03",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 130,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE.txt"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/optoforce": {
+      "repository": "shadow-robot/optoforce",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/optoforce/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:14Z",
+          "status": 200,
+          "file": "responses/470baab4dddee453a6d5.json",
+          "sha256": "a5e511fba23172684bd67c65f3d11b8b9ee0306c9b85f31969b06e66885441c3",
+          "bytes": 5555,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4561",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/optoforce/git/trees/fe3c086a2b765a787e31a5fb40eafdc7ca6aa4d5?recursive=1",
+          "requested_at": "2026-12-08T10:20:15Z",
+          "status": 200,
+          "file": "responses/19d0490a2d1e8f627503.json",
+          "sha256": "8241f23933cbda33285c01175ad55aa81fe13e61795c066ba96da5b63df2b5d2",
+          "bytes": 5398,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4560",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fe3c086a2b765a787e31a5fb40eafdc7ca6aa4d5",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 17,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "optoforce/README.md"
+      ]
+    },
+    "shadow-robot/plotjuggler": {
+      "repository": "shadow-robot/PlotJuggler",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/PlotJuggler/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:16Z",
+          "status": 200,
+          "file": "responses/7b02c5fb645da5c5b34b.json",
+          "sha256": "6658325155c44ef46f0ecaca30a1205b0ecae670f76973528de83fb0e6ebd007",
+          "bytes": 5334,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4559",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/PlotJuggler/git/trees/59ef84afaf3551742de22e9449037f8e572812df?recursive=1",
+          "requested_at": "2026-12-08T10:20:18Z",
+          "status": 200,
+          "file": "responses/14d04cb56f04b8da3b5b.json",
+          "sha256": "e5171d39d6db8d46a11b8a43d55c6246ee9e7305f10ab3331d6a45cea5bd5286",
+          "bytes": 234175,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4558",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "59ef84afaf3551742de22e9449037f8e572812df",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 859,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "3rdparty/backward-cpp/LICENSE.txt",
+        "3rdparty/color_widgets/COPYING",
+        "3rdparty/fmt/LICENSE.rst",
+        "3rdparty/marl/LICENSE",
+        "LICENSE.md",
+        "installer/io.plotjuggler.application/meta/license.txt",
+        "qwt/COPYING"
+      ],
+      "readme_paths": [
+        "3rdparty/backward-cpp/README.md",
+        "3rdparty/color_widgets/README.md",
+        "3rdparty/fmt/README.rst",
+        "3rdparty/fmt/support/README",
+        "3rdparty/marl/README.md",
+        "README.md",
+        "qwt/README"
+      ]
+    },
+    "shadow-robot/polhemus_ros_driver": {
+      "repository": "shadow-robot/polhemus_ros_driver",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/polhemus_ros_driver/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:20Z",
+          "status": 200,
+          "file": "responses/f0e7e777407ea1f600a5.json",
+          "sha256": "ffb6f6a776365d6bf7eb9bb26d225916670651cdb3ca585fe851378d2d2cbfdf",
+          "bytes": 13347,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4557",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/polhemus_ros_driver/git/trees/b90c19aa4e44f78ce1e2201a638013745322139b?recursive=1",
+          "requested_at": "2026-12-08T10:20:21Z",
+          "status": 200,
+          "file": "responses/ab2bb9c386a151913560.json",
+          "sha256": "c6c3dcbbdd043b8fc7f7f08606bc509f7c9f89c2ad54dc9012d800ba20fcbd02",
+          "bytes": 15274,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4556",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "b90c19aa4e44f78ce1e2201a638013745322139b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 49,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/pydub": {
+      "repository": "shadow-robot/pydub",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/pydub/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:22Z",
+          "status": 200,
+          "file": "responses/a598d4275cac6d66535f.json",
+          "sha256": "710a7798ca9c0ce964a49633f2e7b96fe26ca7b82a542ae1c83f7f119b72cd89",
+          "bytes": 5652,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4555",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/pydub/git/trees/8b03a5459dee6989ae75450b4317af8eac1f3c9e?recursive=1",
+          "requested_at": "2026-12-08T10:20:24Z",
+          "status": 200,
+          "file": "responses/3fac5e174f1934241391.json",
+          "sha256": "5e33fc19bf9fff0763c34104a1e79561eda55309a6d10e05cdf236e731aa0caf",
+          "bytes": 18072,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4554",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "8b03a5459dee6989ae75450b4317af8eac1f3c9e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 73,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.markdown"
+      ]
+    },
+    "shadow-robot/realtime_tools": {
+      "repository": "shadow-robot/realtime_tools",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/realtime_tools/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:26Z",
+          "status": 200,
+          "file": "responses/88731eb1a8246e9cf904.json",
+          "sha256": "588f058a04744aec6bf2af0458b4eb05048d3244f6246d53ca40dff54eda96ad",
+          "bytes": 5053,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4553",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/realtime_tools/git/trees/a92157f54d0762e734afc230d5124a3923b67a95?recursive=1",
+          "requested_at": "2026-12-08T10:20:27Z",
+          "status": 200,
+          "file": "responses/307d61cbdc8e7f3c8149.json",
+          "sha256": "d9576d6193e817a231371c61588d4f48dae0f219fe4011ab992f034b9cfb2c41",
+          "bytes": 6188,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4552",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "a92157f54d0762e734afc230d5124a3923b67a95",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 19,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/robots.ros.org": {
+      "repository": "shadow-robot/robots.ros.org",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/robots.ros.org/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:28Z",
+          "status": 200,
+          "file": "responses/38d26f8fe0714e3283fc.json",
+          "sha256": "905d99af7d1e670c06925e7b822e63fa09a7bc369bd6e06529da78a2c4399662",
+          "bytes": 30735,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4551",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/robots.ros.org/git/trees/17725c93f84f9453b3ef93914cbc7c79ed2488a2?recursive=1",
+          "requested_at": "2026-12-08T10:20:30Z",
+          "status": 200,
+          "file": "responses/bb4dc363005bbb92c712.json",
+          "sha256": "798fbd70a56eaab6f9641467a6b00be96eb86f4332172a4e0e97464cdddb22bb",
+          "bytes": 247473,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4550",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "17725c93f84f9453b3ef93914cbc7c79ed2488a2",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 774,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE",
+        "assets/img/robots/lego-nxt/LICENSE.txt"
+      ],
+      "readme_paths": [
+        "Readme.md"
+      ]
+    },
+    "shadow-robot/ros1_bridge": {
+      "repository": "shadow-robot/ros1_bridge",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros1_bridge/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:32Z",
+          "status": 200,
+          "file": "responses/71681725edc3fcb0a80f.json",
+          "sha256": "6312f75206a0c56774f6b4a011b0bf395c20d8cf07b7285b8a5bf19faf414785",
+          "bytes": 5208,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4549",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros1_bridge/git/trees/3d5328dc21564d2130b4ded30afe5cd1c41cf033?recursive=1",
+          "requested_at": "2026-12-08T10:20:33Z",
+          "status": 200,
+          "file": "responses/a806557c3bab90acfa37.json",
+          "sha256": "9b3754b36a180c4e74d27bc8652473bd19aadffb2b7ac444cf17e2a1bdded5fa",
+          "bytes": 13468,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4548",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "3d5328dc21564d2130b4ded30afe5cd1c41cf033",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 45,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/ros_control_robot": {
+      "repository": "shadow-robot/ros_control_robot",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_control_robot/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:35Z",
+          "status": 200,
+          "file": "responses/92c3f0d574bb6edd7937.json",
+          "sha256": "22f05e6cfbe87a02209bd1b61a8190c6eef23254b58e1bd85570655ec313aa75",
+          "bytes": 7572,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4547",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_control_robot/git/trees/d3e1db9b85182b54d1c6c993ecf1b0f8c1887d9c?recursive=1",
+          "requested_at": "2026-12-08T10:20:36Z",
+          "status": 200,
+          "file": "responses/4c16454831c602d15994.json",
+          "sha256": "07fc7c5b2191b6d0972b11ccf7743b7ae71ea1f88ef2d7d3de758c7a6b12187a",
+          "bytes": 3924,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4546",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d3e1db9b85182b54d1c6c993ecf1b0f8c1887d9c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 12,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/ros_controllers": {
+      "repository": "shadow-robot/ros_controllers",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_controllers/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:37Z",
+          "status": 200,
+          "file": "responses/cf3f561298c5d6e13465.json",
+          "sha256": "16e291b0a0281c30b01a0fcaecf12d40f627ac994ff0c3dd2ffa9c1f16a62fc4",
+          "bytes": 16397,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4545",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_controllers/git/trees/45486f82a509a1e8af588d23844ba01e7685cf96?recursive=1",
+          "requested_at": "2026-12-08T10:20:38Z",
+          "status": 200,
+          "file": "responses/35f4a5a8db9c43cd05ac.json",
+          "sha256": "006539d3cb8157574640cca2858b55aea8c1f3731030a5513d4da047ac084567",
+          "bytes": 109655,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4544",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "45486f82a509a1e8af588d23844ba01e7685cf96",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 311,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "ackermann_steering_controller/test/common/urdf/ackermann_steering_bot.xacro",
+          "git_blob": "9868bb4a76bf678613cda6b1e2a51c04ee317604",
+          "bytes": 3730
+        },
+        {
+          "path": "ackermann_steering_controller/test/common/urdf/ackermann_steering_bot_sphere_wheels.xacro",
+          "git_blob": "da4011511bd580fb698f4b95830253cd2cb8dbd2",
+          "bytes": 3737
+        },
+        {
+          "path": "ackermann_steering_controller/test/common/urdf/wheel.xacro",
+          "git_blob": "65970b5f3b777676b6134abef82df665368d9616",
+          "bytes": 7293
+        },
+        {
+          "path": "ackermann_steering_controller/test/common/urdf/wheel_sphere.xacro",
+          "git_blob": "6512ef87eb74a3bb654090fbe964dbd1f383c016",
+          "bytes": 7149
+        },
+        {
+          "path": "diff_drive_controller/test/diffbot.xacro",
+          "git_blob": "cb33890b18d1273616cfdf3c630438d61bbde854",
+          "bytes": 2299
+        },
+        {
+          "path": "diff_drive_controller/test/diffbot_bad.xacro",
+          "git_blob": "ec88c3890e3cc618a6d843f7fd4ed692bf72bcda",
+          "bytes": 3994
+        },
+        {
+          "path": "diff_drive_controller/test/diffbot_sphere_wheels.xacro",
+          "git_blob": "57b719a9420fdc1ef124082b98fdb991f8eee571",
+          "bytes": 2215
+        },
+        {
+          "path": "diff_drive_controller/test/diffbot_square_wheels.xacro",
+          "git_blob": "1a6dc7bce850594578bbd80b3a98c75e06565aeb",
+          "bytes": 2215
+        },
+        {
+          "path": "diff_drive_controller/test/skidsteerbot.xacro",
+          "git_blob": "5365499c60d2c271dd688d77b3eec6817f197e11",
+          "bytes": 3149
+        },
+        {
+          "path": "diff_drive_controller/test/sphere_wheel.xacro",
+          "git_blob": "bd8dd47d688d8c883d1e4ff9e3945dc70403b05c",
+          "bytes": 1361
+        },
+        {
+          "path": "diff_drive_controller/test/square_wheel.xacro",
+          "git_blob": "56680a021cd6b40191223da575f2ce14b0275e8d",
+          "bytes": 1543
+        },
+        {
+          "path": "diff_drive_controller/test/wheel.xacro",
+          "git_blob": "1e8dd895eab876455de9abaf933cf4571eb27b1f",
+          "bytes": 1412
+        },
+        {
+          "path": "four_wheel_steering_controller/test/urdf/chassis.xacro",
+          "git_blob": "de4bf8b4d527534d88bc17be35399bc03e92f6d8",
+          "bytes": 2101
+        },
+        {
+          "path": "four_wheel_steering_controller/test/urdf/four_wheel_steering.urdf.xacro",
+          "git_blob": "df1b24d6e4cb7cef1dddeb3db79b655226bb00d4",
+          "bytes": 1922
+        },
+        {
+          "path": "four_wheel_steering_controller/test/urdf/wheel.xacro",
+          "git_blob": "6e42bc813c36116c489276e85e0b7ea23dadc556",
+          "bytes": 2400
+        },
+        {
+          "path": "four_wheel_steering_controller/test/urdf/wheel_steered.xacro",
+          "git_blob": "a4c699a124e14ccf04c5eec4a474cd9484f5a346",
+          "bytes": 2519
+        },
+        {
+          "path": "joint_trajectory_controller/test/rrbot.xacro",
+          "git_blob": "ed1c9d3dfaa1451a8839302766b31176adf1c482",
+          "bytes": 3515
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "ackermann_steering_controller/README.md",
+        "diff_drive_controller/README.md",
+        "four_wheel_steering_controller/README.md",
+        "joint_trajectory_controller/README.md"
+      ]
+    },
+    "shadow-robot/ros_ethercat": {
+      "repository": "shadow-robot/ros_ethercat",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_ethercat/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:40Z",
+          "status": 200,
+          "file": "responses/d2d418a9bbebebdfcecc.json",
+          "sha256": "e4ac3ea4a0b049911a24525e7db35a76a3115d2d7c16d903e13ef4aba0ebfb4a",
+          "bytes": 6103,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4543",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_ethercat/git/trees/e0717bc84a507c1ac8dad1c1435ab9149545cb5b?recursive=1",
+          "requested_at": "2026-12-08T10:20:41Z",
+          "status": 200,
+          "file": "responses/5181a18fcde4d64750c9.json",
+          "sha256": "59e7b78f325dc1486ca6101e6277add3a8906a5978576101b3d0e7817072ef7c",
+          "bytes": 17102,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4542",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "e0717bc84a507c1ac8dad1c1435ab9149545cb5b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 51,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/ros_ethercat_eml": {
+      "repository": "shadow-robot/ros_ethercat_eml",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_ethercat_eml/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:42Z",
+          "status": 200,
+          "file": "responses/66b8a4aa9d0c51d9f871.json",
+          "sha256": "9c8e5dc3efa63658651265f5b2690dd800f231de955b4d241908f324d0a6ddda",
+          "bytes": 3812,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4541",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_ethercat_eml/git/trees/4141289773a9eefe7de20ad3b0f91986999eb76b?recursive=1",
+          "requested_at": "2026-12-08T10:20:44Z",
+          "status": 200,
+          "file": "responses/334edcca06cc85474236.json",
+          "sha256": "bec2fd9d8ef5cdc494d2e9496de7cd5e2cd7e572a31db499b266cf678cb65e22",
+          "bytes": 11005,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4540",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4141289773a9eefe7de20ad3b0f91986999eb76b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 40,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/ros_ethercat_eml-release": {
+      "repository": "shadow-robot/ros_ethercat_eml-release",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_ethercat_eml-release/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:45Z",
+          "status": 200,
+          "file": "responses/bbd4cf7e71a0e1228bc0.json",
+          "sha256": "f0abc33caf22899519d5bdb4d0c3a87d8d71c5ba254a4abd1ccc475e53421fbb",
+          "bytes": 3119,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4539",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/ros_ethercat_eml-release/git/trees/18b19a7a1747f78eaca9a9eac0bd04fb20f584e7?recursive=1",
+          "requested_at": "2026-12-08T10:20:46Z",
+          "status": 200,
+          "file": "responses/d8b435402edfd009b9c1.json",
+          "sha256": "701bfc749960eb2f6d21b6e015d3006679cd7768e3464eaff7abfb389f379a67",
+          "bytes": 681,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4538",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "18b19a7a1747f78eaca9a9eac0bd04fb20f584e7",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/rosbridgecpp": {
+      "repository": "shadow-robot/rosbridgecpp",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/rosbridgecpp/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:47Z",
+          "status": 200,
+          "file": "responses/d4ac1ff2d184a6ae2bd0.json",
+          "sha256": "e12ac63c0fa4b2056be5698e431eb7d6fd01f80ca7dce3f80b8005be8196d248",
+          "bytes": 270820,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4537",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/rosbridgecpp/git/trees/cb87f6966a1debe4af70a38ae56f988d99645d3b?recursive=1",
+          "requested_at": "2026-12-08T10:20:49Z",
+          "status": 200,
+          "file": "responses/cc56d66f13b401e133ca.json",
+          "sha256": "8ef943713c0e0164f94ea493e4eded2eed7d94551dc13c279db14176ceae32da",
+          "bytes": 76650,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4536",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "cb87f6966a1debe4af70a38ae56f988d99645d3b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 262,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE",
+        "Simple-WebSocket-Server/LICENSE",
+        "rapidjson/contrib/natvis/LICENSE",
+        "rapidjson/license.txt"
+      ],
+      "readme_paths": [
+        "README.md",
+        "Simple-WebSocket-Server/README.md",
+        "rapidjson/bin/data/readme.txt",
+        "rapidjson/bin/jsonchecker/readme.txt",
+        "rapidjson/bin/types/readme.txt",
+        "rapidjson/contrib/natvis/README.md",
+        "rapidjson/readme.md",
+        "rapidjson/readme.zh-cn.md"
+      ]
+    },
+    "shadow-robot/rosdistro": {
+      "repository": "shadow-robot/rosdistro",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/rosdistro/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:51Z",
+          "status": 200,
+          "file": "responses/dfa2f075b25b91511e69.json",
+          "sha256": "fb7e0e63239f06dc15d8c3f94ffd5f45457620adf5c446f4d60bece9aad43c41",
+          "bytes": 5419,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4535",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/rosdistro/git/trees/87b820c886f8f791ad1eb22afcaad1c584b1ea8c?recursive=1",
+          "requested_at": "2026-12-08T10:20:52Z",
+          "status": 200,
+          "file": "responses/c5b9a9f5845fd9b73bea.json",
+          "sha256": "735cae98e26b7cdee2fd520969c876e6b9f1bbed382b414d0b7d0eafa67fcbf5",
+          "bytes": 200706,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4534",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "87b820c886f8f791ad1eb22afcaad1c584b1ea8c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 782,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "migration-tools/README.md",
+        "test/rosdep_repo_check/README.md"
+      ]
+    },
+    "shadow-robot/roslaunch_to_dot": {
+      "repository": "shadow-robot/roslaunch_to_dot",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/roslaunch_to_dot/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:54Z",
+          "status": 200,
+          "file": "responses/5c8981148c878acff4af.json",
+          "sha256": "c5f56613f1fe573e135d3eb918b5f70049cdd0c0332861643d698dc2b5ee834c",
+          "bytes": 4180,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4533",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/roslaunch_to_dot/git/trees/c9f25bc6844db74298bc5e3fa52de5010436ea4d?recursive=1",
+          "requested_at": "2026-12-08T10:20:55Z",
+          "status": 200,
+          "file": "responses/d65745d9adc30faaf15b.json",
+          "sha256": "c3114b8dcd7f1245f6eb126e5c033702be8cb5dce10319cbb2847a7402521be9",
+          "bytes": 13107,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4532",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "c9f25bc6844db74298bc5e3fa52de5010436ea4d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 46,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE.txt"
+      ],
+      "readme_paths": [
+        "README.md",
+        "examples/fake_package/README.md",
+        "tests/README.md"
+      ]
+    },
+    "shadow-robot/rviz_interactive_tf": {
+      "repository": "shadow-robot/rviz_interactive_tf",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/rviz_interactive_tf/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:56Z",
+          "status": 200,
+          "file": "responses/81013d7f60da2a7d7e8a.json",
+          "sha256": "bf997c9e9c99b6ceb1b09c2d2beec6f605be88936eedee3f7a270c4c1a6d476f",
+          "bytes": 7754,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4531",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/rviz_interactive_tf/git/trees/fa4ae99754a0fa7b7bb616ff24c018e6b71f449d?recursive=1",
+          "requested_at": "2026-12-08T10:20:58Z",
+          "status": 200,
+          "file": "responses/bf373d8b1038211408b6.json",
+          "sha256": "04ea301ed4571d55aae906365e7b08f9a43e2d51528b5a68d5b444a23c1cee65",
+          "bytes": 3714,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4530",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fa4ae99754a0fa7b7bb616ff24c018e6b71f449d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 9,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/shadow-robot": {
+      "repository": "shadow-robot/shadow-robot",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/shadow-robot/commits/HEAD",
+          "requested_at": "2026-12-08T10:20:59Z",
+          "status": 200,
+          "file": "responses/5baaf1743fa19fc808d8.json",
+          "sha256": "8e747dadbe683b211a52cca13de3a71faf042f24b429ea4da52d1f7dfc022a0f",
+          "bytes": 3380,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4529",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/shadow-robot/git/trees/4cfcd6332e5a0f90670465b7d1c215b51e0cf127?recursive=1",
+          "requested_at": "2026-12-08T10:21:00Z",
+          "status": 200,
+          "file": "responses/019e9f5e22f6577768dd.json",
+          "sha256": "0b56b6d66b7c6dba24b5cb0f58af61ea6ac3117154152ffaa130352abb4f6d0a",
+          "bytes": 415,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4528",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4cfcd6332e5a0f90670465b7d1c215b51e0cf127",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "shadow-robot/simox_ros": {
+      "repository": "shadow-robot/simox_ros",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/simox_ros/commits/HEAD",
+          "requested_at": "2026-12-08T10:21:01Z",
+          "status": 200,
+          "file": "responses/a9206e93f4ac896ee085.json",
+          "sha256": "c12535136405750819bd459e38ff70cfe8d4757514456de56b9ebf55b22acd6a",
+          "bytes": 17544,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4527",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/simox_ros/git/trees/7054f20de9df30c9630ee076f43e30c10d7ccfa4?recursive=1",
+          "requested_at": "2026-12-08T10:21:02Z",
+          "status": 200,
+          "file": "responses/39d5a87dfc764711d663.json",
+          "sha256": "6a4b4c8da9af5401e3b432ab78e4871f536270e67d9bf5ce76ace65d1d581e96",
+          "bytes": 25237,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4526",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7054f20de9df30c9630ee076f43e30c10d7ccfa4",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 77,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "sr_grasp_description/meshes/F1.dae",
+          "git_blob": "a86d24123ee17cf30fa64c2fe0772623ac00e1b7",
+          "bytes": 23429
+        },
+        {
+          "path": "sr_grasp_description/meshes/F2.dae",
+          "git_blob": "7507a65eed8af2146c9341f662117135253947b9",
+          "bytes": 30787
+        },
+        {
+          "path": "sr_grasp_description/meshes/F3.dae",
+          "git_blob": "b4a40e81049ba4f5d2b3b933b3fa580ca271dfbd",
+          "bytes": 71564
+        },
+        {
+          "path": "sr_grasp_description/meshes/TH1_z.dae",
+          "git_blob": "eab1e3a386d4c43e4d43728f4282ef7b952ebd09",
+          "bytes": 10399
+        },
+        {
+          "path": "sr_grasp_description/meshes/TH2_z.dae",
+          "git_blob": "d2a203c0a6d5efea63c8f309f29ec5ec88521efb",
+          "bytes": 82758
+        },
+        {
+          "path": "sr_grasp_description/meshes/TH3_z.dae",
+          "git_blob": "dfc620089460dc1d6da714cadafde0d3dc8e089e",
+          "bytes": 28763
+        },
+        {
+          "path": "sr_grasp_description/meshes/biotac_decimated.dae",
+          "git_blob": "99e0d5f619096052ee48f05be920ab325301eee7",
+          "bytes": 283024
+        },
+        {
+          "path": "sr_grasp_description/meshes/biotac_thumb_adapter.dae",
+          "git_blob": "6386a98caf6b3da7b06ea844317c615a71437dbc",
+          "bytes": 879102
+        },
+        {
+          "path": "sr_grasp_description/meshes/distal_ellipsoid.dae",
+          "git_blob": "ded488b74039dfe734cc68d54be319a444ab324f",
+          "bytes": 59339
+        },
+        {
+          "path": "sr_grasp_description/meshes/forearm.dae",
+          "git_blob": "accfff9dae074a35002658bcbb72187d49b6ea6e",
+          "bytes": 354500
+        },
+        {
+          "path": "sr_grasp_description/meshes/forearm_muscle.dae",
+          "git_blob": "53d782bb087ca3e252ca1ea631f2cfead88d4c20",
+          "bytes": 7187645
+        },
+        {
+          "path": "sr_grasp_description/meshes/knuckle.dae",
+          "git_blob": "73614ef76f93f823dbd0d4fb962868ef2731649a",
+          "bytes": 39507
+        },
+        {
+          "path": "sr_grasp_description/meshes/lfmetacarpal.dae",
+          "git_blob": "e929e8e6b6c9eee920b813c1fc887dfc4460e670",
+          "bytes": 97448
+        },
+        {
+          "path": "sr_grasp_description/meshes/palm.dae",
+          "git_blob": "bd03a189487afbc3fbaeb6dfcf80164211db50c7",
+          "bytes": 472353
+        },
+        {
+          "path": "sr_grasp_description/meshes/wrist.dae",
+          "git_blob": "9ff48989a6f89c8e5eeb3d80a26969d7497b7e72",
+          "bytes": 121302
+        },
+        {
+          "path": "sr_grasp_description/urdf/gazebo_shadowhand_standalone.urdf.xacro",
+          "git_blob": "e77ce90fc91c226c08836f4f8bced01d41d94624",
+          "bytes": 5169
+        },
+        {
+          "path": "sr_grasp_description/urdf/shadowhand.urdf",
+          "git_blob": "b072fc89bf79f533acd21fd99c35f1b60123571e",
+          "bytes": 25978
+        },
+        {
+          "path": "sr_grasp_description/urdf/shadowhand_motor_ellipsoid.orig.urdf",
+          "git_blob": "9936b18b124790b53a537a701d99bceed5b76304",
+          "bytes": 50271
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "sr_grasp_description/simox/README.md",
+        "sr_grasp_mesh_planner/README.md",
+        "sr_grasp_mesh_planner/meshes/README.md",
+        "urdf_to_simox_xml/README.md",
+        "urdf_to_simox_xml/simox_xml/README.md"
+      ]
+    },
+    "shadow-robot/smart_grasping_sandbox": {
+      "repository": "shadow-robot/smart_grasping_sandbox",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/smart_grasping_sandbox/commits/HEAD",
+          "requested_at": "2026-12-08T10:21:04Z",
+          "status": 200,
+          "file": "responses/7e7f2c8dd29a37c32304.json",
+          "sha256": "f67be903d1989abc0907e1f6411e6f94719f9c14337883914a68b8f48516f132",
+          "bytes": 5909,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4525",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/smart_grasping_sandbox/git/trees/6f8de0600126bcbd38c38c1fcc8b97c6a868ad8d?recursive=1",
+          "requested_at": "2026-12-08T10:21:05Z",
+          "status": 200,
+          "file": "responses/2396afaa1cdfee245403.json",
+          "sha256": "313e6e85dfebcf3eed5571e2a07015ab7dea1dfa3cbcc2d4d1f28e73ec099ba0",
+          "bytes": 32346,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4524",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "6f8de0600126bcbd38c38c1fcc8b97c6a868ad8d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 91,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "fh_desc/meshes/omd-d18-tip.dae",
+          "git_blob": "f5f06692f6008bf523198d7834a278d2cf568fb7",
+          "bytes": 521010
+        },
+        {
+          "path": "fh_desc/meshes/v2/finger_base_link_simple.dae",
+          "git_blob": "58d613c37b5d169dc643c708919cd2f4c2dcc54c",
+          "bytes": 167111
+        },
+        {
+          "path": "fh_desc/meshes/v2/finger_dist_link_simple.dae",
+          "git_blob": "062b4d9a91191a89f52928737c56e22ba513df9b",
+          "bytes": 883855
+        },
+        {
+          "path": "fh_desc/meshes/v2/finger_palm_link.dae",
+          "git_blob": "91be115e73e9472dd81952b9b54ae8b64f4033a8",
+          "bytes": 509211
+        },
+        {
+          "path": "fh_desc/meshes/v2/finger_prox_link_simple.dae",
+          "git_blob": "61367b8c5d81f2c8adff53f13fc9b436f68a3190",
+          "bytes": 637505
+        },
+        {
+          "path": "fh_desc/meshes/v2/palm_link_simple.dae",
+          "git_blob": "2c22679c1cf69ca930fca0e3289f9d670e775cc1",
+          "bytes": 91535
+        },
+        {
+          "path": "fh_desc/model.urdf",
+          "git_blob": "0e6fa2bceb2d3dbf4324950e4eddc6aad9f902b7",
+          "bytes": 41059
+        },
+        {
+          "path": "smart_grasping_sandbox/models/building/model.sdf",
+          "git_blob": "005c2b64d919839a53636c3fa8ca20fc3b0bfbda",
+          "bytes": 9207
+        },
+        {
+          "path": "smart_grasping_sandbox/models/floor/model.sdf",
+          "git_blob": "8676b0086ccbaf0710869e582c258c78088f1d14",
+          "bytes": 1422
+        },
+        {
+          "path": "smart_grasping_sandbox/models/kinect_pilar/model.sdf",
+          "git_blob": "7483691df343b1a6692c73f1d92772167fdf89bc",
+          "bytes": 1506
+        },
+        {
+          "path": "smart_grasping_sandbox/models/kinect_ros/meshes/kinect.dae",
+          "git_blob": "d189e94cd9d55e528a5b041b9788a58dd8149287",
+          "bytes": 900262
+        },
+        {
+          "path": "smart_grasping_sandbox/models/kinect_ros/model-1_2.sdf",
+          "git_blob": "9d3e98f26848082ad0abfd17fea06033a16130aa",
+          "bytes": 984
+        },
+        {
+          "path": "smart_grasping_sandbox/models/kinect_ros/model-1_3.sdf",
+          "git_blob": "2b569abc5a5a3940270969ad8edb31f03c131080",
+          "bytes": 977
+        },
+        {
+          "path": "smart_grasping_sandbox/models/kinect_ros/model-1_4.sdf",
+          "git_blob": "e269fb8a8ad6ac4ecfc1551da953c1ffe1a7af24",
+          "bytes": 977
+        },
+        {
+          "path": "smart_grasping_sandbox/models/kinect_ros/model.sdf",
+          "git_blob": "2bb3986b1aa09792976648701878ea27611082b3",
+          "bytes": 2187
+        },
+        {
+          "path": "smart_grasping_sandbox/models/robot_pilar/model.sdf",
+          "git_blob": "9d675c7458718f7af5335a2e1886fb99bee6c72a",
+          "bytes": 1501
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "smart_grasping_sandbox/nodes/README.md"
+      ]
+    },
+    "shadow-robot/sr-build-tools": {
+      "repository": "shadow-robot/sr-build-tools",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/sr-build-tools/commits/HEAD",
+          "requested_at": "2026-12-08T10:21:07Z",
+          "status": 200,
+          "file": "responses/48b76dccc00bd411349c.json",
+          "sha256": "bb27afadc6db1ea53c534145e9f1c9a4cdd0ced7014096bf4de5e8e0ee571025",
+          "bytes": 6687,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4523",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/sr-build-tools/git/trees/d442be04385a3039601a71f6b19fdeb807de3c40?recursive=1",
+          "requested_at": "2026-12-08T10:21:08Z",
+          "status": 200,
+          "file": "responses/7fdf7efe943d2864ef6d.json",
+          "sha256": "f5c653346c1ccca1d0da35cdca40933ddf5e6c72513cda3543fefce771bd674d",
+          "bytes": 106410,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4522",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d442be04385a3039601a71f6b19fdeb807de3c40",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 212,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE",
+        "ansible/roles/ci/code_style_check/license/README.md",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check.sh",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full.sh",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/LICENSE",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/bad.c",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/bad.cpp",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/bad.h",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/bad.hpp",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/bad.py",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/blank.c",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/blank.cpp",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/blank.h",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/blank.hpp",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/blank.py",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/bad/private_in_public.py",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/private/LICENSE",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/private/good-private.c",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/private/good-private.cpp",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/private/good-private.h",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/private/good-private.hpp",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/private/good-private.py",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/public/LICENSE",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/public/copyright_exclusions.cfg",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/public/good.c",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/public/good.cpp",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/public/good.h",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/public/good.hpp",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/public/good.py",
+        "ansible/roles/ci/code_style_check/license/files/copyright_check_full_test/good/public/not-ours.h",
+        "ansible/roles/ci/code_style_check/license/files/gather_missing_licences.py",
+        "ansible/roles/ci/code_style_check/license/files/license_check.sh",
+        "ansible/roles/ci/code_style_check/license/tasks/main.yml"
+      ],
+      "readme_paths": [
+        "README.md",
+        "ansible/README.md",
+        "ansible/roles/ci/code_style_check/license/README.md",
+        "ansible/roles/ci/doc/README.md",
+        "bin/README.md",
+        "docker/README.md"
+      ]
+    },
+    "shadow-robot/sr-buildbot": {
+      "repository": "shadow-robot/sr-buildbot",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/sr-buildbot/commits/HEAD",
+          "requested_at": "2026-12-08T10:21:10Z",
+          "status": 200,
+          "file": "responses/09ca806eb95b65076143.json",
+          "sha256": "9b54eaed9cd9fe82dbe035899b8e4b1aac047f3bc3218f5bdb347d226f28f09b",
+          "bytes": 3123,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4521",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/sr-buildbot/git/trees/f5bc0b4f7bdb96b5068d586ee693e6a5136bd991?recursive=1",
+          "requested_at": "2026-12-08T10:21:11Z",
+          "status": 200,
+          "file": "responses/e44a01ede15d3ce3dd27.json",
+          "sha256": "a054defb3a4daf1e8567071f96a43292094ebc9b914edaf5ad92eaba7a66dff6",
+          "bytes": 1579,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4520",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "f5bc0b4f7bdb96b5068d586ee693e6a5136bd991",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 5,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "shadow-robot/sr-config": {
+      "repository": "shadow-robot/sr-config",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shadow-robot/sr-config/commits/HEAD",
+          "requested_at": "2026-12-08T10:21:12Z",
+          "status": 200,
+          "file": "responses/36a2a66ab486341d0d9f.json",
+          "sha256": "a03fbf6a2d3ac60c9178418f6afe35971aa83adde62dcc7e9402d6d977106764",
+          "bytes": 101567,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4519",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shadow-robot/sr-config/git/trees/75f9ca01a26f3377b88f911976ab2b10f8e4f8fa?recursive=1",
+          "requested_at": "2026-12-08T10:21:14Z",
+          "status": 200,
+          "file": "responses/6eb0b3e8fbaacf3144a6.json",
+          "sha256": "09653c8f0ba7f49ca08ec65f09e6cdf463d5924dbcd3ac71d4853e8b34148b33",
+          "bytes": 28524,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4518",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "75f9ca01a26f3377b88f911976ab2b10f8e4f8fa",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 85,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "sr_ethercat_hand_config/README.md"
+      ]
     }
   },
   "candidates": [
@@ -42369,6 +46471,19 @@
         "pending_tree_checks": 319,
         "errors": 1
       }
+    },
+    {
+      "label": "unknown_tree_pass",
+      "at": "2026-12-08T10:21:16Z",
+      "summary": {
+        "unknown_at_start": 485,
+        "processed": 216,
+        "resolved_yes": 49,
+        "resolved_no": 166,
+        "still_unknown": 270,
+        "pending_tree_checks": 269,
+        "errors": 1
+      }
     }
   ],
   "exclusions": {
@@ -42380,11 +46495,11 @@
   ],
   "summary": {
     "unknown_at_start": 485,
-    "processed": 166,
-    "resolved_yes": 37,
-    "resolved_no": 128,
-    "still_unknown": 320,
-    "pending_tree_checks": 319,
+    "processed": 216,
+    "resolved_yes": 49,
+    "resolved_no": 166,
+    "still_unknown": 270,
+    "pending_tree_checks": 269,
     "errors": 1
   }
 }
