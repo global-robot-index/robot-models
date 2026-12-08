@@ -211534,6 +211534,342 @@
         "src/ros2_astra_camera/README.MD",
         "src/sortix_robot_description/meshes/visual/readme.txt"
       ]
+    },
+    "eyoubot/ethercat": {
+      "repository": "EYOUBOT/EtherCAT",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/EYOUBOT/EtherCAT/commits/HEAD",
+          "requested_at": "2026-12-08T10:59:39Z",
+          "status": 200,
+          "file": "responses/9925bc6f97ec4014fd03.json",
+          "sha256": "8d13410ed7346a3c76bc7fff4f83b11d97ec82b7b6fc198f594755815d8191bd",
+          "bytes": 4520,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3896",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/EYOUBOT/EtherCAT/git/trees/da2e52fc41ab94bca40c328d2152668247b7cec3?recursive=1",
+          "requested_at": "2026-12-08T10:59:40Z",
+          "status": 200,
+          "file": "responses/902b43525723fdb215e2.json",
+          "sha256": "d57249304f3bd271aab4a73257bfe9b9ea59d16aaa082c555a8e6d03ceab3b10",
+          "bytes": 397,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3895",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "da2e52fc41ab94bca40c328d2152668247b7cec3",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "eyoubot/canopen": {
+      "repository": "EYOUBOT/CANopen",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/EYOUBOT/CANopen/commits/HEAD",
+          "requested_at": "2026-12-08T10:59:41Z",
+          "status": 200,
+          "file": "responses/aa6c533dfdc002eb8698.json",
+          "sha256": "23d21fda7b79dd01f759db90da7757297ce7233e05df9698125479c19e5183c3",
+          "bytes": 4510,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3894",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/EYOUBOT/CANopen/git/trees/1d8aae1afbf35669d25fe0b79c7b3fa76686fdce?recursive=1",
+          "requested_at": "2026-12-08T10:59:43Z",
+          "status": 200,
+          "file": "responses/270c94068d1fe34f2c31.json",
+          "sha256": "bf092eab90af263635d9c8fbc51bb835057c3606fd3d0b5046309ee644c8bb83",
+          "bytes": 395,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3893",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "1d8aae1afbf35669d25fe0b79c7b3fa76686fdce",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "dh-robotics/dh_gripper_ros": {
+      "repository": "DH-Robotics/dh_gripper_ros",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/DH-Robotics/dh_gripper_ros/commits/HEAD",
+          "requested_at": "2026-12-08T10:59:49Z",
+          "status": 200,
+          "file": "responses/03a192939c5a400f7af1.json",
+          "sha256": "152094675c4f4c00043883780027216ee3da96a60d6afb573f7cf92af852055f",
+          "bytes": 5145,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4996",
+            "x-ratelimit-reset": "1796731186",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/DH-Robotics/dh_gripper_ros/git/trees/f59f9c2f4bc8eb116448b1d798791424bf64e337?recursive=1",
+          "requested_at": "2026-12-08T10:59:50Z",
+          "status": 200,
+          "file": "responses/dab5957cc107b2f2ddd2.json",
+          "sha256": "4a41cfe16b52e79115c38e7b316daacf72197b6325214e44ff2ced0f7ba3069c",
+          "bytes": 72676,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4995",
+            "x-ratelimit-reset": "1796731186",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "f59f9c2f4bc8eb116448b1d798791424bf64e337",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 192,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "dh3_urdf/meshes/base_Link.STL",
+          "git_blob": "2d79dcd0f9044b45143b630aa17ff13efea6cca6",
+          "bytes": 2140484
+        },
+        {
+          "path": "dh3_urdf/meshes/finger1_Link.STL",
+          "git_blob": "dab3ddb4f6d69c606bafeae5368326051254646a",
+          "bytes": 66284
+        },
+        {
+          "path": "dh3_urdf/meshes/finger1_base_Link.STL",
+          "git_blob": "45cac09c3b110e438c8210b4b4e967c16c249279",
+          "bytes": 125784
+        },
+        {
+          "path": "dh3_urdf/meshes/finger1_outlet_Link.STL",
+          "git_blob": "9682ab990bc8bd3c0d26e97fc29eb7431f494b81",
+          "bytes": 126784
+        },
+        {
+          "path": "dh3_urdf/meshes/finger1_tip_Link.STL",
+          "git_blob": "6057c3aa8efe3f49fa3873627703f38d094c8db2",
+          "bytes": 143984
+        },
+        {
+          "path": "dh3_urdf/meshes/finger2_base_Link.STL",
+          "git_blob": "0f14184dcdb62151fad7bf2be49b4842de5ec354",
+          "bytes": 125784
+        },
+        {
+          "path": "dh3_urdf/meshes/finger2_link.STL",
+          "git_blob": "d13ab6d26f0c53b0f5bf01e36d722516c6d8d3c9",
+          "bytes": 66284
+        },
+        {
+          "path": "dh3_urdf/meshes/finger2_outlet_Link.STL",
+          "git_blob": "7961dc02b705b06c34bb47af861dadb7b88bd57a",
+          "bytes": 126784
+        },
+        {
+          "path": "dh3_urdf/meshes/finger2_tip_Link.STL",
+          "git_blob": "bf18d26cbc723f2290b55ad173f1c49f3e103fde",
+          "bytes": 143984
+        },
+        {
+          "path": "dh3_urdf/meshes/finger3_Link.STL",
+          "git_blob": "a020b741df75a5f1625d7ece1ecfd917c5235a11",
+          "bytes": 66284
+        },
+        {
+          "path": "dh3_urdf/meshes/finger3_base_Link.STL",
+          "git_blob": "dd33960b0a1d1307c0fae22b3b34ea3ab5ab12b7",
+          "bytes": 125784
+        },
+        {
+          "path": "dh3_urdf/meshes/finger3_outlet_Link.STL",
+          "git_blob": "4ce60f8310f7ea20d926bb3e9d0a68dfa82ea0b9",
+          "bytes": 126784
+        },
+        {
+          "path": "dh3_urdf/meshes/finger3_tip_Link.STL",
+          "git_blob": "26fecf6d80785c4248899c1547da57f28c51e2cd",
+          "bytes": 143984
+        },
+        {
+          "path": "dh3_urdf/urdf/dh3_urdf.urdf",
+          "git_blob": "919438b5c77dfe1d07709d7409264c79914f9835",
+          "bytes": 18054
+        },
+        {
+          "path": "dh_pgc140_urdf/meshes/base_link.STL",
+          "git_blob": "27bfeccc378b775959363fef3fc7a2fba49c6b23",
+          "bytes": 370584
+        },
+        {
+          "path": "dh_pgc140_urdf/meshes/finger1_Link.STL",
+          "git_blob": "a6cf5cc22fbac06ad6820a3d9bc6256334fa6a64",
+          "bytes": 101584
+        },
+        {
+          "path": "dh_pgc140_urdf/meshes/finger2_Link.STL",
+          "git_blob": "93247bc40fc6aadbd0c9b51f36abb4c3cf95240f",
+          "bytes": 101584
+        },
+        {
+          "path": "dh_pgc140_urdf/urdf/dh_pgc140_urdf.urdf",
+          "git_blob": "13d290825bea90edf42c607898dd1ad3063b4f03",
+          "bytes": 3753
+        },
+        {
+          "path": "dh_robotics_ag145_gripper/dh_robotics_ag145_description/meshes/visual/base_link.STL",
+          "git_blob": "0fd39f0ee62c082c0dbd0748a5514d86070e4510",
+          "bytes": 1515484
+        },
+        {
+          "path": "dh_robotics_ag145_gripper/dh_robotics_ag145_description/meshes/visual/crank_Link.STL",
+          "git_blob": "ccb2c7dbefe6033ceb8a6c4ca1f641eeb6206663",
+          "bytes": 65284
+        },
+        {
+          "path": "dh_robotics_ag145_gripper/dh_robotics_ag145_description/meshes/visual/distal_phalanx_Link.STL",
+          "git_blob": "40c44e6a96efc9f537e88aefcab689e800ca32b6",
+          "bytes": 195284
+        },
+        {
+          "path": "dh_robotics_ag145_gripper/dh_robotics_ag145_description/meshes/visual/proximal_phalanx_Link.STL",
+          "git_blob": "bc8c1b3a1c0c4e15cabeb39bbbc564c7cc8c2ded",
+          "bytes": 73284
+        },
+        {
+          "path": "dh_robotics_ag145_gripper/dh_robotics_ag145_description/meshes/visual/rod_Link.STL",
+          "git_blob": "b6de5c167a5e3b1fe80d027909e3ac228032042a",
+          "bytes": 52584
+        },
+        {
+          "path": "dh_robotics_ag145_gripper/dh_robotics_ag145_description/urdf/dh_robotics_ag145.urdf",
+          "git_blob": "1dff3fff5e8980f76c2816a9d2d83b634e47a8f1",
+          "bytes": 12272
+        },
+        {
+          "path": "dh_robotics_ag145_gripper/dh_robotics_ag145_description/urdf/dh_robotics_ag145_gripper.transmission.xacro",
+          "git_blob": "7ab4bf6d357975facdc78e3ce7f50c283fe06e1f",
+          "bytes": 3405
+        },
+        {
+          "path": "dh_robotics_ag145_gripper/dh_robotics_ag145_description/urdf/dh_robotics_ag145_gripper.urdf.xacro",
+          "git_blob": "497c2601bf26fbb2089bfbaf405f5836a49f9fab",
+          "bytes": 15213
+        },
+        {
+          "path": "dh_robotics_ag145_gripper/dh_robotics_ag145_description/urdf/dh_robotics_ag145_gripper.xacro",
+          "git_blob": "c773391583b3f0f823cb6ad85a072d14033a3ecb",
+          "bytes": 1570
+        },
+        {
+          "path": "dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/base_link.STL",
+          "git_blob": "057dd54b4cf753a2c4a855a3ffce43572e05392d",
+          "bytes": 915884
+        },
+        {
+          "path": "dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/crank_Link.STL",
+          "git_blob": "1ec09b19137e21e7c72753c6d2fbfc94a559ab40",
+          "bytes": 67284
+        },
+        {
+          "path": "dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/distal_phalanx_Link.STL",
+          "git_blob": "ff8048c7099c416365491bfd5f7356e80b001fae",
+          "bytes": 383384
+        },
+        {
+          "path": "dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/proximal_phalanx_Link.STL",
+          "git_blob": "60d2715c8047da8aad14dff690a8612cae973b88",
+          "bytes": 90584
+        },
+        {
+          "path": "dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/rod_Link.STL",
+          "git_blob": "40d534c6c44b217f177626a12fdd5df93f74b65c",
+          "bytes": 56584
+        },
+        {
+          "path": "dh_robotics_ag95_gripper/dh_robotics_ag95_description/urdf/dh_robotics_ag95.urdf",
+          "git_blob": "76a0521db704b221756f846b737269fbcf00585a",
+          "bytes": 17739
+        },
+        {
+          "path": "dh_robotics_ag95_gripper/dh_robotics_ag95_description/urdf/dh_robotics_ag95_gripper.transmission.xacro",
+          "git_blob": "295b1fc03064a397ddab6fa3ee82ad24166193a3",
+          "bytes": 3433
+        },
+        {
+          "path": "dh_robotics_ag95_gripper/dh_robotics_ag95_description/urdf/dh_robotics_ag95_gripper.urdf.xacro",
+          "git_blob": "01283b395430fc560e34c4d89ef7fc706d59d5e0",
+          "bytes": 15451
+        },
+        {
+          "path": "dh_robotics_ag95_gripper/dh_robotics_ag95_description/urdf/dh_robotics_ag95_gripper.xacro",
+          "git_blob": "ada5bb9cd7a705b69fb33a2a423f54c25c8ca2b0",
+          "bytes": 1565
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "dh_robotics_ag95_gripper/dh_robotics_ag95_simulation/roboticsgroup_gazebo_plugins/README.md"
+      ]
+    },
+    "ecovacs-robot/ecovacsrouter": {
+      "repository": "Ecovacs-Robot/EcovacsRouter",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Ecovacs-Robot/EcovacsRouter/commits/HEAD",
+          "requested_at": "2026-12-08T10:59:54Z",
+          "status": 409,
+          "error": "{\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"409\"}",
+          "file": "responses/679fcaa6ea7eb0053e8c.json",
+          "sha256": "0ee7ecbdc5ea4744e325f2eac6e29ee99a41579cea52a07d7ecf6355cd805722",
+          "bytes": 133,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4992",
+            "x-ratelimit-reset": "1796731186",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "status": "empty_repository"
     }
   },
   "candidates": [
@@ -212963,6 +213299,19 @@
     {
       "label": "deeper_search_pass",
       "at": "2026-12-08T10:58:32Z",
+      "summary": {
+        "unknown_at_start": 485,
+        "processed": 485,
+        "resolved_yes": 116,
+        "resolved_no": 369,
+        "still_unknown": 0,
+        "pending_tree_checks": 0,
+        "errors": 0
+      }
+    },
+    {
+      "label": "owner_followup_pass",
+      "at": "2026-12-08T10:59:57Z",
       "summary": {
         "unknown_at_start": 485,
         "processed": 485,
@@ -223916,5 +224265,363 @@
     ],
     "method": "Original maker repository query pages2-5 at100/page; GitHub org/user name searches; known-owner repository pages2-5 where first100 previously capped; SearXNG GitHub engine with manufacturer plus URDF/CAD query.",
     "limits": "Search is lexical discovery only. New owners are not assumed official. Candidate identity requires full product verification."
+  },
+  "owner_followup": {
+    "owners": [
+      {
+        "owner": "Yaskawa-Irvine",
+        "manufacturer_query": "Yaskawa Motoman",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/Yaskawa-Irvine/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:35Z",
+              "status": 200,
+              "file": "responses/0b13a512b09e88286a7e.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "3899",
+                "x-ratelimit-reset": "1796727585",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 0
+          }
+        ],
+        "repositories": [],
+        "page5_cap": false
+      },
+      {
+        "owner": "Yaskawa-Motoman-AT-Team",
+        "manufacturer_query": "Yaskawa Motoman",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/Yaskawa-Motoman-AT-Team/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:36Z",
+              "status": 200,
+              "file": "responses/57f702634d864bea7e60.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "3898",
+                "x-ratelimit-reset": "1796727585",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 0
+          }
+        ],
+        "repositories": [],
+        "page5_cap": false
+      },
+      {
+        "owner": "EYOUBOT",
+        "manufacturer_query": "Jiangsu EYOUBOT Technology Co., Ltd",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/EYOUBOT/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:37Z",
+              "status": 200,
+              "file": "responses/b7554a7c33a7b38707b1.json",
+              "sha256": "63fc800057d0b1546e0be61c9580d93532913d625aac588763949d082b159a70",
+              "bytes": 9840,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "3897",
+                "x-ratelimit-reset": "1796727585",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 2
+          }
+        ],
+        "repositories": [
+          {
+            "repository": "EYOUBOT/EtherCAT",
+            "status": "tree_checked",
+            "geometry": false
+          },
+          {
+            "repository": "EYOUBOT/CANopen",
+            "status": "tree_checked",
+            "geometry": false
+          }
+        ],
+        "page5_cap": false
+      },
+      {
+        "owner": "Shanghai-Eyoubot-Technology-Co-LTD",
+        "manufacturer_query": "Jiangsu EYOUBOT Technology Co., Ltd",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/Shanghai-Eyoubot-Technology-Co-LTD/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:44Z",
+              "status": 200,
+              "file": "responses/db2858ffaf8eb28c65fc.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "3892",
+                "x-ratelimit-reset": "1796727585",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 0
+          }
+        ],
+        "repositories": [],
+        "page5_cap": false
+      },
+      {
+        "owner": "HikRobot",
+        "manufacturer_query": "Hikrobot",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/HikRobot/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:45Z",
+              "status": 200,
+              "file": "responses/7f484878d5f7a998cd68.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4999",
+                "x-ratelimit-reset": "1796731186",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 0
+          }
+        ],
+        "repositories": [],
+        "page5_cap": false
+      },
+      {
+        "owner": "Hikrobot-XZ",
+        "manufacturer_query": "Hikrobot",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/Hikrobot-XZ/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:46Z",
+              "status": 200,
+              "file": "responses/e4d65b6dda07a317eb2b.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4998",
+                "x-ratelimit-reset": "1796731186",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 0
+          }
+        ],
+        "repositories": [],
+        "page5_cap": false
+      },
+      {
+        "owner": "DH-Robotics",
+        "manufacturer_query": "DH-Robotics",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/DH-Robotics/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:48Z",
+              "status": 200,
+              "file": "responses/242f78b16298b4166ee6.json",
+              "sha256": "cf116296fca13dcd7478cfbd1a9b5f6993fb502c0165d693b5c2203b331eb005",
+              "bytes": 5476,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4997",
+                "x-ratelimit-reset": "1796731186",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 1
+          }
+        ],
+        "repositories": [
+          {
+            "repository": "DH-Robotics/dh_gripper_ros",
+            "status": "tree_checked",
+            "geometry": true
+          }
+        ],
+        "page5_cap": false
+      },
+      {
+        "owner": "ECOVACSROBOTICS",
+        "manufacturer_query": "Ecovacs",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/ECOVACSROBOTICS/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:52Z",
+              "status": 200,
+              "file": "responses/9662e7bb09536b4c883b.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4994",
+                "x-ratelimit-reset": "1796731186",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 0
+          }
+        ],
+        "repositories": [],
+        "page5_cap": false
+      },
+      {
+        "owner": "Ecovacs-Robot",
+        "manufacturer_query": "Ecovacs",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/Ecovacs-Robot/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:53Z",
+              "status": 200,
+              "file": "responses/0cf38e9f38af807fb04b.json",
+              "sha256": "a35103322e63a4532a7327f60becf3beedc629671facc526c17a4713fe3c3b6e",
+              "bytes": 5534,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4993",
+                "x-ratelimit-reset": "1796731186",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 1
+          }
+        ],
+        "repositories": [
+          {
+            "repository": "Ecovacs-Robot/EcovacsRouter",
+            "status": "empty_repository",
+            "geometry": false
+          }
+        ],
+        "page5_cap": false
+      },
+      {
+        "owner": "Kinco-HMI",
+        "manufacturer_query": "Kinco",
+        "queries": [
+          {
+            "page": 1,
+            "receipt": {
+              "url": "https://api.github.com/users/Kinco-HMI/repos?per_page=100&sort=updated&page=1",
+              "requested_at": "2026-12-08T10:59:56Z",
+              "status": 200,
+              "file": "responses/7c9f2cd6ab1dec5a50fb.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4991",
+                "x-ratelimit-reset": "1796731186",
+                "x-ratelimit-resource": "core"
+              }
+            },
+            "returned": 0
+          }
+        ],
+        "repositories": [],
+        "page5_cap": false
+      }
+    ],
+    "method": "Selected robotics/plausibly maker-related owners from recorded org/user results; up to5 repository pages, all newly found repository trees checked. Association is not official-maker proof. Other ambiguous personal/software accounts excluded.",
+    "selected_owners": [
+      "DH-Robotics",
+      "ECOVACSROBOTICS",
+      "EYOUBOT",
+      "Ecovacs-Robot",
+      "EliteRobots",
+      "Harmonic-Drive",
+      "Hesai-FAE-North-America",
+      "HesaiTechnology",
+      "HesaiTechnology-Spatial-Perception",
+      "HikRobot",
+      "Hikrobot-XZ",
+      "HypershellExoskeleton",
+      "Kinco-HMI",
+      "Kinco-Robotics",
+      "LumosRobot",
+      "Mech-Mind-JP",
+      "Mech-Mind-robotics",
+      "Mushiny-AU",
+      "ROBSTRIDE-DYNAMICS",
+      "RobStride",
+      "Roborock-OpenSource",
+      "RockRobo",
+      "SIASUN-Industrial-Embedded-Team",
+      "Shanghai-Eyoubot-Technology-Co-LTD",
+      "TianjinSiasun",
+      "ULS-Robotics",
+      "YUHESEN-Robot",
+      "Yaskawa-Irvine",
+      "Yaskawa-Motoman-AT-Team",
+      "ZeroErrControl",
+      "innokrobotics",
+      "inxpect",
+      "luminartech",
+      "maxonGroup",
+      "mushiny",
+      "quasi-robotics",
+      "siasun",
+      "wooshrobot"
+    ],
+    "unexamined_selected_owners": [
+      "EliteRobots",
+      "Harmonic-Drive",
+      "Hesai-FAE-North-America",
+      "HesaiTechnology",
+      "HesaiTechnology-Spatial-Perception",
+      "HypershellExoskeleton",
+      "Kinco-Robotics",
+      "LumosRobot",
+      "Mech-Mind-JP",
+      "Mech-Mind-robotics",
+      "Mushiny-AU",
+      "ROBSTRIDE-DYNAMICS",
+      "RobStride",
+      "Roborock-OpenSource",
+      "RockRobo",
+      "SIASUN-Industrial-Embedded-Team",
+      "TianjinSiasun",
+      "ULS-Robotics",
+      "YUHESEN-Robot",
+      "ZeroErrControl",
+      "innokrobotics",
+      "inxpect",
+      "luminartech",
+      "maxonGroup",
+      "mushiny",
+      "quasi-robotics",
+      "siasun",
+      "wooshrobot"
+    ]
   }
 }
