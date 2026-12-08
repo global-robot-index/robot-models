@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-08",
+  "baseline": {
+    "published_listings": 2142,
+    "held_variant_identity": 6,
+    "source_audit_pending": 1305,
+    "live": 223,
+    "source_audit_incomplete": 525,
+    "held_asset_rights": 7,
+    "manufacturer_source_requested": 30,
+    "existing_permission_or_identity_request": 34,
+    "held_source_geometry": 11,
+    "duplicate_reconciliation": 1
+  },
+  "queue_sha256": "fa0ef9438df112a228103e0fcfc4628024363e5c33f172a7d772fb163c23ac0f",
+  "prior_audit": "registry/manufacturer-geometry-deep-2026-12-08.json",
+  "top40": [
+    {
+      "manufacturer": "Inspire Robots",
+      "pending_count": 96
+    },
+    {
+      "manufacturer": "Yaskawa Motoman",
+      "pending_count": 44
+    },
+    {
+      "manufacturer": "Hubei Kofon Transmission Equipment",
+      "pending_count": 43
+    },
+    {
+      "manufacturer": "上海鸣志电器股份有限公司",
+      "pending_count": 38
+    },
+    {
+      "manufacturer": "Jiangsu EYOUBOT Technology Co., Ltd",
+      "pending_count": 36
+    },
+    {
+      "manufacturer": "Jinan Keya Electron Science and Technology Co., Ltd.",
+      "pending_count": 24
+    },
+    {
+      "manufacturer": "Shenzhen Vishan Technology Co., Ltd",
+      "pending_count": 24
+    },
+    {
+      "manufacturer": "Topstar",
+      "pending_count": 23
+    },
+    {
+      "manufacturer": "Hikrobot",
+      "pending_count": 22
+    },
+    {
+      "manufacturer": "Shenzhen FEETECH RC Model Co., Ltd.",
+      "pending_count": 21
+    },
+    {
+      "manufacturer": "Borunte",
+      "pending_count": 19
+    },
+    {
+      "manufacturer": "DH-Robotics",
+      "pending_count": 19
+    },
+    {
+      "manufacturer": "Ecovacs",
+      "pending_count": 19
+    },
+    {
+      "manufacturer": "Kinco",
+      "pending_count": 18
+    },
+    {
+      "manufacturer": "JIANGXI XIAOMING INTELLIGENT TECHNOLOGY CO., LTD",
+      "pending_count": 17
+    },
+    {
+      "manufacturer": "Elite Robots",
+      "pending_count": 16
+    },
+    {
+      "manufacturer": "Harmonic Drive",
+      "pending_count": 16
+    },
+    {
+      "manufacturer": "Shenzhen Molink Intelligent Control Technology Co.,Ltd.",
+      "pending_count": 15
+    },
+    {
+      "manufacturer": "Motorevo",
+      "pending_count": 14
+    },
+    {
+      "manufacturer": "Hesai",
+      "pending_count": 13
+    },
+    {
+      "manufacturer": "Intel RealSense",
+      "pending_count": 13
+    },
+    {
+      "manufacturer": "Shenzhen Yuhesen Technology Co., Ltd.",
+      "pending_count": 13
+    },
+    {
+      "manufacturer": "ZeroErr",
+      "pending_count": 13
+    },
+    {
+      "manufacturer": "Shenzhen Woosh Innovation Technology Co., Ltd.",
+      "pending_count": 12
+    },
+    {
+      "manufacturer": "STAR SEIKI (XIANG YANG) CO.,LTD.",
+      "pending_count": 12
+    },
+    {
+      "manufacturer": "Mech-Mind",
+      "pending_count": 11
+    },
+    {
+      "manufacturer": "Sinomags Technologies Co.,Ltd.",
+      "pending_count": 11
+    },
+    {
+      "manufacturer": "杭州曦诺未来科技有限公司",
+      "pending_count": 11
+    },
+    {
+      "manufacturer": "Maxon",
+      "pending_count": 10
+    },
+    {
+      "manufacturer": "NINGBO ENVO ROBOT CO.LTD",
+      "pending_count": 10
+    },
+    {
+      "manufacturer": "ANSCER Robotics Americas",
+      "pending_count": 9
+    },
+    {
+      "manufacturer": "Beijing Huiwen Technology (Group) Co., Ltd.",
+      "pending_count": 9
+    },
+    {
+      "manufacturer": "Bluepath Robotics",
+      "pending_count": 9
+    },
+    {
+      "manufacturer": "Mushiny",
+      "pending_count": 9
+    },
+    {
+      "manufacturer": "Siasun",
+      "pending_count": 9
+    },
+    {
+      "manufacturer": "Anhui Lianghong Technology Co., Ltd",
+      "pending_count": 8
+    },
+    {
+      "manufacturer": "VisionNav Robotics USA",
+      "pending_count": 8
+    },
+    {
+      "manufacturer": "Han's Robot",
+      "pending_count": 7
+    },
+    {
+      "manufacturer": "Lingdu Intel-tech Development Co., Ltd.",
+      "pending_count": 7
+    },
+    {
+      "manufacturer": "Luminar",
+      "pending_count": 7
+    }
+  ],
+  "makers": [
+    {
+      "manufacturer": "Inspire Robots",
+      "pending_count": 96,
+      "queries": [
+        {
+          "kind": "repository_search",
+          "page": 6,
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Inspire+Robots%22+urdf+OR+%22Inspire+Robots%22+description+OR+%22Inspire+Robots%22+mjcf+OR+%22Inspire+Robots%22+cad+OR+%22Inspire+Robots%22+meshes&per_page=100&page=6",
+            "requested_at": "2026-12-08T12:04:08Z",
+            "status": 200,
+            "file": "responses/3597d3fdd3775a256a76.json",
+            "sha256": "d473291312c8df73ca527c6edd288e590fb6cca7a9fe1722a6a9387023d53b71",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796731509",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 1
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Inspire Robots\" type:org",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Inspire+Robots%22+type%3Aorg&per_page=100&page=1",
+            "requested_at": "2026-12-08T12:04:10Z",
+            "status": 200,
+            "file": "responses/782c52491cbba5d72b26.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796731509",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Inspire Robots\" type:user",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Inspire+Robots%22+type%3Auser&per_page=100&page=1",
+            "requested_at": "2026-12-08T12:04:12Z",
+            "status": 200,
+            "file": "responses/4a403ccb992776757b66.json",
+            "sha256": "42d7173f1babcacf1c5193e7fc4d4e28f5ec1dc909fa68ec6e7b37ef20a603f3",
+            "bytes": 1030,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796731509",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 1
+        }
+      ],
+      "owners": [
+        {
+          "owner": "ChelsiaZeng",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/ChelsiaZeng/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T12:04:13Z",
+              "status": 200,
+              "file": "responses/8af7e6721e711b31790c.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4997",
+                "x-ratelimit-reset": "1796734910",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        }
+      ],
+      "repositories": [],
+      "repository_search_complete": true,
+      "owner_discovery_complete": true,
+      "complete": true
+    }
+  ],
+  "repositories": {},
+  "candidates": [],
+  "steps": {
+    "1_top40": "in_progress",
+    "2_community": "pending",
+    "3_fuel": "pending",
+    "4_portals": "pending",
+    "5_hf": "pending"
+  },
+  "limits": [],
+  "receipts_root": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-deep-20261208/continuation",
+  "queue_snapshot": {
+    "commit": "d14a37c",
+    "sha256": "fa0ef9438df112a228103e0fcfc4628024363e5c33f172a7d772fb163c23ac0f",
+    "current_queue_sha256": "6d365ac9fcc622dbf00ae78b516c8d309e0bcedd8d0273aa724ef7d3d9c65706",
+    "note": "Discovery uses requested frozen1305-pending baseline; concurrent queue edits are not modified."
+  }
+}
