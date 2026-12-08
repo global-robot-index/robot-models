@@ -71706,6 +71706,159 @@
       "repository_search_complete": true,
       "owner_discovery_complete": true,
       "complete": true
+    },
+    {
+      "manufacturer": "Intel RealSense",
+      "pending_count": 13,
+      "queries": [
+        {
+          "kind": "repository_search",
+          "page": 6,
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Intel+RealSense%22+urdf+OR+%22Intel+RealSense%22+description+OR+%22Intel+RealSense%22+mjcf+OR+%22Intel+RealSense%22+cad+OR+%22Intel+RealSense%22+meshes&per_page=100&page=6",
+            "requested_at": "2026-12-08T18:34:33Z",
+            "status": 200,
+            "file": "responses/6505a93025bf20b3dd01.json",
+            "sha256": "53b1a907729e338851bd25c1bcd25c0f7ff9f1ae15b03f6cbd265aaa27353698",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796754934",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 9
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Intel RealSense\" type:org",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Intel+RealSense%22+type%3Aorg&per_page=100&page=1",
+            "requested_at": "2026-12-08T18:34:35Z",
+            "status": 200,
+            "file": "responses/57a4af64228853f43b9d.json",
+            "sha256": "6c7ce95950a7c3fa650293bcb81ca26452a81f51f2a9a0d4ce44ff40f87bcc23",
+            "bytes": 1092,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796754934",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 1
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Intel RealSense\" type:user",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Intel+RealSense%22+type%3Auser&per_page=100&page=1",
+            "requested_at": "2026-12-08T18:34:37Z",
+            "status": 200,
+            "file": "responses/482026662bfeb7443a6a.json",
+            "sha256": "864faef2bdf961bea060851339064d759e88719c9db7bdf63920ef7ab9776f1a",
+            "bytes": 2072,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796754934",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 2
+        }
+      ],
+      "owners": [
+        {
+          "owner": "RealSense-Book",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/RealSense-Book/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:34:38Z",
+              "status": 200,
+              "file": "responses/e47962a49d443c1509d1.json",
+              "sha256": "5bd0eeb4fd6f33a17c2219d08ea75eb67c0f0bad29c14285ab645ab4ddbe902f",
+              "bytes": 18062,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "3860",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [
+            {
+              "repository": "RealSense-Book/RealSense-Book-CPP",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "0fed5523e37b33df5af60e961fa35a60dc6652fe"
+            },
+            {
+              "repository": "RealSense-Book/RealSense-Book-CS",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "64fb5570868ad4fd24f460071631bde8999135d7"
+            },
+            {
+              "repository": "RealSense-Book/RealSense-Book-Unity",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "d2a60b8d53a738af2947014cce0521bb021bcc2f"
+            }
+          ],
+          "complete": true
+        },
+        {
+          "owner": "myosevshRealSense",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/myosevshRealSense/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:34:54Z",
+              "status": 200,
+              "file": "responses/880224766486c97eed89.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "3853",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        },
+        {
+          "owner": "MuraLoreal",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/MuraLoreal/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:34:55Z",
+              "status": 200,
+              "file": "responses/36ce49a856bea37491f6.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "3852",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        }
+      ],
+      "repositories": [],
+      "repository_search_complete": true,
+      "owner_discovery_complete": true,
+      "complete": true
     }
   ],
   "repositories": {
@@ -396136,6 +396289,188 @@
       "submodules": [],
       "geometry_files": [],
       "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "realsense-book/realsense-book-cpp": {
+      "repository": "RealSense-Book/RealSense-Book-CPP",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/RealSense-Book/RealSense-Book-CPP/commits/HEAD",
+          "requested_at": "2026-12-08T18:34:40Z",
+          "status": 200,
+          "file": "responses/c14474218da979903c61.json",
+          "sha256": "df83a938d4adab3a07722b2d99c4bb9a9f8ccc46df716c5d457373a2854055f2",
+          "bytes": 1019864,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3859",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/RealSense-Book/RealSense-Book-CPP/git/trees/0fed5523e37b33df5af60e961fa35a60dc6652fe?recursive=1",
+          "requested_at": "2026-12-08T18:34:43Z",
+          "status": 200,
+          "file": "responses/384ecd4e15941cd671de.json",
+          "sha256": "396d0d51da7b9a9f6d35e5fdc0d6dacb06f76bdc5b9916587c700a1c04124a71",
+          "bytes": 959978,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3858",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0fed5523e37b33df5af60e961fa35a60dc6652fe",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2776,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "CH10-1/of_v0.8.4_vs_release/LICENSE.md",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxKinect/LICENSE.txt",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxKinect/libs/libfreenect/platform/windows/inf/xbox nui audio/license/libusb-win32/installer_license.txt",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxKinect/libs/libfreenect/platform/windows/inf/xbox nui camera/license/libusb-win32/installer_license.txt",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxKinect/libs/libfreenect/platform/windows/inf/xbox nui motor/license/libusb-win32/installer_license.txt",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxKinect/libs/libusb-win32/COPYING_LGPL.txt",
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "CH10-1/of_v0.8.4_vs_release/README.md",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxGpuParticles/readme.md",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxKinect/README.md",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxKinect/libs/libfreenect/platform/linux/udev/README",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxKinect/libs/libfreenect/platform/windows/README.TXT",
+        "CH10-1/of_v0.8.4_vs_release/addons/ofxKinect/libs/libusb-win32/README.txt",
+        "CH10-1/of_v0.8.4_vs_release/libs/openFrameworksCompiled/project/doxygen/README.md",
+        "CH10-1/of_v0.8.4_vs_release/libs/openFrameworksCompiled/project/readme.md",
+        "CH10-1/of_v0.8.4_vs_release/projectGenerator/readMe.html",
+        "CH10-1/of_v0.8.4_vs_release/projectGenerator/readMe.md",
+        "README.md"
+      ]
+    },
+    "realsense-book/realsense-book-cs": {
+      "repository": "RealSense-Book/RealSense-Book-CS",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/RealSense-Book/RealSense-Book-CS/commits/HEAD",
+          "requested_at": "2026-12-08T18:34:45Z",
+          "status": 200,
+          "file": "responses/f959c753a9198f918b5a.json",
+          "sha256": "ba87241394b0b078d35675c3b5616e19a5cf0cadc79c7bb7321cae9ec020b12f",
+          "bytes": 944320,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3857",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/RealSense-Book/RealSense-Book-CS/git/trees/64fb5570868ad4fd24f460071631bde8999135d7?recursive=1",
+          "requested_at": "2026-12-08T18:34:48Z",
+          "status": 200,
+          "file": "responses/8f71213b71f6bc1266f9.json",
+          "sha256": "94962699542a92bbf241b3d62a90ab49c2fdd9ddaf54d2b265428817d530d016",
+          "bytes": 134964,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3856",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "64fb5570868ad4fd24f460071631bde8999135d7",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 423,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "realsense-book/realsense-book-unity": {
+      "repository": "RealSense-Book/RealSense-Book-Unity",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/RealSense-Book/RealSense-Book-Unity/commits/HEAD",
+          "requested_at": "2026-12-08T18:34:50Z",
+          "status": 200,
+          "file": "responses/0207752f130e7b90b4e7.json",
+          "sha256": "6211477b5f19cb512dae532de3aa998ec64200e593dbff92ac45805873933199",
+          "bytes": 6703,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3855",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/RealSense-Book/RealSense-Book-Unity/git/trees/d2a60b8d53a738af2947014cce0521bb021bcc2f?recursive=1",
+          "requested_at": "2026-12-08T18:34:51Z",
+          "status": 200,
+          "file": "responses/939dc55d38301948cb2b.json",
+          "sha256": "295a0df00c86997673bb3609b012dfb45557586767efc85a742fecc64bb7f672",
+          "bytes": 356675,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3854",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d2a60b8d53a738af2947014cce0521bb021bcc2f",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1095,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "CH8-3/SmileTraining/Assets/UnityChan/License.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/ENGLISH.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/ENGLISH/Character Use Guidelines.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/ENGLISH/Character Use Guidelines.pdf.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/ENGLISH/LicenseNotice.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/ENGLISH/LicenseNotice.pdf.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/ENGLISH/Summary Unity-Chan License.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/ENGLISH/Summary Unity-Chan License.pdf.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/ENGLISH/Unity-Chan License Terms and Condition.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/ENGLISH/Unity-Chan License Terms and Condition.pdf.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/Japanese.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/Japanese/Character Use Guidelines.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/Japanese/Character Use Guidelines.pdf.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/Japanese/License Notice.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/Japanese/License Notice.pdf.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/Japanese/Summary Unity-Chan License.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/Japanese/Summary Unity-Chan License.pdf.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/Japanese/Unity-Chan License Terms and Conditions.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/Japanese/Unity-Chan License Terms and Conditions.pdf.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/License Logo.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/License Logo/LUUL_LOGO_rules02.ai",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/License Logo/LUUL_LOGO_rules02.ai.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/License Logo/LUUL_LOGO_rules02.psd",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/License Logo/LUUL_LOGO_rules02.psd.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/License Logo/LUUL_logo-guideline.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/License Logo/LUUL_logo-guideline.pdf.meta",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/License Logo/LUUL_logo-guideline_en.pdf",
+        "CH8-3/SmileTraining/Assets/UnityChan/License/License Logo/LUUL_logo-guideline_en.pdf.meta",
+        "LICENSE"
+      ],
       "readme_paths": [
         "README.md"
       ]
