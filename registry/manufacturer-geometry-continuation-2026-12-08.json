@@ -67079,6 +67079,183 @@
       "repository_search_complete": true,
       "owner_discovery_complete": true,
       "complete": true
+    },
+    {
+      "manufacturer": "Elite Robots",
+      "pending_count": 16,
+      "queries": [
+        {
+          "kind": "repository_search",
+          "page": 6,
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Elite+Robots%22+urdf+OR+%22Elite+Robots%22+description+OR+%22Elite+Robots%22+mjcf+OR+%22Elite+Robots%22+cad+OR+%22Elite+Robots%22+meshes&per_page=100&page=6",
+            "requested_at": "2026-12-08T18:21:50Z",
+            "status": 200,
+            "file": "responses/6980a939d6418929ca60.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796754159",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Elite Robots\" type:org",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Elite+Robots%22+type%3Aorg&per_page=100&page=1",
+            "requested_at": "2026-12-08T18:21:52Z",
+            "status": 200,
+            "file": "responses/21cf35aff93b5a7e732f.json",
+            "sha256": "ae124a7186b4ab9535d98b24ce99090a74d96fe8f0b44d4866c06cec472e1511",
+            "bytes": 1038,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "25",
+              "x-ratelimit-reset": "1796754159",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 1
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Elite Robots\" type:user",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Elite+Robots%22+type%3Auser&per_page=100&page=1",
+            "requested_at": "2026-12-08T18:21:55Z",
+            "status": 200,
+            "file": "responses/43e0b083351fdc7e6fd7.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "24",
+              "x-ratelimit-reset": "1796754159",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        }
+      ],
+      "owners": [
+        {
+          "owner": "EliteRobots",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/EliteRobots/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:21:56Z",
+              "status": 200,
+              "file": "responses/8753b984e2fe5324ee43.json",
+              "sha256": "8516f9ef9e4f097c4d1c55e363e06a4f89ac5605b45b44adf24d32d3d232a6c1",
+              "bytes": 87602,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4320",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_ROS2_Description",
+              "status": "tree_checked",
+              "geometry": true,
+              "pin": "bb8ca600424c5b47e3e41d93d92e320506305f98"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_ROS2_Description-release",
+              "status": "tree_checked",
+              "geometry": true,
+              "pin": "8f530b85df8b8bdb8655a0fc47cdae59b01813a7"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_ROS2_Driver",
+              "status": "tree_checked",
+              "geometry": true,
+              "pin": "cfc2837034bd989c3f1b3a8dbefb8b5978e3bf1c"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_ROS2_Driver-release",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "2951780a11ae8c661a5fc037fb357aca97a74701"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_ROS2_GZ_Simulation",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "88d215c1aed38083712afb9c0990d9292e289504"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_ROS2_GZ_Simulation-release",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "37d6fc1c35dc8b950129b3adc0c3f1c00197afa5"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_ROS2_Tutorials",
+              "status": "tree_checked",
+              "geometry": true,
+              "pin": "97b232b909110ea4f09e8e71c9518a8a61c85d62"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_SDK",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "75bb7ea5d224ad3f4ada1c5f9012dc958020aad7"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_SDK-release",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "b1e5cd7ab3d3ab283d63d5c673f0667f48ccef5b"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_SDK_C",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "917f91561d3dffcc30380092f2dc41f538f1cc06"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_SDK_CSharp",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "f6e8be7a8cadce3022000e35ef10134269557767"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_SDK_CSharp_Example",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "e1890eef60702e765d80e4705f99e948fd0412b6"
+            },
+            {
+              "repository": "EliteRobots/Elite_Robots_CS_SDK_Python",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "451631a4e1f570d340e9f49e8b5dafdf18a76913"
+            },
+            {
+              "repository": "EliteRobots/vscode-elitescript-extension",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "71c592dc9c36da9bafa67e503c8c5ff40e2cf125"
+            }
+          ],
+          "complete": true
+        }
+      ],
+      "repositories": [],
+      "repository_search_complete": true,
+      "owner_discovery_complete": true,
+      "complete": true
     }
   ],
   "repositories": {
