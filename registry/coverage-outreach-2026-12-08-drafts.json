@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-08",
+  "branch_note": "Drafts only; nothing sent. Authorised: up to 10 more requests (first ten of 2026-12-03/04 exhausted, unanswered).",
+  "excluded": {
+    "already_contacted": [
+      "Yaskawa (info@motoman.com, 12-03; MPX3500 draft is flagged)",
+      "Efort",
+      "Inspire Robots",
+      "Hubei Kofon",
+      "MOONS",
+      "EYOUBOT",
+      "Comau",
+      "CubeMars",
+      "Hikrobot",
+      "Hanwha",
+      "JAKA",
+      "AUBO",
+      "EngineAI",
+      "Galaxea",
+      "FAIRINO",
+      "Fourier",
+      "Kawasaki",
+      "LinkerBot",
+      "ROKAE",
+      "Pollen",
+      "Universal Robots"
+    ],
+    "no_authorised_outreach": [
+      "DJI RoboMaster S1 (hold says no additional outreach)"
+    ],
+    "no_verified_contact": [
+      "Epson GX8 (epson-robot-ros2 has issues disabled; no email found, only web forms)"
+    ],
+    "not_a_one_reply_unlock": [
+      "ZeroErr eRob, RoboSense Helios (no source/held record; no source pin to ask about)",
+      "MiR250, Robotnik RB-Vogui (geometry)"
+    ]
+  },
+  "requests": [
+    {
+      "maker": "Leju Robotics",
+      "channel": "github_issue",
+      "contact_url": "https://github.com/LejuRobotics/kuavo-ros-opensource/issues",
+      "contact_evidence": "Official maker org repo (kuavo-ros-opensource, homepage http://www.lejurobot.com/), issues enabled, last push 2026-12-08, 3 open issues.",
+      "slugs": [
+        "leju-kuavo-5-w"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/leju-kuavo-5-w"
+      ],
+      "question": "Which BSD terms/copyright holder cover the meshes (incl. hand and camera) in biped_s300063, and is it the KUAVO 5-W MaxB?",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "repo": "LejuRobotics/kuavo-ros-opensource",
+      "title": "Licence and identity of src/kuavo_assets/models/biped_s300063 (KUAVO 5-W MaxB) / biped_s300063 的许可证与型号确认",
+      "issue_file": "docs/requests/2026-12-08/leju-kuavo-5-w.issue.md",
+      "body_file": "docs/requests/2026-12-08/leju-kuavo-5-w.issue-body.md",
+      "send_command": "gh issue create --repo LejuRobotics/kuavo-ros-opensource --title 'Licence and identity of src/kuavo_assets/models/biped_s300063 (KUAVO 5-W MaxB) / biped_s300063 的许可证与型号确认' --body-file docs/requests/2026-12-08/leju-kuavo-5-w.issue-body.md",
+      "dry_run": "issue text only (gh issue create NOT run)"
+    },
+    {
+      "maker": "Leadshine",
+      "channel": "email",
+      "contact_url": "https://store.leadshine.com/pages/contact-us",
+      "contact_evidence": "store.leadshine.com contact-us page footer: 'Email: store@leadshine.com' (same store that hosts the download centre); sales@leadshine.com appears on www.leadshine.com as fallback.",
+      "slugs": [
+        "leadshine-dh116-series",
+        "leadshine-dh116s-series",
+        "leadshine-dh2116-series"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/leadshine-dh116-series"
+      ],
+      "question": "Written permission + full BSD terms/copyright for DH116_URDF_MJCF_Files (A1), and which of DH116/DH116S/DH2116 the A1 files represent.",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "to": "store@leadshine.com",
+      "subject": "Permission to publish the DH116 URDF/MJCF files from your download centre — Global Robot Index / 关于 DH116 URDF/MJCF 文件的使用许可",
+      "text_file": "docs/requests/2026-12-08/leadshine-dh116-series.txt",
+      "dry_run_file": "docs/requests/2026-12-08/leadshine-dh116-series.dry.txt",
+      "dry_run_exit": 0,
+      "send_command": "python3 data/pipeline/ghl_mail.py --to store@leadshine.com --subject 'Permission to publish the DH116 URDF/MJCF files from your download centre — Global Robot Index / 关于 DH116 URDF/MJCF 文件的使用许可' --text-file docs/requests/2026-12-08/leadshine-dh116-series.txt --company 'Leadshine' --tag gri-3d-permission"
+    },
+    {
+      "maker": "Neuromeka",
+      "channel": "github_issue",
+      "contact_url": "https://github.com/neuromeka-robotics/moby-ros2/issues",
+      "contact_evidence": "Official maker org repo (neuromeka-robotics/moby-ros2, 'ROS2 package for neuromeka Moby-RP'), issues enabled, 0 open issues; sibling neuromeka-robotics/moby-ros holds the Moby-Agri meshes.",
+      "slugs": [
+        "neuromeka-moby-rp",
+        "neuromeka-moby-agri"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/neuromeka-moby-rp",
+        "https://globalrobotindex.com/en/robots/neuromeka-moby-agri"
+      ],
+      "question": "Does moby_rp_v3 (Indy7) correspond to Moby-RP V3.3 in your 2025 company profile, and who owns the Realsense_d435 / Sick_Tim771S sensor STLs?",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "repo": "neuromeka-robotics/moby-ros2",
+      "title": "Mapping of moby_rp_v3 to Moby-RP (V3.3) and sensor mesh provenance",
+      "issue_file": "docs/requests/2026-12-08/neuromeka-moby-rp.issue.md",
+      "body_file": "docs/requests/2026-12-08/neuromeka-moby-rp.issue-body.md",
+      "send_command": "gh issue create --repo neuromeka-robotics/moby-ros2 --title 'Mapping of moby_rp_v3 to Moby-RP (V3.3) and sensor mesh provenance' --body-file docs/requests/2026-12-08/neuromeka-moby-rp.issue-body.md",
+      "dry_run": "issue text only (gh issue create NOT run)"
+    },
+    {
+      "maker": "DOBOT",
+      "channel": "github_issue",
+      "contact_url": "https://github.com/Dobot-Arm/dobot_atom_ros2/issues",
+      "contact_evidence": "Official maker org repo (Dobot-Arm/dobot_atom_ros2, README 'Dobot Atom Robot ROS2 Support Package', README_CN present), issues enabled, 3 open issues, last push 2026-08-05; atom_urdf/package.xml lists maintainer dobot@dobot-robots.com.",
+      "slugs": [
+        "dobot-atom",
+        "dobot-atom-max"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/dobot-atom",
+        "https://globalrobotindex.com/en/robots/dobot-atom-max"
+      ],
+      "question": "Does Apache-2.0 (package.xml only, no LICENSE file) cover the atom_urdf meshes, and which of atom_p2/p3/w_p2/w_p3 is DOBOT ATOM vs ATOM Max?",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "repo": "Dobot-Arm/dobot_atom_ros2",
+      "title": "Licence file and variant mapping for atom_urdf (ATOM / ATOM Max) / atom_urdf 许可证与型号对应",
+      "issue_file": "docs/requests/2026-12-08/dobot-atom.issue.md",
+      "body_file": "docs/requests/2026-12-08/dobot-atom.issue-body.md",
+      "send_command": "gh issue create --repo Dobot-Arm/dobot_atom_ros2 --title 'Licence file and variant mapping for atom_urdf (ATOM / ATOM Max) / atom_urdf 许可证与型号对应' --body-file docs/requests/2026-12-08/dobot-atom.issue-body.md",
+      "dry_run": "issue text only (gh issue create NOT run)"
+    },
+    {
+      "maker": "ZsiBot (智身新创)",
+      "channel": "github_issue",
+      "contact_url": "https://github.com/zsibot/genisom_model/issues",
+      "contact_evidence": "Official maker org repo (zsibot, blog https://www.zsibot.com/; 'GENISOM robots URDF models', BSD-3-Clause, Copyright 2025 ZsiBot), issues enabled, 1 open issue (user request for ZSL-1W EDU, no reply).",
+      "slugs": [
+        "l1-w"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/l1-w"
+      ],
+      "question": "Is zsl-1w/urdf/ZSL-1W.urdf the retail L1-W (its wheels are 140.8x48 mm vs 159.9x58 mm in l1-w-urdf.rar), and under which licence may we use the docs archive?",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "repo": "zsibot/genisom_model",
+      "title": "Which geometry is the retail L1-W: genisom_model zsl-1w or genisom_docs l1-w-urdf.rar? / L1-W 正式版模型确认",
+      "issue_file": "docs/requests/2026-12-08/l1-w.issue.md",
+      "body_file": "docs/requests/2026-12-08/l1-w.issue-body.md",
+      "send_command": "gh issue create --repo zsibot/genisom_model --title 'Which geometry is the retail L1-W: genisom_model zsl-1w or genisom_docs l1-w-urdf.rar? / L1-W 正式版模型确认' --body-file docs/requests/2026-12-08/l1-w.issue-body.md",
+      "dry_run": "issue text only (gh issue create NOT run)"
+    },
+    {
+      "maker": "Ghost Robotics",
+      "channel": "email",
+      "contact_url": "https://www.ghostrobotics.io/contact-us",
+      "contact_evidence": "ghostrobotics.io/contact-us HTML links mailto:support@ghostrobotics.io (labelled 'Support'); also mailto:vendors@, press@, careers@ (not suitable). No maker-owned GitHub repo found: GhostSDK copy is community (SafeRoboticsLab).",
+      "slugs": [
+        "ghost-robotics-vision-60"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/ghost-robotics-vision-60"
+      ],
+      "question": "Which Vision 60 revision is ghost_description (V4, Apache) and may it be shown as the current Vision 60, or is there an official exterior model we may publish?",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "to": "support@ghostrobotics.io",
+      "subject": "Vision 60 3D model: revision and permission — Global Robot Index",
+      "text_file": "docs/requests/2026-12-08/ghost-robotics-vision-60.txt",
+      "dry_run_file": "docs/requests/2026-12-08/ghost-robotics-vision-60.dry.txt",
+      "dry_run_exit": 0,
+      "send_command": "python3 data/pipeline/ghl_mail.py --to support@ghostrobotics.io --subject 'Vision 60 3D model: revision and permission — Global Robot Index' --text-file docs/requests/2026-12-08/ghost-robotics-vision-60.txt --company 'Ghost Robotics' --tag gri-3d-permission"
+    },
+    {
+      "maker": "HEBI Robotics",
+      "channel": "email",
+      "contact_url": "https://github.com/HebiRobotics/hebi-cad#readme",
+      "contact_evidence": "hebi-cad README: 'contact support@hebirobotics.com' for CAD questions (mailto subject 'HEBI CAD Request'); info@hebirobotics.com also on hebirobotics.com/contact.",
+      "slugs": [
+        "hebi-robotics-h-series-actuator"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/hebi-robotics-h-series-actuator"
+      ],
+      "question": "Which licence lets us publish the H-series CAD in HebiRobotics/hebi-cad (README has none), and is A-2488-25-XX the H-Series Actuator?",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "to": "support@hebirobotics.com",
+      "subject": "Licence for the public hebi-cad H-series files — Global Robot Index",
+      "text_file": "docs/requests/2026-12-08/hebi-robotics-h-series-actuator.txt",
+      "dry_run_file": "docs/requests/2026-12-08/hebi-robotics-h-series-actuator.dry.txt",
+      "dry_run_exit": 0,
+      "send_command": "python3 data/pipeline/ghl_mail.py --to support@hebirobotics.com --subject 'Licence for the public hebi-cad H-series files — Global Robot Index' --text-file docs/requests/2026-12-08/hebi-robotics-h-series-actuator.txt --company 'HEBI Robotics' --tag gri-3d-permission"
+    },
+    {
+      "maker": "Petoi",
+      "channel": "github_issue",
+      "contact_url": "https://github.com/PetoiCamp/ros_opencat/issues",
+      "contact_evidence": "Official maker org repo (PetoiCamp/ros_opencat, MIT root licence, issues enabled); support@petoi.com on petoi.com/pages/contact-us as email fallback.",
+      "slugs": [
+        "petoi-bittle-x-v2-robot-dog"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/petoi-bittle-x-v2-robot-dog"
+      ],
+      "question": "Do the meshes in bittle_description/meshes (MIT by the xacro generator author) fall under a licence allowing commercial display, and are they Bittle X V2?",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "repo": "PetoiCamp/ros_opencat",
+      "title": "Licence of bittle_description meshes and Bittle X (V2) match",
+      "issue_file": "docs/requests/2026-12-08/petoi-bittle-x-v2-robot-dog.issue.md",
+      "body_file": "docs/requests/2026-12-08/petoi-bittle-x-v2-robot-dog.issue-body.md",
+      "send_command": "gh issue create --repo PetoiCamp/ros_opencat --title 'Licence of bittle_description meshes and Bittle X (V2) match' --body-file docs/requests/2026-12-08/petoi-bittle-x-v2-robot-dog.issue-body.md",
+      "dry_run": "issue text only (gh issue create NOT run)"
+    },
+    {
+      "maker": "Yaskawa Motoman",
+      "channel": "github_issue",
+      "contact_url": "https://github.com/ros-industrial/motoman_experimental/issues",
+      "contact_evidence": "Community ROS-Industrial repo; MPX3500 package was added by Eric Marcil <eric.marcil@motoman.com> (PR #51). Issues enabled, 3 open, inactive since 2022. NOT a Yaskawa-owned repo; Yaskawa-Global/motoman_ros2_support_packages only has MPX1950.",
+      "slugs": [
+        "yaskawa-motoman-mpx3500"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/yaskawa-motoman-mpx3500"
+      ],
+      "question": "Which BSD terms/copyright holder cover motoman_mpx3500_support (root is Apache-2.0), and is the model the L-type or R-type?",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "flag": "SAME MAKER as 2026-12-03 email (info@motoman.com, AR1440/AR1440E/AR1730, unanswered). Task said to exclude makers already contacted: parent to decide whether to post or drop.",
+      "repo": "ros-industrial/motoman_experimental",
+      "title": "MPX3500 package: licence terms (BSD vs Apache-2.0) and L-type vs R-type",
+      "issue_file": "docs/requests/2026-12-08/yaskawa-motoman-mpx3500.issue.md",
+      "body_file": "docs/requests/2026-12-08/yaskawa-motoman-mpx3500.issue-body.md",
+      "send_command": "gh issue create --repo ros-industrial/motoman_experimental --title 'MPX3500 package: licence terms (BSD vs Apache-2.0) and L-type vs R-type' --body-file docs/requests/2026-12-08/yaskawa-motoman-mpx3500.issue-body.md",
+      "dry_run": "issue text only (gh issue create NOT run)"
+    },
+    {
+      "maker": "Orbbec",
+      "channel": "github_issue",
+      "contact_url": "https://github.com/orbbec/OrbbecSDK_ROS2/issues",
+      "contact_evidence": "Official maker org repo (orbbec/OrbbecSDK_ROS2, Apache-2.0), issues enabled, 30 open issues, last push 2026-11-21.",
+      "slugs": [
+        "orbbec-gemini-335",
+        "orbbec-gemini-336"
+      ],
+      "listing_urls": [
+        "https://globalrobotindex.com/en/robots/orbbec-gemini-335",
+        "https://globalrobotindex.com/en/robots/orbbec-gemini-336"
+      ],
+      "question": "Is xyz=\"-25 0 0\" on the left-IR visual in gemini_335_336.urdf.xacro a bug, and what is the intended origin?",
+      "state": "draft_not_sent",
+      "drafted_at": "2026-12-08T10:13:56+00:00",
+      "flag": "Geometry hold, not licence/identity: Apache-2.0 already clear. Lowest unlock value of the ten; swap for another if parent prefers.",
+      "repo": "orbbec/OrbbecSDK_ROS2",
+      "title": "gemini_335_336.urdf.xacro: left-IR visual origin xyz=\"-25 0 0\" (and 336 depth offset) / 左 IR 视觉原点 -25 疑似错误",
+      "issue_file": "docs/requests/2026-12-08/orbbec-gemini-335.issue.md",
+      "body_file": "docs/requests/2026-12-08/orbbec-gemini-335.issue-body.md",
+      "send_command": "gh issue create --repo orbbec/OrbbecSDK_ROS2 --title 'gemini_335_336.urdf.xacro: left-IR visual origin xyz=\"-25 0 0\" (and 336 depth offset) / 左 IR 视觉原点 -25 疑似错误' --body-file docs/requests/2026-12-08/orbbec-gemini-335.issue-body.md",
+      "dry_run": "issue text only (gh issue create NOT run)"
+    }
+  ]
+}
