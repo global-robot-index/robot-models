@@ -61106,6 +61106,105 @@
       "repository_search_complete": true,
       "owner_discovery_complete": true,
       "complete": true
+    },
+    {
+      "manufacturer": "DH-Robotics",
+      "pending_count": 19,
+      "queries": [
+        {
+          "kind": "repository_search",
+          "page": 6,
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22DH-Robotics%22+urdf+OR+%22DH-Robotics%22+description+OR+%22DH-Robotics%22+mjcf+OR+%22DH-Robotics%22+cad+OR+%22DH-Robotics%22+meshes&per_page=100&page=6",
+            "requested_at": "2026-12-08T18:03:12Z",
+            "status": 200,
+            "file": "responses/5018cce5c159c6a018af.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "23",
+              "x-ratelimit-reset": "1796753029",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"DH-Robotics\" type:org",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22DH-Robotics%22+type%3Aorg&per_page=100&page=1",
+            "requested_at": "2026-12-08T18:03:15Z",
+            "status": 200,
+            "file": "responses/c5acb5ba98c52d49fd99.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "22",
+              "x-ratelimit-reset": "1796753029",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"DH-Robotics\" type:user",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22DH-Robotics%22+type%3Auser&per_page=100&page=1",
+            "requested_at": "2026-12-08T18:03:17Z",
+            "status": 200,
+            "file": "responses/2bba486fed6809eb9426.json",
+            "sha256": "9cd8493199509fb5c126b6dcddfa6b1829e78bdd54005f7ce7cdb6ca7a253638",
+            "bytes": 1036,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "21",
+              "x-ratelimit-reset": "1796753029",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 1
+        }
+      ],
+      "owners": [
+        {
+          "owner": "DH-Robotics",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/DH-Robotics/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:03:18Z",
+              "status": 200,
+              "file": "responses/d5d604c109ac4b5186de.json",
+              "sha256": "cf116296fca13dcd7478cfbd1a9b5f6993fb502c0165d693b5c2203b331eb005",
+              "bytes": 5476,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4970",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [
+            {
+              "repository": "DH-Robotics/dh_gripper_ros",
+              "status": "tree_checked",
+              "geometry": true,
+              "pin": "f59f9c2f4bc8eb116448b1d798791424bf64e337"
+            }
+          ],
+          "complete": true
+        }
+      ],
+      "repositories": [],
+      "repository_search_complete": true,
+      "owner_discovery_complete": true,
+      "complete": true
     }
   ],
   "repositories": {
