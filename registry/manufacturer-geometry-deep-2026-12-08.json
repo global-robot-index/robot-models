@@ -2688,8 +2688,9 @@
         "DexRobot Co., Ltd."
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "dc85a0b54a7051470f0162c7df22a2a1c69cfaf1"
     },
     {
       "repository": "DexRobot/dexrobot_kinematics",
@@ -2697,8 +2698,9 @@
         "DexRobot Co., Ltd."
       ],
       "previous_status": "metadata_screened_no_geometry_signal",
-      "geometry": null,
-      "status": "pending"
+      "geometry": false,
+      "status": "tree_checked",
+      "pin": "28b7ab7ed2509030d3922340161001d1ea170fca"
     },
     {
       "repository": "DexRobot/dexrobot_urdf",
@@ -2706,8 +2708,9 @@
         "DexRobot Co., Ltd."
       ],
       "previous_status": "skipped_known_source_route",
-      "geometry": null,
-      "status": "pending"
+      "geometry": true,
+      "status": "tree_checked",
+      "pin": "eb5ecde3c71d5e88964d4bc37685bdaafea8e949"
     },
     {
       "repository": "DexRobot/gcm4dexrobot",
@@ -55122,6 +55125,1236 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "dexrobot/dexrobot_isaac": {
+      "repository": "DexRobot/dexrobot_isaac",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/DexRobot/dexrobot_isaac/commits/HEAD",
+          "requested_at": "2026-12-08T10:25:34Z",
+          "status": 200,
+          "file": "responses/6baa8b259515a88bad4c.json",
+          "sha256": "737510e2c5d67856db2a3dfeb87aaad34b430f64b82602ce57a2b03d738baa21",
+          "bytes": 104387,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4417",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/DexRobot/dexrobot_isaac/git/trees/dc85a0b54a7051470f0162c7df22a2a1c69cfaf1?recursive=1",
+          "requested_at": "2026-12-08T10:25:36Z",
+          "status": 200,
+          "file": "responses/359c67620ded6894fbed.json",
+          "sha256": "2ce40c198e262ee96ad211ff568c7d5807c670517c47d95cb322d3f43e330036",
+          "bytes": 61045,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4416",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "dc85a0b54a7051470f0162c7df22a2a1c69cfaf1",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 210,
+      "submodules": [
+        "assets/dexrobot_mujoco"
+      ],
+      "geometry_files": [
+        {
+          "path": "assets/mjcf/nv_ant.xml",
+          "git_blob": "fd5156cc82414a5b7ef082d6e7b41ce5eec0f28d",
+          "bytes": 5248
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/fetch/pick_and_place.xml",
+          "git_blob": "2af830eac31771c92859b3846eb1f35eb113fe04",
+          "bytes": 1568
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/fetch/push.xml",
+          "git_blob": "35d479600ce6c0e6478b374ba3faa7e5547cb217",
+          "bytes": 1255
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/fetch/reach.xml",
+          "git_blob": "218223455c464a83e9ee65b1eeebfc8e3d55c01a",
+          "bytes": 924
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/fetch/robot.xml",
+          "git_blob": "b627d4925d52565feb41ce9bb53d745ec5eb2e6c",
+          "bytes": 9584
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/fetch/shared.xml",
+          "git_blob": "feb42db6b6741ed80dd236b2bf8d7d0cd3c15e70",
+          "bytes": 4303
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/fetch/slide.xml",
+          "git_blob": "ed89398fa928bf14f90d2d22e4edb22fc4b2d885",
+          "bytes": 1341
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/egg.xml",
+          "git_blob": "7d0bd811ce2bf67b7971b1e7e018f501265ad48b",
+          "bytes": 834
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/manipulate_block.xml",
+          "git_blob": "ada60cc2c472f39425ad92c9b5636c3cee0718f8",
+          "bytes": 2326
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/manipulate_block_touch_sensors.xml",
+          "git_blob": "b649f102917eb404c7278c5e7588eea6f878a364",
+          "bytes": 2397
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/manipulate_egg.xml",
+          "git_blob": "5c3906a756d5ecb7e19e1074382698ce3fdc537c",
+          "bytes": 2318
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/manipulate_egg_touch_sensors.xml",
+          "git_blob": "73af83c0f5d485daac380ab60370b2b7fe361dbe",
+          "bytes": 2394
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/manipulate_pen.xml",
+          "git_blob": "144a7ea4606f53c3dbc1fc44c373c1a5638063a4",
+          "bytes": 2176
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/manipulate_pen_touch_sensors.xml",
+          "git_blob": "758839bfcb24c930dc11fe6ddb5bb72758115d07",
+          "bytes": 2252
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/pen.xml",
+          "git_blob": "c9e4b0ee93439300146c3b9111fd951cbde6622c",
+          "bytes": 1394
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/reach.xml",
+          "git_blob": "f4f0d0e0b031e1eccd3cc7d403fcbd4237aa5882",
+          "bytes": 1770
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/robot.xml",
+          "git_blob": "dbb9e43448e267d3c6198c94570c4e6ef5e1f2d1",
+          "bytes": 16788
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/robot_touch_sensors_92.xml",
+          "git_blob": "fa6d41c0a85266036fd78dfdf1b4d374ed2df36d",
+          "bytes": 32115
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/shadow_hand.xml",
+          "git_blob": "9f4b0b85ec36983e56ab0795aee63b3b9108e85c",
+          "bytes": 650
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/shared.xml",
+          "git_blob": "bf24cb379bbc8a44fa8249fa6d72b4d47712b027",
+          "bytes": 17419
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/shared_asset.xml",
+          "git_blob": "ec9a0b08b641fa520e4b09e8d8ff3772c2962ac7",
+          "bytes": 2070
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/hand/shared_touch_sensors_92.xml",
+          "git_blob": "472c84ccb7c3b1858aa6d83b67f764aadf1cdf0c",
+          "bytes": 9201
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/base_link_collision.stl",
+          "git_blob": "1ef459fd5bb63e2e5391b6166bc3231b37d07170",
+          "bytes": 236084
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/bellows_link_collision.stl",
+          "git_blob": "a7e5ab75ca42d597fc49d7913446ab7e6c2388f3",
+          "bytes": 1084
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/elbow_flex_link_collision.stl",
+          "git_blob": "b0eea0777a10b5aad2e9237c888883944492c42e",
+          "bytes": 48684
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/estop_link.stl",
+          "git_blob": "f6d1c72e85f9b028b8a6026278a1d99f1035f353",
+          "bytes": 386884
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/forearm_roll_link_collision.stl",
+          "git_blob": "fe468c540639d27015b8859a235bc10ce931ab8e",
+          "bytes": 50084
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/gripper_link.stl",
+          "git_blob": "8a1487401a6b3f85edd115fd76419851d0001a6f",
+          "bytes": 75384
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/head_pan_link_collision.stl",
+          "git_blob": "c77b5b187257f0ca97da05b5222d6115e01eff09",
+          "bytes": 105984
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/head_tilt_link_collision.stl",
+          "git_blob": "53c2ddc58c1d342df4f30deb56137bda68aedeed",
+          "bytes": 35384
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/l_wheel_link_collision.stl",
+          "git_blob": "5c1752487efc163453d32996e667e63713a6a398",
+          "bytes": 68684
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/laser_link.stl",
+          "git_blob": "fa4882fc9830423e8f0b623636c325f9154feba9",
+          "bytes": 355884
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/r_wheel_link_collision.stl",
+          "git_blob": "3742b24694f3bcf542254754f452eb316006b35b",
+          "bytes": 68684
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/shoulder_lift_link_collision.stl",
+          "git_blob": "c9aff0dda920b09c76639d737fbb6a3d83c29d10",
+          "bytes": 45384
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/shoulder_pan_link_collision.stl",
+          "git_blob": "ac17a943757561c9d0d5b381af2cbc24b8b8b4c4",
+          "bytes": 65684
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/torso_fixed_link.stl",
+          "git_blob": "7cf7fc147ebeae583d537a0a9842398921f8495f",
+          "bytes": 5884
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/torso_lift_link_collision.stl",
+          "git_blob": "4ce5fcf9c58c885b37dc012f6a539f3e89776006",
+          "bytes": 50084
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/upperarm_roll_link_collision.stl",
+          "git_blob": "120793232e41601320be52e298be450de59e3b5f",
+          "bytes": 49984
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/wrist_flex_link_collision.stl",
+          "git_blob": "3215d2e1de0f271dfdfc8abb2c00c47cafaabe45",
+          "bytes": 49784
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/fetch/wrist_roll_link_collision.stl",
+          "git_blob": "742bdd9197a34dadf2092b6062ebd18cf7ff9ab8",
+          "bytes": 26084
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/F1.stl",
+          "git_blob": "515d3c90169fb7b7a5ecb344bb63267d5352ad8c",
+          "bytes": 17084
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/F2.stl",
+          "git_blob": "7bc5e20e0687f593401d369224d6f36d78f37534",
+          "bytes": 22884
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/F3.stl",
+          "git_blob": "223f06f5bfb8af17e33c6fee5f0fa3d65c76d6bf",
+          "bytes": 54684
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/TH1_z.stl",
+          "git_blob": "400ee2d62567af07045150511539919e758c05eb",
+          "bytes": 6334
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/TH2_z.stl",
+          "git_blob": "5ace8388b9fad8fc9f4a30d25a00592a312864f1",
+          "bytes": 63184
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/TH3_z.stl",
+          "git_blob": "23485abc720951ef1ae56a72aa965e30c3ab8442",
+          "bytes": 21184
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/forearm_electric.stl",
+          "git_blob": "80f6f3da18910adf264507190fbb4d074a9da32f",
+          "bytes": 934534
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/forearm_electric_cvx.stl",
+          "git_blob": "3c30f57eaa99ae884a8c69d37401c8875ad3b712",
+          "bytes": 45384
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/knuckle.stl",
+          "git_blob": "4faedd75409416ac79c8481c067bddff06eac19c",
+          "bytes": 30184
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/lfmetacarpal.stl",
+          "git_blob": "535cf4dbca59590f813c6dcc8abbd10bc7810a3a",
+          "bytes": 75084
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/palm.stl",
+          "git_blob": "65e47eb65dad73dee839c05a7b1b2c285541defb",
+          "bytes": 347784
+        },
+        {
+          "path": "assets/mjcf/open_ai_assets/stls/hand/wrist.stl",
+          "git_blob": "420d5f9c678de1f13ace2fb50a9ba3531ab90194",
+          "bytes": 92784
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "LICENSE.txt"
+      ],
+      "readme_paths": [
+        "README.md",
+        "assets/README.md",
+        "dexhand_env/README.md",
+        "dexhand_env/cfg/physics/README.md",
+        "dexhand_env/tasks/README.md",
+        "examples/README.md"
+      ]
+    },
+    "dexrobot/dexrobot_kinematics": {
+      "repository": "DexRobot/dexrobot_kinematics",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/DexRobot/dexrobot_kinematics/commits/HEAD",
+          "requested_at": "2026-12-08T10:25:37Z",
+          "status": 200,
+          "file": "responses/446501f6ee9f668b322b.json",
+          "sha256": "09d1c36e9e9e500b0755956a1a7c4566c3769fb99d27753c557dfb98f6120b13",
+          "bytes": 11114,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4415",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/DexRobot/dexrobot_kinematics/git/trees/28b7ab7ed2509030d3922340161001d1ea170fca?recursive=1",
+          "requested_at": "2026-12-08T10:25:39Z",
+          "status": 200,
+          "file": "responses/e8244d75b0b7cdd4a95c.json",
+          "sha256": "9bcd3d2cf74f195644ec6f430bec0a3a021ef432b557f23f8f529537dc18e67a",
+          "bytes": 11926,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4414",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "28b7ab7ed2509030d3922340161001d1ea170fca",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 36,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "README_zh.md"
+      ]
+    },
+    "dexrobot/dexrobot_urdf": {
+      "repository": "DexRobot/dexrobot_urdf",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/DexRobot/dexrobot_urdf/commits/HEAD",
+          "requested_at": "2026-12-08T10:25:41Z",
+          "status": 200,
+          "file": "responses/c99cd02f12222631afc6.json",
+          "sha256": "874d8da399519fed4d6ce0ffaff200c894c6be552aa56944b25e5d8de345f83c",
+          "bytes": 27688,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4413",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/DexRobot/dexrobot_urdf/git/trees/eb5ecde3c71d5e88964d4bc37685bdaafea8e949?recursive=1",
+          "requested_at": "2026-12-08T10:25:42Z",
+          "status": 200,
+          "file": "responses/6f7fd5be46c5119d9689.json",
+          "sha256": "4aadf441be3b0bfbcdf3e96206198954f45452ea3ad7320da52362beaa3be393",
+          "bytes": 46790,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4412",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "eb5ecde3c71d5e88964d4bc37685bdaafea8e949",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 178,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "SW_models/dexhand021_left_simplified.STEP",
+          "git_blob": "a914cffdb57824bb46486efae8a57d7fc2e3f10a",
+          "bytes": 73617328
+        },
+        {
+          "path": "SW_models/dexhand021_right_simplified.STEP",
+          "git_blob": "b7c8955f7450e99ebadd541f57b528ef9eb5e431",
+          "bytes": 75491197
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_1.STL",
+          "git_blob": "019acf94c0e8ce1254eeb7ccfd4f79646d11d893",
+          "bytes": 792684
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_2.STL",
+          "git_blob": "b48a16cf1ef6e68214db5ae2f161b45078379d38",
+          "bytes": 503184
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_2_1.STL",
+          "git_blob": "944beeb8a788597bd82d6244f5224870b6d86d3a",
+          "bytes": 474884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_2_2.STL",
+          "git_blob": "9f02722beddf5bcc85afe03d6cb3a398acb203d8",
+          "bytes": 317584
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_3.STL",
+          "git_blob": "41995d2ddc6d7fadc6298cdba8caaf0354953ee2",
+          "bytes": 293884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_3_1.STL",
+          "git_blob": "11863c2c58b7bed374ce6565740d95a8de2bd21d",
+          "bytes": 371684
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_3_2.STL",
+          "git_blob": "7ede14c4990f9ef77c4a3a86490905e50563ee19",
+          "bytes": 53284
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_4.STL",
+          "git_blob": "20a51ff27cacf5f22936d3d30dc1f1af79646db4",
+          "bytes": 1356484
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_4_1.STL",
+          "git_blob": "82e89082d04966ea3439aa786d7c16126a744041",
+          "bytes": 236684
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link1_4_2.STL",
+          "git_blob": "0623e0fbfc0e05fd24058ca49434e2ac9adfc50d",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_1.STL",
+          "git_blob": "e42a2158b443471af27dc1a0ef08ea0d5b1efef6",
+          "bytes": 291184
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_2.STL",
+          "git_blob": "0d904a8738c01cd653f2692e5dfca39bbf687372",
+          "bytes": 523384
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_2_1.STL",
+          "git_blob": "be10caea47b15e8990138d5f31c004fb98cde83d",
+          "bytes": 697484
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_2_2.STL",
+          "git_blob": "5f914f892274b9edd79aa961a607c90162d260b7",
+          "bytes": 335384
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_3.STL",
+          "git_blob": "2838ce32c44f4b5bb46519208461167fe6ea1edd",
+          "bytes": 302484
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_3_1.STL",
+          "git_blob": "51166468b87118849d653e5a58835d41e528f3c0",
+          "bytes": 429884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_3_2.STL",
+          "git_blob": "cf1afa07f2759a220d734d0eaa016deea7130713",
+          "bytes": 53784
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_4.STL",
+          "git_blob": "885b549ac9be37a2fb027b069a145d64b7a230db",
+          "bytes": 1355884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_4_1.STL",
+          "git_blob": "0df385c59f7c6dd6654df6ef2d596dd6cf7a4a47",
+          "bytes": 327584
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link2_4_2.STL",
+          "git_blob": "28f16ad5bb946dde80e2f4fc26491a291fb11d33",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_1.STL",
+          "git_blob": "b86e56408820bb137c0b60059e4f3a0b0d8ccb16",
+          "bytes": 291184
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_2.STL",
+          "git_blob": "88233928edc32655c47a5fc50401807f28a6e68d",
+          "bytes": 523384
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_2_1.STL",
+          "git_blob": "4ad35598d9b99786d43506dc5019bb2bccbebb80",
+          "bytes": 697484
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_2_2.STL",
+          "git_blob": "d11370584b6e93a5ccbabc9d20c8df950e7ca80a",
+          "bytes": 335384
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_3.STL",
+          "git_blob": "911285b77a72baceebefc16f29d771a343350033",
+          "bytes": 302484
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_3_1.STL",
+          "git_blob": "88b41ce4c5fa21969ee945bef88f19282ceb7d32",
+          "bytes": 429884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_3_2.STL",
+          "git_blob": "930d77b345a2ec3f4d672540b51be1befffee3b3",
+          "bytes": 53784
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_4.STL",
+          "git_blob": "f2c0a21f3b771fb215bee463c255eaca8a685c18",
+          "bytes": 1355884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_4_1.STL",
+          "git_blob": "347b6881ebf8fe144140f34869327fb2b3096b9b",
+          "bytes": 327584
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link3_4_2.STL",
+          "git_blob": "02f3cd4f87b3a333bdfed4f99bda8d4a5fd597e3",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_1.STL",
+          "git_blob": "b3be522a613d23d06c0e5db74adfb88802ead30b",
+          "bytes": 291184
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_2.STL",
+          "git_blob": "4a5290a418372eedc8a20ed074e62dfa4289fbc3",
+          "bytes": 523384
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_2_1.STL",
+          "git_blob": "a6433d0aa7a88f1659e4367c7ec8803cd8a63c5f",
+          "bytes": 697484
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_2_2.STL",
+          "git_blob": "9eaa533ac8d459fdd6cbe8f5c4f0cd414156e05f",
+          "bytes": 335384
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_3.STL",
+          "git_blob": "0bf0c835e96ed926d782463f10a04c6738b6857a",
+          "bytes": 302484
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_3_1.STL",
+          "git_blob": "3d3fc15a3410bbe3d597f4edbb011a833299f664",
+          "bytes": 429884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_3_2.STL",
+          "git_blob": "498deeb4456efa62c0c989b0619112d857ab78bf",
+          "bytes": 53784
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_4.STL",
+          "git_blob": "5ea1826ac56d863678a2461554e49771e633b7ea",
+          "bytes": 1355884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_4_1.STL",
+          "git_blob": "02c3fc9afddc77fd1d49b1308867386021ff7066",
+          "bytes": 327584
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link4_4_2.STL",
+          "git_blob": "85e8ffd463f581a961fda3b4b844480a8f0a3ec3",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_1.STL",
+          "git_blob": "ec35b309d9d4ed6a100192a3737ac0eb6206996c",
+          "bytes": 291184
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_2.STL",
+          "git_blob": "d6a551ff8f1ceb49601088a05b04fea63513cd7c",
+          "bytes": 523384
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_2_1.STL",
+          "git_blob": "cc7c1878587114de27410634f733c5d371ea1089",
+          "bytes": 697484
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_2_2.STL",
+          "git_blob": "9203152f30d9e8e2c629233b497ee98bb2edb1d7",
+          "bytes": 335384
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_3.STL",
+          "git_blob": "086b3a7a3f591c2faecad1cbd03cd2ea54e0f51b",
+          "bytes": 302484
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_3_1.STL",
+          "git_blob": "b1558b53bf954e5392ad3b2c6379dc057774aa71",
+          "bytes": 429884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_3_2.STL",
+          "git_blob": "0fddfc7d8bdcf4f6a9c2724c552cd3e707a3d7e6",
+          "bytes": 53784
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_4.STL",
+          "git_blob": "275afe3a5e1c4e7bfb6ecb06023c92b80d0b40d8",
+          "bytes": 1355884
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_4_1.STL",
+          "git_blob": "149766332c9b632fa70aff88a3a2babf31bafd5e",
+          "bytes": 327584
+        },
+        {
+          "path": "meshes/dexhand021/l_f_link5_4_2.STL",
+          "git_blob": "c8a449f35e3f8fa5ff4db110eb7b2e0342dd8169",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/l_p_link0.STL",
+          "git_blob": "3721b6e2626f29a965c0d88dcd87a009cf328c7d",
+          "bytes": 4389584
+        },
+        {
+          "path": "meshes/dexhand021/l_p_link1.STL",
+          "git_blob": "1569dbd3a49935bf59a07a3f71281cd89f9db420",
+          "bytes": 134684
+        },
+        {
+          "path": "meshes/dexhand021/l_p_link2.STL",
+          "git_blob": "a8126b26ec83fa357b4bfc621cd720fe36e04142",
+          "bytes": 311484
+        },
+        {
+          "path": "meshes/dexhand021/l_p_link3.STL",
+          "git_blob": "ba2357f87b8e65d7fe4100eff7bf8d1d1f81a960",
+          "bytes": 1011184
+        },
+        {
+          "path": "meshes/dexhand021/l_p_link4.STL",
+          "git_blob": "88f1c5424fe8eee9baf858ca8a9af03de67aa29c",
+          "bytes": 439384
+        },
+        {
+          "path": "meshes/dexhand021/l_p_link5.STL",
+          "git_blob": "9bdde0b40ed9663f9f60131f7c9ce2a656bd1d19",
+          "bytes": 1442584
+        },
+        {
+          "path": "meshes/dexhand021/l_p_link6.STL",
+          "git_blob": "92c10e76188961ac90c87651e358ba3fa2cb017d",
+          "bytes": 358684
+        },
+        {
+          "path": "meshes/dexhand021/left_hand_base.STL",
+          "git_blob": "a8f351b22924e9a2f750267758b645305208fe6a",
+          "bytes": 3315834
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_1.STL",
+          "git_blob": "63e26ba327d032cf302fde21471cce383a654f15",
+          "bytes": 792684
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_2.STL",
+          "git_blob": "a633cc07d9198823402650a248dd8f9be6fb2dc6",
+          "bytes": 503184
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_2_1.STL",
+          "git_blob": "b8ecac6bcb0d1a1b9e454b806590a078a0f2964f",
+          "bytes": 474884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_2_2.STL",
+          "git_blob": "1ac82c79fd4a45f7f5817b111accd1bb5c8d6132",
+          "bytes": 317584
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_3.STL",
+          "git_blob": "c10734a34d5de5ea57cadb08ab6bb95399f67f74",
+          "bytes": 293884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_3_1.STL",
+          "git_blob": "b831d59a8313932e5256d39c7318cff269a7df8c",
+          "bytes": 371684
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_3_2.STL",
+          "git_blob": "7ef45050beb53f5895e54ff639f99637eb915b7d",
+          "bytes": 53284
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_4.STL",
+          "git_blob": "2a793c1805dd0bb418acda190fabc87c00415fe2",
+          "bytes": 1356484
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_4_1.STL",
+          "git_blob": "f21ffaa751fdd11b144a3a501de877c44247c91b",
+          "bytes": 236684
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link1_4_2.STL",
+          "git_blob": "2eede41cd9982a7ddd18d0c85f2203b757047d6a",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_1.STL",
+          "git_blob": "9ef78cd6b609294caa2987b940e3537305edf328",
+          "bytes": 291184
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_2.STL",
+          "git_blob": "797c08aa62843842aa11f08d119fdbf1fcb4741b",
+          "bytes": 523384
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_2_1.STL",
+          "git_blob": "a863d5a937b815e8c7a207feef601391fbc8bf6c",
+          "bytes": 697484
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_2_2.STL",
+          "git_blob": "9cef2b628c9a979bdd5e5296c92b90c4cd86660f",
+          "bytes": 335384
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_3.STL",
+          "git_blob": "bc6a6ae0d6f5df1934a230f085c7134d0698933d",
+          "bytes": 302484
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_3_1.STL",
+          "git_blob": "6dd7dcaba3f5dbae9a293d303c0b22fe1b4b0028",
+          "bytes": 429884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_3_2.STL",
+          "git_blob": "34ccca925684a323d716a89e36ff7537b4262fa8",
+          "bytes": 53784
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_4.STL",
+          "git_blob": "87ee82bb5b10fdae02d9c66e14402d72e932603c",
+          "bytes": 1355884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_4_1.STL",
+          "git_blob": "c7d135986289337f0ef44d0a2b8242efcc618505",
+          "bytes": 327584
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link2_4_2.STL",
+          "git_blob": "d4201f42cd78f7cfc2d10759cb99c7e6626aeaf0",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_1.STL",
+          "git_blob": "aa50d53dd8f2456dafd706a1ac69f86624039918",
+          "bytes": 291184
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_2.STL",
+          "git_blob": "11c10a7a082ee646a5669b8113f9bf09c8f6cd2c",
+          "bytes": 523384
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_2_1.STL",
+          "git_blob": "ae02b4a9f64be3f7984e64c77386fdb5c3dbe8fb",
+          "bytes": 697484
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_2_2.STL",
+          "git_blob": "e6008869f9baed6fc38e0533c59285c371ae1134",
+          "bytes": 335384
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_3.STL",
+          "git_blob": "20b1cd6e2e570c01799034e6bdc4ecac36bfeab8",
+          "bytes": 302484
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_3_1.STL",
+          "git_blob": "b58776782c1477f023630ca4348beddc2d64b674",
+          "bytes": 429884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_3_2.STL",
+          "git_blob": "8e3b30fb15cc78a46b39fa8f3ebb71b9a7a3ba11",
+          "bytes": 53784
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_4.STL",
+          "git_blob": "53220e9a32ddcfe0105229c9cf959c22511aa55e",
+          "bytes": 1355884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_4_1.STL",
+          "git_blob": "f8e40b359c41110d1e0e6451d200e45bd1a16063",
+          "bytes": 327584
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link3_4_2.STL",
+          "git_blob": "7ff8e9a428a8f2aa59d24572074ae9b1b67798cb",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_1.STL",
+          "git_blob": "058cab5af407e20ebfdcbbdc5546d3e7e0710542",
+          "bytes": 291184
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_2.STL",
+          "git_blob": "cbdb7f333dcfe833ff7cef768f052eb9c4fc4db8",
+          "bytes": 523384
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_2_1.STL",
+          "git_blob": "6b8fbc4cba4b78803de6eb81514d5fd0a224281f",
+          "bytes": 697484
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_2_2.STL",
+          "git_blob": "ce12d0a73f902d5a62eb307b93b77b0403e344bd",
+          "bytes": 335384
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_3.STL",
+          "git_blob": "c094ecba286f32d0a2d6bd1b4e61a0549051abb0",
+          "bytes": 302484
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_3_1.STL",
+          "git_blob": "e2ad09c01cd51a7a4af0b46158a8bcc3cf539b85",
+          "bytes": 429884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_3_2.STL",
+          "git_blob": "63ef75f0233be8c9e13f64e07afa36e681b99d2c",
+          "bytes": 53784
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_4.STL",
+          "git_blob": "71672ab5297ba598e136d4d0f546afd7e6ab6e51",
+          "bytes": 1355884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_4_1.STL",
+          "git_blob": "d1c5fd9f969dece126179fb713485faf2ee16ea9",
+          "bytes": 327584
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link4_4_2.STL",
+          "git_blob": "0e7ca6aeb6553c33c0fba655a995c046be2593ef",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_1.STL",
+          "git_blob": "3a270886a33ccbc3a9c763921d261b893f0860a4",
+          "bytes": 291184
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_2.STL",
+          "git_blob": "7e5e94d24369768433b742a49e72996b296be71d",
+          "bytes": 523384
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_2_1.STL",
+          "git_blob": "9591ce307b7bb16c90191e317bfef8b3679a431d",
+          "bytes": 697484
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_2_2.STL",
+          "git_blob": "1d4d4766560e87be9d938028294e8e0805f7886c",
+          "bytes": 335384
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_3.STL",
+          "git_blob": "d6b95d965fa91018f17b4ea6151189b96e13e4fb",
+          "bytes": 302484
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_3_1.STL",
+          "git_blob": "11978c82fb4f1e732d686ae21a208ac2a1b6dde5",
+          "bytes": 429884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_3_2.STL",
+          "git_blob": "f6de73f53ac8d769f2af6f1fd00f9b8f799dbc75",
+          "bytes": 53784
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_4.STL",
+          "git_blob": "07826f2506aebe30251b0314878b7156c42c2b54",
+          "bytes": 1355884
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_4_1.STL",
+          "git_blob": "5849761553fee4f8d44d5e106fc68ae6670058d5",
+          "bytes": 327584
+        },
+        {
+          "path": "meshes/dexhand021/r_f_link5_4_2.STL",
+          "git_blob": "e552cdc733e4a19690a1408f20f741f5395b5bd5",
+          "bytes": 271284
+        },
+        {
+          "path": "meshes/dexhand021/r_p_link0.STL",
+          "git_blob": "eccb3a995792bf39699101e6d0ac8c0c48d54f17",
+          "bytes": 636184
+        },
+        {
+          "path": "meshes/dexhand021/r_p_link1.STL",
+          "git_blob": "2483449069a2207f0343a62c439198c6cad8f149",
+          "bytes": 132084
+        },
+        {
+          "path": "meshes/dexhand021/r_p_link2.STL",
+          "git_blob": "61bb0d293ad4cb1a5d64dfbf27f126b098872536",
+          "bytes": 311584
+        },
+        {
+          "path": "meshes/dexhand021/r_p_link3.STL",
+          "git_blob": "3533ed8173010086809759793b8dc7de3599c6b5",
+          "bytes": 1009784
+        },
+        {
+          "path": "meshes/dexhand021/r_p_link4.STL",
+          "git_blob": "01c278a4985b6ca880a4bbf3ce2f3d439cb73ee6",
+          "bytes": 427984
+        },
+        {
+          "path": "meshes/dexhand021/r_p_link5.STL",
+          "git_blob": "5e4bdcb82592409eb37c0f1839443bcb76f250d9",
+          "bytes": 1443584
+        },
+        {
+          "path": "meshes/dexhand021/r_p_link6.STL",
+          "git_blob": "f15f7e78bb67d25489c556efab4ea9ef15e96561",
+          "bytes": 357284
+        },
+        {
+          "path": "meshes/dexhand021/right_hand_base.STL",
+          "git_blob": "9db2faa055b5724379ded5f59745ab6d0afd3fe7",
+          "bytes": 3321734
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link1_1.STL",
+          "git_blob": "11af2572ec7a73cf5b7debd794cde1baa6b6c485",
+          "bytes": 178484
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link1_2.STL",
+          "git_blob": "a2dc8fc9ed626054c179ac78a0c14e0f953c30c5",
+          "bytes": 688484
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link1_3.STL",
+          "git_blob": "f9ef247dd7b70e2badb4c8ed63b1249c8c3adc49",
+          "bytes": 406384
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link1_4.STL",
+          "git_blob": "59e8b9e047dd4a9a2312f07c241f69d68e9a4095",
+          "bytes": 570934
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link2_1.STL",
+          "git_blob": "163b675398d97a43e6bf44992b607db0ce1850a3",
+          "bytes": 232184
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link2_2.STL",
+          "git_blob": "b475ba1fbbc072bb91009b7fe086c30c59ad832c",
+          "bytes": 832984
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link2_3.STL",
+          "git_blob": "2f2e00c22b0e0ada09c7eafbea264b046f4e78be",
+          "bytes": 406384
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link2_4.STL",
+          "git_blob": "9ebf74fe5beeb0e38caa9b50cbc2415d94ea6804",
+          "bytes": 570934
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link3_1.STL",
+          "git_blob": "5af257eccba679453ec9c455794d6e3987a76f4f",
+          "bytes": 232284
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link3_2.STL",
+          "git_blob": "e5bce5f5985cbb3d69b5b57bad40701497457289",
+          "bytes": 832984
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link3_3.STL",
+          "git_blob": "c759bd37606dadd0a27969dc878a74ccebc64dcd",
+          "bytes": 406384
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link3_4.STL",
+          "git_blob": "7707004fc98e40b7a154547f33bfae35b795f79c",
+          "bytes": 570934
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link4_1.STL",
+          "git_blob": "dd8a0f7f8a64e505fa1c51dd1e57db1093727b77",
+          "bytes": 232284
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link4_2.STL",
+          "git_blob": "989937827c9e575f58904eeba777bf52ed615bef",
+          "bytes": 832984
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link4_3.STL",
+          "git_blob": "fde5845b7f4945985de27fd6ec9dc54e68538c0d",
+          "bytes": 406384
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link4_4.STL",
+          "git_blob": "ed75b24423e6adeaab301c6553c4d521b99179c8",
+          "bytes": 570934
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link5_1.STL",
+          "git_blob": "7d2a41a9e1f8ac8633bd680bd8bdc8f2e6365308",
+          "bytes": 231284
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link5_2.STL",
+          "git_blob": "191f32ef3ebcf705e7f7d31a4f26d308747916ea",
+          "bytes": 832984
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link5_3.STL",
+          "git_blob": "1b8093af7c74c2ea342fceceb5db1b2e74205f75",
+          "bytes": 406384
+        },
+        {
+          "path": "meshes/dexhand021_simplified/l_f_link5_4.STL",
+          "git_blob": "f4548dbd1358a0e5a9d49230ca08411da77cc8f0",
+          "bytes": 570934
+        },
+        {
+          "path": "meshes/dexhand021_simplified/left_hand_base.STL",
+          "git_blob": "a8f351b22924e9a2f750267758b645305208fe6a",
+          "bytes": 3315834
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link1_1.STL",
+          "git_blob": "13f68bf57673d981be5ddf9697282eca0d0422f5",
+          "bytes": 178384
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link1_2.STL",
+          "git_blob": "c4c8fed8ae894f3432992fdd4f4af8bce2b6a242",
+          "bytes": 689884
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link1_3.STL",
+          "git_blob": "0db6397da01e69e6b6540c51638777030d0b7f4c",
+          "bytes": 411184
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link1_4.STL",
+          "git_blob": "54d2b4030c4a845935f3e0f2d92cd5e6912646ed",
+          "bytes": 572534
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link2_1.STL",
+          "git_blob": "f98e5c843bba83b561c902eb6b2fa5b7cb4213c5",
+          "bytes": 231484
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link2_2.STL",
+          "git_blob": "9acdf35850d246f76849c22a9b56d954ba9465bf",
+          "bytes": 830884
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link2_3.STL",
+          "git_blob": "94eb576d561ddedc6eed87be74da32978cf2aef0",
+          "bytes": 411184
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link2_4.STL",
+          "git_blob": "d84383e0f03eeadd86f3eef3b018ee78c58e7c1e",
+          "bytes": 572534
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link3_1.STL",
+          "git_blob": "34b3fa3a884156e118f560876baeb0998cc81993",
+          "bytes": 232384
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link3_2.STL",
+          "git_blob": "a2e3348f4363052ce1c52a20ee9e412263909d00",
+          "bytes": 830884
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link3_3.STL",
+          "git_blob": "f505e697de3d6064b08044d41c186ea78524860f",
+          "bytes": 411184
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link3_4.STL",
+          "git_blob": "40cf34197fee8c882c560e4ce5e4211f679b5025",
+          "bytes": 572534
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link4_1.STL",
+          "git_blob": "a6578143df91605b6da203097d9f5ecc44ad7353",
+          "bytes": 232384
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link4_2.STL",
+          "git_blob": "a623da4731ff477b23bbaa68f7861628283f77fe",
+          "bytes": 830884
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link4_3.STL",
+          "git_blob": "f8346c098e3d64f141e1d17ad38dc71f75822195",
+          "bytes": 411184
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link4_4.STL",
+          "git_blob": "38521613aad602fb28fc85e4d6b4eaa61fd62557",
+          "bytes": 572534
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link5_1.STL",
+          "git_blob": "33b4dd0afd3ae7a623c62aa3fa33b027f153e84e",
+          "bytes": 231484
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link5_2.STL",
+          "git_blob": "ff36f9f00b770949f755f64e29648d8a9e2d4956",
+          "bytes": 830884
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link5_3.STL",
+          "git_blob": "b869d06d7ffe43e73f3eb14e8bd5a43691385731",
+          "bytes": 411184
+        },
+        {
+          "path": "meshes/dexhand021_simplified/r_f_link5_4.STL",
+          "git_blob": "8d29bfa57bae404a34045db6ee4cd7ffea83cba8",
+          "bytes": 572534
+        },
+        {
+          "path": "meshes/dexhand021_simplified/right_hand_base.STL",
+          "git_blob": "9db2faa055b5724379ded5f59745ab6d0afd3fe7",
+          "bytes": 3321734
+        },
+        {
+          "path": "urdf/dexhand021_left.urdf",
+          "git_blob": "f7c268f8322eb56c9131b2c3cd05d2946c7a2e1a",
+          "bytes": 69607
+        },
+        {
+          "path": "urdf/dexhand021_left_simplified.urdf",
+          "git_blob": "9129842740e77f7c08c649fad534c3e7cafcb9b0",
+          "bytes": 32458
+        },
+        {
+          "path": "urdf/dexhand021_right.urdf",
+          "git_blob": "b1a4bf1fdf0b5e8ef225682c53fda2fdbabc5914",
+          "bytes": 69511
+        },
+        {
+          "path": "urdf/dexhand021_right_simplified.urdf",
+          "git_blob": "60be91fc42b4a7e07fe2e7d98598eeb85245cfd7",
+          "bytes": 32381
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "README_zh.md"
+      ]
     }
   },
   "candidates": [
@@ -55386,6 +56619,927 @@
         "licence": "Archive package declares unspecified BSD with TODO author/maintainer; no full licence/copyright notice. Only repository licence is under unrelated lerobot SDK. Commercial asset licence not established.",
         "variant": "Maker folder and archive explicitly RMG22-65; internal name RMG65. Exact physical variant/completeness still requires evidence review; no eligibility claimed."
       }
+    },
+    {
+      "slug": "yaskawa-motoman-hc10-for-welding",
+      "name": "HC10 for Welding",
+      "manufacturer": "Yaskawa Motoman",
+      "repository": "Yaskawa-Global/motoman_ros2_support_packages",
+      "pin": "a77f186048bd3c35fc3bb5142f9d9270dbebe69f",
+      "paths": [
+        "motoman_hc10_support/meshes/hc10/collision/base_link.stl",
+        "motoman_hc10_support/meshes/hc10/collision/link_1.stl",
+        "motoman_hc10_support/meshes/hc10/collision/link_2.stl",
+        "motoman_hc10_support/meshes/hc10/collision/link_3.stl",
+        "motoman_hc10_support/meshes/hc10/collision/link_4.stl",
+        "motoman_hc10_support/meshes/hc10/collision/link_5.stl",
+        "motoman_hc10_support/meshes/hc10/collision/link_6.stl",
+        "motoman_hc10_support/meshes/hc10/visual/base_link.dae",
+        "motoman_hc10_support/meshes/hc10/visual/link_1.dae",
+        "motoman_hc10_support/meshes/hc10/visual/link_2.dae",
+        "motoman_hc10_support/meshes/hc10/visual/link_3.dae",
+        "motoman_hc10_support/meshes/hc10/visual/link_4.dae",
+        "motoman_hc10_support/meshes/hc10/visual/link_5.dae",
+        "motoman_hc10_support/meshes/hc10/visual/link_6.dae",
+        "motoman_hc10_support/meshes/hc10dt/collision/link_6.stl",
+        "motoman_hc10_support/meshes/hc10dt/visual/link_6.dae",
+        "motoman_hc10_support/meshes/hc10dt_b10/collision/base_link.stl",
+        "motoman_hc10_support/meshes/hc10dt_b10/collision/link_1.stl",
+        "motoman_hc10_support/meshes/hc10dt_b10/collision/link_2.stl",
+        "motoman_hc10_support/meshes/hc10dt_b10/collision/link_3.stl",
+        "motoman_hc10_support/meshes/hc10dt_b10/collision/link_4.stl",
+        "motoman_hc10_support/meshes/hc10dt_b10/collision/link_5.stl",
+        "motoman_hc10_support/meshes/hc10dt_b10/collision/link_6.stl",
+        "motoman_hc10_support/meshes/hc10dt_b10/visual/base_link.dae",
+        "motoman_hc10_support/meshes/hc10dt_b10/visual/link_1.dae",
+        "motoman_hc10_support/meshes/hc10dt_b10/visual/link_2.dae",
+        "motoman_hc10_support/meshes/hc10dt_b10/visual/link_3.dae",
+        "motoman_hc10_support/meshes/hc10dt_b10/visual/link_4.dae",
+        "motoman_hc10_support/meshes/hc10dt_b10/visual/link_5.dae",
+        "motoman_hc10_support/meshes/hc10dt_b10/visual/link_6.dae",
+        "motoman_hc10_support/meshes/hc10dtp_b00/collision/link_6.stl",
+        "motoman_hc10_support/meshes/hc10dtp_b00/visual/link_6.dae",
+        "motoman_hc10_support/urdf/hc10.xacro",
+        "motoman_hc10_support/urdf/hc10_macro.xacro",
+        "motoman_hc10_support/urdf/hc10dt.xacro",
+        "motoman_hc10_support/urdf/hc10dt_b10.xacro",
+        "motoman_hc10_support/urdf/hc10dt_b10_macro.xacro",
+        "motoman_hc10_support/urdf/hc10dt_macro.xacro",
+        "motoman_hc10_support/urdf/hc10dtp_b00.xacro",
+        "motoman_hc10_support/urdf/hc10dtp_b00_macro.xacro"
+      ],
+      "status": "held_variant_identity",
+      "prior_hold": [],
+      "disposition": "HC10/HC20 base robot assets do not establish the exact for-welding configuration or its supplied end-effector. No welding-specific complete assembly established."
+    },
+    {
+      "slug": "yaskawa-motoman-hc20-for-welding",
+      "name": "HC20 for Welding",
+      "manufacturer": "Yaskawa Motoman",
+      "repository": "Yaskawa-Global/motoman_ros2_support_packages",
+      "pin": "a77f186048bd3c35fc3bb5142f9d9270dbebe69f",
+      "paths": [
+        "motoman_hc20_support/meshes/hc20dt/collision/base_link.stl",
+        "motoman_hc20_support/meshes/hc20dt/collision/link_1.stl",
+        "motoman_hc20_support/meshes/hc20dt/collision/link_2.stl",
+        "motoman_hc20_support/meshes/hc20dt/collision/link_3.stl",
+        "motoman_hc20_support/meshes/hc20dt/collision/link_4.stl",
+        "motoman_hc20_support/meshes/hc20dt/collision/link_5.stl",
+        "motoman_hc20_support/meshes/hc20dt/collision/link_6.stl",
+        "motoman_hc20_support/meshes/hc20dt/visual/base_link.dae",
+        "motoman_hc20_support/meshes/hc20dt/visual/link_1.dae",
+        "motoman_hc20_support/meshes/hc20dt/visual/link_2.dae",
+        "motoman_hc20_support/meshes/hc20dt/visual/link_3.dae",
+        "motoman_hc20_support/meshes/hc20dt/visual/link_4.dae",
+        "motoman_hc20_support/meshes/hc20dt/visual/link_5.dae",
+        "motoman_hc20_support/meshes/hc20dt/visual/link_6.dae",
+        "motoman_hc20_support/meshes/hc20dtp/collision/link_5.stl",
+        "motoman_hc20_support/meshes/hc20dtp/collision/link_6.stl",
+        "motoman_hc20_support/meshes/hc20dtp/visual/link_5.dae",
+        "motoman_hc20_support/meshes/hc20dtp/visual/link_6.dae",
+        "motoman_hc20_support/urdf/hc20dt.xacro",
+        "motoman_hc20_support/urdf/hc20dt_macro.xacro",
+        "motoman_hc20_support/urdf/hc20dtp.xacro",
+        "motoman_hc20_support/urdf/hc20dtp_macro.xacro",
+        "motoman_hc20_support/urdf/hc30pl.xacro",
+        "motoman_hc20_support/urdf/hc30pl_macro.xacro"
+      ],
+      "status": "held_variant_identity",
+      "prior_hold": [],
+      "disposition": "HC10/HC20 base robot assets do not establish the exact for-welding configuration or its supplied end-effector. No welding-specific complete assembly established."
+    },
+    {
+      "slug": "intel-realsense-d585-pro-series",
+      "name": "D585 Pro Series",
+      "manufacturer": "Intel RealSense",
+      "repository": "realsenseai/realsense-ros",
+      "pin": "960306819f45006ca3f903aa046bed32c509679a",
+      "paths": [
+        "realsense2_description/meshes/d585.stl",
+        "realsense2_description/urdf/_d585.urdf.xacro",
+        "realsense2_description/urdf/test_d585_camera.urdf.xacro"
+      ],
+      "status": "prior_hold_tree_only",
+      "prior_hold": [],
+      "prior_audit": "registry/post-robinw-bounded-audit-2026-12-06.json",
+      "disposition": "Same-pin D585 evaluation-case versus current Pro-series exterior mismatch remains."
+    },
+    {
+      "slug": "robstride-robstride-02-ip67",
+      "name": "RobStride 02 IP67",
+      "manufacturer": "Robstride",
+      "repository": "RobStride/Product_Information",
+      "pin": "0291af58c431e41a5acc32768c5f3e6bb2cea0f1",
+      "paths": [
+        "Product Literature/CAN2.0/RS02/RS02-ip67-20261013.stp",
+        "产品资料/CAN2.0/RS02/RS02-ip67-20261013.stp"
+      ],
+      "status": "prior_hold_tree_only",
+      "prior_hold": [],
+      "prior_audit": "registry/actuator-direct-source-audit-2026-12-06.json",
+      "disposition": "Previously hash-verified exact IP67 STEP, no commercial asset grant; tree refresh does not clear hold."
+    },
+    {
+      "slug": "linkerbot-linker-arm-h75",
+      "name": "Linker Arm H75",
+      "manufacturer": "LinkerBot",
+      "repository": "linker-bot/linkerbot-arm-python-sdk",
+      "pin": "a90d29fc9bfddf4fba6319d946b189b0f11e2a22",
+      "paths": [
+        "src/linkerbot_arm/arm/kinetix/urdf/h75__left.urdf",
+        "src/linkerbot_arm/arm/kinetix/urdf/h75__right.urdf"
+      ],
+      "status": "rejected_no_visual_geometry",
+      "prior_hold": [],
+      "disposition": "MIT-licensed kinematic URDF: nine links, zero visual or geometry elements; not a product exterior model.",
+      "receipts": [
+        {
+          "path": "LICENSE",
+          "sha256": "590c3890510275ad2f6bfcc03dac4e3261db2a0b7b997bab43fb94c563b35922",
+          "bytes": 1076,
+          "url": "https://raw.githubusercontent.com/linker-bot/linkerbot-arm-python-sdk/a90d29fc9bfddf4fba6319d946b189b0f11e2a22/LICENSE"
+        },
+        {
+          "path": "src/linkerbot_arm/arm/kinetix/urdf/p7__left.urdf",
+          "sha256": "233a0fd9e6ce53a5aca9001b77714598ae5d9d996b084546f5efc55230f7edce",
+          "bytes": 5331,
+          "url": "https://raw.githubusercontent.com/linker-bot/linkerbot-arm-python-sdk/a90d29fc9bfddf4fba6319d946b189b0f11e2a22/src/linkerbot_arm/arm/kinetix/urdf/p7__left.urdf"
+        },
+        {
+          "path": "src/linkerbot_arm/arm/kinetix/urdf/h75__left.urdf",
+          "sha256": "24ec50edfc3b3c6f592b603b2c35445d432ff4f3ccd192ba92cff068ed3dc73e",
+          "bytes": 4530,
+          "url": "https://raw.githubusercontent.com/linker-bot/linkerbot-arm-python-sdk/a90d29fc9bfddf4fba6319d946b189b0f11e2a22/src/linkerbot_arm/arm/kinetix/urdf/h75__left.urdf"
+        }
+      ]
+    },
+    {
+      "slug": "linkerbot-linker-arm-p7",
+      "name": "Linker Arm P7",
+      "manufacturer": "LinkerBot",
+      "repository": "linker-bot/linkerbot-arm-python-sdk",
+      "pin": "a90d29fc9bfddf4fba6319d946b189b0f11e2a22",
+      "paths": [
+        "src/linkerbot_arm/arm/kinetix/urdf/p7__left.urdf",
+        "src/linkerbot_arm/arm/kinetix/urdf/p7__right.urdf"
+      ],
+      "status": "rejected_no_visual_geometry",
+      "prior_hold": [],
+      "disposition": "MIT-licensed kinematic URDF: nine links, zero visual or geometry elements; not a product exterior model.",
+      "receipts": [
+        {
+          "path": "LICENSE",
+          "sha256": "590c3890510275ad2f6bfcc03dac4e3261db2a0b7b997bab43fb94c563b35922",
+          "bytes": 1076,
+          "url": "https://raw.githubusercontent.com/linker-bot/linkerbot-arm-python-sdk/a90d29fc9bfddf4fba6319d946b189b0f11e2a22/LICENSE"
+        },
+        {
+          "path": "src/linkerbot_arm/arm/kinetix/urdf/p7__left.urdf",
+          "sha256": "233a0fd9e6ce53a5aca9001b77714598ae5d9d996b084546f5efc55230f7edce",
+          "bytes": 5331,
+          "url": "https://raw.githubusercontent.com/linker-bot/linkerbot-arm-python-sdk/a90d29fc9bfddf4fba6319d946b189b0f11e2a22/src/linkerbot_arm/arm/kinetix/urdf/p7__left.urdf"
+        },
+        {
+          "path": "src/linkerbot_arm/arm/kinetix/urdf/h75__left.urdf",
+          "sha256": "24ec50edfc3b3c6f592b603b2c35445d432ff4f3ccd192ba92cff068ed3dc73e",
+          "bytes": 4530,
+          "url": "https://raw.githubusercontent.com/linker-bot/linkerbot-arm-python-sdk/a90d29fc9bfddf4fba6319d946b189b0f11e2a22/src/linkerbot_arm/arm/kinetix/urdf/h75__left.urdf"
+        }
+      ]
+    },
+    {
+      "slug": "linkerbot-linker-arm-p7",
+      "name": "Linker Arm P7",
+      "manufacturer": "LinkerBot",
+      "repository": "linker-bot/linkerbot-python-sdk",
+      "pin": "927290b8e27f9e2df3cc5b0a0776c36e2fb5175e",
+      "paths": [
+        "src/linkerbot/arm/kinetix/urdf/p7__left.urdf",
+        "src/linkerbot/arm/kinetix/urdf/p7__right.urdf"
+      ],
+      "status": "rejected_no_visual_geometry",
+      "prior_hold": [],
+      "disposition": "Kinematic-only P7 descriptions; no visual geometry.",
+      "receipts": [
+        {
+          "path": "src/linkerbot/arm/kinetix/urdf/p7__left.urdf",
+          "sha256": "233a0fd9e6ce53a5aca9001b77714598ae5d9d996b084546f5efc55230f7edce",
+          "bytes": 5331,
+          "visuals": 0,
+          "geometry": 0
+        },
+        {
+          "path": "src/linkerbot/arm/kinetix/urdf/p7__right.urdf",
+          "sha256": "a6c2af46d36b427b5167b51698dc79b231882b2384b320e578595496d85c9ed6",
+          "bytes": 5356,
+          "visuals": 0,
+          "geometry": 0
+        }
+      ]
+    },
+    {
+      "slug": "dexrobot-dexhand021-concept-version",
+      "name": "DexHand021 Concept Version",
+      "manufacturer": "DexRobot Co., Ltd.",
+      "repository": "DexRobot/dexhand_sdk_cpp",
+      "pin": "9c59f7b7b52be9447289704d333cd0ec9a618f88",
+      "paths": [
+        "urdf-models/urdf-021/SW_models/dexhand021_left_simplified.STEP",
+        "urdf-models/urdf-021/SW_models/dexhand021_right_simplified.STEP",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link0.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link5.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link6.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/left_hand_base.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link0.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link5.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link6.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/right_hand_base.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link1_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link1_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link1_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link1_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link2_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link2_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link3_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link3_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link4_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link4_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link5_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link5_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link5_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link5_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/left_hand_base.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link1_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link1_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link1_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link1_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link2_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link2_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link3_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link3_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link4_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link4_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link5_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link5_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link5_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link5_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/right_hand_base.STL",
+        "urdf-models/urdf-021/urdf/dexhand021_left.urdf",
+        "urdf-models/urdf-021/urdf/dexhand021_left_simplified.urdf",
+        "urdf-models/urdf-021/urdf/dexhand021_right.urdf",
+        "urdf-models/urdf-021/urdf/dexhand021_right_simplified.urdf"
+      ],
+      "status": "held_variant_identity",
+      "prior_hold": [],
+      "prior_audit": "registry/arms-grippers-audit-2026-12-06.json",
+      "disposition": "dexhand021 and simplified identifiers do not establish Concept or retail S variant; known generic geometry maps to Mass Production."
+    },
+    {
+      "slug": "dexrobot-dexhand021-s",
+      "name": "DexHand021 S",
+      "manufacturer": "DexRobot Co., Ltd.",
+      "repository": "DexRobot/dexhand_sdk_cpp",
+      "pin": "9c59f7b7b52be9447289704d333cd0ec9a618f88",
+      "paths": [
+        "urdf-models/urdf-021/SW_models/dexhand021_left_simplified.STEP",
+        "urdf-models/urdf-021/SW_models/dexhand021_right_simplified.STEP",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link1_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link2_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link3_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link4_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_f_link5_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link0.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link5.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/l_p_link6.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/left_hand_base.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link1_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link2_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link3_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link4_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_f_link5_4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link0.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link5.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/r_p_link6.STL",
+        "urdf-models/urdf-021/meshes/dexhand021/right_hand_base.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link1_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link1_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link1_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link1_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link2_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link2_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link3_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link3_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link4_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link4_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link5_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link5_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link5_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/l_f_link5_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/left_hand_base.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link1_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link1_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link1_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link1_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link2_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link2_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link2_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link2_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link3_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link3_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link3_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link3_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link4_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link4_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link4_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link4_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link5_1.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link5_2.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link5_3.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/r_f_link5_4.STL",
+        "urdf-models/urdf-021/meshes/dexhand021_simplified/right_hand_base.STL",
+        "urdf-models/urdf-021/urdf/dexhand021_left.urdf",
+        "urdf-models/urdf-021/urdf/dexhand021_left_simplified.urdf",
+        "urdf-models/urdf-021/urdf/dexhand021_right.urdf",
+        "urdf-models/urdf-021/urdf/dexhand021_right_simplified.urdf"
+      ],
+      "status": "held_variant_identity",
+      "prior_hold": [],
+      "prior_audit": "registry/arms-grippers-audit-2026-12-06.json",
+      "disposition": "dexhand021 and simplified identifiers do not establish Concept or retail S variant; known generic geometry maps to Mass Production."
+    },
+    {
+      "slug": "dexrobot-dexhand021-concept-version",
+      "name": "DexHand021 Concept Version",
+      "manufacturer": "DexRobot Co., Ltd.",
+      "repository": "DexRobot/dexrobot_urdf",
+      "pin": "eb5ecde3c71d5e88964d4bc37685bdaafea8e949",
+      "paths": [
+        "SW_models/dexhand021_left_simplified.STEP",
+        "SW_models/dexhand021_right_simplified.STEP",
+        "meshes/dexhand021/l_f_link1_1.STL",
+        "meshes/dexhand021/l_f_link1_2.STL",
+        "meshes/dexhand021/l_f_link1_2_1.STL",
+        "meshes/dexhand021/l_f_link1_2_2.STL",
+        "meshes/dexhand021/l_f_link1_3.STL",
+        "meshes/dexhand021/l_f_link1_3_1.STL",
+        "meshes/dexhand021/l_f_link1_3_2.STL",
+        "meshes/dexhand021/l_f_link1_4.STL",
+        "meshes/dexhand021/l_f_link1_4_1.STL",
+        "meshes/dexhand021/l_f_link1_4_2.STL",
+        "meshes/dexhand021/l_f_link2_1.STL",
+        "meshes/dexhand021/l_f_link2_2.STL",
+        "meshes/dexhand021/l_f_link2_2_1.STL",
+        "meshes/dexhand021/l_f_link2_2_2.STL",
+        "meshes/dexhand021/l_f_link2_3.STL",
+        "meshes/dexhand021/l_f_link2_3_1.STL",
+        "meshes/dexhand021/l_f_link2_3_2.STL",
+        "meshes/dexhand021/l_f_link2_4.STL",
+        "meshes/dexhand021/l_f_link2_4_1.STL",
+        "meshes/dexhand021/l_f_link2_4_2.STL",
+        "meshes/dexhand021/l_f_link3_1.STL",
+        "meshes/dexhand021/l_f_link3_2.STL",
+        "meshes/dexhand021/l_f_link3_2_1.STL",
+        "meshes/dexhand021/l_f_link3_2_2.STL",
+        "meshes/dexhand021/l_f_link3_3.STL",
+        "meshes/dexhand021/l_f_link3_3_1.STL",
+        "meshes/dexhand021/l_f_link3_3_2.STL",
+        "meshes/dexhand021/l_f_link3_4.STL",
+        "meshes/dexhand021/l_f_link3_4_1.STL",
+        "meshes/dexhand021/l_f_link3_4_2.STL",
+        "meshes/dexhand021/l_f_link4_1.STL",
+        "meshes/dexhand021/l_f_link4_2.STL",
+        "meshes/dexhand021/l_f_link4_2_1.STL",
+        "meshes/dexhand021/l_f_link4_2_2.STL",
+        "meshes/dexhand021/l_f_link4_3.STL",
+        "meshes/dexhand021/l_f_link4_3_1.STL",
+        "meshes/dexhand021/l_f_link4_3_2.STL",
+        "meshes/dexhand021/l_f_link4_4.STL",
+        "meshes/dexhand021/l_f_link4_4_1.STL",
+        "meshes/dexhand021/l_f_link4_4_2.STL",
+        "meshes/dexhand021/l_f_link5_1.STL",
+        "meshes/dexhand021/l_f_link5_2.STL",
+        "meshes/dexhand021/l_f_link5_2_1.STL",
+        "meshes/dexhand021/l_f_link5_2_2.STL",
+        "meshes/dexhand021/l_f_link5_3.STL",
+        "meshes/dexhand021/l_f_link5_3_1.STL",
+        "meshes/dexhand021/l_f_link5_3_2.STL",
+        "meshes/dexhand021/l_f_link5_4.STL",
+        "meshes/dexhand021/l_f_link5_4_1.STL",
+        "meshes/dexhand021/l_f_link5_4_2.STL",
+        "meshes/dexhand021/l_p_link0.STL",
+        "meshes/dexhand021/l_p_link1.STL",
+        "meshes/dexhand021/l_p_link2.STL",
+        "meshes/dexhand021/l_p_link3.STL",
+        "meshes/dexhand021/l_p_link4.STL",
+        "meshes/dexhand021/l_p_link5.STL",
+        "meshes/dexhand021/l_p_link6.STL",
+        "meshes/dexhand021/left_hand_base.STL",
+        "meshes/dexhand021/r_f_link1_1.STL",
+        "meshes/dexhand021/r_f_link1_2.STL",
+        "meshes/dexhand021/r_f_link1_2_1.STL",
+        "meshes/dexhand021/r_f_link1_2_2.STL",
+        "meshes/dexhand021/r_f_link1_3.STL",
+        "meshes/dexhand021/r_f_link1_3_1.STL",
+        "meshes/dexhand021/r_f_link1_3_2.STL",
+        "meshes/dexhand021/r_f_link1_4.STL",
+        "meshes/dexhand021/r_f_link1_4_1.STL",
+        "meshes/dexhand021/r_f_link1_4_2.STL",
+        "meshes/dexhand021/r_f_link2_1.STL",
+        "meshes/dexhand021/r_f_link2_2.STL",
+        "meshes/dexhand021/r_f_link2_2_1.STL",
+        "meshes/dexhand021/r_f_link2_2_2.STL",
+        "meshes/dexhand021/r_f_link2_3.STL",
+        "meshes/dexhand021/r_f_link2_3_1.STL",
+        "meshes/dexhand021/r_f_link2_3_2.STL",
+        "meshes/dexhand021/r_f_link2_4.STL",
+        "meshes/dexhand021/r_f_link2_4_1.STL",
+        "meshes/dexhand021/r_f_link2_4_2.STL",
+        "meshes/dexhand021/r_f_link3_1.STL",
+        "meshes/dexhand021/r_f_link3_2.STL",
+        "meshes/dexhand021/r_f_link3_2_1.STL",
+        "meshes/dexhand021/r_f_link3_2_2.STL",
+        "meshes/dexhand021/r_f_link3_3.STL",
+        "meshes/dexhand021/r_f_link3_3_1.STL",
+        "meshes/dexhand021/r_f_link3_3_2.STL",
+        "meshes/dexhand021/r_f_link3_4.STL",
+        "meshes/dexhand021/r_f_link3_4_1.STL",
+        "meshes/dexhand021/r_f_link3_4_2.STL",
+        "meshes/dexhand021/r_f_link4_1.STL",
+        "meshes/dexhand021/r_f_link4_2.STL",
+        "meshes/dexhand021/r_f_link4_2_1.STL",
+        "meshes/dexhand021/r_f_link4_2_2.STL",
+        "meshes/dexhand021/r_f_link4_3.STL",
+        "meshes/dexhand021/r_f_link4_3_1.STL",
+        "meshes/dexhand021/r_f_link4_3_2.STL",
+        "meshes/dexhand021/r_f_link4_4.STL",
+        "meshes/dexhand021/r_f_link4_4_1.STL",
+        "meshes/dexhand021/r_f_link4_4_2.STL",
+        "meshes/dexhand021/r_f_link5_1.STL",
+        "meshes/dexhand021/r_f_link5_2.STL",
+        "meshes/dexhand021/r_f_link5_2_1.STL",
+        "meshes/dexhand021/r_f_link5_2_2.STL",
+        "meshes/dexhand021/r_f_link5_3.STL",
+        "meshes/dexhand021/r_f_link5_3_1.STL",
+        "meshes/dexhand021/r_f_link5_3_2.STL",
+        "meshes/dexhand021/r_f_link5_4.STL",
+        "meshes/dexhand021/r_f_link5_4_1.STL",
+        "meshes/dexhand021/r_f_link5_4_2.STL",
+        "meshes/dexhand021/r_p_link0.STL",
+        "meshes/dexhand021/r_p_link1.STL",
+        "meshes/dexhand021/r_p_link2.STL",
+        "meshes/dexhand021/r_p_link3.STL",
+        "meshes/dexhand021/r_p_link4.STL",
+        "meshes/dexhand021/r_p_link5.STL",
+        "meshes/dexhand021/r_p_link6.STL",
+        "meshes/dexhand021/right_hand_base.STL",
+        "meshes/dexhand021_simplified/l_f_link1_1.STL",
+        "meshes/dexhand021_simplified/l_f_link1_2.STL",
+        "meshes/dexhand021_simplified/l_f_link1_3.STL",
+        "meshes/dexhand021_simplified/l_f_link1_4.STL",
+        "meshes/dexhand021_simplified/l_f_link2_1.STL",
+        "meshes/dexhand021_simplified/l_f_link2_2.STL",
+        "meshes/dexhand021_simplified/l_f_link2_3.STL",
+        "meshes/dexhand021_simplified/l_f_link2_4.STL",
+        "meshes/dexhand021_simplified/l_f_link3_1.STL",
+        "meshes/dexhand021_simplified/l_f_link3_2.STL",
+        "meshes/dexhand021_simplified/l_f_link3_3.STL",
+        "meshes/dexhand021_simplified/l_f_link3_4.STL",
+        "meshes/dexhand021_simplified/l_f_link4_1.STL",
+        "meshes/dexhand021_simplified/l_f_link4_2.STL",
+        "meshes/dexhand021_simplified/l_f_link4_3.STL",
+        "meshes/dexhand021_simplified/l_f_link4_4.STL",
+        "meshes/dexhand021_simplified/l_f_link5_1.STL",
+        "meshes/dexhand021_simplified/l_f_link5_2.STL",
+        "meshes/dexhand021_simplified/l_f_link5_3.STL",
+        "meshes/dexhand021_simplified/l_f_link5_4.STL",
+        "meshes/dexhand021_simplified/left_hand_base.STL",
+        "meshes/dexhand021_simplified/r_f_link1_1.STL",
+        "meshes/dexhand021_simplified/r_f_link1_2.STL",
+        "meshes/dexhand021_simplified/r_f_link1_3.STL",
+        "meshes/dexhand021_simplified/r_f_link1_4.STL",
+        "meshes/dexhand021_simplified/r_f_link2_1.STL",
+        "meshes/dexhand021_simplified/r_f_link2_2.STL",
+        "meshes/dexhand021_simplified/r_f_link2_3.STL",
+        "meshes/dexhand021_simplified/r_f_link2_4.STL",
+        "meshes/dexhand021_simplified/r_f_link3_1.STL",
+        "meshes/dexhand021_simplified/r_f_link3_2.STL",
+        "meshes/dexhand021_simplified/r_f_link3_3.STL",
+        "meshes/dexhand021_simplified/r_f_link3_4.STL",
+        "meshes/dexhand021_simplified/r_f_link4_1.STL",
+        "meshes/dexhand021_simplified/r_f_link4_2.STL",
+        "meshes/dexhand021_simplified/r_f_link4_3.STL",
+        "meshes/dexhand021_simplified/r_f_link4_4.STL",
+        "meshes/dexhand021_simplified/r_f_link5_1.STL",
+        "meshes/dexhand021_simplified/r_f_link5_2.STL",
+        "meshes/dexhand021_simplified/r_f_link5_3.STL",
+        "meshes/dexhand021_simplified/r_f_link5_4.STL",
+        "meshes/dexhand021_simplified/right_hand_base.STL",
+        "urdf/dexhand021_left.urdf",
+        "urdf/dexhand021_left_simplified.urdf",
+        "urdf/dexhand021_right.urdf",
+        "urdf/dexhand021_right_simplified.urdf"
+      ],
+      "status": "needs_verification",
+      "prior_hold": []
+    },
+    {
+      "slug": "dexrobot-dexhand021-s",
+      "name": "DexHand021 S",
+      "manufacturer": "DexRobot Co., Ltd.",
+      "repository": "DexRobot/dexrobot_urdf",
+      "pin": "eb5ecde3c71d5e88964d4bc37685bdaafea8e949",
+      "paths": [
+        "SW_models/dexhand021_left_simplified.STEP",
+        "SW_models/dexhand021_right_simplified.STEP",
+        "meshes/dexhand021/l_f_link1_1.STL",
+        "meshes/dexhand021/l_f_link1_2.STL",
+        "meshes/dexhand021/l_f_link1_2_1.STL",
+        "meshes/dexhand021/l_f_link1_2_2.STL",
+        "meshes/dexhand021/l_f_link1_3.STL",
+        "meshes/dexhand021/l_f_link1_3_1.STL",
+        "meshes/dexhand021/l_f_link1_3_2.STL",
+        "meshes/dexhand021/l_f_link1_4.STL",
+        "meshes/dexhand021/l_f_link1_4_1.STL",
+        "meshes/dexhand021/l_f_link1_4_2.STL",
+        "meshes/dexhand021/l_f_link2_1.STL",
+        "meshes/dexhand021/l_f_link2_2.STL",
+        "meshes/dexhand021/l_f_link2_2_1.STL",
+        "meshes/dexhand021/l_f_link2_2_2.STL",
+        "meshes/dexhand021/l_f_link2_3.STL",
+        "meshes/dexhand021/l_f_link2_3_1.STL",
+        "meshes/dexhand021/l_f_link2_3_2.STL",
+        "meshes/dexhand021/l_f_link2_4.STL",
+        "meshes/dexhand021/l_f_link2_4_1.STL",
+        "meshes/dexhand021/l_f_link2_4_2.STL",
+        "meshes/dexhand021/l_f_link3_1.STL",
+        "meshes/dexhand021/l_f_link3_2.STL",
+        "meshes/dexhand021/l_f_link3_2_1.STL",
+        "meshes/dexhand021/l_f_link3_2_2.STL",
+        "meshes/dexhand021/l_f_link3_3.STL",
+        "meshes/dexhand021/l_f_link3_3_1.STL",
+        "meshes/dexhand021/l_f_link3_3_2.STL",
+        "meshes/dexhand021/l_f_link3_4.STL",
+        "meshes/dexhand021/l_f_link3_4_1.STL",
+        "meshes/dexhand021/l_f_link3_4_2.STL",
+        "meshes/dexhand021/l_f_link4_1.STL",
+        "meshes/dexhand021/l_f_link4_2.STL",
+        "meshes/dexhand021/l_f_link4_2_1.STL",
+        "meshes/dexhand021/l_f_link4_2_2.STL",
+        "meshes/dexhand021/l_f_link4_3.STL",
+        "meshes/dexhand021/l_f_link4_3_1.STL",
+        "meshes/dexhand021/l_f_link4_3_2.STL",
+        "meshes/dexhand021/l_f_link4_4.STL",
+        "meshes/dexhand021/l_f_link4_4_1.STL",
+        "meshes/dexhand021/l_f_link4_4_2.STL",
+        "meshes/dexhand021/l_f_link5_1.STL",
+        "meshes/dexhand021/l_f_link5_2.STL",
+        "meshes/dexhand021/l_f_link5_2_1.STL",
+        "meshes/dexhand021/l_f_link5_2_2.STL",
+        "meshes/dexhand021/l_f_link5_3.STL",
+        "meshes/dexhand021/l_f_link5_3_1.STL",
+        "meshes/dexhand021/l_f_link5_3_2.STL",
+        "meshes/dexhand021/l_f_link5_4.STL",
+        "meshes/dexhand021/l_f_link5_4_1.STL",
+        "meshes/dexhand021/l_f_link5_4_2.STL",
+        "meshes/dexhand021/l_p_link0.STL",
+        "meshes/dexhand021/l_p_link1.STL",
+        "meshes/dexhand021/l_p_link2.STL",
+        "meshes/dexhand021/l_p_link3.STL",
+        "meshes/dexhand021/l_p_link4.STL",
+        "meshes/dexhand021/l_p_link5.STL",
+        "meshes/dexhand021/l_p_link6.STL",
+        "meshes/dexhand021/left_hand_base.STL",
+        "meshes/dexhand021/r_f_link1_1.STL",
+        "meshes/dexhand021/r_f_link1_2.STL",
+        "meshes/dexhand021/r_f_link1_2_1.STL",
+        "meshes/dexhand021/r_f_link1_2_2.STL",
+        "meshes/dexhand021/r_f_link1_3.STL",
+        "meshes/dexhand021/r_f_link1_3_1.STL",
+        "meshes/dexhand021/r_f_link1_3_2.STL",
+        "meshes/dexhand021/r_f_link1_4.STL",
+        "meshes/dexhand021/r_f_link1_4_1.STL",
+        "meshes/dexhand021/r_f_link1_4_2.STL",
+        "meshes/dexhand021/r_f_link2_1.STL",
+        "meshes/dexhand021/r_f_link2_2.STL",
+        "meshes/dexhand021/r_f_link2_2_1.STL",
+        "meshes/dexhand021/r_f_link2_2_2.STL",
+        "meshes/dexhand021/r_f_link2_3.STL",
+        "meshes/dexhand021/r_f_link2_3_1.STL",
+        "meshes/dexhand021/r_f_link2_3_2.STL",
+        "meshes/dexhand021/r_f_link2_4.STL",
+        "meshes/dexhand021/r_f_link2_4_1.STL",
+        "meshes/dexhand021/r_f_link2_4_2.STL",
+        "meshes/dexhand021/r_f_link3_1.STL",
+        "meshes/dexhand021/r_f_link3_2.STL",
+        "meshes/dexhand021/r_f_link3_2_1.STL",
+        "meshes/dexhand021/r_f_link3_2_2.STL",
+        "meshes/dexhand021/r_f_link3_3.STL",
+        "meshes/dexhand021/r_f_link3_3_1.STL",
+        "meshes/dexhand021/r_f_link3_3_2.STL",
+        "meshes/dexhand021/r_f_link3_4.STL",
+        "meshes/dexhand021/r_f_link3_4_1.STL",
+        "meshes/dexhand021/r_f_link3_4_2.STL",
+        "meshes/dexhand021/r_f_link4_1.STL",
+        "meshes/dexhand021/r_f_link4_2.STL",
+        "meshes/dexhand021/r_f_link4_2_1.STL",
+        "meshes/dexhand021/r_f_link4_2_2.STL",
+        "meshes/dexhand021/r_f_link4_3.STL",
+        "meshes/dexhand021/r_f_link4_3_1.STL",
+        "meshes/dexhand021/r_f_link4_3_2.STL",
+        "meshes/dexhand021/r_f_link4_4.STL",
+        "meshes/dexhand021/r_f_link4_4_1.STL",
+        "meshes/dexhand021/r_f_link4_4_2.STL",
+        "meshes/dexhand021/r_f_link5_1.STL",
+        "meshes/dexhand021/r_f_link5_2.STL",
+        "meshes/dexhand021/r_f_link5_2_1.STL",
+        "meshes/dexhand021/r_f_link5_2_2.STL",
+        "meshes/dexhand021/r_f_link5_3.STL",
+        "meshes/dexhand021/r_f_link5_3_1.STL",
+        "meshes/dexhand021/r_f_link5_3_2.STL",
+        "meshes/dexhand021/r_f_link5_4.STL",
+        "meshes/dexhand021/r_f_link5_4_1.STL",
+        "meshes/dexhand021/r_f_link5_4_2.STL",
+        "meshes/dexhand021/r_p_link0.STL",
+        "meshes/dexhand021/r_p_link1.STL",
+        "meshes/dexhand021/r_p_link2.STL",
+        "meshes/dexhand021/r_p_link3.STL",
+        "meshes/dexhand021/r_p_link4.STL",
+        "meshes/dexhand021/r_p_link5.STL",
+        "meshes/dexhand021/r_p_link6.STL",
+        "meshes/dexhand021/right_hand_base.STL",
+        "meshes/dexhand021_simplified/l_f_link1_1.STL",
+        "meshes/dexhand021_simplified/l_f_link1_2.STL",
+        "meshes/dexhand021_simplified/l_f_link1_3.STL",
+        "meshes/dexhand021_simplified/l_f_link1_4.STL",
+        "meshes/dexhand021_simplified/l_f_link2_1.STL",
+        "meshes/dexhand021_simplified/l_f_link2_2.STL",
+        "meshes/dexhand021_simplified/l_f_link2_3.STL",
+        "meshes/dexhand021_simplified/l_f_link2_4.STL",
+        "meshes/dexhand021_simplified/l_f_link3_1.STL",
+        "meshes/dexhand021_simplified/l_f_link3_2.STL",
+        "meshes/dexhand021_simplified/l_f_link3_3.STL",
+        "meshes/dexhand021_simplified/l_f_link3_4.STL",
+        "meshes/dexhand021_simplified/l_f_link4_1.STL",
+        "meshes/dexhand021_simplified/l_f_link4_2.STL",
+        "meshes/dexhand021_simplified/l_f_link4_3.STL",
+        "meshes/dexhand021_simplified/l_f_link4_4.STL",
+        "meshes/dexhand021_simplified/l_f_link5_1.STL",
+        "meshes/dexhand021_simplified/l_f_link5_2.STL",
+        "meshes/dexhand021_simplified/l_f_link5_3.STL",
+        "meshes/dexhand021_simplified/l_f_link5_4.STL",
+        "meshes/dexhand021_simplified/left_hand_base.STL",
+        "meshes/dexhand021_simplified/r_f_link1_1.STL",
+        "meshes/dexhand021_simplified/r_f_link1_2.STL",
+        "meshes/dexhand021_simplified/r_f_link1_3.STL",
+        "meshes/dexhand021_simplified/r_f_link1_4.STL",
+        "meshes/dexhand021_simplified/r_f_link2_1.STL",
+        "meshes/dexhand021_simplified/r_f_link2_2.STL",
+        "meshes/dexhand021_simplified/r_f_link2_3.STL",
+        "meshes/dexhand021_simplified/r_f_link2_4.STL",
+        "meshes/dexhand021_simplified/r_f_link3_1.STL",
+        "meshes/dexhand021_simplified/r_f_link3_2.STL",
+        "meshes/dexhand021_simplified/r_f_link3_3.STL",
+        "meshes/dexhand021_simplified/r_f_link3_4.STL",
+        "meshes/dexhand021_simplified/r_f_link4_1.STL",
+        "meshes/dexhand021_simplified/r_f_link4_2.STL",
+        "meshes/dexhand021_simplified/r_f_link4_3.STL",
+        "meshes/dexhand021_simplified/r_f_link4_4.STL",
+        "meshes/dexhand021_simplified/r_f_link5_1.STL",
+        "meshes/dexhand021_simplified/r_f_link5_2.STL",
+        "meshes/dexhand021_simplified/r_f_link5_3.STL",
+        "meshes/dexhand021_simplified/r_f_link5_4.STL",
+        "meshes/dexhand021_simplified/right_hand_base.STL",
+        "urdf/dexhand021_left.urdf",
+        "urdf/dexhand021_left_simplified.urdf",
+        "urdf/dexhand021_right.urdf",
+        "urdf/dexhand021_right_simplified.urdf"
+      ],
+      "status": "needs_verification",
+      "prior_hold": []
     }
   ],
   "passes": [
@@ -55466,6 +57620,19 @@
         "pending_tree_checks": 219,
         "errors": 1
       }
+    },
+    {
+      "label": "unknown_tree_pass",
+      "at": "2026-12-08T10:25:44Z",
+      "summary": {
+        "unknown_at_start": 485,
+        "processed": 269,
+        "resolved_yes": 61,
+        "resolved_no": 207,
+        "still_unknown": 217,
+        "pending_tree_checks": 216,
+        "errors": 1
+      }
     }
   ],
   "exclusions": {
@@ -55477,11 +57644,11 @@
   ],
   "summary": {
     "unknown_at_start": 485,
-    "processed": 266,
-    "resolved_yes": 59,
-    "resolved_no": 206,
-    "still_unknown": 220,
-    "pending_tree_checks": 219,
+    "processed": 269,
+    "resolved_yes": 61,
+    "resolved_no": 207,
+    "still_unknown": 217,
+    "pending_tree_checks": 216,
     "errors": 1
   }
 }
