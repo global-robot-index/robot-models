@@ -203098,6 +203098,131 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "victor29z/siasun-dual-arm-urdf": {
+      "repository": "victor29z/siasun-dual-arm-urdf",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/victor29z/siasun-dual-arm-urdf/commits/HEAD",
+          "requested_at": "2026-12-08T10:50:34Z",
+          "status": 200,
+          "file": "responses/0780063dcd10aa098bab.json",
+          "sha256": "24da0fbe9796607f55252b80900f498b7296072e46b454091b8b4b87a9f3e59b",
+          "bytes": 29011,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3976",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/victor29z/siasun-dual-arm-urdf/git/trees/7922d3c19f5fb469dcbd942950aabe843dedec5a?recursive=1",
+          "requested_at": "2026-12-08T10:50:36Z",
+          "status": 200,
+          "file": "responses/31d3a0092b48d07f8d61.json",
+          "sha256": "2f1d4dee67a49ce926c2c0bb383a76e04fc697a07d28fc19966e291de8daa14e",
+          "bytes": 8287,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3975",
+            "x-ratelimit-reset": "1796727585",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7922d3c19f5fb469dcbd942950aabe843dedec5a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 29,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/base_link.STL",
+          "git_blob": "330d8ed49eaf4ea00bbddd6be700da2fbee01235",
+          "bytes": 4192984
+        },
+        {
+          "path": "meshes/link-l1.STL",
+          "git_blob": "5c864eefa66127d48f544278978aad30f2f27385",
+          "bytes": 1975284
+        },
+        {
+          "path": "meshes/link-l2.STL",
+          "git_blob": "e68fa84352977230c31931ac4837710e3c02e608",
+          "bytes": 709384
+        },
+        {
+          "path": "meshes/link-l3.STL",
+          "git_blob": "26fbfbdec00e896099e118362c345f3c3719670d",
+          "bytes": 1648184
+        },
+        {
+          "path": "meshes/link-l4.STL",
+          "git_blob": "956e42df21168ac73e7e31bfeb1c8da6d1832df8",
+          "bytes": 1821484
+        },
+        {
+          "path": "meshes/link-l5.STL",
+          "git_blob": "3baf9ce82b500cafe59e1ec2225506e6b3cfdf1a",
+          "bytes": 1648184
+        },
+        {
+          "path": "meshes/link-l6.STL",
+          "git_blob": "4849e1cff7d0ef6578db8ca672a5a45efa4b7c23",
+          "bytes": 1800884
+        },
+        {
+          "path": "meshes/link-l7.STL",
+          "git_blob": "59e0c8d9ea820724646b5e24a2562028406e4e7e",
+          "bytes": 1196284
+        },
+        {
+          "path": "meshes/link-r1.STL",
+          "git_blob": "4a1ad19b86766563981d340ceec9d8a641ef5b98",
+          "bytes": 1926484
+        },
+        {
+          "path": "meshes/link-r2.STL",
+          "git_blob": "3cc2c736ffd9b457b36908bec3af440aea449b91",
+          "bytes": 733584
+        },
+        {
+          "path": "meshes/link-r3.STL",
+          "git_blob": "3ac7f31a01d6e2b9c9165ff481d6891028780b6d",
+          "bytes": 1643984
+        },
+        {
+          "path": "meshes/link-r4.STL",
+          "git_blob": "ccfcc5b8e8eaa3a25922257390c2abe2b485ae1e",
+          "bytes": 1817284
+        },
+        {
+          "path": "meshes/link-r5.STL",
+          "git_blob": "ce5b4f1e2c6d46611180cd769ed2e25d29970317",
+          "bytes": 1643984
+        },
+        {
+          "path": "meshes/link-r6.STL",
+          "git_blob": "6be69c6c9db66354d5c8dd66684693dcce5cc272",
+          "bytes": 1796684
+        },
+        {
+          "path": "meshes/link-r7.STL",
+          "git_blob": "9de5f04ea97673b7bbd2ab9ad4a6dae2b5b5f0a5",
+          "bytes": 1126984
+        },
+        {
+          "path": "urdf/srs-77dof.urdf",
+          "git_blob": "4fbe515bf76997bba1313bbff19ad82ad7e5cfd1",
+          "bytes": 20697
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -204488,6 +204613,19 @@
     {
       "label": "deeper_search_pass",
       "at": "2026-12-08T10:48:30Z",
+      "summary": {
+        "unknown_at_start": 485,
+        "processed": 485,
+        "resolved_yes": 116,
+        "resolved_no": 369,
+        "still_unknown": 0,
+        "pending_tree_checks": 0,
+        "errors": 0
+      }
+    },
+    {
+      "label": "deeper_search_pass",
+      "at": "2026-12-08T10:51:43Z",
       "summary": {
         "unknown_at_start": 485,
         "processed": 485,
@@ -209634,9 +209772,1857 @@
           }
         ],
         "repositories": []
+      },
+      {
+        "manufacturer": "ANSCER Robotics Americas",
+        "pending_count": 9,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"ANSCER Robotics Americas\" urdf OR \"ANSCER Robotics Americas\" description OR \"ANSCER Robotics Americas\" mjcf OR \"ANSCER Robotics Americas\" cad OR \"ANSCER Robotics Americas\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22ANSCER+Robotics+Americas%22+urdf+OR+%22ANSCER+Robotics+Americas%22+description+OR+%22ANSCER+Robotics+Americas%22+mjcf+OR+%22ANSCER+Robotics+Americas%22+cad+OR+%22ANSCER+Robotics+Americas%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:49:25Z",
+              "status": 200,
+              "file": "responses/8b71628ec02f03af2db2.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "29",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"ANSCER Robotics Americas\" urdf OR \"ANSCER Robotics Americas\" description OR \"ANSCER Robotics Americas\" mjcf OR \"ANSCER Robotics Americas\" cad OR \"ANSCER Robotics Americas\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22ANSCER+Robotics+Americas%22+urdf+OR+%22ANSCER+Robotics+Americas%22+description+OR+%22ANSCER+Robotics+Americas%22+mjcf+OR+%22ANSCER+Robotics+Americas%22+cad+OR+%22ANSCER+Robotics+Americas%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:49:28Z",
+              "status": 200,
+              "file": "responses/2dae0ed36a20f7a3ee85.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "28",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"ANSCER Robotics Americas\" urdf OR \"ANSCER Robotics Americas\" description OR \"ANSCER Robotics Americas\" mjcf OR \"ANSCER Robotics Americas\" cad OR \"ANSCER Robotics Americas\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22ANSCER+Robotics+Americas%22+urdf+OR+%22ANSCER+Robotics+Americas%22+description+OR+%22ANSCER+Robotics+Americas%22+mjcf+OR+%22ANSCER+Robotics+Americas%22+cad+OR+%22ANSCER+Robotics+Americas%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:49:30Z",
+              "status": 200,
+              "file": "responses/d3c6579c5318bcb2221a.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "27",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"ANSCER Robotics Americas\" urdf OR \"ANSCER Robotics Americas\" description OR \"ANSCER Robotics Americas\" mjcf OR \"ANSCER Robotics Americas\" cad OR \"ANSCER Robotics Americas\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22ANSCER+Robotics+Americas%22+urdf+OR+%22ANSCER+Robotics+Americas%22+description+OR+%22ANSCER+Robotics+Americas%22+mjcf+OR+%22ANSCER+Robotics+Americas%22+cad+OR+%22ANSCER+Robotics+Americas%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:49:32Z",
+              "status": 200,
+              "file": "responses/dfcd24294f76268d9fa3.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "26",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"ANSCER Robotics Americas\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22ANSCER+Robotics+Americas%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:49:34Z",
+              "status": 200,
+              "file": "responses/e636cc9a47a20a427c09.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "25",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"ANSCER Robotics Americas\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22ANSCER+Robotics+Americas%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:49:37Z",
+              "status": 200,
+              "file": "responses/73a03565cf4d8a923934.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "24",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22ANSCER+Robotics+Americas%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-d6deed90c4717db68a04.json",
+              "sha256": "f61fd3ed6a63f7def080aeca4b85d94062c83094999413c9747f6fe9be46a201"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22ANSCER+Robotics+Americas%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-b934bdafc6b93149badf.json",
+              "sha256": "358c603314f03816725ee70d1c7ef7e66aba523568f8dbfe855d66442ee079fb"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": []
+      },
+      {
+        "manufacturer": "Beijing Huiwen Technology (Group) Co., Ltd.",
+        "pending_count": 9,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"Huiwen\" urdf OR \"Huiwen\" description OR \"Huiwen\" mjcf OR \"Huiwen\" cad OR \"Huiwen\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Huiwen%22+urdf+OR+%22Huiwen%22+description+OR+%22Huiwen%22+mjcf+OR+%22Huiwen%22+cad+OR+%22Huiwen%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:49:39Z",
+              "status": 200,
+              "file": "responses/a667964290d5999974c9.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "23",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"Huiwen\" urdf OR \"Huiwen\" description OR \"Huiwen\" mjcf OR \"Huiwen\" cad OR \"Huiwen\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Huiwen%22+urdf+OR+%22Huiwen%22+description+OR+%22Huiwen%22+mjcf+OR+%22Huiwen%22+cad+OR+%22Huiwen%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:49:41Z",
+              "status": 200,
+              "file": "responses/11709304afa897153d88.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "22",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"Huiwen\" urdf OR \"Huiwen\" description OR \"Huiwen\" mjcf OR \"Huiwen\" cad OR \"Huiwen\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Huiwen%22+urdf+OR+%22Huiwen%22+description+OR+%22Huiwen%22+mjcf+OR+%22Huiwen%22+cad+OR+%22Huiwen%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:49:43Z",
+              "status": 200,
+              "file": "responses/8fc6cb2bc50af1bbea22.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "21",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"Huiwen\" urdf OR \"Huiwen\" description OR \"Huiwen\" mjcf OR \"Huiwen\" cad OR \"Huiwen\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Huiwen%22+urdf+OR+%22Huiwen%22+description+OR+%22Huiwen%22+mjcf+OR+%22Huiwen%22+cad+OR+%22Huiwen%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:49:46Z",
+              "status": 200,
+              "file": "responses/a645b7f7749c1f2e842b.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "20",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Huiwen\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Huiwen%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:49:48Z",
+              "status": 200,
+              "file": "responses/4ef01063831a0326484c.json",
+              "sha256": "d1726ac43036b12bdc11e3cbe4a6d033e08473fdcfd8c51bc06878ba762e9c2d",
+              "bytes": 4032,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "19",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 4,
+            "owners": [
+              {
+                "login": "huiwenProject3",
+                "url": "https://github.com/huiwenProject3"
+              },
+              {
+                "login": "huiwenyang",
+                "url": "https://github.com/huiwenyang"
+              },
+              {
+                "login": "Huiwenjin",
+                "url": "https://github.com/Huiwenjin"
+              },
+              {
+                "login": "MA-CIT5940",
+                "url": "https://github.com/MA-CIT5940"
+              }
+            ]
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Huiwen\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Huiwen%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:49:50Z",
+              "status": 200,
+              "file": "responses/efbd8800dde895f425b1.json",
+              "sha256": "df0c5d8d02ae230df95043082ec243a6792f0f0544ac5d630662096548d25c99",
+              "bytes": 9614,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "18",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 501,
+            "owners": [
+              {
+                "login": "huiwen",
+                "url": "https://github.com/huiwen"
+              },
+              {
+                "login": "huiwenhan",
+                "url": "https://github.com/huiwenhan"
+              },
+              {
+                "login": "huiwenzhang",
+                "url": "https://github.com/huiwenzhang"
+              },
+              {
+                "login": "huiwenn",
+                "url": "https://github.com/huiwenn"
+              },
+              {
+                "login": "huiwenhw",
+                "url": "https://github.com/huiwenhw"
+              },
+              {
+                "login": "HuiwenChang",
+                "url": "https://github.com/HuiwenChang"
+              },
+              {
+                "login": "HuiwenShi",
+                "url": "https://github.com/HuiwenShi"
+              },
+              {
+                "login": "huiwengoh",
+                "url": "https://github.com/huiwengoh"
+              },
+              {
+                "login": "duanhuiwen",
+                "url": "https://github.com/duanhuiwen"
+              },
+              {
+                "login": "Huiwen-Tan",
+                "url": "https://github.com/Huiwen-Tan"
+              }
+            ]
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Huiwen%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-96826bfc58bd3bc4ba43.json",
+              "sha256": "063f68cd68d8cfe30cc7d3f1594c335a48f041bf3e5fa41f7242eb1068de86d9"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Huiwen%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-4c8843074fdfeeb84cf2.json",
+              "sha256": "2a7ce3eb2c5a4459106a2be19614d52ef54dfc52f67f333c3307addf1061acf2"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": []
+      },
+      {
+        "manufacturer": "Bluepath Robotics",
+        "pending_count": 9,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"Bluepath Robotics\" urdf OR \"Bluepath Robotics\" description OR \"Bluepath Robotics\" mjcf OR \"Bluepath Robotics\" cad OR \"Bluepath Robotics\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Bluepath+Robotics%22+urdf+OR+%22Bluepath+Robotics%22+description+OR+%22Bluepath+Robotics%22+mjcf+OR+%22Bluepath+Robotics%22+cad+OR+%22Bluepath+Robotics%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:49:52Z",
+              "status": 200,
+              "file": "responses/366ec9caa2ed83d6ed72.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "17",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"Bluepath Robotics\" urdf OR \"Bluepath Robotics\" description OR \"Bluepath Robotics\" mjcf OR \"Bluepath Robotics\" cad OR \"Bluepath Robotics\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Bluepath+Robotics%22+urdf+OR+%22Bluepath+Robotics%22+description+OR+%22Bluepath+Robotics%22+mjcf+OR+%22Bluepath+Robotics%22+cad+OR+%22Bluepath+Robotics%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:49:54Z",
+              "status": 200,
+              "file": "responses/5b79a98204f7cf84dfd3.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "16",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"Bluepath Robotics\" urdf OR \"Bluepath Robotics\" description OR \"Bluepath Robotics\" mjcf OR \"Bluepath Robotics\" cad OR \"Bluepath Robotics\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Bluepath+Robotics%22+urdf+OR+%22Bluepath+Robotics%22+description+OR+%22Bluepath+Robotics%22+mjcf+OR+%22Bluepath+Robotics%22+cad+OR+%22Bluepath+Robotics%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:49:57Z",
+              "status": 200,
+              "file": "responses/bdb7cd960a4261003b0a.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "15",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"Bluepath Robotics\" urdf OR \"Bluepath Robotics\" description OR \"Bluepath Robotics\" mjcf OR \"Bluepath Robotics\" cad OR \"Bluepath Robotics\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Bluepath+Robotics%22+urdf+OR+%22Bluepath+Robotics%22+description+OR+%22Bluepath+Robotics%22+mjcf+OR+%22Bluepath+Robotics%22+cad+OR+%22Bluepath+Robotics%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:49:59Z",
+              "status": 200,
+              "file": "responses/fee1152923ee7ebd9656.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "14",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Bluepath Robotics\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Bluepath+Robotics%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:50:01Z",
+              "status": 200,
+              "file": "responses/12c48c820690eed108af.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "13",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Bluepath Robotics\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Bluepath+Robotics%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:50:03Z",
+              "status": 200,
+              "file": "responses/d683a9630cd0b8eec584.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "12",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Bluepath+Robotics%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-cbf0151795aa6950c333.json",
+              "sha256": "8e977725a0a7036d03caa8f487840bdecc2f5ad4430735f137632c0be78d7a71"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Bluepath+Robotics%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-d8897f716be5afc5981c.json",
+              "sha256": "e848542198a6a00d3db02acedb1ba6e12264f236f7d11cd345ec0fdafc8d4040"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": []
+      },
+      {
+        "manufacturer": "Mushiny",
+        "pending_count": 9,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"Mushiny\" urdf OR \"Mushiny\" description OR \"Mushiny\" mjcf OR \"Mushiny\" cad OR \"Mushiny\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Mushiny%22+urdf+OR+%22Mushiny%22+description+OR+%22Mushiny%22+mjcf+OR+%22Mushiny%22+cad+OR+%22Mushiny%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:50:05Z",
+              "status": 200,
+              "file": "responses/02dde7d8d2a64065aef8.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "11",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"Mushiny\" urdf OR \"Mushiny\" description OR \"Mushiny\" mjcf OR \"Mushiny\" cad OR \"Mushiny\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Mushiny%22+urdf+OR+%22Mushiny%22+description+OR+%22Mushiny%22+mjcf+OR+%22Mushiny%22+cad+OR+%22Mushiny%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:50:10Z",
+              "status": 200,
+              "file": "responses/66a16c4163a2001fd317.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "10",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"Mushiny\" urdf OR \"Mushiny\" description OR \"Mushiny\" mjcf OR \"Mushiny\" cad OR \"Mushiny\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Mushiny%22+urdf+OR+%22Mushiny%22+description+OR+%22Mushiny%22+mjcf+OR+%22Mushiny%22+cad+OR+%22Mushiny%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:50:12Z",
+              "status": 200,
+              "file": "responses/e65de00ee0343d66c44e.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "9",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"Mushiny\" urdf OR \"Mushiny\" description OR \"Mushiny\" mjcf OR \"Mushiny\" cad OR \"Mushiny\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Mushiny%22+urdf+OR+%22Mushiny%22+description+OR+%22Mushiny%22+mjcf+OR+%22Mushiny%22+cad+OR+%22Mushiny%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:50:14Z",
+              "status": 200,
+              "file": "responses/423262e663b931f6d33a.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "8",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Mushiny\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Mushiny%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:50:17Z",
+              "status": 200,
+              "file": "responses/ab4c2c13508b06e24f83.json",
+              "sha256": "1ed360966274f5826d5a687f95b828766453d4d87972b4ba035f7d82ee9a497d",
+              "bytes": 1026,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "7",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 1,
+            "owners": [
+              {
+                "login": "Mushiny-AU",
+                "url": "https://github.com/Mushiny-AU"
+              }
+            ]
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Mushiny\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Mushiny%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:50:19Z",
+              "status": 200,
+              "file": "responses/c6bc5814f6dba9cd7458.json",
+              "sha256": "bee476ef8c6f6c962c9a37d84927443ad14fa7fe372e02f6174c8928ac5d7463",
+              "bytes": 1958,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "6",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 2,
+            "owners": [
+              {
+                "login": "mushiny",
+                "url": "https://github.com/mushiny"
+              },
+              {
+                "login": "MushinyJohn",
+                "url": "https://github.com/MushinyJohn"
+              }
+            ]
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Mushiny%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-50af15cf5daae88befd2.json",
+              "sha256": "3b8865bde96c9ffda999505430d32191d9d7ccf0266659ee1cbee22e2c4cfcb3"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Mushiny%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-8a2140025e7f74524a9e.json",
+              "sha256": "65c669142be5cd05b4ebde989333a7973336b25687525319581769b1ce67261a"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": []
+      },
+      {
+        "manufacturer": "Siasun",
+        "pending_count": 9,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"Siasun\" urdf OR \"Siasun\" description OR \"Siasun\" mjcf OR \"Siasun\" cad OR \"Siasun\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Siasun%22+urdf+OR+%22Siasun%22+description+OR+%22Siasun%22+mjcf+OR+%22Siasun%22+cad+OR+%22Siasun%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:50:21Z",
+              "status": 200,
+              "file": "responses/8636aa3e5207bb7354ef.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "5",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"Siasun\" urdf OR \"Siasun\" description OR \"Siasun\" mjcf OR \"Siasun\" cad OR \"Siasun\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Siasun%22+urdf+OR+%22Siasun%22+description+OR+%22Siasun%22+mjcf+OR+%22Siasun%22+cad+OR+%22Siasun%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:50:23Z",
+              "status": 200,
+              "file": "responses/b038ba6d55fa1d28bd7c.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "4",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"Siasun\" urdf OR \"Siasun\" description OR \"Siasun\" mjcf OR \"Siasun\" cad OR \"Siasun\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Siasun%22+urdf+OR+%22Siasun%22+description+OR+%22Siasun%22+mjcf+OR+%22Siasun%22+cad+OR+%22Siasun%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:50:25Z",
+              "status": 200,
+              "file": "responses/39d7fd41512c1bb79537.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "3",
+                "x-ratelimit-reset": "1796727027",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"Siasun\" urdf OR \"Siasun\" description OR \"Siasun\" mjcf OR \"Siasun\" cad OR \"Siasun\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Siasun%22+urdf+OR+%22Siasun%22+description+OR+%22Siasun%22+mjcf+OR+%22Siasun%22+cad+OR+%22Siasun%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:50:28Z",
+              "status": 200,
+              "file": "responses/bb771ab67e0b20192d97.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "29",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Siasun\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Siasun%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:50:30Z",
+              "status": 200,
+              "file": "responses/4e6fad38d6af53cc2cd6.json",
+              "sha256": "61a782035d5966fa806a3e2ab0c8b2f7470926df812401963e5e9c642bcee58e",
+              "bytes": 3228,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "28",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 3,
+            "owners": [
+              {
+                "login": "siasun",
+                "url": "https://github.com/siasun"
+              },
+              {
+                "login": "TianjinSiasun",
+                "url": "https://github.com/TianjinSiasun"
+              },
+              {
+                "login": "SIASUN-Industrial-Embedded-Team",
+                "url": "https://github.com/SIASUN-Industrial-Embedded-Team"
+              }
+            ]
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Siasun\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Siasun%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:50:32Z",
+              "status": 200,
+              "file": "responses/1d92bdd1395d76b715c3.json",
+              "sha256": "14f4d3869bda73336a0dabcb25f971a0454d5c71e8b51099c5e4da23d4b1e780",
+              "bytes": 9725,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "27",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 18,
+            "owners": [
+              {
+                "login": "Barkeno",
+                "url": "https://github.com/Barkeno"
+              },
+              {
+                "login": "siasungsieng",
+                "url": "https://github.com/siasungsieng"
+              },
+              {
+                "login": "siasunbigtree",
+                "url": "https://github.com/siasunbigtree"
+              },
+              {
+                "login": "siasung",
+                "url": "https://github.com/siasung"
+              },
+              {
+                "login": "SIASUN1ZW",
+                "url": "https://github.com/SIASUN1ZW"
+              },
+              {
+                "login": "siasundar",
+                "url": "https://github.com/siasundar"
+              },
+              {
+                "login": "siasunni50-sketch",
+                "url": "https://github.com/siasunni50-sketch"
+              },
+              {
+                "login": "siasun003",
+                "url": "https://github.com/siasun003"
+              },
+              {
+                "login": "SIASUNN",
+                "url": "https://github.com/SIASUNN"
+              },
+              {
+                "login": "Siasun-lzz",
+                "url": "https://github.com/Siasun-lzz"
+              }
+            ]
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Siasun%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-41da8e423354dbcb990a.json",
+              "sha256": "b1f4e5b3bace578e5e8c3fc1ae1b0d9bfa9ca0a320145c6086a30cd8e35fac96"
+            },
+            "returned": 1,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Siasun%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-22bbbdab1b3fd162c8cf.json",
+              "sha256": "138a208cfc3ecac9fa28d7e7b591be234cd37dbed4f409e53b01ac015ee615df"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": [
+          {
+            "repository": "victor29z/siasun-dual-arm-urdf",
+            "status": "tree_checked",
+            "geometry": true
+          }
+        ]
+      },
+      {
+        "manufacturer": "Anhui Lianghong Technology Co., Ltd",
+        "pending_count": 8,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"Lianghong\" urdf OR \"Lianghong\" description OR \"Lianghong\" mjcf OR \"Lianghong\" cad OR \"Lianghong\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Lianghong%22+urdf+OR+%22Lianghong%22+description+OR+%22Lianghong%22+mjcf+OR+%22Lianghong%22+cad+OR+%22Lianghong%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:50:37Z",
+              "status": 200,
+              "file": "responses/e004906f39266dc51669.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "26",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"Lianghong\" urdf OR \"Lianghong\" description OR \"Lianghong\" mjcf OR \"Lianghong\" cad OR \"Lianghong\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Lianghong%22+urdf+OR+%22Lianghong%22+description+OR+%22Lianghong%22+mjcf+OR+%22Lianghong%22+cad+OR+%22Lianghong%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:50:39Z",
+              "status": 200,
+              "file": "responses/08cec2be399ec33a27c6.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "25",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"Lianghong\" urdf OR \"Lianghong\" description OR \"Lianghong\" mjcf OR \"Lianghong\" cad OR \"Lianghong\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Lianghong%22+urdf+OR+%22Lianghong%22+description+OR+%22Lianghong%22+mjcf+OR+%22Lianghong%22+cad+OR+%22Lianghong%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:50:42Z",
+              "status": 200,
+              "file": "responses/3c83b01bbac77960d061.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "24",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"Lianghong\" urdf OR \"Lianghong\" description OR \"Lianghong\" mjcf OR \"Lianghong\" cad OR \"Lianghong\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Lianghong%22+urdf+OR+%22Lianghong%22+description+OR+%22Lianghong%22+mjcf+OR+%22Lianghong%22+cad+OR+%22Lianghong%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:50:44Z",
+              "status": 200,
+              "file": "responses/2d7ffee650cf60c1e802.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "23",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Lianghong\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Lianghong%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:50:46Z",
+              "status": 200,
+              "file": "responses/304ab52582410ddc1074.json",
+              "sha256": "d0f28f92c981d87d68dc6d4adf9209468568166d5e1b592a091dcdb658859526",
+              "bytes": 5260,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "22",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 5,
+            "owners": [
+              {
+                "login": "lianghongli",
+                "url": "https://github.com/lianghongli"
+              },
+              {
+                "login": "lianghongtianxia",
+                "url": "https://github.com/lianghongtianxia"
+              },
+              {
+                "login": "lianghong734917800",
+                "url": "https://github.com/lianghong734917800"
+              },
+              {
+                "login": "lianghongbin666",
+                "url": "https://github.com/lianghongbin666"
+              },
+              {
+                "login": "LiangHongZhao",
+                "url": "https://github.com/LiangHongZhao"
+              }
+            ]
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Lianghong\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Lianghong%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:50:48Z",
+              "status": 200,
+              "file": "responses/f7e6d1f9425abdc63870.json",
+              "sha256": "09430a676d6bddfadc59ffbf2cf160743230e8e85cefd950fb067600c6ea9d2c",
+              "bytes": 9876,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "21",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 277,
+            "owners": [
+              {
+                "login": "lianghong",
+                "url": "https://github.com/lianghong"
+              },
+              {
+                "login": "lianghongzhuo",
+                "url": "https://github.com/lianghongzhuo"
+              },
+              {
+                "login": "lianghongle",
+                "url": "https://github.com/lianghongle"
+              },
+              {
+                "login": "LiangHongY",
+                "url": "https://github.com/LiangHongY"
+              },
+              {
+                "login": "liang36176381",
+                "url": "https://github.com/liang36176381"
+              },
+              {
+                "login": "LianghongMo",
+                "url": "https://github.com/LianghongMo"
+              },
+              {
+                "login": "lianghongli2",
+                "url": "https://github.com/lianghongli2"
+              },
+              {
+                "login": "shadowzlh",
+                "url": "https://github.com/shadowzlh"
+              },
+              {
+                "login": "lianghongh",
+                "url": "https://github.com/lianghongh"
+              },
+              {
+                "login": "lianghongjia6",
+                "url": "https://github.com/lianghongjia6"
+              }
+            ]
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Lianghong%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-1b6b2e6bc47e04d563cf.json",
+              "sha256": "bb1a43374deb46b75079fb4cf2ddfe1024c0f0b38f573b62730bccf34504c5ea"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Lianghong%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-c4b2b7f80c341e8f36af.json",
+              "sha256": "70819d719325545adb3b2492ba07fad206ba4f89e43a9753a62d0c303d1bf052"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": []
+      },
+      {
+        "manufacturer": "VisionNav Robotics USA",
+        "pending_count": 8,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"VisionNav Robotics USA\" urdf OR \"VisionNav Robotics USA\" description OR \"VisionNav Robotics USA\" mjcf OR \"VisionNav Robotics USA\" cad OR \"VisionNav Robotics USA\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22VisionNav+Robotics+USA%22+urdf+OR+%22VisionNav+Robotics+USA%22+description+OR+%22VisionNav+Robotics+USA%22+mjcf+OR+%22VisionNav+Robotics+USA%22+cad+OR+%22VisionNav+Robotics+USA%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:50:50Z",
+              "status": 200,
+              "file": "responses/e2de4b695dbb71e0b36e.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "20",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"VisionNav Robotics USA\" urdf OR \"VisionNav Robotics USA\" description OR \"VisionNav Robotics USA\" mjcf OR \"VisionNav Robotics USA\" cad OR \"VisionNav Robotics USA\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22VisionNav+Robotics+USA%22+urdf+OR+%22VisionNav+Robotics+USA%22+description+OR+%22VisionNav+Robotics+USA%22+mjcf+OR+%22VisionNav+Robotics+USA%22+cad+OR+%22VisionNav+Robotics+USA%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:50:53Z",
+              "status": 200,
+              "file": "responses/2c601f9eabc4674fc147.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "19",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"VisionNav Robotics USA\" urdf OR \"VisionNav Robotics USA\" description OR \"VisionNav Robotics USA\" mjcf OR \"VisionNav Robotics USA\" cad OR \"VisionNav Robotics USA\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22VisionNav+Robotics+USA%22+urdf+OR+%22VisionNav+Robotics+USA%22+description+OR+%22VisionNav+Robotics+USA%22+mjcf+OR+%22VisionNav+Robotics+USA%22+cad+OR+%22VisionNav+Robotics+USA%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:50:55Z",
+              "status": 200,
+              "file": "responses/605b9029ca72272ab5b9.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "18",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"VisionNav Robotics USA\" urdf OR \"VisionNav Robotics USA\" description OR \"VisionNav Robotics USA\" mjcf OR \"VisionNav Robotics USA\" cad OR \"VisionNav Robotics USA\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22VisionNav+Robotics+USA%22+urdf+OR+%22VisionNav+Robotics+USA%22+description+OR+%22VisionNav+Robotics+USA%22+mjcf+OR+%22VisionNav+Robotics+USA%22+cad+OR+%22VisionNav+Robotics+USA%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:50:57Z",
+              "status": 200,
+              "file": "responses/d9e5c00d2ae15083dd81.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "17",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"VisionNav Robotics USA\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22VisionNav+Robotics+USA%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:50:59Z",
+              "status": 200,
+              "file": "responses/34551e9c0220a4d702df.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "16",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"VisionNav Robotics USA\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22VisionNav+Robotics+USA%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:51:01Z",
+              "status": 200,
+              "file": "responses/9c1a4d6c3a7ba2fe0459.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "15",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22VisionNav+Robotics+USA%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-759bbdaefbf38f2a1569.json",
+              "sha256": "f842cb6fb119f081680f7d27bdc8c1a8cd31b489ad59ed3caa6fc35c8aa3ed7f"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22VisionNav+Robotics+USA%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-4013bce35bc1276641fa.json",
+              "sha256": "72a61f8d039af71b53f493e0daa0ceb5f3635928cd916327bcd1d64fffdd05a1"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": []
+      },
+      {
+        "manufacturer": "Han's Robot",
+        "pending_count": 7,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"Han's Robot\" urdf OR \"Han's Robot\" description OR \"Han's Robot\" mjcf OR \"Han's Robot\" cad OR \"Han's Robot\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Han%27s+Robot%22+urdf+OR+%22Han%27s+Robot%22+description+OR+%22Han%27s+Robot%22+mjcf+OR+%22Han%27s+Robot%22+cad+OR+%22Han%27s+Robot%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:51:04Z",
+              "status": 200,
+              "file": "responses/afc6440f881636fd9041.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "14",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"Han's Robot\" urdf OR \"Han's Robot\" description OR \"Han's Robot\" mjcf OR \"Han's Robot\" cad OR \"Han's Robot\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Han%27s+Robot%22+urdf+OR+%22Han%27s+Robot%22+description+OR+%22Han%27s+Robot%22+mjcf+OR+%22Han%27s+Robot%22+cad+OR+%22Han%27s+Robot%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:51:06Z",
+              "status": 200,
+              "file": "responses/05a2bc69a2a5c6152244.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "13",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"Han's Robot\" urdf OR \"Han's Robot\" description OR \"Han's Robot\" mjcf OR \"Han's Robot\" cad OR \"Han's Robot\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Han%27s+Robot%22+urdf+OR+%22Han%27s+Robot%22+description+OR+%22Han%27s+Robot%22+mjcf+OR+%22Han%27s+Robot%22+cad+OR+%22Han%27s+Robot%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:51:08Z",
+              "status": 200,
+              "file": "responses/83fcde59bdc835f5a0a4.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "12",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"Han's Robot\" urdf OR \"Han's Robot\" description OR \"Han's Robot\" mjcf OR \"Han's Robot\" cad OR \"Han's Robot\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Han%27s+Robot%22+urdf+OR+%22Han%27s+Robot%22+description+OR+%22Han%27s+Robot%22+mjcf+OR+%22Han%27s+Robot%22+cad+OR+%22Han%27s+Robot%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:51:11Z",
+              "status": 200,
+              "file": "responses/61029b61489fcba9c2c1.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "11",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Han's Robot\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Han%27s+Robot%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:51:13Z",
+              "status": 200,
+              "file": "responses/555e40a8e72bb00ed016.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "10",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Han's Robot\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Han%27s+Robot%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:51:15Z",
+              "status": 200,
+              "file": "responses/8ade2458ad59aab7316c.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "9",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Han%27s+Robot%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-c9efdbbb23e51580848e.json",
+              "sha256": "e51b48169b52a8515184601359bf8c96d276f6e8ead1285117d347aaf35ca052"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Han%27s+Robot%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-e6effd7229b0f2479841.json",
+              "sha256": "7c60a7474c29188685f76f26f03261f0a3d0c610ee8207ada06bbf621a84073e"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": []
+      },
+      {
+        "manufacturer": "Lingdu Intel-tech Development Co., Ltd.",
+        "pending_count": 7,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"Lingdu Intel-tech\" urdf OR \"Lingdu Intel-tech\" description OR \"Lingdu Intel-tech\" mjcf OR \"Lingdu Intel-tech\" cad OR \"Lingdu Intel-tech\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Lingdu+Intel-tech%22+urdf+OR+%22Lingdu+Intel-tech%22+description+OR+%22Lingdu+Intel-tech%22+mjcf+OR+%22Lingdu+Intel-tech%22+cad+OR+%22Lingdu+Intel-tech%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:51:17Z",
+              "status": 200,
+              "file": "responses/732f344fe87f41ef89b0.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "8",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"Lingdu Intel-tech\" urdf OR \"Lingdu Intel-tech\" description OR \"Lingdu Intel-tech\" mjcf OR \"Lingdu Intel-tech\" cad OR \"Lingdu Intel-tech\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Lingdu+Intel-tech%22+urdf+OR+%22Lingdu+Intel-tech%22+description+OR+%22Lingdu+Intel-tech%22+mjcf+OR+%22Lingdu+Intel-tech%22+cad+OR+%22Lingdu+Intel-tech%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:51:19Z",
+              "status": 200,
+              "file": "responses/7c4ca7b0c2e821a8478d.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "7",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"Lingdu Intel-tech\" urdf OR \"Lingdu Intel-tech\" description OR \"Lingdu Intel-tech\" mjcf OR \"Lingdu Intel-tech\" cad OR \"Lingdu Intel-tech\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Lingdu+Intel-tech%22+urdf+OR+%22Lingdu+Intel-tech%22+description+OR+%22Lingdu+Intel-tech%22+mjcf+OR+%22Lingdu+Intel-tech%22+cad+OR+%22Lingdu+Intel-tech%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:51:22Z",
+              "status": 200,
+              "file": "responses/7e37cc116a8452dfce6a.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "6",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"Lingdu Intel-tech\" urdf OR \"Lingdu Intel-tech\" description OR \"Lingdu Intel-tech\" mjcf OR \"Lingdu Intel-tech\" cad OR \"Lingdu Intel-tech\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Lingdu+Intel-tech%22+urdf+OR+%22Lingdu+Intel-tech%22+description+OR+%22Lingdu+Intel-tech%22+mjcf+OR+%22Lingdu+Intel-tech%22+cad+OR+%22Lingdu+Intel-tech%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:51:24Z",
+              "status": 200,
+              "file": "responses/78f74e6d7d00e35fbe08.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "5",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Lingdu Intel-tech\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Lingdu+Intel-tech%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:51:26Z",
+              "status": 200,
+              "file": "responses/bb0aebf2c07ebdb0611e.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "4",
+                "x-ratelimit-reset": "1796727088",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Lingdu Intel-tech\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Lingdu+Intel-tech%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:51:28Z",
+              "status": 200,
+              "file": "responses/0b95e9404570d1ae7299.json",
+              "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "29",
+                "x-ratelimit-reset": "1796727149",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 0,
+            "owners": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Lingdu+Intel-tech%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-2bac3d12b5ec97e88855.json",
+              "sha256": "6a2bfe0a5d66ef251278b66379f293ba56569c9c0d7f55b9fff98e26db1c0794"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Lingdu+Intel-tech%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-a9b5dafb79f1fa0883ba.json",
+              "sha256": "ecf515392ae92169c77d4b02856ab8b0a198cd8739cc312715736f78286f7c61"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": []
+      },
+      {
+        "manufacturer": "Luminar",
+        "pending_count": 7,
+        "queries": [
+          {
+            "kind": "repository_page",
+            "page": 2,
+            "query": "\"Luminar\" urdf OR \"Luminar\" description OR \"Luminar\" mjcf OR \"Luminar\" cad OR \"Luminar\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Luminar%22+urdf+OR+%22Luminar%22+description+OR+%22Luminar%22+mjcf+OR+%22Luminar%22+cad+OR+%22Luminar%22+meshes&per_page=100&page=2",
+              "requested_at": "2026-12-08T10:51:30Z",
+              "status": 200,
+              "file": "responses/764eb1b0606db1a5fe87.json",
+              "sha256": "d473291312c8df73ca527c6edd288e590fb6cca7a9fe1722a6a9387023d53b71",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "28",
+                "x-ratelimit-reset": "1796727149",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 1,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 3,
+            "query": "\"Luminar\" urdf OR \"Luminar\" description OR \"Luminar\" mjcf OR \"Luminar\" cad OR \"Luminar\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Luminar%22+urdf+OR+%22Luminar%22+description+OR+%22Luminar%22+mjcf+OR+%22Luminar%22+cad+OR+%22Luminar%22+meshes&per_page=100&page=3",
+              "requested_at": "2026-12-08T10:51:33Z",
+              "status": 200,
+              "file": "responses/4387a1838f4846cad45a.json",
+              "sha256": "d473291312c8df73ca527c6edd288e590fb6cca7a9fe1722a6a9387023d53b71",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "27",
+                "x-ratelimit-reset": "1796727149",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 1,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 4,
+            "query": "\"Luminar\" urdf OR \"Luminar\" description OR \"Luminar\" mjcf OR \"Luminar\" cad OR \"Luminar\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Luminar%22+urdf+OR+%22Luminar%22+description+OR+%22Luminar%22+mjcf+OR+%22Luminar%22+cad+OR+%22Luminar%22+meshes&per_page=100&page=4",
+              "requested_at": "2026-12-08T10:51:35Z",
+              "status": 200,
+              "file": "responses/f9239d70f7a1d6a105be.json",
+              "sha256": "d473291312c8df73ca527c6edd288e590fb6cca7a9fe1722a6a9387023d53b71",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "26",
+                "x-ratelimit-reset": "1796727149",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 1,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "repository_page",
+            "page": 5,
+            "query": "\"Luminar\" urdf OR \"Luminar\" description OR \"Luminar\" mjcf OR \"Luminar\" cad OR \"Luminar\" meshes",
+            "receipt": {
+              "url": "https://api.github.com/search/repositories?q=%22Luminar%22+urdf+OR+%22Luminar%22+description+OR+%22Luminar%22+mjcf+OR+%22Luminar%22+cad+OR+%22Luminar%22+meshes&per_page=100&page=5",
+              "requested_at": "2026-12-08T10:51:37Z",
+              "status": 200,
+              "file": "responses/10fe5a0b3772427b50e9.json",
+              "sha256": "d473291312c8df73ca527c6edd288e590fb6cca7a9fe1722a6a9387023d53b71",
+              "bytes": 55,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "25",
+                "x-ratelimit-reset": "1796727149",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 1,
+            "incomplete_results": false,
+            "returned": 0
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Luminar\" type:org",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Luminar%22+type%3Aorg&per_page=10",
+              "requested_at": "2026-12-08T10:51:39Z",
+              "status": 200,
+              "file": "responses/be769a9589f61c701708.json",
+              "sha256": "2d62f3b21c81eee48fc53dc5e359f3d989d50c8b8ff64cb411d6e4c3e8809614",
+              "bytes": 10148,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "24",
+                "x-ratelimit-reset": "1796727149",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 290,
+            "owners": [
+              {
+                "login": "luminartech",
+                "url": "https://github.com/luminartech"
+              },
+              {
+                "login": "Luminar-Technolab",
+                "url": "https://github.com/Luminar-Technolab"
+              },
+              {
+                "login": "luminarycloud",
+                "url": "https://github.com/luminarycloud"
+              },
+              {
+                "login": "luminarylane",
+                "url": "https://github.com/luminarylane"
+              },
+              {
+                "login": "luminarix",
+                "url": "https://github.com/luminarix"
+              },
+              {
+                "login": "Luminara-Hub",
+                "url": "https://github.com/Luminara-Hub"
+              },
+              {
+                "login": "Luminary-Metaverse",
+                "url": "https://github.com/Luminary-Metaverse"
+              },
+              {
+                "login": "LuminariMUD",
+                "url": "https://github.com/LuminariMUD"
+              },
+              {
+                "login": "luminary-dev",
+                "url": "https://github.com/luminary-dev"
+              },
+              {
+                "login": "luminaraio",
+                "url": "https://github.com/luminaraio"
+              }
+            ]
+          },
+          {
+            "kind": "owner_search",
+            "query": "\"Luminar\" type:user",
+            "receipt": {
+              "url": "https://api.github.com/search/users?q=%22Luminar%22+type%3Auser&per_page=10",
+              "requested_at": "2026-12-08T10:51:41Z",
+              "status": 200,
+              "file": "responses/6964bd36b01ad008e7b2.json",
+              "sha256": "b96e1d555035b7b8697f53b6d6345ad39e03c7285905a2a498f572946401e4ac",
+              "bytes": 9887,
+              "rate": {
+                "x-ratelimit-limit": "30",
+                "x-ratelimit-remaining": "23",
+                "x-ratelimit-reset": "1796727149",
+                "x-ratelimit-resource": "search"
+              }
+            },
+            "total_count": 1280,
+            "owners": [
+              {
+                "login": "Luminar",
+                "url": "https://github.com/Luminar"
+              },
+              {
+                "login": "luminaryyx",
+                "url": "https://github.com/luminaryyx"
+              },
+              {
+                "login": "luminartechnolabkochi",
+                "url": "https://github.com/luminartechnolabkochi"
+              },
+              {
+                "login": "Luminarys",
+                "url": "https://github.com/Luminarys"
+              },
+              {
+                "login": "LuminarLeaf",
+                "url": "https://github.com/LuminarLeaf"
+              },
+              {
+                "login": "kris-luminar",
+                "url": "https://github.com/kris-luminar"
+              },
+              {
+                "login": "luminarious",
+                "url": "https://github.com/luminarious"
+              },
+              {
+                "login": "Luminary-S",
+                "url": "https://github.com/Luminary-S"
+              },
+              {
+                "login": "LuminarLight",
+                "url": "https://github.com/LuminarLight"
+              },
+              {
+                "login": "luminary39",
+                "url": "https://github.com/luminary39"
+              }
+            ]
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Luminar%22+urdf&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-4b7d8c97cc49206716e6.json",
+              "sha256": "2497e9ce6c8f0a172c65b6d1a08a5f3a2fab206eddc7a7e321825af2398dc531"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          },
+          {
+            "kind": "searxng_github",
+            "receipt": {
+              "url": "http://127.0.0.1:8888/search?q=%22Luminar%22+cad&engines=github&format=json",
+              "status": 200,
+              "file": "responses/searx-f2ce2b50dd92209cd3ef.json",
+              "sha256": "b65f9d41b635c1e25396203d630ce5e6929dc16764c8af538b3857892f182bf3"
+            },
+            "returned": 0,
+            "unresponsive_engines": []
+          }
+        ],
+        "repositories": []
       }
     ],
-    "new_repositories": [],
+    "new_repositories": [
+      "victor29z/siasun-dual-arm-urdf"
+    ],
     "method": "Original maker repository query pages2-5 at100/page; GitHub org/user name searches; known-owner repository pages2-5 where first100 previously capped; SearXNG GitHub engine with manufacturer plus URDF/CAD query.",
     "limits": "Search is lexical discovery only. New owners are not assumed official. Candidate identity requires full product verification."
   }
