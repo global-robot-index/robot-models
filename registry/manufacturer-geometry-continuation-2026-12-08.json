@@ -5828,8 +5828,45 @@
         "motoman_hc10_support/urdf/hc10dtp_b00.xacro",
         "motoman_hc10_support/urdf/hc10dtp_b00_macro.xacro"
       ],
-      "status": "needs_verification",
-      "prior_hold": []
+      "status": "hold_exact_variant",
+      "prior_hold": [],
+      "origin": "community",
+      "author": "Eric Marcil; ROS-Industrial contributors",
+      "entry_file": "motoman_hc10_support/urdf/hc10.xacro",
+      "disposition": "Package explicitly lists base/DT/DTP or XP versions; no exact for-Welding configuration established. BSD package declaration and README badge exist, but full asset-specific notice and closure not cleared. Product-code hit is not an exact pending variant.",
+      "verification": {
+        "pin": "verified via GitHub commit/tree",
+        "entry": "present in pinned tree",
+        "full_mesh_closure": "not verified: exact variant gate failed",
+        "asset_licence": "BSD declaration; complete asset notice not established",
+        "exact_variant": "not established"
+      },
+      "documents": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/README.md",
+          "file": "responses/hc-review-0ddfb5359e511ccdb2c6.txt",
+          "sha256": "77a1b827407a4151b0ef31343352c55e26f6d0f0c19f23a861b42f3b6237ea26"
+        },
+        {
+          "path": "motoman_hc10_support/package.xml",
+          "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/motoman_hc10_support/package.xml",
+          "file": "responses/hc-review-4f480807f5b27aac5aa2.txt",
+          "sha256": "d79fbb4403d68cecc44f132db276f7abbf0c48498439b3d27522fd2893244d4e"
+        },
+        {
+          "path": "motoman_hc10_support/urdf/hc10_macro.xacro",
+          "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/motoman_hc10_support/urdf/hc10_macro.xacro",
+          "file": "responses/hc-review-1b979995b42279efc202.txt",
+          "sha256": "5226ff6dfef160ffa333bd4c1a63ced8366011da8ceac5fe0b867eb1a1f8e8fb"
+        },
+        {
+          "path": "motoman_hc20_support/package.xml",
+          "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/motoman_hc20_support/package.xml",
+          "file": "responses/hc-review-f577fbd599b0a8eafcfa.txt",
+          "sha256": "52717deb300a0f6699375fd9b5c7afed66106992ba7ae793e2c0600ed093e0f3"
+        }
+      ]
     },
     {
       "slug": "yaskawa-motoman-hc20-for-welding",
@@ -5855,8 +5892,45 @@
         "motoman_hc20_support/urdf/hc20.xacro",
         "motoman_hc20_support/urdf/hc20_macro.xacro"
       ],
-      "status": "needs_verification",
-      "prior_hold": []
+      "status": "hold_exact_variant",
+      "prior_hold": [],
+      "origin": "community",
+      "author": "Eric Marcil; ROS-Industrial contributors",
+      "entry_file": "motoman_hc20_support/urdf/hc20.xacro",
+      "disposition": "Package explicitly lists base/DT/DTP or XP versions; no exact for-Welding configuration established. BSD package declaration and README badge exist, but full asset-specific notice and closure not cleared. Product-code hit is not an exact pending variant.",
+      "verification": {
+        "pin": "verified via GitHub commit/tree",
+        "entry": "present in pinned tree",
+        "full_mesh_closure": "not verified: exact variant gate failed",
+        "asset_licence": "BSD declaration; complete asset notice not established",
+        "exact_variant": "not established"
+      },
+      "documents": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/README.md",
+          "file": "responses/hc-review-0ddfb5359e511ccdb2c6.txt",
+          "sha256": "77a1b827407a4151b0ef31343352c55e26f6d0f0c19f23a861b42f3b6237ea26"
+        },
+        {
+          "path": "motoman_hc10_support/package.xml",
+          "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/motoman_hc10_support/package.xml",
+          "file": "responses/hc-review-4f480807f5b27aac5aa2.txt",
+          "sha256": "d79fbb4403d68cecc44f132db276f7abbf0c48498439b3d27522fd2893244d4e"
+        },
+        {
+          "path": "motoman_hc10_support/urdf/hc10_macro.xacro",
+          "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/motoman_hc10_support/urdf/hc10_macro.xacro",
+          "file": "responses/hc-review-1b979995b42279efc202.txt",
+          "sha256": "5226ff6dfef160ffa333bd4c1a63ced8366011da8ceac5fe0b867eb1a1f8e8fb"
+        },
+        {
+          "path": "motoman_hc20_support/package.xml",
+          "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/motoman_hc20_support/package.xml",
+          "file": "responses/hc-review-f577fbd599b0a8eafcfa.txt",
+          "sha256": "52717deb300a0f6699375fd9b5c7afed66106992ba7ae793e2c0600ed093e0f3"
+        }
+      ]
     }
   ],
   "steps": {
@@ -5873,5 +5947,31 @@
     "sha256": "fa0ef9438df112a228103e0fcfc4628024363e5c33f172a7d772fb163c23ac0f",
     "current_queue_sha256": "6d365ac9fcc622dbf00ae78b516c8d309e0bcedd8d0273aa724ef7d3d9c65706",
     "note": "Discovery uses requested frozen1305-pending baseline; concurrent queue edits are not modified."
-  }
+  },
+  "hc_community_review": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/README.md",
+      "file": "responses/hc-review-0ddfb5359e511ccdb2c6.txt",
+      "sha256": "77a1b827407a4151b0ef31343352c55e26f6d0f0c19f23a861b42f3b6237ea26"
+    },
+    {
+      "path": "motoman_hc10_support/package.xml",
+      "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/motoman_hc10_support/package.xml",
+      "file": "responses/hc-review-4f480807f5b27aac5aa2.txt",
+      "sha256": "d79fbb4403d68cecc44f132db276f7abbf0c48498439b3d27522fd2893244d4e"
+    },
+    {
+      "path": "motoman_hc10_support/urdf/hc10_macro.xacro",
+      "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/motoman_hc10_support/urdf/hc10_macro.xacro",
+      "file": "responses/hc-review-1b979995b42279efc202.txt",
+      "sha256": "5226ff6dfef160ffa333bd4c1a63ced8366011da8ceac5fe0b867eb1a1f8e8fb"
+    },
+    {
+      "path": "motoman_hc20_support/package.xml",
+      "url": "https://raw.githubusercontent.com/EricMarcil/motoman/f392352035480df440c37e5543c5d6960017bfc7/motoman_hc20_support/package.xml",
+      "file": "responses/hc-review-f577fbd599b0a8eafcfa.txt",
+      "sha256": "52717deb300a0f6699375fd9b5c7afed66106992ba7ae793e2c0600ed093e0f3"
+    }
+  ]
 }
