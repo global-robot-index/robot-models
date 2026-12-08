@@ -61205,6 +61205,421 @@
       "repository_search_complete": true,
       "owner_discovery_complete": true,
       "complete": true
+    },
+    {
+      "manufacturer": "Ecovacs",
+      "pending_count": 19,
+      "queries": [
+        {
+          "kind": "repository_search",
+          "page": 6,
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Ecovacs%22+urdf+OR+%22Ecovacs%22+description+OR+%22Ecovacs%22+mjcf+OR+%22Ecovacs%22+cad+OR+%22Ecovacs%22+meshes&per_page=100&page=6",
+            "requested_at": "2026-12-08T18:03:25Z",
+            "status": 200,
+            "file": "responses/a3319b71e0051a11f05e.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "20",
+              "x-ratelimit-reset": "1796753029",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Ecovacs\" type:org",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Ecovacs%22+type%3Aorg&per_page=100&page=1",
+            "requested_at": "2026-12-08T18:03:28Z",
+            "status": 200,
+            "file": "responses/29c9bf664bd6181245e2.json",
+            "sha256": "d7bb183a7abc5eef244501f5e14ca3da266a214da09c6252bd8d97f04190ebe6",
+            "bytes": 3070,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "19",
+              "x-ratelimit-reset": "1796753029",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 3
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Ecovacs\" type:user",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Ecovacs%22+type%3Auser&per_page=100&page=1",
+            "requested_at": "2026-12-08T18:03:30Z",
+            "status": 200,
+            "file": "responses/0c6182ba34dfee384659.json",
+            "sha256": "dfee58d88e858fc6f5f2ddd5500b944bb60d108fcd46460e10bd203a47ee4991",
+            "bytes": 9945,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "18",
+              "x-ratelimit-reset": "1796753029",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 10
+        }
+      ],
+      "owners": [
+        {
+          "owner": "DeebotUniverse",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/DeebotUniverse/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:03:31Z",
+              "status": 200,
+              "file": "responses/8628d83c1614b7b3c5aa.json",
+              "sha256": "4fcdc837e5d2c0c2e8bc4c3b9f38259df7c80f4456d8b5c83a22aa98fd4890d3",
+              "bytes": 28143,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4969",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [
+            {
+              "repository": "DeebotUniverse/bumper",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "9d24c3f71f303ac679c87f7addbafd3bb33e022b"
+            },
+            {
+              "repository": "DeebotUniverse/client.py",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "2261e4dc860bd9a1d92b2683fd320ddd4538e551"
+            },
+            {
+              "repository": "DeebotUniverse/common",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "9bedb12e77a1dbf855b147122258bd6b0c8f85c1"
+            },
+            {
+              "repository": "DeebotUniverse/Deebot-4-Home-Assistant",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "2e91821449653e2b600d9d675fb7e5e53194c40b"
+            },
+            {
+              "repository": "DeebotUniverse/docs",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "d9a6be59f178e767f89148828534fe2259c4d2da"
+            }
+          ],
+          "complete": true
+        },
+        {
+          "owner": "ECOVACS-IT",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/ECOVACS-IT/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:03:49Z",
+              "status": 200,
+              "file": "responses/1ff08c0ba5d283b09d05.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4958",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        },
+        {
+          "owner": "Ecovacs-Robot",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/Ecovacs-Robot/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:03:50Z",
+              "status": 200,
+              "file": "responses/16e3e7ae9ca63d8b6e4a.json",
+              "sha256": "a35103322e63a4532a7327f60becf3beedc629671facc526c17a4713fe3c3b6e",
+              "bytes": 5534,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4957",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [
+            {
+              "repository": "Ecovacs-Robot/EcovacsRouter",
+              "status": "empty_repository",
+              "geometry": false,
+              "pin": null
+            }
+          ],
+          "complete": true
+        },
+        {
+          "owner": "ecovacs",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/ecovacs/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:03:52Z",
+              "status": 200,
+              "file": "responses/be47e0f50d3ae228eeaa.json",
+              "sha256": "ff3bebcfbb03811d391eb8815868d73e13d5aef4754bcaa017ce48d6f1af669f",
+              "bytes": 5044,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4956",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [
+            {
+              "repository": "ecovacs/EGOCache",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "4223502efa9dc43e5556647560949ebc0a222a6c"
+            }
+          ],
+          "complete": true
+        },
+        {
+          "owner": "Bajie001",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/Bajie001/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:03:56Z",
+              "status": 200,
+              "file": "responses/a6a5633a92b5c9caab82.json",
+              "sha256": "cccf768e01d0a1eacbcd1c1a1b632f3c078202013bf8aee3babde3f072fb0675",
+              "bytes": 5551,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4953",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [
+            {
+              "repository": "Bajie001/ecovacs_bajie_sdk",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "38a7edec0f6d98ed2d8c127e5c2d337d3c561784"
+            }
+          ],
+          "complete": true
+        },
+        {
+          "owner": "ecovacs-ai",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/ecovacs-ai/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:04:01Z",
+              "status": 200,
+              "file": "responses/026eeddddfed83369739.json",
+              "sha256": "40738e30ac6a4b99f9177155b130d3a8a51d492f8a3f2ee1bf8763606f0ee2a3",
+              "bytes": 17338,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4950",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [
+            {
+              "repository": "ecovacs-ai/ecovacs-mcp",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "e6a1df2136d2d55847f70111a19dda540a0f6815"
+            },
+            {
+              "repository": "ecovacs-ai/ecovacs-skills-deebot-control",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "0feb91866c6a6bc17db005ee556ad1b0bea8d88b"
+            },
+            {
+              "repository": "ecovacs-ai/ecovacs-skills-pet-control",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "31d32e136f714b0b4ae450cea84c42530f2dfb2a"
+            }
+          ],
+          "complete": true
+        },
+        {
+          "owner": "ECOVACSROBOTICS",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/ECOVACSROBOTICS/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:04:11Z",
+              "status": 200,
+              "file": "responses/cdcc3d1ed98992318f34.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4943",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        },
+        {
+          "owner": "ecovacscomvn",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/ecovacscomvn/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:04:12Z",
+              "status": 200,
+              "file": "responses/dbe0b24b9c3921cce073.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4942",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        },
+        {
+          "owner": "ecovacs123",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/ecovacs123/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:04:14Z",
+              "status": 200,
+              "file": "responses/02bce9c35a5942a6fa37.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4941",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        },
+        {
+          "owner": "ecovacseu001-commits",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/ecovacseu001-commits/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:04:15Z",
+              "status": 200,
+              "file": "responses/bffea1234ec6b7199d94.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4940",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        },
+        {
+          "owner": "EcovacsAudio",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/EcovacsAudio/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:04:16Z",
+              "status": 200,
+              "file": "responses/0d55a0d6ab648e706fd5.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4939",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        },
+        {
+          "owner": "Mivietnam31",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/Mivietnam31/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:04:17Z",
+              "status": 200,
+              "file": "responses/a001f32ac7f3cc91c56b.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4938",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        },
+        {
+          "owner": "robothutbuimivn",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/robothutbuimivn/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T18:04:19Z",
+              "status": 200,
+              "file": "responses/679a5e5fd01d331af1b1.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4937",
+                "x-ratelimit-reset": "1796756516",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        }
+      ],
+      "repositories": [],
+      "repository_search_complete": true,
+      "owner_discovery_complete": true,
+      "complete": true
     }
   ],
   "repositories": {
@@ -364980,6 +365395,488 @@
       "readme_paths": [
         "README.md",
         "plugins/geoint_satellite_plugin/README.md"
+      ]
+    },
+    "deebotuniverse/bumper": {
+      "repository": "DeebotUniverse/bumper",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/bumper/commits/HEAD",
+          "requested_at": "2026-12-08T18:03:33Z",
+          "status": 200,
+          "file": "responses/e37f5c648af171b50557.json",
+          "sha256": "7499bdadf5f8cf61ab2087ea5f88fc0760e3b925f8d6fc52b2826be64c344147",
+          "bytes": 3995,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4968",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/bumper/git/trees/9d24c3f71f303ac679c87f7addbafd3bb33e022b?recursive=1",
+          "requested_at": "2026-12-08T18:03:34Z",
+          "status": 200,
+          "file": "responses/505ef5392c5e2b601fe0.json",
+          "sha256": "e8334881c874e5dfd61fdbc26e1771785c26c312c4e4b5ad97e1a5b5027cde08",
+          "bytes": 93898,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4967",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9d24c3f71f303ac679c87f7addbafd3bb33e022b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 323,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE",
+        "bumper/web/plugins/api/notice.py"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "deebotuniverse/client.py": {
+      "repository": "DeebotUniverse/client.py",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/client.py/commits/HEAD",
+          "requested_at": "2026-12-08T18:03:36Z",
+          "status": 200,
+          "file": "responses/6aba142a562879251d60.json",
+          "sha256": "9719f1f375bcce6e170c128d110b89e3e15513385a5e5d3cfabfca44b2ec3cf2",
+          "bytes": 5359,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4966",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/client.py/git/trees/2261e4dc860bd9a1d92b2683fd320ddd4538e551?recursive=1",
+          "requested_at": "2026-12-08T18:03:37Z",
+          "status": 200,
+          "file": "responses/8835aad3dcf4361875b6.json",
+          "sha256": "414913d12de223fe7104b2f733e15a761c4a68a0cf036a6ab87087f657b9eb88",
+          "bytes": 142526,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4965",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "2261e4dc860bd9a1d92b2683fd320ddd4538e551",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 543,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE.txt"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "deebotuniverse/common": {
+      "repository": "DeebotUniverse/common",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/common/commits/HEAD",
+          "requested_at": "2026-12-08T18:03:40Z",
+          "status": 200,
+          "file": "responses/adb6597700df68bbc1d2.json",
+          "sha256": "09c922bfac4e9683d50a8372f10431b6eacf8e86d040a5bfce70aeb570b64bac",
+          "bytes": 41333,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4964",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/common/git/trees/9bedb12e77a1dbf855b147122258bd6b0c8f85c1?recursive=1",
+          "requested_at": "2026-12-08T18:03:41Z",
+          "status": 200,
+          "file": "responses/20250a63debd264f4622.json",
+          "sha256": "1e507d94ebb67499ef7af8f7da6c01a2225a3602a6fd145a854988dd54fe8ae6",
+          "bytes": 627,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4963",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9bedb12e77a1dbf855b147122258bd6b0c8f85c1",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "deebotuniverse/deebot-4-home-assistant": {
+      "repository": "DeebotUniverse/Deebot-4-Home-Assistant",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/Deebot-4-Home-Assistant/commits/HEAD",
+          "requested_at": "2026-12-08T18:03:43Z",
+          "status": 200,
+          "file": "responses/3a285e27166a2a3a676c.json",
+          "sha256": "f77a579079f10b200e9aaaa26daa5ae7a165c3912a614c6ce1f3ce9f2c24570c",
+          "bytes": 5848,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4962",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/Deebot-4-Home-Assistant/git/trees/2e91821449653e2b600d9d675fb7e5e53194c40b?recursive=1",
+          "requested_at": "2026-12-08T18:03:44Z",
+          "status": 200,
+          "file": "responses/aff92adcd06d7eca7a3b.json",
+          "sha256": "e7657797cd9cc5af95453e07ce85cba91f457fd99352d13515ea10fee38d8b2d",
+          "bytes": 20477,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4961",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "2e91821449653e2b600d9d675fb7e5e53194c40b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 70,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "tests/README.md"
+      ]
+    },
+    "deebotuniverse/docs": {
+      "repository": "DeebotUniverse/docs",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/docs/commits/HEAD",
+          "requested_at": "2026-12-08T18:03:46Z",
+          "status": 200,
+          "file": "responses/7e2a0552c5bc6b9d393f.json",
+          "sha256": "66acff32c2b75d9c7c1c6d9710aef46c065f262bb0dcfc779af53b5d465d9ef9",
+          "bytes": 5183,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4960",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/DeebotUniverse/docs/git/trees/d9a6be59f178e767f89148828534fe2259c4d2da?recursive=1",
+          "requested_at": "2026-12-08T18:03:47Z",
+          "status": 200,
+          "file": "responses/03ab324657be6f83ca54.json",
+          "sha256": "a99cc48d2f39617ecf3e304c6d21332c03b16ba3b157f538f1f4073b3dbef526",
+          "bytes": 24791,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4959",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d9a6be59f178e767f89148828534fe2259c4d2da",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 77,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "ecovacs/egocache": {
+      "repository": "ecovacs/EGOCache",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ecovacs/EGOCache/commits/HEAD",
+          "requested_at": "2026-12-08T18:03:53Z",
+          "status": 200,
+          "file": "responses/4bab91ea679688026202.json",
+          "sha256": "0578bda1aed0ebe8cc2bb5820011a234e5caaded0f013247ddcfd22a2e8574ae",
+          "bytes": 6038,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4955",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ecovacs/EGOCache/git/trees/4223502efa9dc43e5556647560949ebc0a222a6c?recursive=1",
+          "requested_at": "2026-12-08T18:03:54Z",
+          "status": 200,
+          "file": "responses/e496b4409d5fdca4dcb4.json",
+          "sha256": "2758396dd93fd65ad37c73426ef182c254eef5e1ef963bed5755ea575e4d584b",
+          "bytes": 839,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4954",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4223502efa9dc43e5556647560949ebc0a222a6c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.mdown"
+      ]
+    },
+    "bajie001/ecovacs_bajie_sdk": {
+      "repository": "Bajie001/ecovacs_bajie_sdk",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Bajie001/ecovacs_bajie_sdk/commits/HEAD",
+          "requested_at": "2026-12-08T18:03:57Z",
+          "status": 200,
+          "file": "responses/f74c958b3caed77e6015.json",
+          "sha256": "19011769c1cb588a7b9fba16d964662990f736b4e2f4e2d23a3f3933cbbf6ce7",
+          "bytes": 207017,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4952",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Bajie001/ecovacs_bajie_sdk/git/trees/38a7edec0f6d98ed2d8c127e5c2d337d3c561784?recursive=1",
+          "requested_at": "2026-12-08T18:03:59Z",
+          "status": 200,
+          "file": "responses/fcc19dc8cde5fde90d52.json",
+          "sha256": "1af4bb7e2628ac7b3b74724899e5b41ae9e259ed5daccaaf4653074037693af9",
+          "bytes": 41440,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4951",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "38a7edec0f6d98ed2d8c127e5c2d337d3c561784",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 140,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "README_EN.md",
+        "cpp/README.md",
+        "cpp/README_EN.md",
+        "cpp/delivery_demo/README.md",
+        "cpp/delivery_demo/README_EN.md",
+        "cpp/desk_demo/README.md",
+        "cpp/desk_demo/README_EN.md",
+        "cpp/shoe_sorting_demo/README.md",
+        "cpp/shoe_sorting_demo/README_EN.md",
+        "cpp/toy_storage_demo/README.md",
+        "cpp/toy_storage_demo/README_EN.md",
+        "python/README.md",
+        "python/README_EN.md",
+        "python/beginner_journey/README.md",
+        "python/beginner_journey/README_EN.md",
+        "python/beginner_journey/README_课程导览.ipynb",
+        "python/delivery_demo/README.md",
+        "python/delivery_demo/README_EN.md",
+        "python/desk_demo/README.md",
+        "python/desk_demo/README_EN.md",
+        "python/toy_storage/README.md",
+        "python/toy_storage/README_EN.md"
+      ]
+    },
+    "ecovacs-ai/ecovacs-mcp": {
+      "repository": "ecovacs-ai/ecovacs-mcp",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ecovacs-ai/ecovacs-mcp/commits/HEAD",
+          "requested_at": "2026-12-08T18:04:03Z",
+          "status": 200,
+          "file": "responses/9aa361530a64d4c246bc.json",
+          "sha256": "1134c703b1f8b9af3f7f5fa83b365a545138ac352399c11dd4853c53c13cc9eb",
+          "bytes": 5593,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4949",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ecovacs-ai/ecovacs-mcp/git/trees/e6a1df2136d2d55847f70111a19dda540a0f6815?recursive=1",
+          "requested_at": "2026-12-08T18:04:04Z",
+          "status": 200,
+          "file": "responses/ce043479e321f9710928.json",
+          "sha256": "922278756edc1e9c9933e8d2997647d2e85fa0c6d85f61957389ab4edf02c542",
+          "bytes": 6842,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4948",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "e6a1df2136d2d55847f70111a19dda540a0f6815",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 24,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "README_EN.md"
+      ]
+    },
+    "ecovacs-ai/ecovacs-skills-deebot-control": {
+      "repository": "ecovacs-ai/ecovacs-skills-deebot-control",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ecovacs-ai/ecovacs-skills-deebot-control/commits/HEAD",
+          "requested_at": "2026-12-08T18:04:05Z",
+          "status": 200,
+          "file": "responses/85e0b2e1f4b978e6317c.json",
+          "sha256": "66dfdb4cacf1d8ded416f72d0cca11236fd08e97e0bfa704ec6a45750ecce619",
+          "bytes": 5582,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4947",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ecovacs-ai/ecovacs-skills-deebot-control/git/trees/0feb91866c6a6bc17db005ee556ad1b0bea8d88b?recursive=1",
+          "requested_at": "2026-12-08T18:04:07Z",
+          "status": 200,
+          "file": "responses/e7e39254931ad255e297.json",
+          "sha256": "f1ca895ac263925b3ff347e47eeba790991164bd7f95012d4b8ec3aced46ea4c",
+          "bytes": 2148,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4946",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0feb91866c6a6bc17db005ee556ad1b0bea8d88b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 6,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "README.zh.md"
+      ]
+    },
+    "ecovacs-ai/ecovacs-skills-pet-control": {
+      "repository": "ecovacs-ai/ecovacs-skills-pet-control",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ecovacs-ai/ecovacs-skills-pet-control/commits/HEAD",
+          "requested_at": "2026-12-08T18:04:08Z",
+          "status": 200,
+          "file": "responses/018af1ba1a970ba228c3.json",
+          "sha256": "a9dde55e587e1cf52a57f8e3d5c3ba7a355fe96eb5d3276d2b5e7ca8250cbf3b",
+          "bytes": 48769,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4945",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ecovacs-ai/ecovacs-skills-pet-control/git/trees/31d32e136f714b0b4ae450cea84c42530f2dfb2a?recursive=1",
+          "requested_at": "2026-12-08T18:04:10Z",
+          "status": 200,
+          "file": "responses/80bd173caf30ae942fc2.json",
+          "sha256": "0c75f9bc85598c5bc7aeeec158956cdf30732d4e9799e6d07bf6a21ce5f5474d",
+          "bytes": 2371,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4944",
+            "x-ratelimit-reset": "1796756516",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "31d32e136f714b0b4ae450cea84c42530f2dfb2a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 7,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "README.zh.md"
       ]
     }
   },
