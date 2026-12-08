@@ -932,6 +932,132 @@
       "repository_search_complete": true,
       "owner_discovery_complete": true,
       "complete": true
+    },
+    {
+      "manufacturer": "Jiangsu EYOUBOT Technology Co., Ltd",
+      "pending_count": 36,
+      "queries": [
+        {
+          "kind": "repository_search",
+          "page": 6,
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22Eyoubot%22+urdf+OR+%22Eyoubot%22+description+OR+%22Eyoubot%22+mjcf+OR+%22Eyoubot%22+cad+OR+%22Eyoubot%22+meshes&per_page=100&page=6",
+            "requested_at": "2026-12-08T12:08:46Z",
+            "status": 200,
+            "file": "responses/0fdd6206b3f702e3088f.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "23",
+              "x-ratelimit-reset": "1796731765",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Eyoubot\" type:org",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Eyoubot%22+type%3Aorg&per_page=100&page=1",
+            "requested_at": "2026-12-08T12:08:48Z",
+            "status": 200,
+            "file": "responses/1cdc9dad763f3c6bafa0.json",
+            "sha256": "43ce8ad4cb333daea5dc6d1641dfbeffc176c204893e43416478400e76721977",
+            "bytes": 1314,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "22",
+              "x-ratelimit-reset": "1796731765",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 1
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"Eyoubot\" type:user",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22Eyoubot%22+type%3Auser&per_page=100&page=1",
+            "requested_at": "2026-12-08T12:08:51Z",
+            "status": 200,
+            "file": "responses/339c0e7d8962565dc87c.json",
+            "sha256": "75a8c0e831b1c5d1b1692fa79578826a361f1b2bbd0af00e9814775004bf47dc",
+            "bytes": 982,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "21",
+              "x-ratelimit-reset": "1796731765",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 1
+        }
+      ],
+      "owners": [
+        {
+          "owner": "Shanghai-Eyoubot-Technology-Co-LTD",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/Shanghai-Eyoubot-Technology-Co-LTD/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T12:08:53Z",
+              "status": 200,
+              "file": "responses/993e3b75e05b2f02c294.json",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "bytes": 2,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4896",
+                "x-ratelimit-reset": "1796734910",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [],
+          "complete": true
+        },
+        {
+          "owner": "EYOUBOT",
+          "pages": [
+            {
+              "url": "https://api.github.com/users/EYOUBOT/repos?per_page=100&sort=full_name&page=1",
+              "requested_at": "2026-12-08T12:08:54Z",
+              "status": 200,
+              "file": "responses/077c6aae826c8d9c16ff.json",
+              "sha256": "05626149f8ae3eb96e1d068b71f063c79b148fd3f62f613a477aa7122919d675",
+              "bytes": 9840,
+              "rate": {
+                "x-ratelimit-limit": "5000",
+                "x-ratelimit-remaining": "4895",
+                "x-ratelimit-reset": "1796734910",
+                "x-ratelimit-resource": "core"
+              }
+            }
+          ],
+          "repositories": [
+            {
+              "repository": "EYOUBOT/CANopen",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "1d8aae1afbf35669d25fe0b79c7b3fa76686fdce"
+            },
+            {
+              "repository": "EYOUBOT/EtherCAT",
+              "status": "tree_checked",
+              "geometry": false,
+              "pin": "da2e52fc41ab94bca40c328d2152668247b7cec3"
+            }
+          ],
+          "complete": true
+        }
+      ],
+      "repositories": [],
+      "repository_search_complete": true,
+      "owner_discovery_complete": true,
+      "complete": true
     }
   ],
   "repositories": {
