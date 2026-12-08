@@ -271,14 +271,12 @@ class Run:
     # 1 preflight -------------------------------------------------------------------------
     def st_preflight(self) -> str:
         problems = root_problems(ROOT, merge=not self.dry) + machine_problems()
-        if not problems and not self.dry:
+        if not problems or self.dry:  # the job-owned site worktree (detached at origin/main) holds the notice file the gates read
             try:
                 prepare_worktree(SITE, SITE_WT)
+                self.website = SITE_WT
             except Blocked as b:
-                raise Blocked(f'site worktree: {b.reason}', fatal=True)
-            self.website = SITE_WT
-        elif SITE_WT.exists():
-            self.website = SITE_WT
+                problems.append(f'site worktree: {b.reason}')
         os.environ['GRI_WEBSITE'] = str(self.website)
         for p in (str(ROOT), str(PIPELINE)):
             if p not in sys.path:
