@@ -1302785,6 +1302785,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Foshan Augmented Intelligence Technology",
+        "query": "\"Foshan Augmented Intelligence Technolo\" urdf OR \"Foshan Augmented Intelligence Technolo\" mujoco OR \"Foshan Augmented Intelligence Technolo\" isaac OR \"Foshan Augmented Intelligence Technolo\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Foshan+Augmented+Intelligence+Technolo%22+urdf+OR+%22Foshan+Augmented+Intelligence+Technolo%22+mujoco+OR+%22Foshan+Augmented+Intelligence+Technolo%22+isaac+OR+%22Foshan+Augmented+Intelligence+Technolo%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:15:47Z",
+            "status": 200,
+            "file": "responses/8d9f38b6c82a169a4d1f.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796807783",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
