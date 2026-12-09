@@ -1288708,6 +1288708,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Shanghai MScape Technology Co., Ltd.",
+        "query": "\"MScape\" urdf OR \"MScape\" mujoco OR \"MScape\" isaac OR \"MScape\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22MScape%22+urdf+OR+%22MScape%22+mujoco+OR+%22MScape%22+isaac+OR+%22MScape%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:51:35Z",
+            "status": 200,
+            "file": "responses/653b28d852f05c5dd114.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796806324",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
