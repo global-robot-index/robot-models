@@ -1303839,6 +1303839,1492 @@
       "readme_paths": [
         "README.css"
       ]
+    },
+    "frankarobotics/franka_description": {
+      "repository": "frankarobotics/franka_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/frankarobotics/franka_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:30:46Z",
+          "status": 200,
+          "file": "responses/e50aeea67ddc13bb06d8.json",
+          "sha256": "531290a30aee39ee37018a82ffbdf3c6445d3eea1788e08e6ed8732f9df43007",
+          "bytes": 6916,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4516",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/frankarobotics/franka_description/git/trees/7aeeddc449edf8d62b594f9e36a81da53e7796f9?recursive=1",
+          "requested_at": "2026-12-09T09:30:47Z",
+          "status": 200,
+          "file": "responses/6aef03408015567bca09.json",
+          "sha256": "d324912c36450280d31c56de54ac45123e54d6c09ab08aa1884592ddec78b4b8",
+          "bytes": 67014,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4515",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7aeeddc449edf8d62b594f9e36a81da53e7796f9",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 196,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "accessories/fr3_duo_mount_v0_3/fr3_duo_mount.xacro",
+          "git_blob": "3fb110597256b59400185fbd0f19027c22008f5f",
+          "bytes": 3925
+        },
+        {
+          "path": "accessories/franka_head_v0_2/franka_head.xacro",
+          "git_blob": "8c7f8d22ed7d1687ca34cb6735ecc40b82ae802c",
+          "bytes": 2196
+        },
+        {
+          "path": "accessories/franka_spine_v0_1/franka_spine.xacro",
+          "git_blob": "5f1ef46953c462fa84c6dfe3341f62bf7feab6c7",
+          "bytes": 2714
+        },
+        {
+          "path": "end_effectors/cobot_pump/cobot_pump.srdf.xacro",
+          "git_blob": "e4e27ef19c8cc21387da71634a7265372acca8e9",
+          "bytes": 364
+        },
+        {
+          "path": "end_effectors/cobot_pump/cobot_pump.urdf.xacro",
+          "git_blob": "4bab3bd116c2e30b045bba5ed7d7c53795e96692",
+          "bytes": 1237
+        },
+        {
+          "path": "end_effectors/cobot_pump/cobot_pump_arguments.xacro",
+          "git_blob": "d088bbb72a2b1c1993d43a238b817711d49a2f1b",
+          "bytes": 1292
+        },
+        {
+          "path": "end_effectors/common/ee_with_one_link.xacro",
+          "git_blob": "fdc8c69d351e9ba47eef57d543b71f2e30a3dd4b",
+          "bytes": 1864
+        },
+        {
+          "path": "end_effectors/common/franka_hand.xacro",
+          "git_blob": "b5dc53e778585e9f540c7f4980312b8100bf6b91",
+          "bytes": 5180
+        },
+        {
+          "path": "end_effectors/common/utils.xacro",
+          "git_blob": "d8b7b9887bd3f1fe173cba77efd56c8dd45af652",
+          "bytes": 5699
+        },
+        {
+          "path": "end_effectors/franka_hand/franka_hand.srdf.xacro",
+          "git_blob": "e8fa5e96e6dc1f2855c303f34ef04d1c88447e35",
+          "bytes": 2582
+        },
+        {
+          "path": "end_effectors/franka_hand/franka_hand.urdf.xacro",
+          "git_blob": "c04957bda5d8e53748295b530a768bf5ea7fb5b0",
+          "bytes": 1187
+        },
+        {
+          "path": "end_effectors/franka_hand/franka_hand_arguments.xacro",
+          "git_blob": "f18eab7056e870ccf30ff274375260f773a3e8d5",
+          "bytes": 1381
+        },
+        {
+          "path": "meshes/accessories/fr3_duo_mount_v0_3/collision/fr3_duo_cover.stl",
+          "git_blob": "bf838dd49de198dbbd1691cccf93266a26d42239",
+          "bytes": 16484
+        },
+        {
+          "path": "meshes/accessories/fr3_duo_mount_v0_3/collision/fr3_duo_mount.stl",
+          "git_blob": "5391628eae2585e50777f45fe9449b0c6b4b6bfc",
+          "bytes": 17084
+        },
+        {
+          "path": "meshes/accessories/fr3_duo_mount_v0_3/visual/fr3_duo_cover.dae",
+          "git_blob": "12f168294441ca5bc39eb8c293d6e154aa197cad",
+          "bytes": 2393942
+        },
+        {
+          "path": "meshes/accessories/fr3_duo_mount_v0_3/visual/fr3_duo_mount.dae",
+          "git_blob": "08ab7654b36ea546f85b058be2f7d219fa03f3a1",
+          "bytes": 17829830
+        },
+        {
+          "path": "meshes/accessories/franka_head_v0_2/collision/franka_head.stl",
+          "git_blob": "0bf4f74186e458eb425f4ae812a26db11abc97b2",
+          "bytes": 9684
+        },
+        {
+          "path": "meshes/accessories/franka_head_v0_2/visual/franka_head.dae",
+          "git_blob": "c068423fe3138f30186820462597c37812578a42",
+          "bytes": 11312017
+        },
+        {
+          "path": "meshes/accessories/franka_spine_v0_1/collision/franka_spine.stl",
+          "git_blob": "c9e1e2ffa67cd02358fa6ae8a2329730ec662a65",
+          "bytes": 4684
+        },
+        {
+          "path": "meshes/accessories/franka_spine_v0_1/visual/franka_spine.dae",
+          "git_blob": "4dd2495106993fb7a4fe93d51b502fa9442e8142",
+          "bytes": 319398
+        },
+        {
+          "path": "meshes/robot_ee/cobot_pump/collision/cobot_pump.stl",
+          "git_blob": "88722e6afec5a1ea1c069627f867eac9c7b05b43",
+          "bytes": 4961734
+        },
+        {
+          "path": "meshes/robot_ee/cobot_pump/visual/cobot_pump.dae",
+          "git_blob": "b96dec89ec28da2e0582ee47777bd8d74506b4ab",
+          "bytes": 9812625
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_black/collision/hand.stl",
+          "git_blob": "4e820902eba7b9d959a2e0cc8091f4b0f09ed77a",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_black/visual/finger.dae",
+          "git_blob": "1a8f58e77efccdbe99ddef0cd3ecd92f0b8fc244",
+          "bytes": 52371
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_black/visual/hand.dae",
+          "git_blob": "2a5952562f94252c9e83dafbf85fc2ca19274feb",
+          "bytes": 561219
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_white/collision/hand.stl",
+          "git_blob": "4e820902eba7b9d959a2e0cc8091f4b0f09ed77a",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_white/visual/finger.dae",
+          "git_blob": "1a8f58e77efccdbe99ddef0cd3ecd92f0b8fc244",
+          "bytes": 52371
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_white/visual/hand.dae",
+          "git_blob": "5f3667d4804f13702d5775ba97e77145bda1a736",
+          "bytes": 550371
+        },
+        {
+          "path": "meshes/robots/fer/collision/hand.stl",
+          "git_blob": "4e820902eba7b9d959a2e0cc8091f4b0f09ed77a",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robots/fer/collision/link0.stl",
+          "git_blob": "def070c7077c0ddb33bbe16cd6c75f19dd318734",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robots/fer/collision/link1.stl",
+          "git_blob": "426bcf2d7a04e067e01ab198d0ccfef63c6846e8",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robots/fer/collision/link2.stl",
+          "git_blob": "b369f1599a3c1356611716621f998bd8b5a8863b",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robots/fer/collision/link3.stl",
+          "git_blob": "25162eeedf286d1e27fdd4ba38950ae90678bb0f",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robots/fer/collision/link4.stl",
+          "git_blob": "76c8c33c3e1e6c184f8c3693b390892c25b179e3",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robots/fer/collision/link5.stl",
+          "git_blob": "3006a0b9a695f020e1887128d805d15aaa7fd342",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robots/fer/collision/link6.stl",
+          "git_blob": "2e9594a873f97e572ec68a4e0ab6d65f41f5007e",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robots/fer/collision/link7.stl",
+          "git_blob": "0532d057507637533d25f4b3ed451f213685a61d",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robots/fer/visual/finger.dae",
+          "git_blob": "1a8f58e77efccdbe99ddef0cd3ecd92f0b8fc244",
+          "bytes": 52371
+        },
+        {
+          "path": "meshes/robots/fer/visual/hand.dae",
+          "git_blob": "5f3667d4804f13702d5775ba97e77145bda1a736",
+          "bytes": 550371
+        },
+        {
+          "path": "meshes/robots/fer/visual/link0.dae",
+          "git_blob": "cf4e66fb1da3227c83b7e020db53ca02901a4cb6",
+          "bytes": 1592724
+        },
+        {
+          "path": "meshes/robots/fer/visual/link1.dae",
+          "git_blob": "55923df1925416ff98d7589120544f9a3ad349a2",
+          "bytes": 979605
+        },
+        {
+          "path": "meshes/robots/fer/visual/link2.dae",
+          "git_blob": "c6d9af33a9d39bda0b8985f84b443702a8c19deb",
+          "bytes": 999676
+        },
+        {
+          "path": "meshes/robots/fer/visual/link3.dae",
+          "git_blob": "4984527a447e7414d63fb3c14590a29eb0cc6ed2",
+          "bytes": 1101015
+        },
+        {
+          "path": "meshes/robots/fer/visual/link4.dae",
+          "git_blob": "1f2c9eb87ae885531630170a7f1771a0962548fd",
+          "bytes": 1146855
+        },
+        {
+          "path": "meshes/robots/fer/visual/link5.dae",
+          "git_blob": "f804ac71b8c73a2d15c7d7396420f838b2f7c8c2",
+          "bytes": 1439475
+        },
+        {
+          "path": "meshes/robots/fer/visual/link6.dae",
+          "git_blob": "1361b4aab70f823f66c439c16f9a026773577f62",
+          "bytes": 1729885
+        },
+        {
+          "path": "meshes/robots/fer/visual/link7.dae",
+          "git_blob": "6a7bc35b4c974d07389f430716e5b7e6535be2b0",
+          "bytes": 937548
+        },
+        {
+          "path": "meshes/robots/fp3/collision/link0.stl",
+          "git_blob": "c3d6ad6d7f11d9bc1add1b8f8cbefa927d3e56ee",
+          "bytes": 18784
+        },
+        {
+          "path": "meshes/robots/fp3/collision/link1.stl",
+          "git_blob": "68e6fc88daa89534f5d91291583f6524c52f2100",
+          "bytes": 11884
+        },
+        {
+          "path": "meshes/robots/fp3/collision/link2.stl",
+          "git_blob": "6661feedc5666de5df4d54b1dae5981471805be0",
+          "bytes": 11484
+        },
+        {
+          "path": "meshes/robots/fp3/collision/link3.stl",
+          "git_blob": "58ba8ca5b4a08709851747e16b46040327057be5",
+          "bytes": 13584
+        },
+        {
+          "path": "meshes/robots/fp3/collision/link4.stl",
+          "git_blob": "6d4124d8ed8d91eea4262b976254a1cdb2367049",
+          "bytes": 13184
+        },
+        {
+          "path": "meshes/robots/fp3/collision/link5.stl",
+          "git_blob": "d0e6250aeb628285256f2fde92dc15fcc86493fa",
+          "bytes": 13384
+        },
+        {
+          "path": "meshes/robots/fp3/collision/link6.stl",
+          "git_blob": "006bbaa38d7762860ed7747361d5e8ae24bdbbbb",
+          "bytes": 16234
+        },
+        {
+          "path": "meshes/robots/fp3/collision/link7.stl",
+          "git_blob": "5e0fd5c13c9c4752a7dce7a19fd21b6ef6532fc3",
+          "bytes": 15784
+        },
+        {
+          "path": "meshes/robots/fp3/visual/link0.dae",
+          "git_blob": "5e0269629cbf3c5f675c591cedf1a5442b7abcac",
+          "bytes": 7079745
+        },
+        {
+          "path": "meshes/robots/fp3/visual/link1.dae",
+          "git_blob": "3182cdffe00d1921a6090f6b352195ef51fb0d79",
+          "bytes": 906869
+        },
+        {
+          "path": "meshes/robots/fp3/visual/link2.dae",
+          "git_blob": "f8fd69062763b46e8eb6e2000a4ec4fb27bf823e",
+          "bytes": 921741
+        },
+        {
+          "path": "meshes/robots/fp3/visual/link3.dae",
+          "git_blob": "ddac08750ad7fb8e6fdc39209650b060060427c0",
+          "bytes": 2475300
+        },
+        {
+          "path": "meshes/robots/fp3/visual/link4.dae",
+          "git_blob": "9eaf1bb13e47474316a29f90a3a1ebfac499e469",
+          "bytes": 2533254
+        },
+        {
+          "path": "meshes/robots/fp3/visual/link5.dae",
+          "git_blob": "811fc1ac583267ae2d7ce152ada13e6eb4fadbac",
+          "bytes": 3259318
+        },
+        {
+          "path": "meshes/robots/fp3/visual/link6.dae",
+          "git_blob": "52a41c14101169d95bd02309bfb306dbc1d106df",
+          "bytes": 5252689
+        },
+        {
+          "path": "meshes/robots/fp3/visual/link7.dae",
+          "git_blob": "e9ceb50d65c891a06e219eba5db7bdcf3141c445",
+          "bytes": 4243549
+        },
+        {
+          "path": "meshes/robots/fr3/collision/link0.stl",
+          "git_blob": "c3d6ad6d7f11d9bc1add1b8f8cbefa927d3e56ee",
+          "bytes": 18784
+        },
+        {
+          "path": "meshes/robots/fr3/collision/link1.stl",
+          "git_blob": "68e6fc88daa89534f5d91291583f6524c52f2100",
+          "bytes": 11884
+        },
+        {
+          "path": "meshes/robots/fr3/collision/link2.stl",
+          "git_blob": "6661feedc5666de5df4d54b1dae5981471805be0",
+          "bytes": 11484
+        },
+        {
+          "path": "meshes/robots/fr3/collision/link3.stl",
+          "git_blob": "58ba8ca5b4a08709851747e16b46040327057be5",
+          "bytes": 13584
+        },
+        {
+          "path": "meshes/robots/fr3/collision/link4.stl",
+          "git_blob": "6d4124d8ed8d91eea4262b976254a1cdb2367049",
+          "bytes": 13184
+        },
+        {
+          "path": "meshes/robots/fr3/collision/link5.stl",
+          "git_blob": "d0e6250aeb628285256f2fde92dc15fcc86493fa",
+          "bytes": 13384
+        },
+        {
+          "path": "meshes/robots/fr3/collision/link6.stl",
+          "git_blob": "006bbaa38d7762860ed7747361d5e8ae24bdbbbb",
+          "bytes": 16234
+        },
+        {
+          "path": "meshes/robots/fr3/collision/link7.stl",
+          "git_blob": "5e0fd5c13c9c4752a7dce7a19fd21b6ef6532fc3",
+          "bytes": 15784
+        },
+        {
+          "path": "meshes/robots/fr3/visual/link0.dae",
+          "git_blob": "e3f75601dce3657c7f65c77793ec553fe32dfcd2",
+          "bytes": 7079719
+        },
+        {
+          "path": "meshes/robots/fr3/visual/link1.dae",
+          "git_blob": "95751998e1457610c9e7d2ab6df9aa4e7b0dfd8b",
+          "bytes": 906843
+        },
+        {
+          "path": "meshes/robots/fr3/visual/link2.dae",
+          "git_blob": "76cdf49c521ab2bb14874b8e72b42d092bf30947",
+          "bytes": 921715
+        },
+        {
+          "path": "meshes/robots/fr3/visual/link3.dae",
+          "git_blob": "e165aa32e9f5e659d297823dcdb1399915c77948",
+          "bytes": 2475274
+        },
+        {
+          "path": "meshes/robots/fr3/visual/link4.dae",
+          "git_blob": "c78787e55e04ae3c8cff829c9b529fb0708fc2b5",
+          "bytes": 2533228
+        },
+        {
+          "path": "meshes/robots/fr3/visual/link5.dae",
+          "git_blob": "9a0a3db436c4cb9f4f6c154c1c0022108d973651",
+          "bytes": 3259292
+        },
+        {
+          "path": "meshes/robots/fr3/visual/link6.dae",
+          "git_blob": "d99955ad42ebbadd5596b724cd8e84d7776867e5",
+          "bytes": 5252660
+        },
+        {
+          "path": "meshes/robots/fr3/visual/link7.dae",
+          "git_blob": "05d6a9548a8db8971b7181d7cda5711ef1e32d93",
+          "bytes": 4243523
+        },
+        {
+          "path": "meshes/robots/fr3v2/collision/link0.stl",
+          "git_blob": "fccf0eb963a169c1ceba7e95f1fe32b31ef8246b",
+          "bytes": 13884
+        },
+        {
+          "path": "meshes/robots/fr3v2/collision/link1.stl",
+          "git_blob": "a2dd0a241a3855a10eacae5264e4f0775f4601bc",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/robots/fr3v2/collision/link2.stl",
+          "git_blob": "cd9350a822674a850f207e113f82900c306e2aed",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/robots/fr3v2/collision/link3.stl",
+          "git_blob": "297ce2c75f92faceea8558905db2712e2962a7be",
+          "bytes": 10184
+        },
+        {
+          "path": "meshes/robots/fr3v2/collision/link4.stl",
+          "git_blob": "90881d366068e06d1f7fd3d8035b2aab239e6158",
+          "bytes": 10284
+        },
+        {
+          "path": "meshes/robots/fr3v2/collision/link5.stl",
+          "git_blob": "dab22fbfd816d64c4a4313849d0a6cabf821b2ef",
+          "bytes": 8884
+        },
+        {
+          "path": "meshes/robots/fr3v2/collision/link6.stl",
+          "git_blob": "e6561bf73c3653dbbdb1f128e8191e32a4593cd9",
+          "bytes": 13184
+        },
+        {
+          "path": "meshes/robots/fr3v2/collision/link7.stl",
+          "git_blob": "0461ed5c2fcb96dad900329223ea3a37bd45d59b",
+          "bytes": 16434
+        },
+        {
+          "path": "meshes/robots/fr3v2/visual/link0.dae",
+          "git_blob": "32ceb428a1258ba65c9bac18f114fe89515e495e",
+          "bytes": 8284033
+        },
+        {
+          "path": "meshes/robots/fr3v2/visual/link1.dae",
+          "git_blob": "fbbe716aacc0cf03acc207053e083b322a4d672a",
+          "bytes": 1126308
+        },
+        {
+          "path": "meshes/robots/fr3v2/visual/link2.dae",
+          "git_blob": "1ab745e1cda590fb940ac8f476986ec0342debcf",
+          "bytes": 1201051
+        },
+        {
+          "path": "meshes/robots/fr3v2/visual/link3.dae",
+          "git_blob": "adb698952d313d32e8718344f4ef93a78bab4004",
+          "bytes": 1124234
+        },
+        {
+          "path": "meshes/robots/fr3v2/visual/link4.dae",
+          "git_blob": "96ef7c8c9ce00b8922505190a57a0e4852a70670",
+          "bytes": 1211177
+        },
+        {
+          "path": "meshes/robots/fr3v2/visual/link5.dae",
+          "git_blob": "6a1ab3e5027ea702b35897d2f2fd01aa404b1901",
+          "bytes": 1447173
+        },
+        {
+          "path": "meshes/robots/fr3v2/visual/link6.dae",
+          "git_blob": "8966052d8ef7859862c1b3137bd0224fae4060db",
+          "bytes": 9441719
+        },
+        {
+          "path": "meshes/robots/fr3v2/visual/link7.dae",
+          "git_blob": "cd7a497621e47664abc89a2d3cadc94bb7528a11",
+          "bytes": 4772089
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/collision/link0.stl",
+          "git_blob": "fccf0eb963a169c1ceba7e95f1fe32b31ef8246b",
+          "bytes": 13884
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/collision/link1.stl",
+          "git_blob": "a2dd0a241a3855a10eacae5264e4f0775f4601bc",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/collision/link2.stl",
+          "git_blob": "cd9350a822674a850f207e113f82900c306e2aed",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/collision/link3.stl",
+          "git_blob": "297ce2c75f92faceea8558905db2712e2962a7be",
+          "bytes": 10184
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/collision/link4.stl",
+          "git_blob": "90881d366068e06d1f7fd3d8035b2aab239e6158",
+          "bytes": 10284
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/collision/link5.stl",
+          "git_blob": "dab22fbfd816d64c4a4313849d0a6cabf821b2ef",
+          "bytes": 8884
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/collision/link6.stl",
+          "git_blob": "e6561bf73c3653dbbdb1f128e8191e32a4593cd9",
+          "bytes": 13184
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/collision/link7.stl",
+          "git_blob": "0461ed5c2fcb96dad900329223ea3a37bd45d59b",
+          "bytes": 16434
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/visual/link0.dae",
+          "git_blob": "32ceb428a1258ba65c9bac18f114fe89515e495e",
+          "bytes": 8284033
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/visual/link1.dae",
+          "git_blob": "fbbe716aacc0cf03acc207053e083b322a4d672a",
+          "bytes": 1126308
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/visual/link2.dae",
+          "git_blob": "1ab745e1cda590fb940ac8f476986ec0342debcf",
+          "bytes": 1201051
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/visual/link3.dae",
+          "git_blob": "adb698952d313d32e8718344f4ef93a78bab4004",
+          "bytes": 1124234
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/visual/link4.dae",
+          "git_blob": "96ef7c8c9ce00b8922505190a57a0e4852a70670",
+          "bytes": 1211177
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/visual/link5.dae",
+          "git_blob": "6a1ab3e5027ea702b35897d2f2fd01aa404b1901",
+          "bytes": 1447173
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/visual/link6.dae",
+          "git_blob": "8966052d8ef7859862c1b3137bd0224fae4060db",
+          "bytes": 9441719
+        },
+        {
+          "path": "meshes/robots/fr3v2_1/visual/link7.dae",
+          "git_blob": "cd7a497621e47664abc89a2d3cadc94bb7528a11",
+          "bytes": 4772089
+        },
+        {
+          "path": "meshes/robots/tmrv0_2/collision/tmrv0_2.stl",
+          "git_blob": "beea1b67229e697fd42d10b62d9cedeb69cafe62",
+          "bytes": 54284
+        },
+        {
+          "path": "meshes/robots/tmrv0_2/visual/tmrv0_2.dae",
+          "git_blob": "80c658f53656250c740b6929c89a03fac6219af0",
+          "bytes": 27702978
+        },
+        {
+          "path": "robots/common/franka_arm.srdf.xacro",
+          "git_blob": "8a9d9494c8a075b8daf4bfff889c78e3a6f52b06",
+          "bytes": 3615
+        },
+        {
+          "path": "robots/common/franka_arm.xacro",
+          "git_blob": "f11e66baa7b89023d92a4ecccd0dae08eaefb0d2",
+          "bytes": 9002
+        },
+        {
+          "path": "robots/common/franka_robot.xacro",
+          "git_blob": "f9e54bcbe8131ec140df2fccaa3c2782476ad3e2",
+          "bytes": 4722
+        },
+        {
+          "path": "robots/common/group_definition.xacro",
+          "git_blob": "a991c3da1b7e0b3e1d79caaeb66d6eb0b5015789",
+          "bytes": 1191
+        },
+        {
+          "path": "robots/common/utils.xacro",
+          "git_blob": "43cd3af2f2969aaab68dd72f1ee4e543398129c6",
+          "bytes": 11741
+        },
+        {
+          "path": "robots/fer/fer.srdf.xacro",
+          "git_blob": "7261d90564161147ba6fdcff850b1592a4488d78",
+          "bytes": 1212
+        },
+        {
+          "path": "robots/fer/fer.urdf.xacro",
+          "git_blob": "8032c0e681ed63320eeeaa2077b454b5706fd108",
+          "bytes": 2863
+        },
+        {
+          "path": "robots/fp3/fp3.srdf.xacro",
+          "git_blob": "e10f09090ed415028ca56498bb004bc18708e8cb",
+          "bytes": 1212
+        },
+        {
+          "path": "robots/fp3/fp3.urdf.xacro",
+          "git_blob": "803769f160a9eae9c1a13b8cc03e163cebe62e19",
+          "bytes": 2863
+        },
+        {
+          "path": "robots/fr3/fr3.srdf.xacro",
+          "git_blob": "734cf00d692af0ea3c01d42d2581c700d7e4961e",
+          "bytes": 1212
+        },
+        {
+          "path": "robots/fr3/fr3.urdf.xacro",
+          "git_blob": "d4b7b865588f13ad812225588c3c40ffb4ad54bc",
+          "bytes": 2863
+        },
+        {
+          "path": "robots/fr3_duo/fr3_duo.srdf.xacro",
+          "git_blob": "982807d1d9532fa2fb1550a58449400a971db12f",
+          "bytes": 7025
+        },
+        {
+          "path": "robots/fr3_duo/fr3_duo.urdf.xacro",
+          "git_blob": "37c5980a57cb40fb9c7a80d528751395b5c9a0e7",
+          "bytes": 3105
+        },
+        {
+          "path": "robots/fr3_duo/fr3_duo.xacro",
+          "git_blob": "de782f6f0869de71173f3a9a5b3159b8fa9d911c",
+          "bytes": 3270
+        },
+        {
+          "path": "robots/fr3v2/fr3v2.srdf.xacro",
+          "git_blob": "25fec3692b5128b7347f646ec59237684d993998",
+          "bytes": 1216
+        },
+        {
+          "path": "robots/fr3v2/fr3v2.urdf.xacro",
+          "git_blob": "8c11a6a77d12654164c6b4f1b0ee8dfbddd94337",
+          "bytes": 2869
+        },
+        {
+          "path": "robots/fr3v2_1/fr3v2_1.srdf.xacro",
+          "git_blob": "079c45d653c7d336103cb40aa8acb1ac15b63055",
+          "bytes": 1220
+        },
+        {
+          "path": "robots/fr3v2_1/fr3v2_1.urdf.xacro",
+          "git_blob": "6ba193028ded3f5bd10c357ad9bd1ffed3165113",
+          "bytes": 2875
+        },
+        {
+          "path": "robots/mobile_fr3_duo_v0_2/mobile_fr3_duo_v0_2.srdf.xacro",
+          "git_blob": "77b30a6b6ba2b77e61dce93176b2cf3fc800da77",
+          "bytes": 30559
+        },
+        {
+          "path": "robots/mobile_fr3_duo_v0_2/mobile_fr3_duo_v0_2.urdf.xacro",
+          "git_blob": "bfb1f85371fc09648e54b2b2921cf54ef90e5ea4",
+          "bytes": 2852
+        },
+        {
+          "path": "robots/mobile_fr3_duo_v0_2/mobile_fr3_duo_v0_2.xacro",
+          "git_blob": "3f76e1f3cc07b71277206adf17abd96fdf679ff6",
+          "bytes": 2811
+        },
+        {
+          "path": "robots/tmrv0_2/argo_drive.xacro",
+          "git_blob": "6ffc3c943b131d3c782d37248abab9720db6eaf0",
+          "bytes": 3672
+        },
+        {
+          "path": "robots/tmrv0_2/caster_wheel.xacro",
+          "git_blob": "f658131a984dfcb06959602f96c588304f110574",
+          "bytes": 3285
+        },
+        {
+          "path": "robots/tmrv0_2/inertia.xacro",
+          "git_blob": "4c22a4943a3034bdbcb3d187949f37d5627ce8db",
+          "bytes": 2294
+        },
+        {
+          "path": "robots/tmrv0_2/rocker_arm.xacro",
+          "git_blob": "ddf057f21e5f332c9715aac1e5f45da63e265959",
+          "bytes": 1395
+        },
+        {
+          "path": "robots/tmrv0_2/tmrv0_2.urdf.xacro",
+          "git_blob": "867a4e57ba9a6cf075d150c1c5327bfb8cf38bcf",
+          "bytes": 1165
+        },
+        {
+          "path": "robots/tmrv0_2/tmrv0_2.xacro",
+          "git_blob": "080c2b590c5a38a3388ac2239240e69f6876b51b",
+          "bytes": 5612
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "readme_paths": [
+        "README.rst"
+      ]
+    },
+    "tum-lsy/aloha4franka": {
+      "repository": "TUM-LSY/aloha4franka",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/TUM-LSY/aloha4franka/commits/HEAD",
+          "requested_at": "2026-12-09T09:30:50Z",
+          "status": 200,
+          "file": "responses/b87b1c84eeed98da518a.json",
+          "sha256": "ea049a2dd9908845dcdbdf0028c94d9c94aafe20617a8a7a4423c039ef5ac7fc",
+          "bytes": 6157,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4514",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/TUM-LSY/aloha4franka/git/trees/62eb4e6eb48b356be5a60dc1c152e3b275bb403c?recursive=1",
+          "requested_at": "2026-12-09T09:30:51Z",
+          "status": 200,
+          "file": "responses/ab8147369995f0793a15.json",
+          "sha256": "7176f5d16518446424dfe662887856609c56a4f36f843729eaca554ff9e27d09",
+          "bytes": 22958,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4513",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "62eb4e6eb48b356be5a60dc1c152e3b275bb403c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 87,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "CAD/Aloha4franka_Assembly.stl",
+          "git_blob": "ef531ab14ca97c8eb19fe1a0a9fe9f68dea26819",
+          "bytes": 3567984
+        },
+        {
+          "path": "CAD/cable_holder_micro_usb.stl",
+          "git_blob": "8d1b7011b7b6f3b82bf56c8e98209e4fe3e00c81",
+          "bytes": 15284
+        },
+        {
+          "path": "CAD/cable_holder_usb_c.stl",
+          "git_blob": "d5a172737860c80cec14af2b0fa25ad727086442",
+          "bytes": 15284
+        },
+        {
+          "path": "CAD/finray_finger_adapter.stl",
+          "git_blob": "18befee70a808b4e79145437d8a302cdf8ba32e5",
+          "bytes": 95684
+        },
+        {
+          "path": "CAD/finray_finger_adapter_tilted.stl",
+          "git_blob": "559a4f15185337b2f14de7ca425fda79081a2e24",
+          "bytes": 36884
+        },
+        {
+          "path": "CAD/finray_left_finger.stl",
+          "git_blob": "bf137cab15f7e8f28e49c141f67cd64c277120c7",
+          "bytes": 210184
+        },
+        {
+          "path": "CAD/finray_right_finger.stl",
+          "git_blob": "bfc68bc2291a835cf49ac6a7b4c1a33bd9f95705",
+          "bytes": 419484
+        },
+        {
+          "path": "CAD/franka_to_gripper_connection.stl",
+          "git_blob": "038d6ce8e7dc69aadb6d548f5ffc4cbd33f03b90",
+          "bytes": 568284
+        },
+        {
+          "path": "CAD/gripper_backplate.stl",
+          "git_blob": "5b8ea63dc21287ffc284b4b62dde4ca2c391efd5",
+          "bytes": 647984
+        },
+        {
+          "path": "CAD/handle.stl",
+          "git_blob": "6021eb2e85ba20d53ea7529ae5225b9e35423964",
+          "bytes": 234584
+        },
+        {
+          "path": "CAD/trigger.stl",
+          "git_blob": "1bdcae6834c45e1c8f261eaccb422ce28f933d27",
+          "bytes": 120284
+        },
+        {
+          "path": "CAD/trigger_mirrored.stl",
+          "git_blob": "016c214a5950717aa9e03dd2f7b7e467b539ebd9",
+          "bytes": 107284
+        },
+        {
+          "path": "urdf/assets/aloha_camera_holder.stl",
+          "git_blob": "8472c4798528bf1891398bc7a48e14bdce8ffa6d",
+          "bytes": 1629184
+        },
+        {
+          "path": "urdf/assets/back_connector.stl",
+          "git_blob": "b5f5d834ce20ab16665781b58780414abfb4ad0b",
+          "bytes": 341284
+        },
+        {
+          "path": "urdf/assets/bridge_rail_helper.stl",
+          "git_blob": "7e9c8509c275d0252c5df68c01a2d5674b77b775",
+          "bytes": 349284
+        },
+        {
+          "path": "urdf/assets/finger_to_rail_connector.stl",
+          "git_blob": "aecc7b638b16d7308a00faef7b7f266936672b19",
+          "bytes": 280784
+        },
+        {
+          "path": "urdf/assets/finger_v1_left.stl",
+          "git_blob": "af55d92b96e2c469b57713ad0ee7df1e537a4871",
+          "bytes": 80684
+        },
+        {
+          "path": "urdf/assets/finger_v1_right.stl",
+          "git_blob": "bed7c257aca289d3281a6a5934f5bcd378d904a8",
+          "bytes": 80784
+        },
+        {
+          "path": "urdf/assets/flat_finger.stl",
+          "git_blob": "404d7733f95f9482e3ddd2969c5f2489bd14fa61",
+          "bytes": 67684
+        },
+        {
+          "path": "urdf/assets/gripper_backplate.stl",
+          "git_blob": "c68e76e0b30e64ca74f6a4f84fc894900d6cc3c3",
+          "bytes": 825884
+        },
+        {
+          "path": "urdf/assets/gripper_backplate_v1.stl",
+          "git_blob": "f65d64d6f3685bb18c282fb9169b76877b464137",
+          "bytes": 796084
+        },
+        {
+          "path": "urdf/assets/mocked_motor.stl",
+          "git_blob": "4ec4fc626250f7fbaa22cd193fa55b056b1968ed",
+          "bytes": 117084
+        },
+        {
+          "path": "urdf/robot.urdf",
+          "git_blob": "f71d9b4b349c5e423f3efbca4b5c88d0ce6ec847",
+          "bytes": 8887
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "billybbob/franka_description": {
+      "repository": "billybbob/franka_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/billybbob/franka_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:30:54Z",
+          "status": 200,
+          "file": "responses/35d584709ea0b75aa198.json",
+          "sha256": "a6171e429d5d9a9af0b4a04ba51579c616006ac5e8586d9c9336a2fe4d108590",
+          "bytes": 117272,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4512",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/billybbob/franka_description/git/trees/b49a21133144bb4e0232d414d5e5431ef1527df1?recursive=1",
+          "requested_at": "2026-12-09T09:30:58Z",
+          "status": 200,
+          "file": "responses/4e382ede4bd0a4695d54.json",
+          "sha256": "b62d3303c85de4f0e584e6ba61055f439efaf674a26120fdc2f20ce0b68f9f3e",
+          "bytes": 50109,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4511",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "b49a21133144bb4e0232d414d5e5431ef1527df1",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 150,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "end_effectors/cobot_pump/cobot_pump.urdf.xacro",
+          "git_blob": "c3c1c78eb5dc78207a19e9fa0aec1f734fd249df",
+          "bytes": 1179
+        },
+        {
+          "path": "end_effectors/cobot_pump/cobot_pump_arguments.xacro",
+          "git_blob": "07e475b3be05d2a9d00a1c014d902c96bf2e2bcd",
+          "bytes": 1229
+        },
+        {
+          "path": "end_effectors/common/ee_with_one_link.xacro",
+          "git_blob": "6b98037bb2486be475369b4717c319b504f6a99c",
+          "bytes": 1735
+        },
+        {
+          "path": "end_effectors/common/franka_hand.xacro",
+          "git_blob": "eaf13ef2ce23f7c38c19a87aac0060c823c30b33",
+          "bytes": 5068
+        },
+        {
+          "path": "end_effectors/common/utils.xacro",
+          "git_blob": "5036bc5523c9c3d7f659138932658eab64ba3793",
+          "bytes": 5517
+        },
+        {
+          "path": "end_effectors/franka_hand/franka_hand.srdf.xacro",
+          "git_blob": "52c41ece97a5f69e4cfc2eae711ea53cb1668e9a",
+          "bytes": 2579
+        },
+        {
+          "path": "end_effectors/franka_hand/franka_hand.urdf.xacro",
+          "git_blob": "165bba44bdaca5d012e3f53e962695692fae8bc8",
+          "bytes": 1129
+        },
+        {
+          "path": "end_effectors/franka_hand/franka_hand_arguments.xacro",
+          "git_blob": "fd48aebcc6f0f3a3a0b9d6d2dbd679e4da8da2b5",
+          "bytes": 1318
+        },
+        {
+          "path": "meshes/robot_arms/fer/collision/hand.stl",
+          "git_blob": "4e820902eba7b9d959a2e0cc8091f4b0f09ed77a",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robot_arms/fer/collision/link0.stl",
+          "git_blob": "def070c7077c0ddb33bbe16cd6c75f19dd318734",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robot_arms/fer/collision/link1.stl",
+          "git_blob": "426bcf2d7a04e067e01ab198d0ccfef63c6846e8",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robot_arms/fer/collision/link2.stl",
+          "git_blob": "b369f1599a3c1356611716621f998bd8b5a8863b",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robot_arms/fer/collision/link3.stl",
+          "git_blob": "25162eeedf286d1e27fdd4ba38950ae90678bb0f",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robot_arms/fer/collision/link4.stl",
+          "git_blob": "76c8c33c3e1e6c184f8c3693b390892c25b179e3",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robot_arms/fer/collision/link5.stl",
+          "git_blob": "3006a0b9a695f020e1887128d805d15aaa7fd342",
+          "bytes": 15084
+        },
+        {
+          "path": "meshes/robot_arms/fer/collision/link6.stl",
+          "git_blob": "2e9594a873f97e572ec68a4e0ab6d65f41f5007e",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robot_arms/fer/collision/link7.stl",
+          "git_blob": "0532d057507637533d25f4b3ed451f213685a61d",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/finger.dae",
+          "git_blob": "1a8f58e77efccdbe99ddef0cd3ecd92f0b8fc244",
+          "bytes": 52371
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/hand.dae",
+          "git_blob": "5f3667d4804f13702d5775ba97e77145bda1a736",
+          "bytes": 550371
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/link0.dae",
+          "git_blob": "cf4e66fb1da3227c83b7e020db53ca02901a4cb6",
+          "bytes": 1592724
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/link1.dae",
+          "git_blob": "55923df1925416ff98d7589120544f9a3ad349a2",
+          "bytes": 979605
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/link2.dae",
+          "git_blob": "c6d9af33a9d39bda0b8985f84b443702a8c19deb",
+          "bytes": 999676
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/link3.dae",
+          "git_blob": "4984527a447e7414d63fb3c14590a29eb0cc6ed2",
+          "bytes": 1101015
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/link4.dae",
+          "git_blob": "1f2c9eb87ae885531630170a7f1771a0962548fd",
+          "bytes": 1146855
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/link5.dae",
+          "git_blob": "f804ac71b8c73a2d15c7d7396420f838b2f7c8c2",
+          "bytes": 1439475
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/link6.dae",
+          "git_blob": "1361b4aab70f823f66c439c16f9a026773577f62",
+          "bytes": 1729885
+        },
+        {
+          "path": "meshes/robot_arms/fer/visual/link7.dae",
+          "git_blob": "6a7bc35b4c974d07389f430716e5b7e6535be2b0",
+          "bytes": 937548
+        },
+        {
+          "path": "meshes/robot_arms/fp3/collision/link0.stl",
+          "git_blob": "c3d6ad6d7f11d9bc1add1b8f8cbefa927d3e56ee",
+          "bytes": 18784
+        },
+        {
+          "path": "meshes/robot_arms/fp3/collision/link1.stl",
+          "git_blob": "68e6fc88daa89534f5d91291583f6524c52f2100",
+          "bytes": 11884
+        },
+        {
+          "path": "meshes/robot_arms/fp3/collision/link2.stl",
+          "git_blob": "6661feedc5666de5df4d54b1dae5981471805be0",
+          "bytes": 11484
+        },
+        {
+          "path": "meshes/robot_arms/fp3/collision/link3.stl",
+          "git_blob": "58ba8ca5b4a08709851747e16b46040327057be5",
+          "bytes": 13584
+        },
+        {
+          "path": "meshes/robot_arms/fp3/collision/link4.stl",
+          "git_blob": "6d4124d8ed8d91eea4262b976254a1cdb2367049",
+          "bytes": 13184
+        },
+        {
+          "path": "meshes/robot_arms/fp3/collision/link5.stl",
+          "git_blob": "d0e6250aeb628285256f2fde92dc15fcc86493fa",
+          "bytes": 13384
+        },
+        {
+          "path": "meshes/robot_arms/fp3/collision/link6.stl",
+          "git_blob": "006bbaa38d7762860ed7747361d5e8ae24bdbbbb",
+          "bytes": 16234
+        },
+        {
+          "path": "meshes/robot_arms/fp3/collision/link7.stl",
+          "git_blob": "5e0fd5c13c9c4752a7dce7a19fd21b6ef6532fc3",
+          "bytes": 15784
+        },
+        {
+          "path": "meshes/robot_arms/fp3/visual/link0.dae",
+          "git_blob": "5e0269629cbf3c5f675c591cedf1a5442b7abcac",
+          "bytes": 7079745
+        },
+        {
+          "path": "meshes/robot_arms/fp3/visual/link1.dae",
+          "git_blob": "3182cdffe00d1921a6090f6b352195ef51fb0d79",
+          "bytes": 906869
+        },
+        {
+          "path": "meshes/robot_arms/fp3/visual/link2.dae",
+          "git_blob": "f8fd69062763b46e8eb6e2000a4ec4fb27bf823e",
+          "bytes": 921741
+        },
+        {
+          "path": "meshes/robot_arms/fp3/visual/link3.dae",
+          "git_blob": "ddac08750ad7fb8e6fdc39209650b060060427c0",
+          "bytes": 2475300
+        },
+        {
+          "path": "meshes/robot_arms/fp3/visual/link4.dae",
+          "git_blob": "9eaf1bb13e47474316a29f90a3a1ebfac499e469",
+          "bytes": 2533254
+        },
+        {
+          "path": "meshes/robot_arms/fp3/visual/link5.dae",
+          "git_blob": "811fc1ac583267ae2d7ce152ada13e6eb4fadbac",
+          "bytes": 3259318
+        },
+        {
+          "path": "meshes/robot_arms/fp3/visual/link6.dae",
+          "git_blob": "52a41c14101169d95bd02309bfb306dbc1d106df",
+          "bytes": 5252689
+        },
+        {
+          "path": "meshes/robot_arms/fp3/visual/link7.dae",
+          "git_blob": "e9ceb50d65c891a06e219eba5db7bdcf3141c445",
+          "bytes": 4243549
+        },
+        {
+          "path": "meshes/robot_arms/fr3/collision/link0.stl",
+          "git_blob": "c3d6ad6d7f11d9bc1add1b8f8cbefa927d3e56ee",
+          "bytes": 18784
+        },
+        {
+          "path": "meshes/robot_arms/fr3/collision/link1.stl",
+          "git_blob": "68e6fc88daa89534f5d91291583f6524c52f2100",
+          "bytes": 11884
+        },
+        {
+          "path": "meshes/robot_arms/fr3/collision/link2.stl",
+          "git_blob": "6661feedc5666de5df4d54b1dae5981471805be0",
+          "bytes": 11484
+        },
+        {
+          "path": "meshes/robot_arms/fr3/collision/link3.stl",
+          "git_blob": "58ba8ca5b4a08709851747e16b46040327057be5",
+          "bytes": 13584
+        },
+        {
+          "path": "meshes/robot_arms/fr3/collision/link4.stl",
+          "git_blob": "6d4124d8ed8d91eea4262b976254a1cdb2367049",
+          "bytes": 13184
+        },
+        {
+          "path": "meshes/robot_arms/fr3/collision/link5.stl",
+          "git_blob": "d0e6250aeb628285256f2fde92dc15fcc86493fa",
+          "bytes": 13384
+        },
+        {
+          "path": "meshes/robot_arms/fr3/collision/link6.stl",
+          "git_blob": "006bbaa38d7762860ed7747361d5e8ae24bdbbbb",
+          "bytes": 16234
+        },
+        {
+          "path": "meshes/robot_arms/fr3/collision/link7.stl",
+          "git_blob": "5e0fd5c13c9c4752a7dce7a19fd21b6ef6532fc3",
+          "bytes": 15784
+        },
+        {
+          "path": "meshes/robot_arms/fr3/visual/link0.dae",
+          "git_blob": "e3f75601dce3657c7f65c77793ec553fe32dfcd2",
+          "bytes": 7079719
+        },
+        {
+          "path": "meshes/robot_arms/fr3/visual/link1.dae",
+          "git_blob": "95751998e1457610c9e7d2ab6df9aa4e7b0dfd8b",
+          "bytes": 906843
+        },
+        {
+          "path": "meshes/robot_arms/fr3/visual/link2.dae",
+          "git_blob": "76cdf49c521ab2bb14874b8e72b42d092bf30947",
+          "bytes": 921715
+        },
+        {
+          "path": "meshes/robot_arms/fr3/visual/link3.dae",
+          "git_blob": "e165aa32e9f5e659d297823dcdb1399915c77948",
+          "bytes": 2475274
+        },
+        {
+          "path": "meshes/robot_arms/fr3/visual/link4.dae",
+          "git_blob": "c78787e55e04ae3c8cff829c9b529fb0708fc2b5",
+          "bytes": 2533228
+        },
+        {
+          "path": "meshes/robot_arms/fr3/visual/link5.dae",
+          "git_blob": "9a0a3db436c4cb9f4f6c154c1c0022108d973651",
+          "bytes": 3259292
+        },
+        {
+          "path": "meshes/robot_arms/fr3/visual/link6.dae",
+          "git_blob": "d99955ad42ebbadd5596b724cd8e84d7776867e5",
+          "bytes": 5252660
+        },
+        {
+          "path": "meshes/robot_arms/fr3/visual/link7.dae",
+          "git_blob": "05d6a9548a8db8971b7181d7cda5711ef1e32d93",
+          "bytes": 4243523
+        },
+        {
+          "path": "meshes/robot_arms/fr3_duo/cover/collision/fr3_duo_cover.stl",
+          "git_blob": "0adbb5be50ccc2bc75b9bf823b13a7328971ee36",
+          "bytes": 17284
+        },
+        {
+          "path": "meshes/robot_arms/fr3_duo/cover/visual/fr3_duo_cover.dae",
+          "git_blob": "9a2bee68ffbae0474b69ae78834ac7d813f5e0be",
+          "bytes": 13515943
+        },
+        {
+          "path": "meshes/robot_arms/fr3_duo/mount/collision/fr3_duo_mount.stl",
+          "git_blob": "2e9ee2695fa87b7d31c2335e46b6c96f7afc9c1d",
+          "bytes": 23684
+        },
+        {
+          "path": "meshes/robot_arms/fr3_duo/mount/visual/fr3_duo_mount.stl",
+          "git_blob": "2e9ee2695fa87b7d31c2335e46b6c96f7afc9c1d",
+          "bytes": 23684
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/collision/link0.stl",
+          "git_blob": "fccf0eb963a169c1ceba7e95f1fe32b31ef8246b",
+          "bytes": 13884
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/collision/link1.stl",
+          "git_blob": "a2dd0a241a3855a10eacae5264e4f0775f4601bc",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/collision/link2.stl",
+          "git_blob": "cd9350a822674a850f207e113f82900c306e2aed",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/collision/link3.stl",
+          "git_blob": "297ce2c75f92faceea8558905db2712e2962a7be",
+          "bytes": 10184
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/collision/link4.stl",
+          "git_blob": "90881d366068e06d1f7fd3d8035b2aab239e6158",
+          "bytes": 10284
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/collision/link5.stl",
+          "git_blob": "dab22fbfd816d64c4a4313849d0a6cabf821b2ef",
+          "bytes": 8884
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/collision/link6.stl",
+          "git_blob": "e6561bf73c3653dbbdb1f128e8191e32a4593cd9",
+          "bytes": 13184
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/collision/link7.stl",
+          "git_blob": "0461ed5c2fcb96dad900329223ea3a37bd45d59b",
+          "bytes": 16434
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/visual/link0.dae",
+          "git_blob": "32ceb428a1258ba65c9bac18f114fe89515e495e",
+          "bytes": 8284033
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/visual/link1.dae",
+          "git_blob": "fbbe716aacc0cf03acc207053e083b322a4d672a",
+          "bytes": 1126308
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/visual/link2.dae",
+          "git_blob": "1ab745e1cda590fb940ac8f476986ec0342debcf",
+          "bytes": 1201051
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/visual/link3.dae",
+          "git_blob": "adb698952d313d32e8718344f4ef93a78bab4004",
+          "bytes": 1124234
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/visual/link4.dae",
+          "git_blob": "96ef7c8c9ce00b8922505190a57a0e4852a70670",
+          "bytes": 1211177
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/visual/link5.dae",
+          "git_blob": "6a1ab3e5027ea702b35897d2f2fd01aa404b1901",
+          "bytes": 1447173
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/visual/link6.dae",
+          "git_blob": "8966052d8ef7859862c1b3137bd0224fae4060db",
+          "bytes": 9441719
+        },
+        {
+          "path": "meshes/robot_arms/fr3v2/visual/link7.dae",
+          "git_blob": "cd7a497621e47664abc89a2d3cadc94bb7528a11",
+          "bytes": 4772089
+        },
+        {
+          "path": "meshes/robot_ee/cobot_pump/collision/cobot_pump.stl",
+          "git_blob": "88722e6afec5a1ea1c069627f867eac9c7b05b43",
+          "bytes": 4961734
+        },
+        {
+          "path": "meshes/robot_ee/cobot_pump/visual/cobot_pump.dae",
+          "git_blob": "b96dec89ec28da2e0582ee47777bd8d74506b4ab",
+          "bytes": 9812625
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_black/collision/hand.stl",
+          "git_blob": "4e820902eba7b9d959a2e0cc8091f4b0f09ed77a",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_black/visual/finger.dae",
+          "git_blob": "1a8f58e77efccdbe99ddef0cd3ecd92f0b8fc244",
+          "bytes": 52371
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_black/visual/hand.dae",
+          "git_blob": "2a5952562f94252c9e83dafbf85fc2ca19274feb",
+          "bytes": 561219
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_white/collision/hand.stl",
+          "git_blob": "4e820902eba7b9d959a2e0cc8091f4b0f09ed77a",
+          "bytes": 10084
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_white/visual/finger.dae",
+          "git_blob": "1a8f58e77efccdbe99ddef0cd3ecd92f0b8fc244",
+          "bytes": 52371
+        },
+        {
+          "path": "meshes/robot_ee/franka_hand_white/visual/hand.dae",
+          "git_blob": "5f3667d4804f13702d5775ba97e77145bda1a736",
+          "bytes": 550371
+        },
+        {
+          "path": "robots/common/franka_arm.ros2_control.xacro",
+          "git_blob": "cfa5040b6816378b243c8eecd6999b4a81bd91ef",
+          "bytes": 5248
+        },
+        {
+          "path": "robots/common/franka_arm.srdf.xacro",
+          "git_blob": "0a5e6d6e32a02de470779a374bae622f252be5ce",
+          "bytes": 3082
+        },
+        {
+          "path": "robots/common/franka_arm.xacro",
+          "git_blob": "233fee1ca3d0d731fae3af1ae91c7c88dcacb9fe",
+          "bytes": 7629
+        },
+        {
+          "path": "robots/common/franka_robot.xacro",
+          "git_blob": "3eedb75cc62679cdf49cdf3e74fe1146146ea722",
+          "bytes": 8413
+        },
+        {
+          "path": "robots/common/group_definition.xacro",
+          "git_blob": "a991c3da1b7e0b3e1d79caaeb66d6eb0b5015789",
+          "bytes": 1191
+        },
+        {
+          "path": "robots/common/utils.xacro",
+          "git_blob": "68e875312be49a5437480ed8298008cbebf12f80",
+          "bytes": 14527
+        },
+        {
+          "path": "robots/fer/fer.srdf.xacro",
+          "git_blob": "5a8b0f5717457248efbaaa82e063bde969a8b7ce",
+          "bytes": 1075
+        },
+        {
+          "path": "robots/fer/fer.urdf.xacro",
+          "git_blob": "640172dec79f13a7ddb4f3e073cdb36e9cc85d61",
+          "bytes": 3485
+        },
+        {
+          "path": "robots/fp3/fp3.srdf.xacro",
+          "git_blob": "da1b397dd8ca8ebd5587d133f1ec89a410cfe3d7",
+          "bytes": 1075
+        },
+        {
+          "path": "robots/fp3/fp3.urdf.xacro",
+          "git_blob": "1cbb74ddf7fd96f98964333db81f63a2cb87b07a",
+          "bytes": 3009
+        },
+        {
+          "path": "robots/fr3/fr3.srdf.xacro",
+          "git_blob": "85a896ee9cd01edadd19c72ed8d3e3231e6bf448",
+          "bytes": 1075
+        },
+        {
+          "path": "robots/fr3/fr3.urdf.xacro",
+          "git_blob": "809f7a79ec26aa607cd7cddf77435399bcff5887",
+          "bytes": 3010
+        },
+        {
+          "path": "robots/fr3_duo/fr3_duo.urdf.xacro",
+          "git_blob": "5153ed816746f0736d48909e99e3fe29f5b0e33d",
+          "bytes": 5530
+        },
+        {
+          "path": "robots/fr3_duo/fr3_duo_arm.urdf.xacro",
+          "git_blob": "50015b3361463efe0f018f6feeb3bf8cb17378cb",
+          "bytes": 4417
+        },
+        {
+          "path": "robots/fr3_duo/fr3_duo_cover/fr3_duo_cover.xacro",
+          "git_blob": "290d630ab2069021088f81a22785b97e40304b08",
+          "bytes": 912
+        },
+        {
+          "path": "robots/fr3_duo/fr3_duo_fixed_structure.urdf.xacro",
+          "git_blob": "8a7453d63d23757f655c82b5f5bf296e6e00fe97",
+          "bytes": 992
+        },
+        {
+          "path": "robots/fr3_duo/fr3_duo_mount/fr3_duo_mount.xacro",
+          "git_blob": "b00a645f1f5a56fe122344d84f128ab3e001fd85",
+          "bytes": 1007
+        },
+        {
+          "path": "robots/fr3v2/fr3v2.srdf.xacro",
+          "git_blob": "f5b8be73cc7590a04ab0277f70d8ff8bc2b8d80a",
+          "bytes": 1079
+        },
+        {
+          "path": "robots/fr3v2/fr3v2.urdf.xacro",
+          "git_blob": "d4e56c906a2d91b83820db475cc67fdd8b10cabe",
+          "bytes": 2901
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1308971,6 +1310457,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Franka Robotics",
+        "query": "\"Franka Robotics\" urdf OR \"Franka Robotics\" mujoco OR \"Franka Robotics\" isaac OR \"Franka Robotics\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Franka+Robotics%22+urdf+OR+%22Franka+Robotics%22+mujoco+OR+%22Franka+Robotics%22+isaac+OR+%22Franka+Robotics%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:30:44Z",
+            "status": 200,
+            "file": "responses/eb81f98805283eaa5ed4.json",
+            "sha256": "8197a5e3ac588341bff22dc9b2b2887181ea839554d0723860c4de43c3af1502",
+            "bytes": 23445,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796808696",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1311295,6 +1312801,30 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "6deb0859ad41109f051c6e94f9a7e686ec52c542"
+      },
+      {
+        "repository": "frankarobotics/franka_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "7aeeddc449edf8d62b594f9e36a81da53e7796f9"
+      },
+      {
+        "repository": "agimus-project/agimus-franka-description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "118d46e33d13381b38ca38a0d8b3869e6d7a6637"
+      },
+      {
+        "repository": "TUM-LSY/aloha4franka",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "62eb4e6eb48b356be5a60dc1c152e3b275bb403c"
+      },
+      {
+        "repository": "billybbob/franka_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "b49a21133144bb4e0232d414d5e5431ef1527df1"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
