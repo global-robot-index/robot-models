@@ -1315962,6 +1315962,63 @@
       "readme_paths": [
         "README.MD"
       ]
+    },
+    "oru-robotics-ipw/oru_ipw_description": {
+      "repository": "oru-robotics-ipw/oru_ipw_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/oru-robotics-ipw/oru_ipw_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:37:54Z",
+          "status": 200,
+          "file": "responses/22adee5d5720832bd461.json",
+          "sha256": "a8244720baa46b9126ff5ee07ffaffb6e2ea5bbb76dfbff5282a9f7afe6a7093",
+          "bytes": 5658,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4499",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/oru-robotics-ipw/oru_ipw_description/git/trees/0516c6f930aa1b08d015a1466fa5c335a23d3bc7?recursive=1",
+          "requested_at": "2026-12-09T09:37:55Z",
+          "status": 200,
+          "file": "responses/0aa8d5b11dc7c5bf44f2.json",
+          "sha256": "0e9aa445f8e300bdc0f71cf69b16d7fb5c18202c7fa196d3565bf52dbaa76516",
+          "bytes": 3112,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4498",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0516c6f930aa1b08d015a1466fa5c335a23d3bc7",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 9,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/automower_ipw.urdf.xacro",
+          "git_blob": "94783f3840cbbe76bb0b69e0b661d415454d2fc2",
+          "bytes": 2351
+        },
+        {
+          "path": "urdf/links.urdf.xacro",
+          "git_blob": "76a6b6f8ee62df19d6f142740b8c19a2717f201d",
+          "bytes": 3853
+        }
+      ],
+      "license_paths": [
+        "LICENSE.md"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1322068,6 +1322125,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Husqvarna",
+        "query": "\"Husqvarna\" urdf OR \"Husqvarna\" mujoco OR \"Husqvarna\" isaac OR \"Husqvarna\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Husqvarna%22+urdf+OR+%22Husqvarna%22+mujoco+OR+%22Husqvarna%22+isaac+OR+%22Husqvarna%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:37:52Z",
+            "status": 200,
+            "file": "responses/388bca8227c1d0ae0313.json",
+            "sha256": "a9a33be18b16f2bd20233d613f9a1872c1cf543ae986338fbd5729ed305b17bf",
+            "bytes": 6242,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796809114",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1324470,6 +1324547,12 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "8512ee3a110e9e75967d3e1fda8477d0ba6fcd05"
+      },
+      {
+        "repository": "oru-robotics-ipw/oru_ipw_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "0516c6f930aa1b08d015a1466fa5c335a23d3bc7"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
