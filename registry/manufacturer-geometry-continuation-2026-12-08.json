@@ -1296237,6 +1296237,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Shenzhen Yita Dynamics Tcchnology Co.,L.td",
+        "query": "\"Yita Dynamics Tcchnology Co L td\" urdf OR \"Yita Dynamics Tcchnology Co L td\" mujoco OR \"Yita Dynamics Tcchnology Co L td\" isaac OR \"Yita Dynamics Tcchnology Co L td\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Yita+Dynamics+Tcchnology+Co+L+td%22+urdf+OR+%22Yita+Dynamics+Tcchnology+Co+L+td%22+mujoco+OR+%22Yita+Dynamics+Tcchnology+Co+L+td%22+isaac+OR+%22Yita+Dynamics+Tcchnology+Co+L+td%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:06:23Z",
+            "status": 200,
+            "file": "responses/56a66251a93c73469650.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796807235",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
