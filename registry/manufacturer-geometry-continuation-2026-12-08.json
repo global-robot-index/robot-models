@@ -1278970,6 +1278970,723 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "issaiass/realsense2_description": {
+      "repository": "issaiass/realsense2_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/issaiass/realsense2_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:30:48Z",
+          "status": 200,
+          "file": "responses/9a64b7137b363f3d06b0.json",
+          "sha256": "c5c52742566829528c3e2c0096107d3ba54b8b17198d4f91d2c61d04ff07f65e",
+          "bytes": 5132,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4342",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/issaiass/realsense2_description/git/trees/d54b5e6503d3e33611df8c7ab152d442bb2b2841?recursive=1",
+          "requested_at": "2026-12-09T08:30:50Z",
+          "status": 200,
+          "file": "responses/a67fb71604b5bf0e0e02.json",
+          "sha256": "d64eea2f85cdb59bdc4c273e5ca262720928f446281866f17ca776f727141398",
+          "bytes": 9155,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4341",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d54b5e6503d3e33611df8c7ab152d442bb2b2841",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 31,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/d415.stl",
+          "git_blob": "6c6c82b0585c375526839fb94d52f173291457ed",
+          "bytes": 21258084
+        },
+        {
+          "path": "meshes/d435.dae",
+          "git_blob": "3d39d72098be87ad41a3e95631149752915ba329",
+          "bytes": 21433515
+        },
+        {
+          "path": "meshes/t265.stl",
+          "git_blob": "69e7e5a8068307a47f75fc4240bdd69af240ef91",
+          "bytes": 42484
+        },
+        {
+          "path": "urdf/_d415.urdf.xacro",
+          "git_blob": "8c833c7b65b061a9f070d74629ecf1716c9c9905",
+          "bytes": 5519
+        },
+        {
+          "path": "urdf/_d435.gazebo.xacro",
+          "git_blob": "d10f1b30daa377625bc967b60d35fed0b71ccff9",
+          "bytes": 5168
+        },
+        {
+          "path": "urdf/_d435.urdf.xacro",
+          "git_blob": "70957b597fa1a03136f69ca4a4b6dc0561675ffd",
+          "bytes": 6176
+        },
+        {
+          "path": "urdf/_r410.urdf.xacro",
+          "git_blob": "64b178618b9dfc69c772018b7d91eb249a538d09",
+          "bytes": 4575
+        },
+        {
+          "path": "urdf/_r430.urdf.xacro",
+          "git_blob": "97a5f6f2807a8bd189932f08f3facedba3f099c8",
+          "bytes": 5247
+        },
+        {
+          "path": "urdf/_t265.gazebo.xacro",
+          "git_blob": "f76c032c26f09a646422d8990573609ac5bff2a4",
+          "bytes": 5862
+        },
+        {
+          "path": "urdf/_t265.urdf.xacro",
+          "git_blob": "afd29e480f96ccf867d797a0c0674c8d195365a6",
+          "bytes": 4603
+        },
+        {
+          "path": "urdf/test_d415_camera.urdf.xacro",
+          "git_blob": "524821f859335b150e2361040913c092a94dcfd2",
+          "bytes": 307
+        },
+        {
+          "path": "urdf/test_d435_camera.urdf.xacro",
+          "git_blob": "290bd15a219b97d09d7a8bbc07c10d45dfdaff05",
+          "bytes": 382
+        },
+        {
+          "path": "urdf/test_d435_multiple_cameras.urdf.xacro",
+          "git_blob": "043ea35de3c2f715e930076cfe79540a5c0b65da",
+          "bytes": 438
+        },
+        {
+          "path": "urdf/test_r410_camera.urdf.xacro",
+          "git_blob": "e1876cf57051d82540e000a386760e29c1130892",
+          "bytes": 309
+        },
+        {
+          "path": "urdf/test_r430_camera.urdf.xacro",
+          "git_blob": "4f78ad8a4b9249ad541777afbb79d708aabc55e3",
+          "bytes": 309
+        },
+        {
+          "path": "urdf/test_t265_camera.urdf.xacro",
+          "git_blob": "e3bb9aa25c3189cc8ddb97a40a1edff836ed4e4e",
+          "bytes": 307
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "m-tartari/realsense_gazebo_description": {
+      "repository": "m-tartari/realsense_gazebo_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/m-tartari/realsense_gazebo_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:30:52Z",
+          "status": 200,
+          "file": "responses/d7bef70ef1db271e9f58.json",
+          "sha256": "d49f70e648412ffe5b51e9b5c9f45485c57b49f4e9276e6a8d6be4d6b5abc0ff",
+          "bytes": 12356,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4340",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/m-tartari/realsense_gazebo_description/git/trees/dd9aa3ae1f0331b62a9cdbb2112561ef48e8a85d?recursive=1",
+          "requested_at": "2026-12-09T08:30:53Z",
+          "status": 200,
+          "file": "responses/d243e5fc8ed2d195cb65.json",
+          "sha256": "d39945d8d09f841962668cca0157fb83572cc35270b01e14e8edf39c3a687be1",
+          "bytes": 6146,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4339",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "dd9aa3ae1f0331b62a9cdbb2112561ef48e8a85d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 20,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/d435.dae",
+          "git_blob": "3d39d72098be87ad41a3e95631149752915ba329",
+          "bytes": 21433515
+        },
+        {
+          "path": "meshes/t265_full.stl",
+          "git_blob": "c668c52eb54a1cb0b6af046c533209c2a19f841e",
+          "bytes": 104884
+        },
+        {
+          "path": "meshes/t265_simplified.stl",
+          "git_blob": "c668c52eb54a1cb0b6af046c533209c2a19f841e",
+          "bytes": 104884
+        },
+        {
+          "path": "urdf/_d435.gazebo.xacro",
+          "git_blob": "b85352b68a32535034366299d7657b5252619d3a",
+          "bytes": 8119
+        },
+        {
+          "path": "urdf/_d435.urdf.xacro",
+          "git_blob": "e701266e893a96b0aa54fcff9ba64f6aa0a0c5fb",
+          "bytes": 7806
+        },
+        {
+          "path": "urdf/_d435i.gazebo.xacro",
+          "git_blob": "e017390a76041f08005a8112f61f8af812f231f5",
+          "bytes": 11004
+        },
+        {
+          "path": "urdf/_d435i.urdf.xacro",
+          "git_blob": "902c56239673791009d9e8a45097cc22180a558a",
+          "bytes": 9422
+        },
+        {
+          "path": "urdf/_t265.gazebo.xacro",
+          "git_blob": "460bc101ff702c9ebd0a209d4d542fd4a2d5ed20",
+          "bytes": 9496
+        },
+        {
+          "path": "urdf/_t265.urdf.xacro",
+          "git_blob": "c416bc1463314992f85fc0c890f4b3e9c7d69cc0",
+          "bytes": 7123
+        },
+        {
+          "path": "urdf/multicamera.urdf.xacro",
+          "git_blob": "00dd7f377df85740b7fbe6f273443db3614dc3db",
+          "bytes": 1964
+        },
+        {
+          "path": "urdf/multicamera_params.urdf.xacro",
+          "git_blob": "b0dd3b92b4b4038f89e456b8774717d2e6734a0f",
+          "bytes": 3589
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "tareqalqutami/realsense_description": {
+      "repository": "TareqAlqutami/realsense_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/TareqAlqutami/realsense_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:30:55Z",
+          "status": 200,
+          "file": "responses/334a23c6a7afb0118014.json",
+          "sha256": "8623ae7a1150be91e574ac40cb50f19c1f738e219a9543478ad38be61c115186",
+          "bytes": 53091,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4338",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/TareqAlqutami/realsense_description/git/trees/4e4ca8f52d0103f2bb4d3c8e3bee8b3134f2489b?recursive=1",
+          "requested_at": "2026-12-09T08:30:57Z",
+          "status": 200,
+          "file": "responses/8db8af05909abd11a4c5.json",
+          "sha256": "59728054b9a242f049ecfc65dcbeb41d8052357050223ac2a58d3993c29325c9",
+          "bytes": 4724,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4337",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4e4ca8f52d0103f2bb4d3c8e3bee8b3134f2489b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 12,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "gazebo_model/model.sdf",
+          "git_blob": "4b47ffdd41b8341b49c8ce4df64f66b68eb9f136",
+          "bytes": 2538
+        },
+        {
+          "path": "meshes/realsense_d435.dae",
+          "git_blob": "0fac7a99fe84c7859c5fdd5fff4e75a28268e65b",
+          "bytes": 19455
+        },
+        {
+          "path": "urdf/example_d435.urdf.xacro",
+          "git_blob": "888e029eb1c58b415192b605486225c8623840e4",
+          "bytes": 1121
+        },
+        {
+          "path": "urdf/realsense_d435.urdf.xacro",
+          "git_blob": "c05f3b95bfe59a65282f7d4483b5b9b6edfeb5d4",
+          "bytes": 4806
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "oguzhanbzglu/rs_d455_description": {
+      "repository": "oguzhanbzglu/rs_d455_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/oguzhanbzglu/rs_d455_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:30:59Z",
+          "status": 200,
+          "file": "responses/bb0e11021c448b85b09a.json",
+          "sha256": "ffd37135b68f1cba983955775b516f49266d49acbd239897a0569056ae5630a5",
+          "bytes": 28076,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4336",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/oguzhanbzglu/rs_d455_description/git/trees/5e5c98c764bc9ae440ac90cdebcc9ddc047d5af4?recursive=1",
+          "requested_at": "2026-12-09T08:31:00Z",
+          "status": 200,
+          "file": "responses/5277782a3008186e49a5.json",
+          "sha256": "076bf5227dfb37c6ae11cf54312d26e14a88d10858214899d2b5046459b8e78f",
+          "bytes": 3493,
+          "rate": {
+            "x-ratelimit-limit": null,
+            "x-ratelimit-remaining": null,
+            "x-ratelimit-reset": null,
+            "x-ratelimit-resource": null
+          }
+        }
+      ],
+      "pin": "5e5c98c764bc9ae440ac90cdebcc9ddc047d5af4",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 10,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/meshes/d455.dae",
+          "git_blob": "513df0bbe615233b7dc20bb1987cb981ec894079",
+          "bytes": 1509125
+        },
+        {
+          "path": "urdf/rs_d455.urdf.xacro",
+          "git_blob": "c33545302401e6c1a4229839a5135dbf0b7d1eb9",
+          "bytes": 8247
+        },
+        {
+          "path": "urdf/rs_d455_standalone.urdf.xacro",
+          "git_blob": "425cca71b818f810d7e6bbf7536b8dab1e5c8132",
+          "bytes": 422
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "bobbycephy/realsense_gazebo": {
+      "repository": "BobbyCephy/realsense_gazebo",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/BobbyCephy/realsense_gazebo/commits/HEAD",
+          "requested_at": "2026-12-09T08:31:02Z",
+          "status": 200,
+          "file": "responses/4cc22db05a9885d28c88.json",
+          "sha256": "70eaf41e468f810cf4c8f41877dfa5805af4bf446e922d111e17ade24d5229e3",
+          "bytes": 23962,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4335",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/BobbyCephy/realsense_gazebo/git/trees/9e824a503167ff670fd0e5e2d57e415cc326fb6a?recursive=1",
+          "requested_at": "2026-12-09T08:31:04Z",
+          "status": 200,
+          "file": "responses/f04a08525815cf279151.json",
+          "sha256": "351845bb4798864f8696a8592a323b7424133abb775eef3878fd16bbdca0f401",
+          "bytes": 2064,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4334",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9e824a503167ff670fd0e5e2d57e415cc326fb6a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 7,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/_d4.gazebo.xacro",
+          "git_blob": "284be1507912db67d0109dce4709a5f67653569e",
+          "bytes": 3248
+        },
+        {
+          "path": "urdf/_d415.urdf.xacro",
+          "git_blob": "c3575be1298c880b643a61f0017201dbc1e9f0fe",
+          "bytes": 791
+        },
+        {
+          "path": "urdf/_d435.urdf.xacro",
+          "git_blob": "3e4010d838464d8f1608d58cde3c3c91a5f60663",
+          "bytes": 595
+        },
+        {
+          "path": "urdf/_d435i.urdf.xacro",
+          "git_blob": "2b99ecc91b7174047049d05ffde55db2a2186ed3",
+          "bytes": 601
+        },
+        {
+          "path": "urdf/_d455.urdf.xacro",
+          "git_blob": "c78fa710553ba68b8020f7699bcf236e5e0be770",
+          "bytes": 752
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "michael-equi/realsense2_description": {
+      "repository": "Michael-Equi/realsense2_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Michael-Equi/realsense2_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:31:05Z",
+          "status": 200,
+          "file": "responses/b87633208d23922d770b.json",
+          "sha256": "c555d1570827042d9e5610c76908b45681de394c2cbdb60102925bc4f8afa79e",
+          "bytes": 8538,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4333",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Michael-Equi/realsense2_description/git/trees/baecad8e75c5ec87ee13a926f882f75b5dba1479?recursive=1",
+          "requested_at": "2026-12-09T08:31:07Z",
+          "status": 200,
+          "file": "responses/347782dcf4714efac5ca.json",
+          "sha256": "4cf5e9cfc0641487e7b0da40cba2578fe55acfad2e1f6d5505755ebed48fef18",
+          "bytes": 7558,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4332",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "baecad8e75c5ec87ee13a926f882f75b5dba1479",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 23,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "realsense2_description/meshes/d415.dae",
+          "git_blob": "7e3adcc34eaba017bf43ed98f8996b5a0264aa34",
+          "bytes": 6229145
+        },
+        {
+          "path": "realsense2_description/meshes/d415.stl",
+          "git_blob": "888bf8658323e955beabaa548117132c4c47514a",
+          "bytes": 4541184
+        },
+        {
+          "path": "realsense2_description/meshes/d435.dae",
+          "git_blob": "0ed32368fc5ba6912be530395a72553de9f21d9e",
+          "bytes": 15782439
+        },
+        {
+          "path": "realsense2_description/urdf/_d415.urdf.xacro",
+          "git_blob": "e398f5b1544b6cdf9d4ac58cb31e0c6a028ad64e",
+          "bytes": 7282
+        },
+        {
+          "path": "realsense2_description/urdf/_d435.urdf.xacro",
+          "git_blob": "0260c3f925208142964ad4135a8b0dbb07644f6b",
+          "bytes": 7347
+        },
+        {
+          "path": "realsense2_description/urdf/_r410.urdf.xacro",
+          "git_blob": "e43954c940e52a4af5998aa93f71a4c095dc879b",
+          "bytes": 4503
+        },
+        {
+          "path": "realsense2_description/urdf/_r430.urdf.xacro",
+          "git_blob": "d9d0744147ad1e59907c90e3378e96fc5969c680",
+          "bytes": 5167
+        },
+        {
+          "path": "realsense2_description/urdf/test_d415_camera.urdf.xacro",
+          "git_blob": "5a35d444438ee4b414401935413331f1797865c3",
+          "bytes": 491
+        },
+        {
+          "path": "realsense2_description/urdf/test_d435_camera.urdf.xacro",
+          "git_blob": "e7a98ca6b8a89328f2054e26429d414479af19cd",
+          "bytes": 334
+        },
+        {
+          "path": "realsense2_description/urdf/test_r410_camera.urdf.xacro",
+          "git_blob": "d7ac700f670f9b0c7b9243d47d4e0a967993cb7d",
+          "bytes": 310
+        },
+        {
+          "path": "realsense2_description/urdf/test_r430_camera.urdf.xacro",
+          "git_blob": "1f54bcec9e9acc323c689509a408e3ae212a4b56",
+          "bytes": 310
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "alepicone/development-of-multimodal-models-for-the-description-of-unknown-environments": {
+      "repository": "alepicone/Development-of-multimodal-models-for-the-description-of-unknown-environments",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/alepicone/Development-of-multimodal-models-for-the-description-of-unknown-environments/commits/HEAD",
+          "requested_at": "2026-12-09T08:31:09Z",
+          "status": 200,
+          "file": "responses/1ecd776ab32457c09228.json",
+          "sha256": "c157c5a175c2a98e06e9fcbce69ff16370b0d4ee73475efb3b808e7e5cb840f0",
+          "bytes": 5896,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4331",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/alepicone/Development-of-multimodal-models-for-the-description-of-unknown-environments/git/trees/f4f8878b3f525c37fd3f1e7a419a0709c7b77289?recursive=1",
+          "requested_at": "2026-12-09T08:31:10Z",
+          "status": 200,
+          "file": "responses/5adc49f3e274242afaf2.json",
+          "sha256": "6ed5db01f302f720956e54aaa82e1fb7f114b5436c63964121ec981483087b81",
+          "bytes": 49130,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4330",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "f4f8878b3f525c37fd3f1e7a419a0709c7b77289",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 148,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "fkie/fkie_realsense_description": {
+      "repository": "fkie/fkie_realsense_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/fkie/fkie_realsense_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:31:12Z",
+          "status": 200,
+          "file": "responses/e837e30b3af9de957c04.json",
+          "sha256": "dad08260dee75e3ef4d799d5b5a55b9870155be9cc23b0d2a0bfc4dcb1ab6d3e",
+          "bytes": 5432,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4329",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/fkie/fkie_realsense_description/git/trees/7a3695aea966f0df17a6714fd34da17448988376?recursive=1",
+          "requested_at": "2026-12-09T08:31:14Z",
+          "status": 200,
+          "file": "responses/e17eeadd7fca55db014b.json",
+          "sha256": "f59d56dc10f783ec23dd03909d2649899b1b3a0e8f439818e67029d8f46943be",
+          "bytes": 4482,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4328",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7a3695aea966f0df17a6714fd34da17448988376",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 16,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/d415.stl",
+          "git_blob": "6c6c82b0585c375526839fb94d52f173291457ed",
+          "bytes": 21258084
+        },
+        {
+          "path": "meshes/d435.dae",
+          "git_blob": "0ed32368fc5ba6912be530395a72553de9f21d9e",
+          "bytes": 15782439
+        },
+        {
+          "path": "meshes/d455.stl",
+          "git_blob": "9b30406e532f7c3939e6f52440c8f85bc7e2b934",
+          "bytes": 2558184
+        },
+        {
+          "path": "meshes/plug.stl",
+          "git_blob": "682bce043b3616214e669f80f385b0d610c2f11b",
+          "bytes": 292334
+        },
+        {
+          "path": "meshes/plug_collision.stl",
+          "git_blob": "2e493bdfa7d227801841f88479afb7ec3959b0a2",
+          "bytes": 11284
+        },
+        {
+          "path": "urdf/_d435.urdf.xacro",
+          "git_blob": "a270687a580f50884f3455333d5c1ad18322f0f9",
+          "bytes": 5652
+        },
+        {
+          "path": "urdf/_d455.urdf.xacro",
+          "git_blob": "8c904f8ce3a0f83c718e0b33341b71cf3dc1b5e0",
+          "bytes": 8695
+        },
+        {
+          "path": "urdf/_materials.urdf.xacro",
+          "git_blob": "48e69a6efe5c949afef4461f3e5af586227602b9",
+          "bytes": 449
+        },
+        {
+          "path": "urdf/_usb_plug.urdf.xacro",
+          "git_blob": "f7483a77d297d1241874b5d3098e94932eedc647",
+          "bytes": 1319
+        },
+        {
+          "path": "urdf/d435.gazebo.xacro",
+          "git_blob": "2272728815fdb248ae4466ff6de79ee0bf96a734",
+          "bytes": 4892
+        },
+        {
+          "path": "urdf/d455.gazebo.xacro",
+          "git_blob": "d945ac0ce4674e52a5e729cab6d56b0c893b1583",
+          "bytes": 4782
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "meshes/LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "seanjiang2009/infosound": {
+      "repository": "seanjiang2009/Infosound",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/seanjiang2009/Infosound/commits/HEAD",
+          "requested_at": "2026-12-09T08:31:15Z",
+          "status": 200,
+          "file": "responses/5d1aa41fe8d18c6103f5.json",
+          "sha256": "df7a976bb5c14fec6084d0a4feaf667cf3c68ff439b61fb4291887f37df4e3d3",
+          "bytes": 8101,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4327",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/seanjiang2009/Infosound/git/trees/26583a28dba16f0d5bada29044ac4b7cf3a552df?recursive=1",
+          "requested_at": "2026-12-09T08:31:16Z",
+          "status": 200,
+          "file": "responses/10a2841206dda6852e66.json",
+          "sha256": "067b76f92f9df13f08a932cda47da9802e6000b412274929e883e7cc7eda8349",
+          "bytes": 5860,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4326",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "26583a28dba16f0d5bada29044ac4b7cf3a552df",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 20,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1280642,6 +1281359,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Intel RealSense",
+        "query": "\"Intel RealSense\" urdf OR \"Intel RealSense\" mujoco OR \"Intel RealSense\" isaac OR \"Intel RealSense\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Intel+RealSense%22+urdf+OR+%22Intel+RealSense%22+mujoco+OR+%22Intel+RealSense%22+isaac+OR+%22Intel+RealSense%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:30:46Z",
+            "status": 200,
+            "file": "responses/b93979f25307fe860724.json",
+            "sha256": "f95bb2911da964ee654b1b1641cc40129fb6dd6fd81fa08b0caed522df2230b5",
+            "bytes": 55448,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796805084",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1280674,6 +1281411,60 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "834ed126aef58bba51853c6fe900c808c5f6310a"
+      },
+      {
+        "repository": "issaiass/realsense2_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "d54b5e6503d3e33611df8c7ab152d442bb2b2841"
+      },
+      {
+        "repository": "m-tartari/realsense_gazebo_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "dd9aa3ae1f0331b62a9cdbb2112561ef48e8a85d"
+      },
+      {
+        "repository": "TareqAlqutami/realsense_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "4e4ca8f52d0103f2bb4d3c8e3bee8b3134f2489b"
+      },
+      {
+        "repository": "oguzhanbzglu/rs_d455_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "5e5c98c764bc9ae440ac90cdebcc9ddc047d5af4"
+      },
+      {
+        "repository": "BobbyCephy/realsense_gazebo",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "9e824a503167ff670fd0e5e2d57e415cc326fb6a"
+      },
+      {
+        "repository": "Michael-Equi/realsense2_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "baecad8e75c5ec87ee13a926f882f75b5dba1479"
+      },
+      {
+        "repository": "alepicone/Development-of-multimodal-models-for-the-description-of-unknown-environments",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "f4f8878b3f525c37fd3f1e7a419a0709c7b77289"
+      },
+      {
+        "repository": "fkie/fkie_realsense_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "7a3695aea966f0df17a6714fd34da17448988376"
+      },
+      {
+        "repository": "seanjiang2009/Infosound",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "26583a28dba16f0d5bada29044ac4b7cf3a552df"
       }
     ]
   }
