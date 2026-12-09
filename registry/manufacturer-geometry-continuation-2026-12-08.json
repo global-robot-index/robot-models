@@ -1296672,6 +1296672,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Dongguan KPEA machinery equipment co., LTD",
+        "query": "\"KPEA machinery\" urdf OR \"KPEA machinery\" mujoco OR \"KPEA machinery\" isaac OR \"KPEA machinery\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22KPEA+machinery%22+urdf+OR+%22KPEA+machinery%22+mujoco+OR+%22KPEA+machinery%22+isaac+OR+%22KPEA+machinery%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:08:23Z",
+            "status": 200,
+            "file": "responses/924b4d5a84f9344592c0.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796807364",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
