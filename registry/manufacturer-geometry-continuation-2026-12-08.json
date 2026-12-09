@@ -1316554,6 +1316554,374 @@
         "README.md",
         "external/urdf2kindsl/readme.md"
       ]
+    },
+    "ignoransel/urdf_editor": {
+      "repository": "IgnorAnsel/urdf_editor",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/IgnorAnsel/urdf_editor/commits/HEAD",
+          "requested_at": "2026-12-09T09:41:39Z",
+          "status": 200,
+          "file": "responses/ff6fce64675345230a98.json",
+          "sha256": "95781ce49eb599f4c4e76a01bfe7f6449b63f650f091ef29652331cbb33adcc6",
+          "bytes": 8673,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4483",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/IgnorAnsel/urdf_editor/git/trees/109fe6e9f7491e3b801a4d340051f23f46be4b15?recursive=1",
+          "requested_at": "2026-12-09T09:41:45Z",
+          "status": 200,
+          "file": "responses/70a1b462f9677902077d.json",
+          "sha256": "73202009f953d63be943d152f740de464c6bde855b87452706d25cfb0cb284ae",
+          "bytes": 18882,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4482",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "109fe6e9f7491e3b801a4d340051f23f46be4b15",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 75,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "bupeshr/mapbot_description": {
+      "repository": "bupeshr/mapbot_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/bupeshr/mapbot_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:41:47Z",
+          "status": 200,
+          "file": "responses/4931c2cd34e6a91b1b81.json",
+          "sha256": "4755125aaaa1ea6708f487ed13b1e632d30121c7890ed6b4f59ec487bbbcd203",
+          "bytes": 4182,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4481",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/bupeshr/mapbot_description/git/trees/923655310c5050321363874761d1fefa22e7c545?recursive=1",
+          "requested_at": "2026-12-09T09:41:48Z",
+          "status": 200,
+          "file": "responses/098b7021033e1eb7313a.json",
+          "sha256": "ffdbfcaaaf7e0507a47ee212faaa0d4c16285a79a8539515d99f4ecafca12af9",
+          "bytes": 13096,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4480",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "923655310c5050321363874761d1fefa22e7c545",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 41,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "mapbot_description/meshes/base_link.stl",
+          "git_blob": "4a806bd0a825aee8675bd96a4114d2bd8b6d511c",
+          "bytes": 385084
+        },
+        {
+          "path": "mapbot_description/meshes/castor_1.stl",
+          "git_blob": "4642ad848c4f676803ba2254fee28e3aefdf97f7",
+          "bytes": 92784
+        },
+        {
+          "path": "mapbot_description/meshes/left_1.stl",
+          "git_blob": "ab7fac0c9fe0cb21e0b7202cbf5155ab5a729717",
+          "bytes": 13084
+        },
+        {
+          "path": "mapbot_description/meshes/lidar_1.stl",
+          "git_blob": "eb08119ad8838c264c86fee13106ca0fa734d0e1",
+          "bytes": 13084
+        },
+        {
+          "path": "mapbot_description/meshes/right_1.stl",
+          "git_blob": "dfd78ec6721a245a6e03fbe93a80a68d5fa2e237",
+          "bytes": 13084
+        },
+        {
+          "path": "mapbot_description/urdf/mapbot.xacro",
+          "git_blob": "a6e678a4cc42ab4d69125e5c9e746af6ef7b5ee5",
+          "bytes": 4645
+        },
+        {
+          "path": "mapbot_description/urdf/materials.xacro",
+          "git_blob": "b0e541290a15d84f443f931c9b75dc8c5c8fdf85",
+          "bytes": 481
+        }
+      ],
+      "license_paths": [
+        "mapbot_description/LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "vajihehghasemi/robotic": {
+      "repository": "vajihehghasemi/Robotic",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/vajihehghasemi/Robotic/commits/HEAD",
+          "requested_at": "2026-12-09T09:41:50Z",
+          "status": 200,
+          "file": "responses/f2509c1b7230021dbdde.json",
+          "sha256": "1f723c531405e35d71069dacd711b0cd6bf90df42fccfe2862f186370ce4c1d9",
+          "bytes": 5297,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4479",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/vajihehghasemi/Robotic/git/trees/54a227b15a96aa40b60f2087ee6d102ca08388a1?recursive=1",
+          "requested_at": "2026-12-09T09:41:51Z",
+          "status": 200,
+          "file": "responses/de6b6f4cb5081e772506.json",
+          "sha256": "c73fa8ddfc4a587b195c7bb637d3c44dfbd40fcbe5d64139f1e60056667b4b45",
+          "bytes": 122249,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4478",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "54a227b15a96aa40b60f2087ee6d102ca08388a1",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 412,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "src/hokuyo_description/xacro/camera.gazebo.xacro",
+          "git_blob": "bbb5dd08f141905849d069c678f2a2aab29bc86d",
+          "bytes": 1462
+        },
+        {
+          "path": "src/hokuyo_description/xacro/hokuyo.gazebo.xacro",
+          "git_blob": "7b859f640623b56a12e42813d47e137234fd7980",
+          "bytes": 1354
+        },
+        {
+          "path": "src/human_description/mesh/hokuyo.dae",
+          "git_blob": "bc65151bb5bdc190e813ecfd5f01ac4aa7670558",
+          "bytes": 87855
+        },
+        {
+          "path": "src/human_description/urdf/human.urdf",
+          "git_blob": "b4191bc17431d518f8acaaf6be078a58465a8c08",
+          "bytes": 10058
+        },
+        {
+          "path": "src/human_description/urdf/human.xacro",
+          "git_blob": "bc5078ad7b4d1c97cf2d24840c362a2ad2f45a64",
+          "bytes": 13558
+        },
+        {
+          "path": "src/human_description/urdf/human_gazebo.xacro",
+          "git_blob": "7f233ccb74ca7272343c745bedf35973b7841181",
+          "bytes": 48940
+        },
+        {
+          "path": "src/human_description/urdf/room/simple_walls/model.sdf",
+          "git_blob": "743a36f7452871554e2198c86307a17bddf90bcc",
+          "bytes": 7340
+        },
+        {
+          "path": "src/human_mapping/detailed_room/model.sdf",
+          "git_blob": "bfb3eea1f251f6ab8d2804344f767c3227a9a4e6",
+          "bytes": 26530
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "src/readme.md"
+      ]
+    },
+    "abdullahjim5243/cse461-": {
+      "repository": "abdullahjim5243/CSE461-",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/abdullahjim5243/CSE461-/commits/HEAD",
+          "requested_at": "2026-12-09T09:41:54Z",
+          "status": 200,
+          "file": "responses/19b53376e9ad7f540185.json",
+          "sha256": "09ffa973438438bcde5880b16c7fe5c63358b645cc1383e3c558ae36bb7b26b6",
+          "bytes": 6804,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4477",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/abdullahjim5243/CSE461-/git/trees/aeab2a6fca918037d0ccaa576f90fcf31732d65e?recursive=1",
+          "requested_at": "2026-12-09T09:41:56Z",
+          "status": 200,
+          "file": "responses/3f5a7ccdc5300ff0552b.json",
+          "sha256": "4b2d091a666361dbb74d2469bd620c14e013a629c45213b5cf973d5c0d632cd9",
+          "bytes": 2568,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4476",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "aeab2a6fca918037d0ccaa576f90fcf31732d65e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 9,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "arunava90/robo_ant": {
+      "repository": "Arunava90/Robo_Ant",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Arunava90/Robo_Ant/commits/HEAD",
+          "requested_at": "2026-12-09T09:41:58Z",
+          "status": 200,
+          "file": "responses/ae9971cbe538bb29528d.json",
+          "sha256": "5fcd275081f6030ec54682dbd5119359312dd9f00ce115d7f48bd0b625ecbb37",
+          "bytes": 5454,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4475",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Arunava90/Robo_Ant/git/trees/2775dc1454e3cf51636c07db2dc090670ac3399f?recursive=1",
+          "requested_at": "2026-12-09T09:41:59Z",
+          "status": 200,
+          "file": "responses/ca965d96774853cb8b70.json",
+          "sha256": "211836f98bf309296f9aac8b8d86086528ad966f4cd73c1890ba585eee1909e9",
+          "bytes": 621,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4474",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "2775dc1454e3cf51636c07db2dc090670ac3399f",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "mahdihasani-cyber/arasj01": {
+      "repository": "Mahdihasani-cyber/Arasj01",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Mahdihasani-cyber/Arasj01/commits/HEAD",
+          "requested_at": "2026-12-09T09:42:00Z",
+          "status": 409,
+          "error": "{\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"409\"}",
+          "file": "responses/79d123f2c64c8f5168f2.json",
+          "sha256": "0ee7ecbdc5ea4744e325f2eac6e29ee99a41579cea52a07d7ecf6355cd805722",
+          "bytes": 133,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4473",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "status": "empty_repository"
+    },
+    "kwanelemkhize373-maker/kwayto-": {
+      "repository": "kwanelemkhize373-maker/Kwayto-",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/kwanelemkhize373-maker/Kwayto-/commits/HEAD",
+          "requested_at": "2026-12-09T09:42:02Z",
+          "status": 200,
+          "file": "responses/8415779321ad82110495.json",
+          "sha256": "5521392cb00571c4032ac9440fbeca816e5111f38218d401f1af573538ce886d",
+          "bytes": 43737,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4472",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/kwanelemkhize373-maker/Kwayto-/git/trees/36d6bb72c24dab6b11f4c0de7bfcfd95a78946fa?recursive=1",
+          "requested_at": "2026-12-09T09:42:04Z",
+          "status": 200,
+          "file": "responses/48f9b52393408b3173fc.json",
+          "sha256": "01a53edef95ad6776d0b821e5a3349bdc673803406e5ef008defb4092e480fcb",
+          "bytes": 887,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4471",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "36d6bb72c24dab6b11f4c0de7bfcfd95a78946fa",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1322980,6 +1323348,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Robotics Design",
+        "query": "\"Robotics Design\" urdf OR \"Robotics Design\" mujoco OR \"Robotics Design\" isaac OR \"Robotics Design\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Robotics+Design%22+urdf+OR+%22Robotics+Design%22+mujoco+OR+%22Robotics+Design%22+isaac+OR+%22Robotics+Design%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:41:36Z",
+            "status": 200,
+            "file": "responses/889f0d546e492baea17c.json",
+            "sha256": "813203b4d40d365d242fc688fedb2f2b65a875bf893659b27345e56e18be03fb",
+            "bytes": 39375,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796809336",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1325430,6 +1325818,48 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "81252684d50af5d7532b9e484156a28686db1c96"
+      },
+      {
+        "repository": "IgnorAnsel/urdf_editor",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "109fe6e9f7491e3b801a4d340051f23f46be4b15"
+      },
+      {
+        "repository": "bupeshr/mapbot_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "923655310c5050321363874761d1fefa22e7c545"
+      },
+      {
+        "repository": "vajihehghasemi/Robotic",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "54a227b15a96aa40b60f2087ee6d102ca08388a1"
+      },
+      {
+        "repository": "abdullahjim5243/CSE461-",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "aeab2a6fca918037d0ccaa576f90fcf31732d65e"
+      },
+      {
+        "repository": "Arunava90/Robo_Ant",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "2775dc1454e3cf51636c07db2dc090670ac3399f"
+      },
+      {
+        "repository": "Mahdihasani-cyber/Arasj01",
+        "status": "empty_repository",
+        "geometry": false,
+        "pin": null
+      },
+      {
+        "repository": "kwanelemkhize373-maker/Kwayto-",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "36d6bb72c24dab6b11f4c0de7bfcfd95a78946fa"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
