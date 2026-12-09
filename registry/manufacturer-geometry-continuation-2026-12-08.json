@@ -1316019,6 +1316019,364 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "roboticautnfrba/create2_description": {
+      "repository": "RoboticaUtnFrba/create2_description",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/RoboticaUtnFrba/create2_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:38:07Z",
+          "status": 200,
+          "file": "responses/6d70177440aab72c3db2.json",
+          "sha256": "91201a5b516ccc8586b50f847a0dfd77c357412aab0ee1b22c9d188300dfffa5",
+          "bytes": 12010,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4497",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/RoboticaUtnFrba/create2_description/git/trees/368bc48ab66f6436206d60bdd92fdaca197d4f53?recursive=1",
+          "requested_at": "2026-12-09T09:38:08Z",
+          "status": 200,
+          "file": "responses/9b3b60a30031cd00dcf2.json",
+          "sha256": "28bcd46deb70097080a4a147f54c1d634e0689c488b2d823d53a996cddb0d8be",
+          "bytes": 9219,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4496",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "368bc48ab66f6436206d60bdd92fdaca197d4f53",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 27,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "ymollard/irobot_create_description": {
+      "repository": "ymollard/irobot_create_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ymollard/irobot_create_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:38:10Z",
+          "status": 200,
+          "file": "responses/781850e83a3500b611d4.json",
+          "sha256": "741f034a6158d401be417f1fca3030150d736add0a244214bed8aea0f325c672",
+          "bytes": 4883,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4495",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ymollard/irobot_create_description/git/trees/4e8af5efffb3d002daaebfdea0a765e43160c916?recursive=1",
+          "requested_at": "2026-12-09T09:38:11Z",
+          "status": 200,
+          "file": "responses/9990dfb34186b380c3a5.json",
+          "sha256": "73cd491e7cb2cd1e23ec035aa1333fad37d8e8bc4a6b63ec7d1ec35b6faf70f1",
+          "bytes": 6025,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4494",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4e8af5efffb3d002daaebfdea0a765e43160c916",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 20,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/black_roomba.dae",
+          "git_blob": "f65c6dddbde35a1d516c3f3b61f4347586b24dac",
+          "bytes": 411792
+        },
+        {
+          "path": "meshes/casterwheel.dae",
+          "git_blob": "56862b27412e86e03cacb60c2a98fce064611ebb",
+          "bytes": 52269
+        },
+        {
+          "path": "meshes/create_body.dae",
+          "git_blob": "b598a295b6d883350f576ab1ab27cf975eab9d2e",
+          "bytes": 148022
+        },
+        {
+          "path": "meshes/create_body.stl",
+          "git_blob": "74f96151e127b8df968d0486002c1499293a579c",
+          "bytes": 97684
+        },
+        {
+          "path": "meshes/half_cylinder.stl",
+          "git_blob": "763e7f6626ae6ac4e84e91a31f72d06e63d7ce23",
+          "bytes": 8884
+        },
+        {
+          "path": "meshes/white_roomba.dae",
+          "git_blob": "2147b2ca9237e6696fb1d66e437f2291f1591ad2",
+          "bytes": 415557
+        },
+        {
+          "path": "urdf/common.xacro",
+          "git_blob": "4f509ca8b0a6c85d0c85d3c4d6380a37e3a5d233",
+          "bytes": 2716
+        },
+        {
+          "path": "urdf/create.urdf.xacro",
+          "git_blob": "675a6de7be757a25b15da1a7ee77ff7e4f23e4c7",
+          "bytes": 497
+        },
+        {
+          "path": "urdf/create_base.xacro",
+          "git_blob": "17e4e5be26472296357d8631a340df831f968eff",
+          "bytes": 12346
+        },
+        {
+          "path": "urdf/create_wheel.xacro",
+          "git_blob": "9fff06ead6bb9fe28e9a6a7bf446f9fbecba2f56",
+          "bytes": 3858
+        },
+        {
+          "path": "urdf/materials.urdf.xacro",
+          "git_blob": "f8df9f289f465cb2d9057b738309aafb463c1e14",
+          "bytes": 928
+        },
+        {
+          "path": "urdf/roomba.urdf.xacro",
+          "git_blob": "a96990ee0c8593241036e142218ecbba24cbccef",
+          "bytes": 8866
+        },
+        {
+          "path": "urdf/top_plate.urdf.xacro",
+          "git_blob": "08fabb6564fa1b18ca4429120497cb6b5d6dee00",
+          "bytes": 2143
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "anisotropicity/irobot_create_description": {
+      "repository": "anisotropicity/irobot_create_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/anisotropicity/irobot_create_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:38:13Z",
+          "status": 200,
+          "file": "responses/be53431b71e44bd0cd0f.json",
+          "sha256": "c4896ef44bb3d7d1c3b7b1214150b8fbac28465ea5c08e45f293c22f95b1cf8f",
+          "bytes": 5664,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4493",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/anisotropicity/irobot_create_description/git/trees/5a44208f435be3e2e227af4fbf7763fae7961bc2?recursive=1",
+          "requested_at": "2026-12-09T09:38:14Z",
+          "status": 200,
+          "file": "responses/d48c8ca47922b885716b.json",
+          "sha256": "e73f98d78b6f5ec99466c185838dc8d6adf6a8ef504f1f06a992ad075abef55a",
+          "bytes": 7283,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4492",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "5a44208f435be3e2e227af4fbf7763fae7961bc2",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 23,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/body_visual.dae",
+          "git_blob": "4b83cdd5f757270a7d0e11937d5a7a3cbf739559",
+          "bytes": 1359196
+        },
+        {
+          "path": "meshes/bumper_collision.dae",
+          "git_blob": "24e360bd543f4c95a53b73a748145ac319ac7015",
+          "bytes": 50274
+        },
+        {
+          "path": "meshes/bumper_visual.dae",
+          "git_blob": "cf7d2d5ea6a6f03d48e50024717c5a8ff9a82b45",
+          "bytes": 221997
+        },
+        {
+          "path": "meshes/dock/visual.dae",
+          "git_blob": "a25bcd46706e5c0d568dcba5e0ef2aac5244fa74",
+          "bytes": 6530264
+        },
+        {
+          "path": "urdf/bumper.urdf.xacro",
+          "git_blob": "03d67e69c18a0220bd154d9267084d6134d49c8e",
+          "bytes": 3282
+        },
+        {
+          "path": "urdf/button.urdf.xacro",
+          "git_blob": "88f829600651dfb55fc6bf6956cd512d196d475c",
+          "bytes": 353
+        },
+        {
+          "path": "urdf/caster.urdf.xacro",
+          "git_blob": "464ae22bd7feaef1738825d3457807c099d9021b",
+          "bytes": 1196
+        },
+        {
+          "path": "urdf/common_properties.urdf.xacro",
+          "git_blob": "6f2bb1680d15f2cbac4667a24449cd9e6881023d",
+          "bytes": 5269
+        },
+        {
+          "path": "urdf/create3.urdf.xacro",
+          "git_blob": "2daa26ae50a8248c8f3727ed2ecd6300d30627f6",
+          "bytes": 13018
+        },
+        {
+          "path": "urdf/dock/ir_emitter.urdf.xacro",
+          "git_blob": "a7942f7b7891d980ea7c8f9313bccd848a2f1fdf",
+          "bytes": 1847
+        },
+        {
+          "path": "urdf/dock/standard_dock.urdf.xacro",
+          "git_blob": "fe972170d657a060f4649f7e2e61e48fd38404c2",
+          "bytes": 4286
+        },
+        {
+          "path": "urdf/sensors/cliff_sensor.urdf.xacro",
+          "git_blob": "26542dcdf8712ad60e8fade2cc9fac949265fdd8",
+          "bytes": 1815
+        },
+        {
+          "path": "urdf/sensors/imu.urdf.xacro",
+          "git_blob": "738bf13a96b3aa1a7fd3de348448cafe4feddf9e",
+          "bytes": 2063
+        },
+        {
+          "path": "urdf/sensors/ir_intensity.urdf.xacro",
+          "git_blob": "6c21bd366dedd15eaed691e3bef95269d1972fb2",
+          "bytes": 1665
+        },
+        {
+          "path": "urdf/sensors/ir_opcode_receivers.urdf.xacro",
+          "git_blob": "4aa46011cda46a2033ff13e3524bba4f14396706",
+          "bytes": 3818
+        },
+        {
+          "path": "urdf/sensors/optical_mouse.urdf.xacro",
+          "git_blob": "5b917f8dc5020844fd42bb6c7772c0c01e69c7d1",
+          "bytes": 1003
+        },
+        {
+          "path": "urdf/wheel.urdf.xacro",
+          "git_blob": "ee0990356208ab8dd4735e990883a318ac7d5a15",
+          "bytes": 2251
+        },
+        {
+          "path": "urdf/wheel_drop.urdf.xacro",
+          "git_blob": "1fa6fd31fd90bf9117c962026f8e2a46686a40c6",
+          "bytes": 2739
+        },
+        {
+          "path": "urdf/wheel_with_wheeldrop.urdf.xacro",
+          "git_blob": "2c88579ae505df5597c88dd7ac5e2976e4702c55",
+          "bytes": 751
+        }
+      ],
+      "license_paths": [
+        "LICENSE.txt"
+      ],
+      "readme_paths": []
+    },
+    "smadas/irobot_create_ros": {
+      "repository": "Smadas/irobot_create_ros",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Smadas/irobot_create_ros/commits/HEAD",
+          "requested_at": "2026-12-09T09:38:16Z",
+          "status": 200,
+          "file": "responses/1fc39d236741ff7bf81b.json",
+          "sha256": "7d4463ae0465d127bcb9f797087c04d90f58afd8bb88b5e6a76504aa0536819f",
+          "bytes": 4928,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4491",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Smadas/irobot_create_ros/git/trees/0fcd5f751c0591249069cf16a2146ef58c7c85bb?recursive=1",
+          "requested_at": "2026-12-09T09:38:18Z",
+          "status": 200,
+          "file": "responses/89c52f75d5755ae06d1c.json",
+          "sha256": "d445f550ddfe858f92186e355bda88d1b65611c54ff2931fb3c6ed7b06b730f1",
+          "bytes": 2965,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4490",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0fcd5f751c0591249069cf16a2146ef58c7c85bb",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 8,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "create/meshes/create_body.dae",
+          "git_blob": "2658d50c37bf3f8f698ba727f2114fc359a19250",
+          "bytes": 1457142
+        },
+        {
+          "path": "create/model-1_4.sdf",
+          "git_blob": "a122b2014dda465fb93e2787457c0969ecffb5b2",
+          "bytes": 17136
+        },
+        {
+          "path": "create/model-1_4.urdf",
+          "git_blob": "5be1f2986b56d735b16b25a26af232701dc76247",
+          "bytes": 3132
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1322145,6 +1322503,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "iRobot",
+        "query": "\"iRobot\" urdf OR \"iRobot\" mujoco OR \"iRobot\" isaac OR \"iRobot\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22iRobot%22+urdf+OR+%22iRobot%22+mujoco+OR+%22iRobot%22+isaac+OR+%22iRobot%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:38:05Z",
+            "status": 200,
+            "file": "responses/b059c45dd72606895be2.json",
+            "sha256": "a78197efa9ec9a262506d0efdf63a700b0c60c7f844616009c9c4b330135b2b7",
+            "bytes": 23866,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796809114",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1324553,6 +1324931,30 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "0516c6f930aa1b08d015a1466fa5c335a23d3bc7"
+      },
+      {
+        "repository": "RoboticaUtnFrba/create2_description",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "368bc48ab66f6436206d60bdd92fdaca197d4f53"
+      },
+      {
+        "repository": "ymollard/irobot_create_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "4e8af5efffb3d002daaebfdea0a765e43160c916"
+      },
+      {
+        "repository": "anisotropicity/irobot_create_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "5a44208f435be3e2e227af4fbf7763fae7961bc2"
+      },
+      {
+        "repository": "Smadas/irobot_create_ros",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "0fcd5f751c0591249069cf16a2146ef58c7c85bb"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
