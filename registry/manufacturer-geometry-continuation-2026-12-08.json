@@ -1300885,6 +1300885,101 @@
       "readme_paths": [
         "deep_robotics_model/README.md"
       ]
+    },
+    "leledeyuan00/hm_denso": {
+      "repository": "leledeyuan00/hm_denso",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/leledeyuan00/hm_denso/commits/HEAD",
+          "requested_at": "2026-12-09T09:24:55Z",
+          "status": 200,
+          "file": "responses/4a2e1d2e302359c80fae.json",
+          "sha256": "3d7f5d7fcae3fd821985015dc678afd1943386e1cd37c5bdf77744819746aa13",
+          "bytes": 10811,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4643",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/leledeyuan00/hm_denso/git/trees/4c7c3b337a1dff0526ca2aaf9b253c0dde7ef4ad?recursive=1",
+          "requested_at": "2026-12-09T09:24:57Z",
+          "status": 200,
+          "file": "responses/662b5e3b5e23222ed94e.json",
+          "sha256": "938862717c8c2dbf83fa6002480890f14e5a9ed5d2537de3eca11673ef0d1569",
+          "bytes": 22853,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4642",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4c7c3b337a1dff0526ca2aaf9b253c0dde7ef4ad",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 58,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "hm_denso_description/gazebo/hm_denso_world.sdf",
+          "git_blob": "70543e8c35a178b38d7d7d97378ac85a86550b7e",
+          "bytes": 2801
+        },
+        {
+          "path": "hm_denso_description/meshes/hm_denso_robot/collision/table.STL",
+          "git_blob": "75e4414fe649f13a3bc63ef30462d3c33f06a671",
+          "bytes": 79584
+        },
+        {
+          "path": "hm_denso_description/meshes/hm_denso_robot/visual/table.dae",
+          "git_blob": "bd8b827b0f98d58643f195f34d521bbb5001012c",
+          "bytes": 103218
+        },
+        {
+          "path": "hm_denso_description/urdf/ati_sensor/ati_sensor.xacro",
+          "git_blob": "f574646af0f873afa745843be62573ccd4976dc5",
+          "bytes": 1451
+        },
+        {
+          "path": "hm_denso_description/urdf/hm_denso.urdf.xacro",
+          "git_blob": "0e10251718833d363990904b1e3102ee8af6f7fd",
+          "bytes": 4263
+        },
+        {
+          "path": "hm_denso_description/urdf/hm_denso_gazebo.ros2_control.xacro",
+          "git_blob": "a8b138aa040bbc2e41fd8230013455bcdd1280f6",
+          "bytes": 5525
+        },
+        {
+          "path": "hm_denso_description/urdf/robotiq/robotiq_ati_flange.xacro",
+          "git_blob": "2cba7a397ff2a13187a5111b5e9bfd059cb8efe9",
+          "bytes": 1538
+        },
+        {
+          "path": "hm_denso_description/urdf/table/table.xacro",
+          "git_blob": "af3c1f9db342835f877bafddec2b66caa40ca661",
+          "bytes": 1355
+        },
+        {
+          "path": "hm_denso_moveit_config/srdf/hm_denso.srdf.xacro",
+          "git_blob": "757b5e51be776b74392a9a4ef1705f37de9a5cdf",
+          "bytes": 285
+        },
+        {
+          "path": "hm_denso_moveit_config/srdf/hm_denso_macro.srdf.xacro",
+          "git_blob": "e8a3c7f1297e9281dd9a4d91f249f9e48a140057",
+          "bytes": 16204
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1305917,6 +1306012,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Denso Robotics",
+        "query": "\"Denso Robotics\" urdf OR \"Denso Robotics\" mujoco OR \"Denso Robotics\" isaac OR \"Denso Robotics\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Denso+Robotics%22+urdf+OR+%22Denso+Robotics%22+mujoco+OR+%22Denso+Robotics%22+isaac+OR+%22Denso+Robotics%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:24:54Z",
+            "status": 200,
+            "file": "responses/21d8a7018e273c20b125.json",
+            "sha256": "097f19474d9f03bb84d8af331b1a9ac713ece2869450942f6f6be09b781a1891",
+            "bytes": 5450,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796808340",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1307839,6 +1307954,12 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "66e852d777698475e31db72d5db56c0cedbc20dc"
+      },
+      {
+        "repository": "leledeyuan00/hm_denso",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "4c7c3b337a1dff0526ca2aaf9b253c0dde7ef4ad"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
