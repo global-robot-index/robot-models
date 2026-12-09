@@ -1284209,6 +1284209,488 @@
         "README.md",
         "src/README.md"
       ]
+    },
+    "preeti-t/kingkong": {
+      "repository": "preeti-t/Kingkong",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/preeti-t/Kingkong/commits/HEAD",
+          "requested_at": "2026-12-09T08:50:01Z",
+          "status": 200,
+          "file": "responses/9a439ded3dca95bf45b3.json",
+          "sha256": "58a6776f269fcc35ecb9c53e0b9bd23b1ce3f12d43ab2487a8d89aab2932a879",
+          "bytes": 4645,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4230",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/preeti-t/Kingkong/git/trees/2b62ad9a8dcf6a097a7ca5b251f097bafffb170c?recursive=1",
+          "requested_at": "2026-12-09T08:50:02Z",
+          "status": 200,
+          "file": "responses/45e2fdc42fab30bae3ae.json",
+          "sha256": "0107e18aca4f1387d2b60e5cea4f3e98ab095faf7beb949a25b114393aeb1583",
+          "bytes": 1488,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4229",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "2b62ad9a8dcf6a097a7ca5b251f097bafffb170c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 6,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "zachary359/kingkong_jumper_description": {
+      "repository": "Zachary359/kingkong_jumper_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Zachary359/kingkong_jumper_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:50:04Z",
+          "status": 200,
+          "file": "responses/f62556b209d72cc04e06.json",
+          "sha256": "726be2117d058ab1f624729d21d6498e51357a9830b10aecacb0a7f32f05cadb",
+          "bytes": 13875,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4228",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Zachary359/kingkong_jumper_description/git/trees/bddb585e15b7172d47c5aff99f62f2a56f6a35f8?recursive=1",
+          "requested_at": "2026-12-09T08:50:05Z",
+          "status": 200,
+          "file": "responses/73be377d33eea229fad5.json",
+          "sha256": "1c1e258c548c00996a2cce0b93d699af27be16fb9ed8edf506c6b384f1e5fd44",
+          "bytes": 24561,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4227",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "bddb585e15b7172d47c5aff99f62f2a56f6a35f8",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 86,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/collision/LF_finger_grip_insert_link_col.STL",
+          "git_blob": "df41cf262c954573f37856a05c9f1bd095916897",
+          "bytes": 5384
+        },
+        {
+          "path": "meshes/collision/LF_finger_link_col.STL",
+          "git_blob": "d5f308f59dac3b5f6e5968b7dfd5479cc9021c99",
+          "bytes": 6084
+        },
+        {
+          "path": "meshes/collision/LF_finger_tip_link_col.STL",
+          "git_blob": "4fd31501a76f22e18d8fcfa0b0e614b9c9477c92",
+          "bytes": 6184
+        },
+        {
+          "path": "meshes/collision/LF_forearm_link_col.STL",
+          "git_blob": "77d8d2a9942bfc20cd5e567c5f55da9e04a97f9a",
+          "bytes": 6184
+        },
+        {
+          "path": "meshes/collision/LF_palm_grip_insert_link_col.STL",
+          "git_blob": "bf0cde77aad9ca65501222a5cf3530ef8dd89595",
+          "bytes": 4384
+        },
+        {
+          "path": "meshes/collision/LF_palm_link_col.STL",
+          "git_blob": "7ea385923d59ddc2e5f351cb2f31bd2e935cfda4",
+          "bytes": 6084
+        },
+        {
+          "path": "meshes/collision/LF_palm_pad_f_link_col.STL",
+          "git_blob": "38833d3fe250ca10d076697fe148deae5daf5251",
+          "bytes": 4684
+        },
+        {
+          "path": "meshes/collision/LF_shoulder_link_col.STL",
+          "git_blob": "95a45857d6006f4d27fdd380f82f2f3f53374c52",
+          "bytes": 6184
+        },
+        {
+          "path": "meshes/collision/LF_upper_arm_link_col.STL",
+          "git_blob": "4bdb1513904dffa15d64b26919aff07b1e3163f2",
+          "bytes": 5884
+        },
+        {
+          "path": "meshes/collision/LM_calf_link_col.STL",
+          "git_blob": "c20c0312b9b32dacc909aaa9244190e4be56d35e",
+          "bytes": 5684
+        },
+        {
+          "path": "meshes/collision/LM_hip_link_col.STL",
+          "git_blob": "8cc8a7dcfedd7c9c4c4dfe27f57da06019341582",
+          "bytes": 6284
+        },
+        {
+          "path": "meshes/collision/LM_thigh_link_col.STL",
+          "git_blob": "d02762a9dec84f092b5ca893baf2d4d8656c24ac",
+          "bytes": 6184
+        },
+        {
+          "path": "meshes/collision/LR_calf_link_col.STL",
+          "git_blob": "c20c0312b9b32dacc909aaa9244190e4be56d35e",
+          "bytes": 5684
+        },
+        {
+          "path": "meshes/collision/LR_hip_link_col.STL",
+          "git_blob": "73dc6da2c8916299c4f26276da84df946089ce52",
+          "bytes": 6284
+        },
+        {
+          "path": "meshes/collision/LR_thigh_link_col.STL",
+          "git_blob": "d02762a9dec84f092b5ca893baf2d4d8656c24ac",
+          "bytes": 6184
+        },
+        {
+          "path": "meshes/collision/RF_finger_grip_insert_link_col.STL",
+          "git_blob": "fd7ac4a64c558a042cae997860c8016555d9b121",
+          "bytes": 5284
+        },
+        {
+          "path": "meshes/collision/RF_finger_link_col.STL",
+          "git_blob": "fcf556e38ad5b348024dad2dd642106d8d361ed3",
+          "bytes": 6284
+        },
+        {
+          "path": "meshes/collision/RF_finger_tip_link_col.STL",
+          "git_blob": "9657c9b812aebb8fbefe7b1910bad95f1164ac6f",
+          "bytes": 6184
+        },
+        {
+          "path": "meshes/collision/RF_forearm_link_col.STL",
+          "git_blob": "8227a27c2550e0bef4d6fedfeb133e96c2628091",
+          "bytes": 6284
+        },
+        {
+          "path": "meshes/collision/RF_palm_grip_insert_link_col.STL",
+          "git_blob": "f776704886ac24eaba07f5cc727da4fd6b6d96f3",
+          "bytes": 4284
+        },
+        {
+          "path": "meshes/collision/RF_palm_link_col.STL",
+          "git_blob": "437202eeb4a043edc0108326f68956d07ac55d02",
+          "bytes": 6184
+        },
+        {
+          "path": "meshes/collision/RF_palm_pad_f_link_col.STL",
+          "git_blob": "929bd4a8f0883cbfd028ba8192fe386c914fd8d0",
+          "bytes": 4484
+        },
+        {
+          "path": "meshes/collision/RF_shoulder_link_col.STL",
+          "git_blob": "070b5b4d9c8bea5749b8aa91aa3150848a8355b1",
+          "bytes": 5984
+        },
+        {
+          "path": "meshes/collision/RF_upper_arm_link_col.STL",
+          "git_blob": "9941685047b07f8e73a5688bb42336ad4d39cd45",
+          "bytes": 5984
+        },
+        {
+          "path": "meshes/collision/RM_calf_link_col.STL",
+          "git_blob": "50765c6c09e72f62640f14063faaa3718d998850",
+          "bytes": 5684
+        },
+        {
+          "path": "meshes/collision/RM_hip_link_col.STL",
+          "git_blob": "8416475522b96577a5b046f417b565920646af27",
+          "bytes": 6184
+        },
+        {
+          "path": "meshes/collision/RM_thigh_link_col.STL",
+          "git_blob": "7073e8bf979817a884cc94e74958b6e8e95b69cf",
+          "bytes": 6284
+        },
+        {
+          "path": "meshes/collision/RR_calf_link_col.STL",
+          "git_blob": "50765c6c09e72f62640f14063faaa3718d998850",
+          "bytes": 5684
+        },
+        {
+          "path": "meshes/collision/RR_hip_link_col.STL",
+          "git_blob": "8416475522b96577a5b046f417b565920646af27",
+          "bytes": 6184
+        },
+        {
+          "path": "meshes/collision/RR_thigh_link_col.STL",
+          "git_blob": "7073e8bf979817a884cc94e74958b6e8e95b69cf",
+          "bytes": 6284
+        },
+        {
+          "path": "meshes/collision/base_link_col.STL",
+          "git_blob": "b0cd2a3a8e2efb2bcff72ebefdf571efdd761864",
+          "bytes": 6284
+        },
+        {
+          "path": "meshes/collision/camera_link_col.STL",
+          "git_blob": "550572e94431d095ec76599cf544456481cc4b5b",
+          "bytes": 784
+        },
+        {
+          "path": "meshes/collision/display_module_link_col.STL",
+          "git_blob": "6ecefdfe66da801ee96eb2e2d77df53dc32d4e1c",
+          "bytes": 5284
+        },
+        {
+          "path": "meshes/collision/tof_sensor_link_col.STL",
+          "git_blob": "70d7afff02a1706614a2ecbc96c124b61d74ce16",
+          "bytes": 5484
+        },
+        {
+          "path": "meshes/collision/upper_shell_link_col.STL",
+          "git_blob": "037c5866bd51d81b3375df29ab647de0d2f98714",
+          "bytes": 6084
+        },
+        {
+          "path": "meshes/visual/LF_finger_grip_insert_link.stl",
+          "git_blob": "1b57fc3f2464330cfeff9f784ab7d3355a7f4728",
+          "bytes": 115284
+        },
+        {
+          "path": "meshes/visual/LF_finger_link.stl",
+          "git_blob": "7f25b6e30d57d9954d63484eb8b396e636b41457",
+          "bytes": 408184
+        },
+        {
+          "path": "meshes/visual/LF_finger_tip_link.stl",
+          "git_blob": "cdbebf0c2035142d4803f521f18d63cb028113e1",
+          "bytes": 706784
+        },
+        {
+          "path": "meshes/visual/LF_forearm_link.stl",
+          "git_blob": "611137487618364c312984f26824dc32af99cf7d",
+          "bytes": 450584
+        },
+        {
+          "path": "meshes/visual/LF_palm_grip_insert_link.stl",
+          "git_blob": "35093f2499e5ada1f62094f3b115c7b20fbdc73a",
+          "bytes": 128384
+        },
+        {
+          "path": "meshes/visual/LF_palm_link.stl",
+          "git_blob": "b586459283c939023e88a30826a2e12fe83c01c3",
+          "bytes": 754084
+        },
+        {
+          "path": "meshes/visual/LF_palm_pad_b_link.stl",
+          "git_blob": "baa4858e336426cdfd6752d91eb0a79fda93faac",
+          "bytes": 287384
+        },
+        {
+          "path": "meshes/visual/LF_palm_pad_f_link.stl",
+          "git_blob": "8ce7350549d0e177cc7f6f9927e8b421564d789e",
+          "bytes": 296784
+        },
+        {
+          "path": "meshes/visual/LF_shoulder_link.stl",
+          "git_blob": "ff2366859acf10a78c217a8f563bc7f3537dd984",
+          "bytes": 753784
+        },
+        {
+          "path": "meshes/visual/LF_upper_arm_link.stl",
+          "git_blob": "30340a4ba6834b216d9d8713be4fc8d158dcb8aa",
+          "bytes": 605584
+        },
+        {
+          "path": "meshes/visual/LM_calf_link.stl",
+          "git_blob": "a98ca52e81babba9938ad653b59535734f411c79",
+          "bytes": 717984
+        },
+        {
+          "path": "meshes/visual/LM_foot_tip_link.stl",
+          "git_blob": "f9330d6071b020a117d47c3894793cdd1c4b77ae",
+          "bytes": 96784
+        },
+        {
+          "path": "meshes/visual/LM_hip_link.stl",
+          "git_blob": "ac2ee139a8167f3dcd0e3300b25b792f7ef6660f",
+          "bytes": 658484
+        },
+        {
+          "path": "meshes/visual/LM_thigh_link.stl",
+          "git_blob": "b97ba5b7704bb14d2268a573b90a88f603cb9e6e",
+          "bytes": 450584
+        },
+        {
+          "path": "meshes/visual/LR_calf_link.stl",
+          "git_blob": "76ec269087e6b5792d4e2108ee2f614b06a6c2d7",
+          "bytes": 717984
+        },
+        {
+          "path": "meshes/visual/LR_foot_tip_link.stl",
+          "git_blob": "cc541b5f880d88ff4833bd99ba89bb79070e523c",
+          "bytes": 96784
+        },
+        {
+          "path": "meshes/visual/LR_hip_link.stl",
+          "git_blob": "42a889c2c856ee60dfcf765f0e6bbe4795386e9b",
+          "bytes": 658484
+        },
+        {
+          "path": "meshes/visual/LR_thigh_link.stl",
+          "git_blob": "d3b286477666472f778e3a6dc80bf4b0e6ff05a8",
+          "bytes": 450584
+        },
+        {
+          "path": "meshes/visual/RF_finger_grip_insert_link.stl",
+          "git_blob": "02ce97f4d9bc3fefb458dada3a3e139da26676cb",
+          "bytes": 115284
+        },
+        {
+          "path": "meshes/visual/RF_finger_link.stl",
+          "git_blob": "d93127fa59b554e6157724ac8bf12a25a46d1bf9",
+          "bytes": 408184
+        },
+        {
+          "path": "meshes/visual/RF_finger_tip_link.stl",
+          "git_blob": "58eca7e30c3a78b0c4b1aa2e051b3fe881418889",
+          "bytes": 706784
+        },
+        {
+          "path": "meshes/visual/RF_forearm_link.stl",
+          "git_blob": "48b5a7cf7a8aecee6051832a63dc78c11a030203",
+          "bytes": 450584
+        },
+        {
+          "path": "meshes/visual/RF_palm_grip_insert_link.stl",
+          "git_blob": "2b89d7598cb413fae23826f13c4cdd5152751926",
+          "bytes": 128384
+        },
+        {
+          "path": "meshes/visual/RF_palm_link.stl",
+          "git_blob": "a32c7e183d173468bd5e5a345f9d02f0e204e100",
+          "bytes": 754084
+        },
+        {
+          "path": "meshes/visual/RF_palm_pad_b_link.stl",
+          "git_blob": "f6b55cbb053150ff74aa69d49c30346bbba9d979",
+          "bytes": 296784
+        },
+        {
+          "path": "meshes/visual/RF_palm_pad_f_link.stl",
+          "git_blob": "788f2d52bc21b9b72e49dda5f392caa6e9397065",
+          "bytes": 287384
+        },
+        {
+          "path": "meshes/visual/RF_shoulder_link.stl",
+          "git_blob": "8bbb8471c25dbe1876680df9a4a07492e9685016",
+          "bytes": 753784
+        },
+        {
+          "path": "meshes/visual/RF_upper_arm_link.stl",
+          "git_blob": "4a50552beba5da0a78af33194c8af58691b4fd5e",
+          "bytes": 605584
+        },
+        {
+          "path": "meshes/visual/RM_calf_link.stl",
+          "git_blob": "00a85c775d1be74bb2556d857257f95313781f52",
+          "bytes": 669384
+        },
+        {
+          "path": "meshes/visual/RM_foot_tip_link.stl",
+          "git_blob": "05f437f03b8315368120c8a8a458c441816ee9ff",
+          "bytes": 96784
+        },
+        {
+          "path": "meshes/visual/RM_hip_link.stl",
+          "git_blob": "ad67345d65c6e8a50fa7c4d09e78d52dbf998698",
+          "bytes": 658484
+        },
+        {
+          "path": "meshes/visual/RM_thigh_link.stl",
+          "git_blob": "2957b60d5152e780b908549e90906fad6d350fc6",
+          "bytes": 450584
+        },
+        {
+          "path": "meshes/visual/RR_calf_link.stl",
+          "git_blob": "69d76bb0ed8e37b7c7768d986a71319b883c74a2",
+          "bytes": 717984
+        },
+        {
+          "path": "meshes/visual/RR_foot_tip_link.stl",
+          "git_blob": "2417f2fc61d3e5a79ec2560f97ca28794f596690",
+          "bytes": 96784
+        },
+        {
+          "path": "meshes/visual/RR_hip_link.stl",
+          "git_blob": "01ea3c8b1af5f62c68d3c0089124231a4bdac8fb",
+          "bytes": 658484
+        },
+        {
+          "path": "meshes/visual/RR_thigh_link.stl",
+          "git_blob": "24a7ea763667b5777ae1b73a87f57e9928c3ed15",
+          "bytes": 450584
+        },
+        {
+          "path": "meshes/visual/base_link.stl",
+          "git_blob": "a7cebb09d5e2fd3c7f58124d1cc30c9c9b533d40",
+          "bytes": 3801984
+        },
+        {
+          "path": "meshes/visual/camera_link.stl",
+          "git_blob": "2154f64acb3696f595e6b4ff68fae399c290323e",
+          "bytes": 32484
+        },
+        {
+          "path": "meshes/visual/display_module_link.stl",
+          "git_blob": "6389ee05d06b5e1ae7cae1d188be912b2b87397d",
+          "bytes": 42534
+        },
+        {
+          "path": "meshes/visual/tof_sensor_link.stl",
+          "git_blob": "34f70e3d680ab18009ba2ca9f9778e7c26ad8716",
+          "bytes": 104484
+        },
+        {
+          "path": "meshes/visual/upper_shell_link.stl",
+          "git_blob": "4444fd506ae292d846159230e4d5f33d238e84fb",
+          "bytes": 907284
+        },
+        {
+          "path": "urdf/jumper.urdf",
+          "git_blob": "cad8166d8a4be515d65ebbc8b4e1c8dd6033f059",
+          "bytes": 50562
+        },
+        {
+          "path": "xacro/robot.xacro",
+          "git_blob": "25e8e78926bc95b4ace07060178518e8b5895afa",
+          "bytes": 180
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1286801,6 +1287283,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "KingKong Technology",
+        "query": "\"KingKong\" urdf OR \"KingKong\" mujoco OR \"KingKong\" isaac OR \"KingKong\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22KingKong%22+urdf+OR+%22KingKong%22+mujoco+OR+%22KingKong%22+isaac+OR+%22KingKong%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:49:59Z",
+            "status": 200,
+            "file": "responses/a66e8d8abcb5a1bc7d06.json",
+            "sha256": "f7ef34b08f463b300d6a7c977689b8e024b7d1203b911438b4435d458fb82b6a",
+            "bytes": 11201,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796806252",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1287259,6 +1287761,18 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "996b15ed77dcf3aadec0ebde6c8c41b0c8faed9b"
+      },
+      {
+        "repository": "preeti-t/Kingkong",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "2b62ad9a8dcf6a097a7ca5b251f097bafffb170c"
+      },
+      {
+        "repository": "Zachary359/kingkong_jumper_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "bddb585e15b7172d47c5aff99f62f2a56f6a35f8"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
