@@ -1303361,6 +1303361,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Pelonis Technologies",
+        "query": "\"Pelonis\" urdf OR \"Pelonis\" mujoco OR \"Pelonis\" isaac OR \"Pelonis\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Pelonis%22+urdf+OR+%22Pelonis%22+mujoco+OR+%22Pelonis%22+isaac+OR+%22Pelonis%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:18:06Z",
+            "status": 200,
+            "file": "responses/7f6e483b8221958ab669.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796807929",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
