@@ -1303321,6 +1303321,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "OTTO Motors",
+        "query": "\"OTTO Motors\" urdf OR \"OTTO Motors\" mujoco OR \"OTTO Motors\" isaac OR \"OTTO Motors\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22OTTO+Motors%22+urdf+OR+%22OTTO+Motors%22+mujoco+OR+%22OTTO+Motors%22+isaac+OR+%22OTTO+Motors%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:17:48Z",
+            "status": 200,
+            "file": "responses/f295db041eb561ba161c.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796807929",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
