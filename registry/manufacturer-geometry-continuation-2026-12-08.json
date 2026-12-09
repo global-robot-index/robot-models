@@ -1281059,7 +1281059,7 @@
     "1_top40": "complete_with_api_limits",
     "2_community": "complete_top40_searches_with_limits",
     "3_fuel": "complete_openrobotics_pagination",
-    "4_portals": "pending",
+    "4_portals": "complete_cached_link_expansion_needs_lead_review",
     "5_hf": "pending"
   },
   "limits": [
@@ -1282294,5 +1282294,388 @@
       }
     ],
     "additional_entries": 590
-  }
+  },
+  "portal_expansion": [
+    {
+      "manufacturer": "ATI Industrial Automation",
+      "entry_url": "https://www.ati-ia.com/products/ft/ft_ModelListing.aspx",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Access recovered; three exact Axia product pages link CAD to pslogin.aspx. Login-gated assets unexamined.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Denso Robotics",
+      "entry_url": "https://www.denso-wave.com/en/robot/download/cad/",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "CAD entry page requires login; exact HS035A1-N asset unexamined.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Hanwha Robotics",
+      "entry_url": "https://hanwharobotics.com/en/newsroom/download?menuSeq=85",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Public page accessible, but inspected vendor terms do not establish commercial redistribution rights; no eligible payload.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Rainbow Robotics",
+      "entry_url": "https://rainbow-robotics.com/en/download/",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Public page accessible, but inspected vendor terms do not establish commercial redistribution rights; no eligible payload.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Leadshine",
+      "entry_url": "https://store.leadshine.com/pages/download-center",
+      "all_detected_links": [
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/LHandProLib_SDK.zip?v=666142165566109611",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/XML_file_DH116EC.zip?v=13108335384398718207",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_URDF_MJCF_Files_2026_4_9.7z?v=16417547643193071186",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116_DH116P_LSLQ.zip?v=3333549947511591567",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9_50071851-b0a2-42bb-b8e5-d31adb3b7b86.7z?v=12394485033806836355",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/lhandpro_ws_DH116S_2026_1_6.zip?v=3890057946857993904",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH116S_URDF_MJCF_Files_2026_4_9.7z?v=12394485033806836355",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH2116_URDF_Files_2026_3_16_ad7f6462-7111-45ec-aa71-8b406dd1f838.zip?v=12255005810033097259",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/DH2116_URDF_Files_2026_3_16.zip?v=12255005810033097259",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/PJ3-60xx29_260304.stp?v=7430582179441849546",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/PJ3-75xx42_260304.rar?v=1482198062574345453",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/PJ3-97xx140_260304.rar?v=6589102868911030709",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/Leadshine_HJ2_EC_V109_7ad0ed65-6871-43eb-975a-e7c276cd19e1.rar?v=1163212918639626898",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-52H101D24-NK-EC.rar?v=478881653657792719",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-52H101D24-BK-EC.rar?v=6606561087953014336",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-70F101D24-NK-EC.rar?v=13368922096115065836",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-70F101D24-BK-EC.rar?v=14440468252247456657",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-80F101D24-NK-EC.rar?v=6802422109344305956",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-90F101D24-NK-EC.rar?v=11288389184660542697",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-90F101D24-BK-EC_73c9c04f-6a2d-48e2-9ece-22e28b59998d.rar?v=4929600703164708577",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-110F101D24-NK-EC.rar?v=15130601397444529066",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-110F101D24-BK-EC_e445d2c2-2879-4f71-869b-bbd26e34ea68.rar?v=8143099845910343920",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-05008_3D.zip?v=9149234691043233317",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-05014_3D.zip?v=655216102439778949",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-06008_3D.zip?v=14950922519669062527",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-06011_3D.zip?v=12786667885005768368",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-07010_3D.zip?v=12598642140218128196",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-07018_3D.zip?v=15090807468006153699",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-08513_3D.zip?v=12083803788870039249",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-08523_3D.zip?v=7619464692468152753",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-04308.stp?v=17423990961406456783",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/FM2-07013.stp?v=3026873558203870283"
+      ],
+      "rar_links": [
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/PJ3-75xx42_260304.rar?v=1482198062574345453",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/PJ3-97xx140_260304.rar?v=6589102868911030709",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/Leadshine_HJ2_EC_V109_7ad0ed65-6871-43eb-975a-e7c276cd19e1.rar?v=1163212918639626898",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-52H101D24-NK-EC.rar?v=478881653657792719",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-52H101D24-BK-EC.rar?v=6606561087953014336",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-70F101D24-NK-EC.rar?v=13368922096115065836",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-70F101D24-BK-EC.rar?v=14440468252247456657",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-80F101D24-NK-EC.rar?v=6802422109344305956",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-90F101D24-NK-EC.rar?v=11288389184660542697",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-90F101D24-BK-EC_73c9c04f-6a2d-48e2-9ece-22e28b59998d.rar?v=4929600703164708577",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-110F101D24-NK-EC.rar?v=15130601397444529066",
+        "https://cdn.shopify.com/s/files/1/0985/0729/2950/files/HJ2-110F101D24-BK-EC_e445d2c2-2879-4f71-869b-bbd26e34ea68.rar?v=8143099845910343920"
+      ],
+      "exact_label_leads": [],
+      "rights_disposition": "Public page accessible, but inspected vendor terms do not establish commercial redistribution rights; no eligible payload.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Yaskawa Motoman",
+      "entry_url": "https://www.e-mechatronics.com/product/robot/",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Yaskawa Motoman",
+      "entry_url": "https://www.e-mechatronics.com/product/robot/assembly/lineup/gp600/cad.html",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Ozobot",
+      "entry_url": "https://ozobot.com/pages/3d-cad-library",
+      "all_detected_links": [
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/8b57806d-bowling-pin_3.zip?v=1775674102",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/77eeae5b-cradle-stand-20241108t051042z-001.zip?v=1775674553",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/Ozobot-evo-arms-3d-cad-library.zip?v=1775674679",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/evo-pen-holder.zip?v=1775674842",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/evo-dozer.zip?v=1775675175",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/evo-hockey-stick.zip?v=1775675259",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/evo-trailer.zip?v=1775675410",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/b8636067-evo-hats.zip?v=1778699947",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/748ae229-evo-case.zip?v=1778700037",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/6dd8929e-evo-puck.zip?v=1778700091",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/Boxes_Barrels.zip?v=1780105345",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/4a51f37b-steps.zip?v=1778700195",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/ari-trailer-3d-cad-library.zip?v=1778700283",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/Ari-hockey-stick-3d-cad-library.zip?v=1778700351",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/ari-pen-holder-3d-cad-library.zip?v=1778700422",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/ari-arms-challenge-mats-3d-cad-library.zip?v=1778700490",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-calibration-tool-3d-cad-library.zip?v=1778700580",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-cylinder-holder-3d-cad-library.zip?v=1778700704",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-flat-jaw-3d-cad-library.zip?v=1778700782",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-pointed-jaw-3d-cad-library.zip?v=1778700842",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/ORA-ev-cylinder-jaw-3d-cad-library.zip?v=1778700953",
+        "https://cdn.shopify.com/s/files/1/1059/8266/files/Ozobot-bit-case-3d-cad-library.zip?v=1778701017"
+      ],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "OnRobot",
+      "entry_url": "https://onrobot.com/en/downloads",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "ZeroErr",
+      "entry_url": "https://www.zeroerr.com/support/download/drawings/eRob2D3D",
+      "all_detected_links": [
+        "https://dl.zeroerr.cn/static/download/20260330/eRob70F 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20240929/eRob70I 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20250428/eRob80I 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20250428/eRob90I 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20240929/eRob110I 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20240929/eRob142I 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20240929/eRob170I 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20250321/eRob70T 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20250321/eRob80T 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20250321/eRob90T 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20250321/eRob110T 2D&3D.zip",
+        "https://dl.zeroerr.cn/static/download/20250321/eRob142T 2D&3D.zip"
+      ],
+      "rar_links": [],
+      "exact_label_leads": [
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20260330/eRob70F 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-70f",
+              "name": "eRob 70F",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20240929/eRob70I 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-70-i",
+              "name": "eRob 70 I",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20250428/eRob80I 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-80i",
+              "name": "eRob 80I",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20250428/eRob90I 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-90-i",
+              "name": "eRob 90 I",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20240929/eRob110I 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-110i",
+              "name": "eRob 110I",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20240929/eRob142I 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-142-i",
+              "name": "eRob 142 I",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20240929/eRob170I 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-170-i",
+              "name": "eRob 170 I",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20250321/eRob70T 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-70-t",
+              "name": "eRob 70 T",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20250321/eRob80T 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-80-t",
+              "name": "eRob 80 T",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20250321/eRob90T 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-90-t",
+              "name": "eRob 90 T",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20250321/eRob110T 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-110-t",
+              "name": "eRob 110 T",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        },
+        {
+          "url": "https://dl.zeroerr.cn/static/download/20250321/eRob142T 2D&3D.zip",
+          "matches": [
+            {
+              "slug": "zeroerr-erob-142-t",
+              "name": "eRob 142 T",
+              "manufacturer": "ZeroErr",
+              "category": "actuator",
+              "status": "source_audit_pending",
+              "source": null,
+              "blocker": null,
+              "outreach": null
+            }
+          ]
+        }
+      ],
+      "rights_disposition": "Public page accessible, but inspected vendor terms do not establish commercial redistribution rights; no eligible payload.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Petoi",
+      "entry_url": "https://www.petoi.com/pages/3d-printed-robot-dog-robot-cat",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Printable source noncommercial; alternate MIT ROS Nybble model does not establish Nybble Q identity.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Engineered Arts",
+      "entry_url": "https://engineeredarts.com/downloads",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    },
+    {
+      "manufacturer": "Suzhou AiTEN Intelligent Technology",
+      "entry_url": "https://www.aitenrobot.com/downloads",
+      "all_detected_links": [],
+      "rar_links": [],
+      "exact_label_leads": [],
+      "rights_disposition": "Accessible entry page; no fully verified exact-product asset established. Linked/JavaScript download flows not exhaustively examined.",
+      "limit": "Full cached HTML link inventory; no claim that JS-generated links are included. Prior restrictive vendor terms remain in force."
+    }
+  ]
 }
