@@ -1282240,6 +1282240,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Roborock",
+        "query": "\"Roborock\" urdf OR \"Roborock\" mujoco OR \"Roborock\" isaac OR \"Roborock\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Roborock%22+urdf+OR+%22Roborock%22+mujoco+OR+%22Roborock%22+isaac+OR+%22Roborock%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:45:39Z",
+            "status": 200,
+            "file": "responses/a52753681943cd462353.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796806000",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
