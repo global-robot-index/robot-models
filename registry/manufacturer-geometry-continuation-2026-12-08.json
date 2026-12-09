@@ -1369509,6 +1369509,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "上海萝博派对科技有限公司",
+        "query": "\"萝博派对\" urdf OR \"萝博派对\" mujoco OR \"萝博派对\" isaac OR \"萝博派对\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22%E8%90%9D%E5%8D%9A%E6%B4%BE%E5%AF%B9%22+urdf+OR+%22%E8%90%9D%E5%8D%9A%E6%B4%BE%E5%AF%B9%22+mujoco+OR+%22%E8%90%9D%E5%8D%9A%E6%B4%BE%E5%AF%B9%22+isaac+OR+%22%E8%90%9D%E5%8D%9A%E6%B4%BE%E5%AF%B9%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T10:37:52Z",
+            "status": 200,
+            "file": "responses/684967dbdb6ceb1fd1d5.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796812733",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
