@@ -1280117,13 +1280117,15 @@
     }
   ],
   "steps": {
-    "1_top40": "in_progress",
+    "1_top40": "complete_with_api_limits",
     "2_community": "pending",
     "3_fuel": "pending",
     "4_portals": "pending",
     "5_hf": "pending"
   },
-  "limits": [],
+  "limits": [
+    "GitHub search API exposes at most1000 results/query. Owner repository enumeration safety ceiling100 pages; errors retained, not absence findings."
+  ],
   "receipts_root": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-deep-20261208/continuation",
   "queue_snapshot": {
     "commit": "d14a37c",
