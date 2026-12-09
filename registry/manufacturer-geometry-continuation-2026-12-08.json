@@ -1304535,6 +1304535,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "WUXI LINS-TECH CO.,LTD.",
+        "query": "\"Lins-Tech\" urdf OR \"Lins-Tech\" mujoco OR \"Lins-Tech\" isaac OR \"Lins-Tech\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Lins-Tech%22+urdf+OR+%22Lins-Tech%22+mujoco+OR+%22Lins-Tech%22+isaac+OR+%22Lins-Tech%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:22:05Z",
+            "status": 200,
+            "file": "responses/1d607077e2a3fada70be.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "24",
+              "x-ratelimit-reset": "1796808133",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
