@@ -1302701,6 +1302701,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Estun",
+        "query": "\"Estun\" urdf OR \"Estun\" mujoco OR \"Estun\" isaac OR \"Estun\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Estun%22+urdf+OR+%22Estun%22+mujoco+OR+%22Estun%22+isaac+OR+%22Estun%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:15:22Z",
+            "status": 200,
+            "file": "responses/88b8a8f2e9f5b7621ac8.json",
+            "sha256": "84902ed141ef37dbfa73c10c7c06559878ed4ce7ed6d4fb95f385b9327018c95",
+            "bytes": 5766,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796807783",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1304425,6 +1304445,12 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "e8949470f6b427fbbc42158b61522f5a0324dd88"
+      },
+      {
+        "repository": "ESTUN-R-D/estun_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "484a06b3f0420cf2476710cc6aade22e3f51d8dc"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
