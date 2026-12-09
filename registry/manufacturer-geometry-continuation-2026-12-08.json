@@ -1359800,6 +1359800,205 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "unitartu-edu/starship_description": {
+      "repository": "unitartu-edu/starship_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/unitartu-edu/starship_description/commits/HEAD",
+          "requested_at": "2026-12-09T10:33:34Z",
+          "status": 200,
+          "file": "responses/5414806cd868809332b4.json",
+          "sha256": "089ebf6870a97647551e182441d1bcb0d9ea99ecf85989082a4e248dedb4f952",
+          "bytes": 4211,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3909",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/unitartu-edu/starship_description/git/trees/aec00a38335f5f1ac59b2c2b4dcf9a15ffd4ec51?recursive=1",
+          "requested_at": "2026-12-09T10:33:35Z",
+          "status": 200,
+          "file": "responses/e9783443229c981a4025.json",
+          "sha256": "cd32906955b96ddc6b95d23ec4b9f22b231ef2f5627609f4999983435025f102",
+          "bytes": 2552,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3908",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "aec00a38335f5f1ac59b2c2b4dcf9a15ffd4ec51",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 8,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/frame.STL",
+          "git_blob": "b5be656003b1b36c3b807b2f0c62e90f72108fad",
+          "bytes": 161484
+        },
+        {
+          "path": "meshes/top.STL",
+          "git_blob": "8017b406713b2516fea127b3b3f09c90b500f5b5",
+          "bytes": 46784
+        },
+        {
+          "path": "meshes/wheel.STL",
+          "git_blob": "421f0e0151d83e85ffdfda2e839f6cfe1d12f5a8",
+          "bytes": 174084
+        },
+        {
+          "path": "urdf/starship.urdf.xacro",
+          "git_blob": "55ebb3a8e720b86e861a563543dcf6c7ca7596a1",
+          "bytes": 2843
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "qtmediayt/galaxy-heroes-armada": {
+      "repository": "QTmediaYT/Galaxy-Heroes-Armada",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/QTmediaYT/Galaxy-Heroes-Armada/commits/HEAD",
+          "requested_at": "2026-12-09T10:33:37Z",
+          "status": 200,
+          "file": "responses/967b0d4c48c16a9a341f.json",
+          "sha256": "2053ddec5bfa151f30a0046f0cbe536235a91cc69ccafd7621fe8dc538d02e0d",
+          "bytes": 93792,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3907",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/QTmediaYT/Galaxy-Heroes-Armada/git/trees/3619474c4fe7ad58e95af642afee63cc1ac380a8?recursive=1",
+          "requested_at": "2026-12-09T10:33:39Z",
+          "status": 200,
+          "file": "responses/b8105ee9493e47c913ac.json",
+          "sha256": "15a138440bb31d3598a1e7bcfdff1fba49040e0a339c3d87b52faec7cd83a1e0",
+          "bytes": 429,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3906",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "3619474c4fe7ad58e95af642afee63cc1ac380a8",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "romgrm/starwarsapp": {
+      "repository": "romgrm/StarWarsApp",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/romgrm/StarWarsApp/commits/HEAD",
+          "requested_at": "2026-12-09T10:33:40Z",
+          "status": 200,
+          "file": "responses/6094ec78264e92c45a43.json",
+          "sha256": "e45f21526ddcd6d365b90862f918c3ffcf7c596f5adb52cda89d64fa8925017c",
+          "bytes": 44907,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3905",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/romgrm/StarWarsApp/git/trees/ac80f5465981d3e38f333a671a9a023ce7c6094f?recursive=1",
+          "requested_at": "2026-12-09T10:33:42Z",
+          "status": 200,
+          "file": "responses/a01c4afe85f91fc3df47.json",
+          "sha256": "3afa83e16ab05715729dcbb370c07321b2bfa205ea6ae15f20890c0da3bb04a7",
+          "bytes": 369229,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3904",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "ac80f5465981d3e38f333a671a9a023ce7c6094f",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1447,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "dragon-poi/reusable-rocket-gnc": {
+      "repository": "Dragon-Poi/Reusable-rocket-GNC",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Dragon-Poi/Reusable-rocket-GNC/commits/HEAD",
+          "requested_at": "2026-12-09T10:33:44Z",
+          "status": 200,
+          "file": "responses/84f3d39b4e94ab7dab33.json",
+          "sha256": "b15016aa912876b94e0e1206c74309bf251fee53a2ceeecb49dfdbd364f9d4e1",
+          "bytes": 48610,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3903",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Dragon-Poi/Reusable-rocket-GNC/git/trees/7197f2d586b1237ed58698688128ba5dc9b9e932?recursive=1",
+          "requested_at": "2026-12-09T10:33:46Z",
+          "status": 200,
+          "file": "responses/d694304fc45f20ac946f.json",
+          "sha256": "2cf2460d9831b21d8bb096d9c905db9f7b44291e51b116932465ff52894e6ad8",
+          "bytes": 7813,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3902",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7197f2d586b1237ed58698688128ba5dc9b9e932",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 27,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.fr.md",
+        "README.md",
+        "README.zh-CN.md"
+      ]
     }
   },
   "candidates": [
@@ -1366574,6 +1366773,26 @@
               "x-ratelimit-limit": "30",
               "x-ratelimit-remaining": "29",
               "x-ratelimit-reset": "1796812196",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
+      },
+      {
+        "manufacturer": "Starship Technologies",
+        "query": "\"Starship\" urdf OR \"Starship\" mujoco OR \"Starship\" isaac OR \"Starship\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Starship%22+urdf+OR+%22Starship%22+mujoco+OR+%22Starship%22+isaac+OR+%22Starship%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T10:33:32Z",
+            "status": 200,
+            "file": "responses/a563f52998b5c0e41315.json",
+            "sha256": "873e6473c7156dcb8083993573066e5b7277ccea94f13b9e4ca69d3827bba7a2",
+            "bytes": 22922,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796812473",
               "x-ratelimit-resource": "search"
             }
           }
@@ -1374416,6 +1374635,30 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "14c4639eaf0a5b3b7f2b566d5e76fba48fb61c4d"
+      },
+      {
+        "repository": "unitartu-edu/starship_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "aec00a38335f5f1ac59b2c2b4dcf9a15ffd4ec51"
+      },
+      {
+        "repository": "QTmediaYT/Galaxy-Heroes-Armada",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "3619474c4fe7ad58e95af642afee63cc1ac380a8"
+      },
+      {
+        "repository": "romgrm/StarWarsApp",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "ac80f5465981d3e38f333a671a9a023ce7c6094f"
+      },
+      {
+        "repository": "Dragon-Poi/Reusable-rocket-GNC",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "7197f2d586b1237ed58698688128ba5dc9b9e932"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
