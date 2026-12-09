@@ -1285903,6 +1285903,59 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "tzechin6/robosense_description": {
+      "repository": "TZECHIN6/robosense_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/TZECHIN6/robosense_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:51:14Z",
+          "status": 200,
+          "file": "responses/394746a37a03ae8dde54.json",
+          "sha256": "c15a693ed2ef31bd99cf240c43a6a948c9aa9cae696ecfcc2bb1812cc07d12fb",
+          "bytes": 4838,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4220",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/TZECHIN6/robosense_description/git/trees/d5d9327d2f9c3dc33abcc8c7b7d3e22eb9ea4273?recursive=1",
+          "requested_at": "2026-12-09T08:51:15Z",
+          "status": 200,
+          "file": "responses/f8a1ff7d9044cf5205e0.json",
+          "sha256": "39ed8092d0727fdaef031cf455007a8b6a8af08bede73abc52352e1dc299c64f",
+          "bytes": 2521,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4219",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d5d9327d2f9c3dc33abcc8c7b7d3e22eb9ea4273",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 7,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/RS-Ruby-Lite.xacro",
+          "git_blob": "2013fb37f7cb64028f501f06bf4137e85f9749ba",
+          "bytes": 1983
+        },
+        {
+          "path": "urdf/nav2-example.urdf.xacro",
+          "git_blob": "bef73a12122f73e367bb8e897cb20b1601559050",
+          "bytes": 2437
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
     }
   },
   "candidates": [
@@ -1288615,6 +1288668,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "RoboSense",
+        "query": "\"RoboSense\" urdf OR \"RoboSense\" mujoco OR \"RoboSense\" isaac OR \"RoboSense\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22RoboSense%22+urdf+OR+%22RoboSense%22+mujoco+OR+%22RoboSense%22+isaac+OR+%22RoboSense%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:51:13Z",
+            "status": 200,
+            "file": "responses/7ffa57187438bdae33cc.json",
+            "sha256": "5dd2ee9b691f96596161fbcd8bbee89370ca720835cecbcb6187ce9442fb0a11",
+            "bytes": 5631,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796806324",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1289109,6 +1289182,12 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "650f40096896423b49585804069309dfff370db8"
+      },
+      {
+        "repository": "TZECHIN6/robosense_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "d5d9327d2f9c3dc33abcc8c7b7d3e22eb9ea4273"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
