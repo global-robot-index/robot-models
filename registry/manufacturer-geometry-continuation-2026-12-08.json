@@ -1285823,6 +1285823,86 @@
         "piper_tomato/src/external/trac_ik/trac_ik_python/README.md",
         "ros_env/README.md"
       ]
+    },
+    "ori-drs/halo_description": {
+      "repository": "ori-drs/halo_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ori-drs/halo_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:50:52Z",
+          "status": 200,
+          "file": "responses/ebcb3a05c61d1a533d2b.json",
+          "sha256": "cbd5998c2c324187a478610a9f66bd1de9a78b8ece6bff20980307ac9843bcaf",
+          "bytes": 5203,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4222",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ori-drs/halo_description/git/trees/650f40096896423b49585804069309dfff370db8?recursive=1",
+          "requested_at": "2026-12-09T08:50:54Z",
+          "status": 200,
+          "file": "responses/c29f35aa87e22bd6db74.json",
+          "sha256": "3cf07547eeadf58d58b6ff779b941744d0e77dd7f9b7920c068a8edcb0e499a8",
+          "bytes": 4827,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4221",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "650f40096896423b49585804069309dfff370db8",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 15,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/alphasense.urdf.xacro",
+          "git_blob": "b605360b73638ef11cecbf1a2a1d110501af9494",
+          "bytes": 3731
+        },
+        {
+          "path": "urdf/alphasense_standalone.urdf.xacro",
+          "git_blob": "767079797e374e391cf7c3e585c04e1a92ceb8a6",
+          "bytes": 315
+        },
+        {
+          "path": "urdf/halo.urdf",
+          "git_blob": "a1de8815566e690b727d412b764dc019ebcbf9f1",
+          "bytes": 5164
+        },
+        {
+          "path": "urdf/halo.urdf.xacro",
+          "git_blob": "fb2870e798580bb6483a988333a139814696a451",
+          "bytes": 829
+        },
+        {
+          "path": "urdf/meshes/alphasense_simplified.dae",
+          "git_blob": "ccd06a839b51360517d6eb822fee3a5bcce4e42d",
+          "bytes": 691653
+        },
+        {
+          "path": "urdf/meshes/halo_body.dae",
+          "git_blob": "527e87ebfc73f7ab280acd93de50cbb3f88c8794",
+          "bytes": 100166
+        },
+        {
+          "path": "urdf/meshes/halo_handle_simplified.dae",
+          "git_blob": "ef684f1eda03459d4038c402bb83e23b3e2023cd",
+          "bytes": 514931
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1288495,6 +1288575,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Ouster",
+        "query": "\"Ouster\" urdf OR \"Ouster\" mujoco OR \"Ouster\" isaac OR \"Ouster\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Ouster%22+urdf+OR+%22Ouster%22+mujoco+OR+%22Ouster%22+isaac+OR+%22Ouster%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:50:50Z",
+            "status": 200,
+            "file": "responses/48398e2ffe5026dcdd2b.json",
+            "sha256": "0a7ce847e27c316741d11ece3e5cd94d2348fc6fca1fcdc1d488b3f5dfe349d9",
+            "bytes": 5464,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "24",
+              "x-ratelimit-reset": "1796806252",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1288983,6 +1289083,12 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "63603238d86519127dff3b431c98113ff2ff137d"
+      },
+      {
+        "repository": "ori-drs/halo_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "650f40096896423b49585804069309dfff370db8"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
