@@ -1279687,6 +1279687,146 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "gianpiero-codex/luminaregallery": {
+      "repository": "gianpiero-codex/luminaregallery",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/gianpiero-codex/luminaregallery/commits/HEAD",
+          "requested_at": "2026-12-09T08:35:19Z",
+          "status": 200,
+          "file": "responses/b7b903785ad40e205123.json",
+          "sha256": "998886192c9751365f0c67bb82d0911fcb3c6686fa444ebf6b945f5cd1239adb",
+          "bytes": 5149,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4325",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/gianpiero-codex/luminaregallery/git/trees/ce1a7f9116ebc16de9bd65fc15207ab188e950f3?recursive=1",
+          "requested_at": "2026-12-09T08:35:20Z",
+          "status": 200,
+          "file": "responses/991134f9e437f885ab0e.json",
+          "sha256": "f4d1afd39bfd5ff3088522cd86ddf967b4c4d8aca55ffd48ef07f89f3d6eab0d",
+          "bytes": 43246,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4324",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "ce1a7f9116ebc16de9bd65fc15207ab188e950f3",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 136,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "assets/banners/README.md",
+        "assets/brand/README.md",
+        "assets/products/README.md",
+        "media/videos/README.md",
+        "services/visitor-counter/README.md"
+      ]
+    },
+    "aanya2906/luminary": {
+      "repository": "Aanya2906/luminary",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Aanya2906/luminary/commits/HEAD",
+          "requested_at": "2026-12-09T08:35:22Z",
+          "status": 200,
+          "file": "responses/8de40f5ca62b242d6499.json",
+          "sha256": "7fd1c51be96c67eced7dda476e2f20549527ab61643a09d53503f5579b1f5fa1",
+          "bytes": 5074,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4323",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Aanya2906/luminary/git/trees/c6d145d41a83425650f76477e9a864c44051f43a?recursive=1",
+          "requested_at": "2026-12-09T08:35:24Z",
+          "status": 200,
+          "file": "responses/7e42c31e5578be8442d3.json",
+          "sha256": "d9c38b71aab71df25e9c8524198634c2f869f05b70c9689673609fb7c3f7c994",
+          "bytes": 403,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4322",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "c6d145d41a83425650f76477e9a864c44051f43a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "siddhant-pragyan-sinha/overthewire-and-linux-luminarium-journal": {
+      "repository": "Siddhant-Pragyan-Sinha/OvertheWire-and-Linux-luminarium-journal",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Siddhant-Pragyan-Sinha/OvertheWire-and-Linux-luminarium-journal/commits/HEAD",
+          "requested_at": "2026-12-09T08:35:26Z",
+          "status": 200,
+          "file": "responses/13566a8aa6400c507896.json",
+          "sha256": "f1aa101221edbd4baefd7673cfc15bcab7c994be3ca2dfbc8892d0e538a930c0",
+          "bytes": 9027,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4321",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Siddhant-Pragyan-Sinha/OvertheWire-and-Linux-luminarium-journal/git/trees/1d4af2fcc9ff4c3f65cf297673a9bf5f199e9da4?recursive=1",
+          "requested_at": "2026-12-09T08:35:27Z",
+          "status": 200,
+          "file": "responses/e9f704f67b2f02d8d14f.json",
+          "sha256": "f11837590af7274c57929b0401bd830f2930fc8fe3f40e3d164179137fb829c4",
+          "bytes": 6042,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4320",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "1d4af2fcc9ff4c3f65cf297673a9bf5f199e9da4",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 16,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "Linux-Luminarium/Modules/Chaining-Commands/Readme.md",
+        "Linux-Luminarium/Modules/Hello-Hackers/Readme.md",
+        "Linux-Luminarium/readme.md",
+        "OvertheWire/readme.md"
+      ]
     }
   },
   "candidates": [
@@ -1281739,6 +1281879,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Luminar",
+        "query": "\"Luminar\" urdf OR \"Luminar\" mujoco OR \"Luminar\" isaac OR \"Luminar\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Luminar%22+urdf+OR+%22Luminar%22+mujoco+OR+%22Luminar%22+isaac+OR+%22Luminar%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:35:17Z",
+            "status": 200,
+            "file": "responses/167d1c562d46754d9826.json",
+            "sha256": "c3e729f50dc163781ac41d0e95103e687d51d05dc1866bfb02b9819a0f2ec25a",
+            "bytes": 18488,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796805342",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1281825,6 +1281985,24 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "26583a28dba16f0d5bada29044ac4b7cf3a552df"
+      },
+      {
+        "repository": "gianpiero-codex/luminaregallery",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "ce1a7f9116ebc16de9bd65fc15207ab188e950f3"
+      },
+      {
+        "repository": "Aanya2906/luminary",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "c6d145d41a83425650f76477e9a864c44051f43a"
+      },
+      {
+        "repository": "Siddhant-Pragyan-Sinha/OvertheWire-and-Linux-luminarium-journal",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "1d4af2fcc9ff4c3f65cf297673a9bf5f199e9da4"
       }
     ]
   }
