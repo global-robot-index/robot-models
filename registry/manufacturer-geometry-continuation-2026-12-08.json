@@ -1288768,6 +1288768,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "上海思岚科技有限公司",
+        "query": "\"上海思岚科技有限公司\" urdf OR \"上海思岚科技有限公司\" mujoco OR \"上海思岚科技有限公司\" isaac OR \"上海思岚科技有限公司\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22%E4%B8%8A%E6%B5%B7%E6%80%9D%E5%B2%9A%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22+urdf+OR+%22%E4%B8%8A%E6%B5%B7%E6%80%9D%E5%B2%9A%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22+mujoco+OR+%22%E4%B8%8A%E6%B5%B7%E6%80%9D%E5%B2%9A%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22+isaac+OR+%22%E4%B8%8A%E6%B5%B7%E6%80%9D%E5%B2%9A%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:52:03Z",
+            "status": 200,
+            "file": "responses/c5a79769b14c75d1b73b.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "23",
+              "x-ratelimit-reset": "1796806324",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
