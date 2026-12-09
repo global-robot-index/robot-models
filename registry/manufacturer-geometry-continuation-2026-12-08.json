@@ -127346,6 +127346,76 @@
       "repository_search_complete": true,
       "owner_discovery_complete": true,
       "complete": true
+    },
+    {
+      "manufacturer": "ANSCER Robotics Americas",
+      "pending_count": 9,
+      "queries": [
+        {
+          "kind": "repository_search",
+          "page": 6,
+          "receipt": {
+            "url": "https://api.github.com/search/repositories?q=%22ANSCER+Robotics+Americas%22+urdf+OR+%22ANSCER+Robotics+Americas%22+description+OR+%22ANSCER+Robotics+Americas%22+mjcf+OR+%22ANSCER+Robotics+Americas%22+cad+OR+%22ANSCER+Robotics+Americas%22+meshes&per_page=100&page=6",
+            "requested_at": "2026-12-09T00:05:48Z",
+            "status": 200,
+            "file": "responses/b22d2beb745b6bb41c92.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796774796",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"ANSCER Robotics Americas\" type:org",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22ANSCER+Robotics+Americas%22+type%3Aorg&per_page=100&page=1",
+            "requested_at": "2026-12-09T00:05:50Z",
+            "status": 200,
+            "file": "responses/6745d10a863c8036b046.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "25",
+              "x-ratelimit-reset": "1796774796",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        },
+        {
+          "kind": "owner_search",
+          "query": "\"ANSCER Robotics Americas\" type:user",
+          "page": 1,
+          "receipt": {
+            "url": "https://api.github.com/search/users?q=%22ANSCER+Robotics+Americas%22+type%3Auser&per_page=100&page=1",
+            "requested_at": "2026-12-09T00:05:52Z",
+            "status": 200,
+            "file": "responses/79ec5c395384dddddcd2.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "24",
+              "x-ratelimit-reset": "1796774796",
+              "x-ratelimit-resource": "search"
+            }
+          },
+          "total_count": 0
+        }
+      ],
+      "owners": [],
+      "repositories": [],
+      "repository_search_complete": true,
+      "owner_discovery_complete": true,
+      "complete": true
     }
   ],
   "repositories": {
