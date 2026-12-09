@@ -1280260,6 +1280260,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Jinan Keya Electron Science and Technology Co., Ltd.",
+        "query": "\"Keya Electron\" urdf OR \"Keya Electron\" mujoco OR \"Keya Electron\" isaac OR \"Keya Electron\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Keya+Electron%22+urdf+OR+%22Keya+Electron%22+mujoco+OR+%22Keya+Electron%22+isaac+OR+%22Keya+Electron%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:27:06Z",
+            "status": 200,
+            "file": "responses/bfade5624b035c7e6f7d.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796804887",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
