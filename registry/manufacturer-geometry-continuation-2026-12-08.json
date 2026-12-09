@@ -1315878,8 +1315878,644 @@
         "usd/configuration/galbot_g1_v2_2_1_sensor.usd",
         "usd/galbot_g1_v2_2_1.usd"
       ],
-      "status": "needs_verification",
-      "prior_hold": []
+      "status": "hold_variant_and_dependency_resolution",
+      "prior_hold": [],
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/zhangningboo/galbot_one_golf_description/121f9f62bbcf7ffc293191a044532ca8c6594554/LICENSE",
+          "file": "responses/galbot-c448cc62d18d7215ebb0.txt",
+          "sha256": "251d674e588aa18920cf5e8e603876715bc653abb7ccbbf05339049a800be647"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/zhangningboo/galbot_one_golf_description/121f9f62bbcf7ffc293191a044532ca8c6594554/README.md",
+          "file": "responses/galbot-d2a20456fd40db5a5d51.txt",
+          "sha256": "361c94ee31a1c44a5b3cfc42fb1d0bd20eb3de69bd9bfaa957108e7fb5d8a767"
+        },
+        {
+          "path": "urdf/galbot_g1_v2_2_1.urdf",
+          "url": "https://raw.githubusercontent.com/zhangningboo/galbot_one_golf_description/121f9f62bbcf7ffc293191a044532ca8c6594554/urdf/galbot_g1_v2_2_1.urdf",
+          "file": "responses/galbot-556e1d913e938c671da7.txt",
+          "sha256": "8a49fd3d1a3ba559d5d50d26a05f6d866e1716d131c5c46a81d3074638dce43c"
+        }
+      ],
+      "tree_closure_screen": {
+        "mesh_references": [
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/head_link1.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/head_link2.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/left_arm_link1.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/left_arm_link2.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/left_arm_link3.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/left_arm_link4.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/left_arm_link5.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/left_arm_link6.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/left_arm_link7.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/left_wrist_camera_link.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/leg_link1.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/leg_link2.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/leg_link3.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/leg_link4.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/leg_link5.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/omni_chassis_base_link.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/right_arm_link1.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/right_arm_link2.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/right_arm_link3.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/right_arm_link4.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/right_arm_link5.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/right_arm_link6.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/right_arm_link7.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/right_wrist_camera_link.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/collision/convex_hull/torso_base_link.stl",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/head_link1.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/head_link2.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/left_arm_link1.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/left_arm_link2.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/left_arm_link3.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/left_arm_link4.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/left_arm_link5.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/left_arm_link6.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/left_arm_link7.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/left_wrist_camera_link.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/leg_link1.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/leg_link2.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/leg_link3.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/leg_link4.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/leg_link5.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/omni_chassis_base_link.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/right_arm_link1.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/right_arm_link2.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/right_arm_link3.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/right_arm_link4.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/right_arm_link5.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/right_arm_link6.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/right_arm_link7.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/right_wrist_camera_link.obj",
+          "package://galbot_g1_description/meshes/v2_2_1/visual/high/torso_base_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_base_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_flange_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_l_finger_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_l_inner_knuckle_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_l_knuckle_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_r_finger_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_r_inner_knuckle_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_r_knuckle_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_base_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_flange_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_l_finger_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_l_inner_knuckle_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_l_knuckle_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_r_finger_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_r_inner_knuckle_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_r_knuckle_link.stl",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_base_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_flange_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_l_finger_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_l_inner_knuckle_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_l_knuckle_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_r_finger_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_r_inner_knuckle_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_r_knuckle_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_base_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_flange_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_l_finger_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_l_inner_knuckle_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_l_knuckle_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_r_finger_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_r_inner_knuckle_link.obj",
+          "package://galbot_g1_description/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_r_knuckle_link.obj"
+        ],
+        "missing_paths_by_suffix": [],
+        "complete_tree": true
+      },
+      "origin": "community",
+      "author": "Herman Ye@Galbot; Jinghua Xu@Galbot; repository zhangningboo",
+      "licence": "Full Apache-2.0; README and package explicitly cover robot descriptions and 3D models.",
+      "entry_file": "urdf/galbot_g1_v2_2_1.urdf",
+      "disposition": "Pinned source image and URDF show two-finger GE101IN grippers; current GRI listing image shows articulated multi-finger hands. Exact configuration equivalence is not established. Tool references resolve under urdf/tools but files reside under urdf/meshes/tools. Mesh responses are Git LFS pointers; prior verifier rejected pointers as expected and did not fetch LFS objects. No full payload closure claimed.",
+      "verification": {
+        "repository": "zhangningboo/galbot_one_golf_description",
+        "pin": "121f9f62bbcf7ffc293191a044532ca8c6594554",
+        "entry_file": "urdf/galbot_g1_v2_2_1.urdf",
+        "package_mapping": {
+          "galbot_g1_description": "urdf"
+        },
+        "receipts": [
+          {
+            "path": "README.md",
+            "file": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-deep-20261208/continuation/galbot-payload/b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+            "url": "https://raw.githubusercontent.com/zhangningboo/galbot_one_golf_description/121f9f62bbcf7ffc293191a044532ca8c6594554/README.md",
+            "sha256": "361c94ee31a1c44a5b3cfc42fb1d0bd20eb3de69bd9bfaa957108e7fb5d8a767",
+            "git_blob": "91cba1c45de8fcf4caa59e104cd264736796b6f2",
+            "bytes": 7099
+          },
+          {
+            "path": "urdf/galbot_g1_v2_2_1.urdf",
+            "file": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-deep-20261208/continuation/galbot-payload/0281a16f037dbf753e7b27c8ca0a49001d9d11e0cd7802f5a731cdab9a6dde03",
+            "url": "https://raw.githubusercontent.com/zhangningboo/galbot_one_golf_description/121f9f62bbcf7ffc293191a044532ca8c6594554/urdf/galbot_g1_v2_2_1.urdf",
+            "sha256": "8a49fd3d1a3ba559d5d50d26a05f6d866e1716d131c5c46a81d3074638dce43c",
+            "git_blob": "02f33a0a8ce82c999f6d9fa6e65b4117b72291be",
+            "bytes": 51010
+          },
+          {
+            "path": "source/galbot_one_golf_description/package.xml",
+            "file": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-deep-20261208/continuation/galbot-payload/4f2bbad235a40d1ef6a9889722cab011bc7dd6143fac7835d63d24da368158e2",
+            "url": "https://raw.githubusercontent.com/zhangningboo/galbot_one_golf_description/121f9f62bbcf7ffc293191a044532ca8c6594554/source/galbot_one_golf_description/package.xml",
+            "sha256": "14dcad33179c239e6d2827f856b0011bcaba4cde1e794992b5516f9290c7735f",
+            "git_blob": "bc4cc32fdedf09ff7f631d77a612192559b2fca3",
+            "bytes": 1394
+          },
+          {
+            "path": "LICENSE",
+            "file": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-deep-20261208/continuation/galbot-payload/c693279643b8cd5d248172d9c22cb7cf4ed163a3c98c8a3f69c2717edd3eacb7",
+            "url": "https://raw.githubusercontent.com/zhangningboo/galbot_one_golf_description/121f9f62bbcf7ffc293191a044532ca8c6594554/LICENSE",
+            "sha256": "251d674e588aa18920cf5e8e603876715bc653abb7ccbbf05339049a800be647",
+            "git_blob": "23f75ac429d9913f0e93183cf081dc8269fd8f3d",
+            "bytes": 10173
+          }
+        ],
+        "issues": [
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_l_knuckle_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/left_arm_link2.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/left_arm_link2.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link3.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link3.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/leg_link1.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/leg_link1.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/right_arm_link1.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/right_arm_link1.obj"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_l_knuckle_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_l_inner_knuckle_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_r_finger_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link4.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link4.stl"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_base_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_flange_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_r_finger_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_flange_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link6.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link6.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/right_wrist_camera_link.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/right_wrist_camera_link.stl"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_base_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_l_finger_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link1.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link1.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/leg_link4.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/leg_link4.obj"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_l_knuckle_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_l_finger_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/right_arm_link4.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/right_arm_link4.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/right_arm_link2.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/right_arm_link2.obj"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_r_knuckle_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/left_arm_link5.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/left_arm_link5.obj"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_base_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_l_inner_knuckle_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link1.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link1.stl"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_r_finger_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link5.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link5.stl"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_flange_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_r_knuckle_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/left_wrist_camera_link.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/left_wrist_camera_link.obj"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_flange_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/head_link2.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/head_link2.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link3.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link3.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link2.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link2.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/left_wrist_camera_link.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/left_wrist_camera_link.stl"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_r_inner_knuckle_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link2.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link2.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link4.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link4.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link3.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link3.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/right_arm_link3.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/right_arm_link3.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link5.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link5.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/torso_base_link.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/torso_base_link.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/head_link2.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/head_link2.stl"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_r_inner_knuckle_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/omni_chassis_base_link.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/omni_chassis_base_link.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/left_arm_link4.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/left_arm_link4.obj"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_r_knuckle_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_r_inner_knuckle_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_r_inner_knuckle_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/leg_link5.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/leg_link5.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/torso_base_link.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/torso_base_link.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link1.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link1.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link5.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/leg_link5.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/right_arm_link5.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/right_arm_link5.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/left_arm_link7.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/left_arm_link7.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/right_arm_link6.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/right_arm_link6.obj"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_l_inner_knuckle_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link2.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link2.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/left_arm_link3.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/left_arm_link3.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/leg_link2.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/leg_link2.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link6.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link6.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/omni_chassis_base_link.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/omni_chassis_base_link.stl"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_base_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/head_link1.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/head_link1.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/leg_link3.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/leg_link3.obj"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/right_gripper_l_inner_knuckle_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/left_gripper_r_finger_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/collision/convex_hull/right_gripper_l_finger_link.stl",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/right_arm_link7.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/right_arm_link7.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/left_arm_link6.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/left_arm_link6.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/head_link1.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/head_link1.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link7.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/left_arm_link7.stl"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_l_knuckle_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link7.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link7.stl"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/left_arm_link1.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/left_arm_link1.obj"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/visual/high/right_wrist_camera_link.obj",
+            "error": "urdf/meshes/v2_2_1/visual/high/right_wrist_camera_link.obj"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_l_finger_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/tools/galbot_ge101in_description/meshes/v1_0_0/visual/high/left_gripper_r_knuckle_link.obj",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "path": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link4.stl",
+            "error": "urdf/meshes/v2_2_1/collision/convex_hull/right_arm_link4.stl"
+          }
+        ],
+        "literal_mesh_material_texture_closure": false,
+        "issues_interpretation": "Bare path assertion errors are LFS pointer rejections, not proven corrupt meshes. HTTP404 tools are misplaced package paths; no geometry substitution approved."
+      },
+      "identity_evidence": [
+        {
+          "file": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-deep-20261208/continuation/galbot-source.png",
+          "sha256": "0dc17111a89937327284fdfc57a0b066ddb63fdfb37c66e8d7d61417344e9e92"
+        },
+        {
+          "file": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-deep-20261208/continuation/galbot-listing.png",
+          "sha256": "f94f0b93217873ce2b08b25478c1768a818fe13051d068f93f91ad4cda756ceb"
+        },
+        {
+          "file": "/private/var/folders/dx/ymlzmnz96sv8wj27n5lz3cpr0000gn/T/opencode/gri-deep-20261208/continuation/galbot-listing.json",
+          "sha256": "11d5715cc8dcad10bd67d3de18afd39b4aa3cfebabe6071e53604a159bc40685"
+        }
+      ],
+      "repository_metadata": {
+        "metadata": {
+          "id": 1231488473,
+          "node_id": "R_kgDOSWcF2Q",
+          "name": "galbot_one_golf_description",
+          "full_name": "zhangningboo/galbot_one_golf_description",
+          "private": false,
+          "owner": {
+            "login": "zhangningboo",
+            "id": 110680007,
+            "node_id": "U_kgDOBpjXxw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/110680007?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/zhangningboo",
+            "html_url": "https://github.com/zhangningboo",
+            "followers_url": "https://api.github.com/users/zhangningboo/followers",
+            "following_url": "https://api.github.com/users/zhangningboo/following{/other_user}",
+            "gists_url": "https://api.github.com/users/zhangningboo/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/zhangningboo/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/zhangningboo/subscriptions",
+            "organizations_url": "https://api.github.com/users/zhangningboo/orgs",
+            "repos_url": "https://api.github.com/users/zhangningboo/repos",
+            "events_url": "https://api.github.com/users/zhangningboo/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/zhangningboo/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "html_url": "https://github.com/zhangningboo/galbot_one_golf_description",
+          "description": null,
+          "fork": false,
+          "url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description",
+          "forks_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/forks",
+          "keys_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/keys{/key_id}",
+          "collaborators_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/collaborators{/collaborator}",
+          "teams_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/teams",
+          "hooks_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/hooks",
+          "issue_events_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/issues/events{/number}",
+          "events_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/events",
+          "assignees_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/assignees{/user}",
+          "branches_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/branches{/branch}",
+          "tags_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/tags",
+          "blobs_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/git/blobs{/sha}",
+          "git_tags_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/git/tags{/sha}",
+          "git_refs_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/git/refs{/sha}",
+          "trees_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/git/trees{/sha}",
+          "statuses_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/statuses/{sha}",
+          "languages_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/languages",
+          "stargazers_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/stargazers",
+          "contributors_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/contributors",
+          "subscribers_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/subscribers",
+          "subscription_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/subscription",
+          "commits_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/commits{/sha}",
+          "git_commits_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/git/commits{/sha}",
+          "comments_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/comments{/number}",
+          "issue_comment_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/issues/comments{/number}",
+          "contents_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/contents/{+path}",
+          "compare_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/compare/{base}...{head}",
+          "merges_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/merges",
+          "archive_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/{archive_format}{/ref}",
+          "downloads_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/downloads",
+          "issues_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/issues{/number}",
+          "pulls_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/pulls{/number}",
+          "milestones_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/milestones{/number}",
+          "notifications_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/notifications{?since,all,participating}",
+          "labels_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/labels{/name}",
+          "releases_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/releases{/id}",
+          "deployments_url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description/deployments",
+          "created_at": "2026-05-07T02:26:19Z",
+          "updated_at": "2026-05-09T08:18:20Z",
+          "pushed_at": "2026-05-10T01:02:53Z",
+          "git_url": "git://github.com/zhangningboo/galbot_one_golf_description.git",
+          "ssh_url": "git@github.com:zhangningboo/galbot_one_golf_description.git",
+          "clone_url": "https://github.com/zhangningboo/galbot_one_golf_description.git",
+          "svn_url": "https://github.com/zhangningboo/galbot_one_golf_description",
+          "homepage": null,
+          "size": 6498,
+          "stargazers_count": 0,
+          "watchers_count": 0,
+          "language": "Python",
+          "has_issues": false,
+          "has_projects": true,
+          "has_downloads": false,
+          "has_wiki": true,
+          "has_pages": false,
+          "has_discussions": false,
+          "forks_count": 1,
+          "mirror_url": null,
+          "archived": false,
+          "disabled": false,
+          "open_issues_count": 0,
+          "license": {
+            "key": "apache-2.0",
+            "name": "Apache License 2.0",
+            "spdx_id": "Apache-2.0",
+            "url": "https://api.github.com/licenses/apache-2.0",
+            "node_id": "MDc6TGljZW5zZTI="
+          },
+          "allow_forking": true,
+          "is_template": false,
+          "web_commit_signoff_required": false,
+          "has_pull_requests": true,
+          "pull_request_creation_policy": "all",
+          "topics": [],
+          "visibility": "public",
+          "forks": 1,
+          "open_issues": 0,
+          "watchers": 0,
+          "default_branch": "main",
+          "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": true
+          },
+          "temp_clone_token": "",
+          "network_count": 1,
+          "subscribers_count": 0
+        },
+        "receipt": {
+          "url": "https://api.github.com/repos/zhangningboo/galbot_one_golf_description",
+          "requested_at": "2026-12-09T09:33:33Z",
+          "status": 200,
+          "file": "responses/e38d7978b3a2e18f80e9.json",
+          "sha256": "ed5ef13e92e1c317cadd51388e1abf6b07815b33a1d13fc622c0bca1fd94fd64",
+          "bytes": 6256,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4502",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      }
     }
   ],
   "steps": {
@@ -1319826,26 +1320462,6 @@
             }
           }
         ]
-      },
-      {
-        "manufacturer": "Galbot",
-        "query": "\"Galbot\" urdf OR \"Galbot\" mujoco OR \"Galbot\" isaac OR \"Galbot\" description",
-        "pages": [
-          {
-            "url": "https://api.github.com/search/repositories?q=%22Galbot%22+urdf+OR+%22Galbot%22+mujoco+OR+%22Galbot%22+isaac+OR+%22Galbot%22+description&per_page=100&page=1",
-            "requested_at": "2026-12-09T09:31:21Z",
-            "status": 200,
-            "file": "responses/3d96440922f7d4a84789.json",
-            "sha256": "2ac2d06b4383703e97b4c52f1282a111ee9990343b6a2b2881a87710485b1ec8",
-            "bytes": 25598,
-            "rate": {
-              "x-ratelimit-limit": "30",
-              "x-ratelimit-remaining": "26",
-              "x-ratelimit-reset": "1796808696",
-              "x-ratelimit-resource": "search"
-            }
-          }
-        ]
       }
     ],
     "repositories": [
@@ -1322220,7 +1322836,27 @@
         "pin": "121f9f62bbcf7ffc293191a044532ca8c6594554"
       }
     ],
-    "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
+    "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
+    "interrupted_galbot_query": {
+      "manufacturer": "Galbot",
+      "query": "\"Galbot\" urdf OR \"Galbot\" mujoco OR \"Galbot\" isaac OR \"Galbot\" description",
+      "pages": [
+        {
+          "url": "https://api.github.com/search/repositories?q=%22Galbot%22+urdf+OR+%22Galbot%22+mujoco+OR+%22Galbot%22+isaac+OR+%22Galbot%22+description&per_page=100&page=1",
+          "requested_at": "2026-12-09T09:31:21Z",
+          "status": 200,
+          "file": "responses/3d96440922f7d4a84789.json",
+          "sha256": "2ac2d06b4383703e97b4c52f1282a111ee9990343b6a2b2881a87710485b1ec8",
+          "bytes": 25598,
+          "rate": {
+            "x-ratelimit-limit": "30",
+            "x-ratelimit-remaining": "26",
+            "x-ratelimit-reset": "1796808696",
+            "x-ratelimit-resource": "search"
+          }
+        }
+      ]
+    }
   },
   "fuel": {
     "pages": [
