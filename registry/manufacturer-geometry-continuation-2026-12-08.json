@@ -1298707,6 +1298707,188 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "ankitbansal6/namastekart": {
+      "repository": "ankitbansal6/NamasteKart",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ankitbansal6/NamasteKart/commits/HEAD",
+          "requested_at": "2026-12-09T09:17:26Z",
+          "status": 200,
+          "file": "responses/9c06749d436a831ba30b.json",
+          "sha256": "be92ac8c77f5aa82517625d6aadce2af385e0dee03c89fc73c7eb09699e0a027",
+          "bytes": 6279,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4696",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ankitbansal6/NamasteKart/git/trees/3ffeda9fd00abb61234fedb8886c22a75c2e1483?recursive=1",
+          "requested_at": "2026-12-09T09:17:28Z",
+          "status": 200,
+          "file": "responses/2efafcd9f86d8212e204.json",
+          "sha256": "01fd986ba0b9a3f3e9d3bc2dc030a50f440ff2b2843701821a90571089d44555",
+          "bytes": 658,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4695",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "3ffeda9fd00abb61234fedb8886c22a75c2e1483",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "sudhanshuedoc/namaste96": {
+      "repository": "Sudhanshuedoc/Namaste96",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Sudhanshuedoc/Namaste96/commits/HEAD",
+          "requested_at": "2026-12-09T09:17:30Z",
+          "status": 200,
+          "file": "responses/0bd781c9c0f2e05ccd5a.json",
+          "sha256": "9c786b208f12a77ba42d031ce75200b58150c85b80741fdd040aa6c32cf9e93b",
+          "bytes": 17587,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4694",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Sudhanshuedoc/Namaste96/git/trees/f4df432d9e45f67c2a42d41208ade6d1511a0539?recursive=1",
+          "requested_at": "2026-12-09T09:17:31Z",
+          "status": 200,
+          "file": "responses/47059b6e325c1037f309.json",
+          "sha256": "1d1cb431a261ae31cd116ae6fa7eb2b188e9c40736bc11a9b7bebe94783157e8",
+          "bytes": 14808,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4693",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "f4df432d9e45f67c2a42d41208ade6d1511a0539",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 41,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "Frontend31/Day2/readme.md",
+        "Frontend31/Day3/json-server/readme.md",
+        "Frontend31/Day4/readme.md",
+        "Frontend31/Day5/Debounce/readme.md",
+        "Frontend31/Day5/readme.md"
+      ]
+    },
+    "awantikamallick/namaste-nepal": {
+      "repository": "awantikamallick/Namaste-Nepal",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/awantikamallick/Namaste-Nepal/commits/HEAD",
+          "requested_at": "2026-12-09T09:17:34Z",
+          "status": 200,
+          "file": "responses/15e7182fe7a2fb050b24.json",
+          "sha256": "c8f181c3e0fc88d518ed6c160d8c6e9a5945ad7fda226d3192c679d424233b64",
+          "bytes": 10486,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4692",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/awantikamallick/Namaste-Nepal/git/trees/313e03b6e610ef47cec574c62a1d35e170fa0957?recursive=1",
+          "requested_at": "2026-12-09T09:17:35Z",
+          "status": 200,
+          "file": "responses/74488771f0e823815977.json",
+          "sha256": "40786c142301e9d4b1048eb68d3cb6bcb03dd32f567a796e06390ea13ecb9f56",
+          "bytes": 3163,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4691",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "313e03b6e610ef47cec574c62a1d35e170fa0957",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 13,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "sonamsks/summer-task_04": {
+      "repository": "sonamsks/Summer-Task_04",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/sonamsks/Summer-Task_04/commits/HEAD",
+          "requested_at": "2026-12-09T09:17:38Z",
+          "status": 200,
+          "file": "responses/bf8d59aec03428e3e00b.json",
+          "sha256": "edce70d47adba3a79e717bd4be519f1cd562a9ff25410a0acfdbb87cab4ed8f9",
+          "bytes": 6598,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4690",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/sonamsks/Summer-Task_04/git/trees/9e2e6e9d29f6714eb3fb32a14b5c944ccf5fb05c?recursive=1",
+          "requested_at": "2026-12-09T09:17:39Z",
+          "status": 200,
+          "file": "responses/3febeff7d56a46d5809a.json",
+          "sha256": "c53d470824a494f4206d45138976e402f3deef7db4f3e79250ca214a667546c8",
+          "bytes": 647,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4689",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9e2e6e9d29f6714eb3fb32a14b5c944ccf5fb05c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1303119,6 +1303301,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Namaste",
+        "query": "\"Namaste\" urdf OR \"Namaste\" mujoco OR \"Namaste\" isaac OR \"Namaste\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Namaste%22+urdf+OR+%22Namaste%22+mujoco+OR+%22Namaste%22+isaac+OR+%22Namaste%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:17:25Z",
+            "status": 200,
+            "file": "responses/c42bcac12cdf4c3da2ae.json",
+            "sha256": "d8688f39346a97bf575852a29da268758f0e5607559f0e8a51e0cd5ecd47beec",
+            "bytes": 22701,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "24",
+              "x-ratelimit-reset": "1796807846",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1304879,6 +1305081,30 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "31bb53fd094f8d99f2403d16027d198f4e6b7ac6"
+      },
+      {
+        "repository": "ankitbansal6/NamasteKart",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "3ffeda9fd00abb61234fedb8886c22a75c2e1483"
+      },
+      {
+        "repository": "Sudhanshuedoc/Namaste96",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "f4df432d9e45f67c2a42d41208ade6d1511a0539"
+      },
+      {
+        "repository": "awantikamallick/Namaste-Nepal",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "313e03b6e610ef47cec574c62a1d35e170fa0957"
+      },
+      {
+        "repository": "sonamsks/Summer-Task_04",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "9e2e6e9d29f6714eb3fb32a14b5c944ccf5fb05c"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
