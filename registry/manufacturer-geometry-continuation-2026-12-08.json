@@ -1360304,6 +1360304,1480 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "enode/tesla-oauth2": {
+      "repository": "enode/tesla-oauth2",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/enode/tesla-oauth2/commits/HEAD",
+          "requested_at": "2026-12-09T10:34:51Z",
+          "status": 200,
+          "file": "responses/e497cdf464ca4c24b450.json",
+          "sha256": "c5a1ea0cbe5b28ec0ff2c2e001ef2ac8cb8ca4d7b55320cecd26845e50a831a2",
+          "bytes": 5997,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3899",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/enode/tesla-oauth2/git/trees/ffa0ab5705be0f95c0080138d6c27741c9b5c20a?recursive=1",
+          "requested_at": "2026-12-09T10:34:52Z",
+          "status": 200,
+          "file": "responses/bd3dd3f36fce3784f8d6.json",
+          "sha256": "198cd4895c4c85237af5a8e0a8095d9e8f88a6ea26cf033608a420c223987931",
+          "bytes": 1281,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3898",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "ffa0ab5705be0f95c0080138d6c27741c9b5c20a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 5,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "talas9/tesla-can-signal-db": {
+      "repository": "talas9/tesla-can-signal-db",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/talas9/tesla-can-signal-db/commits/HEAD",
+          "requested_at": "2026-12-09T10:34:54Z",
+          "status": 200,
+          "file": "responses/82ea8f6abd9feddb852d.json",
+          "sha256": "7db7d85b352cd75c8b352ec47c7c0a83b697aacfb3cd3a7e20809f4c78cb530d",
+          "bytes": 20904,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3897",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/talas9/tesla-can-signal-db/git/trees/04e7eca731ca342b25bbea78ea7fd681f353c01e?recursive=1",
+          "requested_at": "2026-12-09T10:34:56Z",
+          "status": 200,
+          "file": "responses/da3fb2b5d47112c9cd90.json",
+          "sha256": "c98f82ff02ba8b6594e91c7158c11306f52e0b13fe5389cb5b641d813e2d2fa9",
+          "bytes": 1449878,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3896",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "04e7eca731ca342b25bbea78ea7fd681f353c01e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 4713,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "abhijithneilabraham/tesla-humanoid-robot": {
+      "repository": "abhijithneilabraham/TESLA-HUMANOID-ROBOT",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/abhijithneilabraham/TESLA-HUMANOID-ROBOT/commits/HEAD",
+          "requested_at": "2026-12-09T10:34:58Z",
+          "status": 200,
+          "file": "responses/931f0998941c13dd7956.json",
+          "sha256": "60d5153b782d043112800bbec6b5a850cb31499457df296d7956a7bb07d1dff4",
+          "bytes": 5801,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3895",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/abhijithneilabraham/TESLA-HUMANOID-ROBOT/git/trees/e268053126128bcf33488f113fb9488c5291f92a?recursive=1",
+          "requested_at": "2026-12-09T10:35:01Z",
+          "status": 200,
+          "file": "responses/4a5ede03ef40f6a5621c.json",
+          "sha256": "a46d2c09624393d051fe6f650aef75304ee2cc2db9124cfd2d47333f08879fe4",
+          "bytes": 3553,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3894",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "e268053126128bcf33488f113fb9488c5291f92a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 12,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "Webcam-Face-Detect-master/README.md"
+      ]
+    },
+    "voddan/tesla-jobs-classifier": {
+      "repository": "voddan/tesla-jobs-classifier",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/voddan/tesla-jobs-classifier/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:02Z",
+          "status": 200,
+          "file": "responses/073686618ba6374e931b.json",
+          "sha256": "6e8e80054adfac219a665a9f3619ae3d1a7af6fdd0161c669142912b7908aeba",
+          "bytes": 8304,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3893",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/voddan/tesla-jobs-classifier/git/trees/d1fde33dd92eb0afc022bb0b5c6f9eba060159f4?recursive=1",
+          "requested_at": "2026-12-09T10:35:04Z",
+          "status": 200,
+          "file": "responses/4add1908c72be2ce12db.json",
+          "sha256": "129f8cab9fac32365c2d99d397134958f78f1b84bc049830f8964bca536af6dc",
+          "bytes": 4143,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3892",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d1fde33dd92eb0afc022bb0b5c6f9eba060159f4",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 10,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "ww623/tesla-sa": {
+      "repository": "ww623/Tesla-sa",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ww623/Tesla-sa/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:06Z",
+          "status": 200,
+          "file": "responses/30a2adf58eb14b9196e1.json",
+          "sha256": "127c11520d499bb5cec80990d926f10a4eca51bb0cb463780f7389d2e28f1149",
+          "bytes": 4491,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3891",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ww623/Tesla-sa/git/trees/36aeb17dab7f0cde29211e6dc1d929290e32b38a?recursive=1",
+          "requested_at": "2026-12-09T10:35:07Z",
+          "status": 200,
+          "file": "responses/4bba72dcc8fc5f94f9aa.json",
+          "sha256": "61024e85171c5214dcc1e892ed89a4aef22df07b3d8621bba9cd8097158ff334",
+          "bytes": 393,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3890",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "36aeb17dab7f0cde29211e6dc1d929290e32b38a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "jadmthw/tesla": {
+      "repository": "jadmthw/tesla",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/jadmthw/tesla/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:09Z",
+          "status": 200,
+          "file": "responses/eb14bf2f44d9daf3cb72.json",
+          "sha256": "34467638384ba902775eec89e697cee92b98a30d8726b49e4087efb815e9d537",
+          "bytes": 5012,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3889",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/jadmthw/tesla/git/trees/13368ac6d723bcba774f2bde01b1f3bbd246cf13?recursive=1",
+          "requested_at": "2026-12-09T10:35:10Z",
+          "status": 200,
+          "file": "responses/6919fd76acf0abffd4c7.json",
+          "sha256": "5a10520607082bf43c9946e2dbbb6afcdd0316f41d3be22855e8cbd28296dd82",
+          "bytes": 818,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3888",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "13368ac6d723bcba774f2bde01b1f3bbd246cf13",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "khurshid056/tesla_car": {
+      "repository": "khurshid056/tesla_car",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/khurshid056/tesla_car/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:12Z",
+          "status": 200,
+          "file": "responses/7cb2e33080cd3b03ee4a.json",
+          "sha256": "b743698f55e63500491d2a70298e5682fb6e1329222a616edfeca393532c9526",
+          "bytes": 4673,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3887",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/khurshid056/tesla_car/git/trees/ea87e423e9548e0566e2c41466932c2b12e18294?recursive=1",
+          "requested_at": "2026-12-09T10:35:13Z",
+          "status": 200,
+          "file": "responses/74009f80dee6a8ccf6c0.json",
+          "sha256": "945ec9790c5bf706ee49097cb41beacd763a3af86ce4a6d7d09bcf08b2148a0c",
+          "bytes": 407,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3886",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "ea87e423e9548e0566e2c41466932c2b12e18294",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "nsjja7uaj/teslavolt-": {
+      "repository": "Nsjja7uaj/TeslaVolt-",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Nsjja7uaj/TeslaVolt-/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:15Z",
+          "status": 200,
+          "file": "responses/5ac0c6bcf0f14b878405.json",
+          "sha256": "22c4f46742556b6ff403f8220c12c935d601f74e624ecf02cd1ce23feb42de79",
+          "bytes": 5907,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3885",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Nsjja7uaj/TeslaVolt-/git/trees/8e2359cd1a31b4f9d34126269a1ec9bc32bb2b7b?recursive=1",
+          "requested_at": "2026-12-09T10:35:16Z",
+          "status": 200,
+          "file": "responses/3665848d470e6621f96d.json",
+          "sha256": "811b51ee08e5033ef104028616fc8f70d820a87bc9b60f23b20f082b91403448",
+          "bytes": 2846,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3884",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "8e2359cd1a31b4f9d34126269a1ec9bc32bb2b7b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 11,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "nikola-moon/site_teslaclub": {
+      "repository": "nikola-moon/Site_teslaClub",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/nikola-moon/Site_teslaClub/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:18Z",
+          "status": 200,
+          "file": "responses/25ac346cf318f15b6534.json",
+          "sha256": "813fc8f8517574a162ad89c896a864a13a37acfd7024b59b524b4bd4466d58dc",
+          "bytes": 35768,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3883",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/nikola-moon/Site_teslaClub/git/trees/450aaae5980386d84daf1ba58409f315cd385bac?recursive=1",
+          "requested_at": "2026-12-09T10:35:19Z",
+          "status": 200,
+          "file": "responses/d5716adaaa107a30717b.json",
+          "sha256": "263649273c3cd913d4befa59c6954ca091aca50e5fa2f347d8c97a089cdabfdf",
+          "bytes": 2304,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3882",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "450aaae5980386d84daf1ba58409f315cd385bac",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 9,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "sideguy/tesla-car-customizer": {
+      "repository": "sideguy/tesla-car-customizer",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/sideguy/tesla-car-customizer/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:21Z",
+          "status": 200,
+          "file": "responses/0d0ce37b1e79c790693e.json",
+          "sha256": "ca53b4d4e6db153b1f2458c3e01609eae739f11d4a1e04b675431daaa0c45703",
+          "bytes": 51173,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3881",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/sideguy/tesla-car-customizer/git/trees/1fc51c0ebff7b8b3d7990c1cdf8e8bf1a9444582?recursive=1",
+          "requested_at": "2026-12-09T10:35:22Z",
+          "status": 200,
+          "file": "responses/3abab2f8cce9a8287991.json",
+          "sha256": "253068d8b64d81fac43fb9c22effb9c124776c2c9c57a6ad3237fab3867332d4",
+          "bytes": 11906,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3880",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "1fc51c0ebff7b8b3d7990c1cdf8e8bf1a9444582",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 41,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "javier-ibanez-vizuete/tesla-certified-web-clone": {
+      "repository": "javier-ibanez-vizuete/tesla-certified-web-clone",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/javier-ibanez-vizuete/tesla-certified-web-clone/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:25Z",
+          "status": 200,
+          "file": "responses/680e45839f7d3b9b47ec.json",
+          "sha256": "fe0448789f838679def9eab1c14d2ae7e93efa2a7eb6502719df537319122a90",
+          "bytes": 30754,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3879",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/javier-ibanez-vizuete/tesla-certified-web-clone/git/trees/191ac9fd85b1551353365fd7359d39655dc93f20?recursive=1",
+          "requested_at": "2026-12-09T10:35:27Z",
+          "status": 200,
+          "file": "responses/cc41ffc10e52ee757f23.json",
+          "sha256": "82db33df4f27160c7f403797ef9b770089c53c38fd657fe34fe74f9d15cbbe9e",
+          "bytes": 3819,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3878",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "191ac9fd85b1551353365fd7359d39655dc93f20",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 13,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "robotics010/carla_tesla_model3_description": {
+      "repository": "Robotics010/carla_tesla_model3_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Robotics010/carla_tesla_model3_description/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:28Z",
+          "status": 200,
+          "file": "responses/2a3210c972d71eef4386.json",
+          "sha256": "4d2bb52cc4a3952355fcf8c2e5f837d4f2a8e304d89cfa22477252c2d39aa35b",
+          "bytes": 5290,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3877",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Robotics010/carla_tesla_model3_description/git/trees/3d2c97f9cb146a8c182a8e85e706a404138bfe7b?recursive=1",
+          "requested_at": "2026-12-09T10:35:30Z",
+          "status": 200,
+          "file": "responses/ab2722fde302c5fb7ad8.json",
+          "sha256": "6b06dcb460924d696f63ea21488d1d329c45d37db08f0984d1151a368afb075c",
+          "bytes": 6150,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3876",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "3d2c97f9cb146a8c182a8e85e706a404138bfe7b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 15,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "carla_tesla_model3_description/urdf/vehicle.xacro",
+          "git_blob": "31f4e02c6dccd72af42680b6dcf531eec1c5136c",
+          "bytes": 561
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "jandrew78/tesla-app": {
+      "repository": "jAndrew78/tesla-app",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/jAndrew78/tesla-app/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:31Z",
+          "status": 200,
+          "file": "responses/e4387c994830020cbeb4.json",
+          "sha256": "d07cf2230d5c4f72f0115f151a16ec7ef1e86e49d24a9915e4acb8d8dd6b492e",
+          "bytes": 4249,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3875",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/jAndrew78/tesla-app/git/trees/edf452b1c9b0ee89cca4fc10d4ca96fa56c96805?recursive=1",
+          "requested_at": "2026-12-09T10:35:33Z",
+          "status": 200,
+          "file": "responses/701077f2ca128ea90722.json",
+          "sha256": "c50bbf1a64a55705495d430dc6505b0e3f3aedaf3222004570e394289f1d0b9b",
+          "bytes": 11646,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3874",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "edf452b1c9b0ee89cca4fc10d4ca96fa56c96805",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 33,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        ".expo-shared/README.md",
+        "README.md"
+      ]
+    },
+    "fico-web/nikola-tesla": {
+      "repository": "Fico-Web/nikola-tesla",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Fico-Web/nikola-tesla/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:35Z",
+          "status": 200,
+          "file": "responses/674cf04704fbcba1b58c.json",
+          "sha256": "98239776bc1a0ddbe0270916c789768b5621ff50303e65201182a8ba31e113f9",
+          "bytes": 5186,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3873",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Fico-Web/nikola-tesla/git/trees/311f8a994bfe219bbbf1b869c93dd5e5ce9bafb7?recursive=1",
+          "requested_at": "2026-12-09T10:35:36Z",
+          "status": 200,
+          "file": "responses/d7e8d29e769ae2a3a0fc.json",
+          "sha256": "e58961883fb2bf793295c114347f1f78671c140ac8214060f7cdb852310b5c7d",
+          "bytes": 871,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3872",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "311f8a994bfe219bbbf1b869c93dd5e5ce9bafb7",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "chetan-4000/tesla-stock-news": {
+      "repository": "chetan-4000/Tesla-Stock-news",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/chetan-4000/Tesla-Stock-news/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:38Z",
+          "status": 200,
+          "file": "responses/289378bde756cac423e0.json",
+          "sha256": "d718d341c46cce0266ddcc33f2a52f287e501d268fac9b5a023e70df8281d599",
+          "bytes": 11561,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3871",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/chetan-4000/Tesla-Stock-news/git/trees/e55b6247df0674525c12eb61dd5be5a93fada91c?recursive=1",
+          "requested_at": "2026-12-09T10:35:39Z",
+          "status": 200,
+          "file": "responses/1d37f603d84986d81fdd.json",
+          "sha256": "a0acda2340cb79f790d8c22469c955e0e4ef7f7d28cabbf08190751a3dc2899c",
+          "bytes": 2568,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3870",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "e55b6247df0674525c12eb61dd5be5a93fada91c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 8,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "shivamchaudhary-max/portfolio-of-google-tesla-amazon-": {
+      "repository": "shivamchaudhary-max/PORTFOLIO-OF-GOOGLE-TESLA-AMAZON-",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shivamchaudhary-max/PORTFOLIO-OF-GOOGLE-TESLA-AMAZON-/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:40Z",
+          "status": 200,
+          "file": "responses/3e15abadb08c01af8fd0.json",
+          "sha256": "3796d72293f0bb102eff6a839594dd2f7a8ceb15584d772fde637fcaad95a6a5",
+          "bytes": 44318,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3869",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shivamchaudhary-max/PORTFOLIO-OF-GOOGLE-TESLA-AMAZON-/git/trees/afe392ed605ac837eccf41aba746b184df480257?recursive=1",
+          "requested_at": "2026-12-09T10:35:42Z",
+          "status": 200,
+          "file": "responses/6d5b675f4ede50aa6b08.json",
+          "sha256": "2339b42197b8f2910953fa8afbc1505e7c34fb27b0f462b1f9f83805e3237d56",
+          "bytes": 1054,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3868",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "afe392ed605ac837eccf41aba746b184df480257",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "sambit124/tesla-model": {
+      "repository": "Sambit124/Tesla-Model",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Sambit124/Tesla-Model/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:44Z",
+          "status": 200,
+          "file": "responses/dc3dc06a80397db03c2c.json",
+          "sha256": "35275216d67ca0d7f9638b5af1ef974b664fe8343172c91b76d03932ab986670",
+          "bytes": 36328,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3867",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Sambit124/Tesla-Model/git/trees/b20f79322d3321f09592a3ff0927ca7aec01773f?recursive=1",
+          "requested_at": "2026-12-09T10:35:45Z",
+          "status": 200,
+          "file": "responses/fae9560c952ad39a15bf.json",
+          "sha256": "84c053a0041a9ea6d4d4ae9c2f4ed5456554de294131e107e54afabec621dd7f",
+          "bytes": 410,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3866",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "b20f79322d3321f09592a3ff0927ca7aec01773f",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "tanu272004/tesla_stock_analysis": {
+      "repository": "Tanu272004/Tesla_Stock_Analysis",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Tanu272004/Tesla_Stock_Analysis/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:47Z",
+          "status": 200,
+          "file": "responses/8c7aaacd5a6231c91a03.json",
+          "sha256": "81944df58214f7f3048244edd7c80d953f97149d2ad36246a4650665b7b36390",
+          "bytes": 5291,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3865",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Tanu272004/Tesla_Stock_Analysis/git/trees/0c23ec30a6d33d00d8c15b68fa35e18bad748067?recursive=1",
+          "requested_at": "2026-12-09T10:35:48Z",
+          "status": 200,
+          "file": "responses/57c107b33f60f81580fd.json",
+          "sha256": "e3898d015c140519bcdba7eeacbbfd9101b0bf3398500675bfac6af5d8c30288",
+          "bytes": 4074,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3864",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0c23ec30a6d33d00d8c15b68fa35e18bad748067",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 16,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "ReadMe.txt"
+      ]
+    },
+    "harryh-tech/tesla_crud_app": {
+      "repository": "HarryH-Tech/Tesla_CRUD_App",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/HarryH-Tech/Tesla_CRUD_App/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:50Z",
+          "status": 200,
+          "file": "responses/ea1ec674b5158ba90736.json",
+          "sha256": "4f9ea93d20b2ba08604579555a431aec28a644cf2e5ecdc5971c26351c020088",
+          "bytes": 67992,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3863",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/HarryH-Tech/Tesla_CRUD_App/git/trees/b0911b8d8a1450c952b261c8f74e7436ddcdeffa?recursive=1",
+          "requested_at": "2026-12-09T10:35:51Z",
+          "status": 200,
+          "file": "responses/8831def3205f5d531a4a.json",
+          "sha256": "aeae6dceb4d982fa11176d065f8e51badbe952e1ecb02c9da83b7b44fd80c0f7",
+          "bytes": 10401,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3862",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "b0911b8d8a1450c952b261c8f74e7436ddcdeffa",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 37,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "simmy4946/s2-tesla-stock": {
+      "repository": "simmy4946/S2-Tesla-Stock",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/simmy4946/S2-Tesla-Stock/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:53Z",
+          "status": 200,
+          "file": "responses/8883b7aa0ec9f1a83b38.json",
+          "sha256": "ae12f043e7f252c0ce6fb38038753ad538ff0bb2ee4abc43f3e0ccd8aa58163c",
+          "bytes": 5191,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3861",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/simmy4946/S2-Tesla-Stock/git/trees/82b9810987098f2ea538d78da3a2627738507549?recursive=1",
+          "requested_at": "2026-12-09T10:35:55Z",
+          "status": 200,
+          "file": "responses/b964225953cf1b293043.json",
+          "sha256": "9c9c36fe823f83e230d09c0b327fd699a2daa45b84193b57da83695e3a4160a1",
+          "bytes": 652,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3860",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "82b9810987098f2ea538d78da3a2627738507549",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "icartpluk/project-terrain": {
+      "repository": "icartpluk/project-terrain",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/icartpluk/project-terrain/commits/HEAD",
+          "requested_at": "2026-12-09T10:35:57Z",
+          "status": 200,
+          "file": "responses/8b3bc42ee3be4d35b886.json",
+          "sha256": "c83f7efa15cb35794a2375aa7c6b19a28af14ddc5d027fb5dbc6f6794a4e0641",
+          "bytes": 14008,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3859",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/icartpluk/project-terrain/git/trees/79713828f903024c659bb79e46f76e9c03292623?recursive=1",
+          "requested_at": "2026-12-09T10:35:58Z",
+          "status": 200,
+          "file": "responses/d49733c2c65ddeb90629.json",
+          "sha256": "394ef030aa933d1b7f0093ea6ab0d4304c375d91edbc33fb0cd38960c8fc4ef4",
+          "bytes": 13935,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3858",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "79713828f903024c659bb79e46f76e9c03292623",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 50,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "simulation/README.md"
+      ]
+    },
+    "themagusdev/fine-tuned-description-enhancer": {
+      "repository": "theMagusDev/fine-tuned-description-enhancer",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/theMagusDev/fine-tuned-description-enhancer/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:00Z",
+          "status": 200,
+          "file": "responses/79cea85222403cfb3b0c.json",
+          "sha256": "908c1b362581de78033ba970ef02deb320528cef061fb441b9bcd00fad782000",
+          "bytes": 4598,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3857",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/theMagusDev/fine-tuned-description-enhancer/git/trees/fb7ad1e8fcdccf617153166558d8e51ae3337b4c?recursive=1",
+          "requested_at": "2026-12-09T10:36:01Z",
+          "status": 200,
+          "file": "responses/27d9b2a26ba616143f1d.json",
+          "sha256": "685a22acc7c4b8dd824adff29b7939b577bc852c42b101cf6c62987d02a60234",
+          "bytes": 4478,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3856",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fb7ad1e8fcdccf617153166558d8e51ae3337b4c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 14,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "misheal404/python-project-for-data-science-ibm": {
+      "repository": "misheal404/Python-Project-for-Data-Science-IBM",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/misheal404/Python-Project-for-Data-Science-IBM/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:03Z",
+          "status": 200,
+          "file": "responses/60c1abc9ae82b6a730b4.json",
+          "sha256": "c20ef051effdd198944ab8613ac210d7b4cf30b47b1e64660d706e11f4e058a6",
+          "bytes": 5245,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3855",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/misheal404/Python-Project-for-Data-Science-IBM/git/trees/9c309ccf90d6ad67d46d0b1ab7a24dfb1b716303?recursive=1",
+          "requested_at": "2026-12-09T10:36:05Z",
+          "status": 200,
+          "file": "responses/9d4584c2676eaee31f4c.json",
+          "sha256": "e5b93510e7e32eb554c1e0c97ad091866bf5640aa11dab4df8acedb54d9bba37",
+          "bytes": 722,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3854",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9c309ccf90d6ad67d46d0b1ab7a24dfb1b716303",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "bavi404/interactive-prompt-playground": {
+      "repository": "bavi404/interactive-prompt-playground",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/bavi404/interactive-prompt-playground/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:06Z",
+          "status": 200,
+          "file": "responses/c274efb8781014223ca6.json",
+          "sha256": "06ba040fafb3f8253f06fa510387c19e36f62abc26fdf0610401876bfb66f92c",
+          "bytes": 5861,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3853",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/bavi404/interactive-prompt-playground/git/trees/ab12e7e838d66fa8770db6f0ce4a7229a31ab679?recursive=1",
+          "requested_at": "2026-12-09T10:36:08Z",
+          "status": 200,
+          "file": "responses/2ca4912c8cdce8b04288.json",
+          "sha256": "ad0bea058a8203b349099e59b3729ef2494bc23ce21328cd46ac35d599a3bd52",
+          "bytes": 919,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3852",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "ab12e7e838d66fa8770db6f0ce4a7229a31ab679",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "sakouhiali1994-byte/stock-data-extraction-dashboard": {
+      "repository": "sakouhiali1994-byte/stock-data-extraction-dashboard",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/sakouhiali1994-byte/stock-data-extraction-dashboard/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:09Z",
+          "status": 200,
+          "file": "responses/291033a9918decc80c40.json",
+          "sha256": "d6e8135f6b17476532098f245e8ce1c1fa37c34ad7137419078f38a2e1d49a83",
+          "bytes": 5367,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3851",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/sakouhiali1994-byte/stock-data-extraction-dashboard/git/trees/0a6a3c2e066b6a9a76440e946c644bc9c1bdbad7?recursive=1",
+          "requested_at": "2026-12-09T10:36:11Z",
+          "status": 200,
+          "file": "responses/546e3ba8b70782b2f563.json",
+          "sha256": "84ca12a9ffd05070514feaf1dbb10e54b302176f7fc6575580b9ce011ff10514",
+          "bytes": 745,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3850",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0a6a3c2e066b6a9a76440e946c644bc9c1bdbad7",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "aiomarrehan/unsloth_llama_3.2_11b_vision_instruct_astronomy": {
+      "repository": "AIOmarRehan/Unsloth_Llama_3.2_11B_Vision_Instruct_Astronomy",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/AIOmarRehan/Unsloth_Llama_3.2_11B_Vision_Instruct_Astronomy/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:12Z",
+          "status": 200,
+          "file": "responses/0aa9739111d92b9b7ca6.json",
+          "sha256": "5076aaf6aeb57baa7cc7867e2deab579e9ccc9b522027d5a597177c04a895960",
+          "bytes": 5646,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3849",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/AIOmarRehan/Unsloth_Llama_3.2_11B_Vision_Instruct_Astronomy/git/trees/6b8d73fbb51c3776b3a2d34064f68481dbf37f0d?recursive=1",
+          "requested_at": "2026-12-09T10:36:14Z",
+          "status": 200,
+          "file": "responses/3cd1e4f531269ad126cb.json",
+          "sha256": "6372e69f53aae039abc13ffd2edb5c517af11458237821101561a40bba27d9d0",
+          "bytes": 3525,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3848",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "6b8d73fbb51c3776b3a2d34064f68481dbf37f0d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 9,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "sumedh746/electric_vehicle_data_analysis": {
+      "repository": "sumedh746/Electric_Vehicle_Data_Analysis",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/sumedh746/Electric_Vehicle_Data_Analysis/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:15Z",
+          "status": 200,
+          "file": "responses/497a9a87a05a38a29be0.json",
+          "sha256": "ee02695daa46ea40e767996b7fe1f37f601b599b6c1219f7a4a4256ce229e6a2",
+          "bytes": 10036,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3847",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/sumedh746/Electric_Vehicle_Data_Analysis/git/trees/fcb0b00c2804b712665559e8a8619fcbb337c261?recursive=1",
+          "requested_at": "2026-12-09T10:36:17Z",
+          "status": 200,
+          "file": "responses/5b859789dfe17c615f64.json",
+          "sha256": "07376c27e44a2b507e8efc72c81ca367b2e7daa3841972d5774d1ab88c8dd024",
+          "bytes": 1184,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3846",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fcb0b00c2804b712665559e8a8619fcbb337c261",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "himanshibrella/news-software": {
+      "repository": "Himanshibrella/News-software",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Himanshibrella/News-software/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:18Z",
+          "status": 200,
+          "file": "responses/6291f43b3d8d3a350d57.json",
+          "sha256": "6559cbf4e564b4218c74853366ce56205934669ebe15be06f93e19f740adbc4d",
+          "bytes": 8686,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3845",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Himanshibrella/News-software/git/trees/e5bc5666dc5ddca41716d4021855761b0fc83676?recursive=1",
+          "requested_at": "2026-12-09T10:36:20Z",
+          "status": 200,
+          "file": "responses/4a0ee8d125368115f8cc.json",
+          "sha256": "127b2a42ed3c475112a6a6e71ffe20dc0e25089781fe63f47ef22e8cbc5bd789",
+          "bytes": 653,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3844",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "e5bc5666dc5ddca41716d4021855761b0fc83676",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "ollaaff10/business-research-stock-analysis": {
+      "repository": "Ollaaff10/Business-research-stock-analysis",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Ollaaff10/Business-research-stock-analysis/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:21Z",
+          "status": 200,
+          "file": "responses/7b12a4a6a77afd2f1bf0.json",
+          "sha256": "f6805432dc54483f7a0a1c23633185e8d6e6cf2b611199e2aa30bde159e12a3b",
+          "bytes": 6382,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3843",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Ollaaff10/Business-research-stock-analysis/git/trees/d8dba3a2a37f8efb82882c28bb832cdabd216912?recursive=1",
+          "requested_at": "2026-12-09T10:36:23Z",
+          "status": 200,
+          "file": "responses/999f3e49f51432c3f4dd.json",
+          "sha256": "c516b0307afb6ef549cbffe8612dff1c12e1587994af7da67a97fa09e61f49b3",
+          "bytes": 738,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3842",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d8dba3a2a37f8efb82882c28bb832cdabd216912",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "surajsinghrawat1999/news_api": {
+      "repository": "Surajsinghrawat1999/NEWS_API",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Surajsinghrawat1999/NEWS_API/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:24Z",
+          "status": 200,
+          "file": "responses/60920f09796997b91789.json",
+          "sha256": "a2d7fe87d8b001c2a016b76db15b3116c2e5e7eac3fe8316b8b3d848d30a3a59",
+          "bytes": 5266,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3841",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Surajsinghrawat1999/NEWS_API/git/trees/1a2265f64542448cc908e05917f5b03b2a29cfb8?recursive=1",
+          "requested_at": "2026-12-09T10:36:26Z",
+          "status": 200,
+          "file": "responses/320c80f33718f866a3e9.json",
+          "sha256": "1927664395a97b1d04b33016354bca50bedde4f68b8d03193636d097178822fd",
+          "bytes": 2307,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3840",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "1a2265f64542448cc908e05917f5b03b2a29cfb8",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 7,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "hugorz98/extracting-and-visualizing-stock-data": {
+      "repository": "HugoRz98/Extracting-and-Visualizing-Stock-Data",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/HugoRz98/Extracting-and-Visualizing-Stock-Data/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:28Z",
+          "status": 200,
+          "file": "responses/78bd800be371d9b0230b.json",
+          "sha256": "3130b01de0c06b57f35ebd7559f437f79b91ceebe2d78098daff241f0bad744d",
+          "bytes": 4916,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3839",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/HugoRz98/Extracting-and-Visualizing-Stock-Data/git/trees/662567c453eb7355f0d2183bf5696e6a8080585a?recursive=1",
+          "requested_at": "2026-12-09T10:36:29Z",
+          "status": 200,
+          "file": "responses/676d1d38ab3381ad653e.json",
+          "sha256": "a6cc809b923d17aa7d2267087b1349c1c25913363f41805a6a6163ca905a0a8a",
+          "bytes": 476,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3838",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "662567c453eb7355f0d2183bf5696e6a8080585a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "germanusbahire/python-coursera-assignment-": {
+      "repository": "GermanusBahire/python-coursera-assignment-",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/GermanusBahire/python-coursera-assignment-/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:31Z",
+          "status": 200,
+          "file": "responses/c327597686476d99eff5.json",
+          "sha256": "2e25e579f117a4cb5c6de8324d042243acfcd426439a0f982a4e79f9bc318a10",
+          "bytes": 4870,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3837",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/GermanusBahire/python-coursera-assignment-/git/trees/4d8080b07b684b149d49e248b697064cd89e4e6e?recursive=1",
+          "requested_at": "2026-12-09T10:36:32Z",
+          "status": 200,
+          "file": "responses/5700b26cf193976e2301.json",
+          "sha256": "dd0dd8bf3630e283f250681fcc42515db566e9dc0335c16551bacd883890996d",
+          "bytes": 468,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3836",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4d8080b07b684b149d49e248b697064cd89e4e6e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "brianrisheim/python-project-creating-a-dashboard-for-stock-data": {
+      "repository": "BrianRisheim/Python-Project-Creating-a-Dashboard-for-stock-data",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/BrianRisheim/Python-Project-Creating-a-Dashboard-for-stock-data/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:34Z",
+          "status": 200,
+          "file": "responses/8806bae42317ce5c4cd2.json",
+          "sha256": "89097f4ef78b2516fb3dfe9acdc24211c4c5e737ece717552920d445ef213060",
+          "bytes": 32349,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3835",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/BrianRisheim/Python-Project-Creating-a-Dashboard-for-stock-data/git/trees/959ee2f231b7de419278adc970bdeca6b0faa60d?recursive=1",
+          "requested_at": "2026-12-09T10:36:36Z",
+          "status": 200,
+          "file": "responses/59fdb68f34cbbc042f01.json",
+          "sha256": "df38c6c1fb367288b636779df4cb2ea5c66b9d1f45b2fe6d1ebfdaff062152d8",
+          "bytes": 1068,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3834",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "959ee2f231b7de419278adc970bdeca6b0faa60d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "mongowry/flans-mod-bug-when-i-try-to-modificate-a-gun": {
+      "repository": "MongoWry/flans-mod-bug-when-i-try-to-modificate-a-gun",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/MongoWry/flans-mod-bug-when-i-try-to-modificate-a-gun/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:38Z",
+          "status": 409,
+          "error": "{\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"409\"}",
+          "file": "responses/8e275131d1392b318432.json",
+          "sha256": "0ee7ecbdc5ea4744e325f2eac6e29ee99a41579cea52a07d7ecf6355cd805722",
+          "bytes": 133,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3833",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "status": "empty_repository"
     }
   },
   "candidates": [
@@ -1367177,6 +1368651,26 @@
             "rate": {
               "x-ratelimit-limit": "30",
               "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796812538",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
+      },
+      {
+        "manufacturer": "Tesla",
+        "query": "\"Tesla\" urdf OR \"Tesla\" mujoco OR \"Tesla\" isaac OR \"Tesla\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Tesla%22+urdf+OR+%22Tesla%22+mujoco+OR+%22Tesla%22+isaac+OR+%22Tesla%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T10:34:47Z",
+            "status": 200,
+            "file": "responses/6c1d688fd312b05c462e.json",
+            "sha256": "9b84c01d1e5fe7e22ed6bbcaea394a252e44eb56109f35978db3e05fff3987c4",
+            "bytes": 247895,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
               "x-ratelimit-reset": "1796812538",
               "x-ratelimit-resource": "search"
             }
@@ -1375056,6 +1376550,216 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "b30d833e38043b451aa096e3ed81c6eec36027d2"
+      },
+      {
+        "repository": "enode/tesla-oauth2",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "ffa0ab5705be0f95c0080138d6c27741c9b5c20a"
+      },
+      {
+        "repository": "LearnRoboticsWROS/robotiq_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "f804a4169c980db259025540d6b949ae3d40a503"
+      },
+      {
+        "repository": "talas9/tesla-can-signal-db",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "04e7eca731ca342b25bbea78ea7fd681f353c01e"
+      },
+      {
+        "repository": "abhijithneilabraham/TESLA-HUMANOID-ROBOT",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "e268053126128bcf33488f113fb9488c5291f92a"
+      },
+      {
+        "repository": "voddan/tesla-jobs-classifier",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "d1fde33dd92eb0afc022bb0b5c6f9eba060159f4"
+      },
+      {
+        "repository": "ww623/Tesla-sa",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "36aeb17dab7f0cde29211e6dc1d929290e32b38a"
+      },
+      {
+        "repository": "jadmthw/tesla",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "13368ac6d723bcba774f2bde01b1f3bbd246cf13"
+      },
+      {
+        "repository": "khurshid056/tesla_car",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "ea87e423e9548e0566e2c41466932c2b12e18294"
+      },
+      {
+        "repository": "Nsjja7uaj/TeslaVolt-",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "8e2359cd1a31b4f9d34126269a1ec9bc32bb2b7b"
+      },
+      {
+        "repository": "nikola-moon/Site_teslaClub",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "450aaae5980386d84daf1ba58409f315cd385bac"
+      },
+      {
+        "repository": "sideguy/tesla-car-customizer",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "1fc51c0ebff7b8b3d7990c1cdf8e8bf1a9444582"
+      },
+      {
+        "repository": "javier-ibanez-vizuete/tesla-certified-web-clone",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "191ac9fd85b1551353365fd7359d39655dc93f20"
+      },
+      {
+        "repository": "Robotics010/carla_tesla_model3_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "3d2c97f9cb146a8c182a8e85e706a404138bfe7b"
+      },
+      {
+        "repository": "jAndrew78/tesla-app",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "edf452b1c9b0ee89cca4fc10d4ca96fa56c96805"
+      },
+      {
+        "repository": "Fico-Web/nikola-tesla",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "311f8a994bfe219bbbf1b869c93dd5e5ce9bafb7"
+      },
+      {
+        "repository": "chetan-4000/Tesla-Stock-news",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "e55b6247df0674525c12eb61dd5be5a93fada91c"
+      },
+      {
+        "repository": "shivamchaudhary-max/PORTFOLIO-OF-GOOGLE-TESLA-AMAZON-",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "afe392ed605ac837eccf41aba746b184df480257"
+      },
+      {
+        "repository": "Sambit124/Tesla-Model",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "b20f79322d3321f09592a3ff0927ca7aec01773f"
+      },
+      {
+        "repository": "Tanu272004/Tesla_Stock_Analysis",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "0c23ec30a6d33d00d8c15b68fa35e18bad748067"
+      },
+      {
+        "repository": "HarryH-Tech/Tesla_CRUD_App",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "b0911b8d8a1450c952b261c8f74e7436ddcdeffa"
+      },
+      {
+        "repository": "simmy4946/S2-Tesla-Stock",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "82b9810987098f2ea538d78da3a2627738507549"
+      },
+      {
+        "repository": "icartpluk/project-terrain",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "79713828f903024c659bb79e46f76e9c03292623"
+      },
+      {
+        "repository": "theMagusDev/fine-tuned-description-enhancer",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "fb7ad1e8fcdccf617153166558d8e51ae3337b4c"
+      },
+      {
+        "repository": "misheal404/Python-Project-for-Data-Science-IBM",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "9c309ccf90d6ad67d46d0b1ab7a24dfb1b716303"
+      },
+      {
+        "repository": "bavi404/interactive-prompt-playground",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "ab12e7e838d66fa8770db6f0ce4a7229a31ab679"
+      },
+      {
+        "repository": "sakouhiali1994-byte/stock-data-extraction-dashboard",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "0a6a3c2e066b6a9a76440e946c644bc9c1bdbad7"
+      },
+      {
+        "repository": "AIOmarRehan/Unsloth_Llama_3.2_11B_Vision_Instruct_Astronomy",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "6b8d73fbb51c3776b3a2d34064f68481dbf37f0d"
+      },
+      {
+        "repository": "sumedh746/Electric_Vehicle_Data_Analysis",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "fcb0b00c2804b712665559e8a8619fcbb337c261"
+      },
+      {
+        "repository": "Himanshibrella/News-software",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "e5bc5666dc5ddca41716d4021855761b0fc83676"
+      },
+      {
+        "repository": "Ollaaff10/Business-research-stock-analysis",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "d8dba3a2a37f8efb82882c28bb832cdabd216912"
+      },
+      {
+        "repository": "Surajsinghrawat1999/NEWS_API",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "1a2265f64542448cc908e05917f5b03b2a29cfb8"
+      },
+      {
+        "repository": "HugoRz98/Extracting-and-Visualizing-Stock-Data",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "662567c453eb7355f0d2183bf5696e6a8080585a"
+      },
+      {
+        "repository": "GermanusBahire/python-coursera-assignment-",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "4d8080b07b684b149d49e248b697064cd89e4e6e"
+      },
+      {
+        "repository": "BrianRisheim/Python-Project-Creating-a-Dashboard-for-stock-data",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "959ee2f231b7de419278adc970bdeca6b0faa60d"
+      },
+      {
+        "repository": "MongoWry/flans-mod-bug-when-i-try-to-modificate-a-gun",
+        "status": "empty_repository",
+        "geometry": false,
+        "pin": null
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
