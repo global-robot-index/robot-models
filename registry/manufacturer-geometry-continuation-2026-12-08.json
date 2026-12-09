@@ -1280158,5 +1280158,37 @@
       "file": "responses/hc-review-f577fbd599b0a8eafcfa.txt",
       "sha256": "52717deb300a0f6699375fd9b5c7afed66106992ba7ae793e2c0600ed093e0f3"
     }
-  ]
+  ],
+  "community": {
+    "queries": [
+      {
+        "manufacturer": "Inspire Robots",
+        "query": "\"Inspire Robots\" urdf OR \"Inspire Robots\" mujoco OR \"Inspire Robots\" isaac OR \"Inspire Robots\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Inspire+Robots%22+urdf+OR+%22Inspire+Robots%22+mujoco+OR+%22Inspire+Robots%22+isaac+OR+%22Inspire+Robots%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:25:52Z",
+            "status": 200,
+            "file": "responses/2e869c91aba88a268cb0.json",
+            "sha256": "5246c4316509f999203164902d51558c0d8f224cf7b7d0a0e23bee95e53db6cc",
+            "bytes": 6364,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796804813",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
+      }
+    ],
+    "repositories": [
+      {
+        "repository": "ookkshirsagar/rh56dfx_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "ce567a7cfc3a5fae4f5aff86bff3300a43d4c2a7"
+      }
+    ]
+  }
 }
