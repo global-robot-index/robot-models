@@ -1283442,6 +1283442,773 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "dji-m100-ros/dji_m100_description": {
+      "repository": "dji-m100-ros/dji_m100_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/dji-m100-ros/dji_m100_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:48:58Z",
+          "status": 200,
+          "file": "responses/cbb28132633c3397ecd7.json",
+          "sha256": "e0e2f89d0274ce79adf9294760651c8661757142d5f1c268c644286da6341d4e",
+          "bytes": 11333,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4258",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/dji-m100-ros/dji_m100_description/git/trees/088f1f41cdc86675c5a14dda99e9cb24253ed197?recursive=1",
+          "requested_at": "2026-12-09T08:48:59Z",
+          "status": 200,
+          "file": "responses/4d0b0de5d7a34c11dab6.json",
+          "sha256": "88bfa9e35b39030002174332b7c7b3e23fafc5afc4a15b729700015c13bfa655",
+          "bytes": 7604,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4257",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "088f1f41cdc86675c5a14dda99e9cb24253ed197",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 23,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/dji_m100/dji_m100.dae",
+          "git_blob": "e38d37fe250882e4f163116c1f7407c188dc40cd",
+          "bytes": 8309571
+        },
+        {
+          "path": "meshes/dji_m100/dji_m100.stl",
+          "git_blob": "92d3f18e8219fcc4e87fad55832a90371c31c275",
+          "bytes": 8565634
+        },
+        {
+          "path": "meshes/dji_m100/dji_m100_flipped.dae",
+          "git_blob": "73e6f835978f6c4b8ee844190a12309b95424e02",
+          "bytes": 8308088
+        },
+        {
+          "path": "meshes/dji_m100/dji_m100_flipped.stl",
+          "git_blob": "13fafe33ee0fec279a5bc0cd18c55333f65943fb",
+          "bytes": 8565634
+        },
+        {
+          "path": "meshes/dji_m100/dji_m100_flipped_rotorless.dae",
+          "git_blob": "4a3c783aa606063420fce73c88acbec01ac03817",
+          "bytes": 13690022
+        },
+        {
+          "path": "meshes/dji_m100/dji_m100_flipped_rotorless.stl",
+          "git_blob": "0946e8c1c4da3540282c84829516dcb49cdd66bc",
+          "bytes": 8540834
+        },
+        {
+          "path": "meshes/dji_m100/gimbal.dae",
+          "git_blob": "f45ce7cea2694688fdc00fba7eb1a4c99705c12b",
+          "bytes": 50765
+        },
+        {
+          "path": "meshes/dji_m100/gimbal.stl",
+          "git_blob": "277f534e314f6187ffd4a86b1c6bd21a5d12e07b",
+          "bytes": 54284
+        },
+        {
+          "path": "meshes/propeller_ccw.dae",
+          "git_blob": "1f2679e42915e0ea05ca4755bd01432393361b6b",
+          "bytes": 22480
+        },
+        {
+          "path": "meshes/propeller_cw.dae",
+          "git_blob": "04044f34383510bc8c570abc6fd546affc583d8e",
+          "bytes": 15494
+        },
+        {
+          "path": "urdf/dji_m100.urdf.xacro",
+          "git_blob": "04d637b92c8f0e690fbe92413586ae6335b78107",
+          "bytes": 548
+        },
+        {
+          "path": "urdf/dji_m100_base.xacro",
+          "git_blob": "58bf921ddf3feadc23a354c3d35984df5d72125b",
+          "bytes": 10862
+        },
+        {
+          "path": "urdf/gimbal.urdf.xacro",
+          "git_blob": "5573930cffc03ff83daaeb215cb2da655f29eb0e",
+          "bytes": 5022
+        },
+        {
+          "path": "urdf/gimbal_joints.xacro",
+          "git_blob": "75e4586ca9011ba4b7882fba713dd730492245c8",
+          "bytes": 1111
+        },
+        {
+          "path": "urdf/rotors/dji_m100_multirotors.xacro",
+          "git_blob": "50bed12519bfd46eb3c44e3915a2d0b747788c4e",
+          "bytes": 5791
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "caochao39/hku_m100_description": {
+      "repository": "caochao39/hku_m100_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/caochao39/hku_m100_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:01Z",
+          "status": 200,
+          "file": "responses/a02e9653e140201b7850.json",
+          "sha256": "586adf97820ffc479f466a9d4cb29cf48ea7a9e73ea59b9e791e5cbcfe138024",
+          "bytes": 4830,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4256",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/caochao39/hku_m100_description/git/trees/0a02a1a8723528dd0d63fec2dd302236916020b0?recursive=1",
+          "requested_at": "2026-12-09T08:49:02Z",
+          "status": 200,
+          "file": "responses/a1005bb6384910ed44d5.json",
+          "sha256": "cf2fc297aa65398c5ff60dce5ce219a82bfb0a1eb246eb990bfccceab97e7be5",
+          "bytes": 5084,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4255",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0a02a1a8723528dd0d63fec2dd302236916020b0",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 16,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/hku_m100/gimbal.dae",
+          "git_blob": "f45ce7cea2694688fdc00fba7eb1a4c99705c12b",
+          "bytes": 50765
+        },
+        {
+          "path": "meshes/hku_m100/gimbal.stl",
+          "git_blob": "277f534e314f6187ffd4a86b1c6bd21a5d12e07b",
+          "bytes": 54284
+        },
+        {
+          "path": "meshes/hku_m100/hku_m100.dae",
+          "git_blob": "e38d37fe250882e4f163116c1f7407c188dc40cd",
+          "bytes": 8309571
+        },
+        {
+          "path": "meshes/hku_m100/hku_m100.stl",
+          "git_blob": "92d3f18e8219fcc4e87fad55832a90371c31c275",
+          "bytes": 8565634
+        },
+        {
+          "path": "meshes/hku_m100/hku_m100_flipped.dae",
+          "git_blob": "73e6f835978f6c4b8ee844190a12309b95424e02",
+          "bytes": 8308088
+        },
+        {
+          "path": "meshes/hku_m100/hku_m100_flipped.stl",
+          "git_blob": "13fafe33ee0fec279a5bc0cd18c55333f65943fb",
+          "bytes": 8565634
+        },
+        {
+          "path": "urdf/gimbal_camera.urdf.xacro",
+          "git_blob": "2bc2461f02a5ee22ee237dd66ba4e5dc0ff0d998",
+          "bytes": 2306
+        },
+        {
+          "path": "urdf/hku_m100.urdf.xacro",
+          "git_blob": "38a46db4c15d04ca5616eaddb1653b5bd8f3d0f7",
+          "bytes": 239
+        },
+        {
+          "path": "urdf/hku_m100_base.urdf.xacro",
+          "git_blob": "93e37eb87c90745a1b6a91103dd2a261ba435172",
+          "bytes": 1185
+        },
+        {
+          "path": "urdf/hku_m100_base_with_gimbal.urdf.xacro",
+          "git_blob": "e9f86b58bd0052b5dfd0386816e42156b09f96d3",
+          "bytes": 4883
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "tobasflightcontrol/tobas_f450_description": {
+      "repository": "TobasFlightControl/tobas_f450_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/TobasFlightControl/tobas_f450_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:04Z",
+          "status": 200,
+          "file": "responses/cb34d2dc5d256dfb3f05.json",
+          "sha256": "09adcadbe2d574d48bc0b77cb58935fb5293294cb40ba9a01e63ec95ce97bde3",
+          "bytes": 5076,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4254",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/TobasFlightControl/tobas_f450_description/git/trees/79199c67acb5dbab0a12b6ef6430670916827e4d?recursive=1",
+          "requested_at": "2026-12-09T08:49:06Z",
+          "status": 200,
+          "file": "responses/83d7af32e7ebf6d0a22c.json",
+          "sha256": "9a7d6681a9a7ae47ee61512888fe59c12a1f6c3e94339f327b2332ccbfd24472",
+          "bytes": 2912,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4253",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "79199c67acb5dbab0a12b6ef6430670916827e4d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 9,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/frame.stl",
+          "git_blob": "fab786716f0269a2a1b3a073431f85ecec059863",
+          "bytes": 6100184
+        },
+        {
+          "path": "meshes/phantom3_0945_ccw.stl",
+          "git_blob": "a397344c0bb297dcea5124dbba0c391bc8639adc",
+          "bytes": 564684
+        },
+        {
+          "path": "meshes/phantom3_0945_cw.stl",
+          "git_blob": "2d13e74b0441e6a34c413413989884008efb9f0c",
+          "bytes": 565684
+        },
+        {
+          "path": "meshes/tobas_fc100.stl",
+          "git_blob": "cc3b01cd696d228d53cd63d2152606616c8abead",
+          "bytes": 8725084
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "midmiddleton/dji-player": {
+      "repository": "midmiddleton/dji-player",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/midmiddleton/dji-player/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:07Z",
+          "status": 200,
+          "file": "responses/bc8eea66b89090af2914.json",
+          "sha256": "15ac184022af2593403b620e3961a8ff9afc067597978649757ee84f3beb5eff",
+          "bytes": 151781,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4252",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/midmiddleton/dji-player/git/trees/8cf6ec6d25e4eaad133dd916dc73d8e0d9df3a5d?recursive=1",
+          "requested_at": "2026-12-09T08:49:09Z",
+          "status": 200,
+          "file": "responses/9bdaa9a9be3ed398ccb7.json",
+          "sha256": "ff3a9f86156d77366ed32dbc99709c2b5e804320ef8bb1311cd9adbe093bb2e9",
+          "bytes": 2215,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4251",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "8cf6ec6d25e4eaad133dd916dc73d8e0d9df3a5d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 8,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "octaviodiego78/proyecto-cd-equipo-dji": {
+      "repository": "octaviodiego78/proyecto-cd-equipo-dji",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/octaviodiego78/proyecto-cd-equipo-dji/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:11Z",
+          "status": 200,
+          "file": "responses/b40f70829cd21827ce9d.json",
+          "sha256": "df1dfa9f5ae69f8c88f3499c88d3e346ef8eff71d51d61230841f726907e8545",
+          "bytes": 275291,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4250",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/octaviodiego78/proyecto-cd-equipo-dji/git/trees/af7b65beb653b2dfc1dd5d5028b2ebec1e3663ed?recursive=1",
+          "requested_at": "2026-12-09T08:49:13Z",
+          "status": 200,
+          "file": "responses/9decbcd4152cab049598.json",
+          "sha256": "e0ebb9e0f7c98bc6a2b9d138f10d4c9c99987a3b7b2a96662da0fabe574f22e2",
+          "bytes": 20601,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4249",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "af7b65beb653b2dfc1dd5d5028b2ebec1e3663ed",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 63,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "huggingface/gold-predictions-backend/README.md",
+        "huggingface/gold-predictions-frontend/README.md"
+      ]
+    },
+    "kullo/client-djinni": {
+      "repository": "kullo/client-djinni",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/kullo/client-djinni/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:15Z",
+          "status": 200,
+          "file": "responses/89c10e3eb435a5ce6ccf.json",
+          "sha256": "117794108e8af295f6070ddc8c0581728dc11ad9b0c66a93b5721d38ecb27e7a",
+          "bytes": 60589,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4248",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/kullo/client-djinni/git/trees/30e6ceaacba2eeb71e44fc19ab9acf28d224efc0?recursive=1",
+          "requested_at": "2026-12-09T08:49:16Z",
+          "status": 200,
+          "file": "responses/10c6f45575b02c75d066.json",
+          "sha256": "1e8597f8748119790e98e17b02d057ea21c3a64a30f00278cb63ecde73c88f0d",
+          "bytes": 7700,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4247",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "30e6ceaacba2eeb71e44fc19ab9acf28d224efc0",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 30,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE.txt"
+      ],
+      "readme_paths": [
+        "api/README.md"
+      ]
+    },
+    "ljj-sketch/dji-pocket3": {
+      "repository": "LJJ-sketch/dji-pocket3",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/LJJ-sketch/dji-pocket3/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:18Z",
+          "status": 200,
+          "file": "responses/117d7429ef08b0ac9d51.json",
+          "sha256": "740b66e701aa93e49b00ee6df3b741d683e77d3704512eea6587250795d48a3f",
+          "bytes": 35726,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4246",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/LJJ-sketch/dji-pocket3/git/trees/5aaac8f3b4228eb04be0ae9e2ce586714cc1a9d8?recursive=1",
+          "requested_at": "2026-12-09T08:49:19Z",
+          "status": 200,
+          "file": "responses/045b6c66eb943eb9dfb2.json",
+          "sha256": "0c88d1d5f37c69eca46d54ad06df137124cfa08c1a5d9829db5ef6d6a89976d1",
+          "bytes": 634,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4245",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "5aaac8f3b4228eb04be0ae9e2ce586714cc1a9d8",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "ljj-sketch/repository-name-dji-pocket3-rental": {
+      "repository": "LJJ-sketch/Repository-name-dji-pocket3-rental",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/LJJ-sketch/Repository-name-dji-pocket3-rental/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:21Z",
+          "status": 200,
+          "file": "responses/318a669c22c72edc998e.json",
+          "sha256": "fd10a8c2f62fcd84292b2bd43b92c7d76a3a00fed339a3acc299d5d0db37b129",
+          "bytes": 8283,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4244",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/LJJ-sketch/Repository-name-dji-pocket3-rental/git/trees/7976072cab4d8b5902464b3185be845374971c49?recursive=1",
+          "requested_at": "2026-12-09T08:49:22Z",
+          "status": 200,
+          "file": "responses/ec9c2d765e2ef969d143.json",
+          "sha256": "526b4f4ec422104416b16c0286e56d86c613b29471d896665441aa865b0b324b",
+          "bytes": 1220,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4243",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7976072cab4d8b5902464b3185be845374971c49",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 4,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "prabalsharma0015/dji-action-2-calibration-static-": {
+      "repository": "PrabalSharma0015/DJI-Action-2-Calibration-Static-",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/PrabalSharma0015/DJI-Action-2-Calibration-Static-/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:24Z",
+          "status": 200,
+          "file": "responses/ac582ba4fbc7190d3be3.json",
+          "sha256": "3350265145858f271e6ec82fddebb3b882f84fcd0b002fa204be8fd4f5cdd9c9",
+          "bytes": 8652,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4242",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/PrabalSharma0015/DJI-Action-2-Calibration-Static-/git/trees/c795f0e437f9de1cc9b8c109ca336e286bce4d24?recursive=1",
+          "requested_at": "2026-12-09T08:49:26Z",
+          "status": 200,
+          "file": "responses/993bb9f46a98b0907904.json",
+          "sha256": "6b80d0f2c7f96e05224e6b5ce7bb0f9ca3d720662ef699190594332eb21e02c6",
+          "bytes": 734,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4241",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "c795f0e437f9de1cc9b8c109ca336e286bce4d24",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "ljj-sketch/repository-name-dji-pocket3-rental1": {
+      "repository": "LJJ-sketch/Repository-name-dji-pocket3-rental1",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/LJJ-sketch/Repository-name-dji-pocket3-rental1/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:27Z",
+          "status": 200,
+          "file": "responses/df622efb19e76cb1e86f.json",
+          "sha256": "ace24a7d221308c9544b247c4741085df4452861a330cdeeee13404252afeb7d",
+          "bytes": 35966,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4240",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/LJJ-sketch/Repository-name-dji-pocket3-rental1/git/trees/2ad21f597f240d89ad306be7d052cc4d4b144534?recursive=1",
+          "requested_at": "2026-12-09T08:49:29Z",
+          "status": 200,
+          "file": "responses/4d740ed25e16eaf3ca60.json",
+          "sha256": "88006a54f9ad2fd20613c6aeb075cdfe805dcbbbc92c4017da400f90bd5a8168",
+          "bytes": 706,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4239",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "2ad21f597f240d89ad306be7d052cc4d4b144534",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "matbsta/face-detection-on-video-stream-from-dji-tello-drone-python-opencv-dlib-": {
+      "repository": "MatBSta/Face-Detection-on-Video-Stream-from-DJI-Tello-Drone-Python-OpenCV-Dlib-",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/MatBSta/Face-Detection-on-Video-Stream-from-DJI-Tello-Drone-Python-OpenCV-Dlib-/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:30Z",
+          "status": 200,
+          "file": "responses/0e3d60ecb26abbfb3a30.json",
+          "sha256": "d9d914c699b7bd35c50a9196f5c387a809a699bc5529ff329f81e53dc0ff536b",
+          "bytes": 9768,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4238",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/MatBSta/Face-Detection-on-Video-Stream-from-DJI-Tello-Drone-Python-OpenCV-Dlib-/git/trees/217c1dbbd23bc169610d12ca1d8e452fca30a3c8?recursive=1",
+          "requested_at": "2026-12-09T08:49:31Z",
+          "status": 200,
+          "file": "responses/81d1c83e6559c30a8efa.json",
+          "sha256": "5498e82f26c026d696992187d9ae68f9678afc7ff771220fbe76cf7c8209a7bc",
+          "bytes": 1089,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4237",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "217c1dbbd23bc169610d12ca1d8e452fca30a3c8",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "lucas-monteiro-henriques/controlling-tello-with-computer-vision": {
+      "repository": "Lucas-Monteiro-Henriques/Controlling-Tello-with-computer-vision",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Lucas-Monteiro-Henriques/Controlling-Tello-with-computer-vision/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:33Z",
+          "status": 200,
+          "file": "responses/02b39e5e9edc3473bc6b.json",
+          "sha256": "e894451b1d1d0036dc60895ffcc8d54fd621ba7cac04f37719d1157a466355fd",
+          "bytes": 6339,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4236",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Lucas-Monteiro-Henriques/Controlling-Tello-with-computer-vision/git/trees/3918429098d677d527176d2af45258e7eb01a16f?recursive=1",
+          "requested_at": "2026-12-09T08:49:34Z",
+          "status": 200,
+          "file": "responses/1d10245ee1fca3d94f58.json",
+          "sha256": "9be48511133e5de4a414d75f4f66a367ed00d18250d62ca3de7a1d4d2c91defc",
+          "bytes": 6123,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4235",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "3918429098d677d527176d2af45258e7eb01a16f",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 19,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "baskaraph12/object-detection-on-uav-using-yolo-for-human-detection": {
+      "repository": "baskaraph12/Object-Detection-on-UAV-using-YOLO-for-Human-Detection",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/baskaraph12/Object-Detection-on-UAV-using-YOLO-for-Human-Detection/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:36Z",
+          "status": 200,
+          "file": "responses/d03c019c697142e7616a.json",
+          "sha256": "6d7656a8e0fd6c69144646a27f1161bd50a2e2d00de1651a7aa969477b2d41f2",
+          "bytes": 5409,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4234",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/baskaraph12/Object-Detection-on-UAV-using-YOLO-for-Human-Detection/git/trees/a9f98a3c289f2e65a1f35e9bba8269902ef8b190?recursive=1",
+          "requested_at": "2026-12-09T08:49:38Z",
+          "status": 200,
+          "file": "responses/93b30ad7393b5808ed0b.json",
+          "sha256": "1c68272c8621282a9a39070669e206d0a4b68b3c55275e321edf78f8059e69d8",
+          "bytes": 2793,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4233",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "a9f98a3c289f2e65a1f35e9bba8269902ef8b190",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 8,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "akagiwyf/uav-tracking": {
+      "repository": "AKAGIwyf/UAV-Tracking",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/AKAGIwyf/UAV-Tracking/commits/HEAD",
+          "requested_at": "2026-12-09T08:49:39Z",
+          "status": 200,
+          "file": "responses/5c5f715fb722d746fe90.json",
+          "sha256": "59f3eb767c0ab92549936edfd938f7e9a7f7e7ca18c8727dd91012ead180a751",
+          "bytes": 7469,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4232",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/AKAGIwyf/UAV-Tracking/git/trees/996b15ed77dcf3aadec0ebde6c8c41b0c8faed9b?recursive=1",
+          "requested_at": "2026-12-09T08:49:40Z",
+          "status": 200,
+          "file": "responses/bd1d05bec6be4278f3a4.json",
+          "sha256": "001a27e4732563d8c78f7be3b5873958890ccf6cf545367efe668bb111e9b43a",
+          "bytes": 5491,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4231",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "996b15ed77dcf3aadec0ebde6c8c41b0c8faed9b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 19,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "src/LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "src/README.md"
+      ]
     }
   },
   "candidates": [
@@ -1285994,6 +1286761,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "DJI",
+        "query": "\"DJI\" urdf OR \"DJI\" mujoco OR \"DJI\" isaac OR \"DJI\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22DJI%22+urdf+OR+%22DJI%22+mujoco+OR+%22DJI%22+isaac+OR+%22DJI%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:48:56Z",
+            "status": 200,
+            "file": "responses/31e71ce8abe8176c5b79.json",
+            "sha256": "f2f096dc528a29db1096aef0e186bb1f22893fb6d7042dc8dd9a9fec55f7436f",
+            "bytes": 95379,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796806177",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1286362,6 +1287149,96 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "9b2351cadcf6990ea63b93457b8d531ed9a69268"
+      },
+      {
+        "repository": "dji-m100-ros/dji_m100_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "088f1f41cdc86675c5a14dda99e9cb24253ed197"
+      },
+      {
+        "repository": "caochao39/hku_m100_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "0a02a1a8723528dd0d63fec2dd302236916020b0"
+      },
+      {
+        "repository": "TobasFlightControl/tobas_f450_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "79199c67acb5dbab0a12b6ef6430670916827e4d"
+      },
+      {
+        "repository": "Jerfynn/DJI-Osmo-Mobile-6",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "049f7df72904f377d453acf682d5b3b9db01a8c3"
+      },
+      {
+        "repository": "midmiddleton/dji-player",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "8cf6ec6d25e4eaad133dd916dc73d8e0d9df3a5d"
+      },
+      {
+        "repository": "octaviodiego78/proyecto-cd-equipo-dji",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "af7b65beb653b2dfc1dd5d5028b2ebec1e3663ed"
+      },
+      {
+        "repository": "kullo/client-djinni",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "30e6ceaacba2eeb71e44fc19ab9acf28d224efc0"
+      },
+      {
+        "repository": "LJJ-sketch/dji-pocket3",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "5aaac8f3b4228eb04be0ae9e2ce586714cc1a9d8"
+      },
+      {
+        "repository": "LJJ-sketch/Repository-name-dji-pocket3-rental",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "7976072cab4d8b5902464b3185be845374971c49"
+      },
+      {
+        "repository": "PrabalSharma0015/DJI-Action-2-Calibration-Static-",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "c795f0e437f9de1cc9b8c109ca336e286bce4d24"
+      },
+      {
+        "repository": "LJJ-sketch/Repository-name-dji-pocket3-rental1",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "2ad21f597f240d89ad306be7d052cc4d4b144534"
+      },
+      {
+        "repository": "MatBSta/Face-Detection-on-Video-Stream-from-DJI-Tello-Drone-Python-OpenCV-Dlib-",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "217c1dbbd23bc169610d12ca1d8e452fca30a3c8"
+      },
+      {
+        "repository": "Lucas-Monteiro-Henriques/Controlling-Tello-with-computer-vision",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "3918429098d677d527176d2af45258e7eb01a16f"
+      },
+      {
+        "repository": "baskaraph12/Object-Detection-on-UAV-using-YOLO-for-Human-Detection",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "a9f98a3c289f2e65a1f35e9bba8269902ef8b190"
+      },
+      {
+        "repository": "AKAGIwyf/UAV-Tracking",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "996b15ed77dcf3aadec0ebde6c8c41b0c8faed9b"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
