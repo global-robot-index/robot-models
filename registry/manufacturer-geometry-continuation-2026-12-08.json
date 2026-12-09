@@ -1298976,6 +1298976,781 @@
       "geometry_files": [],
       "license_paths": [],
       "readme_paths": []
+    },
+    "yiyunevin/youbot-tim240-description": {
+      "repository": "yiyunevin/youbot-tim240-description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/yiyunevin/youbot-tim240-description/commits/HEAD",
+          "requested_at": "2026-12-09T09:19:28Z",
+          "status": 200,
+          "file": "responses/e92802006228f5676349.json",
+          "sha256": "8c0fb8e5ae010cd90710aad2eb7f055e8737f7c00655c90ad2244b9d762c627d",
+          "bytes": 12138,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4684",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/yiyunevin/youbot-tim240-description/git/trees/8256d9c5ecbc8030967939f9f53d8e1aa4aaa6a6?recursive=1",
+          "requested_at": "2026-12-09T09:19:29Z",
+          "status": 200,
+          "file": "responses/38425d70cba193dbdb30.json",
+          "sha256": "d461a2bcb7112154bcd639781d8362ca5334afa4478c55d94d5a7f8edca4df11",
+          "bytes": 1954,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4683",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "8256d9c5ecbc8030967939f9f53d8e1aa4aaa6a6",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "youbot_description/robots/youbot_sick.urdf.xacro",
+          "git_blob": "4c53ed2390c2ce532ef252181352d072ff7a0eb4",
+          "bytes": 2923
+        },
+        {
+          "path": "youbot_description/urdf/sensors/sick_tim240_laser.urdf.xacro",
+          "git_blob": "77c2ca6b0ec5b1c502a430b4eae49aa136c62a41",
+          "bytes": 3119
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "sickcoder/sickcoder": {
+      "repository": "sickCoder/sickCoder",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/sickCoder/sickCoder/commits/HEAD",
+          "requested_at": "2026-12-09T09:19:31Z",
+          "status": 200,
+          "file": "responses/8b44fdba8838acfe6cdf.json",
+          "sha256": "0c8eed5568baec64ec217dc60fb6b53bd79220ef1cc9792790a09f375f67d9cd",
+          "bytes": 5110,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4682",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/sickCoder/sickCoder/git/trees/14f082e6c7ceb44a60b451629676afac08db1e84?recursive=1",
+          "requested_at": "2026-12-09T09:19:32Z",
+          "status": 200,
+          "file": "responses/a7dd0b6e51a8d9a4c0f0.json",
+          "sha256": "62a255657b1899882c1e2b668b0f7ee275ac436670510ab38d4a659392d0456e",
+          "bytes": 405,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4681",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "14f082e6c7ceb44a60b451629676afac08db1e84",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "sickssens3/sickssens3": {
+      "repository": "SicksSens3/SicksSens3",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/SicksSens3/SicksSens3/commits/HEAD",
+          "requested_at": "2026-12-09T09:19:34Z",
+          "status": 200,
+          "file": "responses/c03e6af5f3c622e512f0.json",
+          "sha256": "fdfa2d9d0d2e3845d2db68a4b5a370ab76a153ba38e5190e7786215eb0e13680",
+          "bytes": 5101,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4680",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/SicksSens3/SicksSens3/git/trees/1aa59a2dd8a20b03e29a68ccc09ad94f390160d1?recursive=1",
+          "requested_at": "2026-12-09T09:19:35Z",
+          "status": 200,
+          "file": "responses/60027fbe32b7d9a0defc.json",
+          "sha256": "27c9cf82eb21a2ccc02e16173a7735665ad610fe141146fcb01a6439b7d0bf84",
+          "bytes": 408,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4679",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "1aa59a2dd8a20b03e29a68ccc09ad94f390160d1",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "clearpathrobotics/sick_safetyscanners_description": {
+      "repository": "clearpathrobotics/sick_safetyscanners_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/clearpathrobotics/sick_safetyscanners_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:19:37Z",
+          "status": 200,
+          "file": "responses/36f50f6e910c1c355ea3.json",
+          "sha256": "3b774bacf8bb4d9c24e6de01d99bbb56ecbba86e5e4642609c909f0fe4de5ec4",
+          "bytes": 19069,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4678",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/clearpathrobotics/sick_safetyscanners_description/git/trees/8318bff351002de152ad6fd085e4ceb31c96bb25?recursive=1",
+          "requested_at": "2026-12-09T09:19:39Z",
+          "status": 200,
+          "file": "responses/4e79c6796b185a3bb0a4.json",
+          "sha256": "7cdcaaca76e35aca1847dd4bfae4c743e53ab2e6ff001cb59d850a897d2c3c69",
+          "bytes": 3035,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4677",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "8318bff351002de152ad6fd085e4ceb31c96bb25",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 9,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/microscan3.stl",
+          "git_blob": "0ca86379c91600d9aa99b31373478a2a67444b21",
+          "bytes": 9407584
+        },
+        {
+          "path": "meshes/nanoscan3.stl",
+          "git_blob": "baa71bd19333ec09af8322eb8697cb7cc0bea6ee",
+          "bytes": 6082984
+        },
+        {
+          "path": "meshes/outdoorscan3.stl",
+          "git_blob": "23baa0328d6e98cf2712d08dd38493f8702a9388",
+          "bytes": 1874284
+        },
+        {
+          "path": "urdf/microscan3.urdf.xacro",
+          "git_blob": "ba3e228448ace3ec1ee7f47b1dd1037b23598133",
+          "bytes": 2627
+        },
+        {
+          "path": "urdf/nanoscan3.urdf.xacro",
+          "git_blob": "6f72b70d15ffbf0b932e92e218e780ef8eedd283",
+          "bytes": 2615
+        },
+        {
+          "path": "urdf/outdoorscan3.urdf.xacro",
+          "git_blob": "a5f604e0b2985734eaaa6d731c20dab205fb21d1",
+          "bytes": 2657
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "musicblocks-planet/sick-sun": {
+      "repository": "musicblocks-planet/sick-sun",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/musicblocks-planet/sick-sun/commits/HEAD",
+          "requested_at": "2026-12-09T09:19:41Z",
+          "status": 200,
+          "file": "responses/93227cef9416645425fc.json",
+          "sha256": "87be8416f5ae789f290e316387e5d0946c2f6949104e86faa554f69e758310f8",
+          "bytes": 5292,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4676",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/musicblocks-planet/sick-sun/git/trees/73b32c3aa0478604894823ef44d63ecd17020e69?recursive=1",
+          "requested_at": "2026-12-09T09:19:43Z",
+          "status": 200,
+          "file": "responses/2153d66957f69cb0867b.json",
+          "sha256": "97a290881a49b74c9c7b6d5c15c6702e60f90d34715d8a0af629b9c8527ac036",
+          "bytes": 892,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4675",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "73b32c3aa0478604894823ef44d63ecd17020e69",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "luv-sick/luv-sick": {
+      "repository": "luv-sick/luv-sick",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/luv-sick/luv-sick/commits/HEAD",
+          "requested_at": "2026-12-09T09:19:45Z",
+          "status": 200,
+          "file": "responses/f48c66f98ca6cf339324.json",
+          "sha256": "e9f85255562033ce878737ae62ca9ebadcaa8524c5de54d8376a98efbcfe1e6b",
+          "bytes": 4707,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4674",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/luv-sick/luv-sick/git/trees/6af4eee0ec699184cfcaddafac5c9afe0d468d03?recursive=1",
+          "requested_at": "2026-12-09T09:19:47Z",
+          "status": 200,
+          "file": "responses/5916a4b817c59f679747.json",
+          "sha256": "42cdc44bd25f8b2f70a3246fcdd7c1ac617894b670859ae6f1b5d22e5c441178",
+          "bytes": 400,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4673",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "6af4eee0ec699184cfcaddafac5c9afe0d468d03",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "sahodevroy/sickle-cell-disease-detection": {
+      "repository": "sahodeVroY/Sickle-Cell-Disease-Detection",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/sahodeVroY/Sickle-Cell-Disease-Detection/commits/HEAD",
+          "requested_at": "2026-12-09T09:19:49Z",
+          "status": 200,
+          "file": "responses/89038432ce48887467dd.json",
+          "sha256": "12276f618d7fd1ec8fc19478fa9699c14869a753758e0358833d98dee78ea335",
+          "bytes": 198053,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4672",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/sahodeVroY/Sickle-Cell-Disease-Detection/git/trees/b0048474879a89ea4e55996cc1791c4d0256892d?recursive=1",
+          "requested_at": "2026-12-09T09:19:58Z",
+          "status": 200,
+          "file": "responses/e35c715b7106bc6cab82.json",
+          "sha256": "0962cc8c3780e316f52f9d06abaf555ed85d99b89efd1773efb4dfceadffeca1",
+          "bytes": 566973,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4671",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "b0048474879a89ea4e55996cc1791c4d0256892d",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 2015,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "Extension 2/README.md",
+        "README.md"
+      ]
+    },
+    "robben-ve/sick_clv260-101_barcodescanner": {
+      "repository": "Robben-VE/SICK_CLV260-101_BarcodeScanner",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Robben-VE/SICK_CLV260-101_BarcodeScanner/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:05Z",
+          "status": 200,
+          "file": "responses/cbe5ad0f21ede475214f.json",
+          "sha256": "ca5ad3649edb122675aec393308e41cbf764cedb1d99e1d3c7a6006caa2c743e",
+          "bytes": 4769,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4670",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Robben-VE/SICK_CLV260-101_BarcodeScanner/git/trees/a4d4ab9cb73a7229bef2d1c684b09bfa72723741?recursive=1",
+          "requested_at": "2026-12-09T09:20:06Z",
+          "status": 200,
+          "file": "responses/32b7741af48b18ecd09b.json",
+          "sha256": "ad5ced18c2407569793d043bbc61451ab5de3302bd0a8be4064ab1a5dd24f28f",
+          "bytes": 17454,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4669",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "a4d4ab9cb73a7229bef2d1c684b09bfa72723741",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 46,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "tanmaycod/heart-disease-and-sickness-prediction": {
+      "repository": "tanmaycod/Heart-disease-and-sickness-prediction",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/tanmaycod/Heart-disease-and-sickness-prediction/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:08Z",
+          "status": 200,
+          "file": "responses/f5fbb6103a2243c70228.json",
+          "sha256": "471925c319683f8431b1a220aacb06a9441222d921cdbf7e94976b40136f3483",
+          "bytes": 153760,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4668",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/tanmaycod/Heart-disease-and-sickness-prediction/git/trees/73253f380d069ac0cd5de9c4573c47f7f00c6af2?recursive=1",
+          "requested_at": "2026-12-09T09:20:11Z",
+          "status": 200,
+          "file": "responses/815b8de76a20562db248.json",
+          "sha256": "fa13634acc4b12b13543ccee27501dd5c0790aee472127a898a95e02ca27e8b7",
+          "bytes": 8947,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4667",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "73253f380d069ac0cd5de9c4573c47f7f00c6af2",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 33,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "npaconsultant/the-revival-of-sick-msme": {
+      "repository": "npaconsultant/The-Revival-of-Sick-Msme",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/npaconsultant/The-Revival-of-Sick-Msme/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:13Z",
+          "status": 409,
+          "error": "{\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"409\"}",
+          "file": "responses/4061e98b784142b50403.json",
+          "sha256": "0ee7ecbdc5ea4744e325f2eac6e29ee99a41579cea52a07d7ecf6355cd805722",
+          "bytes": 133,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4666",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "status": "empty_repository"
+    },
+    "openbcl/hasenheide1-ledsa": {
+      "repository": "openbcl/hasenheide1-ledsa",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/openbcl/hasenheide1-ledsa/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:15Z",
+          "status": 200,
+          "file": "responses/c79b6c903f382959afb3.json",
+          "sha256": "93fe4edeb67e802e2ef43c622b80dd45d25db1a35a3f2e7ec8ac2a602a7dc9d2",
+          "bytes": 56055,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4665",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/openbcl/hasenheide1-ledsa/git/trees/caae68c5b3d3bcb43b02b9b6d7e14d6936b805b5?recursive=1",
+          "requested_at": "2026-12-09T09:20:17Z",
+          "status": 200,
+          "file": "responses/c68dbea5c74c796db443.json",
+          "sha256": "cab2d7ddd2c3edf230ffdf7c5662cf3871be698c3e11df90b06c0fc5f2d9be0d",
+          "bytes": 1417360,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4664",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "caae68c5b3d3bcb43b02b9b6d7e14d6936b805b5",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3669,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "2_Analysis/LEDSA/fireplot/LICENSE",
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "env/README.md",
+        "photo_handover/README.md"
+      ]
+    },
+    "openbcl/hasenheide2-ledsa": {
+      "repository": "openbcl/hasenheide2-ledsa",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/openbcl/hasenheide2-ledsa/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:27Z",
+          "status": 200,
+          "file": "responses/625e770fce96bac1867b.json",
+          "sha256": "cbd7de665c256ddad00bb0d28aaaf290113b98aab7c6b5e57ae41032bc45554d",
+          "bytes": 5503,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4663",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/openbcl/hasenheide2-ledsa/git/trees/fc65c7d0369f160239112fbb36c31b56fcc66fff?recursive=1",
+          "requested_at": "2026-12-09T09:20:29Z",
+          "status": 200,
+          "file": "responses/e4cf603281df771f7110.json",
+          "sha256": "b6eedd6f3aceef0e773973f5948f2095236a849186de2bf70a67adc5976115ab",
+          "bytes": 481665,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4662",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fc65c7d0369f160239112fbb36c31b56fcc66fff",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1221,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "2_Analysis/LEDSA/diagnose_messgrenze/README.md",
+        "2_Analysis/LEDSA/diagnose_sockel/README.md",
+        "2_Analysis/LEDSA/tools/README.md",
+        "README.md",
+        "env/README.md",
+        "photo_handover/README.md"
+      ]
+    },
+    "hrithikvish/rarbg-db-reader": {
+      "repository": "hrithikvish/rarbg-db-reader",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/hrithikvish/rarbg-db-reader/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:38Z",
+          "status": 200,
+          "file": "responses/d810d77357cb91c211a2.json",
+          "sha256": "63c0749875c149dc298e32376431618ae43446aae557825d0c87c4a6156fe98b",
+          "bytes": 5264,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4661",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/hrithikvish/rarbg-db-reader/git/trees/ebcfe6f379d3f299e45bb4c160c5e0a7815d8ee1?recursive=1",
+          "requested_at": "2026-12-09T09:20:39Z",
+          "status": 200,
+          "file": "responses/f59a905c3698a52f5d21.json",
+          "sha256": "f81e2cfbabfdc827d97ff3fae551aa54ebb8179d3c368a135f0f8c92fb2fc87c",
+          "bytes": 15966,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4660",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "ebcfe6f379d3f299e45bb4c160c5e0a7815d8ee1",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 35,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "karimmerhom/guc-portal-backend": {
+      "repository": "karimmerhom/GUC-Portal-backend",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/karimmerhom/GUC-Portal-backend/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:41Z",
+          "status": 200,
+          "file": "responses/f2099be0dacc9600536f.json",
+          "sha256": "590dd8f262323c51808d51dacc88789570e0c3027ba0133861eafce512681490",
+          "bytes": 256724,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4659",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/karimmerhom/GUC-Portal-backend/git/trees/f334fce6422ab971059c5280c9605d308f42fd08?recursive=1",
+          "requested_at": "2026-12-09T09:20:45Z",
+          "status": 200,
+          "file": "responses/7eef331df0ebdb80fcd7.json",
+          "sha256": "ecbdd1f49235beeddd971777e9f4a11a1ff218fb05baa27d569f9f12cad684b8",
+          "bytes": 13260,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4658",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "f334fce6422ab971059c5280c9605d308f42fd08",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 44,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "porijit-ayon/doctor-appointment-system": {
+      "repository": "Porijit-ayon/DOCTOR-APPOINTMENT-SYSTEM",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Porijit-ayon/DOCTOR-APPOINTMENT-SYSTEM/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:47Z",
+          "status": 200,
+          "file": "responses/1e20d85286397854a724.json",
+          "sha256": "4563dcc4db00fc87f23cbe4ec5fbeb143255ce0ffa9f7dfb9db6253045eb0416",
+          "bytes": 91848,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4657",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Porijit-ayon/DOCTOR-APPOINTMENT-SYSTEM/git/trees/4383200c1660298bd3be30b54f5b1c247dd0d010?recursive=1",
+          "requested_at": "2026-12-09T09:20:50Z",
+          "status": 200,
+          "file": "responses/c99237df40da8054b423.json",
+          "sha256": "336fcd7f68699ff15ec237e1dd13069376628f0485cd69c32cbed2441053c039",
+          "bytes": 3364,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4656",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4383200c1660298bd3be30b54f5b1c247dd0d010",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 13,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "jaityron/new-pac-wiki": {
+      "repository": "jaityron/new-pac-wiki",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/jaityron/new-pac-wiki/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:52Z",
+          "status": 200,
+          "file": "responses/7ffaff67683ab2c0e104.json",
+          "sha256": "d66c010eab16dedf347e03f8fa34a0bdfad916b026807a415a308cf145f320a1",
+          "bytes": 97147,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4655",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/jaityron/new-pac-wiki/git/trees/4cdd57206355dc4ff36c87538cc65b3dacf22d4c?recursive=1",
+          "requested_at": "2026-12-09T09:20:55Z",
+          "status": 200,
+          "file": "responses/17f06e8ea63151d3aadb.json",
+          "sha256": "973cc53f3244f6e3d544f7a5b1ca725f56113a1feb7c3488909e518c4d9a0dd3",
+          "bytes": 853,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4654",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4cdd57206355dc4ff36c87538cc65b3dacf22d4c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "chikitang/a": {
+      "repository": "chikitang/A",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/chikitang/A/commits/HEAD",
+          "requested_at": "2026-12-09T09:20:57Z",
+          "status": 200,
+          "file": "responses/862e717e97bfb68fcdc7.json",
+          "sha256": "dd4859cabe27d3fe3af335ac478b4d2401eb579242619d0c873f663a2c6ded4e",
+          "bytes": 4156,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4653",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/chikitang/A/git/trees/e3cd63d38965a4a7e7b68e705ec1d2c1fc294212?recursive=1",
+          "requested_at": "2026-12-09T09:20:58Z",
+          "status": 200,
+          "file": "responses/aad87251df68e8d775f8.json",
+          "sha256": "429acdeb43f3649fb152afbb8ebe66cb98a43293268fd8d135f0c30f54e07070",
+          "bytes": 391,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4652",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "e3cd63d38965a4a7e7b68e705ec1d2c1fc294212",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1303588,6 +1304363,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "SICK",
+        "query": "\"SICK\" urdf OR \"SICK\" mujoco OR \"SICK\" isaac OR \"SICK\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22SICK%22+urdf+OR+%22SICK%22+mujoco+OR+%22SICK%22+isaac+OR+%22SICK%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:19:22Z",
+            "status": 200,
+            "file": "responses/6a85581d02fee573af13.json",
+            "sha256": "8c5a5cc4f213e53aad278b788ed7f86c8730c03f3e58343b9e2d710ef5aaa2f4",
+            "bytes": 401659,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796807993",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1305384,6 +1306179,108 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "d6e0bcb5857ddfda5caef83269ba1bd4f1d125f9"
+      },
+      {
+        "repository": "yiyunevin/youbot-tim240-description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "8256d9c5ecbc8030967939f9f53d8e1aa4aaa6a6"
+      },
+      {
+        "repository": "sickCoder/sickCoder",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "14f082e6c7ceb44a60b451629676afac08db1e84"
+      },
+      {
+        "repository": "SicksSens3/SicksSens3",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "1aa59a2dd8a20b03e29a68ccc09ad94f390160d1"
+      },
+      {
+        "repository": "clearpathrobotics/sick_safetyscanners_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "8318bff351002de152ad6fd085e4ceb31c96bb25"
+      },
+      {
+        "repository": "musicblocks-planet/sick-sun",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "73b32c3aa0478604894823ef44d63ecd17020e69"
+      },
+      {
+        "repository": "luv-sick/luv-sick",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "6af4eee0ec699184cfcaddafac5c9afe0d468d03"
+      },
+      {
+        "repository": "sahodeVroY/Sickle-Cell-Disease-Detection",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "b0048474879a89ea4e55996cc1791c4d0256892d"
+      },
+      {
+        "repository": "Robben-VE/SICK_CLV260-101_BarcodeScanner",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "a4d4ab9cb73a7229bef2d1c684b09bfa72723741"
+      },
+      {
+        "repository": "tanmaycod/Heart-disease-and-sickness-prediction",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "73253f380d069ac0cd5de9c4573c47f7f00c6af2"
+      },
+      {
+        "repository": "npaconsultant/The-Revival-of-Sick-Msme",
+        "status": "empty_repository",
+        "geometry": false,
+        "pin": null
+      },
+      {
+        "repository": "openbcl/hasenheide1-ledsa",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "caae68c5b3d3bcb43b02b9b6d7e14d6936b805b5"
+      },
+      {
+        "repository": "openbcl/hasenheide2-ledsa",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "fc65c7d0369f160239112fbb36c31b56fcc66fff"
+      },
+      {
+        "repository": "hrithikvish/rarbg-db-reader",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "ebcfe6f379d3f299e45bb4c160c5e0a7815d8ee1"
+      },
+      {
+        "repository": "karimmerhom/GUC-Portal-backend",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "f334fce6422ab971059c5280c9605d308f42fd08"
+      },
+      {
+        "repository": "Porijit-ayon/DOCTOR-APPOINTMENT-SYSTEM",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "4383200c1660298bd3be30b54f5b1c247dd0d010"
+      },
+      {
+        "repository": "jaityron/new-pac-wiki",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "4cdd57206355dc4ff36c87538cc65b3dacf22d4c"
+      },
+      {
+        "repository": "chikitang/A",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "e3cd63d38965a4a7e7b68e705ec1d2c1fc294212"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
