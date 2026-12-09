@@ -1282160,6 +1282160,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Inxpect SPA",
+        "query": "\"Inxpect\" urdf OR \"Inxpect\" mujoco OR \"Inxpect\" isaac OR \"Inxpect\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Inxpect%22+urdf+OR+%22Inxpect%22+mujoco+OR+%22Inxpect%22+isaac+OR+%22Inxpect%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:44:56Z",
+            "status": 200,
+            "file": "responses/9fe6178b90f27d7a6a34.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796805930",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
