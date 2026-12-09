@@ -1316377,6 +1316377,50 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "iaayush04/mynachiketa-ai-resume-screening": {
+      "repository": "iaayush04/myNachiketa-AI-Resume-Screening",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/iaayush04/myNachiketa-AI-Resume-Screening/commits/HEAD",
+          "requested_at": "2026-12-09T09:39:31Z",
+          "status": 200,
+          "file": "responses/078a26a712b61f8f3e1f.json",
+          "sha256": "c777fd70e45d6d450a16741e27e8be717b2bcf1d84e7090efc5cb691d62639c6",
+          "bytes": 4061,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4489",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/iaayush04/myNachiketa-AI-Resume-Screening/git/trees/8b8afa6cce2e8d8bd3b187d387d9d8bd1030c908?recursive=1",
+          "requested_at": "2026-12-09T09:39:33Z",
+          "status": 200,
+          "file": "responses/91ec7da0518af51fc313.json",
+          "sha256": "9ace2cac45e2ad82b66bac37048cae9d286f967a3781ff6387a5469b57afc1c5",
+          "bytes": 17555,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4488",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "8b8afa6cce2e8d8bd3b187d387d9d8bd1030c908",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 56,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "frontend/README.md"
+      ]
     }
   },
   "candidates": [
@@ -1322623,6 +1322667,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Nachi",
+        "query": "\"Nachi\" urdf OR \"Nachi\" mujoco OR \"Nachi\" isaac OR \"Nachi\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Nachi%22+urdf+OR+%22Nachi%22+mujoco+OR+%22Nachi%22+isaac+OR+%22Nachi%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:39:30Z",
+            "status": 200,
+            "file": "responses/f17102ea8609f69c14f3.json",
+            "sha256": "5155d90d314ae676d084fb6060640e943db6fef80c63e9478e44241a70952bb2",
+            "bytes": 6409,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "25",
+              "x-ratelimit-reset": "1796809179",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1325055,6 +1325119,12 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "0fcd5f751c0591249069cf16a2146ef58c7c85bb"
+      },
+      {
+        "repository": "iaayush04/myNachiketa-AI-Resume-Screening",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "8b8afa6cce2e8d8bd3b187d387d9d8bd1030c908"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
