@@ -1281499,6 +1281499,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "杭州曦诺未来科技有限公司",
+        "query": "\"曦诺未来\" urdf OR \"曦诺未来\" mujoco OR \"曦诺未来\" isaac OR \"曦诺未来\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22%E6%9B%A6%E8%AF%BA%E6%9C%AA%E6%9D%A5%22+urdf+OR+%22%E6%9B%A6%E8%AF%BA%E6%9C%AA%E6%9D%A5%22+mujoco+OR+%22%E6%9B%A6%E8%AF%BA%E6%9C%AA%E6%9D%A5%22+isaac+OR+%22%E6%9B%A6%E8%AF%BA%E6%9C%AA%E6%9D%A5%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:32:47Z",
+            "status": 200,
+            "file": "responses/10588e43684aa733b5d4.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796805216",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
