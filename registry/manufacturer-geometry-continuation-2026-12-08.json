@@ -1289805,6 +1289805,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Noovelia",
+        "query": "\"Noovelia\" urdf OR \"Noovelia\" mujoco OR \"Noovelia\" isaac OR \"Noovelia\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Noovelia%22+urdf+OR+%22Noovelia%22+mujoco+OR+%22Noovelia%22+isaac+OR+%22Noovelia%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:59:23Z",
+            "status": 200,
+            "file": "responses/bd79e605fa4553a9252f.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796806787",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
