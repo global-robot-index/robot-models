@@ -1288788,6 +1288788,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "睿尔曼智能科技（北京）股份有限公司",
+        "query": "\"睿尔曼智能科技\" urdf OR \"睿尔曼智能科技\" mujoco OR \"睿尔曼智能科技\" isaac OR \"睿尔曼智能科技\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22%E7%9D%BF%E5%B0%94%E6%9B%BC%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%22+urdf+OR+%22%E7%9D%BF%E5%B0%94%E6%9B%BC%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%22+mujoco+OR+%22%E7%9D%BF%E5%B0%94%E6%9B%BC%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%22+isaac+OR+%22%E7%9D%BF%E5%B0%94%E6%9B%BC%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:52:12Z",
+            "status": 200,
+            "file": "responses/02fe36c7552ea5965739.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796806395",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
