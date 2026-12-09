@@ -1281058,7 +1281058,7 @@
   "steps": {
     "1_top40": "complete_with_api_limits",
     "2_community": "complete_top40_searches_with_limits",
-    "3_fuel": "needs_lead_review",
+    "3_fuel": "complete_openrobotics_pagination",
     "4_portals": "pending",
     "5_hf": "pending"
   },
@@ -1282253,7 +1282253,8 @@
             "outreach": null
           }
         ],
-        "status": "needs_identity_screen"
+        "status": "rejected_identity",
+        "disposition": "3DR Iris quadcopter, not Luminar Iris lidar."
       },
       {
         "model": {
@@ -1282288,8 +1282289,10 @@
             "outreach": null
           }
         ],
-        "status": "needs_identity_screen"
+        "status": "rejected_identity",
+        "disposition": "RoboCup sporting object, not Kofon reducer."
       }
-    ]
+    ],
+    "additional_entries": 590
   }
 }
