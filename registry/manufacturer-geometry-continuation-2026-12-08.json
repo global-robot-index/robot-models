@@ -1289510,6 +1289510,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Hai Robotics",
+        "query": "\"Hai Robotics\" urdf OR \"Hai Robotics\" mujoco OR \"Hai Robotics\" isaac OR \"Hai Robotics\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Hai+Robotics%22+urdf+OR+%22Hai+Robotics%22+mujoco+OR+%22Hai+Robotics%22+isaac+OR+%22Hai+Robotics%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:57:52Z",
+            "status": 200,
+            "file": "responses/93f167ce6756ea6a9d58.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796806724",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
