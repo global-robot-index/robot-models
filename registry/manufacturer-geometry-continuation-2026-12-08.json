@@ -1303079,6 +1303079,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Mammotion",
+        "query": "\"Mammotion\" urdf OR \"Mammotion\" mujoco OR \"Mammotion\" isaac OR \"Mammotion\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Mammotion%22+urdf+OR+%22Mammotion%22+mujoco+OR+%22Mammotion%22+isaac+OR+%22Mammotion%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:17:05Z",
+            "status": 200,
+            "file": "responses/60a602abee49557f8385.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796807846",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
