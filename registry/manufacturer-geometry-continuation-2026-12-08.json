@@ -1288728,6 +1288728,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "THK",
+        "query": "\"THK\" urdf OR \"THK\" mujoco OR \"THK\" isaac OR \"THK\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22THK%22+urdf+OR+%22THK%22+mujoco+OR+%22THK%22+isaac+OR+%22THK%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:51:44Z",
+            "status": 200,
+            "file": "responses/ebc9f07b941ce56404bf.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "25",
+              "x-ratelimit-reset": "1796806324",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
