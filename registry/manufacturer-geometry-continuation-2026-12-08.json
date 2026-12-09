@@ -1361778,6 +1361778,719 @@
         }
       ],
       "status": "empty_repository"
+    },
+    "fiveages-sim/robot-descriptions-unitree": {
+      "repository": "fiveages-sim/robot-descriptions-unitree",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/fiveages-sim/robot-descriptions-unitree/commits/HEAD",
+          "requested_at": "2026-12-09T10:36:59Z",
+          "status": 200,
+          "file": "responses/053df0c9f0ba1def20e2.json",
+          "sha256": "1c4a7bb473b68ac588255ada959719186f24f48402d5069d355539d9bc9e4014",
+          "bytes": 5532,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3832",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/fiveages-sim/robot-descriptions-unitree/git/trees/9948690a512fc607acf8d33816eaeaec98b6f5ed?recursive=1",
+          "requested_at": "2026-12-09T10:37:01Z",
+          "status": 200,
+          "file": "responses/45f7dd00b1ab1ff4cbdb.json",
+          "sha256": "be509275356c24c9f661f443c56b6ab66edb61be8ba0108fc6839cd3bfed0a1b",
+          "bytes": 58560,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3831",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9948690a512fc607acf8d33816eaeaec98b6f5ed",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 168,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "h2d_description/meshes/base_link.stl",
+          "git_blob": "44e88a7a91e91b90b966956ee579d8d4b4736f9a",
+          "bytes": 14374184
+        },
+        {
+          "path": "h2d_description/meshes/dex1_base_link.stl",
+          "git_blob": "36bd5096362394cfcc2fea809932588d7f0e98fd",
+          "bytes": 2824984
+        },
+        {
+          "path": "h2d_description/meshes/dex1_col_1.stl",
+          "git_blob": "7066aa69ca07ffc5ec9e4b6f7bc3fbbdeb589f0d",
+          "bytes": 75884
+        },
+        {
+          "path": "h2d_description/meshes/dex1_col_2.stl",
+          "git_blob": "fb49684490facc26bf2ad773ecec7cb50aec84c8",
+          "bytes": 72884
+        },
+        {
+          "path": "h2d_description/meshes/dex1_finger_link_1.stl",
+          "git_blob": "ab7c48af1d013ee2928d9afa4784c5b50eec275e",
+          "bytes": 313884
+        },
+        {
+          "path": "h2d_description/meshes/dex1_finger_link_2.stl",
+          "git_blob": "e3dda4bef646f27bf6692078c15fd62c389fcc2b",
+          "bytes": 313884
+        },
+        {
+          "path": "h2d_description/meshes/head_pitch_link.stl",
+          "git_blob": "5d1ff83635b2e6beb38f1de582953764df9b5abf",
+          "bytes": 84984
+        },
+        {
+          "path": "h2d_description/meshes/head_yaw_link.stl",
+          "git_blob": "31aada26b395726b29fe772e6f9a08dd0bb0032f",
+          "bytes": 766684
+        },
+        {
+          "path": "h2d_description/meshes/left_big_arm_yaw_link.stl",
+          "git_blob": "246882d7349181d6596981779d43b279e6b0c52b",
+          "bytes": 299184
+        },
+        {
+          "path": "h2d_description/meshes/left_elbow_link.stl",
+          "git_blob": "adb3627793689417d7f9946d5848876175eb771c",
+          "bytes": 473484
+        },
+        {
+          "path": "h2d_description/meshes/left_hand_link.stl",
+          "git_blob": "f652477f35fb010d6edb9ebba8e2179af603b4db",
+          "bytes": 753684
+        },
+        {
+          "path": "h2d_description/meshes/left_shoulder_pitch_link.stl",
+          "git_blob": "ca879490a83c020ddd89fbde48cfbef21eed92db",
+          "bytes": 284684
+        },
+        {
+          "path": "h2d_description/meshes/left_shoulder_roll_link.stl",
+          "git_blob": "35de9d72055e41565e999eca4a1e096346b8a660",
+          "bytes": 433884
+        },
+        {
+          "path": "h2d_description/meshes/left_small_arm_pitch_link.stl",
+          "git_blob": "cc0184ad10e055cec7f3068c7320daa725a6ebae",
+          "bytes": 35084
+        },
+        {
+          "path": "h2d_description/meshes/left_small_arm_roll_link.stl",
+          "git_blob": "de23f43724abb10ba57ed063979dd00485d7d93c",
+          "bytes": 147984
+        },
+        {
+          "path": "h2d_description/meshes/left_small_arm_yaw_link.stl",
+          "git_blob": "5de5a5e5190d7777ca97fa5ba9369b8dd599f1d8",
+          "bytes": 222984
+        },
+        {
+          "path": "h2d_description/meshes/left_wheel_roll_link.stl",
+          "git_blob": "86b4a06ae0c35e32961e724df3820fd2ff6dbf5e",
+          "bytes": 227884
+        },
+        {
+          "path": "h2d_description/meshes/pelvis_link.stl",
+          "git_blob": "86569b2fb6df81447551f009269e19fddd76fc7e",
+          "bytes": 5248984
+        },
+        {
+          "path": "h2d_description/meshes/right_big_arm_yaw_link.stl",
+          "git_blob": "d32e5c0845544e2ec6e0758460eb90b45aea9d8e",
+          "bytes": 376334
+        },
+        {
+          "path": "h2d_description/meshes/right_elbow_link.stl",
+          "git_blob": "67075a63a7f1e79360ec542641c63622f70438ce",
+          "bytes": 477684
+        },
+        {
+          "path": "h2d_description/meshes/right_hand_link.stl",
+          "git_blob": "ad283f5fba38368dceac3243ee7fafcfd1e1ef46",
+          "bytes": 754384
+        },
+        {
+          "path": "h2d_description/meshes/right_shoulder_pitch_link.stl",
+          "git_blob": "9e3a89ab398b668a575eef23ccf25681b7b7a115",
+          "bytes": 284884
+        },
+        {
+          "path": "h2d_description/meshes/right_shoulder_roll_link.stl",
+          "git_blob": "0f4f5ceda2d9e84ef10563ee5b750a6f3beab0f9",
+          "bytes": 433084
+        },
+        {
+          "path": "h2d_description/meshes/right_small_arm_pitch_link.stl",
+          "git_blob": "c172a1f32f1be2af3bbb7b5912599a3660f92b2f",
+          "bytes": 35084
+        },
+        {
+          "path": "h2d_description/meshes/right_small_arm_roll_link.stl",
+          "git_blob": "461a185d081e02957414ee98a405c31598cd68e9",
+          "bytes": 147284
+        },
+        {
+          "path": "h2d_description/meshes/right_small_arm_yaw_link.stl",
+          "git_blob": "627a9405ff520917d95f725adc55ad91e874441d",
+          "bytes": 269934
+        },
+        {
+          "path": "h2d_description/meshes/right_wheel_roll_link.stl",
+          "git_blob": "cafce731fda8968507cb17484892a8d65ddd7818",
+          "bytes": 227884
+        },
+        {
+          "path": "h2d_description/meshes/waist_heave_link.stl",
+          "git_blob": "d7e939806d75ac8ff84ed18b799940250a735013",
+          "bytes": 5041784
+        },
+        {
+          "path": "h2d_description/meshes/waist_pitch_link.stl",
+          "git_blob": "56236b94a6734f0d55835bf4dad239ed3894e279",
+          "bytes": 612484
+        },
+        {
+          "path": "h2d_description/xacro/component.xacro",
+          "git_blob": "0b5efd6dc63c5e2cbd54db7896573ef752a53190",
+          "bytes": 1626
+        },
+        {
+          "path": "h2d_description/xacro/components/arm.xacro",
+          "git_blob": "0646ce4b8201b7098cb49c6bc14c0b7e4aa6c465",
+          "bytes": 16368
+        },
+        {
+          "path": "h2d_description/xacro/components/body.xacro",
+          "git_blob": "a0a8149b890c81112d1055570b08531a41fece75",
+          "bytes": 2311
+        },
+        {
+          "path": "h2d_description/xacro/components/chassis.xacro",
+          "git_blob": "63bcc4e2f281f1361295bfc9302fb6c72503405f",
+          "bytes": 3814
+        },
+        {
+          "path": "h2d_description/xacro/components/head.xacro",
+          "git_blob": "6a7f9449986ba52a34b10cbfa661522f361bc709",
+          "bytes": 2309
+        },
+        {
+          "path": "h2d_description/xacro/robot.xacro",
+          "git_blob": "821ac674de048c83bb3851d06cec0aa18c42616e",
+          "bytes": 1080
+        },
+        {
+          "path": "h2d_description/xacro/ros2_control/robot.xacro",
+          "git_blob": "a6691db5a0694d2fbf0cd4e8292401d571281494",
+          "bytes": 3449
+        },
+        {
+          "path": "unitree_dex_description/meshes/dex1/base.glb",
+          "git_blob": "163b5a7475e060d65d2a9c29d33c4d7ea82d9c43",
+          "bytes": 2898092
+        },
+        {
+          "path": "unitree_dex_description/meshes/dex1/camera.glb",
+          "git_blob": "87cd55bcb4fafb39e3f73679980746c7aef7e364",
+          "bytes": 523904
+        },
+        {
+          "path": "unitree_dex_description/meshes/dex1/finger.glb",
+          "git_blob": "01709e881b7e5bb33e353b035de58b5bde1f214a",
+          "bytes": 191012
+        },
+        {
+          "path": "unitree_dex_description/meshes/dex1/finger_stand.glb",
+          "git_blob": "8abbf451716ff25bd2706e716e9fb5285e9a1976",
+          "bytes": 139824
+        },
+        {
+          "path": "unitree_dex_description/meshes/dex3/index_0.glb",
+          "git_blob": "5137930813a85767a36dd89beda0b687b01a7de8",
+          "bytes": 615236
+        },
+        {
+          "path": "unitree_dex_description/meshes/dex3/index_1.glb",
+          "git_blob": "7f3b91567ca37fab1db33613a13c9199ce26eb4c",
+          "bytes": 2483180
+        },
+        {
+          "path": "unitree_dex_description/meshes/dex3/palm_link.glb",
+          "git_blob": "0cbc9070fc612a883313ace2a967fabb27d303cf",
+          "bytes": 3441072
+        },
+        {
+          "path": "unitree_dex_description/meshes/dex3/thumb_0.glb",
+          "git_blob": "afd837d223e1f358e32f685a0e8dcbc328dfbfaf",
+          "bytes": 8844
+        },
+        {
+          "path": "unitree_dex_description/xacro/dex1.xacro",
+          "git_blob": "fd883f326184b3dad4bf71b2cdb956f2733a4fba",
+          "bytes": 6577
+        },
+        {
+          "path": "unitree_dex_description/xacro/dex3.xacro",
+          "git_blob": "db4eb71f97b59fe8e6af6abb1bd8d4824ebacbda",
+          "bytes": 12581
+        },
+        {
+          "path": "unitree_dex_description/xacro/robot.xacro",
+          "git_blob": "0234dd462e01abb11a45773f53a0f64b9243c390",
+          "bytes": 1855
+        },
+        {
+          "path": "unitree_dex_description/xacro/ros2_control/dex1.xacro",
+          "git_blob": "5899ff9715fd5c4f3f6bd76f3d279a299a0ef247",
+          "bytes": 1240
+        },
+        {
+          "path": "unitree_dex_description/xacro/ros2_control/dex3.xacro",
+          "git_blob": "334428ab72f44a39bc42969b3822565487b0d245",
+          "bytes": 1257
+        },
+        {
+          "path": "unitree_g1_description/meshes/arm/elbow.glb",
+          "git_blob": "22d69645bc246f14ea275b7f746686fc7f27eae6",
+          "bytes": 108920
+        },
+        {
+          "path": "unitree_g1_description/meshes/arm/hand.glb",
+          "git_blob": "73f996b63b1347b5dfb6a45e03c2423dfac0ffab",
+          "bytes": 3131104
+        },
+        {
+          "path": "unitree_g1_description/meshes/arm/shoulder_pitch.glb",
+          "git_blob": "edbe54309e902084d30f73aa34fc2af8f6b50aca",
+          "bytes": 221152
+        },
+        {
+          "path": "unitree_g1_description/meshes/arm/shoulder_roll.glb",
+          "git_blob": "71a04e697966e5c5f9349623814215fc372f72d2",
+          "bytes": 504152
+        },
+        {
+          "path": "unitree_g1_description/meshes/arm/shoulder_yaw.glb",
+          "git_blob": "6a9701196a5efc67967208a6319fa0920b19d11f",
+          "bytes": 311560
+        },
+        {
+          "path": "unitree_g1_description/meshes/arm/wrist_pitch.glb",
+          "git_blob": "8f840cf2f27f0232f395b36234b1dec434d02a0e",
+          "bytes": 98644
+        },
+        {
+          "path": "unitree_g1_description/meshes/arm/wrist_roll.glb",
+          "git_blob": "b11818e10604d625151bc252c4d3d0ab0b47c574",
+          "bytes": 408712
+        },
+        {
+          "path": "unitree_g1_description/meshes/arm/wrist_yaw.glb",
+          "git_blob": "4ab63f29b6aede6d20323e2502423ef0d9997a22",
+          "bytes": 378432
+        },
+        {
+          "path": "unitree_g1_description/meshes/body/head.glb",
+          "git_blob": "16b3a324eaa938926728baff3a04434fc8afddb7",
+          "bytes": 1167416
+        },
+        {
+          "path": "unitree_g1_description/meshes/body/logo.glb",
+          "git_blob": "7e9096912f3bad60a7da1184e092463a32979fec",
+          "bytes": 211288
+        },
+        {
+          "path": "unitree_g1_description/meshes/body/pelvis.glb",
+          "git_blob": "56e571635db8a48fa013ff3b2feb32969e128731",
+          "bytes": 3461400
+        },
+        {
+          "path": "unitree_g1_description/meshes/body/torso.glb",
+          "git_blob": "0b76e5769306240a136d58511f924fac66d80cfb",
+          "bytes": 2867736
+        },
+        {
+          "path": "unitree_g1_description/meshes/body/waist_roll.glb",
+          "git_blob": "8ba9949f61e47e9037e83dae758b802e4c7554c9",
+          "bytes": 91616
+        },
+        {
+          "path": "unitree_g1_description/meshes/body/waist_yaw.glb",
+          "git_blob": "dd1f36e17ce2298711b913d2ba03fda412808455",
+          "bytes": 635124
+        },
+        {
+          "path": "unitree_g1_description/meshes/hands/Dex3/index_0.glb",
+          "git_blob": "5137930813a85767a36dd89beda0b687b01a7de8",
+          "bytes": 615236
+        },
+        {
+          "path": "unitree_g1_description/meshes/hands/Dex3/index_1.glb",
+          "git_blob": "7f3b91567ca37fab1db33613a13c9199ce26eb4c",
+          "bytes": 2483180
+        },
+        {
+          "path": "unitree_g1_description/meshes/hands/Dex3/palm_link.glb",
+          "git_blob": "0cbc9070fc612a883313ace2a967fabb27d303cf",
+          "bytes": 3441072
+        },
+        {
+          "path": "unitree_g1_description/meshes/leg/ankle_pitch.glb",
+          "git_blob": "ee58989f8798c427f53b81fbbe2ec4185e5e3848",
+          "bytes": 78252
+        },
+        {
+          "path": "unitree_g1_description/meshes/leg/ankle_roll.glb",
+          "git_blob": "90e14a8d702a5aa9f4bc24456d9886dccd43cbf9",
+          "bytes": 833040
+        },
+        {
+          "path": "unitree_g1_description/meshes/leg/hip_pitch.glb",
+          "git_blob": "2876b3773d127508ad2e0d3808c219b05d9e1caa",
+          "bytes": 208020
+        },
+        {
+          "path": "unitree_g1_description/meshes/leg/hip_roll.glb",
+          "git_blob": "5a65c78e453f20368f163565daebe4487ff069f0",
+          "bytes": 169380
+        },
+        {
+          "path": "unitree_g1_description/meshes/leg/hip_yaw.glb",
+          "git_blob": "6c1752b0ddecb2dd281754455be3a18c528106bc",
+          "bytes": 353140
+        },
+        {
+          "path": "unitree_g1_description/meshes/leg/knee.glb",
+          "git_blob": "c3aa44d0c34aa76fb3e404f42712bf2f46eb8c90",
+          "bytes": 1112160
+        },
+        {
+          "path": "unitree_g1_description/xacro/arm.xacro",
+          "git_blob": "1b6534919521862137190514b87332bf3768b5ef",
+          "bytes": 8755
+        },
+        {
+          "path": "unitree_g1_description/xacro/body.xacro",
+          "git_blob": "e582764fa3f7a35bca8f9c527c7708fa0b592e81",
+          "bytes": 3102
+        },
+        {
+          "path": "unitree_g1_description/xacro/eefs.xacro",
+          "git_blob": "82fd90ffc717fd25c48b144e5f5838d30e35307f",
+          "bytes": 3904
+        },
+        {
+          "path": "unitree_g1_description/xacro/hand.xacro",
+          "git_blob": "151b5c300c9ce0b561ab729512aaf1b284ff611d",
+          "bytes": 432
+        },
+        {
+          "path": "unitree_g1_description/xacro/head.xacro",
+          "git_blob": "6ac722a389fbcbc95477918afa71b0817c599e72",
+          "bytes": 1057
+        },
+        {
+          "path": "unitree_g1_description/xacro/leg.xacro",
+          "git_blob": "917bd8a51564149b9e4e7ed35d1e420ce05dc007",
+          "bytes": 6658
+        },
+        {
+          "path": "unitree_g1_description/xacro/robot.xacro",
+          "git_blob": "50d08d423a024ecdc9740296e75c54007f94ec29",
+          "bytes": 1230
+        },
+        {
+          "path": "unitree_g1_description/xacro/ros2_control/arm_ros2_control.xacro",
+          "git_blob": "05b5061378220c1f2743d0f52dcf1b25fcff5bff",
+          "bytes": 1101
+        },
+        {
+          "path": "unitree_g1_description/xacro/ros2_control/robot.xacro",
+          "git_blob": "f3919f9a3030b3108150312517b937d195fe41e6",
+          "bytes": 810
+        },
+        {
+          "path": "unitree_g1_description/xacro/ros2_control/ros2_control.xacro",
+          "git_blob": "672c8691329f74925f0e56fe879a7560b4048007",
+          "bytes": 13979
+        },
+        {
+          "path": "unitree_g1_description/xacro/torso.xacro",
+          "git_blob": "43082e3c42f7eeca0e6aeba9caeca2b16d096349",
+          "bytes": 3656
+        },
+        {
+          "path": "unitree_g1d_description/meshes/agv_base.glb",
+          "git_blob": "54b60fed04305687aade240e2db3aac6542e0ac7",
+          "bytes": 14316532
+        },
+        {
+          "path": "unitree_g1d_description/meshes/lz_it_link.glb",
+          "git_blob": "94bd362dae6a159dd440c7428244b7b70d81a90c",
+          "bytes": 145324
+        },
+        {
+          "path": "unitree_g1d_description/meshes/lz_mt_link.glb",
+          "git_blob": "259efe15756520f206ec8686d8d465474f95f3b0",
+          "bytes": 85784
+        },
+        {
+          "path": "unitree_g1d_description/meshes/lz_ot_link.glb",
+          "git_blob": "627384cf261321ddfebb2aa8a8c2060f5c611103",
+          "bytes": 141152
+        },
+        {
+          "path": "unitree_g1d_description/meshes/pitching_link.glb",
+          "git_blob": "32b1d4858c22ea2e2ba08f55801bd310d9cfc428",
+          "bytes": 711796
+        },
+        {
+          "path": "unitree_g1d_description/meshes/yaw_link.glb",
+          "git_blob": "cadc2ea319415f4c84285f2616bdd73a19ffaaca",
+          "bytes": 1377492
+        },
+        {
+          "path": "unitree_g1d_description/xacro/component.xacro",
+          "git_blob": "a5ac0a6bcefe8ca664f6713c7902b1ef855f4f25",
+          "bytes": 1092
+        },
+        {
+          "path": "unitree_g1d_description/xacro/components/body.xacro",
+          "git_blob": "71107a0b4a7c0bec1fbee18195611c63fb0ab622",
+          "bytes": 840
+        },
+        {
+          "path": "unitree_g1d_description/xacro/components/chassis.xacro",
+          "git_blob": "fd5fb28161670bb17a01ca97844fa5fa294e13fa",
+          "bytes": 6882
+        },
+        {
+          "path": "unitree_g1d_description/xacro/components/lift.xacro",
+          "git_blob": "fbf06bed353bd8e1b060d5f2611ad4a8e84c3e1f",
+          "bytes": 4239
+        },
+        {
+          "path": "unitree_g1d_description/xacro/robot.xacro",
+          "git_blob": "b6a87105a67fe15843e31650a06aa1364aa57e84",
+          "bytes": 1848
+        },
+        {
+          "path": "unitree_g1d_description/xacro/ros2_control/robot.xacro",
+          "git_blob": "fa26e5f8e9e44a8abbf66e2d00ac05f015963d70",
+          "bytes": 3976
+        },
+        {
+          "path": "unitree_r1d_description/meshes/Left_Wheel_link.STL",
+          "git_blob": "a0d1f5942126a513f9b1b908c41b5318ff90d249",
+          "bytes": 470084
+        },
+        {
+          "path": "unitree_r1d_description/meshes/Right_Wheel_link.STL",
+          "git_blob": "a23f37206434e9aaa9e4961de873cf14e2cbfc3d",
+          "bytes": 470084
+        },
+        {
+          "path": "unitree_r1d_description/meshes/base_link.STL",
+          "git_blob": "1146359f1adae9e23fb4b1596f473e39b82f2be4",
+          "bytes": 4181384
+        },
+        {
+          "path": "unitree_r1d_description/meshes/front_left_caster_Roll_link.STL",
+          "git_blob": "c9f9d5c022cf4eceac5ed317deeb5f963c3aec0b",
+          "bytes": 294484
+        },
+        {
+          "path": "unitree_r1d_description/meshes/front_left_caster_Yaw_link.STL",
+          "git_blob": "276d47ec9b27d87b0ec910d004b71a96eb322967",
+          "bytes": 301384
+        },
+        {
+          "path": "unitree_r1d_description/meshes/front_right_caster_Roll_link.STL",
+          "git_blob": "46482da4190ab33d335855001495ead71d187ff5",
+          "bytes": 294484
+        },
+        {
+          "path": "unitree_r1d_description/meshes/front_right_caster_Yaw_link.STL",
+          "git_blob": "6adb24dee0c79a1349f9989eb846d8ce51a29174",
+          "bytes": 301384
+        },
+        {
+          "path": "unitree_r1d_description/meshes/head_pitch_Link.STL",
+          "git_blob": "3c371b007a8b49dfafab00aa6bce0b353126b3ca",
+          "bytes": 279084
+        },
+        {
+          "path": "unitree_r1d_description/meshes/head_yaw_Link.STL",
+          "git_blob": "c143b2608f8a6dbff58245baf5ff029d5ab1ef9e",
+          "bytes": 1122384
+        },
+        {
+          "path": "unitree_r1d_description/meshes/left_elbow_link.STL",
+          "git_blob": "b8a8a3a213d01609b71274c25a0e603d1227fa64",
+          "bytes": 373384
+        },
+        {
+          "path": "unitree_r1d_description/meshes/left_shoulder_pitch_Link.STL",
+          "git_blob": "3a6e2c51f936039c12a6aa16efdeabc6da88a929",
+          "bytes": 420084
+        },
+        {
+          "path": "unitree_r1d_description/meshes/left_shoulder_roll_link.STL",
+          "git_blob": "4761ec411b90a2386773f36cd7f2bfd073d995c4",
+          "bytes": 542884
+        },
+        {
+          "path": "unitree_r1d_description/meshes/left_shoulder_yaw_link.STL",
+          "git_blob": "6f9f6178b855e6be6cf4fcbe83faa970f1aecabc",
+          "bytes": 649584
+        },
+        {
+          "path": "unitree_r1d_description/meshes/left_wrist_pitch_link.STL",
+          "git_blob": "312635ad24fa6d51310a69343030e6c844f6fb2c",
+          "bytes": 42884
+        },
+        {
+          "path": "unitree_r1d_description/meshes/left_wrist_roll_link.STL",
+          "git_blob": "435b446ee0c760332ddb120c6735e7b9078291a6",
+          "bytes": 230184
+        },
+        {
+          "path": "unitree_r1d_description/meshes/left_wrist_yaw_link.STL",
+          "git_blob": "b55454ad33e614e9518ac35d6ec42bf46871f211",
+          "bytes": 939084
+        },
+        {
+          "path": "unitree_r1d_description/meshes/lift_mount_link.STL",
+          "git_blob": "bb1ca499b3b81059e32f6583351a94fad866811b",
+          "bytes": 12284
+        },
+        {
+          "path": "unitree_r1d_description/meshes/lift_stage1_link.STL",
+          "git_blob": "ee3a489432cec25319b98b05ce123587df5e314f",
+          "bytes": 28884
+        },
+        {
+          "path": "unitree_r1d_description/meshes/lift_stage2_link.STL",
+          "git_blob": "55e0d680fae52547b3d5d5fcdb7b205611c6f0b6",
+          "bytes": 69984
+        },
+        {
+          "path": "unitree_r1d_description/meshes/pelvis_link.STL",
+          "git_blob": "833ee3cbe1ec9ab3c0fb0f36e84b64e848d9a72a",
+          "bytes": 54084
+        },
+        {
+          "path": "unitree_r1d_description/meshes/rear_left_caster_Roll_link.STL",
+          "git_blob": "2af9d206b65bcfe0c6baa0f518911285a215a319",
+          "bytes": 294484
+        },
+        {
+          "path": "unitree_r1d_description/meshes/rear_left_caster_Yaw_link.STL",
+          "git_blob": "23134bd1af9cbbf808c2f38fe341e3075ac7072d",
+          "bytes": 301384
+        },
+        {
+          "path": "unitree_r1d_description/meshes/rear_right_caster_Roll_link.STL",
+          "git_blob": "4ec33bd689155fca567035614b75e8a5b060dccc",
+          "bytes": 294484
+        },
+        {
+          "path": "unitree_r1d_description/meshes/rear_right_caster_Yaw_link.STL",
+          "git_blob": "c35cffe22e5c6ab67b719430e3cdab702654ab63",
+          "bytes": 301384
+        },
+        {
+          "path": "unitree_r1d_description/meshes/right_elbow_link.STL",
+          "git_blob": "e4812e1fbdcb8ffd3c54ebe0c3b95f3f8ccd1162",
+          "bytes": 365284
+        },
+        {
+          "path": "unitree_r1d_description/meshes/right_shoulder_pitch_Link.STL",
+          "git_blob": "1166694b81011fa8b1e0f620dab539792b07a461",
+          "bytes": 425184
+        },
+        {
+          "path": "unitree_r1d_description/meshes/right_shoulder_roll_link.STL",
+          "git_blob": "06d36de01ece39a9ee68608f95ce2e46581098fb",
+          "bytes": 535034
+        },
+        {
+          "path": "unitree_r1d_description/meshes/right_shoulder_yaw_link.STL",
+          "git_blob": "1f3553ba7eb2f046131387da4c2f948ff143d582",
+          "bytes": 643184
+        },
+        {
+          "path": "unitree_r1d_description/meshes/right_wrist_pitch_link.STL",
+          "git_blob": "d3f11b9045dc5a59846485f78fe8e7a5b65424cb",
+          "bytes": 42884
+        },
+        {
+          "path": "unitree_r1d_description/meshes/right_wrist_roll_link.STL",
+          "git_blob": "94a5b933c1c0b84373655e8bbf2e622f48cc5f88",
+          "bytes": 225584
+        },
+        {
+          "path": "unitree_r1d_description/meshes/right_wrist_yaw_link.STL",
+          "git_blob": "b55454ad33e614e9518ac35d6ec42bf46871f211",
+          "bytes": 939084
+        },
+        {
+          "path": "unitree_r1d_description/meshes/waist_yaw_link.STL",
+          "git_blob": "9ccc67b517e51ce1901be4d42be9f9c0adf65fc5",
+          "bytes": 2084784
+        },
+        {
+          "path": "unitree_r1d_description/xacro/component.xacro",
+          "git_blob": "a7583e18b53e8e5926d57fed6435b71717932805",
+          "bytes": 549
+        },
+        {
+          "path": "unitree_r1d_description/xacro/components/body.xacro",
+          "git_blob": "ecd855003d831921ce635e4143f243e02af40741",
+          "bytes": 17213
+        },
+        {
+          "path": "unitree_r1d_description/xacro/components/chassis.xacro",
+          "git_blob": "83b5ef85e9f75639d318e345e88113fcc90872de",
+          "bytes": 12582
+        },
+        {
+          "path": "unitree_r1d_description/xacro/robot.xacro",
+          "git_blob": "8dbd49de7ce4b162e478708255439e94ccb6a3a5",
+          "bytes": 715
+        },
+        {
+          "path": "unitree_r1d_description/xacro/ros2_control/robot.xacro",
+          "git_blob": "f7654a29cbdeb6d5b993f228368182540918fb41",
+          "bytes": 6099
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "h2d_description/README.md",
+        "unitree_dex_description/README.md",
+        "unitree_g1_description/README.md",
+        "unitree_g1d_description/README.md",
+        "unitree_r1d_description/README.md"
+      ]
     }
   },
   "candidates": [
@@ -1368691,6 +1369404,26 @@
             "rate": {
               "x-ratelimit-limit": "30",
               "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796812668",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
+      },
+      {
+        "manufacturer": "Unitree Robotics",
+        "query": "\"Unitree Robotics\" urdf OR \"Unitree Robotics\" mujoco OR \"Unitree Robotics\" isaac OR \"Unitree Robotics\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Unitree+Robotics%22+urdf+OR+%22Unitree+Robotics%22+mujoco+OR+%22Unitree+Robotics%22+isaac+OR+%22Unitree+Robotics%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T10:36:58Z",
+            "status": 200,
+            "file": "responses/5558c99c8189e0d645c7.json",
+            "sha256": "3df7f6267da5ef37e20e601022c2dcd5c8550e0ec5c45fe9098f17ea32c4f753",
+            "bytes": 6266,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
               "x-ratelimit-reset": "1796812668",
               "x-ratelimit-resource": "search"
             }
@@ -1376780,6 +1377513,12 @@
         "status": "empty_repository",
         "geometry": false,
         "pin": null
+      },
+      {
+        "repository": "fiveages-sim/robot-descriptions-unitree",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "9948690a512fc607acf8d33816eaeaec98b6f5ed"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
