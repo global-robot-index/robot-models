@@ -1320462,6 +1320462,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Galbot",
+        "query": "\"Galbot\" urdf OR \"Galbot\" mujoco OR \"Galbot\" isaac OR \"Galbot\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Galbot%22+urdf+OR+%22Galbot%22+mujoco+OR+%22Galbot%22+isaac+OR+%22Galbot%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:35:24Z",
+            "status": 200,
+            "file": "responses/3d96440922f7d4a84789.json",
+            "sha256": "2ac2d06b4383703e97b4c52f1282a111ee9990343b6a2b2881a87710485b1ec8",
+            "bytes": 25598,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796808985",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1322810,6 +1322830,30 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "b49a21133144bb4e0232d414d5e5431ef1527df1"
+      },
+      {
+        "repository": "GalaxyGeneralRobotics/galbot_one_golf_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "2d496b053f0d4e9e2688f59fac66022f447226be"
+      },
+      {
+        "repository": "GalaxyGeneralRobotics/galbot_s1_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "cb758e557a880c70260c7883207334aed2aa3c65"
+      },
+      {
+        "repository": "fiveages-sim/robot-descriptions-galbot",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "1f26fb75e3db238c7752c865c9d8b10873297c62"
+      },
+      {
+        "repository": "zhangningboo/galbot_one_golf_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "121f9f62bbcf7ffc293191a044532ca8c6594554"
       },
       {
         "repository": "GalaxyGeneralRobotics/galbot_one_golf_description",
