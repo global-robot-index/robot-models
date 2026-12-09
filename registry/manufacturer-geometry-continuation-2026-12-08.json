@@ -1286781,6 +1286781,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Hangzhou Hangmo Robot Co., Ltd.",
+        "query": "\"Hangmo Robot\" urdf OR \"Hangmo Robot\" mujoco OR \"Hangmo Robot\" isaac OR \"Hangmo Robot\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Hangmo+Robot%22+urdf+OR+%22Hangmo+Robot%22+mujoco+OR+%22Hangmo+Robot%22+isaac+OR+%22Hangmo+Robot%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:49:51Z",
+            "status": 200,
+            "file": "responses/6a695c8a27eb15136899.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796806252",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
