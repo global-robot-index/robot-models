@@ -1314636,6 +1314636,1332 @@
         "README.md",
         "docker/README.md"
       ]
+    },
+    "hyundai-robotics/hdr_description": {
+      "repository": "hyundai-robotics/hdr_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/hyundai-robotics/hdr_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:36:46Z",
+          "status": 200,
+          "file": "responses/a30ef64255109aa66b77.json",
+          "sha256": "6310aa32270f473d342280b076df1768f0ca4296866e10fceabd3f19c267c901",
+          "bytes": 394678,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4501",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/hyundai-robotics/hdr_description/git/trees/8512ee3a110e9e75967d3e1fda8477d0ba6fcd05?recursive=1",
+          "requested_at": "2026-12-09T09:36:53Z",
+          "status": 200,
+          "file": "responses/fd214dbcb362c5b336ed.json",
+          "sha256": "994710deec07ceaab6f2ff0c8c64836c20d721cfb31c4d9cf1c0005d9c0667b3",
+          "bytes": 88053,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4500",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "8512ee3a110e9e75967d3e1fda8477d0ba6fcd05",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 266,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "examples/hdf7_9_onrobot_rg2.urdf.xacro",
+          "git_blob": "a95553b608b9032ea4fcf84b6977ba1134d78758",
+          "bytes": 5052
+        },
+        {
+          "path": "examples/hdf7_9_onrobot_rg6.urdf.xacro",
+          "git_blob": "e2245ce964cc10ca5b213bc0b0759b615ac99db5",
+          "bytes": 5238
+        },
+        {
+          "path": "examples/hdf7_9_robotiq_2f_140.urdf.xacro",
+          "git_blob": "25ca729eeaf4620fa1b054be90a5a95d0e9ae7f0",
+          "bytes": 5455
+        },
+        {
+          "path": "examples/hdf7_9_robotiq_2f_85.urdf.xacro",
+          "git_blob": "b1b8b0ac6282d0b8ff7c09ce725fddc27c9059e3",
+          "bytes": 5515
+        },
+        {
+          "path": "meshes/robots/ha006b/collision/arm.stl",
+          "git_blob": "d3701e849f81a835fce6a1591477e6098c595433",
+          "bytes": 98384
+        },
+        {
+          "path": "meshes/robots/ha006b/collision/base_body.stl",
+          "git_blob": "0c27a8924cf64b933a0413a3365d20046f7aaff0",
+          "bytes": 35984
+        },
+        {
+          "path": "meshes/robots/ha006b/collision/flange.stl",
+          "git_blob": "73e5042c41cb229ae3f75f0cea6572ce2710159b",
+          "bytes": 20334
+        },
+        {
+          "path": "meshes/robots/ha006b/collision/lower_frame.stl",
+          "git_blob": "6215caa07c8496b42720b42b5fffa6c17abd621d",
+          "bytes": 77634
+        },
+        {
+          "path": "meshes/robots/ha006b/collision/motor_s.stl",
+          "git_blob": "fa16638db6fcc698f9830915d6efa836187e6787",
+          "bytes": 27084
+        },
+        {
+          "path": "meshes/robots/ha006b/collision/motor_v_r2.stl",
+          "git_blob": "fa67f332b886b28868ce2ea3f3dcb3453746abdb",
+          "bytes": 27984
+        },
+        {
+          "path": "meshes/robots/ha006b/collision/upper_frame.stl",
+          "git_blob": "558eb92b68abc937219baa877cbdf87deec2fd91",
+          "bytes": 63084
+        },
+        {
+          "path": "meshes/robots/ha006b/collision/wrist_body.stl",
+          "git_blob": "e046336e14efa90419fbb8e4570efffcf97a9274",
+          "bytes": 63484
+        },
+        {
+          "path": "meshes/robots/ha006b/collision/wrist_holder.stl",
+          "git_blob": "5c04b081f54f955865e97b01d1cbf38cad28aa92",
+          "bytes": 92334
+        },
+        {
+          "path": "meshes/robots/ha006b/visual/arm.stl",
+          "git_blob": "fdd88e01205bbfccc09b1c7f73670bfcd80c31da",
+          "bytes": 393384
+        },
+        {
+          "path": "meshes/robots/ha006b/visual/base_body.stl",
+          "git_blob": "dbecdd12c557000cfd00bfaa31244b7a8b3abaab",
+          "bytes": 143684
+        },
+        {
+          "path": "meshes/robots/ha006b/visual/flange.stl",
+          "git_blob": "f272f2df0dcea0e57a736ff2b610532ec7ea6856",
+          "bytes": 40634
+        },
+        {
+          "path": "meshes/robots/ha006b/visual/lower_frame.stl",
+          "git_blob": "54e28c86e865f2b20248d04f13957b6174da7a90",
+          "bytes": 310534
+        },
+        {
+          "path": "meshes/robots/ha006b/visual/motor_s.stl",
+          "git_blob": "121a29278fa4e8a6665b8babcfb1948a61479690",
+          "bytes": 133884
+        },
+        {
+          "path": "meshes/robots/ha006b/visual/motor_v_r2.stl",
+          "git_blob": "482b94c20701774a974a2ab749c0dc1ec60efe09",
+          "bytes": 69084
+        },
+        {
+          "path": "meshes/robots/ha006b/visual/upper_frame.stl",
+          "git_blob": "eb5cc535d46005e6d4fcc14401af2128b30684cd",
+          "bytes": 280184
+        },
+        {
+          "path": "meshes/robots/ha006b/visual/wrist_body.stl",
+          "git_blob": "39dd456349247d974b447f554dceaf4e5d4f363b",
+          "bytes": 141084
+        },
+        {
+          "path": "meshes/robots/ha006b/visual/wrist_holder.stl",
+          "git_blob": "a93e9a17f21b2b7dfe2df09f9b89ac3ad499837c",
+          "bytes": 228234
+        },
+        {
+          "path": "meshes/robots/hdf7_9/collision/arm.stl",
+          "git_blob": "d7cf1f6b1132addfdf4260620289c0a6c18b994c",
+          "bytes": 40684
+        },
+        {
+          "path": "meshes/robots/hdf7_9/collision/base_body.stl",
+          "git_blob": "6c53ea240394dc33f800654e36484f64450a1db1",
+          "bytes": 12584
+        },
+        {
+          "path": "meshes/robots/hdf7_9/collision/flange.stl",
+          "git_blob": "d7ce0f752007f08acbbeb4a97365232a0a4fbd62",
+          "bytes": 5084
+        },
+        {
+          "path": "meshes/robots/hdf7_9/collision/lower_frame.stl",
+          "git_blob": "2f12b968d0f72431a2529b853f33b03415cdb93f",
+          "bytes": 53684
+        },
+        {
+          "path": "meshes/robots/hdf7_9/collision/upper_frame.stl",
+          "git_blob": "99025601de2fe2405b9e85a08059ddf9a0dc0b68",
+          "bytes": 67184
+        },
+        {
+          "path": "meshes/robots/hdf7_9/collision/wrist_body.stl",
+          "git_blob": "36ea8551aaefa29b8b2f489b0402b57bb042abb6",
+          "bytes": 71584
+        },
+        {
+          "path": "meshes/robots/hdf7_9/collision/wrist_holder.stl",
+          "git_blob": "d5c23591fef18dc2c498ccd0e9c6a87a5d061a66",
+          "bytes": 55084
+        },
+        {
+          "path": "meshes/robots/hdf7_9/visual/arm.stl",
+          "git_blob": "7b5cd643ecbefe192284846da828f850cf79d38e",
+          "bytes": 325484
+        },
+        {
+          "path": "meshes/robots/hdf7_9/visual/base_body.stl",
+          "git_blob": "6ddef1b8e3a638da1dceedff08303fce1fffccff",
+          "bytes": 50384
+        },
+        {
+          "path": "meshes/robots/hdf7_9/visual/flange.stl",
+          "git_blob": "262f0fa977decad2d6c39a8b53a068d8732337cb",
+          "bytes": 40484
+        },
+        {
+          "path": "meshes/robots/hdf7_9/visual/lower_frame.stl",
+          "git_blob": "ca69a5d9716bbdea7ec3f893e23aed5bd85f7a13",
+          "bytes": 428984
+        },
+        {
+          "path": "meshes/robots/hdf7_9/visual/upper_frame.stl",
+          "git_blob": "b6ebcf522e718e15a3708f33fd760c29cceb9712",
+          "bytes": 537384
+        },
+        {
+          "path": "meshes/robots/hdf7_9/visual/wrist_body.stl",
+          "git_blob": "cf258d12ce0e8d171c3a820d1f676f43ad2154c5",
+          "bytes": 572384
+        },
+        {
+          "path": "meshes/robots/hdf7_9/visual/wrist_holder.stl",
+          "git_blob": "511671a8d6f47bc5e3921cb84872dee2c2d674b9",
+          "bytes": 170384
+        },
+        {
+          "path": "meshes/robots/hdf8_8/collision/arm.stl",
+          "git_blob": "3d70ddfe38f191582e2f39986c0d9c8929d8640e",
+          "bytes": 53584
+        },
+        {
+          "path": "meshes/robots/hdf8_8/collision/base_body.stl",
+          "git_blob": "3fd510732678b973c0b0b71fda6174f42579e26f",
+          "bytes": 15684
+        },
+        {
+          "path": "meshes/robots/hdf8_8/collision/flange.stl",
+          "git_blob": "94f297d3d47aeca5f0579ce3316192881c55426f",
+          "bytes": 8484
+        },
+        {
+          "path": "meshes/robots/hdf8_8/collision/lower_frame.stl",
+          "git_blob": "2ef7fe97bb373e7fa7645f4f4dfbbfe3e4c1acee",
+          "bytes": 26484
+        },
+        {
+          "path": "meshes/robots/hdf8_8/collision/upper_frame.stl",
+          "git_blob": "8e63cd7de27f008c593b56e3249f0fce92101226",
+          "bytes": 64684
+        },
+        {
+          "path": "meshes/robots/hdf8_8/collision/wrist_body.stl",
+          "git_blob": "31d8d0c1df4b05c2557aa7b966a4333ff960c6a7",
+          "bytes": 61584
+        },
+        {
+          "path": "meshes/robots/hdf8_8/collision/wrist_holder.stl",
+          "git_blob": "426492cef1a65120bc5f28721221181d799a6f98",
+          "bytes": 73684
+        },
+        {
+          "path": "meshes/robots/hdf8_8/visual/arm.stl",
+          "git_blob": "a52fe945cddd838c6eef02bb9b8c95d346bcb4db",
+          "bytes": 428384
+        },
+        {
+          "path": "meshes/robots/hdf8_8/visual/base_body.stl",
+          "git_blob": "a3a5df30bd61bcbe199bc8010513623e3fd095ce",
+          "bytes": 78584
+        },
+        {
+          "path": "meshes/robots/hdf8_8/visual/flange.stl",
+          "git_blob": "3343582d95382ace75c34b31fc529ed357612c9b",
+          "bytes": 67584
+        },
+        {
+          "path": "meshes/robots/hdf8_8/visual/lower_frame.stl",
+          "git_blob": "de4af0b0807699d0686c14cf3d11d7c894cd940b",
+          "bytes": 132484
+        },
+        {
+          "path": "meshes/robots/hdf8_8/visual/upper_frame.stl",
+          "git_blob": "6ab571779132d60bf8439b672ae0281b28b9f809",
+          "bytes": 517184
+        },
+        {
+          "path": "meshes/robots/hdf8_8/visual/wrist_body.stl",
+          "git_blob": "c873b12bb5b0cafbdc81144a27a41430ec49881d",
+          "bytes": 492384
+        },
+        {
+          "path": "meshes/robots/hdf8_8/visual/wrist_holder.stl",
+          "git_blob": "ad95358cfee29722fe67e1bed5fc0357543d60b2",
+          "bytes": 184284
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/arm.stl",
+          "git_blob": "0d95b4ced492aae7c7f1e3d954cefedd379e936c",
+          "bytes": 27084
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/base_body.stl",
+          "git_blob": "94f2457c6c0f972b6cb1a43c384d02e9111feb5e",
+          "bytes": 12884
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/flange.stl",
+          "git_blob": "ba0c8265ecab4e1067d0ffc612b5b2698e8be748",
+          "bytes": 11584
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/lower_frame.stl",
+          "git_blob": "711b4168935b3bf458345a908915b1c765aafd13",
+          "bytes": 32584
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/motor_h.stl",
+          "git_blob": "69ec9fdb54a461347827a6f12ce04eb19381c7cc",
+          "bytes": 3984
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/motor_s.stl",
+          "git_blob": "e242fb8ce74d4c7f61fa6579ad08012e45cd18d4",
+          "bytes": 3984
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/motor_v.stl",
+          "git_blob": "a03d6206f70c6cfbe0ad866e28ee635c766590f7",
+          "bytes": 1284
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/upper_frame.stl",
+          "git_blob": "dad7d722b24e3150a2aaefdd63f277615eda4a60",
+          "bytes": 14384
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/wrist_body.stl",
+          "git_blob": "3929cc32a1c4b64f12a3d21e06ecf92d26e7ed85",
+          "bytes": 39184
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/collision/wrist_holder.stl",
+          "git_blob": "c93db73fe72729dc81b20fcd2a27377f1c3ba8e7",
+          "bytes": 25384
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/add_pipe.stl",
+          "git_blob": "124403d90d4004833022135e8d7d216e90b1f0b4",
+          "bytes": 231084
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/arm.stl",
+          "git_blob": "19beb38620c483d729b1709b3f61216e967cc572",
+          "bytes": 1730684
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/base_body.stl",
+          "git_blob": "b36060bf3a242a9150cfe7275b3248cf009d3bdf",
+          "bytes": 823784
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/flange.stl",
+          "git_blob": "b6b460b35edb57258c1c3da638ca4571c6c155a7",
+          "bytes": 486584
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/lower_frame.stl",
+          "git_blob": "ed768d4d9fa003ef675cce0fe5b61192550053ab",
+          "bytes": 2085584
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/motor_h.stl",
+          "git_blob": "9c7ccb8446ff802382130223ab9a3e272dd2942a",
+          "bytes": 19884
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/motor_s.stl",
+          "git_blob": "b09e497abae2117702cc7bacb6abdaf900c5a6a7",
+          "bytes": 19884
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/motor_v.stl",
+          "git_blob": "34c4cbec32363aa4671c67d46f6e3a58b9393f7d",
+          "bytes": 4884
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/upper_frame.stl",
+          "git_blob": "6066be13ebcf20123774d1de451cbc0c806fc26d",
+          "bytes": 1831684
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/wrist_body.stl",
+          "git_blob": "c8ad7396efbd5b5f752b34ff09766f99ddcbfb37",
+          "bytes": 775184
+        },
+        {
+          "path": "meshes/robots/hdr10l_19/visual/wrist_holder.stl",
+          "git_blob": "5115dbc7072c02eaa012b978bae6f123ec116e75",
+          "bytes": 1014784
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/arm.stl",
+          "git_blob": "84cb62d4db7c51b510f0fc1dce52b3068eb02875",
+          "bytes": 27184
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/base_body.stl",
+          "git_blob": "dfcd491a3d7a6eb3935d6e1ba561e8429e8cbf13",
+          "bytes": 16384
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/flange.stl",
+          "git_blob": "a05f16a84f1b21fb15ebf0494500c7b8b1902532",
+          "bytes": 19784
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/lower_frame.stl",
+          "git_blob": "257147deb6d046c6a35ad7bc936c3ecc03278306",
+          "bytes": 32534
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/motor_h.stl",
+          "git_blob": "ef1af1c7923f5e9c934e965caeb1bdc238468bb1",
+          "bytes": 2084
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/motor_s.stl",
+          "git_blob": "232f74ae10f2deebf1f8c15b932694b6aa9b16a0",
+          "bytes": 1984
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/motor_v.stl",
+          "git_blob": "ec38b546e52dfbb7d61ca356aec99ba23eff3810",
+          "bytes": 1984
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/upper_frame.stl",
+          "git_blob": "82599ae54fb8b7b00387b2a7eacb8c84f20a9091",
+          "bytes": 14484
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/wrist_body.stl",
+          "git_blob": "b57793926e8f56e04ef50e22690b8dc70f3e349d",
+          "bytes": 214984
+        },
+        {
+          "path": "meshes/robots/hdr20_17/collision/wrist_holder.stl",
+          "git_blob": "03b2c85cc7d7eac28d25f5a59f2b68b58d851987",
+          "bytes": 64884
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/arm.stl",
+          "git_blob": "1f7cfe84f34d45d24d6874515c0b8fb8e7ab7220",
+          "bytes": 424284
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/base_body.stl",
+          "git_blob": "cb29db31e04159062120f27f94aa9070d3426c69",
+          "bytes": 204284
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/flange.stl",
+          "git_blob": "68dc9ad071bb855311518b0c4a654d9237dbc692",
+          "bytes": 247784
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/lower_frame.stl",
+          "git_blob": "176075a532141a1a7f7d8a032d50cb0ddb7aeb80",
+          "bytes": 521534
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/motor_h.stl",
+          "git_blob": "ef1af1c7923f5e9c934e965caeb1bdc238468bb1",
+          "bytes": 2084
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/motor_s.stl",
+          "git_blob": "8c2079c288d8381401dbbdcc74030956f7cc4270",
+          "bytes": 3984
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/motor_v.stl",
+          "git_blob": "554670df0f98fb6d989dacd8bede3ce7b3794e88",
+          "bytes": 4884
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/upper_frame.stl",
+          "git_blob": "68aa7fd291bed68868695baf2b0753def0b0bb7c",
+          "bytes": 401984
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/wrist_body.stl",
+          "git_blob": "5441d1ef6596dc70482aa5a2d77d116a390baeec",
+          "bytes": 518684
+        },
+        {
+          "path": "meshes/robots/hdr20_17/visual/wrist_holder.stl",
+          "git_blob": "da460bb806f1ea8a37bb65dcee6ff5ba33e761da",
+          "bytes": 405884
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/arm.stl",
+          "git_blob": "9dd663bce7cb17225d60efb6fc1d0a4eacc3bc0a",
+          "bytes": 96534
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/b_shaft.stl",
+          "git_blob": "3d3859f6efbc5b22b48ac98d3566f3251fdc5ef5",
+          "bytes": 11284
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/b_tube.stl",
+          "git_blob": "9bc547b8e410b3de260b68de2074dba7f0dabede",
+          "bytes": 18784
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/base_body.stl",
+          "git_blob": "1ccbd92b2029345f28d825a8e0e442f84ffb1e41",
+          "bytes": 49284
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/flange.stl",
+          "git_blob": "b4d216c353e7dc6a71d8e79c1d743953f4f0eb5e",
+          "bytes": 6384
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/lower_frame.stl",
+          "git_blob": "33cf710139508319183e1835d78b9315c5e2ed7b",
+          "bytes": 62484
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/motor_r2.stl",
+          "git_blob": "3bb1876c4075be7b41dcbb8aa8b3a83b2009f080",
+          "bytes": 14384
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/motor_s.stl",
+          "git_blob": "632a3279364f59abd41e618aa65a4283b55c1a19",
+          "bytes": 8284
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/upper_frame.stl",
+          "git_blob": "818c34ac4c952f53c73df855d6873efd7b092409",
+          "bytes": 61084
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/wrist_body.stl",
+          "git_blob": "5fc9a843ad123a22414af3335cf0c7d73bc26bd6",
+          "bytes": 44884
+        },
+        {
+          "path": "meshes/robots/hdr220_26/collision/wrist_holder.stl",
+          "git_blob": "c318750a77c4166fde360021e71f6d8fc79e7652",
+          "bytes": 78984
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/arm.stl",
+          "git_blob": "5a2dc6d5132f3ee0462db6dcea7c1256e76d7f09",
+          "bytes": 321584
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/b_shaft.stl",
+          "git_blob": "00de37d9f1dcca3f0cce4a3960349d62494119f9",
+          "bytes": 179584
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/b_tube.stl",
+          "git_blob": "3d1d37886ff30ac7c23ce6c960e5c57faa5b03e8",
+          "bytes": 234784
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/base_body.stl",
+          "git_blob": "f1db7c5a3713d75d90f33fa948ca7208e8637f47",
+          "bytes": 164184
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/flange.stl",
+          "git_blob": "a4f2a43c201ba452c7f93877faf5471251f8b157",
+          "bytes": 31684
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/lower_frame.stl",
+          "git_blob": "6b72abf5333fb86e1b97ac7dd82ea48d8ecba170",
+          "bytes": 208284
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/motor_r2.stl",
+          "git_blob": "57d7d3ae10f07325e9d2855c75a4805ce9606f7b",
+          "bytes": 42084
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/motor_s.stl",
+          "git_blob": "5018473ced68a27eccada8657709d27ce3bf4ee9",
+          "bytes": 67184
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/upper_frame.stl",
+          "git_blob": "6cd26ecbb8d73d70629210c3e06ade2bbdd880c0",
+          "bytes": 203684
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/wrist_body.stl",
+          "git_blob": "bf92563f9206dbe2e5cad26db9bd24f489acf7c0",
+          "bytes": 149684
+        },
+        {
+          "path": "meshes/robots/hdr220_26/visual/wrist_holder.stl",
+          "git_blob": "8775ae3d9ed41b8704ca84541c11d13dbfbabd03",
+          "bytes": 263084
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/arm.stl",
+          "git_blob": "3c8380f0697a94656f638f9a5a802e6127471b1c",
+          "bytes": 44184
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/base_body.stl",
+          "git_blob": "3e439a4d0bc94dc3acfc7212424faee88038bef0",
+          "bytes": 15684
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/flange.stl",
+          "git_blob": "60a45a45767dd8835fcb5d495ce62adb641cd058",
+          "bytes": 20484
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/lower_frame.stl",
+          "git_blob": "ec85e239f3f3b0dfde329298160ce70c2b7e764c",
+          "bytes": 63084
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/motor_h.stl",
+          "git_blob": "e6c1fa3ad939835be7743e1b46a6e4ce0bcc1abc",
+          "bytes": 884
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/motor_s.stl",
+          "git_blob": "554ac603f1b308a38e1222aa33376b6f5894c6b9",
+          "bytes": 884
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/motor_v.stl",
+          "git_blob": "9db7325edff134fe6367039515f899108e9e5a7a",
+          "bytes": 1084
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/upper_frame.stl",
+          "git_blob": "4e0d8555409347fc43a4ac8adf1a08b524248906",
+          "bytes": 37584
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/wrist_body.stl",
+          "git_blob": "f8a2d5d70714355bb52ef5d9f35805451cc302a0",
+          "bytes": 31284
+        },
+        {
+          "path": "meshes/robots/hdr35_20/collision/wrist_holder.stl",
+          "git_blob": "35918d2cd9f473f150ceccb1502ddc0be5e3d098",
+          "bytes": 32384
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/arm.stl",
+          "git_blob": "69225f790c4b2f835960aef11e41ba434e1414ef",
+          "bytes": 352884
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/base_body.stl",
+          "git_blob": "2a3f2db5f588ad586f40c48efdf4f62e9cce4dea",
+          "bytes": 250384
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/flange.stl",
+          "git_blob": "b60cc8ce33cba80b0224faef9a305fb9fcfe8471",
+          "bytes": 81884
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/lower_frame.stl",
+          "git_blob": "d006b966ae8b0ebb1e220ce1eeed9461181c397e",
+          "bytes": 504584
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/motor_h.stl",
+          "git_blob": "04beb82181cb56ac4ed19e13d367a58026423305",
+          "bytes": 3484
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/motor_s.stl",
+          "git_blob": "c8cf9a154db073db635c8aa0c7b6fbd553bcef01",
+          "bytes": 3484
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/motor_v.stl",
+          "git_blob": "3cfd0f33106643bf2a056fdb68ee218441d85b06",
+          "bytes": 2084
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/upper_frame.stl",
+          "git_blob": "e60759bf33453f4a2d9193040e05e9d399848522",
+          "bytes": 600484
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/wrist_body.stl",
+          "git_blob": "e137ebb46a24903a28b5309bc5445b3f744e6fdc",
+          "bytes": 125184
+        },
+        {
+          "path": "meshes/robots/hdr35_20/visual/wrist_holder.stl",
+          "git_blob": "27d5b415e1616ffe7e39e0466848bccccba8f6de",
+          "bytes": 129384
+        },
+        {
+          "path": "meshes/robots/hdr50_22/collision/arm.stl",
+          "git_blob": "3a4c22a94ea06610cc79ca324c93f095172331d5",
+          "bytes": 91684
+        },
+        {
+          "path": "meshes/robots/hdr50_22/collision/base_body.stl",
+          "git_blob": "2a9053ada16775b8846f8af4c9a5cf22b2ae755e",
+          "bytes": 96084
+        },
+        {
+          "path": "meshes/robots/hdr50_22/collision/flange.stl",
+          "git_blob": "d77061cf56ba2dad20ead69e4aef57a259ca5cfb",
+          "bytes": 5284
+        },
+        {
+          "path": "meshes/robots/hdr50_22/collision/lower_frame.stl",
+          "git_blob": "addef30b5f3c8b6ffb9189cd4fd3b6cb28790f7e",
+          "bytes": 72284
+        },
+        {
+          "path": "meshes/robots/hdr50_22/collision/main_motor.stl",
+          "git_blob": "fb8fb648d3a8fdf90cc8662fbe6f8106cbac2227",
+          "bytes": 32884
+        },
+        {
+          "path": "meshes/robots/hdr50_22/collision/upper_frame.stl",
+          "git_blob": "28a9c20967e2e75ea107501314ae5b9e997ce1f7",
+          "bytes": 28084
+        },
+        {
+          "path": "meshes/robots/hdr50_22/collision/wrist_body.stl",
+          "git_blob": "0820120a05f6193eea7f66742b3e6be284321361",
+          "bytes": 34284
+        },
+        {
+          "path": "meshes/robots/hdr50_22/collision/wrist_holder.stl",
+          "git_blob": "4907bfa2ccab8ebf60b262051ce1e8a04436539b",
+          "bytes": 97984
+        },
+        {
+          "path": "meshes/robots/hdr50_22/collision/wrist_motor.stl",
+          "git_blob": "763556014aa3302e68935cd731cd49969942f9b4",
+          "bytes": 16834
+        },
+        {
+          "path": "meshes/robots/hdr50_22/visual/arm.stl",
+          "git_blob": "e0447dfc7fcece53b3f379f3d7db2d6c32093829",
+          "bytes": 716084
+        },
+        {
+          "path": "meshes/robots/hdr50_22/visual/base_body.stl",
+          "git_blob": "d23dc20455efa266bf93e7f5ebd21d02c88f98d5",
+          "bytes": 384184
+        },
+        {
+          "path": "meshes/robots/hdr50_22/visual/flange.stl",
+          "git_blob": "7dc99b1e164f4b2145a7d3cb7301cf557200f813",
+          "bytes": 21284
+        },
+        {
+          "path": "meshes/robots/hdr50_22/visual/lower_frame.stl",
+          "git_blob": "f0051704315c8a123b71fa37c23daa21b48dc9d5",
+          "bytes": 288984
+        },
+        {
+          "path": "meshes/robots/hdr50_22/visual/main_motor.stl",
+          "git_blob": "d3b00218e72747303ecc32969a6d1afb1fb04e88",
+          "bytes": 65784
+        },
+        {
+          "path": "meshes/robots/hdr50_22/visual/upper_frame.stl",
+          "git_blob": "553526e21f2e515a55601fd92b13d70d765d0342",
+          "bytes": 112184
+        },
+        {
+          "path": "meshes/robots/hdr50_22/visual/wrist_body.stl",
+          "git_blob": "e4c387ebb5977ef36f3acc33a1d3b8ec90aba0eb",
+          "bytes": 136884
+        },
+        {
+          "path": "meshes/robots/hdr50_22/visual/wrist_holder.stl",
+          "git_blob": "ee0562cf26c3f357f83c204298a95274331dfc89",
+          "bytes": 391684
+        },
+        {
+          "path": "meshes/robots/hdr50_22/visual/wrist_motor.stl",
+          "git_blob": "74e3bad5acf73cebe3b5c689b1befd43ca96a328",
+          "bytes": 42334
+        },
+        {
+          "path": "meshes/robots/hh020/collision/arm.stl",
+          "git_blob": "7fc21991634918e9b2d02bf892d92869210ed695",
+          "bytes": 103284
+        },
+        {
+          "path": "meshes/robots/hh020/collision/base_body.stl",
+          "git_blob": "2b59bf163d4569f0135194624eee4837ce1549c1",
+          "bytes": 68784
+        },
+        {
+          "path": "meshes/robots/hh020/collision/flange.stl",
+          "git_blob": "b21cf7bcbdaa8a05538e1698516b20a1e7a84819",
+          "bytes": 25484
+        },
+        {
+          "path": "meshes/robots/hh020/collision/lower_frame.stl",
+          "git_blob": "58ab76d4dbec7b97d7a946210c36df9c217f54da",
+          "bytes": 82734
+        },
+        {
+          "path": "meshes/robots/hh020/collision/motor_h.stl",
+          "git_blob": "aed7cd05a061cdcae0890ee8373a60ce289a0723",
+          "bytes": 18484
+        },
+        {
+          "path": "meshes/robots/hh020/collision/motor_s.stl",
+          "git_blob": "2c4f38adee6d0ca7da80dfa73299863e95b3ded9",
+          "bytes": 18484
+        },
+        {
+          "path": "meshes/robots/hh020/collision/motor_v.stl",
+          "git_blob": "e1ff64262d3783039ef5bdd8a65ed06e0fa6813d",
+          "bytes": 22984
+        },
+        {
+          "path": "meshes/robots/hh020/collision/upper_frame.stl",
+          "git_blob": "654d0c070fed3cdca1cc1ff856e00be01b037be4",
+          "bytes": 105384
+        },
+        {
+          "path": "meshes/robots/hh020/collision/wrist_body.stl",
+          "git_blob": "bd1ecd868c7ce6d9afe304091330adbf5746dab9",
+          "bytes": 116584
+        },
+        {
+          "path": "meshes/robots/hh020/collision/wrist_holder.stl",
+          "git_blob": "04c2d0b55f93f1208407b048daf1d4548317e60b",
+          "bytes": 25884
+        },
+        {
+          "path": "meshes/robots/hh020/visual/arm.stl",
+          "git_blob": "d055ee53c1f560fb0d265c781f9bb6739abe635e",
+          "bytes": 645384
+        },
+        {
+          "path": "meshes/robots/hh020/visual/base_body.stl",
+          "git_blob": "e31707866a8f8688d243a9b19e17ef9ea15d8387",
+          "bytes": 550284
+        },
+        {
+          "path": "meshes/robots/hh020/visual/flange.stl",
+          "git_blob": "ac8d30fbe57847f4cacd4eeaf13ad6bc63bda76e",
+          "bytes": 101684
+        },
+        {
+          "path": "meshes/robots/hh020/visual/lower_frame.stl",
+          "git_blob": "353aeac5570d3a09c94f0e71571c194ef57d795d",
+          "bytes": 689584
+        },
+        {
+          "path": "meshes/robots/hh020/visual/motor_h.stl",
+          "git_blob": "6bae086c28226455e9330080c8667393cc3c98d3",
+          "bytes": 147984
+        },
+        {
+          "path": "meshes/robots/hh020/visual/motor_s.stl",
+          "git_blob": "0cb45da08edc2368f7477c5f3371ca8f3752de1d",
+          "bytes": 147984
+        },
+        {
+          "path": "meshes/robots/hh020/visual/motor_v.stl",
+          "git_blob": "f0646dffea720f7c4b029e2d4c95f49d859a3f27",
+          "bytes": 91684
+        },
+        {
+          "path": "meshes/robots/hh020/visual/upper_frame.stl",
+          "git_blob": "0d29fc10249e46f5e29b68881f80d6d021afb559",
+          "bytes": 561984
+        },
+        {
+          "path": "meshes/robots/hh020/visual/wrist_body.stl",
+          "git_blob": "a904fc4d91f80b69476dd178c080065a9a9ae85a",
+          "bytes": 466384
+        },
+        {
+          "path": "meshes/robots/hh020/visual/wrist_holder.stl",
+          "git_blob": "f9dc160614fd1dd5ceff54cab65de79b2a175c32",
+          "bytes": 2581284
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg2/collision/base_link.stl",
+          "git_blob": "ce60ba08fa2e0c94d33c8771018b63d37c10a00d",
+          "bytes": 28984
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg2/collision/inner_finger.stl",
+          "git_blob": "e937f566a37a975223f11b8b6b29dd626d9fb920",
+          "bytes": 56984
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg2/collision/inner_knuckle.stl",
+          "git_blob": "69f79eea36cecd65f1998f8350bf8695e13982a1",
+          "bytes": 46684
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg2/collision/outer_knuckle.stl",
+          "git_blob": "3d8302df4806576bd167e742b6387ee9575459ab",
+          "bytes": 39384
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg2/visual/base_link.stl",
+          "git_blob": "f4a1a4d1271e6a388d880b2acd3367c71e6bf552",
+          "bytes": 500084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg2/visual/inner_finger.stl",
+          "git_blob": "82d3c6b140ad5c1af14ee10c2f560b0a4687afe0",
+          "bytes": 500084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg2/visual/inner_knuckle.stl",
+          "git_blob": "ae811be0b3de13825965e2e6865cea2e9cd00ec8",
+          "bytes": 500084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg2/visual/outer_knuckle.stl",
+          "git_blob": "88c4ecd01cf970c4cef1f865eff214ae130db583",
+          "bytes": 500084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/collision/base.stl",
+          "git_blob": "d0fc604b74f4fe14a879dbfd5260f7937ef1d9da",
+          "bytes": 250084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/collision/base_link.stl",
+          "git_blob": "d0fc604b74f4fe14a879dbfd5260f7937ef1d9da",
+          "bytes": 250084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/collision/inner_finger.stl",
+          "git_blob": "ffaf512c527a923c4b0fb8be5017a19798da289e",
+          "bytes": 250084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/collision/inner_knuckle.stl",
+          "git_blob": "ab65a5426b5b70cf1235b6be05f7aab46eb24990",
+          "bytes": 250034
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/collision/outer_knuckle.stl",
+          "git_blob": "5f42e8321521a22b5fccb0ea9711302b16a52ddf",
+          "bytes": 250084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/visual/base.stl",
+          "git_blob": "f4dcf0a6eb70b6d39229fb19cd31336c075b2004",
+          "bytes": 500084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/visual/base_link.stl",
+          "git_blob": "f4dcf0a6eb70b6d39229fb19cd31336c075b2004",
+          "bytes": 500084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/visual/inner_finger.stl",
+          "git_blob": "7781f440f9f52152ab326301ca2041bcb8a9c7b6",
+          "bytes": 249984
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/visual/inner_knuckle.stl",
+          "git_blob": "a2a9702dd99c16e641979973e84e68cf2b816b0c",
+          "bytes": 250084
+        },
+        {
+          "path": "meshes/tools/onrobot_gripper/rg6/visual/outer_knuckle.stl",
+          "git_blob": "4314577235d0fe845746268047eecc57d97eda9e",
+          "bytes": 250084
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/collision/robotiq_2f_140_base_link.stl",
+          "git_blob": "7eccbbbe91af5647ca1a0d4d2cc1b24ba827ef32",
+          "bytes": 86384
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/collision/robotiq_2f_140_coupling.stl",
+          "git_blob": "3afb38265cad138e23c9aae9240929403c78159f",
+          "bytes": 21184
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/collision/robotiq_2f_140_inner_finger.stl",
+          "git_blob": "4eb5a1fad0b18e089ed9557616d942969c9794f5",
+          "bytes": 7284
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/collision/robotiq_2f_140_inner_knuckle.stl",
+          "git_blob": "49e8169d777cf3a8ce6539dddb083ea6e1246138",
+          "bytes": 5484
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/collision/robotiq_2f_140_outer_finger.stl",
+          "git_blob": "046135f2ca40cf934201926f0f9fb958e5fb88e5",
+          "bytes": 11684
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/collision/robotiq_2f_140_outer_knuckle.stl",
+          "git_blob": "2d53aa7cc005d15c7db3ed5c2746f12f582ac7ea",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/visual/robotiq_2f_140_base_link.stl",
+          "git_blob": "d0f3a2ca2e5994acfcb52bfc88cbf273bd1e4724",
+          "bytes": 1054984
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/visual/robotiq_2f_140_coupling.stl",
+          "git_blob": "02c600fe2ed454b13cc2f1d7fc553e09441060f5",
+          "bytes": 160684
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/visual/robotiq_2f_140_inner_finger.stl",
+          "git_blob": "ad723f3d6b126d51e55a1a95098dc7d1492baf7b",
+          "bytes": 33984
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/visual/robotiq_2f_140_inner_knuckle.stl",
+          "git_blob": "616da3d3eb0049ec9d81db6ac8815a28f6f28d08",
+          "bytes": 43484
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/visual/robotiq_2f_140_outer_finger.stl",
+          "git_blob": "64301c5f5e2d4a71e473f9780669e0a17dbab263",
+          "bytes": 76084
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_140/visual/robotiq_2f_140_outer_knuckle.stl",
+          "git_blob": "9621fc84af4cf7d2f4210e70ac44a08ca21f6d3e",
+          "bytes": 78384
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/hdr_to_robotiq_adapter.stl",
+          "git_blob": "2470209da18921ebfb789e5890bca7fb4449e621",
+          "bytes": 48884
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/left_finger.stl",
+          "git_blob": "8cc5e5caab20e6aa5ff64ab621edf61e5831a076",
+          "bytes": 19684
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/left_finger_tip.stl",
+          "git_blob": "907d97130eb9da75ce3a02ac23b4b29f4254c184",
+          "bytes": 11284
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/left_inner_knuckle.stl",
+          "git_blob": "3ad9302c1f9de605543d1d9246cf0e02b14b8c57",
+          "bytes": 17984
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/left_knuckle.stl",
+          "git_blob": "ca9c48f0043f026b8de8a3ce04e1c41efd4b6139",
+          "bytes": 4384
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/right_finger.stl",
+          "git_blob": "992dcc556a0b832e6d5e6a88df30fe2a235eda4b",
+          "bytes": 19684
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/right_finger_tip.stl",
+          "git_blob": "4ed27f453bce5b3753aac62531f8f4748f18cbf7",
+          "bytes": 11284
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/right_inner_knuckle.stl",
+          "git_blob": "bcb16a1a0bfdc3937097eec73690de6bb49248a1",
+          "bytes": 17784
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/right_knuckle.stl",
+          "git_blob": "92dbfda6986b29761ce7e63be98d2fcc371cb508",
+          "bytes": 4384
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/collision/robotiq_base.stl",
+          "git_blob": "6b3498c1bd002295fcd958b83fc1a7201e5b8aa4",
+          "bytes": 20084
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/hdr_to_robotiq_adapter.dae",
+          "git_blob": "cca72904b07675f0a0fda3261172cc2f45cff42f",
+          "bytes": 188471
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/left_finger.dae",
+          "git_blob": "d5d07aa689cfe7eb0c8c4a478eab91129f7b0c16",
+          "bytes": 191532
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/left_finger_tip.dae",
+          "git_blob": "dc2302a6724bff52575516f1a1d8d16033480e90",
+          "bytes": 174711
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/left_inner_knuckle.dae",
+          "git_blob": "b3460158c4fa488d196a4d518caa943bb05c83e9",
+          "bytes": 110352
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/left_knuckle.dae",
+          "git_blob": "802b226edb2eff7d41c9cd1133546fad977b6387",
+          "bytes": 78963
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/right_finger.dae",
+          "git_blob": "12acab7d0dfbd88b1bded097ca6ee8eb6e1172e7",
+          "bytes": 190994
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/right_finger_tip.dae",
+          "git_blob": "a248a50f1fb5a26904311f79b22e2f3b6ea1e69c",
+          "bytes": 173593
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/right_inner_knuckle.dae",
+          "git_blob": "aae2fd574d01b8613a322ef324a71054b95efcd6",
+          "bytes": 111242
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/right_knuckle.dae",
+          "git_blob": "0e7f38dbebf9991b7f8df74ef2c9f875db83de68",
+          "bytes": 79220
+        },
+        {
+          "path": "meshes/tools/robotiq_gripper/2f_85/visual/robotiq_base.dae",
+          "git_blob": "67899d4b299f31b6f2472400ac877499fd493116",
+          "bytes": 2159666
+        },
+        {
+          "path": "urdf/hdr.ros2_control.xacro",
+          "git_blob": "e547c49aef5bbe9f16dda7772a5090875c8ba0fd",
+          "bytes": 3438
+        },
+        {
+          "path": "urdf/hdr.urdf.xacro",
+          "git_blob": "54cea18abfe41c9fe0e750182b712ce15c998b14",
+          "bytes": 2504
+        },
+        {
+          "path": "urdf/hdr_transmissions.xacro",
+          "git_blob": "f0b1e9705a880e87ee72b91a30ba8248a8a54d8f",
+          "bytes": 2495
+        },
+        {
+          "path": "urdf/robots/ha006b/ha006b.urdf.xacro",
+          "git_blob": "405b676a704cdc82045505041d258b6e6c155c58",
+          "bytes": 9474
+        },
+        {
+          "path": "urdf/robots/hdf7_9/hdf7_9.urdf.xacro",
+          "git_blob": "972cceb4f0049eadebf547d3634f22615be28010",
+          "bytes": 7543
+        },
+        {
+          "path": "urdf/robots/hdf8_8/hdf8_8.urdf.xacro",
+          "git_blob": "2373e57008c94eeb899b7a80456652b15435638d",
+          "bytes": 7738
+        },
+        {
+          "path": "urdf/robots/hdr10l_19/hdr10l_19.urdf.xacro",
+          "git_blob": "6a6e652ee5763efc539ee359451f217e45c486ca",
+          "bytes": 10894
+        },
+        {
+          "path": "urdf/robots/hdr20_17/hdr20_17.urdf.xacro",
+          "git_blob": "04c1ce34779fcc8b36ad31f1cfa355fbda2ad100",
+          "bytes": 10557
+        },
+        {
+          "path": "urdf/robots/hdr220_26/hdr220_26.urdf.xacro",
+          "git_blob": "0379696f3e6d2e67c3d0485d014ced94b08ce4f4",
+          "bytes": 13292
+        },
+        {
+          "path": "urdf/robots/hdr35_20/hdr35_20.urdf.xacro",
+          "git_blob": "735c98fcd065d6592d9c5340a90194f865327122",
+          "bytes": 10502
+        },
+        {
+          "path": "urdf/robots/hdr50_22/hdr50_22.urdf.xacro",
+          "git_blob": "8ece860a6cea9fa396ed468cf5c98a38da84cf8b",
+          "bytes": 13291
+        },
+        {
+          "path": "urdf/robots/hh020/hh020.urdf.xacro",
+          "git_blob": "d95af45fae8d5165c42232e5f7e4eb4f6bca6523",
+          "bytes": 10432
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg2/onrobot_rg2.ros2_control.xacro",
+          "git_blob": "7fc25c70d0d3a1eef34a9400f9f1652177619d47",
+          "bytes": 2519
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg2/onrobot_rg2.xacro",
+          "git_blob": "40a5fe636a610b667ef9decc203050771efe279a",
+          "bytes": 2155
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg2/onrobot_rg2_gazebo.xacro",
+          "git_blob": "ade9fd1f30dcfe027b73143f0f5db10477c586e7",
+          "bytes": 692
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg2/onrobot_rg2_model.xacro",
+          "git_blob": "f49cb7edcc7a742aa9e00ebc50383ba1d5e0c337",
+          "bytes": 258
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg2/onrobot_rg2_model_macro.xacro",
+          "git_blob": "b69323344e9cf98b08783d3bf7cca290ee995264",
+          "bytes": 7877
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg2/onrobot_rg2_transmission.xacro",
+          "git_blob": "43e156f63ab56ddb02b4158e8a9ac588a86eab0b",
+          "bytes": 665
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg6/onrobot_rg6.ros2_control.xacro",
+          "git_blob": "734b6d351799acb04d42ff94d7401bc474ad0c59",
+          "bytes": 2519
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg6/onrobot_rg6.urdf",
+          "git_blob": "dccf2df5f463f88c03f084afe2dc3b13ac02c5d1",
+          "bytes": 10137
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg6/onrobot_rg6.xacro",
+          "git_blob": "fe6c9fac6792a4a187fe4889ae2a58b4fcba247e",
+          "bytes": 1770
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg6/onrobot_rg6_gazebo.xacro",
+          "git_blob": "98f097a2bfa3b40b3cff1d71a64aabab9f110576",
+          "bytes": 692
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg6/onrobot_rg6_model.xacro",
+          "git_blob": "10b141f3ffc30bb90f73fc4545842f2946e986f1",
+          "bytes": 258
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg6/onrobot_rg6_model_macro.xacro",
+          "git_blob": "f9985f6836a31697d6b977dc6bac5a80183ac5e6",
+          "bytes": 7629
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg6/onrobot_rg6_standalone.xacro",
+          "git_blob": "44fb923c2342da4df6cda32f2d690e92db61942f",
+          "bytes": 395
+        },
+        {
+          "path": "urdf/tools/onrobot_gripper/rg6/onrobot_rg6_transmission.xacro",
+          "git_blob": "41c2b55d0cc3f5485c1c2fc1559887180e29469e",
+          "bytes": 665
+        },
+        {
+          "path": "urdf/tools/robotiq_gripper/2f_140/2f_140.ros2_control.xacro",
+          "git_blob": "fcc212692906db427bafcf087caf38e7ee0e2cb6",
+          "bytes": 4079
+        },
+        {
+          "path": "urdf/tools/robotiq_gripper/2f_140/robotiq_2f_140.xacro",
+          "git_blob": "c12c150ffd147a9918370391aeb09869bf8a64c4",
+          "bytes": 10077
+        },
+        {
+          "path": "urdf/tools/robotiq_gripper/2f_140/robotiq_2f_140_gripper.urdf.xacro",
+          "git_blob": "9b0fe162cf967821b30b2cf78ebb9f5e88bce080",
+          "bytes": 616
+        },
+        {
+          "path": "urdf/tools/robotiq_gripper/2f_140/robotiq_2f_140_macro.urdf.xacro",
+          "git_blob": "01d910ec2729baf25f217ad6e578062a6a35020e",
+          "bytes": 3305
+        },
+        {
+          "path": "urdf/tools/robotiq_gripper/2f_85/2f_85.ros2_control.xacro",
+          "git_blob": "c545038bc6fc0ad5bf8088242305cd0ddc8fca31",
+          "bytes": 4211
+        },
+        {
+          "path": "urdf/tools/robotiq_gripper/2f_85/robotiq_2f_85_gripper.urdf.xacro",
+          "git_blob": "30b4d07cb53dcf14c4c766b191a71522ebee5457",
+          "bytes": 614
+        },
+        {
+          "path": "urdf/tools/robotiq_gripper/2f_85/robotiq_2f_85_macro.urdf.xacro",
+          "git_blob": "fbe187cb6562e267084fe5b4364a847b0c5bb72f",
+          "bytes": 13797
+        },
+        {
+          "path": "urdf/tools/robotiq_gripper/hdr_to_robotiq_adapter.urdf.xacro",
+          "git_blob": "39ffb561dcdb9e0c51092de712cc59237c1bee5d",
+          "bytes": 1530
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "meshes/tools/onrobot_gripper/LICENSE",
+        "meshes/tools/robotiq_gripper/LICENSE",
+        "urdf/tools/onrobot_gripper/LICENSE",
+        "urdf/tools/robotiq_gripper/LICENSE"
+      ],
+      "readme_paths": [
+        "README.MD"
+      ]
     }
   },
   "candidates": [
@@ -1320622,6 +1321948,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "HD Hyundai Robotics",
+        "query": "\"HD Hyundai Robotics\" urdf OR \"HD Hyundai Robotics\" mujoco OR \"HD Hyundai Robotics\" isaac OR \"HD Hyundai Robotics\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22HD+Hyundai+Robotics%22+urdf+OR+%22HD+Hyundai+Robotics%22+mujoco+OR+%22HD+Hyundai+Robotics%22+isaac+OR+%22HD+Hyundai+Robotics%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:36:44Z",
+            "status": 200,
+            "file": "responses/2fd03e772f232ed8578c.json",
+            "sha256": "124b2d6820602c00ad9f834c39bb8b532cb6af23dcab9e293599120067a0c56e",
+            "bytes": 6038,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796809046",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1323018,6 +1324364,12 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "121f9f62bbcf7ffc293191a044532ca8c6594554"
+      },
+      {
+        "repository": "hyundai-robotics/hdr_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "8512ee3a110e9e75967d3e1fda8477d0ba6fcd05"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
