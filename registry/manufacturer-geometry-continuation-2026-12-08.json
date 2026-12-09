@@ -1316421,6 +1316421,139 @@
       "readme_paths": [
         "frontend/README.md"
       ]
+    },
+    "leggedrobotics/urdf2robcogen": {
+      "repository": "leggedrobotics/urdf2robcogen",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/leggedrobotics/urdf2robcogen/commits/HEAD",
+          "requested_at": "2026-12-09T09:41:17Z",
+          "status": 200,
+          "file": "responses/815ee25512b186f34a0d.json",
+          "sha256": "d828eb042089063d9ec1ca0a0c9b72dbd49140e328de5d96989be85998a7a6ad",
+          "bytes": 11290,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4487",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/leggedrobotics/urdf2robcogen/git/trees/7517c228a28dd6a747d7a8de02697470e1f92655?recursive=1",
+          "requested_at": "2026-12-09T09:41:19Z",
+          "status": 200,
+          "file": "responses/17f3f468d17a0bfd41f4.json",
+          "sha256": "8c9508ed6f8770a7bc0ce178729a30f30db08cb80b7235809bb1a0c5525539e5",
+          "bytes": 7324,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4486",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7517c228a28dd6a747d7a8de02697470e1f92655",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 24,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "examples/fix_base.urdf",
+          "git_blob": "a5485a0a024a386a48eb3b024886f6157220cf5a",
+          "bytes": 1764
+        },
+        {
+          "path": "examples/floating_base.urdf",
+          "git_blob": "209ee54d83e9a8ff5f18af6cc2ecdf9f5216da99",
+          "bytes": 1635
+        },
+        {
+          "path": "examples/xacro_example.xacro",
+          "git_blob": "ae97c62ed82996c9da11a0c6f7d1534095675b9e",
+          "bytes": 1094
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "ori-arg/quadruped_robcogen": {
+      "repository": "ori-arg/quadruped_robcogen",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ori-arg/quadruped_robcogen/commits/HEAD",
+          "requested_at": "2026-12-09T09:41:21Z",
+          "status": 200,
+          "file": "responses/661b5d62ebb9013b61f0.json",
+          "sha256": "a3e5f934056836ba2493841771061bfb166324751e7a40b01ffd3925f70d690f",
+          "bytes": 4865,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4485",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ori-arg/quadruped_robcogen/git/trees/81252684d50af5d7532b9e484156a28686db1c96?recursive=1",
+          "requested_at": "2026-12-09T09:41:22Z",
+          "status": 200,
+          "file": "responses/91c009c83e04098211f9.json",
+          "sha256": "4d56810506219a037206efbcd6d454c96c4b8ca55aa16c513e5334ca3fca3b33",
+          "bytes": 244583,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4484",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "81252684d50af5d7532b9e484156a28686db1c96",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 761,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "external/urdf2kindsl/urdf2kindsl/test/01/ur5.urdf",
+          "git_blob": "9733866c4579e5707053bce689b83a9a3b0057bc",
+          "bytes": 3408
+        },
+        {
+          "path": "external/urdf2kindsl/urdf2kindsl/test/02/ur5.urdf",
+          "git_blob": "09361b1cbbe8591a08b21e1f11d64014cf9ae502",
+          "bytes": 5864
+        },
+        {
+          "path": "external/urdf2kindsl/urdf2kindsl/test/03/anymal.urdf",
+          "git_blob": "cbaae4bfca9f1a8519ae0e1c3d0f7bc494ed5a0b",
+          "bytes": 29129
+        },
+        {
+          "path": "external/urdf2kindsl/urdf2kindsl/test/no_root/dummy.urdf",
+          "git_blob": "2b8026d60a0e6c79f386725bf245bebd1dbc675c",
+          "bytes": 297
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "external/robcogen/maxima-libs/LICENSE",
+        "external/urdf2kindsl/LICENSE",
+        "external/urdf2kindsl/urdf2kindsl/test/03/LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "external/urdf2kindsl/readme.md"
+      ]
     }
   },
   "candidates": [
@@ -1322827,6 +1322960,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "RobCo",
+        "query": "\"RobCo\" urdf OR \"RobCo\" mujoco OR \"RobCo\" isaac OR \"RobCo\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22RobCo%22+urdf+OR+%22RobCo%22+mujoco+OR+%22RobCo%22+isaac+OR+%22RobCo%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:41:01Z",
+            "status": 200,
+            "file": "responses/422c8a6cc84e75f1a095.json",
+            "sha256": "fe102b5b47bb12f86cdfaa413e7a5138183b319006750f348f885e485de06f4f",
+            "bytes": 11659,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796809336",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1325265,6 +1325418,18 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "8b8afa6cce2e8d8bd3b187d387d9d8bd1030c908"
+      },
+      {
+        "repository": "leggedrobotics/urdf2robcogen",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "7517c228a28dd6a747d7a8de02697470e1f92655"
+      },
+      {
+        "repository": "ori-arg/quadruped_robcogen",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "81252684d50af5d7532b9e484156a28686db1c96"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
