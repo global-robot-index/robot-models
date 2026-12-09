@@ -1282062,6 +1282062,17 @@
         "bytes": 63723,
         "page": 10,
         "returned": 100
+      },
+      {
+        "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=11",
+        "status": 200,
+        "final_url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=11",
+        "link": "</1.0/OpenRobotics/models?page=1&per_page=100>; rel=\"first\", </1.0/OpenRobotics/models?page=10&per_page=100>; rel=\"prev\"",
+        "file": "responses/http-d8f67499c13292581f067502.txt",
+        "sha256": "a929b31c200d0cf74ac3d0236acf026ac4a1597f1ea5ffc9e2fb61107278e870",
+        "bytes": 57426,
+        "page": 11,
+        "returned": 90
       }
     ],
     "leads": [
@@ -1282134,7 +1282145,8 @@
             "outreach": null
           }
         ],
-        "status": "needs_identity_screen"
+        "status": "rejected_identity",
+        "disposition": "RoboCup sporting object, not Kofon reducer."
       },
       {
         "model": {
@@ -1282169,7 +1282181,8 @@
             "outreach": null
           }
         ],
-        "status": "needs_identity_screen"
+        "status": "rejected_identity",
+        "disposition": "RoboCup sporting object, not Kofon reducer."
       },
       {
         "model": {
@@ -1282198,6 +1282211,77 @@
             "name": "IRIS",
             "manufacturer": "Luminar",
             "category": "lidar",
+            "status": "source_audit_pending",
+            "source": null,
+            "blocker": null,
+            "outreach": null
+          }
+        ],
+        "status": "rejected_identity",
+        "disposition": "Iris quadcopter with standoffs, not Luminar Iris lidar."
+      },
+      {
+        "model": {
+          "createdAt": "2018-01-27T00:31:41Z",
+          "updatedAt": "2026-12-04T04:48:56Z",
+          "name": "Iris with Standoffs and Camera LiftDrag ArduCopter Plugins",
+          "owner": "OpenRobotics",
+          "description": "starting with iris_with_standoffs\n    add LiftDragPlugin\n    add ArduCopterPlugin\n    attach gimbal_small_2d model with GimbalSmall2dPlugin",
+          "likes": 0,
+          "downloads": 472,
+          "filesize": 131194,
+          "upload_date": "2018-01-27T00:31:41Z",
+          "modify_date": "2023-09-27T17:18:13Z",
+          "license_id": 1,
+          "license_name": "Creative Commons Zero v1.0 Universal",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_image": "https://i.creativecommons.org/p/88x31.png",
+          "permission": 0,
+          "url_name": "",
+          "thumbnail_url": "/OpenRobotics/models/Iris%20with%20Standoffs%20and%20Camera%20LiftDrag%20ArduCopter%20Plugins/tip/files/thumbnails/1.png",
+          "private": false
+        },
+        "possible_matches": [
+          {
+            "slug": "luminar-iris",
+            "name": "IRIS",
+            "manufacturer": "Luminar",
+            "category": "lidar",
+            "status": "source_audit_pending",
+            "source": null,
+            "blocker": null,
+            "outreach": null
+          }
+        ],
+        "status": "needs_identity_screen"
+      },
+      {
+        "model": {
+          "createdAt": "2018-01-27T00:23:32Z",
+          "updatedAt": "2026-12-07T07:38:43Z",
+          "name": "RoboCup 2014 SPL Field",
+          "owner": "OpenRobotics",
+          "description": "A RoboCup Standard Platform League field according to 2014 rules.",
+          "likes": 0,
+          "downloads": 240,
+          "filesize": 179821,
+          "upload_date": "2018-01-27T00:23:32Z",
+          "modify_date": "2023-09-27T17:25:45Z",
+          "license_id": 1,
+          "license_name": "Creative Commons Zero v1.0 Universal",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_image": "https://i.creativecommons.org/p/88x31.png",
+          "permission": 0,
+          "url_name": "",
+          "thumbnail_url": "/OpenRobotics/models/RoboCup%202014%20SPL%20Field/tip/files/thumbnails/1.png",
+          "private": false
+        },
+        "possible_matches": [
+          {
+            "slug": "kofon-transmission-spl",
+            "name": "SPL",
+            "manufacturer": "Hubei Kofon Transmission Equipment",
+            "category": "reducer",
             "status": "source_audit_pending",
             "source": null,
             "blocker": null,
