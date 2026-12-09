@@ -1359999,6 +1359999,311 @@
         "README.md",
         "README.zh-CN.md"
       ]
+    },
+    "isri-aist/staubli_description": {
+      "repository": "isri-aist/staubli_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/isri-aist/staubli_description/commits/HEAD",
+          "requested_at": "2026-12-09T10:33:58Z",
+          "status": 200,
+          "file": "responses/cb8d50a6178fe3440122.json",
+          "sha256": "de2de42a8706d38fd36cdf2af5c11f9f33fb21717835d86e4c631dce2dbe2610",
+          "bytes": 189594,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3901",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/isri-aist/staubli_description/git/trees/10ad56d311571c4182b2fee1595c7eba4c5deac2?recursive=1",
+          "requested_at": "2026-12-09T10:34:01Z",
+          "status": 200,
+          "file": "responses/72a9721feaead1134a43.json",
+          "sha256": "f738521987e5c08782673632d56a0d37b3bcf3ae7de356ac6d910ea565daf521",
+          "bytes": 33164,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "3900",
+            "x-ratelimit-reset": "1796814139",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "10ad56d311571c4182b2fee1595c7eba4c5deac2",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 94,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/collision/base_link.stl",
+          "git_blob": "87f3ca9247a2150325c33dc08216217cb58c27f7",
+          "bytes": 31684
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/collision/link_1.stl",
+          "git_blob": "82ced9e3529de600a1d59e917ca2f59f3fc7f4c2",
+          "bytes": 25084
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/collision/link_2.stl",
+          "git_blob": "7bbdbeddd510e8f784f4123d1f00cba8f4409eb5",
+          "bytes": 97084
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/collision/link_3.stl",
+          "git_blob": "aa80f56c6147edc5871a414f86d593e4e4d3ae65",
+          "bytes": 50084
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/collision/link_4.stl",
+          "git_blob": "3e79c03b5c9f52a0ac36599d2d2b5e83911559c7",
+          "bytes": 61584
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/collision/link_5.stl",
+          "git_blob": "1e1bca3df68efec6f13b34bfa4f884c886b03e19",
+          "bytes": 22084
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/collision/link_6.stl",
+          "git_blob": "519421d31fb933276c01b27e8e22abe76cc7e096",
+          "bytes": 11084
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/visual/base_link.stl",
+          "git_blob": "c1af5a41d573062d6b8e73f707f7cbd225f70c92",
+          "bytes": 394784
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/visual/link_1.stl",
+          "git_blob": "23657ed35f5a6fbd9220ac12fa7e03aab329a951",
+          "bytes": 284484
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/visual/link_2.stl",
+          "git_blob": "5e505a989cb2fe22cb100aedfb5b5bb9f9046261",
+          "bytes": 299384
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/visual/link_3.stl",
+          "git_blob": "81e0c0fc6aed0734e9aaa05338d3c8bc30ab9733",
+          "bytes": 288184
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/visual/link_4.stl",
+          "git_blob": "8d04bfe317de27b5449912f0639cf0706302bc95",
+          "bytes": 375084
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/visual/link_5.stl",
+          "git_blob": "4c12081857481442c5a267028a30d50d52b5f443",
+          "bytes": 170734
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60/visual/link_6.stl",
+          "git_blob": "48ebd0174442f7dd68bceb1dd6f9d712edf8009f",
+          "bytes": 49684
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60l/collision/link_2.stl",
+          "git_blob": "493917d5b6bb6d59b9296508717235fcdcc84272",
+          "bytes": 50084
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60l/collision/link_4.stl",
+          "git_blob": "a168ac10eb06d3e5118918017b54d465343b9b69",
+          "bytes": 50084
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60l/visual/link_2.stl",
+          "git_blob": "d7e58b0521df1e687984d92a8ae0919b0cb7a064",
+          "bytes": 279934
+        },
+        {
+          "path": "staubli_tx2_60_description/meshes/tx2_60l/visual/link_4.stl",
+          "git_blob": "03d7d5bebc39d9cb9dbd9bb3b78d84202efd24d5",
+          "bytes": 331184
+        },
+        {
+          "path": "staubli_tx2_60_description/urdf/common_colours.xacro",
+          "git_blob": "2a73b35d371e60e3ff897701ea190ea0f23977f0",
+          "bytes": 1278
+        },
+        {
+          "path": "staubli_tx2_60_description/urdf/common_materials.xacro",
+          "git_blob": "8fd0b388b6e6a22f97895e0373b5039338c891e5",
+          "bytes": 1226
+        },
+        {
+          "path": "staubli_tx2_60_description/urdf/staubli_tx2_60.urdf",
+          "git_blob": "c191aa4c67f39d02dc8666268bada4c3f4d0427b",
+          "bytes": 7410
+        },
+        {
+          "path": "staubli_tx2_60_description/urdf/staubli_tx2_60l.urdf",
+          "git_blob": "1d748e31afce1c2c173d99ed2c247a2f439b4894",
+          "bytes": 7415
+        },
+        {
+          "path": "staubli_tx2_60_description/urdf/tx2_60.xacro",
+          "git_blob": "8da711ce1d72b0f32f7b2d2a2ee6b4e80701367c",
+          "bytes": 226
+        },
+        {
+          "path": "staubli_tx2_60_description/urdf/tx2_60_macro.xacro",
+          "git_blob": "3bd3f8a39035327bba749baa8550ebe5c810e2c5",
+          "bytes": 7315
+        },
+        {
+          "path": "staubli_tx2_60_description/urdf/tx2_60l.xacro",
+          "git_blob": "634242a9a361f18a2bee94582e6f57aa57bd6fdf",
+          "bytes": 230
+        },
+        {
+          "path": "staubli_tx2_60_description/urdf/tx2_60l_macro.xacro",
+          "git_blob": "b52a35bfb1dace7ff1fa953c4cd80e60f85f556b",
+          "bytes": 7320
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/collision/base_link.stl",
+          "git_blob": "4ff58a1bb0744d51e01f6526066d6539110d1ffe",
+          "bytes": 13984
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/collision/link_1.stl",
+          "git_blob": "c9b6272a1f2ccf703e5a7015281c0a1358ce7a52",
+          "bytes": 72984
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/collision/link_2.stl",
+          "git_blob": "e9abb3205468805dff53aa0c7d1c4517c424b06f",
+          "bytes": 44484
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/collision/link_3.stl",
+          "git_blob": "2147c5c87136641391a89502b965de2a5bcb6496",
+          "bytes": 57384
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/collision/link_4.stl",
+          "git_blob": "a91effea1f73d65b637237ca489db55301fad381",
+          "bytes": 27784
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/collision/link_5.stl",
+          "git_blob": "1e1bca3df68efec6f13b34bfa4f884c886b03e19",
+          "bytes": 22084
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/collision/link_6.stl",
+          "git_blob": "519421d31fb933276c01b27e8e22abe76cc7e096",
+          "bytes": 11084
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/visual/base_link.stl",
+          "git_blob": "da2f20766ac94637c8a40093d74e8b69e8c58821",
+          "bytes": 426784
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/visual/link_1.stl",
+          "git_blob": "7092f8572defc069fe6cd7fe447239a3b6358aa4",
+          "bytes": 193584
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/visual/link_2.stl",
+          "git_blob": "992dbc70478484c753d6d5fc0bb9908b94fd6594",
+          "bytes": 338184
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/visual/link_3.stl",
+          "git_blob": "efef10127edbddd476fc10ed3645d04a689735b0",
+          "bytes": 203484
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/visual/link_4.stl",
+          "git_blob": "767f5bf0a360a0e891caa29bf793f34580b56205",
+          "bytes": 498334
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/visual/link_5.stl",
+          "git_blob": "4c12081857481442c5a267028a30d50d52b5f443",
+          "bytes": 170734
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60/visual/link_6.stl",
+          "git_blob": "48ebd0174442f7dd68bceb1dd6f9d712edf8009f",
+          "bytes": 49684
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60l/collision/link_2.stl",
+          "git_blob": "1797656a44cb96fc959af105a9021672fc50a5a6",
+          "bytes": 45184
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60l/collision/link_4.stl",
+          "git_blob": "54c144ca0510b8a9b639b3fd2761412eaf939166",
+          "bytes": 19184
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60l/visual/link_2.stl",
+          "git_blob": "d96d5e8e52f58d256ac26ee67bab88df16e9d7c9",
+          "bytes": 312384
+        },
+        {
+          "path": "staubli_tx60_description/meshes/tx60l/visual/link_4.stl",
+          "git_blob": "bd70da4be2ce9eb20ef193dd1fa534bed19fd6fa",
+          "bytes": 388834
+        },
+        {
+          "path": "staubli_tx60_description/urdf/common_colours.xacro",
+          "git_blob": "2a73b35d371e60e3ff897701ea190ea0f23977f0",
+          "bytes": 1278
+        },
+        {
+          "path": "staubli_tx60_description/urdf/common_materials.xacro",
+          "git_blob": "da00ef8a1577496682cf282b921e3fe9cc0ef3d3",
+          "bytes": 1224
+        },
+        {
+          "path": "staubli_tx60_description/urdf/staubli_tx60.urdf",
+          "git_blob": "b843d312a93aa9e7fe829f17f37bc82d0053bc12",
+          "bytes": 9153
+        },
+        {
+          "path": "staubli_tx60_description/urdf/staubli_tx60l.urdf",
+          "git_blob": "d6080a061347327e258c7da383fc61d2c97ac63c",
+          "bytes": 9159
+        },
+        {
+          "path": "staubli_tx60_description/urdf/tx60.xacro",
+          "git_blob": "645264651445b4bf0b2e13c67487cac26779f2fe",
+          "bytes": 219
+        },
+        {
+          "path": "staubli_tx60_description/urdf/tx60_macro.xacro",
+          "git_blob": "1a66f2cae1da1958d5c5f3ce259865a38601bcc2",
+          "bytes": 9792
+        },
+        {
+          "path": "staubli_tx60_description/urdf/tx60l.xacro",
+          "git_blob": "50173f03b7b5417598e848893cdf4d16c2cb792f",
+          "bytes": 222
+        },
+        {
+          "path": "staubli_tx60_description/urdf/tx60l_macro.xacro",
+          "git_blob": "26d562c682865993eb2abf15656988e5786eceb2",
+          "bytes": 9797
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1366792,6 +1367097,26 @@
             "rate": {
               "x-ratelimit-limit": "30",
               "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796812473",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
+      },
+      {
+        "manufacturer": "Staubli Robotics",
+        "query": "\"Stäubli\" urdf OR \"Stäubli\" mujoco OR \"Stäubli\" isaac OR \"Stäubli\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22St%C3%A4ubli%22+urdf+OR+%22St%C3%A4ubli%22+mujoco+OR+%22St%C3%A4ubli%22+isaac+OR+%22St%C3%A4ubli%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T10:33:57Z",
+            "status": 200,
+            "file": "responses/10601ff6301162abec36.json",
+            "sha256": "2bbd10026ec0c34d9e6b149e0abb1e037450eeca2237c13ed5e1f5cb48fab3dd",
+            "bytes": 11340,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
               "x-ratelimit-reset": "1796812473",
               "x-ratelimit-resource": "search"
             }
@@ -1374659,6 +1374984,18 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "7197f2d586b1237ed58698688128ba5dc9b9e932"
+      },
+      {
+        "repository": "isri-aist/staubli_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "10ad56d311571c4182b2fee1595c7eba4c5deac2"
+      },
+      {
+        "repository": "RoboDrop/pf400_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "b30d833e38043b451aa096e3ed81c6eec36027d2"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
