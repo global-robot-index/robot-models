@@ -1280460,6 +1280460,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Elite Robots",
+        "query": "\"Elite Robots\" urdf OR \"Elite Robots\" mujoco OR \"Elite Robots\" isaac OR \"Elite Robots\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Elite+Robots%22+urdf+OR+%22Elite+Robots%22+mujoco+OR+%22Elite+Robots%22+isaac+OR+%22Elite+Robots%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:29:22Z",
+            "status": 200,
+            "file": "responses/a8a5d6b6662bcf899d6d.json",
+            "sha256": "de41c82d51a2e034437aae2e1d3fafd46bb5a0d99aa9df0110d5edadb67b1b90",
+            "bytes": 13285,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796805023",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1280474,6 +1280494,18 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "b5507babc41baa8a6b68d7438f919a428b11ece9"
+      },
+      {
+        "repository": "EliteRobots/Elite_Robots_CS_ROS2_Description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "bb8ca600424c5b47e3e41d93d92e320506305f98"
+      },
+      {
+        "repository": "EliteRobots/Elite_Robots_CS_ROS2_Description-release",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "8f530b85df8b8bdb8655a0fc47cdae59b01813a7"
       }
     ]
   }
