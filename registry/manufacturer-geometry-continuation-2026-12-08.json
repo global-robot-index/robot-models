@@ -1285998,6 +1285998,121 @@
       "geometry_files": [],
       "license_paths": [],
       "readme_paths": []
+    },
+    "jfrascon/robot_rbvogui_basket_a": {
+      "repository": "jfrascon/robot_rbvogui_basket_a",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/jfrascon/robot_rbvogui_basket_a/commits/HEAD",
+          "requested_at": "2026-12-09T08:58:48Z",
+          "status": 200,
+          "file": "responses/f5938b37d888b7a52387.json",
+          "sha256": "ac987f99276fdf8dac54b31415601ebcd5ba1e347f9174b6da27a163519113ae",
+          "bytes": 7927,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4216",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/jfrascon/robot_rbvogui_basket_a/git/trees/0457a81024b3c94226d0b92b373bebc45eade959?recursive=1",
+          "requested_at": "2026-12-09T08:58:49Z",
+          "status": 200,
+          "file": "responses/4b260cd5ec748b21c716.json",
+          "sha256": "1844e0a6e92a37c6073eb9b2405be33fcdb66345f17c7fbb5c2812569d556657",
+          "bytes": 7880,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4215",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "0457a81024b3c94226d0b92b373bebc45eade959",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 24,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/robot_rbvogui_basket_a.xacro",
+          "git_blob": "8085ad86a06f8d87c6f240caaac4fffce36f45c9",
+          "bytes": 16901
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "lucas-a0/robot_nav617": {
+      "repository": "lucas-a0/robot_nav617",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/lucas-a0/robot_nav617/commits/HEAD",
+          "requested_at": "2026-12-09T08:58:51Z",
+          "status": 200,
+          "file": "responses/a0b2f0e16553cc3ff8f3.json",
+          "sha256": "80572c38101af701b453809f0a694396afe005987d3b091d2edb59c37237eac8",
+          "bytes": 1122074,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4214",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/lucas-a0/robot_nav617/git/trees/65a52795a769b1ccfe531597556ae666f4849391?recursive=1",
+          "requested_at": "2026-12-09T08:58:53Z",
+          "status": 200,
+          "file": "responses/cd11cf05435f6202efed.json",
+          "sha256": "70567fbc3067e3e9204cbb4ea24c98d9b14edac91f38670283364dd42ef21f0e",
+          "bytes": 563391,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4213",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "65a52795a769b1ccfe531597556ae666f4849391",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 1436,
+      "submodules": [
+        "ros2_ws/src/livox_ros_driver2"
+      ],
+      "geometry_files": [
+        {
+          "path": "ros2_ws/src/mid360_nav_bringup/urdf/robot.urdf.xacro",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "bytes": 0
+        },
+        {
+          "path": "ros2_ws/src/mid360_nav_bringup/urdf/sensors.xacro",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "bytes": 0
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "README.md.bak",
+        "bags/README.md",
+        "logs/README.md",
+        "maps/grid/README.md",
+        "maps/nav2/README.md",
+        "maps/pcd/README.md"
+      ]
     }
   },
   "candidates": [
@@ -1289630,6 +1289745,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Livox",
+        "query": "\"Livox\" urdf OR \"Livox\" mujoco OR \"Livox\" isaac OR \"Livox\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Livox%22+urdf+OR+%22Livox%22+mujoco+OR+%22Livox%22+isaac+OR+%22Livox%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:58:46Z",
+            "status": 200,
+            "file": "responses/2c524d5595757307575a.json",
+            "sha256": "e61c4787bb27009a502375749569365a5b61a76b4ccffad55d4c4c0927b0aa47",
+            "bytes": 11439,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796806787",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1290136,6 +1290271,18 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "75b7844328d3e5dd0e2929a7498f9dd3ccb5f4ee"
+      },
+      {
+        "repository": "jfrascon/robot_rbvogui_basket_a",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "0457a81024b3c94226d0b92b373bebc45eade959"
+      },
+      {
+        "repository": "lucas-a0/robot_nav617",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "65a52795a769b1ccfe531597556ae666f4849391"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
