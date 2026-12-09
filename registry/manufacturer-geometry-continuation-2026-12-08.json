@@ -1283348,5 +1283348,1454 @@
       ],
       "disposition": "Vendor terms require permission for reuse. No eligibility inferred from public CAD availability; exact series representative/variant and asset-specific licence require review."
     }
+  ],
+  "hf_extended_search": [
+    {
+      "url": "https://huggingface.co/api/models?search=mujoco&limit=100&full=true",
+      "pages": [
+        {
+          "url": "https://huggingface.co/api/models?search=mujoco&limit=100&full=true",
+          "status": 200,
+          "final_url": "https://huggingface.co/api/models?search=mujoco&limit=100&full=true",
+          "link": "<https://huggingface.co/api/models?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2OTZkYjE5ZGE4OTBkNDY1MGZkY2ZkYzAifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ09UTGh3SWFDU0VBQUFBQUFBQUFBQm9PV2d4cGJiR2RxSkRVWlEvYy9jQWlEbG9NYVcyeG5haVExR1VQM1AzQSJ9>; rel=\"next\"",
+          "file": "responses/http-918b2a74b20d3d52761aca7c.txt",
+          "sha256": "bc23a8fe326f1ecdebea084d7f2b799880f9fe7461d200050c00e41bdda90c1b",
+          "bytes": 863156,
+          "page": 1
+        },
+        {
+          "url": "https://huggingface.co/api/models?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2OTZkYjE5ZGE4OTBkNDY1MGZkY2ZkYzAifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ09UTGh3SWFDU0VBQUFBQUFBQUFBQm9PV2d4cGJiR2RxSkRVWlEvYy9jQWlEbG9NYVcyeG5haVExR1VQM1AzQSJ9",
+          "status": 200,
+          "final_url": "https://huggingface.co/api/models?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2OTZkYjE5ZGE4OTBkNDY1MGZkY2ZkYzAifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ09UTGh3SWFDU0VBQUFBQUFBQUFBQm9PV2d4cGJiR2RxSkRVWlEvYy9jQWlEbG9NYVcyeG5haVExR1VQM1AzQSJ9",
+          "link": "<https://huggingface.co/api/models?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2YjE3ZmQ0MGEyNzgyM2Q2OTNmNTBiMjIifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0pXUW1nSWFDU0VBQUFBQUFBQUFBQm9PV2d4ckYvMUFvbmdqMXBQMUN5SWlEbG9NYXhmOVFLSjRJOWFUOVFzaSJ9>; rel=\"next\"",
+          "file": "responses/http-ba56563673f3eb385b285147.txt",
+          "sha256": "6816385659b254efc4466a2bbe5a6a9d1678bb0e912b99f5d740dfd51974b6b8",
+          "bytes": 320323,
+          "page": 2
+        },
+        {
+          "url": "https://huggingface.co/api/models?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2YjE3ZmQ0MGEyNzgyM2Q2OTNmNTBiMjIifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0pXUW1nSWFDU0VBQUFBQUFBQUFBQm9PV2d4ckYvMUFvbmdqMXBQMUN5SWlEbG9NYXhmOVFLSjRJOWFUOVFzaSJ9",
+          "status": 200,
+          "final_url": "https://huggingface.co/api/models?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2YjE3ZmQ0MGEyNzgyM2Q2OTNmNTBiMjIifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0pXUW1nSWFDU0VBQUFBQUFBQUFBQm9PV2d4ckYvMUFvbmdqMXBQMUN5SWlEbG9NYXhmOVFLSjRJOWFUOVFzaSJ9",
+          "link": null,
+          "file": "responses/http-201976de688efb71e701c274.txt",
+          "sha256": "022a82f7c6cf176588d1e47f89fd4e5597453ba50fbd112fa95629323b8e22c5",
+          "bytes": 18191,
+          "page": 3
+        }
+      ],
+      "repositories": [
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujocoE100_smolvla_20260120_1007",
+          "sha": "bef2266b0c662a11927d28a8b4174abeca25297f",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "smolvla",
+            "robotics",
+            "dataset:ases200q2/roboverse-pick_cube-mujocoE100",
+            "arxiv:2506.01844",
+            "base_model:lerobot/smolvla_base",
+            "base_model:finetune:lerobot/smolvla_base",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_genesisE50-mujocoE50_smolvla_20260120_2053",
+          "sha": "b747a5cb989cf7e6e205f9807d4c53e31a8aab57",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "smolvla",
+            "dataset:ases200q2/roboverse-pick_cube-genesisE50-mujocoE50",
+            "arxiv:2506.01844",
+            "base_model:lerobot/smolvla_base",
+            "base_model:finetune:lerobot/smolvla_base",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujocoE100_smolvla_seed42_20260123_0930",
+          "sha": "8ee7f4b59a3e85c664fd4b794ccf263172ef5575",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "smolvla",
+            "robotics",
+            "dataset:ases200q2/roboverse-pick_cube-mujocoE100",
+            "arxiv:2506.01844",
+            "base_model:lerobot/smolvla_base",
+            "base_model:finetune:lerobot/smolvla_base",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujocoE100_vla0_20260123_1555",
+          "sha": "d7b7ecc55a851c0a719fbbbc3bee66b6270fc006",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujoco_vla0trl_3b_lora",
+          "sha": "cd98cc786d2f87e4c439a5242a49dc1bb2846289",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "cagataydev/sac-unitree-go2-mujoco",
+          "sha": "5c4976ac580cfd52a3fc2a56ed1c97b7ad9e510d",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "robotics",
+            "mujoco",
+            "locomotion",
+            "unitree",
+            "go2",
+            "quadruped",
+            "sac",
+            "strands-robots",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "cagataydev/sac-unitree-g1-mujoco",
+          "sha": "c33a9e21251429be84ba3c51be50b501b74f093a",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "robotics",
+            "mujoco",
+            "locomotion",
+            "unitree",
+            "g1",
+            "humanoid",
+            "sac",
+            "strands-robots",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "somusan/gr00t_n1.6_5k_40_ep_omy-mujoco-drawer_v2",
+          "sha": "78538d29f2c917badd5a3973caff1123c881d35e",
+          "tags": [
+            "safetensors",
+            "Gr00tN1d6",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "lj0808/mujoco-ur5e-pusht-diffusion",
+          "sha": "493070299f9137a7e3d7515d8bbcac16f7fa1d40",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/push_block_mujoco",
+          "sha": "8274c111607353cce97557dd14dd6e00c39cd375",
+          "tags": [
+            "safetensors",
+            "Gr00tN1d6",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/mujoco_walk_to_table",
+          "sha": "3faaad300c0398376caf7b05556c60c51eabe0e2",
+          "tags": [
+            "safetensors",
+            "Gr00tN1d6",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/push_box_mujoco",
+          "sha": "b67961f6e97f104548a052e4d5246dde32500d79",
+          "tags": [
+            "safetensors",
+            "Gr00tN1d6",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/mujoco_walk_to_table_2",
+          "sha": "bc9d9b9e9e558f0e45756a42c979f3dffa180a72",
+          "tags": [
+            "safetensors",
+            "Gr00tN1d6",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "pravsels/arx5-mujoco-world-model",
+          "sha": "668c81052469ebac64a7b905bcb62ce499ed8432",
+          "tags": [
+            "arx5",
+            "mujoco",
+            "world-model",
+            "nanoGPT",
+            "dynamics",
+            "license:mit",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "lcccluck/mujoco-lerobot-train",
+          "sha": "d9e6689d745d757d9665e8a48e321abc0f60892d",
+          "tags": [
+            "lerobot",
+            "mujoco",
+            "robotics",
+            "imitation-learning",
+            "act",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "pravsels/arx5-mujoco-rwm-sweep-500k",
+          "sha": "0989acf4d87a7aa3b9b9765558b064610b0f1797",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "pravsels/arx5-mujoco-wm-delta-sweep-1M",
+          "sha": "f3ef15b50a21b175a0890563b91bf308ab8daaea",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "pravsels/arx5-mujoco-wm-ft-rollout-stability",
+          "sha": "beadea509e4df452029d3f08013bd5d1a71aa2e3",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/act-so101-mujoco-cube_on_tray-v1",
+          "sha": "676050ad8a25816c238389a31795d1498691ec32",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "act",
+            "dataset:bendca61/vla-mujoco-so101-cube_on_tray-leader-v1",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/smolvla-mujoco-so101-cube_on_tray",
+          "sha": "d9da3285e866aa6464ea1c6e71363d03d4c85682",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "smolvla",
+            "robotics",
+            "dataset:bendca61/vla-mujoco-so101-cube_on_tray-leader-v1",
+            "arxiv:2506.01844",
+            "base_model:lerobot/smolvla_base",
+            "base_model:finetune:lerobot/smolvla_base",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/act-so101-mujoco-cube_on_tray_leader_5070",
+          "sha": "424e667c784bcdd5921710ef03d9dadcc6a75e24",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "act",
+            "robotics",
+            "dataset:bendca61/vla-mujoco-so101-cube_on_tray-leader-v1",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/act-so101-mujoco-cube_on_tray_leader",
+          "sha": "45bc447b6033972f5077458ebf9b9a1762400e9a",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "act",
+            "robotics",
+            "dataset:bendca61/vla-mujoco-so101-cube_on_tray-leader-v1",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/act-so101-mujoco-cube_on_tray_overfit_5070",
+          "sha": "2c7d29e38d94d427ef7c5d13d257bd88dafb0507",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "act",
+            "dataset:bendca61/vla-mujoco-so101-cube_on_tray-leader-v1",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/act-so101-mujoco-cube_on_tray_overfit_2",
+          "sha": "7f64b3768d028dcbc4e8582be349dacfcd9c108b",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "act",
+            "robotics",
+            "dataset:bendca61/vla-mujoco-so101-cube_on_tray-leader-v1",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "enactic/act-openarm-2-cell-pick_up_cube_mujoco_past",
+          "sha": "9ea69f35e0390dd27f2d807ff8943a90a33a571d",
+          "tags": [
+            "safetensors",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/sort_boxes_mujoco",
+          "sha": "d68294b4d5512f30606514f60b7a356d1ba1e7a6",
+          "tags": [
+            "safetensors",
+            "Gr00tN1d7",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "xuance/benchmark-mujoco",
+          "sha": "eaace0b74a1db9fabdb01cca63579606a12bdad1",
+          "tags": [
+            "license:mit",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "YSL2683/unitree-g1-mujoco-test",
+          "sha": "0257fd0fd264ad98bbaffa18752a24fac7474793",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "VMXVMX/act-openarm-2-cell-pick_up_cube_mujoco",
+          "sha": "6e12a0eb7122f914731c99994654815306d1e28a",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "act",
+            "robotics",
+            "dataset:enactic/openarm-2-cell-pick_up_cube_mujoco-lerobot",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "szk1ck/so101-pickplace-sim-mujoco",
+          "sha": "3dcc200be7aa0f8b19130586ab7b99d6ff304494",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "act",
+            "dataset:szk1ck/so101-pickplace-sim-mujoco",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Datawhale/every-embodied-smolvla-mujoco-pnp",
+          "sha": "eb0cb619b9923a9bc554e07e46a8d7547947a1ed",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "embodied-ai",
+            "smolvla",
+            "mujoco",
+            "rocm",
+            "amd",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Datawhale/every-embodied-pi0-mujoco-pnp",
+          "sha": "4d537acea422b9cc9e2c3fc7490b8b680768ab6a",
+          "tags": [
+            "safetensors",
+            "robotics",
+            "embodied-ai",
+            "pi0",
+            "rocm",
+            "amd",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Datawhale/every-embodied-act-mujoco-pnp",
+          "sha": "8ac75c8e8d7d94c458bdb7fcdb513ec7a9f1755f",
+          "tags": [
+            "safetensors",
+            "robotics",
+            "embodied-ai",
+            "act",
+            "rocm",
+            "amd",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "IPEC-COMMUNITY/mujoco_menagerie",
+          "sha": "229c97b4b408de6388a64b9bcec803521e7eb5e3",
+          "tags": [
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "enactic/act-openarm-2-cell-pick_up_cube_mujoco",
+          "sha": "27cbd9a205d2e006aef518a54a3c53cf8e421a13",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "act",
+            "robotics",
+            "dataset:k1000dai/openarm-2-cell-pick_up_cube_mujoco-lerobot",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "artnfull/connect-ai-artnfull-mujoco-pusher-ppo",
+          "sha": "42c2ff609d0e4937dc7f384a8312d85239163375",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "ppo",
+            "gymnasium",
+            "mujoco",
+            "robotics",
+            "physical-ai",
+            "pusher-v5",
+            "deep-reinforcement-learning",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ngocthuong2212/act_sim2real_mujoco_finetuned",
+          "sha": "e6cbdf8bb15e8d6428d520f0f426841cb3847ac1",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "act",
+            "dataset:vasco281204/so101_sim2real_baseline",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ngocthuong2212/act_sim2real_mujoco_finetuned_v2",
+          "sha": "69854a8ac6cdd8071869740eef9a490c5d6cf709",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "act",
+            "dataset:vasco281204/so101_sim2real_delay_shift_v2_spaced_200",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "moona-ai/mujoco-pusher-v5-ppo",
+          "sha": "d9176d09bf9a188ede4b6938cf5b80d249f8928a",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "ppo",
+            "gymnasium",
+            "mujoco",
+            "pusher-v5",
+            "robotics",
+            "physical-ai",
+            "robotic-arm",
+            "continuous-control",
+            "arxiv:1707.06347",
+            "license:mit",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ngocthuong2212/act_sim2real_mujoco_36sim_v2",
+          "sha": "656c496f38d1c1e5ea3e199e7522813c0fd69a40",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "act",
+            "robotics",
+            "dataset:vasco281204/so101_sim2real_baseline_green_block_mix_36_64_200",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujocoE100_act_20260908_0915",
+          "sha": "1d132f7a381a3ac5fc016dfae788b5b526c2da3a",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "act",
+            "dataset:ases200q2/roboverse-pick_cube-mujocoE100",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujocoE100_pi05_lora",
+          "sha": "852b5f9eadacdab9c2ff89fb2950022f37804616",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "pi05",
+            "dataset:ases200q2/roboverse-pick_cube-mujocoE100",
+            "base_model:lerobot/pi05_base",
+            "base_model:finetune:lerobot/pi05_base",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "artnfull/open-bird-robot-mujoco-ppo",
+          "sha": "f5263820518fa7fcf1f9f9968f3fc737b51447af",
+          "tags": [
+            "transformers",
+            "open_bird_bipedal_vtol",
+            "reinforcement-learning",
+            "robotics",
+            "physical-ai",
+            "mujoco",
+            "ppo",
+            "bird",
+            "robot-bird",
+            "bipedal-vtol",
+            "lerobot",
+            "autonomous-agents",
+            "license:apache-2.0",
+            "model-index",
+            "endpoints_compatible",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujocoE100_pi05_lora_20260911_0953",
+          "sha": "fc481662854087288cad8fa5a5c43427b6b647ff",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "pi05",
+            "dataset:ases200q2/roboverse-pick_cube-mujoco-E100",
+            "base_model:lerobot/pi05_base",
+            "base_model:finetune:lerobot/pi05_base",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujocoE100_act_20260912_0941",
+          "sha": "264c9aa12b360a0f8214536f80a5abba8b9c10bc",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "act",
+            "dataset:ases200q2/roboverse-pick_cube-mujoco-E100",
+            "arxiv:2304.13705",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujocoE100_qwen_oft_20260914_0854",
+          "sha": "41439824c851282ca36ff436a5ae570a6409ffc2",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "starvla",
+            "robotics",
+            "dataset:ases200q2/roboverse-pick_cube-mujoco-E100",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse_pick_cube_mujocoE100_qwen_oft_20260914_0858",
+          "sha": "ac690f0710b51a89f1d19b2a98e494e238937bc7",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "starvla",
+            "dataset:ases200q2/roboverse-pick_cube-mujoco-E100",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "HoonheeCho/dvla-mujoco-act-events",
+          "sha": "7f9ca7300eda197817378d38d8e3d2b07ecf4db6",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "burnboom/mujoco-triple-swingup",
+          "sha": "d2b8626b655296aedbe4b14f48975c90f1f0bb0a",
+          "tags": [
+            "mujoco",
+            "robotics",
+            "control",
+            "trajectory-optimization",
+            "optimal-control",
+            "underactuated",
+            "inverted-pendulum",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "HoonheeCho/dvla-mujoco-v2-basket-act-rgb250",
+          "sha": "9fab083586e2454a77f8b651573783ca4536e23e",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "robotics",
+            "act",
+            "mujoco",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "mizuchi-lab/unitree-g1-mujoco",
+          "sha": "a5d93f575293e43c3383c145c101c1f2ca9255fc",
+          "tags": [
+            "lerobot",
+            "mujoco",
+            "unitree-g1",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "davidwei79/unitree-g1-mujoco-brainco",
+          "sha": "99806d8c7e9b8dc4c1cd500450c3f563a52a8953",
+          "tags": [
+            "lerobot",
+            "mujoco",
+            "unitree-g1",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "suuu3/so101_mujoco_sim2real",
+          "sha": "888b991a713ac08c1d8c27e7a2fcb018332a8a23",
+          "tags": [
+            "lerobot",
+            "so101",
+            "mujoco",
+            "ppo",
+            "distillation",
+            "sim2real",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "mohario/pi05-mujoco-pick-finetuned",
+          "sha": "780d56971bfd06b937e2907ee781c334aaabcdf7",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "pi05",
+            "robotics",
+            "dataset:mohario/orange-object-staged",
+            "base_model:lerobot/pi05_base",
+            "base_model:finetune:lerobot/pi05_base",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "HoonheeCho/dvla-mujoco-i3-ckpt-20261007",
+          "sha": "4ea1f9734d05871144758d6e8b3c5c4ad753de33",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "mizuchi-lab/unitree-g1-mujoco-worlds",
+          "sha": "b6924b10e9014eb14b443beebac25b7e52db7f2b",
+          "tags": [
+            "lerobot",
+            "mujoco",
+            "unitree-g1",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/sort_boxes_mujoco_2",
+          "sha": "3d0cbe79b93cc32cf96b7c538e36b10c5ff95ebf",
+          "tags": [
+            "safetensors",
+            "Gr00tN1d7",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "maximellerbach/omx-multicubes-mujoco",
+          "sha": "b48fc3742a4b47f47acd56df593d133f8b252b71",
+          "tags": [
+            "lerobot",
+            "envhub",
+            "robotics",
+            "simulation",
+            "mujoco",
+            "omx",
+            "robotis",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Zainulabedin1/rl-mujoco-reacher-ppo",
+          "sha": "936d6ccf4eaca86e333fa4421e7dba18d1732094",
+          "tags": [
+            "ppo-actor-mujoco-reacher",
+            "reinforcement-learning",
+            "ppo",
+            "continuous-control",
+            "robotic-manipulation",
+            "mujoco",
+            "mechanical-engineering",
+            "license:mit",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "izblue/mujoco-lunarlander-v1",
+          "sha": "edc9297deaa21709f69bdffc2eb46c6ab8b077bc",
+          "tags": [
+            "gymnasium",
+            "reinforcement-learning",
+            "dqn",
+            "deep-reinforcement-learning",
+            "mujoco",
+            "lunar-lander",
+            "pytorch",
+            "robotics",
+            "license:mit",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "izblue/mujoco-lunarlander-v2",
+          "sha": "c86f52fd050cd6e5e1ff69172698f48d9c670ec3",
+          "tags": [
+            "gymnasium",
+            "reinforcement-learning",
+            "dqn",
+            "deep-reinforcement-learning",
+            "custom-environment",
+            "lunar-lander",
+            "pytorch",
+            "python",
+            "license:mit",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "mklovin/smolvla_icub_mujoco_train50",
+          "sha": "9ee8511374d110b08670fd82cb42b9a7a8a5af85",
+          "tags": [
+            "lerobot",
+            "safetensors",
+            "smolvla",
+            "icub",
+            "mujoco",
+            "robotics",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ywsldxk1/mujoco-cn",
+          "sha": "e753a955843195915d748f3c24347b7c39d502c4",
+          "tags": [
+            "mujoco",
+            "robotics",
+            "simulator",
+            "python",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/smolvla_vlm_stationary_sort_cube_mujoco_augment_paused_color_002500",
+          "sha": "e75e1a269e1e882dcedb5a7c70fc56c05d6af90c",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/smolvla_vlm_stationary_sort_cube_mujoco_augment_paused_color_005000",
+          "sha": "656dbc6e88a8839f86dd4847eeecab7f87c654e5",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/smolvla_vlm_stationary_sort_cube_mujoco_augment_paused_color_007500",
+          "sha": "cddcca96c78fa1caf83e630f7fcacf3edd2ecfb4",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/smolvla_vlm_stationary_sort_cube_mujoco_augment_paused_color",
+          "sha": "aa87520e7cfcad3768dafe77d203076315ff0118",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/smolvla_vlm_stationary_sort_cube_mujoco_augment_paused_colorwords",
+          "sha": "4cff841e5210e42007debbcf7693df5f0cfc2a85",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/pi0_stationary_sort_cube_mujoco_augment_paused_colorwords",
+          "sha": "6906fe9db8c78bab77857a08fc9bda92eb544020",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/smolvla_fullft_stationary_sort_cube_mujoco_augment_paused_color",
+          "sha": "fe1d95d3779202e5c17ec8bdadb1fcc7a9ec5890",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/pi0_fullft_stationary_sort_cube_mujoco_augment_paused_colorwords",
+          "sha": "c333517cf1a8d7d4aa227487aa1a41fd209bdf90",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/pi0_mobile_chain_orig_mujoco_augment",
+          "sha": "5a2532f023a906540e928d374ef940e59419a2c0",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/pi0_fullft_mobile_chain_orig_mujoco_augment",
+          "sha": "ffab46814a82508f6f1b99df92d745ab17c86fb3",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Jasmin71/connectailab-rl-mihyun-v2-mujoco-hopper-ppo",
+          "sha": "a43b1b82a204150027ff43f079f7c1cbe45315c4",
+          "tags": [
+            "pytorch",
+            "reinforcement-learning",
+            "ppo",
+            "mujoco",
+            "hopper-v5",
+            "continuous-control",
+            "connect-ai-lab",
+            "connectailab",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "hwihwalab/mujoco-physics-playengine",
+          "sha": "221d685f64138c82edd88d1d5071b34d499b741f",
+          "tags": [
+            "mujoco",
+            "physical-ai",
+            "robotics",
+            "robotics-environment",
+            "robot-learning",
+            "control-systems",
+            "sim-to-real",
+            "reinforcement-learning",
+            "reinforcement-learning-environments",
+            "gymnasium",
+            "gym",
+            "autonomous-agents",
+            "cartpole",
+            "inverted-pendulum",
+            "lqr",
+            "pure-pursuit",
+            "inverse-kinematics",
+            "pid-controller",
+            "multi-body-dynamics",
+            "physics-simulation",
+            "physics-engine",
+            "game-physics",
+            "digital-twin",
+            "simulation",
+            "web-game",
+            "arcade",
+            "interactive-demo",
+            "web-audio-api",
+            "procedural-generation",
+            "zero-asset",
+            "fall-guys",
+            "party-animals",
+            "educational",
+            "solopreneur",
+            "fastapi",
+            "hwihwalab",
+            "en",
+            "ko",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Jasmin71/connectailab-rl-mihyun-v1-mujoco-ball-ppo",
+          "sha": "b7191fde964246b858f4991b4401bf32b09ed9cb",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "deep-reinforcement-learning",
+            "ppo",
+            "mujoco",
+            "gymnasium",
+            "continuous-control",
+            "custom-simulator",
+            "connect-ai-lab",
+            "connectailab",
+            "aicitybuilders",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Charlottej23/mujoco-office-tidy-robot-ppo",
+          "sha": "d03fb398d9c6fccd32aa6dc0c06fd36b3096d634",
+          "tags": [
+            "stable-baselines3",
+            "mujoco",
+            "reinforcement-learning",
+            "ppo",
+            "robotics",
+            "mobile-manipulator",
+            "physical-ai",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "HoonheeCho/dvla-mujoco-mt3w2-ckpt-20261112",
+          "sha": "8f27fd9469160a4efa0b8f4c5ec572bf2d0e5b22",
+          "tags": [
+            "safetensors",
+            "robotics",
+            "vision-language-action",
+            "event-camera",
+            "mujoco",
+            "license:other",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "casareborgia/mujoco-kbf-4ball-rl",
+          "sha": "fda9955b1f7b9532f8cb09c96b87e039b4a53895",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "mujoco",
+            "pooltool",
+            "billiards",
+            "carom",
+            "sac",
+            "pytorch",
+            "simulation-search",
+            "planning",
+            "domain-randomization",
+            "nine-ball",
+            "eight-ball",
+            "ko",
+            "en",
+            "license:mit",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "lerobot/asimov-mujoco",
+          "sha": "9c1f4185f3e0a5622399314ee688b815395e7765",
+          "tags": [
+            "lerobot",
+            "mujoco",
+            "asimov",
+            "humanoid",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/pi0_fullft_aug_mobile_chain_orig_mujoco_augment",
+          "sha": "d0d7e9db109976f396f366eb6b10fde96179a0e9",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "tysyuvraj/revo2-shadow-mujoco-hands",
+          "sha": "f79b8d490aebb7f617d4b95691f03cc08646e82f",
+          "tags": [
+            "robotics",
+            "mujoco",
+            "teleoperation",
+            "dexterous-manipulation",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/pi0_fullft_v2_mobile_chain_orig_mujoco_augment_v2",
+          "sha": "0fb51a147bf9bf31decac28156ec96f13152b417",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/pi0_fullft_v3_mobile_chain_orig_mujoco_augment_v2_phase",
+          "sha": "d8e1439852d669bbdf71441683958f770f34ef0a",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "m-serra/unitree-g1-mujoco",
+          "sha": "bbc7f734bf0c84fb387760258b04504d4e1b5658",
+          "tags": [
+            "lerobot",
+            "mujoco",
+            "unitree-g1",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "minjunglee27/connectailab-rl-highj-v1-mujoco-ball-ppo",
+          "sha": "a18ad5da1f574bcb0141fb6eba9c2643eb8e891b",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "ppo",
+            "mujoco",
+            "gymnasium",
+            "custom-env",
+            "lidar",
+            "connect-ai-lab",
+            "connectailab",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "minjunglee27/connectailab-rl-highj-v2-mujoco-ball-ppo",
+          "sha": "9fcb735bee521cfc82ff6c9ebc794b5d1fd7513c",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "ppo",
+            "mujoco",
+            "gymnasium",
+            "custom-env",
+            "lidar",
+            "connect-ai-lab",
+            "connectailab",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "minjunglee27/connectailab-rl-highj-v1-mujoco-go2-ppo",
+          "sha": "04107ecc3cadd23d15af04ad84db5ad713b35c79",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "ppo",
+            "mujoco",
+            "robotics",
+            "quadruped",
+            "unitree-go2",
+            "mujoco-menagerie",
+            "connect-ai-lab",
+            "connectailab",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "minjunglee27/connectailab-rl-highj-v2-mujoco-go2-ppo",
+          "sha": "7376be98fb7b633583ced4de304c42b64cae58c2",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "ppo",
+            "mujoco",
+            "robotics",
+            "quadruped",
+            "unitree-go2",
+            "mujoco-menagerie",
+            "connect-ai-lab",
+            "connectailab",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "minjunglee27/connectailab-rl-highj-v1-mujoco-delivery-ppo",
+          "sha": "d8e8a1b537f6d8ad17a29ca87bc878c40543c341",
+          "tags": [
+            "stable-baselines3",
+            "reinforcement-learning",
+            "ppo",
+            "mujoco",
+            "mobile-robot",
+            "lidar",
+            "obstacle-avoidance",
+            "connect-ai-lab",
+            "connectailab",
+            "model-index",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CommandPrompt/aespace-mujoco",
+          "sha": "ecfb2a8482e0c1de0f687db9fafd3afa75670309",
+          "tags": [
+            "mujoco",
+            "physics",
+            "agentic",
+            "opensourceware",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-mujoco",
+          "sha": "10e8718318077a488034cadf55756d43a1136d23",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-dart-mujoco",
+          "sha": "c6aca05ce1b231e3e63af6dda26872a026455333",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-mujoco-20k",
+          "sha": "06ce38b48af8b454a21014f355a5def799a16854",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-dart-dense-mujoco",
+          "sha": "21eb52069611c55205b53827b26d887ab16911d1",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-mujoco-20k-r2",
+          "sha": "19cf5c84e193952cec65f7868aa36319341cb9ae",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-dart-mujoco-r2",
+          "sha": "01852b759de2590ba27330cb1414f66fde46477c",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-dart-dense-mujoco-r2",
+          "sha": "56c55ecedb5ac254390627eb05b2dfd0a2ba7720",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-mujoco-v2-50k",
+          "sha": "6e94031daf020e436614009f024b341814fa08ed",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-dart-dense-mujoco-50k",
+          "sha": "67c5e6caaf5b5bee7bc3c3a2ad72d64ccdaecd14",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-dart-mujoco-50k-r2",
+          "sha": "7a71407e26392c1e120063758f35227b45f5e424",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-dart-dense-mujoco-50k-r2",
+          "sha": "a77519cc4729bce26c5a41517965c8b1c3fe29ee",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-dart-mujoco-v3-50k",
+          "sha": "1e3b7ad7fdb0b880f2b090db296c9c4d0e432684",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-tray-mujoco-v3-50k",
+          "sha": "63028868499b263ee3dc2ab88c9f38c7092a9f92",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/act-posco-tray-mujoco-v3-80k",
+          "sha": "bf518298aaf3984fb5ee210a27b69bcd7f583647",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/dp-posco-tray-dart-mujoco-v3-100k",
+          "sha": "cbe6a91a644b2f3108e27a2ac1f6bb04d09a6f04",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/act-posco-tray-dart-small-mujoco-v3-80k",
+          "sha": "2508e4db22ead6fb9fa8bcde8098a0d7e13d72a8",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-round-mujoco-v4-50k",
+          "sha": "fb2b728cb26ce474e5ff79145a9aa047d320b121",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/gr00t-n1.7-posco-round-dart-mujoco-v4-50k",
+          "sha": "2628cd0ccac0c0dccf34bfe95290bed619964b38",
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "label_matches": []
+        }
+      ]
+    }
   ]
 }
