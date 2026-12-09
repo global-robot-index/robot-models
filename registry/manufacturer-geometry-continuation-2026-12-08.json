@@ -1278888,6 +1278888,88 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "ori-drs/hesai_description": {
+      "repository": "ori-drs/hesai_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ori-drs/hesai_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:30:24Z",
+          "status": 200,
+          "file": "responses/f8c9b56986f099aeb9f1.json",
+          "sha256": "ebb3c616f6154934c9acccbfe264776d1fdc860aac5d2b5c0646e011ce7d8f55",
+          "bytes": 11605,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4344",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ori-drs/hesai_description/git/trees/834ed126aef58bba51853c6fe900c808c5f6310a?recursive=1",
+          "requested_at": "2026-12-09T08:30:26Z",
+          "status": 200,
+          "file": "responses/c7caa305152e5508e032.json",
+          "sha256": "efa69d21d8cfdfe9fb5f08242dfb656de5df8bb55703e53b25bf799c4136e024",
+          "bytes": 5039,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4343",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "834ed126aef58bba51853c6fe900c808c5f6310a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 15,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/visual/qt64.dae",
+          "git_blob": "b68a160e2206254a541b63db59fbccc2ee0d3126",
+          "bytes": 2198885
+        },
+        {
+          "path": "meshes/visual/xt32.dae",
+          "git_blob": "175b71e9063a8903b80068d4b3b0c29d46cc3408",
+          "bytes": 948216
+        },
+        {
+          "path": "urdf/gazebo.urdf.xacro",
+          "git_blob": "888ab82b04a298f34644f3188b994f40bc7de224",
+          "bytes": 2399
+        },
+        {
+          "path": "urdf/hesai_qt64.urdf.xacro",
+          "git_blob": "d87193ca7050f6eea790b660e3e048d8f2efdf1e",
+          "bytes": 2153
+        },
+        {
+          "path": "urdf/hesai_qt64_standalone.urdf.xacro",
+          "git_blob": "2dfd401dd560c797d24448e067c87217e82c6cb8",
+          "bytes": 579
+        },
+        {
+          "path": "urdf/hesai_xt32.urdf.xacro",
+          "git_blob": "1ec49b7a587e7f346745cba878ace65c99159df4",
+          "bytes": 2200
+        },
+        {
+          "path": "urdf/hesai_xt32_standalone.urdf.xacro",
+          "git_blob": "d709fdc7242ccff68417ca1ab2291603e5fde4c2",
+          "bytes": 579
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1280540,6 +1280622,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Hesai",
+        "query": "\"Hesai\" urdf OR \"Hesai\" mujoco OR \"Hesai\" isaac OR \"Hesai\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Hesai%22+urdf+OR+%22Hesai%22+mujoco+OR+%22Hesai%22+isaac+OR+%22Hesai%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:30:23Z",
+            "status": 200,
+            "file": "responses/e43b4f3b65419bf8a16c.json",
+            "sha256": "b8d2b15ebf9f7c53bb71f32d5aa7701f96cd55fa1c2a06eeaadf7d715265a49b",
+            "bytes": 5605,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796805084",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1280566,6 +1280668,12 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "8f530b85df8b8bdb8655a0fc47cdae59b01813a7"
+      },
+      {
+        "repository": "ori-drs/hesai_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "834ed126aef58bba51853c6fe900c808c5f6310a"
       }
     ]
   }
