@@ -1298509,6 +1298509,50 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "tori-n-m/historical-figures-ai": {
+      "repository": "tori-n-m/historical-figures-AI",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/tori-n-m/historical-figures-AI/commits/HEAD",
+          "requested_at": "2026-12-09T09:15:35Z",
+          "status": 200,
+          "file": "responses/46341eb6688fe8937009.json",
+          "sha256": "9dc0d5ae55048cc9067cc37881160b5b00145fe798afc95b89074d805bbf92e9",
+          "bytes": 7601,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4705",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/tori-n-m/historical-figures-AI/git/trees/fd28a5c4412f49f5be91dddf0d6677c6d6ac2856?recursive=1",
+          "requested_at": "2026-12-09T09:15:36Z",
+          "status": 200,
+          "file": "responses/8c4ebd685b2af80084a2.json",
+          "sha256": "16a080e3672a5534a63bc679d3b341ac9463400fee977700ceff10ce7d4fb480",
+          "bytes": 2599,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4704",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fd28a5c4412f49f5be91dddf0d6677c6d6ac2856",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 7,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1302721,6 +1302765,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Figure AI",
+        "query": "\"Figure AI\" urdf OR \"Figure AI\" mujoco OR \"Figure AI\" isaac OR \"Figure AI\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Figure+AI%22+urdf+OR+%22Figure+AI%22+mujoco+OR+%22Figure+AI%22+isaac+OR+%22Figure+AI%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:15:33Z",
+            "status": 200,
+            "file": "responses/9fc44a5abae46e86acf0.json",
+            "sha256": "8b671c6d1d61efa1c10e1b06badf3b6d1cf4fb453860b5d1e771a94e50aa5e3a",
+            "bytes": 5714,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796807783",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1304451,6 +1304515,12 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "484a06b3f0420cf2476710cc6aade22e3f51d8dc"
+      },
+      {
+        "repository": "tori-n-m/historical-figures-AI",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "fd28a5c4412f49f5be91dddf0d6677c6d6ac2856"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
