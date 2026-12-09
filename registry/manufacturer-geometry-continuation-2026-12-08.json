@@ -1299751,6 +1299751,58 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "lvjonok/skydio_x2_description": {
+      "repository": "lvjonok/skydio_x2_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/lvjonok/skydio_x2_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:21:13Z",
+          "status": 200,
+          "file": "responses/4f2df81571f34a356742.json",
+          "sha256": "e249d1d5828f2f9a0d8428457c6c55109cffffaf65698b47776f97de8bbf804b",
+          "bytes": 16723,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4651",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/lvjonok/skydio_x2_description/git/trees/66d04eccece85fa1bdb9c0f7cffd602383790603?recursive=1",
+          "requested_at": "2026-12-09T09:21:15Z",
+          "status": 200,
+          "file": "responses/6c764ea049c7c520b8c0.json",
+          "sha256": "83525718b68f54d625c021a8ee78849d0f44a6a4bc563bafa42d237375b08e08",
+          "bytes": 1806,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4650",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "66d04eccece85fa1bdb9c0f7cffd602383790603",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 5,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/skydio_x2.urdf",
+          "git_blob": "b88bf9e786d0c76ff7996eec259ba0d71b39fb68",
+          "bytes": 3556
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1304383,6 +1304435,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Skydio",
+        "query": "\"Skydio\" urdf OR \"Skydio\" mujoco OR \"Skydio\" isaac OR \"Skydio\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Skydio%22+urdf+OR+%22Skydio%22+mujoco+OR+%22Skydio%22+isaac+OR+%22Skydio%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:21:12Z",
+            "status": 200,
+            "file": "responses/5680edf725604ae60bb2.json",
+            "sha256": "733f2d61e86110af6ea6c469dbd6d4986c5e15ba9c28df325413adf2f19b625d",
+            "bytes": 5821,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796808133",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1306281,6 +1306353,12 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "e3cd63d38965a4a7e7b68e705ec1d2c1fc294212"
+      },
+      {
+        "repository": "lvjonok/skydio_x2_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "66d04eccece85fa1bdb9c0f7cffd602383790603"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
