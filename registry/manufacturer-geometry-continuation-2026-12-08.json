@@ -1296157,6 +1296157,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Rova Batteries",
+        "query": "\"Rova Batteries\" urdf OR \"Rova Batteries\" mujoco OR \"Rova Batteries\" isaac OR \"Rova Batteries\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Rova+Batteries%22+urdf+OR+%22Rova+Batteries%22+mujoco+OR+%22Rova+Batteries%22+isaac+OR+%22Rova+Batteries%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:05:46Z",
+            "status": 200,
+            "file": "responses/3afff25695b453fe52bc.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796807169",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
