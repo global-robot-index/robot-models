@@ -1300173,6 +1300173,718 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "syswonder/primitive-deep_robotics-lite3_description": {
+      "repository": "syswonder/primitive-deep_robotics-lite3_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/syswonder/primitive-deep_robotics-lite3_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:24:41Z",
+          "status": 200,
+          "file": "responses/b425bf50821703f3931a.json",
+          "sha256": "60b0b0cc68a59b693291b48a4983aa42042f1a8ab5188be2e5e684c8951615d4",
+          "bytes": 5030,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4645",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/syswonder/primitive-deep_robotics-lite3_description/git/trees/66e852d777698475e31db72d5db56c0cedbc20dc?recursive=1",
+          "requested_at": "2026-12-09T09:24:42Z",
+          "status": 200,
+          "file": "responses/2b1903105f1b4ec6193b.json",
+          "sha256": "bc61e5f2beaaffb5fe55dc21747a00f26e34706e776bae0071951d1017b60cdb",
+          "bytes": 56153,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4644",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "66e852d777698475e31db72d5db56c0cedbc20dc",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 154,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_mjcf/meshes/hip.STL",
+          "git_blob": "dae29cb2dea74189b1c4235e6a5d00156ed134e4",
+          "bytes": 326084
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_mjcf/meshes/shank.STL",
+          "git_blob": "ec157d71d18e0f02433404e62baf8d60146688c4",
+          "bytes": 1352184
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_mjcf/meshes/thigh.STL",
+          "git_blob": "97c9037ffb8d4ff386d233ce6b5ff9475fe8baac",
+          "bytes": 499284
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_mjcf/meshes/torso.STL",
+          "git_blob": "39bcded4b29d8ad52d23155d79b8bf7b1831443e",
+          "bytes": 1318334
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_mjcf/mjcf/Lite3.xml",
+          "git_blob": "591325bd2bf0fc2485820f868ff1daeabcf92d2d",
+          "bytes": 14458
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_urdf/meshes/d435.dae",
+          "git_blob": "0ed32368fc5ba6912be530395a72553de9f21d9e",
+          "bytes": 15782439
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_urdf/meshes/hip.STL",
+          "git_blob": "dae29cb2dea74189b1c4235e6a5d00156ed134e4",
+          "bytes": 326084
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_urdf/meshes/shank.STL",
+          "git_blob": "ec157d71d18e0f02433404e62baf8d60146688c4",
+          "bytes": 1352184
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_urdf/meshes/thigh.STL",
+          "git_blob": "97c9037ffb8d4ff386d233ce6b5ff9475fe8baac",
+          "bytes": 499284
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_urdf/meshes/torso.STL",
+          "git_blob": "39bcded4b29d8ad52d23155d79b8bf7b1831443e",
+          "bytes": 1318334
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_urdf/urdf/Lite3.urdf",
+          "git_blob": "fb9c0d68af90ff1e6e08a6a0685204d2787d1ec6",
+          "bytes": 21470
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_usd/Lite3.usd",
+          "git_blob": "8c28ed3541f1acfd82dc0e191e0b56c2b0828f87",
+          "bytes": 1454
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_usd/configuration/Lite3_base.usd",
+          "git_blob": "2f02699a7de1744ba05bc87239175581e714a7c5",
+          "bytes": 5043488
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_usd/configuration/Lite3_physics.usd",
+          "git_blob": "f6058eebff7a102a89a3fb5f946e5c1ae64986bd",
+          "bytes": 6387
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_usd/configuration/Lite3_robot.usd",
+          "git_blob": "49a42742d7c9e36ec337f0beb700dc9027d4f4e8",
+          "bytes": 2042
+        },
+        {
+          "path": "deep_robotics_model/Lite3/Lite3_usd/configuration/Lite3_sensor.usd",
+          "git_blob": "2326f0b61b79219b0776e2da69eb89ff9e0695ba",
+          "bytes": 645
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/base_link.STL",
+          "git_blob": "97683841dfb2ca5f5f63ee958ae793b04ef0f153",
+          "bytes": 1340484
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/fl_hipx.STL",
+          "git_blob": "b94b0477017391fa2139e2f81a8c09e6575b1ea8",
+          "bytes": 455384
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/fl_hipy.STL",
+          "git_blob": "35e092dcce2eb35b6388b701e19043fa43cc1d13",
+          "bytes": 905234
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/fl_knee.STL",
+          "git_blob": "ae0237ac28f19491d173d86416d6844b78061df7",
+          "bytes": 697884
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/fl_wheel.STL",
+          "git_blob": "01d53ef7ae6bc00ac2fd8fb9a904a0be43bcfe24",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/fr_hipx.STL",
+          "git_blob": "17e6922e137fd48cea16ad393a07e7a94fc8997b",
+          "bytes": 421084
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/fr_hipy.STL",
+          "git_blob": "1d7dca104e5a47d7e534ce495c35362b00905da5",
+          "bytes": 884834
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/fr_knee.STL",
+          "git_blob": "c1f46af7d7c620a7cc4d78095adda6756ce680ed",
+          "bytes": 694634
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/fr_wheel.STL",
+          "git_blob": "0a1c75d5fc018655afaebad33f26a5cfd6b59324",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/hl_hipx.STL",
+          "git_blob": "b758ab7d000a3668988df66e6ba52b4674fce997",
+          "bytes": 421034
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/hl_hipy.STL",
+          "git_blob": "845fc6845930a88eca4dd2051d5420341eb970e7",
+          "bytes": 884884
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/hl_knee.STL",
+          "git_blob": "3dd50b417c472a37683f10e0065323b25e2b2335",
+          "bytes": 694634
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/hl_wheel.STL",
+          "git_blob": "400a0eb02859d620372f8e38f4b92a085492a45e",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/hr_hipx.STL",
+          "git_blob": "ab1de20648cd8efae62a40abe26419de3963ffbf",
+          "bytes": 421534
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/hr_hipy.STL",
+          "git_blob": "76467e1a466797875cc7abc4eebfa8aa3a035196",
+          "bytes": 918834
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/hr_knee.STL",
+          "git_blob": "8641c879502ddfe002337c5455fc81a4678249d4",
+          "bytes": 694784
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/meshes/hr_wheel.STL",
+          "git_blob": "a86b3778664e60b62bc866082bfc52d5a62400f0",
+          "bytes": 624484
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_mjcf/mjcf/M20.xml",
+          "git_blob": "f62bd6361dcff3c1f5a10eef5af00af5e07bd41d",
+          "bytes": 18103
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/base_link.STL",
+          "git_blob": "97683841dfb2ca5f5f63ee958ae793b04ef0f153",
+          "bytes": 1340484
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/fl_hipx.STL",
+          "git_blob": "b94b0477017391fa2139e2f81a8c09e6575b1ea8",
+          "bytes": 455384
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/fl_hipy.STL",
+          "git_blob": "35e092dcce2eb35b6388b701e19043fa43cc1d13",
+          "bytes": 905234
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/fl_knee.STL",
+          "git_blob": "ae0237ac28f19491d173d86416d6844b78061df7",
+          "bytes": 697884
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/fl_wheel.STL",
+          "git_blob": "01d53ef7ae6bc00ac2fd8fb9a904a0be43bcfe24",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/fr_hipx.STL",
+          "git_blob": "17e6922e137fd48cea16ad393a07e7a94fc8997b",
+          "bytes": 421084
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/fr_hipy.STL",
+          "git_blob": "1d7dca104e5a47d7e534ce495c35362b00905da5",
+          "bytes": 884834
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/fr_knee.STL",
+          "git_blob": "c1f46af7d7c620a7cc4d78095adda6756ce680ed",
+          "bytes": 694634
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/fr_wheel.STL",
+          "git_blob": "0a1c75d5fc018655afaebad33f26a5cfd6b59324",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/hl_hipx.STL",
+          "git_blob": "b758ab7d000a3668988df66e6ba52b4674fce997",
+          "bytes": 421034
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/hl_hipy.STL",
+          "git_blob": "845fc6845930a88eca4dd2051d5420341eb970e7",
+          "bytes": 884884
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/hl_knee.STL",
+          "git_blob": "3dd50b417c472a37683f10e0065323b25e2b2335",
+          "bytes": 694634
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/hl_wheel.STL",
+          "git_blob": "400a0eb02859d620372f8e38f4b92a085492a45e",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/hr_hipx.STL",
+          "git_blob": "ab1de20648cd8efae62a40abe26419de3963ffbf",
+          "bytes": 421534
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/hr_hipy.STL",
+          "git_blob": "76467e1a466797875cc7abc4eebfa8aa3a035196",
+          "bytes": 918834
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/hr_knee.STL",
+          "git_blob": "8641c879502ddfe002337c5455fc81a4678249d4",
+          "bytes": 694784
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/meshes/hr_wheel.STL",
+          "git_blob": "a86b3778664e60b62bc866082bfc52d5a62400f0",
+          "bytes": 624484
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_urdf/urdf/M20.urdf",
+          "git_blob": "62ac69c5f29a8a2c0c9c49f4e0ff3a0e9c08d2b9",
+          "bytes": 21952
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_usd/M20.usd",
+          "git_blob": "360d8ae46204a973b8eeab394510be154a11fb52",
+          "bytes": 1452
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_usd/configuration/M20_base.usd",
+          "git_blob": "374c9f3666634fb221a6a954e759333883453196",
+          "bytes": 17196618
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_usd/configuration/M20_physics.usd",
+          "git_blob": "d55296b710e2792cf086a2ca8fbad0c844effda2",
+          "bytes": 6986
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_usd/configuration/M20_robot.usd",
+          "git_blob": "390b87718b1050d83a8e16c0f55054162cf58b6e",
+          "bytes": 2046
+        },
+        {
+          "path": "deep_robotics_model/M20/M20_usd/configuration/M20_sensor.usd",
+          "git_blob": "1d5fb837d95d573197301a62b8b837e6f6781b48",
+          "bytes": 643
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/M20_Piper.xml",
+          "git_blob": "4d6482e6e7d9f5511c8c50bd286d8f023ffb712b",
+          "bytes": 24170
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/arm_base_link.STL",
+          "git_blob": "e8994c1c2afa33c6b3081b6cc19ae65d5e129820",
+          "bytes": 607384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/base_link.STL",
+          "git_blob": "97683841dfb2ca5f5f63ee958ae793b04ef0f153",
+          "bytes": 1340484
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/fl_hipx.STL",
+          "git_blob": "b94b0477017391fa2139e2f81a8c09e6575b1ea8",
+          "bytes": 455384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/fl_hipy.STL",
+          "git_blob": "35e092dcce2eb35b6388b701e19043fa43cc1d13",
+          "bytes": 905234
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/fl_knee.STL",
+          "git_blob": "ae0237ac28f19491d173d86416d6844b78061df7",
+          "bytes": 697884
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/fl_wheel.STL",
+          "git_blob": "01d53ef7ae6bc00ac2fd8fb9a904a0be43bcfe24",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/fr_hipx.STL",
+          "git_blob": "17e6922e137fd48cea16ad393a07e7a94fc8997b",
+          "bytes": 421084
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/fr_hipy.STL",
+          "git_blob": "1d7dca104e5a47d7e534ce495c35362b00905da5",
+          "bytes": 884834
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/fr_knee.STL",
+          "git_blob": "c1f46af7d7c620a7cc4d78095adda6756ce680ed",
+          "bytes": 694634
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/fr_wheel.STL",
+          "git_blob": "0a1c75d5fc018655afaebad33f26a5cfd6b59324",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/gripper_base.STL",
+          "git_blob": "28daca350341e095609ccc03c5e01e751469f84b",
+          "bytes": 649484
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/hl_hipx.STL",
+          "git_blob": "b758ab7d000a3668988df66e6ba52b4674fce997",
+          "bytes": 421034
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/hl_hipy.STL",
+          "git_blob": "845fc6845930a88eca4dd2051d5420341eb970e7",
+          "bytes": 884884
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/hl_knee.STL",
+          "git_blob": "3dd50b417c472a37683f10e0065323b25e2b2335",
+          "bytes": 694634
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/hl_wheel.STL",
+          "git_blob": "400a0eb02859d620372f8e38f4b92a085492a45e",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/hr_hipx.STL",
+          "git_blob": "ab1de20648cd8efae62a40abe26419de3963ffbf",
+          "bytes": 421534
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/hr_hipy.STL",
+          "git_blob": "76467e1a466797875cc7abc4eebfa8aa3a035196",
+          "bytes": 918834
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/hr_knee.STL",
+          "git_blob": "8641c879502ddfe002337c5455fc81a4678249d4",
+          "bytes": 694784
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/hr_wheel.STL",
+          "git_blob": "a86b3778664e60b62bc866082bfc52d5a62400f0",
+          "bytes": 624484
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/link1.STL",
+          "git_blob": "ae7c69e8c8ea7544e6754c5fdf4dbb70b36bc64d",
+          "bytes": 447784
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/link2.STL",
+          "git_blob": "6ba4adce1db17ce6254975bc3bc3d6184563fb99",
+          "bytes": 3658384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/link3.STL",
+          "git_blob": "481f682b9c3dbc4aff4202cafd33db0887d42c68",
+          "bytes": 1845784
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/link4.STL",
+          "git_blob": "6076bb9e7a05cff1473d06d1f66a514de3971f46",
+          "bytes": 877984
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/link5.STL",
+          "git_blob": "ab9f523252b7a6d61fb7cb7731d587af98201ecf",
+          "bytes": 833684
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/link6.STL",
+          "git_blob": "b879dc1ed61aa4503ccd50561d52cb22b13237fd",
+          "bytes": 58884
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/link7.STL",
+          "git_blob": "a30d8f2e44a81db32a1f7a0e06eb87416b5cb60a",
+          "bytes": 104384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/MJCF/meshes/link8.STL",
+          "git_blob": "be37a66e4cfce7c4254ce817f4fb2c51f44a5701",
+          "bytes": 104384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/arm_base_link.STL",
+          "git_blob": "e8994c1c2afa33c6b3081b6cc19ae65d5e129820",
+          "bytes": 607384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/base_link.STL",
+          "git_blob": "97683841dfb2ca5f5f63ee958ae793b04ef0f153",
+          "bytes": 1340484
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/fl_hipx.STL",
+          "git_blob": "b94b0477017391fa2139e2f81a8c09e6575b1ea8",
+          "bytes": 455384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/fl_hipy.STL",
+          "git_blob": "35e092dcce2eb35b6388b701e19043fa43cc1d13",
+          "bytes": 905234
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/fl_knee.STL",
+          "git_blob": "ae0237ac28f19491d173d86416d6844b78061df7",
+          "bytes": 697884
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/fl_wheel.STL",
+          "git_blob": "01d53ef7ae6bc00ac2fd8fb9a904a0be43bcfe24",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/fr_hipx.STL",
+          "git_blob": "17e6922e137fd48cea16ad393a07e7a94fc8997b",
+          "bytes": 421084
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/fr_hipy.STL",
+          "git_blob": "1d7dca104e5a47d7e534ce495c35362b00905da5",
+          "bytes": 884834
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/fr_knee.STL",
+          "git_blob": "c1f46af7d7c620a7cc4d78095adda6756ce680ed",
+          "bytes": 694634
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/fr_wheel.STL",
+          "git_blob": "0a1c75d5fc018655afaebad33f26a5cfd6b59324",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/gripper_base.STL",
+          "git_blob": "28daca350341e095609ccc03c5e01e751469f84b",
+          "bytes": 649484
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/hl_hipx.STL",
+          "git_blob": "b758ab7d000a3668988df66e6ba52b4674fce997",
+          "bytes": 421034
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/hl_hipy.STL",
+          "git_blob": "845fc6845930a88eca4dd2051d5420341eb970e7",
+          "bytes": 884884
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/hl_knee.STL",
+          "git_blob": "3dd50b417c472a37683f10e0065323b25e2b2335",
+          "bytes": 694634
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/hl_wheel.STL",
+          "git_blob": "400a0eb02859d620372f8e38f4b92a085492a45e",
+          "bytes": 624534
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/hr_hipx.STL",
+          "git_blob": "ab1de20648cd8efae62a40abe26419de3963ffbf",
+          "bytes": 421534
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/hr_hipy.STL",
+          "git_blob": "76467e1a466797875cc7abc4eebfa8aa3a035196",
+          "bytes": 918834
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/hr_knee.STL",
+          "git_blob": "8641c879502ddfe002337c5455fc81a4678249d4",
+          "bytes": 694784
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/hr_wheel.STL",
+          "git_blob": "a86b3778664e60b62bc866082bfc52d5a62400f0",
+          "bytes": 624484
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/link1.STL",
+          "git_blob": "ae7c69e8c8ea7544e6754c5fdf4dbb70b36bc64d",
+          "bytes": 447784
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/link2.STL",
+          "git_blob": "6ba4adce1db17ce6254975bc3bc3d6184563fb99",
+          "bytes": 3658384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/link3.STL",
+          "git_blob": "481f682b9c3dbc4aff4202cafd33db0887d42c68",
+          "bytes": 1845784
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/link4.STL",
+          "git_blob": "6076bb9e7a05cff1473d06d1f66a514de3971f46",
+          "bytes": 877984
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/link5.STL",
+          "git_blob": "ab9f523252b7a6d61fb7cb7731d587af98201ecf",
+          "bytes": 833684
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/link6.STL",
+          "git_blob": "b879dc1ed61aa4503ccd50561d52cb22b13237fd",
+          "bytes": 58884
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/link7.STL",
+          "git_blob": "a30d8f2e44a81db32a1f7a0e06eb87416b5cb60a",
+          "bytes": 104384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/meshes/link8.STL",
+          "git_blob": "be37a66e4cfce7c4254ce817f4fb2c51f44a5701",
+          "bytes": 104384
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/URDF/urdf/M20_Piper.urdf",
+          "git_blob": "6cb410c0022610e981c9b65fbe5edd3f6ea848cb",
+          "bytes": 29361
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/USD/M20_Piper.usd",
+          "git_blob": "0f77d0d137806545b849fe8e42d30844d8dcc912",
+          "bytes": 30281130
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/USD/configuration/M20_Piper_base.usd",
+          "git_blob": "44bbe534d7584a56691079bd7d55c98d41fad06b",
+          "bytes": 30274444
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/USD/configuration/M20_Piper_physics.usd",
+          "git_blob": "e4a441c76d700d95ed1101f1d52e4b78f9b6b18b",
+          "bytes": 30280042
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/USD/configuration/M20_Piper_robot.usd",
+          "git_blob": "daa18384f7171a248791c5dcc9aa43cdbd92c200",
+          "bytes": 2541
+        },
+        {
+          "path": "deep_robotics_model/M20_Piper/USD/configuration/M20_Piper_sensor.usd",
+          "git_blob": "ef05c2f79355400445b507e50dab667eed2d11d1",
+          "bytes": 648
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_mjcf/meshes/hip.STL",
+          "git_blob": "660a1f0d545c6e64e19bffd927eb5a679c04be9e",
+          "bytes": 529284
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_mjcf/meshes/shank.STL",
+          "git_blob": "48dcc30ec0f28ecdcc09f99d92020eee794caaa0",
+          "bytes": 727134
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_mjcf/meshes/thigh.STL",
+          "git_blob": "dfe9dbb8ca14a578a54a66994c2c49ac79d060d9",
+          "bytes": 1310334
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_mjcf/meshes/torso.STL",
+          "git_blob": "91931dfb397f70a76a1a18d29580803d3bdeba57",
+          "bytes": 1632284
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_mjcf/mjcf/X30.xml",
+          "git_blob": "a176fcb85aebec4ad05530084d0bfbc0707b6d21",
+          "bytes": 9035
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_urdf/meshes/hip.STL",
+          "git_blob": "660a1f0d545c6e64e19bffd927eb5a679c04be9e",
+          "bytes": 529284
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_urdf/meshes/shank.STL",
+          "git_blob": "48dcc30ec0f28ecdcc09f99d92020eee794caaa0",
+          "bytes": 727134
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_urdf/meshes/thigh.STL",
+          "git_blob": "dfe9dbb8ca14a578a54a66994c2c49ac79d060d9",
+          "bytes": 1310334
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_urdf/meshes/torso.STL",
+          "git_blob": "91931dfb397f70a76a1a18d29580803d3bdeba57",
+          "bytes": 1632284
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_urdf/urdf/X30.urdf",
+          "git_blob": "5bb26c1ba97e80faffccb8b17341b2ac649d3b90",
+          "bytes": 14377
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_usd/X30.usd",
+          "git_blob": "52f5b32488e6e7d8c3316dec76bae213e229e125",
+          "bytes": 1452
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_usd/configuration/X30_base.usd",
+          "git_blob": "57ae200c850176eb3560af871dad108f3672e89e",
+          "bytes": 6055503
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_usd/configuration/X30_physics.usd",
+          "git_blob": "80bae34c606934939509609278f9f64e8bc78cb7",
+          "bytes": 6433
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_usd/configuration/X30_robot.usd",
+          "git_blob": "b93f867d39f47f0e4c515fcb983d5e7d085f6fcd",
+          "bytes": 2040
+        },
+        {
+          "path": "deep_robotics_model/X30/X30_usd/configuration/X30_sensor.usd",
+          "git_blob": "6b735a5f76e08452bb3c5cad8b2c9fbf17d2f889",
+          "bytes": 643
+        }
+      ],
+      "license_paths": [
+        "deep_robotics_model/LICENSE.txt"
+      ],
+      "readme_paths": [
+        "deep_robotics_model/README.md"
+      ]
     }
   },
   "candidates": [
@@ -1305185,6 +1305897,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Deep Robotics",
+        "query": "\"Deep Robotics\" urdf OR \"Deep Robotics\" mujoco OR \"Deep Robotics\" isaac OR \"Deep Robotics\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Deep+Robotics%22+urdf+OR+%22Deep+Robotics%22+mujoco+OR+%22Deep+Robotics%22+isaac+OR+%22Deep+Robotics%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:24:39Z",
+            "status": 200,
+            "file": "responses/0446004cfe7fd5ed7266.json",
+            "sha256": "e4fe669440cf27100c5d7b2a9ec3189cc5bc21e00a16be0f2153df29f973ee46",
+            "bytes": 6630,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "29",
+              "x-ratelimit-reset": "1796808340",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1307101,6 +1307833,12 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "5fbfa3a2a1362580f5512ebea5ff3d0709a3cde6"
+      },
+      {
+        "repository": "syswonder/primitive-deep_robotics-lite3_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "66e852d777698475e31db72d5db56c0cedbc20dc"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
