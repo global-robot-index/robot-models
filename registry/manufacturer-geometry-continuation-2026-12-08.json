@@ -1299803,6 +1299803,376 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "shenyan0712/agibot_g1_description": {
+      "repository": "shenyan0712/agibot_g1_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/shenyan0712/agibot_g1_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:23:16Z",
+          "status": 200,
+          "file": "responses/29f23d4665594a7cf970.json",
+          "sha256": "b6d0b5b7655f5228b729e71aa77b54d4052968c4487a5b054562c939b7d093bd",
+          "bytes": 4902,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4649",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/shenyan0712/agibot_g1_description/git/trees/559d9aefb95a6e24ee0659f2c3effd431304fc5b?recursive=1",
+          "requested_at": "2026-12-09T09:23:17Z",
+          "status": 200,
+          "file": "responses/fecc60d8bcd0ce229af9.json",
+          "sha256": "fd1e211307ec84d510902a48639b193d36ebdfedd1ba5fbe2c1231815258ce37",
+          "bytes": 20316,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4648",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "559d9aefb95a6e24ee0659f2c3effd431304fc5b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 68,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/G1_omnipicker.urdf",
+          "git_blob": "bdfa460d4f72a211d70ad8f892e606019b23de8d",
+          "bytes": 46032
+        },
+        {
+          "path": "urdf/g1/g1.xacro",
+          "git_blob": "f7964c590c9b35db8c6a3eab269169e36146ba84",
+          "bytes": 11136
+        },
+        {
+          "path": "urdf/g1/g1_omnipicker.xacro",
+          "git_blob": "1f88b202206f60f8b73ac38302eb71dbe1cbad03",
+          "bytes": 841
+        },
+        {
+          "path": "urdf/g1/left_arm.xacro",
+          "git_blob": "e62c445268e0e7dd46cd7c402618e57c22b1038e",
+          "bytes": 10287
+        },
+        {
+          "path": "urdf/g1/left_omnipicker.xacro",
+          "git_blob": "d4ae5938a100717df16cbceeffe11342b0188433",
+          "bytes": 11849
+        },
+        {
+          "path": "urdf/g1/meshes/base_link.dae",
+          "git_blob": "707519ee67d2348b2d414b484d5830b6048a88cf",
+          "bytes": 18627353
+        },
+        {
+          "path": "urdf/g1/meshes/base_link.stl",
+          "git_blob": "2abe548370ff68108b55db5516e64936fb10577f",
+          "bytes": 6201584
+        },
+        {
+          "path": "urdf/g1/right_arm.xacro",
+          "git_blob": "cb68944452f12d3c832a816e1ca68456aeb2bb8d",
+          "bytes": 9979
+        },
+        {
+          "path": "urdf/g1/right_omnipicker.xacro",
+          "git_blob": "b6fdad95da7a866fdf13e8bb749baa5b2d7c0e43",
+          "bytes": 10721
+        },
+        {
+          "path": "urdf/robotiq/meshes/collision/robotiq_85_base_link.stl",
+          "git_blob": "5f51dbc3e84f804cb6250bf5ccfced8aa995cc9c",
+          "bytes": 1862984
+        },
+        {
+          "path": "urdf/robotiq/meshes/collision/robotiq_85_finger_link.stl",
+          "git_blob": "d1ff95301b331e0e564765fae365b9b850f28c79",
+          "bytes": 95884
+        },
+        {
+          "path": "urdf/robotiq/meshes/collision/robotiq_85_finger_tip_link.stl",
+          "git_blob": "4d5ce52c26ed88e0f46b672e4a22766c229a543a",
+          "bytes": 121884
+        },
+        {
+          "path": "urdf/robotiq/meshes/collision/robotiq_85_inner_knuckle_link.stl",
+          "git_blob": "aef20afe2d2aa813a7fcb90005a36e1660353fa3",
+          "bytes": 104884
+        },
+        {
+          "path": "urdf/robotiq/meshes/collision/robotiq_85_knuckle_link.stl",
+          "git_blob": "c593f301fde4c3a6e21a6af9ec74842cfe2e2616",
+          "bytes": 63884
+        },
+        {
+          "path": "urdf/robotiq/meshes/visual/robotiq_85_base_link.dae",
+          "git_blob": "b30b77cd34553aa16db017c3b14259ab374ffc40",
+          "bytes": 2842255
+        },
+        {
+          "path": "urdf/robotiq/meshes/visual/robotiq_85_finger_link.dae",
+          "git_blob": "69dddc52e233b27ccfebbaf149f961b7704f56d0",
+          "bytes": 126749
+        },
+        {
+          "path": "urdf/robotiq/meshes/visual/robotiq_85_finger_tip_link.dae",
+          "git_blob": "3fd6fda5593abbf37bd036147910d03285694eca",
+          "bytes": 169570
+        },
+        {
+          "path": "urdf/robotiq/meshes/visual/robotiq_85_inner_knuckle_link.dae",
+          "git_blob": "779f2446b6188871de9ccad7d2e4fac8e396eb23",
+          "bytes": 142310
+        },
+        {
+          "path": "urdf/robotiq/meshes/visual/robotiq_85_knuckle_link.dae",
+          "git_blob": "151cd474024bfe621c77f28a37efad8ba1019eed",
+          "bytes": 89988
+        },
+        {
+          "path": "urdf/robotiq/robotiq_85_gripper.transmission.xacro",
+          "git_blob": "df4c1fc4dc96473ace18e848a37711e3aa1e0322",
+          "bytes": 2808
+        },
+        {
+          "path": "urdf/robotiq/robotiq_85_gripper.urdf.xacro",
+          "git_blob": "3ec9c618541340e797dd1306c69a15308d4cd554",
+          "bytes": 11908
+        },
+        {
+          "path": "urdf/robotiq/robotiq_85_gripper.xacro",
+          "git_blob": "50b9fd3b677d1ec0c5524b43a58031eaab733941",
+          "bytes": 1349
+        },
+        {
+          "path": "urdf/robotiq/robotiq_85_gripper2.xacro",
+          "git_blob": "4a2c69f08b132313a843cf6d5a9d4c8d83a695de",
+          "bytes": 537
+        },
+        {
+          "path": "urdf/robotiq/robotiq_85_gripper_sim_base.urdf.xacro",
+          "git_blob": "224baa5cc847fb2c88a31a098c56f05441901405",
+          "bytes": 1053
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.assets/{A0B2CEAE-AD52-476E-A465-7B42B584C036}.png",
+        "README.md"
+      ]
+    },
+    "fiveages-sim/agibot-g2-description": {
+      "repository": "fiveages-sim/agibot-g2-description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/fiveages-sim/agibot-g2-description/commits/HEAD",
+          "requested_at": "2026-12-09T09:23:19Z",
+          "status": 200,
+          "file": "responses/e60e8c933624f8ed6f6a.json",
+          "sha256": "6780fc31eb84031c48091c04b111d06ad48b55c8a7bcacb96b8d42a9d9004868",
+          "bytes": 119970,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4647",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/fiveages-sim/agibot-g2-description/git/trees/5fbfa3a2a1362580f5512ebea5ff3d0709a3cde6?recursive=1",
+          "requested_at": "2026-12-09T09:23:23Z",
+          "status": 200,
+          "file": "responses/353d59265ddc13816b27.json",
+          "sha256": "79b6ebd83c832ef4dd0f762fec7537d42d3e77826455955bc9d64ede492a0adc",
+          "bytes": 16107,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4646",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "5fbfa3a2a1362580f5512ebea5ff3d0709a3cde6",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 51,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/body/convex/base_link.STL",
+          "git_blob": "5506f7d99e7ed9643f83120f57eefbb9dc1df838",
+          "bytes": 132284
+        },
+        {
+          "path": "meshes/body/convex/body_link1.STL",
+          "git_blob": "633b7a999574ec77548e1a46206bf55192a5c453",
+          "bytes": 10984
+        },
+        {
+          "path": "meshes/body/convex/body_link1_Low.STL",
+          "git_blob": "bdd7457926a8180c554803b2972a3172c36b1e93",
+          "bytes": 10184
+        },
+        {
+          "path": "meshes/body/convex/body_link2.STL",
+          "git_blob": "162fc635d4b01345ec78103112abe616cb08306a",
+          "bytes": 11584
+        },
+        {
+          "path": "meshes/body/convex/body_link3.STL",
+          "git_blob": "3bc914797f1912f8c5662a289cf39e9908544cde",
+          "bytes": 11584
+        },
+        {
+          "path": "meshes/body/convex/body_link4.STL",
+          "git_blob": "b1331e6f9a1e07e60541e82195e5966b965d29ca",
+          "bytes": 5584
+        },
+        {
+          "path": "meshes/body/convex/body_link4.bak.STL",
+          "git_blob": "8ad89072dbfe79418e30a2926059a9ec4e6cac1b",
+          "bytes": 13184
+        },
+        {
+          "path": "meshes/body/convex/body_link4_1.STL",
+          "git_blob": "14562d2002496850db766463f72a54f9588c4d8a",
+          "bytes": 4684
+        },
+        {
+          "path": "meshes/body/convex/body_link4_2.STL",
+          "git_blob": "c1aa37284e25d4f2f82107a774b2781ec6633fc0",
+          "bytes": 7284
+        },
+        {
+          "path": "meshes/body/convex/body_link4_3.STL",
+          "git_blob": "40a3a48040ccc92cbcd4c43b3d6f9919cfb59bd8",
+          "bytes": 2584
+        },
+        {
+          "path": "meshes/body/convex/body_link5.STL",
+          "git_blob": "049711646c759c227f97c16e8df7b7526799385f",
+          "bytes": 13584
+        },
+        {
+          "path": "meshes/body/convex/head_link1.STL",
+          "git_blob": "3c320e087bf2c7e74ae4c48acd0017b55eaab303",
+          "bytes": 5884
+        },
+        {
+          "path": "meshes/body/convex/head_link2.STL",
+          "git_blob": "217ea82d2223068a3fe3d9b8153de796f68fa717",
+          "bytes": 10684
+        },
+        {
+          "path": "meshes/body/convex/head_link3.STL",
+          "git_blob": "a32091b9a45977c2060556202b02b202ead5d9bf",
+          "bytes": 17784
+        },
+        {
+          "path": "meshes/body/head1.glb",
+          "git_blob": "c844f08e436a5b6260f71a2aeae430bfc05fa997",
+          "bytes": 74520
+        },
+        {
+          "path": "meshes/body/head2.glb",
+          "git_blob": "472020d0d0948bcbbd1ab8cdf527e62c260a870c",
+          "bytes": 889092
+        },
+        {
+          "path": "meshes/body/head3.glb",
+          "git_blob": "2a140ba7f566ddba374447c0275d2662ea130f93",
+          "bytes": 1092508
+        },
+        {
+          "path": "meshes/body/link1.glb",
+          "git_blob": "430051b248f958686dce08cfa847d3326ec09255",
+          "bytes": 779804
+        },
+        {
+          "path": "meshes/body/link2.glb",
+          "git_blob": "e6d26f1e440c568bffbfe26242d2f1c18e96d24f",
+          "bytes": 409352
+        },
+        {
+          "path": "meshes/body/link3.glb",
+          "git_blob": "740ea3d1fd785d0511b0bc74d8bba7aece9fe3be",
+          "bytes": 525884
+        },
+        {
+          "path": "meshes/body/link4.glb",
+          "git_blob": "cfb5b6206392cddbbcb602efc22637eb0455ec8f",
+          "bytes": 801744
+        },
+        {
+          "path": "meshes/body/link5.glb",
+          "git_blob": "dd19de07ae7f1c53980e175a030a402c63b94e61",
+          "bytes": 2340396
+        },
+        {
+          "path": "meshes/chassis/base.glb",
+          "git_blob": "9d4b6283ff59953993de55addefd3643d2174fe9",
+          "bytes": 2518364
+        },
+        {
+          "path": "meshes/chassis/steer_link.glb",
+          "git_blob": "b77a5786bbc7b7948be4c1378096765f87ddd9ed",
+          "bytes": 697712
+        },
+        {
+          "path": "meshes/chassis/wheel.glb",
+          "git_blob": "d77823eff06cc76db123179577435890efe034fd",
+          "bytes": 754308
+        },
+        {
+          "path": "xacro/component.xacro",
+          "git_blob": "c13e7daaeef65fc16619c5912be2dc179cbed71c",
+          "bytes": 1068
+        },
+        {
+          "path": "xacro/components/body.xacro",
+          "git_blob": "0a5dd27c32fc69cdf7fddab22096971954d0407b",
+          "bytes": 10995
+        },
+        {
+          "path": "xacro/components/chassis.xacro",
+          "git_blob": "14ab9731fccb7559b3bcb923c3e033429a127a5a",
+          "bytes": 10330
+        },
+        {
+          "path": "xacro/robot.xacro",
+          "git_blob": "4394061918dcf84293b56daa73de11c65893e945",
+          "bytes": 2508
+        },
+        {
+          "path": "xacro/ros2_control/body.xacro",
+          "git_blob": "99bc82f8e84648f44e3a647f35afc5cf895c0519",
+          "bytes": 1848
+        },
+        {
+          "path": "xacro/ros2_control/robot.xacro",
+          "git_blob": "7c20f369e251e98999f9e21061d02ffaac3344fc",
+          "bytes": 3371
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1304655,6 +1305025,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "AgiBot",
+        "query": "\"AgiBot\" urdf OR \"AgiBot\" mujoco OR \"AgiBot\" isaac OR \"AgiBot\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22AgiBot%22+urdf+OR+%22AgiBot%22+mujoco+OR+%22AgiBot%22+isaac+OR+%22AgiBot%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:23:14Z",
+            "status": 200,
+            "file": "responses/23a2f3b893ace805a024.json",
+            "sha256": "51941378fa9f59d37da41c1115b25797d3c43e6d2aaab509ade595e4db908c64",
+            "bytes": 11994,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "24",
+              "x-ratelimit-reset": "1796808196",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1306559,6 +1306949,18 @@
         "status": "tree_checked",
         "geometry": true,
         "pin": "66d04eccece85fa1bdb9c0f7cffd602383790603"
+      },
+      {
+        "repository": "shenyan0712/agibot_g1_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "559d9aefb95a6e24ee0659f2c3effd431304fc5b"
+      },
+      {
+        "repository": "fiveages-sim/agibot-g2-description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "5fbfa3a2a1362580f5512ebea5ff3d0709a3cde6"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
