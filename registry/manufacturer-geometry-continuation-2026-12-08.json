@@ -1320602,6 +1320602,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Hanvo Aviation Technology (Beijing) Co. ,Ltd.",
+        "query": "\"Hanvo Aviation\" urdf OR \"Hanvo Aviation\" mujoco OR \"Hanvo Aviation\" isaac OR \"Hanvo Aviation\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Hanvo+Aviation%22+urdf+OR+%22Hanvo+Aviation%22+mujoco+OR+%22Hanvo+Aviation%22+isaac+OR+%22Hanvo+Aviation%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:36:35Z",
+            "status": 200,
+            "file": "responses/0cb4214e3e4af690f885.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796809046",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
