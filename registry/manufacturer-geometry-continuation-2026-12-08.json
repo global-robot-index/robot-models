@@ -1279908,6 +1279908,3540 @@
         }
       ],
       "status": "empty_repository"
+    },
+    "acutronicrobotics/robotiq_modular_gripper": {
+      "repository": "AcutronicRobotics/robotiq_modular_gripper",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/AcutronicRobotics/robotiq_modular_gripper/commits/HEAD",
+          "requested_at": "2026-12-09T08:45:52Z",
+          "status": 200,
+          "file": "responses/d0271087de29fca6c5a0.json",
+          "sha256": "40c407a29c5422ff0b70db934037505c67b29d3c9097de21276ffff333db8190",
+          "bytes": 4295,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4316",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/AcutronicRobotics/robotiq_modular_gripper/git/trees/4e708524e5dd20753f711686eb2cd1017a25a09e?recursive=1",
+          "requested_at": "2026-12-09T08:45:53Z",
+          "status": 200,
+          "file": "responses/0cc60972bc24c3db6809.json",
+          "sha256": "62de7daed0844fe3e81518c983224ba35aecac452bf3f3bc9208b3d83d7a05b8",
+          "bytes": 20877,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4315",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "4e708524e5dd20753f711686eb2cd1017a25a09e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 55,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "robotiq_140_gripper_description/meshes/GRIPPER_base_axis.dae",
+          "git_blob": "c9bf54a681036a20d430d71bd14b869573b70d6a",
+          "bytes": 564188
+        },
+        {
+          "path": "robotiq_140_gripper_description/meshes/robotiq_140_left_inner_finger.dae",
+          "git_blob": "83c3a60c4fe38c92063f5936120f6b8099fae31e",
+          "bytes": 159168
+        },
+        {
+          "path": "robotiq_140_gripper_description/meshes/robotiq_140_left_inner_knuckle.dae",
+          "git_blob": "7b0a30b4caf87f4b93bba2fcf27f024b6a7f4157",
+          "bytes": 104469
+        },
+        {
+          "path": "robotiq_140_gripper_description/meshes/robotiq_140_left_outer_finger.dae",
+          "git_blob": "de80b1cae0601020255ce02f63f64f83b154a331",
+          "bytes": 123678
+        },
+        {
+          "path": "robotiq_140_gripper_description/meshes/robotiq_140_left_outer_knuckle.dae",
+          "git_blob": "99aebf2fb6ccd00003b7530929bebe7c7838f9c1",
+          "bytes": 22979
+        },
+        {
+          "path": "robotiq_140_gripper_description/meshes/robotiq_140_right_inner_finger.dae",
+          "git_blob": "310386a251f930140961c626993f5efba8b76a29",
+          "bytes": 156021
+        },
+        {
+          "path": "robotiq_140_gripper_description/meshes/robotiq_140_right_inner_knuckle.dae",
+          "git_blob": "80d8efc5a7f1773a81840eeeb263bfc74606bf1b",
+          "bytes": 106781
+        },
+        {
+          "path": "robotiq_140_gripper_description/meshes/robotiq_140_right_outer_finger.dae",
+          "git_blob": "e2d4cfd7fed43db83741ca095eb652f9a3fca084",
+          "bytes": 123734
+        },
+        {
+          "path": "robotiq_140_gripper_description/meshes/robotiq_140_right_outer_knuckle.dae",
+          "git_blob": "0f86836f2b65cd64478ac746f8de660dac1faa36",
+          "bytes": 23149
+        },
+        {
+          "path": "robotiq_140_gripper_description/urdf/robotiq_140.urdf",
+          "git_blob": "c53ce0f4c4992eaa4cc3ffa0ac39557148896ce7",
+          "bytes": 14364
+        },
+        {
+          "path": "robotiq_140_gripper_description/urdf/robotiq_140.urdf.xacro",
+          "git_blob": "73da53c7836bbbfb5211b22c279d6c3824236bbd",
+          "bytes": 14048
+        },
+        {
+          "path": "robotiq_140_gripper_description/urdf/robotiq_140_world.urdf.xacro",
+          "git_blob": "c89ff9e9dbb12d46bc9dd484ff337dad8e25219e",
+          "bytes": 796
+        },
+        {
+          "path": "robotiq_85_gripper_description/meshes/2-F-85_1_l.dae",
+          "git_blob": "66eda6d8958e4450df6b512a7bd8364e5332acf8",
+          "bytes": 25854
+        },
+        {
+          "path": "robotiq_85_gripper_description/meshes/2-F-85_1_r.dae",
+          "git_blob": "beb9bd2178cb00802c42cea65fc1db116d9b561c",
+          "bytes": 26057
+        },
+        {
+          "path": "robotiq_85_gripper_description/meshes/2-F-85_2_l.dae",
+          "git_blob": "71dae73416b6f307b4522071f9a914b0fd4d467e",
+          "bytes": 116493
+        },
+        {
+          "path": "robotiq_85_gripper_description/meshes/2-F-85_2_r.dae",
+          "git_blob": "5f24f1c81e67ac65335b9bc5919e442e5ab35669",
+          "bytes": 117270
+        },
+        {
+          "path": "robotiq_85_gripper_description/meshes/2-F-85_3_l.dae",
+          "git_blob": "45499789cc1f59c7916ea30adf901d59adc1bd49",
+          "bytes": 154171
+        },
+        {
+          "path": "robotiq_85_gripper_description/meshes/2-F-85_3_r.dae",
+          "git_blob": "7290795aa57cf93bffa853d9e1461b18894cd77d",
+          "bytes": 153374
+        },
+        {
+          "path": "robotiq_85_gripper_description/meshes/2-F-85_4_l.dae",
+          "git_blob": "ae8cfc5beacd87fff93b40cca67cece1645122c7",
+          "bytes": 181587
+        },
+        {
+          "path": "robotiq_85_gripper_description/meshes/2-F-85_4_r.dae",
+          "git_blob": "21ae429cbba92145d9b9aedd9576573a5d8a7c67",
+          "bytes": 180606
+        },
+        {
+          "path": "robotiq_85_gripper_description/meshes/base_gripper.dae",
+          "git_blob": "e91946194607728651915b6f5314bab160e8d0ba",
+          "bytes": 5142033
+        },
+        {
+          "path": "robotiq_85_gripper_description/urdf/robotiq_85.urdf",
+          "git_blob": "70d545b80ae7598eae316ec57abc173f0271b2b3",
+          "bytes": 13990
+        },
+        {
+          "path": "robotiq_85_gripper_description/urdf/robotiq_85.urdf.xacro",
+          "git_blob": "bb95c326ffa925d4511b8eddbfb92a13d69330c3",
+          "bytes": 13719
+        },
+        {
+          "path": "robotiq_85_gripper_description/urdf/robotiq_85_world.urdf.xacro",
+          "git_blob": "34741a61024bb7da14963722a88923108bf626b6",
+          "bytes": 782
+        },
+        {
+          "path": "robotiq_hande_gripper_description/meshes/finger_1.dae",
+          "git_blob": "275e778b3770cadec8971c1ac9b259a8f46c63d1",
+          "bytes": 218366
+        },
+        {
+          "path": "robotiq_hande_gripper_description/meshes/finger_2.dae",
+          "git_blob": "aceac6b93508b50edbfc67b9e67758e444b015f2",
+          "bytes": 218798
+        },
+        {
+          "path": "robotiq_hande_gripper_description/meshes/hand-e.dae",
+          "git_blob": "f3e16ffadb99e03fd58fb3550ebd0303236434a8",
+          "bytes": 2659656
+        },
+        {
+          "path": "robotiq_hande_gripper_description/urdf/robotiq_hande.urdf",
+          "git_blob": "ad4ca8d30954df65a5bd94354c9b852920b343c4",
+          "bytes": 4875
+        },
+        {
+          "path": "robotiq_hande_gripper_description/urdf/robotiq_hande.urdf.xacro",
+          "git_blob": "ba293acaf84792bf39ed1c4ce5666f8b83ffa422",
+          "bytes": 4236
+        },
+        {
+          "path": "robotiq_hande_gripper_description/urdf/robotiq_hande_world.urdf.xacro",
+          "git_blob": "bce25ef3c67454a3947ffcb2b690257d23d625b7",
+          "bytes": 799
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "learnroboticswros/robotiq_description": {
+      "repository": "LearnRoboticsWROS/robotiq_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/LearnRoboticsWROS/robotiq_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:45:55Z",
+          "status": 200,
+          "file": "responses/ec849c7c32985e7d1e3b.json",
+          "sha256": "46b2482e7a526b43e51eeaaf606d008e6f000308acd6d9524c67ca13e8b8fdee",
+          "bytes": 12347,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4314",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/LearnRoboticsWROS/robotiq_description/git/trees/f804a4169c980db259025540d6b949ae3d40a503?recursive=1",
+          "requested_at": "2026-12-09T08:45:56Z",
+          "status": 200,
+          "file": "responses/70ff4da8144d0f9b48c3.json",
+          "sha256": "21b49c6f2872e2640c12cb519abeb4ceb33ccd770c2393e50ef4b3b3657eede6",
+          "bytes": 6619,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4313",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "f804a4169c980db259025540d6b949ae3d40a503",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 19,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/collision/robotiq_85_base_link.stl",
+          "git_blob": "5f51dbc3e84f804cb6250bf5ccfced8aa995cc9c",
+          "bytes": 1862984
+        },
+        {
+          "path": "meshes/collision/robotiq_85_finger_link.stl",
+          "git_blob": "d1ff95301b331e0e564765fae365b9b850f28c79",
+          "bytes": 95884
+        },
+        {
+          "path": "meshes/collision/robotiq_85_finger_tip_link.stl",
+          "git_blob": "4d5ce52c26ed88e0f46b672e4a22766c229a543a",
+          "bytes": 121884
+        },
+        {
+          "path": "meshes/collision/robotiq_85_inner_knuckle_link.stl",
+          "git_blob": "aef20afe2d2aa813a7fcb90005a36e1660353fa3",
+          "bytes": 104884
+        },
+        {
+          "path": "meshes/collision/robotiq_85_knuckle_link.stl",
+          "git_blob": "c593f301fde4c3a6e21a6af9ec74842cfe2e2616",
+          "bytes": 63884
+        },
+        {
+          "path": "meshes/visual/robotiq_85_base_link.dae",
+          "git_blob": "b30b77cd34553aa16db017c3b14259ab374ffc40",
+          "bytes": 2842255
+        },
+        {
+          "path": "meshes/visual/robotiq_85_finger_link.dae",
+          "git_blob": "69dddc52e233b27ccfebbaf149f961b7704f56d0",
+          "bytes": 126749
+        },
+        {
+          "path": "meshes/visual/robotiq_85_finger_tip_link.dae",
+          "git_blob": "3fd6fda5593abbf37bd036147910d03285694eca",
+          "bytes": 169570
+        },
+        {
+          "path": "meshes/visual/robotiq_85_inner_knuckle_link.dae",
+          "git_blob": "779f2446b6188871de9ccad7d2e4fac8e396eb23",
+          "bytes": 142310
+        },
+        {
+          "path": "meshes/visual/robotiq_85_knuckle_link.dae",
+          "git_blob": "151cd474024bfe621c77f28a37efad8ba1019eed",
+          "bytes": 89988
+        },
+        {
+          "path": "urdf/robotiq_85_gripper.transmission.xacro",
+          "git_blob": "df4c1fc4dc96473ace18e848a37711e3aa1e0322",
+          "bytes": 2808
+        },
+        {
+          "path": "urdf/robotiq_85_gripper.urdf.xacro",
+          "git_blob": "f3bd3e71c885de4b71d0c12dd187fc15a30a82ab",
+          "bytes": 11975
+        },
+        {
+          "path": "urdf/robotiq_85_gripper.xacro",
+          "git_blob": "fae1d3df0ff8dc99c3f66348ef5b22807f0915ec",
+          "bytes": 1484
+        },
+        {
+          "path": "urdf/robotiq_85_gripper2.xacro",
+          "git_blob": "4a2c69f08b132313a843cf6d5a9d4c8d83a695de",
+          "bytes": 537
+        },
+        {
+          "path": "urdf/robotiq_85_gripper_sim_base.urdf.xacro",
+          "git_blob": "224baa5cc847fb2c88a31a098c56f05441901405",
+          "bytes": 1053
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "walkingmachine/robotiq_140_description": {
+      "repository": "WalkingMachine/robotiq_140_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/WalkingMachine/robotiq_140_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:45:58Z",
+          "status": 200,
+          "file": "responses/68fdb00f8604de24c075.json",
+          "sha256": "fd9e70f4e337e14f2e1da715b479fe23143bbccf6ef44edf84179e28bf0382d5",
+          "bytes": 8240,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4312",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/WalkingMachine/robotiq_140_description/git/trees/7d8f1295c5dceb0c36ab7abc973315b895c6cbd7?recursive=1",
+          "requested_at": "2026-12-09T08:45:59Z",
+          "status": 200,
+          "file": "responses/41c6d31073d503f5d214.json",
+          "sha256": "532cfd4e0e68ddf111cfeb32c052440c83b54961ca3d0c6557c5e2a73571807b",
+          "bytes": 4038,
+          "rate": {
+            "x-ratelimit-limit": null,
+            "x-ratelimit-remaining": null,
+            "x-ratelimit-reset": null,
+            "x-ratelimit-resource": null
+          }
+        }
+      ],
+      "pin": "7d8f1295c5dceb0c36ab7abc973315b895c6cbd7",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 13,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/robotiq_arg2f_140_inner_finger.stl",
+          "git_blob": "ad723f3d6b126d51e55a1a95098dc7d1492baf7b",
+          "bytes": 33984
+        },
+        {
+          "path": "meshes/robotiq_arg2f_140_inner_knuckle.stl",
+          "git_blob": "616da3d3eb0049ec9d81db6ac8815a28f6f28d08",
+          "bytes": 43484
+        },
+        {
+          "path": "meshes/robotiq_arg2f_140_outer_finger.stl",
+          "git_blob": "64301c5f5e2d4a71e473f9780669e0a17dbab263",
+          "bytes": 76084
+        },
+        {
+          "path": "meshes/robotiq_arg2f_140_outer_knuckle.stl",
+          "git_blob": "9621fc84af4cf7d2f4210e70ac44a08ca21f6d3e",
+          "bytes": 78384
+        },
+        {
+          "path": "meshes/robotiq_arg2f_base_link_coarse.stl",
+          "git_blob": "dd70944842422a3a3fd8c3524fc9b3382563868f",
+          "bytes": 40684
+        },
+        {
+          "path": "meshes/robotiq_arg2f_base_link_fine.stl",
+          "git_blob": "d0f3a2ca2e5994acfcb52bfc88cbf273bd1e4724",
+          "bytes": 1054984
+        },
+        {
+          "path": "urdf/robotiq_arg2f.xacro",
+          "git_blob": "fb1876eed9b0da0f7db51c808d99c8e3d299ba17",
+          "bytes": 1882
+        },
+        {
+          "path": "urdf/robotiq_arg2f_140_model_macro.xacro",
+          "git_blob": "94622be5a3db2d7cec9566bcb0e2aaa25254437e",
+          "bytes": 8100
+        },
+        {
+          "path": "urdf/robotiq_arg2f_transmission.xacro",
+          "git_blob": "e570506c79f521b41e10f77121faa20cf08599fe",
+          "bytes": 548
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "cpaxton/ur5_robotiq_description": {
+      "repository": "cpaxton/ur5_robotiq_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/cpaxton/ur5_robotiq_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:01Z",
+          "status": 200,
+          "file": "responses/af7882b87e00b2983576.json",
+          "sha256": "a1ee7afb4b8a349d25b9dd3c76aaa16d8f2d7e273b13507104d5952f121a9c4c",
+          "bytes": 4035,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4311",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/cpaxton/ur5_robotiq_description/git/trees/68d67ba00b28182589b8713639b664e67647a4b0?recursive=1",
+          "requested_at": "2026-12-09T08:46:02Z",
+          "status": 200,
+          "file": "responses/132e72f9633193aa5f40.json",
+          "sha256": "2f01f2cf32d15ff86a5cf994fbec1bf6d728b2f5bdf4718b19aff7fa661ec3a0",
+          "bytes": 1383,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4310",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "68d67ba00b28182589b8713639b664e67647a4b0",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 4,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/ur5_robotiq_joint_limited_robot.urdf.xacro",
+          "git_blob": "fcfec2e38527132c2710595575db63b96a11cf4f",
+          "bytes": 902
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "cortex-lab-tcs-research-bangalore/iiwa_robotiq3f_description": {
+      "repository": "CORTEX-Lab-TCS-Research-Bangalore/iiwa_robotiq3f_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/CORTEX-Lab-TCS-Research-Bangalore/iiwa_robotiq3f_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:04Z",
+          "status": 200,
+          "file": "responses/41bfd9c052bc9e426dd7.json",
+          "sha256": "e3a960b7e46c1b2f99f0ce001d8b6c7623b99c6feb97adc4f864aec410f276ab",
+          "bytes": 6375,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4309",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/CORTEX-Lab-TCS-Research-Bangalore/iiwa_robotiq3f_description/git/trees/3d8667274ebccf7eaa1a5a2de4de31b9b4265703?recursive=1",
+          "requested_at": "2026-12-09T08:46:05Z",
+          "status": 200,
+          "file": "responses/7ba872f2963caf83b9c2.json",
+          "sha256": "9578f46bea86904cd782dfb4505dfbe63b4e5776a6c60b3fc202ce7586e803fc",
+          "bytes": 26980,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4308",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "3d8667274ebccf7eaa1a5a2de4de31b9b4265703",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 68,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "iiwa_robotiq3f_description/assets/band.obj",
+          "git_blob": "d65fe23941215f0a667c022f763fb800fbdc5b79",
+          "bytes": 56069
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/kuka.obj",
+          "git_blob": "b0a7ab3d8fbdd8028006a3f039c020d466b217bd",
+          "bytes": 17749
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_0.obj",
+          "git_blob": "c40c530466b584a460a6edbec2e904c39cf697a0",
+          "bytes": 633341
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_1.obj",
+          "git_blob": "7dfc780791c56536da3bef8164bfa64d7be1d8a9",
+          "bytes": 662595
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_2_grey.obj",
+          "git_blob": "30f3016889842f980f2634d2152372152183780a",
+          "bytes": 503388
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_2_orange.obj",
+          "git_blob": "b2e0259f527df00081ff6ee9a7d01b823a9db489",
+          "bytes": 245774
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_3.obj",
+          "git_blob": "225ca9f05c284bedf2453ca61b251743081b5cde",
+          "bytes": 591672
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_4_grey.obj",
+          "git_blob": "88ea37e8e09aafdd1978e2cae398cd4c96c54e29",
+          "bytes": 489420
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_4_orange.obj",
+          "git_blob": "607b3f409600915fae45946862ce3b6ccb63ad7d",
+          "bytes": 213084
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_5.obj",
+          "git_blob": "55b239f50d9d7d358fdcfc375c5871a2a81cf07f",
+          "bytes": 287260
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_6_grey.obj",
+          "git_blob": "1695475f84082405c6b9161dabb6ecda21ac9f53",
+          "bytes": 384096
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_6_orange.obj",
+          "git_blob": "1903562ef70c28abfe175893fec2819e99e19e6b",
+          "bytes": 154514
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/link_7.obj",
+          "git_blob": "1f7848b1a78523d86600b307413c2af1fb96bb27",
+          "bytes": 767657
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/collision/link_0.STL",
+          "git_blob": "8862ae7c1e2ad30983a7dae2d637810b4783d8a6",
+          "bytes": 10884
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/collision/link_1.STL",
+          "git_blob": "d567594be4cd9dfe547c4ba01742406a620791a4",
+          "bytes": 11084
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/collision/link_2.STL",
+          "git_blob": "9fbed87cabdbfb4205a4a897f9a39633a9129169",
+          "bytes": 10684
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/collision/link_3.STL",
+          "git_blob": "94a232c80d1ebdc2168321d022f369e3ff8f4e2d",
+          "bytes": 15184
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/collision/palm.STL",
+          "git_blob": "cebd4c2a281fd473a319d57bc7782d7f2470a386",
+          "bytes": 133084
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/link_0.dae",
+          "git_blob": "b4f5f64fd67b27b6b33b691bcbb421e9f63d62f4",
+          "bytes": 36315
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/link_0.obj",
+          "git_blob": "f5b92b9a68ca3d9e54f157d748f4dd16bd33c6a4",
+          "bytes": 34222
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/link_1.dae",
+          "git_blob": "c4fb5b8999d94f87d7bc834fc503293cc917b6aa",
+          "bytes": 61805
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/link_1.obj",
+          "git_blob": "957f78632d1649bf57c23118d90e378355470619",
+          "bytes": 62573
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/link_2.dae",
+          "git_blob": "c6fc9a32de0a28a6bf34b144ded8bb9229c95897",
+          "bytes": 60730
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/link_2.obj",
+          "git_blob": "4b6ab62236d55fa66abcf5f171e936ac846941bd",
+          "bytes": 59567
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/link_3.dae",
+          "git_blob": "020bffff7b98a62b68d3c63b5ccc8ef0044ee805",
+          "bytes": 52662
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/link_3.obj",
+          "git_blob": "0028f66c212dde1d3ea0d78803ae38f2c6665c2a",
+          "bytes": 55138
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/palm.dae",
+          "git_blob": "3723af04c15aea30234a540172f84fa6ca8b0c38",
+          "bytes": 1059928
+        },
+        {
+          "path": "iiwa_robotiq3f_description/assets/robotiq/robotiq-3f-gripper_articulated/visual/palm.obj",
+          "git_blob": "e8a3debcfd6f83ac6d82c5c7ae110620745fafb5",
+          "bytes": 1362477
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/collision/GRIPPER_CLOSED.stl",
+          "git_blob": "1ae9726edebff7c801a266d4619e82655d22d908",
+          "bytes": 96584
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/collision/GRIPPER_OPEN.stl",
+          "git_blob": "5888697a2da37efd2a557af1e60ed834caa56c67",
+          "bytes": 79384
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/collision/GRIPPER_OPEN_FINGER_1.stl",
+          "git_blob": "06191ab92b92afbbbed7133dfdfcb2ccb126d0cd",
+          "bytes": 21184
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/collision/GRIPPER_OPEN_FINGER_2.stl",
+          "git_blob": "a7c4caf955aa0a67229e3a304559244b78dbcabc",
+          "bytes": 17784
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/collision/GRIPPER_OPEN_FINGER_3.stl",
+          "git_blob": "20f39c43fab6a3c66491d4525cd88b549e554f4a",
+          "bytes": 21784
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/collision/GRIPPER_OPEN_PALM.stl",
+          "git_blob": "d4dad666e82d2602560da605bab39dac0f897369",
+          "bytes": 91684
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/visual/GRIPPER_CLOSED.stl",
+          "git_blob": "1ae9726edebff7c801a266d4619e82655d22d908",
+          "bytes": 96584
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/visual/GRIPPER_OPEN.stl",
+          "git_blob": "5888697a2da37efd2a557af1e60ed834caa56c67",
+          "bytes": 79384
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/visual/GRIPPER_OPEN_FINGER_1.stl",
+          "git_blob": "06191ab92b92afbbbed7133dfdfcb2ccb126d0cd",
+          "bytes": 21184
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/visual/GRIPPER_OPEN_FINGER_2.stl",
+          "git_blob": "a7c4caf955aa0a67229e3a304559244b78dbcabc",
+          "bytes": 17784
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/visual/GRIPPER_OPEN_FINGER_3.stl",
+          "git_blob": "20f39c43fab6a3c66491d4525cd88b549e554f4a",
+          "bytes": 21784
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper/visual/GRIPPER_OPEN_PALM.stl",
+          "git_blob": "d4dad666e82d2602560da605bab39dac0f897369",
+          "bytes": 91684
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/collision/link_0.STL",
+          "git_blob": "8862ae7c1e2ad30983a7dae2d637810b4783d8a6",
+          "bytes": 10884
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/collision/link_1.STL",
+          "git_blob": "d567594be4cd9dfe547c4ba01742406a620791a4",
+          "bytes": 11084
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/collision/link_2.STL",
+          "git_blob": "9fbed87cabdbfb4205a4a897f9a39633a9129169",
+          "bytes": 10684
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/collision/link_3.STL",
+          "git_blob": "94a232c80d1ebdc2168321d022f369e3ff8f4e2d",
+          "bytes": 15184
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/collision/palm.STL",
+          "git_blob": "cebd4c2a281fd473a319d57bc7782d7f2470a386",
+          "bytes": 133084
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/link_0.dae",
+          "git_blob": "b4f5f64fd67b27b6b33b691bcbb421e9f63d62f4",
+          "bytes": 36315
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/link_0.obj",
+          "git_blob": "f5b92b9a68ca3d9e54f157d748f4dd16bd33c6a4",
+          "bytes": 34222
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/link_1.dae",
+          "git_blob": "c4fb5b8999d94f87d7bc834fc503293cc917b6aa",
+          "bytes": 61805
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/link_1.obj",
+          "git_blob": "957f78632d1649bf57c23118d90e378355470619",
+          "bytes": 62573
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/link_2.dae",
+          "git_blob": "c6fc9a32de0a28a6bf34b144ded8bb9229c95897",
+          "bytes": 60730
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/link_2.obj",
+          "git_blob": "4b6ab62236d55fa66abcf5f171e936ac846941bd",
+          "bytes": 59567
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/link_3.dae",
+          "git_blob": "020bffff7b98a62b68d3c63b5ccc8ef0044ee805",
+          "bytes": 52662
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/link_3.obj",
+          "git_blob": "0028f66c212dde1d3ea0d78803ae38f2c6665c2a",
+          "bytes": 55138
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/palm.dae",
+          "git_blob": "3723af04c15aea30234a540172f84fa6ca8b0c38",
+          "bytes": 1059928
+        },
+        {
+          "path": "iiwa_robotiq3f_description/robotiq_meshes/meshes/robotiq-3f-gripper_articulated/visual/palm.obj",
+          "git_blob": "e8a3debcfd6f83ac6d82c5c7ae110620745fafb5",
+          "bytes": 1362477
+        }
+      ],
+      "license_paths": [
+        "iiwa_robotiq3f_description/LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "iiwa_robotiq3f_description/README.md"
+      ]
+    },
+    "robot-pick/ur5_robotiq85_description": {
+      "repository": "robot-pick/ur5_robotiq85_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/robot-pick/ur5_robotiq85_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:07Z",
+          "status": 200,
+          "file": "responses/626d2775ceb9ecf4fd6b.json",
+          "sha256": "31cf2b4ffebd0f4c2878fe8d27fe11896151b1654093b98da021f45fc0e67b5f",
+          "bytes": 4018,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4307",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/robot-pick/ur5_robotiq85_description/git/trees/bbd5a45860cb6a995dd2e21a94cc1061baf57deb?recursive=1",
+          "requested_at": "2026-12-09T08:46:09Z",
+          "status": 200,
+          "file": "responses/c0200294194784daa8d0.json",
+          "sha256": "eef4d9793850ff1b5cf6066a9c0a934452e2f2a9bb814650da9e5446727fc6d2",
+          "bytes": 20098,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4306",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "bbd5a45860cb6a995dd2e21a94cc1061baf57deb",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 54,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "src/robotiq_85_description/meshes/collision/robotiq_85_base_link.stl",
+          "git_blob": "5f51dbc3e84f804cb6250bf5ccfced8aa995cc9c",
+          "bytes": 1862984
+        },
+        {
+          "path": "src/robotiq_85_description/meshes/collision/robotiq_85_finger_link.stl",
+          "git_blob": "d1ff95301b331e0e564765fae365b9b850f28c79",
+          "bytes": 95884
+        },
+        {
+          "path": "src/robotiq_85_description/meshes/collision/robotiq_85_finger_tip_link.stl",
+          "git_blob": "4d5ce52c26ed88e0f46b672e4a22766c229a543a",
+          "bytes": 121884
+        },
+        {
+          "path": "src/robotiq_85_description/meshes/collision/robotiq_85_inner_knuckle_link.stl",
+          "git_blob": "aef20afe2d2aa813a7fcb90005a36e1660353fa3",
+          "bytes": 104884
+        },
+        {
+          "path": "src/robotiq_85_description/meshes/collision/robotiq_85_knuckle_link.stl",
+          "git_blob": "c593f301fde4c3a6e21a6af9ec74842cfe2e2616",
+          "bytes": 63884
+        },
+        {
+          "path": "src/robotiq_85_description/meshes/visual/robotiq_85_base_link.dae",
+          "git_blob": "b30b77cd34553aa16db017c3b14259ab374ffc40",
+          "bytes": 2842255
+        },
+        {
+          "path": "src/robotiq_85_description/meshes/visual/robotiq_85_finger_link.dae",
+          "git_blob": "69dddc52e233b27ccfebbaf149f961b7704f56d0",
+          "bytes": 126749
+        },
+        {
+          "path": "src/robotiq_85_description/meshes/visual/robotiq_85_finger_tip_link.dae",
+          "git_blob": "3fd6fda5593abbf37bd036147910d03285694eca",
+          "bytes": 169570
+        },
+        {
+          "path": "src/robotiq_85_description/meshes/visual/robotiq_85_inner_knuckle_link.dae",
+          "git_blob": "779f2446b6188871de9ccad7d2e4fac8e396eb23",
+          "bytes": 142310
+        },
+        {
+          "path": "src/robotiq_85_description/meshes/visual/robotiq_85_knuckle_link.dae",
+          "git_blob": "151cd474024bfe621c77f28a37efad8ba1019eed",
+          "bytes": 89988
+        },
+        {
+          "path": "src/robotiq_85_description/urdf/robotiq_85_gripper.transmission.xacro",
+          "git_blob": "639ee4fbb946533e2741e0deee7c927cdd9c99d1",
+          "bytes": 2251
+        },
+        {
+          "path": "src/robotiq_85_description/urdf/robotiq_85_gripper.urdf.xacro",
+          "git_blob": "ebfe2d3285a33d8d0f162eb5d837b6eaa63acada",
+          "bytes": 10674
+        },
+        {
+          "path": "src/robotiq_85_description/urdf/robotiq_85_gripper_sim_base.urdf.xacro",
+          "git_blob": "21f1efd7f38efbf69d5ba67b5ec3e53b9d6907eb",
+          "bytes": 877
+        },
+        {
+          "path": "src/robotiq_85_description/urdf/robotiq_85_gripper_standalone.urdf.xacro",
+          "git_blob": "4795f57bb9af1a4c1127d4413038f27f2662a2a1",
+          "bytes": 364
+        },
+        {
+          "path": "src/ur5_description/meshes/collision/base.stl",
+          "git_blob": "c8e4e0060e667f393487b2a65496fbd3d65b2768",
+          "bytes": 26684
+        },
+        {
+          "path": "src/ur5_description/meshes/collision/forearm.stl",
+          "git_blob": "ffbed4536ef7c23c7691736124e161a226546bb9",
+          "bytes": 52584
+        },
+        {
+          "path": "src/ur5_description/meshes/collision/shoulder.stl",
+          "git_blob": "5088831c10deb4656b129feee4bd533824e7c152",
+          "bytes": 33784
+        },
+        {
+          "path": "src/ur5_description/meshes/collision/upperarm.stl",
+          "git_blob": "734386e871f9114d9be2567a68c66179ea8f16b5",
+          "bytes": 58884
+        },
+        {
+          "path": "src/ur5_description/meshes/collision/wrist1.stl",
+          "git_blob": "a960c0c571ba7366ed2a72e94ee733bcaf034485",
+          "bytes": 35184
+        },
+        {
+          "path": "src/ur5_description/meshes/collision/wrist2.stl",
+          "git_blob": "9b089de4c6077cc743130865040b934248cc5b4d",
+          "bytes": 35184
+        },
+        {
+          "path": "src/ur5_description/meshes/collision/wrist3.stl",
+          "git_blob": "96c71f0413dfe4311bd253a8747824f29982aed4",
+          "bytes": 22384
+        },
+        {
+          "path": "src/ur5_description/meshes/visual/base.dae",
+          "git_blob": "1c8f796e67c2867e249ce5291ce4b642bb6e524a",
+          "bytes": 25891
+        },
+        {
+          "path": "src/ur5_description/meshes/visual/forearm.dae",
+          "git_blob": "bda63c6fbb2eb0c166738f6e6bc80d2488d0124f",
+          "bytes": 1374093
+        },
+        {
+          "path": "src/ur5_description/meshes/visual/shoulder.dae",
+          "git_blob": "31b82641ddc9bf5f51b4a0380b06ac138ad8c28b",
+          "bytes": 892160
+        },
+        {
+          "path": "src/ur5_description/meshes/visual/upperarm.dae",
+          "git_blob": "3260b82f416eb9ebaeba637bb99405c08cce1aec",
+          "bytes": 1918753
+        },
+        {
+          "path": "src/ur5_description/meshes/visual/wrist1.dae",
+          "git_blob": "9c0bb4fda0f1049f8f2625fd73b506160269d5d6",
+          "bytes": 929326
+        },
+        {
+          "path": "src/ur5_description/meshes/visual/wrist2.dae",
+          "git_blob": "62bef631faf834f5aad73bf0eaddb7fc40612c42",
+          "bytes": 929075
+        },
+        {
+          "path": "src/ur5_description/meshes/visual/wrist3.dae",
+          "git_blob": "fddae6037bf09ab02f7c32972abaea5b8cd5e19a",
+          "bytes": 105714
+        },
+        {
+          "path": "src/ur5_description/urdf/common.gazebo.xacro",
+          "git_blob": "66ccf23761ef7b4d2d81a9467796ff3bb6590f3e",
+          "bytes": 853
+        },
+        {
+          "path": "src/ur5_description/urdf/ur.gazebo.xacro",
+          "git_blob": "c377f2445bf9c03e08f1b09d45d47ade738413ab",
+          "bytes": 201
+        },
+        {
+          "path": "src/ur5_description/urdf/ur.transmission.xacro",
+          "git_blob": "938075161f9ad52bc5ddbe177470a2d6fe5ffcd4",
+          "bytes": 2467
+        },
+        {
+          "path": "src/ur5_description/urdf/ur5.urdf.xacro",
+          "git_blob": "bcc900025d8ec0186cebecb05c5193f7e48797cd",
+          "bytes": 13449
+        },
+        {
+          "path": "src/ur5_description/urdf/ur5_joint_limited_robot.urdf.xacro",
+          "git_blob": "269ee50b1698120059aaaa331f559c199b912ceb",
+          "bytes": 558
+        },
+        {
+          "path": "src/ur5_description/urdf/ur5_robot.xacro",
+          "git_blob": "c567a6070934652902f6c7b1c282d09c3d072427",
+          "bytes": 559
+        },
+        {
+          "path": "src/ur5_description/urdf/ur5_standalone.urdf.xacro",
+          "git_blob": "da41f08c3558cae0faff03daef510155e6b79d78",
+          "bytes": 465
+        },
+        {
+          "path": "src/ur5_robotiq_85_description/urdf/ur5_robotiq_85.urdf.xacro",
+          "git_blob": "69240cc7f02a5ff58e937480c5e9e897cce2dfd5",
+          "bytes": 954
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "src/robotiq_85_description/README.md",
+        "src/ur5_description/README.md",
+        "src/ur5_robotiq_85_description/README.md"
+      ]
+    },
+    "touchlab-avatarx/robotiq_140_description": {
+      "repository": "touchlab-avatarx/robotiq_140_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/touchlab-avatarx/robotiq_140_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:11Z",
+          "status": 200,
+          "file": "responses/8f6e0ec347925dde19aa.json",
+          "sha256": "0a600253963874d88304b0046ccb2e19c6e07261fa695eb3b142211cbdecc6cf",
+          "bytes": 5871,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4305",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/touchlab-avatarx/robotiq_140_description/git/trees/19c3468aa4ead65bd9a544b8b76d5a8568dfd7d2?recursive=1",
+          "requested_at": "2026-12-09T08:46:12Z",
+          "status": 200,
+          "file": "responses/6e73d672ae1f5c46cefa.json",
+          "sha256": "60289f3283469a86b83107428fbd2728ecba0f8b814fdb8280bedc19f50f799f",
+          "bytes": 5303,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4304",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "19c3468aa4ead65bd9a544b8b76d5a8568dfd7d2",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 16,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/robotiq_arg2f_140_inner_finger.stl",
+          "git_blob": "1713e2ce71011a12aba50141c4a1837a069d3c26",
+          "bytes": 143184
+        },
+        {
+          "path": "meshes/robotiq_arg2f_140_inner_knuckle.stl",
+          "git_blob": "62de7a7f77f3b6435ccb340f9fcb20e10203fc8f",
+          "bytes": 16184
+        },
+        {
+          "path": "meshes/robotiq_arg2f_140_outer_finger.stl",
+          "git_blob": "454519230b605fb924ce43fd74b7cc7a869df8b3",
+          "bytes": 1584084
+        },
+        {
+          "path": "meshes/robotiq_arg2f_140_outer_knuckle.stl",
+          "git_blob": "e48d642043764dfe8b0ae153b93d75c0eeeb951c",
+          "bytes": 164384
+        },
+        {
+          "path": "meshes/robotiq_arg2f_base_link_coarse.stl",
+          "git_blob": "dd70944842422a3a3fd8c3524fc9b3382563868f",
+          "bytes": 40684
+        },
+        {
+          "path": "meshes/robotiq_arg2f_base_link_fine.stl",
+          "git_blob": "d0f3a2ca2e5994acfcb52bfc88cbf273bd1e4724",
+          "bytes": 1054984
+        },
+        {
+          "path": "meshes/robotiq_arg2f_coupling.stl",
+          "git_blob": "02c600fe2ed454b13cc2f1d7fc553e09441060f5",
+          "bytes": 160684
+        },
+        {
+          "path": "meshes/robotiq_arg2f_fingertip.stl",
+          "git_blob": "fbfe4b1de848027f2a30dbbaa5ff153c3b0238e2",
+          "bytes": 98684
+        },
+        {
+          "path": "urdf/robotiq_140_gripper.urdf.xacro",
+          "git_blob": "70f25fe274dc902d7ed877a5f02d0a68a8d781d2",
+          "bytes": 1614
+        },
+        {
+          "path": "urdf/robotiq_140_gripper.xacro",
+          "git_blob": "1ad7f1288cad39bc8c69fa9171afb6aee07b4e11",
+          "bytes": 23196
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "walkingmachinegraveyard/robotiq_hardware": {
+      "repository": "walkingmachinegraveyard/robotiq_hardware",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/walkingmachinegraveyard/robotiq_hardware/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:14Z",
+          "status": 200,
+          "file": "responses/5572efb92a1a5a8b9dba.json",
+          "sha256": "127304d56e120d5d93effb7dcc0cd3430858563ea006fdf40d1b08146ea69d3c",
+          "bytes": 6310,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4303",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/walkingmachinegraveyard/robotiq_hardware/git/trees/e2f1e4b39b99fae0998aad2e8e8a80336dafd562?recursive=1",
+          "requested_at": "2026-12-09T08:46:15Z",
+          "status": 200,
+          "file": "responses/d44b985d0bc14f1ba957.json",
+          "sha256": "7a3bed9d2710303c2896ff2591ff215623041fe7744d83431a9ac907a0b240dc",
+          "bytes": 17423,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4302",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "e2f1e4b39b99fae0998aad2e8e8a80336dafd562",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 41,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "robotiq_ethercat/README.md"
+      ]
+    },
+    "eaa3/ur5_robotiq2f140_gripper_description": {
+      "repository": "eaa3/ur5_robotiq2f140_gripper_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/eaa3/ur5_robotiq2f140_gripper_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:17Z",
+          "status": 200,
+          "file": "responses/6b1bf7557801336bdbc5.json",
+          "sha256": "4dab442c677f770c53854a00ca814eeb2a8b7e31d17fa9285085e4584ebf70e7",
+          "bytes": 4900,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4301",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/eaa3/ur5_robotiq2f140_gripper_description/git/trees/019463672ec53d0fec45e29139ff91ba9c59ccec?recursive=1",
+          "requested_at": "2026-12-09T08:46:18Z",
+          "status": 200,
+          "file": "responses/66e11170c32290f382ab.json",
+          "sha256": "d9fe3764dd6709ca3642cc6ee255e5fd637ba7d34d51b70df8ed88e7118606b2",
+          "bytes": 11720,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4300",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "019463672ec53d0fec45e29139ff91ba9c59ccec",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 34,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/ur5_robotiq_gripper2f140.urdf.xacro",
+          "git_blob": "0827dece46a54dfa697d56d0f772b4a82190cc4f",
+          "bytes": 1290
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "seungwonjang28/ur_robotiq_description": {
+      "repository": "SeungWonJang28/ur_robotiq_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/SeungWonJang28/ur_robotiq_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:20Z",
+          "status": 200,
+          "file": "responses/6bb6a1300aee1ab6d116.json",
+          "sha256": "4f5d44f7f7cf1ecf395f0c584156cf7a712f1e13bcc5feb1b68056dcebd11537",
+          "bytes": 77467,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4299",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/SeungWonJang28/ur_robotiq_description/git/trees/746605778c28408f79a6e9f946ca2001446d33f1?recursive=1",
+          "requested_at": "2026-12-09T08:46:22Z",
+          "status": 200,
+          "file": "responses/a034473f94eed1d00158.json",
+          "sha256": "cbe1f84d234799fca0f75324b3043eeb0ac4538da38f291d26109f790138059c",
+          "bytes": 9740,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4298",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "746605778c28408f79a6e9f946ca2001446d33f1",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 32,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/collision/base.stl",
+          "git_blob": "4eb2f7eb38493e36b16587650cd65c516ea27766",
+          "bytes": 28984
+        },
+        {
+          "path": "meshes/collision/forearm.stl",
+          "git_blob": "ffbed4536ef7c23c7691736124e161a226546bb9",
+          "bytes": 52584
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_140_inner_finger.stl",
+          "git_blob": "4eb5a1fad0b18e089ed9557616d942969c9794f5",
+          "bytes": 7284
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_140_inner_knuckle.stl",
+          "git_blob": "49e8169d777cf3a8ce6539dddb083ea6e1246138",
+          "bytes": 5484
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_140_outer_finger.stl",
+          "git_blob": "046135f2ca40cf934201926f0f9fb958e5fb88e5",
+          "bytes": 11684
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_140_outer_knuckle.stl",
+          "git_blob": "2d53aa7cc005d15c7db3ed5c2746f12f582ac7ea",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_base_link.stl",
+          "git_blob": "7eccbbbe91af5647ca1a0d4d2cc1b24ba827ef32",
+          "bytes": 86384
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_coupling.stl",
+          "git_blob": "3afb38265cad138e23c9aae9240929403c78159f",
+          "bytes": 21184
+        },
+        {
+          "path": "meshes/collision/shoulder.stl",
+          "git_blob": "5088831c10deb4656b129feee4bd533824e7c152",
+          "bytes": 33784
+        },
+        {
+          "path": "meshes/collision/upperarm.stl",
+          "git_blob": "734386e871f9114d9be2567a68c66179ea8f16b5",
+          "bytes": 58884
+        },
+        {
+          "path": "meshes/collision/wrist1.stl",
+          "git_blob": "a960c0c571ba7366ed2a72e94ee733bcaf034485",
+          "bytes": 35184
+        },
+        {
+          "path": "meshes/collision/wrist2.stl",
+          "git_blob": "9b089de4c6077cc743130865040b934248cc5b4d",
+          "bytes": 35184
+        },
+        {
+          "path": "meshes/collision/wrist3.stl",
+          "git_blob": "96c71f0413dfe4311bd253a8747824f29982aed4",
+          "bytes": 22384
+        },
+        {
+          "path": "meshes/visual/base.obj",
+          "git_blob": "8ae084924df297a2b632067c94f5d7c044eaa127",
+          "bytes": 169074
+        },
+        {
+          "path": "meshes/visual/forearm.obj",
+          "git_blob": "6a309e830dcdeeec483183adc14fbca06918f85a",
+          "bytes": 2119146
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_140_inner_finger.stl",
+          "git_blob": "ad723f3d6b126d51e55a1a95098dc7d1492baf7b",
+          "bytes": 33984
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_140_inner_knuckle.stl",
+          "git_blob": "616da3d3eb0049ec9d81db6ac8815a28f6f28d08",
+          "bytes": 43484
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_140_outer_finger.stl",
+          "git_blob": "64301c5f5e2d4a71e473f9780669e0a17dbab263",
+          "bytes": 76084
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_140_outer_knuckle.stl",
+          "git_blob": "9621fc84af4cf7d2f4210e70ac44a08ca21f6d3e",
+          "bytes": 78384
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_base_link.stl",
+          "git_blob": "d0f3a2ca2e5994acfcb52bfc88cbf273bd1e4724",
+          "bytes": 1054984
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_coupling.stl",
+          "git_blob": "02c600fe2ed454b13cc2f1d7fc553e09441060f5",
+          "bytes": 160684
+        },
+        {
+          "path": "meshes/visual/shoulder.obj",
+          "git_blob": "968df04ae55a2599a1f27be55347acc3364229c7",
+          "bytes": 1336818
+        },
+        {
+          "path": "meshes/visual/upperarm.obj",
+          "git_blob": "2b71887fba595a2b6767df7ed48b55908706ae19",
+          "bytes": 3057185
+        },
+        {
+          "path": "meshes/visual/wrist1.obj",
+          "git_blob": "5599ad5290d4c226df7ea34a0ce5938d70553459",
+          "bytes": 1401196
+        },
+        {
+          "path": "meshes/visual/wrist2.obj",
+          "git_blob": "18a2e906e8fc59af39d1f27a6413b069ad1d3372",
+          "bytes": 1401180
+        },
+        {
+          "path": "meshes/visual/wrist3.obj",
+          "git_blob": "9fe793eeed5bbbc390c230c23976cb909c8b2bab",
+          "bytes": 144962
+        },
+        {
+          "path": "urdf/ur5_robotiq_140.urdf",
+          "git_blob": "4514171ff6a61b4e1b1561ba62ad66b7707edbb0",
+          "bytes": 21927
+        },
+        {
+          "path": "urdf/ur5_robotiq_140_fixed.urdf",
+          "git_blob": "5213c385a12165fc1c2b3b27462eebc3e1d693d8",
+          "bytes": 21909
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "kemjensak/robotiq_85_description": {
+      "repository": "kemjensak/robotiq_85_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/kemjensak/robotiq_85_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:24Z",
+          "status": 200,
+          "file": "responses/acb65517ba1412555965.json",
+          "sha256": "bfe40902663ffca251d8069fb513c460eaecb227e1c6ec6f9926c662dcf88f80",
+          "bytes": 49711,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4297",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/kemjensak/robotiq_85_description/git/trees/062c670207fd9180b0c8c95460ffa3f10133062b?recursive=1",
+          "requested_at": "2026-12-09T08:46:25Z",
+          "status": 200,
+          "file": "responses/7790bf9cc9e0b781c9a2.json",
+          "sha256": "96c40cf9c8611f1d687c979a0c5d95d0281481cc7b3bdcca1d2df99bc94dbefd",
+          "bytes": 6483,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4296",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "062c670207fd9180b0c8c95460ffa3f10133062b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 20,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/collision/robotiq_85_base_link.stl",
+          "git_blob": "5f51dbc3e84f804cb6250bf5ccfced8aa995cc9c",
+          "bytes": 1862984
+        },
+        {
+          "path": "meshes/collision/robotiq_85_finger_link.stl",
+          "git_blob": "d1ff95301b331e0e564765fae365b9b850f28c79",
+          "bytes": 95884
+        },
+        {
+          "path": "meshes/collision/robotiq_85_finger_tip_link.stl",
+          "git_blob": "4d5ce52c26ed88e0f46b672e4a22766c229a543a",
+          "bytes": 121884
+        },
+        {
+          "path": "meshes/collision/robotiq_85_inner_knuckle_link.stl",
+          "git_blob": "aef20afe2d2aa813a7fcb90005a36e1660353fa3",
+          "bytes": 104884
+        },
+        {
+          "path": "meshes/collision/robotiq_85_knuckle_link.stl",
+          "git_blob": "c593f301fde4c3a6e21a6af9ec74842cfe2e2616",
+          "bytes": 63884
+        },
+        {
+          "path": "meshes/visual/robotiq_85_base_link.dae",
+          "git_blob": "b30b77cd34553aa16db017c3b14259ab374ffc40",
+          "bytes": 2842255
+        },
+        {
+          "path": "meshes/visual/robotiq_85_finger_link.dae",
+          "git_blob": "69dddc52e233b27ccfebbaf149f961b7704f56d0",
+          "bytes": 126749
+        },
+        {
+          "path": "meshes/visual/robotiq_85_finger_tip_link.dae",
+          "git_blob": "3fd6fda5593abbf37bd036147910d03285694eca",
+          "bytes": 169570
+        },
+        {
+          "path": "meshes/visual/robotiq_85_inner_knuckle_link.dae",
+          "git_blob": "779f2446b6188871de9ccad7d2e4fac8e396eb23",
+          "bytes": 142310
+        },
+        {
+          "path": "meshes/visual/robotiq_85_knuckle_link.dae",
+          "git_blob": "151cd474024bfe621c77f28a37efad8ba1019eed",
+          "bytes": 89988
+        },
+        {
+          "path": "urdf/robotiq_85_gripper.transmission.xacro",
+          "git_blob": "787a094a17545b0d6556f1ab7e8e3947d4cb78c4",
+          "bytes": 2358
+        },
+        {
+          "path": "urdf/robotiq_85_gripper.urdf.xacro",
+          "git_blob": "fa35ca599372dcb53b4cdcde74a792395c058f05",
+          "bytes": 10849
+        },
+        {
+          "path": "urdf/robotiq_85_gripper.xacro",
+          "git_blob": "8933cb02a7890cb0c9d7af3c445b67099f15bf63",
+          "bytes": 1481
+        },
+        {
+          "path": "urdf/robotiq_85_gripper_sim_base.urdf.xacro",
+          "git_blob": "b49dc87aba68c9fde44220de8f0193ea6170f225",
+          "bytes": 1054
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "ise-ai-final-project/robotiq_hande_description": {
+      "repository": "ISE-AI-Final-Project/robotiq_hande_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ISE-AI-Final-Project/robotiq_hande_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:27Z",
+          "status": 200,
+          "file": "responses/a353f21da43b736c9a9a.json",
+          "sha256": "f206f9736a5b8539a576b290c10d0ae763d62b652718a9868c9a4b95d579f00a",
+          "bytes": 8462,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4295",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ISE-AI-Final-Project/robotiq_hande_description/git/trees/d03b58d32cb7c3b9d667dc3fa35facbe01ce847e?recursive=1",
+          "requested_at": "2026-12-09T08:46:28Z",
+          "status": 200,
+          "file": "responses/5b791223d66b8c3fb6d9.json",
+          "sha256": "2d3c7ac4deb9cf2952845ae4261fa761a8486235ceff68f12158bd69c2663ab8",
+          "bytes": 9137,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4294",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d03b58d32cb7c3b9d667dc3fa35facbe01ce847e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 27,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/coupler.dae",
+          "git_blob": "8f143e09ee82320bcc6fff0b36a2a64bbbb03186",
+          "bytes": 1722612
+        },
+        {
+          "path": "meshes/coupler.stl",
+          "git_blob": "adfe496e841ff3770cc6715ff2efee826df3ffee",
+          "bytes": 372884
+        },
+        {
+          "path": "meshes/finger.dae",
+          "git_blob": "f0d59f4a42b20973e9dc4a5a2da9b32aa0dc5c4f",
+          "bytes": 810063
+        },
+        {
+          "path": "meshes/finger_collision.dae",
+          "git_blob": "46be23ef56dd6ac2bf648f24bc41f3ed69dcf9fb",
+          "bytes": 7343
+        },
+        {
+          "path": "meshes/hande.dae",
+          "git_blob": "37465f00f40eaae03c01cef60a7a2101daddadc2",
+          "bytes": 11361995
+        },
+        {
+          "path": "urdf/materials.xacro",
+          "git_blob": "c9d24cfb7da7ad3de3d5a16675acafc2d4cf51a9",
+          "bytes": 261
+        },
+        {
+          "path": "urdf/my_robotiq_hande_gripper.urdf.xacro",
+          "git_blob": "0438a4e6e3c80d664e97da1eac6f0157420d59fb",
+          "bytes": 3738
+        },
+        {
+          "path": "urdf/robotiq_hande_gripper.ros2_control.xacro",
+          "git_blob": "d7e2801599878662b75fbe12727d184458407996",
+          "bytes": 1082
+        },
+        {
+          "path": "urdf/robotiq_hande_gripper.urdf.xacro",
+          "git_blob": "6278c89a11863490226a598d6f7751cc21dd466f",
+          "bytes": 543
+        },
+        {
+          "path": "urdf/robotiq_hande_gripper.xacro",
+          "git_blob": "6dec68414dc8a1277d14e7f39e467f0ff638f533",
+          "bytes": 4937
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "eaa3/robotiq_140_description": {
+      "repository": "eaa3/robotiq_140_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/eaa3/robotiq_140_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:30Z",
+          "status": 200,
+          "file": "responses/91cff6d93d780c367d32.json",
+          "sha256": "fd4c00524c9c44eae2844e8647ae97741840190150be788f43752a16c202eaa3",
+          "bytes": 52787,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4293",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/eaa3/robotiq_140_description/git/trees/8e65feeb5abd047b5551136a83956d86625fc138?recursive=1",
+          "requested_at": "2026-12-09T08:46:31Z",
+          "status": 200,
+          "file": "responses/b993a47e8fd78d99f42b.json",
+          "sha256": "e3d76be93f837ebf9d4ad636c149aa86419c60e0d5bc59dcb1bdfb07c4b662d5",
+          "bytes": 8184,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4292",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "8e65feeb5abd047b5551136a83956d86625fc138",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 26,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/collision/robotiq_arg2f_140_inner_finger.stl",
+          "git_blob": "4eb5a1fad0b18e089ed9557616d942969c9794f5",
+          "bytes": 7284
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_140_inner_knuckle.stl",
+          "git_blob": "49e8169d777cf3a8ce6539dddb083ea6e1246138",
+          "bytes": 5484
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_140_outer_finger.stl",
+          "git_blob": "046135f2ca40cf934201926f0f9fb958e5fb88e5",
+          "bytes": 11684
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_140_outer_knuckle.stl",
+          "git_blob": "2d53aa7cc005d15c7db3ed5c2746f12f582ac7ea",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_base_link.stl",
+          "git_blob": "7eccbbbe91af5647ca1a0d4d2cc1b24ba827ef32",
+          "bytes": 86384
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_coupling.stl",
+          "git_blob": "3afb38265cad138e23c9aae9240929403c78159f",
+          "bytes": 21184
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_140_inner_finger.stl",
+          "git_blob": "ad723f3d6b126d51e55a1a95098dc7d1492baf7b",
+          "bytes": 33984
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_140_inner_knuckle.stl",
+          "git_blob": "616da3d3eb0049ec9d81db6ac8815a28f6f28d08",
+          "bytes": 43484
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_140_outer_finger.stl",
+          "git_blob": "64301c5f5e2d4a71e473f9780669e0a17dbab263",
+          "bytes": 76084
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_140_outer_knuckle.stl",
+          "git_blob": "9621fc84af4cf7d2f4210e70ac44a08ca21f6d3e",
+          "bytes": 78384
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_base_link.stl",
+          "git_blob": "d0f3a2ca2e5994acfcb52bfc88cbf273bd1e4724",
+          "bytes": 1054984
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_coupling.stl",
+          "git_blob": "02c600fe2ed454b13cc2f1d7fc553e09441060f5",
+          "bytes": 160684
+        },
+        {
+          "path": "urdf/robotiq_140_gripper.ros2_control.xacro",
+          "git_blob": "6ecd250a70dcfc96ed72da56fd7816f2b9b6cb6f",
+          "bytes": 2477
+        },
+        {
+          "path": "urdf/robotiq_140_gripper.urdf.xacro",
+          "git_blob": "59b0e0aaab81f860df5de1ebfb9e2862c4339eda",
+          "bytes": 258
+        },
+        {
+          "path": "urdf/robotiq_140_gripper_instance.urdf.xacro",
+          "git_blob": "39cc97413b2fd3df8ffed1d19ffbaaf422602bc7",
+          "bytes": 2054
+        },
+        {
+          "path": "urdf/robotiq_arg2f.xacro",
+          "git_blob": "ab6f5c9a2e68ff6cdb9b2f69901bbc91d4e1d4eb",
+          "bytes": 2072
+        },
+        {
+          "path": "urdf/robotiq_arg2f_140_model_macro.xacro",
+          "git_blob": "ddf2a41d002406fa8c43ea8724ebe557996ea334",
+          "bytes": 9790
+        },
+        {
+          "path": "urdf/robotiq_arg2f_coupling.xacro",
+          "git_blob": "b1fb9cdb77eb401b2185cb93be9aac3a4f4258d7",
+          "bytes": 1704
+        },
+        {
+          "path": "urdf/robotiq_arg2f_transmission.xacro",
+          "git_blob": "e570506c79f521b41e10f77121faa20cf08599fe",
+          "bytes": 548
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "bhmoon713/robotiq_85_description": {
+      "repository": "bhmoon713/robotiq_85_description",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/bhmoon713/robotiq_85_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:33Z",
+          "status": 409,
+          "error": "{\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"409\"}",
+          "file": "responses/0f581c68dd85f3ecf759.json",
+          "sha256": "0ee7ecbdc5ea4744e325f2eac6e29ee99a41579cea52a07d7ecf6355cd805722",
+          "bytes": 133,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4291",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "status": "empty_repository"
+    },
+    "jrl-cari-cnr-unibs/robotiq_ft_sensor_description": {
+      "repository": "JRL-CARI-CNR-UNIBS/robotiq_ft_sensor_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/JRL-CARI-CNR-UNIBS/robotiq_ft_sensor_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:35Z",
+          "status": 200,
+          "file": "responses/b3249d0a678cb32d80a8.json",
+          "sha256": "1d4f126e0a03e4110df97a3ca1ce95fc584f6f55a4bf7ee503af541710195e26",
+          "bytes": 19717,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4290",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/JRL-CARI-CNR-UNIBS/robotiq_ft_sensor_description/git/trees/785f1c5330168eafd2aed982c6ce0dd9d68b63b5?recursive=1",
+          "requested_at": "2026-12-09T08:46:36Z",
+          "status": 200,
+          "file": "responses/f5167ae6d983abee84f5.json",
+          "sha256": "d4d30d74e4654e4d4fb9b1a4cd08c22fd3d336e782641f97d5cb44546cc4427e",
+          "bytes": 6409,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4289",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "785f1c5330168eafd2aed982c6ce0dd9d68b63b5",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 16,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/collision/ft300s-FTS-300-S_support.stl",
+          "git_blob": "5e23d993d05cce0f9e09c63402e008c3057847bc",
+          "bytes": 11779984
+        },
+        {
+          "path": "meshes/collision/mountings/robotiq_ft300-G-062-COUPLING_G-50-4M6-1D6_20181119.STL",
+          "git_blob": "2724d070c638e70cc2ec47b423a6c4e7a3adcb0e",
+          "bytes": 15484
+        },
+        {
+          "path": "meshes/collision/robotiq_ft300.STL",
+          "git_blob": "b7678f112f29c6d551cd114e24eb063411d79d4f",
+          "bytes": 20084
+        },
+        {
+          "path": "meshes/collision/robotiq_fts150.stl",
+          "git_blob": "d4d1022875d3d1e7229fc99124d87a2a3b92087b",
+          "bytes": 28684
+        },
+        {
+          "path": "meshes/visual/ft300s-FTS-300-S_support.stl",
+          "git_blob": "5e23d993d05cce0f9e09c63402e008c3057847bc",
+          "bytes": 11779984
+        },
+        {
+          "path": "meshes/visual/mountings/robotiq_ft300-G-062-COUPLING_G-50-4M6-1D6_20181119.STL",
+          "git_blob": "e99b2bd9d34776d80f45dffd35e497e132e9c787",
+          "bytes": 505084
+        },
+        {
+          "path": "meshes/visual/robotiq_ft300.STL",
+          "git_blob": "26219ba77958fe9ea160b4e05a3c792c2dcd70f4",
+          "bytes": 2902984
+        },
+        {
+          "path": "meshes/visual/robotiq_fts150.stl",
+          "git_blob": "eee411244cf1c3968134a2bad5c308287391c86f",
+          "bytes": 167734
+        },
+        {
+          "path": "urdf/examples_of_macros/example_use_robotiq_ft300.xacro",
+          "git_blob": "4c289522669ad5540d554619914a61b30207d2c7",
+          "bytes": 507
+        },
+        {
+          "path": "urdf/robotiq_ft300.urdf.xacro",
+          "git_blob": "7642353d08fc5d0168c898a5f22ca9ad65c7418d",
+          "bytes": 3244
+        },
+        {
+          "path": "urdf/robotiq_fts150.urdf.xacro",
+          "git_blob": "74885c8fd0cc06417fb74760e3ac70218f9f6361",
+          "bytes": 2097
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "katallen405/robotiq_hande": {
+      "repository": "katallen405/robotiq_hande",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/katallen405/robotiq_hande/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:38Z",
+          "status": 200,
+          "file": "responses/2404bfb65bcf451d7314.json",
+          "sha256": "cb126fcea9c3a1738afcbf6ad29b852d45887fd21928e456304e0a83119a9992",
+          "bytes": 103821,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4288",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/katallen405/robotiq_hande/git/trees/1a3311145d3418c7e0a8466a26bc3de26425634c?recursive=1",
+          "requested_at": "2026-12-09T08:46:40Z",
+          "status": 200,
+          "file": "responses/3e03c54dddaca44c58ac.json",
+          "sha256": "c50b400aac5aeef99d1b6802dcf61a764952e11ade496a73db36f7a85da26f3d",
+          "bytes": 8107,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4287",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "1a3311145d3418c7e0a8466a26bc3de26425634c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 21,
+      "submodules": [
+        "robotiq_hande_description"
+      ],
+      "geometry_files": [],
+      "license_paths": [
+        "robotiq_hande_driver/LICENSE"
+      ],
+      "readme_paths": []
+    },
+    "rsinnet/robotiq_arg140_description": {
+      "repository": "rsinnet/robotiq_arg140_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/rsinnet/robotiq_arg140_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:41Z",
+          "status": 200,
+          "file": "responses/9788a578262c61256a8e.json",
+          "sha256": "c47463729285b06db1bb35610eb078a30584643fd7f8ad9c3c696462cfd1edd3",
+          "bytes": 20373,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4286",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/rsinnet/robotiq_arg140_description/git/trees/c4350ad27b4eb31064e7939178f94b16d50e70a6?recursive=1",
+          "requested_at": "2026-12-09T08:46:43Z",
+          "status": 200,
+          "file": "responses/dc78605f9bcf08205d86.json",
+          "sha256": "300dbbe8c0cc37d411a862a012c7baaa7abe02d167524df09cb245f92ba12177",
+          "bytes": 3651,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4285",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "c4350ad27b4eb31064e7939178f94b16d50e70a6",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 12,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/inner_finger.stl",
+          "git_blob": "ad723f3d6b126d51e55a1a95098dc7d1492baf7b",
+          "bytes": 33984
+        },
+        {
+          "path": "meshes/inner_knuckle.stl",
+          "git_blob": "616da3d3eb0049ec9d81db6ac8815a28f6f28d08",
+          "bytes": 43484
+        },
+        {
+          "path": "meshes/outer_finger.stl",
+          "git_blob": "64301c5f5e2d4a71e473f9780669e0a17dbab263",
+          "bytes": 76084
+        },
+        {
+          "path": "meshes/outer_knuckle.stl",
+          "git_blob": "9621fc84af4cf7d2f4210e70ac44a08ca21f6d3e",
+          "bytes": 78384
+        },
+        {
+          "path": "meshes/robotiq_140_base_link_coarse.stl",
+          "git_blob": "dd70944842422a3a3fd8c3524fc9b3382563868f",
+          "bytes": 40684
+        },
+        {
+          "path": "meshes/robotiq_140_base_link_fine.stl",
+          "git_blob": "d0f3a2ca2e5994acfcb52bfc88cbf273bd1e4724",
+          "bytes": 1054984
+        },
+        {
+          "path": "robots/robotiq_arg140.transmission.xacro",
+          "git_blob": "a2b775b9bc26d264e81917b9499216aed2507107",
+          "bytes": 506
+        },
+        {
+          "path": "robots/robotiq_arg140_description.urdf.xacro",
+          "git_blob": "f04b0a94e9e6a1f9af2e595fe8ea513f35e89d94",
+          "bytes": 8289
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "skpawar1305/ros2_robotiq_description": {
+      "repository": "skpawar1305/ros2_robotiq_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/skpawar1305/ros2_robotiq_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:45Z",
+          "status": 200,
+          "file": "responses/65fbecda3e321f0de79c.json",
+          "sha256": "32cea3241151b18e6a433ab9e4c35103a6988797444fb172aefa7710ce5ce6ed",
+          "bytes": 12915,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4284",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/skpawar1305/ros2_robotiq_description/git/trees/fb847c86f0ba43f2e8e64856daee325391b2095e?recursive=1",
+          "requested_at": "2026-12-09T08:46:46Z",
+          "status": 200,
+          "file": "responses/102eae20b199873a3fbe.json",
+          "sha256": "97f56a6b0d21f226a89b273096e3cd4c6ba2889400fb923642c61c877efe9626",
+          "bytes": 15324,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4283",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "fb847c86f0ba43f2e8e64856daee325391b2095e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 47,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/collision/2f_140/robotiq_2f_140_base_link.stl",
+          "git_blob": "7eccbbbe91af5647ca1a0d4d2cc1b24ba827ef32",
+          "bytes": 86384
+        },
+        {
+          "path": "meshes/collision/2f_140/robotiq_2f_140_coupling.stl",
+          "git_blob": "3afb38265cad138e23c9aae9240929403c78159f",
+          "bytes": 21184
+        },
+        {
+          "path": "meshes/collision/2f_140/robotiq_2f_140_inner_finger.stl",
+          "git_blob": "4eb5a1fad0b18e089ed9557616d942969c9794f5",
+          "bytes": 7284
+        },
+        {
+          "path": "meshes/collision/2f_140/robotiq_2f_140_inner_knuckle.stl",
+          "git_blob": "49e8169d777cf3a8ce6539dddb083ea6e1246138",
+          "bytes": 5484
+        },
+        {
+          "path": "meshes/collision/2f_140/robotiq_2f_140_outer_finger.stl",
+          "git_blob": "046135f2ca40cf934201926f0f9fb958e5fb88e5",
+          "bytes": 11684
+        },
+        {
+          "path": "meshes/collision/2f_140/robotiq_2f_140_outer_knuckle.stl",
+          "git_blob": "2d53aa7cc005d15c7db3ed5c2746f12f582ac7ea",
+          "bytes": 9784
+        },
+        {
+          "path": "meshes/collision/2f_85/left_finger.stl",
+          "git_blob": "8cc5e5caab20e6aa5ff64ab621edf61e5831a076",
+          "bytes": 19684
+        },
+        {
+          "path": "meshes/collision/2f_85/left_finger_tip.stl",
+          "git_blob": "907d97130eb9da75ce3a02ac23b4b29f4254c184",
+          "bytes": 11284
+        },
+        {
+          "path": "meshes/collision/2f_85/left_inner_knuckle.stl",
+          "git_blob": "3ad9302c1f9de605543d1d9246cf0e02b14b8c57",
+          "bytes": 17984
+        },
+        {
+          "path": "meshes/collision/2f_85/left_knuckle.stl",
+          "git_blob": "ca9c48f0043f026b8de8a3ce04e1c41efd4b6139",
+          "bytes": 4384
+        },
+        {
+          "path": "meshes/collision/2f_85/right_finger.stl",
+          "git_blob": "992dcc556a0b832e6d5e6a88df30fe2a235eda4b",
+          "bytes": 19684
+        },
+        {
+          "path": "meshes/collision/2f_85/right_finger_tip.stl",
+          "git_blob": "4ed27f453bce5b3753aac62531f8f4748f18cbf7",
+          "bytes": 11284
+        },
+        {
+          "path": "meshes/collision/2f_85/right_inner_knuckle.stl",
+          "git_blob": "bcb16a1a0bfdc3937097eec73690de6bb49248a1",
+          "bytes": 17784
+        },
+        {
+          "path": "meshes/collision/2f_85/right_knuckle.stl",
+          "git_blob": "92dbfda6986b29761ce7e63be98d2fcc371cb508",
+          "bytes": 4384
+        },
+        {
+          "path": "meshes/collision/2f_85/robotiq_base.stl",
+          "git_blob": "6b3498c1bd002295fcd958b83fc1a7201e5b8aa4",
+          "bytes": 20084
+        },
+        {
+          "path": "meshes/collision/2f_85/ur_to_robotiq_adapter.stl",
+          "git_blob": "2470209da18921ebfb789e5890bca7fb4449e621",
+          "bytes": 48884
+        },
+        {
+          "path": "meshes/visual/2f_140/robotiq_2f_140_base_link.stl",
+          "git_blob": "d0f3a2ca2e5994acfcb52bfc88cbf273bd1e4724",
+          "bytes": 1054984
+        },
+        {
+          "path": "meshes/visual/2f_140/robotiq_2f_140_coupling.stl",
+          "git_blob": "02c600fe2ed454b13cc2f1d7fc553e09441060f5",
+          "bytes": 160684
+        },
+        {
+          "path": "meshes/visual/2f_140/robotiq_2f_140_inner_finger.stl",
+          "git_blob": "ad723f3d6b126d51e55a1a95098dc7d1492baf7b",
+          "bytes": 33984
+        },
+        {
+          "path": "meshes/visual/2f_140/robotiq_2f_140_inner_knuckle.stl",
+          "git_blob": "616da3d3eb0049ec9d81db6ac8815a28f6f28d08",
+          "bytes": 43484
+        },
+        {
+          "path": "meshes/visual/2f_140/robotiq_2f_140_outer_finger.stl",
+          "git_blob": "64301c5f5e2d4a71e473f9780669e0a17dbab263",
+          "bytes": 76084
+        },
+        {
+          "path": "meshes/visual/2f_140/robotiq_2f_140_outer_knuckle.stl",
+          "git_blob": "9621fc84af4cf7d2f4210e70ac44a08ca21f6d3e",
+          "bytes": 78384
+        },
+        {
+          "path": "meshes/visual/2f_85/left_finger.dae",
+          "git_blob": "a29253a6d5b73ec690e693794ec6f94b44cbf2e9",
+          "bytes": 191399
+        },
+        {
+          "path": "meshes/visual/2f_85/left_finger_tip.dae",
+          "git_blob": "4eef71eb97eae1d65ec2d808bec176afa88e6963",
+          "bytes": 174578
+        },
+        {
+          "path": "meshes/visual/2f_85/left_inner_knuckle.dae",
+          "git_blob": "73e503611ffc68c3acb9888ab7e737b7e152e5db",
+          "bytes": 110219
+        },
+        {
+          "path": "meshes/visual/2f_85/left_knuckle.dae",
+          "git_blob": "3e4145f5d134f6e6dce6dfa658c1e3268d76cca0",
+          "bytes": 78865
+        },
+        {
+          "path": "meshes/visual/2f_85/right_finger.dae",
+          "git_blob": "7e36470f83130be8b07ff13e1dee2008b3590597",
+          "bytes": 190861
+        },
+        {
+          "path": "meshes/visual/2f_85/right_finger_tip.dae",
+          "git_blob": "bd06f8bac66aca5fccdbbd1adf3c50be41989177",
+          "bytes": 173460
+        },
+        {
+          "path": "meshes/visual/2f_85/right_inner_knuckle.dae",
+          "git_blob": "95bc480dae6211f2e8e46ac7015977ca16de01da",
+          "bytes": 111109
+        },
+        {
+          "path": "meshes/visual/2f_85/right_knuckle.dae",
+          "git_blob": "d34c9cdb3f791b6f98a39f136a23077c703bfe45",
+          "bytes": 79122
+        },
+        {
+          "path": "meshes/visual/2f_85/robotiq_base.dae",
+          "git_blob": "a50da3e3912bdb143aa61a171ce520fd47f70cfe",
+          "bytes": 2159533
+        },
+        {
+          "path": "meshes/visual/2f_85/ur_to_robotiq_adapter.dae",
+          "git_blob": "83fbb19588a03fc88cf3e5c062f3c04530428d23",
+          "bytes": 188335
+        },
+        {
+          "path": "urdf/2f_140.ros2_control.xacro",
+          "git_blob": "bdf2bb5082d8140a6731f27b65351ef6b4e62234",
+          "bytes": 4842
+        },
+        {
+          "path": "urdf/2f_85.ros2_control.xacro",
+          "git_blob": "6aa8c6239c8acda55bd3ce43733308300def1cd3",
+          "bytes": 5138
+        },
+        {
+          "path": "urdf/robotiq_2f_140.xacro",
+          "git_blob": "bc252ffc0dca113e1a5b4a27e69afb23b99d1b78",
+          "bytes": 9739
+        },
+        {
+          "path": "urdf/robotiq_2f_140_gripper.urdf.xacro",
+          "git_blob": "52a3eee223a3f80ed866e22d7bdabc5a1a828e61",
+          "bytes": 644
+        },
+        {
+          "path": "urdf/robotiq_2f_140_macro.urdf.xacro",
+          "git_blob": "8439171fb718914e88f4166a131868dcf597db58",
+          "bytes": 3819
+        },
+        {
+          "path": "urdf/robotiq_2f_85_gripper.urdf.xacro",
+          "git_blob": "c2041c8e1b33e13aec9ea639e4cb6f61bdb79677",
+          "bytes": 629
+        },
+        {
+          "path": "urdf/robotiq_2f_85_macro.urdf.xacro",
+          "git_blob": "25d5fc91bb3a2e83f53bd668640309707eba62de",
+          "bytes": 13599
+        },
+        {
+          "path": "urdf/ur_to_robotiq_adapter.urdf.xacro",
+          "git_blob": "ae19d7fe9849421c5aeb652449b38e1cb36aa4a2",
+          "bytes": 1513
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "zx0975/robotiq_arg85_description": {
+      "repository": "zx0975/robotiq_arg85_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/zx0975/robotiq_arg85_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:48Z",
+          "status": 200,
+          "file": "responses/efa139e8a567f4472fad.json",
+          "sha256": "867506f3d8b4cba570cc0e5d06f180d5d69e00aea161c21284589d751987f807",
+          "bytes": 173966,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4282",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/zx0975/robotiq_arg85_description/git/trees/5ac9daaa0c2afabd046493d026984163e89ff93a?recursive=1",
+          "requested_at": "2026-12-09T08:46:50Z",
+          "status": 200,
+          "file": "responses/d49dc392954b4ff16d6d.json",
+          "sha256": "fe12ebade0c0561f3ea20d1b596f167b5fdc36e3e73a9dd5ee027ea8386eccd3",
+          "bytes": 11828,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4281",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "5ac9daaa0c2afabd046493d026984163e89ff93a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 35,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "robotiq_arg85_description/meshes/inner_finger_coarse.STL",
+          "git_blob": "a5a811cafb861a9e8b5a7c2400cf725dc2aa94cf",
+          "bytes": 11884
+        },
+        {
+          "path": "robotiq_arg85_description/meshes/inner_finger_fine.STL",
+          "git_blob": "f5d68e3dac0bb5a452db1874ab9bf30b847cbfb0",
+          "bytes": 121484
+        },
+        {
+          "path": "robotiq_arg85_description/meshes/inner_knuckle_coarse.STL",
+          "git_blob": "695c7003da3d209deba83177567a854e1ae5281f",
+          "bytes": 6884
+        },
+        {
+          "path": "robotiq_arg85_description/meshes/inner_knuckle_fine.STL",
+          "git_blob": "9c1e562ea6fb2103471fbe934d6f15ab426c7813",
+          "bytes": 102484
+        },
+        {
+          "path": "robotiq_arg85_description/meshes/outer_finger_coarse.STL",
+          "git_blob": "db2f98d74fd8423c670fc66413688492154c1142",
+          "bytes": 7884
+        },
+        {
+          "path": "robotiq_arg85_description/meshes/outer_finger_fine.STL",
+          "git_blob": "79f7f42eb897e8193fd1ad7d614fc313c6d6ed57",
+          "bytes": 95884
+        },
+        {
+          "path": "robotiq_arg85_description/meshes/outer_knuckle_coarse.STL",
+          "git_blob": "8637ff987a6617b5a5213245d276d7ed311f2638",
+          "bytes": 10284
+        },
+        {
+          "path": "robotiq_arg85_description/meshes/outer_knuckle_fine.STL",
+          "git_blob": "5678c1155ad30a2ed8186804cbd964d4ef5676f3",
+          "bytes": 62284
+        },
+        {
+          "path": "robotiq_arg85_description/meshes/robotiq_85_base_link_coarse.STL",
+          "git_blob": "dd70944842422a3a3fd8c3524fc9b3382563868f",
+          "bytes": 40684
+        },
+        {
+          "path": "robotiq_arg85_description/meshes/robotiq_85_base_link_fine.STL",
+          "git_blob": "48bd3987194dac9c1b4946612b8e51559b4ac3b8",
+          "bytes": 2005684
+        },
+        {
+          "path": "robotiq_arg85_description/robots/robotiq_arg85_description.urdf",
+          "git_blob": "1485820a95142d72e631d7f59e2ed025abbca718",
+          "bytes": 13571
+        },
+        {
+          "path": "robotiq_arg85_description/urdf/robotiq_arg85_description.urdf",
+          "git_blob": "1479031f36da2e110c0aa0d135a2a9f503561a32",
+          "bytes": 13157
+        },
+        {
+          "path": "robotiq_arg85_description/urdf/robotiq_arg85_description.urdf.xacro",
+          "git_blob": "69d7bac9fff7b646929e9c8a88481f81cc6e85e8",
+          "bytes": 31403
+        },
+        {
+          "path": "robotiq_arg85_description/urdf/robotiq_arg85_description.xacro",
+          "git_blob": "029a126793b9bbdd95d429850ed05d83fda6abad",
+          "bytes": 13194
+        },
+        {
+          "path": "robotiq_arg85_description/urdf/test_robotiq_arg85_description.urdf.xacro",
+          "git_blob": "c29b57fa34796db9dca5f80efe1f68825cafdf06",
+          "bytes": 682
+        },
+        {
+          "path": "robotiq_arg85_description/urdf/test_robotiq_arg85_description.xacro",
+          "git_blob": "029a126793b9bbdd95d429850ed05d83fda6abad",
+          "bytes": 13194
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "robotiq_arg85_description/README.md"
+      ]
+    },
+    "mit-clear-lab/cortado_description": {
+      "repository": "MIT-CLEAR-Lab/cortado_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/MIT-CLEAR-Lab/cortado_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:52Z",
+          "status": 200,
+          "file": "responses/c5c5632e8a3b2fcf0df5.json",
+          "sha256": "d58be5ce321067f4ece7eca3598e887b1884bf957b0b833015ac5ae716ac11c7",
+          "bytes": 111077,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4280",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/MIT-CLEAR-Lab/cortado_description/git/trees/2e2c0f11199c059b8aef633fb5599e8255c64b30?recursive=1",
+          "requested_at": "2026-12-09T08:46:53Z",
+          "status": 200,
+          "file": "responses/9072fb8d052a65a492b1.json",
+          "sha256": "a9e70f5ab5eb6859f86df2870beaed020d842bfbf01fc3938fdb55a263b24162",
+          "bytes": 25911,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4279",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "2e2c0f11199c059b8aef633fb5599e8255c64b30",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 95,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/camera_corner_mount.gltf",
+          "git_blob": "29b6b6d6b0e1f367df7b36f5145abbcbbec6c205",
+          "bytes": 1225
+        },
+        {
+          "path": "meshes/control_box.gltf",
+          "git_blob": "bd0ef83c5881bb8ab4423f294dea675ae32aed23",
+          "bytes": 5682
+        },
+        {
+          "path": "meshes/estop.gltf",
+          "git_blob": "ce8a53f76e90966a17729659e2245de13414caa7",
+          "bytes": 2875
+        },
+        {
+          "path": "meshes/estop_bracket.gltf",
+          "git_blob": "b5719164066d8e2448d3c0b9e16a0f06e0767a48",
+          "bytes": 1216
+        },
+        {
+          "path": "meshes/gl_inet_ax18000.gltf",
+          "git_blob": "c18af91c6041895bebd6887b3ac5d26c9ad222c5",
+          "bytes": 3328
+        },
+        {
+          "path": "meshes/hand_camera_mount.stl",
+          "git_blob": "2e7363dd9f7f08801226bec28d5bc0f93f7a3692",
+          "bytes": 121984
+        },
+        {
+          "path": "meshes/hand_camera_mount_collision.stl",
+          "git_blob": "8245488a0c9d2cbad30690b4498e742be4594d1c",
+          "bytes": 3384
+        },
+        {
+          "path": "meshes/mucka_robotiq_tool.step",
+          "git_blob": "e711dd3730abafc4ed38dd8a26d3f9ce96dd3bd6",
+          "bytes": 66185
+        },
+        {
+          "path": "meshes/mucka_target_40.gltf",
+          "git_blob": "d962321c7d406e6c9f5b1d98d07e08e13bd979a5",
+          "bytes": 1225
+        },
+        {
+          "path": "meshes/nuc.gltf",
+          "git_blob": "daeb9de1a1eb60ec3e75fe67077a7bc2c580cc40",
+          "bytes": 39560
+        },
+        {
+          "path": "meshes/nuc_bracket.gltf",
+          "git_blob": "999f047fc1b644a459bed060bfeb6bf959ca8544",
+          "bytes": 1211
+        },
+        {
+          "path": "meshes/router_bracket.gltf",
+          "git_blob": "1254eb9e43f9549270d18c0995d9eafae46420c0",
+          "bytes": 1218
+        },
+        {
+          "path": "meshes/vention/HW_BP_001_0002.gltf",
+          "git_blob": "d1d6ae13dfa6f18bc1db678a4578ae8615e6214e",
+          "bytes": 87318
+        },
+        {
+          "path": "meshes/vention/HW_EC_002_0001__2.gltf",
+          "git_blob": "9ab919e1774f83570c24dc7ff251efa8c32716d8",
+          "bytes": 1228
+        },
+        {
+          "path": "meshes/vention/HW_EC_005_0001.gltf",
+          "git_blob": "28f6dba12d3603345fccaa966efdc451467015f8",
+          "bytes": 1227
+        },
+        {
+          "path": "meshes/vention/ST_EXT_001_0180.gltf",
+          "git_blob": "4ee7bbd1a5b90708475f6e575b0f0e16c42c7f58",
+          "bytes": 1220
+        },
+        {
+          "path": "meshes/vention/ST_EXT_001_0225.gltf",
+          "git_blob": "f132387f5e85b2c38163bcfeb8e3540cbfd6d2e3",
+          "bytes": 1220
+        },
+        {
+          "path": "meshes/vention/ST_EXT_001_0675.gltf",
+          "git_blob": "0176edc0fb707c577990ae54441de6e65c0c3a6d",
+          "bytes": 1217
+        },
+        {
+          "path": "meshes/vention/ST_EXT_001_0765.gltf",
+          "git_blob": "e0ee7d9876c31b754483ea84dc94a03043a6506f",
+          "bytes": 1218
+        },
+        {
+          "path": "meshes/vention/ST_EXT_001_0810.gltf",
+          "git_blob": "5fd49508e7b9b2fa7ec8bbc39859062809b8e8f9",
+          "bytes": 1218
+        },
+        {
+          "path": "meshes/vention/ST_EXT_002_0045.gltf",
+          "git_blob": "739987d84ceb15931e9297b107dceeeddd0ae791",
+          "bytes": 1222
+        },
+        {
+          "path": "meshes/vention/ST_EXT_002_0225.gltf",
+          "git_blob": "ce00029d0ff3206c0fc58c4e1ded1e96d1e79aae",
+          "bytes": 1221
+        },
+        {
+          "path": "meshes/vention/ST_EXT_002_0765.gltf",
+          "git_blob": "2174a4a115fc3ca044ccc657d524008d2e1dd71c",
+          "bytes": 1220
+        },
+        {
+          "path": "meshes/vention/ST_EXT_005_0045.gltf",
+          "git_blob": "a3486be5ade3cc52d9f452e9640c01565b75ccb4",
+          "bytes": 1225
+        },
+        {
+          "path": "meshes/vention/ST_EXT_005_0360.gltf",
+          "git_blob": "fd2bd5ee72de8573c928de7a9bce81a7c9d7dd67",
+          "bytes": 1223
+        },
+        {
+          "path": "meshes/vention/ST_EXT_005_0405.gltf",
+          "git_blob": "834463643e911530f416c8d92d5e9a13495fd278",
+          "bytes": 1223
+        },
+        {
+          "path": "meshes/vention/ST_EXT_005_0585.gltf",
+          "git_blob": "907d1f40bf983325083f6669d1731ad2eac6fb96",
+          "bytes": 1223
+        },
+        {
+          "path": "meshes/vention/ST_EXT_005_0720.gltf",
+          "git_blob": "6ef91d4f2d636a952bc2dbd62d765f24c2c50a93",
+          "bytes": 1223
+        },
+        {
+          "path": "meshes/vention/ST_GP_001_0002.gltf",
+          "git_blob": "22de02f99dcff0f0b32004897da7c38274426726",
+          "bytes": 141550
+        },
+        {
+          "path": "meshes/vention/ST_GP_001_0006.gltf",
+          "git_blob": "7862d948976612f70ad7f05946b20b0a1a7b1135",
+          "bytes": 1191
+        },
+        {
+          "path": "meshes/vention/ST_GP_001_0009.gltf",
+          "git_blob": "9a8b2d1174f89f1049d7dfdbe61fec9c51922319",
+          "bytes": 105268
+        },
+        {
+          "path": "meshes/vention/ST_GP_001_0010.gltf",
+          "git_blob": "344692e177f987270607e9ccedfc1c4bdce96d95",
+          "bytes": 1201
+        },
+        {
+          "path": "meshes/vention/ST_GP_001_0013.gltf",
+          "git_blob": "f1ca21d75b3b5a6dedb5e222dfccc214ef411ba4",
+          "bytes": 146138
+        },
+        {
+          "path": "meshes/vention/ST_GP_001_0014.gltf",
+          "git_blob": "8caa1751f5436bc38d8dbc1889f7a38f1498cfb9",
+          "bytes": 1215
+        },
+        {
+          "path": "meshes/vention/ST_GP_001_0016.gltf",
+          "git_blob": "5003db42dc8b9960a71d385c65eb1b9651789d0a",
+          "bytes": 61137
+        },
+        {
+          "path": "meshes/vention/ST_GP_001_0019.gltf",
+          "git_blob": "95bfe0aa332d5d08e9b973b74e1169c813ba9e64",
+          "bytes": 1215
+        },
+        {
+          "path": "meshes/vention/ST_GP_001_0020.gltf",
+          "git_blob": "84bcaedfccc2e7022f442cfe56422cca31a74018",
+          "bytes": 100898
+        },
+        {
+          "path": "meshes/vention/ST_GP_003_0001.gltf",
+          "git_blob": "eebbfa7010e4a3fcea6172fe5ad040a0431a3413",
+          "bytes": 69313
+        },
+        {
+          "path": "meshes/vention/ST_HP_003_0001.gltf",
+          "git_blob": "9b3db1073d0b2c5c60edbd304842d849e1558a3f",
+          "bytes": 112764
+        },
+        {
+          "path": "meshes/vention/ST_HP_003_0004.gltf",
+          "git_blob": "c3b1a2460bb27d7a232813107e773aeaac18dd57",
+          "bytes": 1217
+        },
+        {
+          "path": "meshes/vention/ST_HP_003_0005.gltf",
+          "git_blob": "5d2343c1f4d8738dbb560720b007db722233ca97",
+          "bytes": 121751
+        },
+        {
+          "path": "meshes/vention/ST_RB_013_0001.gltf",
+          "git_blob": "fcfeb7caa2a0ab66077b7764d97e87be2dd8289d",
+          "bytes": 1770
+        },
+        {
+          "path": "meshes/vention/ST_SP_006_0005__2.gltf",
+          "git_blob": "95e7fe155a6214050defdd3c43bc81319988a557",
+          "bytes": 1767
+        },
+        {
+          "path": "meshes/vention/ST_SP_010_0003.gltf",
+          "git_blob": "45b54487261dfecf0d5e9d6ddf04bf666a9c7a0b",
+          "bytes": 1751
+        },
+        {
+          "path": "meshes/vention/caster.gltf",
+          "git_blob": "efd6116444b1fadfc981766398c217d3691ff631",
+          "bytes": 5147
+        },
+        {
+          "path": "meshes/vention/handle.gltf",
+          "git_blob": "6c618b54d5d2e31ba5c15aaac20b50db0cb65160",
+          "bytes": 1918
+        },
+        {
+          "path": "meshes/vention/imported_PANEL_4FBAEF8C5F30_1122585.gltf",
+          "git_blob": "bd05a997b89d9e68032bfe01f0621cd2884af5a1",
+          "bytes": 120081
+        },
+        {
+          "path": "meshes/vention/ratchet_handle.gltf",
+          "git_blob": "78f4f8917b1234db10ebe50a6881bfc092e32b85",
+          "bytes": 1227
+        },
+        {
+          "path": "robots/common/cortado.srdf.xacro",
+          "git_blob": "059d4fb2d25483bfab6640e58a354de7666619ae",
+          "bytes": 293
+        },
+        {
+          "path": "robots/common/cortado.xacro",
+          "git_blob": "c69d28887200367fbbd15472391157eef00f7b10",
+          "bytes": 639
+        },
+        {
+          "path": "robots/common/cortado_cart.xacro",
+          "git_blob": "32b97eebb6e53a895ad12471828b740e7b68a85c",
+          "bytes": 152393
+        },
+        {
+          "path": "robots/common/fr3_robotiq_2f_85.srdf.xacro",
+          "git_blob": "0780788719a6172169fbcc178455c33a045de0d4",
+          "bytes": 27875
+        },
+        {
+          "path": "robots/common/fr3_robotiq_2f_85.xacro",
+          "git_blob": "c0de292633a4ff148a8eb9d1cd766b06a413eee6",
+          "bytes": 4523
+        },
+        {
+          "path": "robots/cortado.srdf.xacro",
+          "git_blob": "6c1c257ab4faad64c12f69d20e6ff58445b1a131",
+          "bytes": 308
+        },
+        {
+          "path": "robots/cortado.urdf.xacro",
+          "git_blob": "b329a4ffdfb354a267afc2804c5d821f4834cffc",
+          "bytes": 664
+        },
+        {
+          "path": "robots/fr3_robotiq_2f_85.srdf.xacro",
+          "git_blob": "54ca77912b1d68c49eae771dc653d1b19e2c3036",
+          "bytes": 332
+        },
+        {
+          "path": "robots/fr3_robotiq_2f_85.urdf.xacro",
+          "git_blob": "551943c44a7612e736bae66331e110e22b901179",
+          "bytes": 604
+        }
+      ],
+      "license_paths": [
+        "LICENSE.txt"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "peterdavidfagan/franka_robotiq": {
+      "repository": "peterdavidfagan/franka_robotiq",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/peterdavidfagan/franka_robotiq/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:55Z",
+          "status": 200,
+          "file": "responses/ea8f3fab9a5350de814e.json",
+          "sha256": "cb17e701df242e9d6097dcf1cec1d210ebf3ce464571ff8fdffeeb0bef94da3c",
+          "bytes": 8045,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4278",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/peterdavidfagan/franka_robotiq/git/trees/472e1c53444d95c9ae5cc6630e3271deae08f45e?recursive=1",
+          "requested_at": "2026-12-09T08:46:56Z",
+          "status": 200,
+          "file": "responses/5d81a18091c82833d5c0.json",
+          "sha256": "a9f3d54acbd0c16369a07179be2b59af76570603068b1a577adaa080699b287c",
+          "bytes": 10761,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4277",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "472e1c53444d95c9ae5cc6630e3271deae08f45e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 31,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "franka_robotiq_description/meshes/collision/zed_mini_part_1.stl",
+          "git_blob": "be3189684b12624a3c5ec18809858079401f1d2e",
+          "bytes": 45484
+        },
+        {
+          "path": "franka_robotiq_description/meshes/collision/zed_mini_part_2.stl",
+          "git_blob": "881b275b2aea98c4734b3a1ec2928d42c9aab7dc",
+          "bytes": 76684
+        },
+        {
+          "path": "franka_robotiq_description/urdf/robot.urdf.xacro",
+          "git_blob": "1eb501d0b8f307050034ee8a1c2593ef27b69d23",
+          "bytes": 1864
+        },
+        {
+          "path": "franka_robotiq_moveit_config/config/arm.xacro",
+          "git_blob": "907da31ce3935ce83b6e8eabe72146cda515b385",
+          "bytes": 3543
+        },
+        {
+          "path": "franka_robotiq_moveit_config/config/panda.srdf.xacro",
+          "git_blob": "a4d721bbc0755f3e6068d529641b352d30104a95",
+          "bytes": 960
+        },
+        {
+          "path": "franka_robotiq_moveit_config/config/robotiq_gripper.xacro",
+          "git_blob": "d2c2ab7dc3f16ecd92f12eec0f54f424defb8f4b",
+          "bytes": 3045
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "franka_robotiq_description/README.md"
+      ]
+    },
+    "ripl/robotiq-s-interface": {
+      "repository": "ripl/robotiq-s-interface",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/ripl/robotiq-s-interface/commits/HEAD",
+          "requested_at": "2026-12-09T08:46:58Z",
+          "status": 200,
+          "file": "responses/02cbc1226377637535f4.json",
+          "sha256": "05e1a3cc8c7146787d6ee0d5e624319db2bcba326ff974bef3bc8abb6c48ba44",
+          "bytes": 5374,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4276",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/ripl/robotiq-s-interface/git/trees/bad35af42837160546caf8a568149d07876453e8?recursive=1",
+          "requested_at": "2026-12-09T08:46:59Z",
+          "status": 200,
+          "file": "responses/4ae8d647a929e373826c.json",
+          "sha256": "30cdcc8f01cdfd93ece9cedf57f14d8ce79f29c78ba96ae7f2d6b49a7b0c2f9f",
+          "bytes": 3450,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4275",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "bad35af42837160546caf8a568149d07876453e8",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 10,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "zitongbai/robotiq_2f_85_gripper_description": {
+      "repository": "zitongbai/robotiq_2f_85_gripper_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/zitongbai/robotiq_2f_85_gripper_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:47:01Z",
+          "status": 200,
+          "file": "responses/de44b853c6946527ba85.json",
+          "sha256": "2cf8e474cc3c632ae4cbcbaeef5a6aa943565380470adb55caa90d13b91b3250",
+          "bytes": 4658,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4274",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/zitongbai/robotiq_2f_85_gripper_description/git/trees/7319acab715f98c97a18cd08f2c24c09bd55b322?recursive=1",
+          "requested_at": "2026-12-09T08:47:02Z",
+          "status": 200,
+          "file": "responses/bafa5f3db2b0c5103302.json",
+          "sha256": "c9aeb7c1cf85d6c9267025da8c51554b2a36d32cd6336c153f1eb57c489658f5",
+          "bytes": 8341,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4273",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "7319acab715f98c97a18cd08f2c24c09bd55b322",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 25,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/collision/robotiq_arg2f_85_base_link.stl",
+          "git_blob": "cb9fec8cf15fea4530d5acdbfe750f4523d519d3",
+          "bytes": 86384
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_85_inner_finger.dae",
+          "git_blob": "0863206e1417f41479cb1070b0a8eebcfc0a0820",
+          "bytes": 21799
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_85_inner_knuckle.dae",
+          "git_blob": "a32a3a74f72ffcfb919addb31b897d28addd0d9f",
+          "bytes": 18425
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_85_outer_finger.dae",
+          "git_blob": "0a5e7a1d6d1078e502139c2d5f23e8214d8de462",
+          "bytes": 21252
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_85_outer_knuckle.dae",
+          "git_blob": "ba52bc93e0746ed33a9a1df93870851abeeaaddc",
+          "bytes": 25969
+        },
+        {
+          "path": "meshes/collision/robotiq_arg2f_base_link.stl",
+          "git_blob": "7eccbbbe91af5647ca1a0d4d2cc1b24ba827ef32",
+          "bytes": 86384
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_85_base_link.dae",
+          "git_blob": "df98eae4e5c480ac159ffe157c92d58fea2cd554",
+          "bytes": 2523721
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_85_inner_finger.dae",
+          "git_blob": "e9322426f2d1d7e2312f20ed4a64e38aae77f46c",
+          "bytes": 154078
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_85_inner_knuckle.dae",
+          "git_blob": "c58db533dcc9f51967fbc3d99c5e8a551d010eb9",
+          "bytes": 117207
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_85_outer_finger.dae",
+          "git_blob": "605018839ea5b0f67a67d02fa271f40161e10cec",
+          "bytes": 120496
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_85_outer_knuckle.dae",
+          "git_blob": "41abc83c24be0d36a43e24cf2d8156d23cadc0d8",
+          "bytes": 69464
+        },
+        {
+          "path": "meshes/visual/robotiq_arg2f_85_pad.dae",
+          "git_blob": "e0c6e645da7828db4d22f4c4becc39269b8214d0",
+          "bytes": 4136
+        },
+        {
+          "path": "meshes/visual/robotiq_gripper_coupling.stl",
+          "git_blob": "02c600fe2ed454b13cc2f1d7fc553e09441060f5",
+          "bytes": 160684
+        },
+        {
+          "path": "urdf/robotiq_arg2f.xacro",
+          "git_blob": "fe1c0420d666c0f2b6dbe60d9ce1f64d6b25954f",
+          "bytes": 2106
+        },
+        {
+          "path": "urdf/robotiq_arg2f_85_model.xacro",
+          "git_blob": "0ce19f2a13c746c2ec22e4323abf035f6b5eff2f",
+          "bytes": 265
+        },
+        {
+          "path": "urdf/robotiq_arg2f_85_model_macro.xacro",
+          "git_blob": "7384f686f64aacde998d6478a3ac5696e1a1d6f1",
+          "bytes": 9397
+        },
+        {
+          "path": "urdf/robotiq_arg2f_transmission.xacro",
+          "git_blob": "e570506c79f521b41e10f77121faa20cf08599fe",
+          "bytes": 548
+        },
+        {
+          "path": "urdf/test.urdf",
+          "git_blob": "6b1fcf40e2f1ddaf53a9fad69b43d0addafe702a",
+          "bytes": 13912
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "raphaelcherney/ur7e_robotiq": {
+      "repository": "raphaelcherney/ur7e_robotiq",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/raphaelcherney/ur7e_robotiq/commits/HEAD",
+          "requested_at": "2026-12-09T08:47:04Z",
+          "status": 200,
+          "file": "responses/edb349bfa625b28462b6.json",
+          "sha256": "36bba9fac419d6b2f366d9f831b4e041a7a146f24c33cfa64fa150e970251a5a",
+          "bytes": 5812,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4272",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/raphaelcherney/ur7e_robotiq/git/trees/60dd27f0ea9b9d91ac51843671f854101681ceb9?recursive=1",
+          "requested_at": "2026-12-09T08:47:05Z",
+          "status": 200,
+          "file": "responses/7482330f7a097dd01457.json",
+          "sha256": "212299a589dfb9d6b8a888d3df7b3de4b2cb4374dea2761eee97165f3a0644f7",
+          "bytes": 9845,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4271",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "60dd27f0ea9b9d91ac51843671f854101681ceb9",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 26,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "ur7e_robotiq_bringup/urdf/ur7e_robotiq_controlled.urdf.xacro",
+          "git_blob": "094e8a7b737e93d80a1d931eef78d4b166f400d0",
+          "bytes": 6239
+        },
+        {
+          "path": "ur7e_robotiq_description/urdf/ur7e_robotiq.urdf.xacro",
+          "git_blob": "92ec5091b618d21e6eb7b983bca4715d3ccf020a",
+          "bytes": 1160
+        },
+        {
+          "path": "ur7e_robotiq_description/urdf/ur7e_robotiq_macro.xacro",
+          "git_blob": "2ef8978584f55b85e42fccbf3bac731ab48bb818",
+          "bytes": 2745
+        },
+        {
+          "path": "ur7e_robotiq_moveit_config/config/ur7e_robotiq.srdf.xacro",
+          "git_blob": "3da3a770737110b5fd777bf0ee5ef2c5edb5346a",
+          "bytes": 7571
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "ur5-robotic-intelligence/uji_ur5": {
+      "repository": "UR5-Robotic-Intelligence/uji_ur5",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/UR5-Robotic-Intelligence/uji_ur5/commits/HEAD",
+          "requested_at": "2026-12-09T08:47:07Z",
+          "status": 200,
+          "file": "responses/2b7ea0d1d737f88200f4.json",
+          "sha256": "03623989666ee95198189b7ac049974a00a5b84e797328e7a1f5c6264fdb33fc",
+          "bytes": 4646,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4270",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/UR5-Robotic-Intelligence/uji_ur5/git/trees/24f83c05770a909a8b615598ac4d638caabb358c?recursive=1",
+          "requested_at": "2026-12-09T08:47:08Z",
+          "status": 200,
+          "file": "responses/5cb7a995ac807d3ade83.json",
+          "sha256": "bdca4f4597c82f0292cce7de8de5b0ea25fa57d74e29718dbc9a661752f322cf",
+          "bytes": 2780,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4269",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "24f83c05770a909a8b615598ac4d638caabb358c",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 7,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "urdf/inc/ur5e_macro.xacro",
+          "git_blob": "238ba4d1fac8ecf9cb1c02a3942c870671817518",
+          "bytes": 5742
+        },
+        {
+          "path": "urdf/ur5e.xacro",
+          "git_blob": "a0aead7a62869ed93f86f87408b02715ec70f416",
+          "bytes": 943
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "usaali/ur5_hand-e_description": {
+      "repository": "Usaali/ur5_hand-e_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Usaali/ur5_hand-e_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:47:10Z",
+          "status": 200,
+          "file": "responses/d2f7ad65a34045e10487.json",
+          "sha256": "8f1dbf3e919582fe17cf2aea4412f2290b14363f00c34c1641c40f72cad8ee25",
+          "bytes": 10409,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4268",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Usaali/ur5_hand-e_description/git/trees/32f0a5fefd5159fde48fd9605b28c7b1806271c1?recursive=1",
+          "requested_at": "2026-12-09T08:47:11Z",
+          "status": 200,
+          "file": "responses/503442e551663ed9ec76.json",
+          "sha256": "efe9a020bd22cbe2ea496b47bb497b8fb7e1c18c02bc60cc95f1eca4be4a3d12",
+          "bytes": 16713,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4267",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "32f0a5fefd5159fde48fd9605b28c7b1806271c1",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 53,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "robotiq_hande_gripper_description/meshes/coupling.dae",
+          "git_blob": "0c04232e48636444b9a7ff522a0f1f0a8765d3d4",
+          "bytes": 769370
+        },
+        {
+          "path": "robotiq_hande_gripper_description/meshes/finger_1.dae",
+          "git_blob": "275e778b3770cadec8971c1ac9b259a8f46c63d1",
+          "bytes": 218366
+        },
+        {
+          "path": "robotiq_hande_gripper_description/meshes/finger_2.dae",
+          "git_blob": "aceac6b93508b50edbfc67b9e67758e444b015f2",
+          "bytes": 218798
+        },
+        {
+          "path": "robotiq_hande_gripper_description/meshes/hand-e.dae",
+          "git_blob": "cf72caf305e26f88cf12ba79071172cef6e83cb5",
+          "bytes": 2885416
+        },
+        {
+          "path": "robotiq_hande_gripper_description/urdf/robotiq_hande.urdf",
+          "git_blob": "e5e135600cd9c1d7dc0e4728545aa5008e2c6143",
+          "bytes": 4847
+        },
+        {
+          "path": "robotiq_hande_gripper_description/urdf/robotiq_hande.urdf.xacro",
+          "git_blob": "bd79e626a28dd46ebd2c12d7e7393aa9bb7b511d",
+          "bytes": 4941
+        },
+        {
+          "path": "robotiq_hande_gripper_description/urdf/robotiq_hande_world.urdf.xacro",
+          "git_blob": "37e21c15aab4c718cf5e379748c124cd612e4d3e",
+          "bytes": 785
+        },
+        {
+          "path": "robotiq_hande_gripper_description/urdf/ur-hande.xacro",
+          "git_blob": "06c4581925962ee6ea41071627caf593661e1a10",
+          "bytes": 3929
+        },
+        {
+          "path": "robotiq_hande_gripper_description/urdf/ur5-solo.xacro",
+          "git_blob": "5e5577309ddbfe32fcad4b7f75942c1782afd2a9",
+          "bytes": 3548
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
+    },
+    "patsyuk03/ur5ewithrobotiqhande": {
+      "repository": "patsyuk03/UR5eWithRobotiqHandE",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/patsyuk03/UR5eWithRobotiqHandE/commits/HEAD",
+          "requested_at": "2026-12-09T08:47:13Z",
+          "status": 200,
+          "file": "responses/bfa1bbd1793d2b938612.json",
+          "sha256": "cad9d7b98ac7cfc2891bb7a788c577e15642ac53d2ebc9a99ae4a7b942323293",
+          "bytes": 44251,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4266",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/patsyuk03/UR5eWithRobotiqHandE/git/trees/9346d3a4bc3aff9b42311a1deac2af34ba373a6a?recursive=1",
+          "requested_at": "2026-12-09T08:47:14Z",
+          "status": 200,
+          "file": "responses/6de58552af04616f8b28.json",
+          "sha256": "5b849929a29648feb07c37e0023cd17d8dd8a33cd2d4054fec58468761e7caa5",
+          "bytes": 11664,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4265",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9346d3a4bc3aff9b42311a1deac2af34ba373a6a",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 35,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "ur_robotiq_description/meshes/collision/finger_1-collision.dae",
+          "git_blob": "4d5b00d4dc5de582271312c8709a7202de95ec96",
+          "bytes": 25116
+        },
+        {
+          "path": "ur_robotiq_description/meshes/collision/finger_2-collision.dae",
+          "git_blob": "2ed5a586d55b294b32f1e2a162e71013bf6056de",
+          "bytes": 25335
+        },
+        {
+          "path": "ur_robotiq_description/meshes/collision/hand-e-collision.dae",
+          "git_blob": "c35fd2840af345a101be018f5e13671d560693f1",
+          "bytes": 14268
+        },
+        {
+          "path": "ur_robotiq_description/meshes/robotiq_85_coupler.stl",
+          "git_blob": "adfe496e841ff3770cc6715ff2efee826df3ffee",
+          "bytes": 372884
+        },
+        {
+          "path": "ur_robotiq_description/meshes/visual/finger_1.dae",
+          "git_blob": "cc4fb87f8a0bf1c1d1ac0cff67509e0045ced18a",
+          "bytes": 218410
+        },
+        {
+          "path": "ur_robotiq_description/meshes/visual/finger_2.dae",
+          "git_blob": "c6d2dddfc4a2792c585a717ccd28581724e9724f",
+          "bytes": 218842
+        },
+        {
+          "path": "ur_robotiq_description/meshes/visual/hand-e.dae",
+          "git_blob": "cabb29d29ab653cc3f368a3cadfdbf73508f8433",
+          "bytes": 2659700
+        },
+        {
+          "path": "ur_robotiq_description/urdf/robotiq_hande_gripper.urdf.xacro",
+          "git_blob": "5c3a8edf52eae9e60f19110fe8d60be2050b87ac",
+          "bytes": 3590
+        },
+        {
+          "path": "ur_robotiq_description/urdf/robotiq_hande_gripper.xacro",
+          "git_blob": "d858aa74aaa7239053dcfd9c11a1d1c787f00095",
+          "bytes": 1186
+        },
+        {
+          "path": "ur_robotiq_description/urdf/ur5e_with_robotiq_hande.xacro",
+          "git_blob": "0a07ff896aba8b8e6e86bd49797542bd55726bf6",
+          "bytes": 1439
+        },
+        {
+          "path": "ur_robotiq_moveit_config/config/ur5e_with_robotiq_hande.ros2_control.xacro",
+          "git_blob": "8c75d6feb7a4a7bb6dae9fb63e7c74a26fc84dcf",
+          "bytes": 2687
+        },
+        {
+          "path": "ur_robotiq_moveit_config/config/ur5e_with_robotiq_hande.urdf.xacro",
+          "git_blob": "b330070c786b0d9c7062f9553707be846d34f8dd",
+          "bytes": 576
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "kukanauten/iiwa14_s_model": {
+      "repository": "KUKAnauten/iiwa14_s_model",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/KUKAnauten/iiwa14_s_model/commits/HEAD",
+          "requested_at": "2026-12-09T08:47:16Z",
+          "status": 200,
+          "file": "responses/aefcb78b0f644bfac0e3.json",
+          "sha256": "7c886ae68a67b76da2d481d831c77e9d15c53485a8497bf3ab270ee4cb5ad30c",
+          "bytes": 2912,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4264",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/KUKAnauten/iiwa14_s_model/git/trees/9ed78776aaee2d9d3c99f06cb6683f549323102e?recursive=1",
+          "requested_at": "2026-12-09T08:47:17Z",
+          "status": 200,
+          "file": "responses/8db5bb7d51d7c8ecfe2c.json",
+          "sha256": "fabb40e1309ef0ff5cdcfaf6ce5592293bf4f830939fdcfc6dd9d67830c54c40",
+          "bytes": 10681,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4263",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9ed78776aaee2d9d3c99f06cb6683f549323102e",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 34,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "iiwa14_s_model_description/urdf/iiwa14_touch_s_model.urdf.xacro",
+          "git_blob": "ad467963ac926adb2dcd9498d157d18f389e54e6",
+          "bytes": 5795
+        },
+        {
+          "path": "iiwa14_s_model_description/urdf/robot.urdf",
+          "git_blob": "c34d5399add9d90d05e243d9096ae087f0545738",
+          "bytes": 20878
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "iiwa14_s_model_description/README.md"
+      ]
+    },
+    "xingyu59/mobile_manipulator_description": {
+      "repository": "XingYu59/mobile_manipulator_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/XingYu59/mobile_manipulator_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:47:19Z",
+          "status": 200,
+          "file": "responses/5ced3e65129744957b35.json",
+          "sha256": "155fe5dbe729fd65db1d05fd90fd9d23580177bed539b6f0dc5427a55477d151",
+          "bytes": 22200,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4262",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/XingYu59/mobile_manipulator_description/git/trees/a20cda55a4ac8544ac4891ca7afda6acc707bfa3?recursive=1",
+          "requested_at": "2026-12-09T08:47:20Z",
+          "status": 200,
+          "file": "responses/720d667053dee28dce70.json",
+          "sha256": "50e04fd777fc355a38ccfccec797da11f74d6616b74c6b0f0d1ab47788772f36",
+          "bytes": 18894,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4261",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "a20cda55a4ac8544ac4891ca7afda6acc707bfa3",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 54,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "my_robot_description/my_robot_description/robot_description/my_robot_description.xacro",
+          "git_blob": "d661b409d5b3f7df38e18ae50fae481b11927eb3",
+          "bytes": 13379
+        },
+        {
+          "path": "my_robot_description/robot_description/my_robot_description.xacro",
+          "git_blob": "d661b409d5b3f7df38e18ae50fae481b11927eb3",
+          "bytes": 13379
+        },
+        {
+          "path": "my_robot_moveit_config/config/my_robot.ros2_control.xacro",
+          "git_blob": "1be32b49a80f54b892af61ae902fe61351361235",
+          "bytes": 3013
+        },
+        {
+          "path": "my_robot_moveit_config/config/my_robot.urdf.xacro",
+          "git_blob": "0beeeeb8ff7615b56e9a270e995d9cce6e62cc05",
+          "bytes": 695
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "my_robot_description/README.md",
+        "my_robot_gazebo/README.md",
+        "my_robot_moveit_config/README.md",
+        "patches/README.md"
+      ]
+    },
+    "nasa-jsc-robotics/dextivr_hande": {
+      "repository": "NASA-JSC-Robotics/dextivr_hande",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/NASA-JSC-Robotics/dextivr_hande/commits/HEAD",
+          "requested_at": "2026-12-09T08:47:22Z",
+          "status": 200,
+          "file": "responses/b4823e48615ca6bdb2ff.json",
+          "sha256": "e2fea65d19587a34a71e11ed2ffd642b7bf682df9ca5317db333e45632bbd512",
+          "bytes": 7143,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4260",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/NASA-JSC-Robotics/dextivr_hande/git/trees/9b2351cadcf6990ea63b93457b8d531ed9a69268?recursive=1",
+          "requested_at": "2026-12-09T08:47:23Z",
+          "status": 200,
+          "file": "responses/7859ce10690ffb82d532.json",
+          "sha256": "fbe08959cffedcf281c316d981bbe416a9397c2ca433a130f307635aae6431b7",
+          "bytes": 13146,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4259",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "9b2351cadcf6990ea63b93457b8d531ed9a69268",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 36,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "dextivr_hande_description/meshes/collision/finger_v6.stl",
+          "git_blob": "187b175d81df92048c303f9ce03f58ca261e1699",
+          "bytes": 107884
+        },
+        {
+          "path": "dextivr_hande_description/meshes/collision/hande_fngr_nail_v2.stl",
+          "git_blob": "cfa89966f84388c6edf79962ad3c3c0a8f5e9dae",
+          "bytes": 1552184
+        },
+        {
+          "path": "dextivr_hande_description/meshes/collision/imetro_finger_v2_m_col.dae",
+          "git_blob": "a43053ba9cf900c13c0b248a4178d7ad3470b467",
+          "bytes": 41677
+        },
+        {
+          "path": "dextivr_hande_description/meshes/collision/v7/v7_finger_decomp_1.stl",
+          "git_blob": "f6212c963af4fc2df7d97f9885c6170aae60e229",
+          "bytes": 7184
+        },
+        {
+          "path": "dextivr_hande_description/meshes/collision/v7/v7_finger_decomp_2.stl",
+          "git_blob": "9b56ace30c0b5b4e9832c237b59c14f8a6963d5a",
+          "bytes": 46684
+        },
+        {
+          "path": "dextivr_hande_description/meshes/collision/v7/v7_finger_decomp_3.stl",
+          "git_blob": "b2f72a6b9efbba8df3dcef20f32954b199aef3b6",
+          "bytes": 15584
+        },
+        {
+          "path": "dextivr_hande_description/meshes/collision/v7/v7_finger_decomp_4.stl",
+          "git_blob": "e16abae60e090166d74e0c4c9348c3c9756fd8e3",
+          "bytes": 4884
+        },
+        {
+          "path": "dextivr_hande_description/meshes/collision/v7/v7_finger_decomp_5.stl",
+          "git_blob": "8d43f751f797e4b061d233e680b80238f9c6cfd5",
+          "bytes": 2684
+        },
+        {
+          "path": "dextivr_hande_description/meshes/collision/v7/v7_finger_decomp_6.stl",
+          "git_blob": "7723d4335bae706afc4f2dc5ef9ac1d8e3be1e73",
+          "bytes": 51284
+        },
+        {
+          "path": "dextivr_hande_description/meshes/collision/v7/v7_finger_decomp_7.stl",
+          "git_blob": "bcb7767e30479a795437ed9cfb6d71c5faeecc8e",
+          "bytes": 4184
+        },
+        {
+          "path": "dextivr_hande_description/meshes/visual/finger_v6.stl",
+          "git_blob": "187b175d81df92048c303f9ce03f58ca261e1699",
+          "bytes": 107884
+        },
+        {
+          "path": "dextivr_hande_description/meshes/visual/hande_fngr_nail_v2.stl",
+          "git_blob": "cfa89966f84388c6edf79962ad3c3c0a8f5e9dae",
+          "bytes": 1552184
+        },
+        {
+          "path": "dextivr_hande_description/meshes/visual/imetro_finger_v2_m_vis.dae",
+          "git_blob": "088f69756c7dd212f75f8cdb90961ac33c2cf981",
+          "bytes": 382230
+        },
+        {
+          "path": "dextivr_hande_description/meshes/visual/v7_finger.stl",
+          "git_blob": "ee6682d51b60e4b36b7375a10120ce7e14039fe7",
+          "bytes": 190584
+        },
+        {
+          "path": "dextivr_hande_description/urdf/dextivr_hande.urdf.xacro",
+          "git_blob": "ee29303e6ca37909c2142454c1986252c80053fe",
+          "bytes": 951
+        },
+        {
+          "path": "dextivr_hande_description/urdf/dextivr_hande.xacro",
+          "git_blob": "3cff9b95d4199a6aa260592771d0866ae55e148d",
+          "bytes": 5598
+        },
+        {
+          "path": "dextivr_hande_description/urdf/fngr_nail_v2_grasp_push_frames.xacro",
+          "git_blob": "00935be9c0d978251d8cba752f190119b4c87cd6",
+          "bytes": 2875
+        },
+        {
+          "path": "dextivr_hande_description/urdf/fngr_v2_m_grasp_push_frames.xacro",
+          "git_blob": "12a978c16aa8810680d8b180d7c6fee0e7f51cd7",
+          "bytes": 2932
+        },
+        {
+          "path": "dextivr_hande_description/urdf/hande_fingers_fngr_nail_v2.xacro",
+          "git_blob": "8354d0cd00cd5cdb6f49567fbf062766fbe65223",
+          "bytes": 3082
+        },
+        {
+          "path": "dextivr_hande_description/urdf/hande_fingers_v2_m.xacro",
+          "git_blob": "f823db49f746fae494c81bfa6f3bbbfc6ab1ebea",
+          "bytes": 3244
+        },
+        {
+          "path": "dextivr_hande_description/urdf/hande_fingers_v6.xacro",
+          "git_blob": "c79991ee35326d6cc4d2ed2d4a50afc2276ee0d8",
+          "bytes": 3598
+        },
+        {
+          "path": "dextivr_hande_description/urdf/hande_fingers_v7.xacro",
+          "git_blob": "d6d56a5a17b7ed0b51513a04651b0af5e7e53b66",
+          "bytes": 4205
+        }
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1282260,6 +1285794,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Robotiq",
+        "query": "\"Robotiq\" urdf OR \"Robotiq\" mujoco OR \"Robotiq\" isaac OR \"Robotiq\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Robotiq%22+urdf+OR+%22Robotiq%22+mujoco+OR+%22Robotiq%22+isaac+OR+%22Robotiq%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:45:48Z",
+            "status": 200,
+            "file": "responses/a8a66d0d9965761bcd54.json",
+            "sha256": "d0f336a888b7ffe99d5a9ab939e10bf451fa103afb9d3f0290537139a904e41b",
+            "bytes": 251095,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796806000",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1282376,6 +1285930,258 @@
         "status": "empty_repository",
         "geometry": false,
         "pin": null
+      },
+      {
+        "repository": "a-price/robotiq_arg85_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "a65190bdbb0666609fe7e8c3bb17341e09e81625"
+      },
+      {
+        "repository": "macmacal/robotiq_hande_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "5ae8b97068f8a1136d37dd476b72bafc2b1cdfb0"
+      },
+      {
+        "repository": "AcutronicRobotics/robotiq_modular_gripper",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "4e708524e5dd20753f711686eb2cd1017a25a09e"
+      },
+      {
+        "repository": "LearnRoboticsWROS/robotiq_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "f804a4169c980db259025540d6b949ae3d40a503"
+      },
+      {
+        "repository": "Kami-code/UR5_Robotiq85_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "ebc5c2769ca9397f1da9cf9eae9186cdf8d158a5"
+      },
+      {
+        "repository": "WalkingMachine/robotiq_140_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "7d8f1295c5dceb0c36ab7abc973315b895c6cbd7"
+      },
+      {
+        "repository": "DFKI-NI/mobipick",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "d5ed94d433c69d8acf2f89899c292d5259c24e97"
+      },
+      {
+        "repository": "walkingmachinegraveyard/robotiq_c2_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "e8de2aaa5eba8ae4ca9258a7b49f04a7e36ef15a"
+      },
+      {
+        "repository": "cpaxton/ur5_robotiq_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "68d67ba00b28182589b8713639b664e67647a4b0"
+      },
+      {
+        "repository": "WAI-f/ur_robotiq_realsense_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "2aa9da2e7443c7cfbc7f804c66b32429159a7e4d"
+      },
+      {
+        "repository": "CORTEX-Lab-TCS-Research-Bangalore/iiwa_robotiq3f_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "3d8667274ebccf7eaa1a5a2de4de31b9b4265703"
+      },
+      {
+        "repository": "a-price/robotiq_3finger_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "e9a99b3b2529bfc9292a5a36c8eb2e34f38c36f0"
+      },
+      {
+        "repository": "vsimundic/robotiq_3f_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "63ac06df65ed6b1cdd727869e9304a286a28f172"
+      },
+      {
+        "repository": "robot-pick/ur5_robotiq85_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "bbd5a45860cb6a995dd2e21a94cc1061baf57deb"
+      },
+      {
+        "repository": "IRAS-HKA/robotiq_2f_140_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "2db79d366c8f9a9e5e5ebfc685dc18a3c084f567"
+      },
+      {
+        "repository": "touchlab-avatarx/robotiq_140_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "19c3468aa4ead65bd9a544b8b76d5a8568dfd7d2"
+      },
+      {
+        "repository": "walkingmachinegraveyard/robotiq_hardware",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "e2f1e4b39b99fae0998aad2e8e8a80336dafd562"
+      },
+      {
+        "repository": "eaa3/ur5_robotiq2f140_gripper_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "019463672ec53d0fec45e29139ff91ba9c59ccec"
+      },
+      {
+        "repository": "SeungWonJang28/ur_robotiq_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "746605778c28408f79a6e9f946ca2001446d33f1"
+      },
+      {
+        "repository": "kemjensak/robotiq_85_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "062c670207fd9180b0c8c95460ffa3f10133062b"
+      },
+      {
+        "repository": "ISE-AI-Final-Project/robotiq_hande_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "d03b58d32cb7c3b9d667dc3fa35facbe01ce847e"
+      },
+      {
+        "repository": "eaa3/robotiq_140_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "8e65feeb5abd047b5551136a83956d86625fc138"
+      },
+      {
+        "repository": "bhmoon713/robotiq_85_description",
+        "status": "empty_repository",
+        "geometry": false,
+        "pin": null
+      },
+      {
+        "repository": "keyurtank12/ur10-robotiq-3f-description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "7ace3f93ecaa2df3af3604391227089297126e4f"
+      },
+      {
+        "repository": "JRL-CARI-CNR-UNIBS/robotiq_ft_sensor_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "785f1c5330168eafd2aed982c6ce0dd9d68b63b5"
+      },
+      {
+        "repository": "katallen405/robotiq_hande",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "1a3311145d3418c7e0a8466a26bc3de26425634c"
+      },
+      {
+        "repository": "rsinnet/robotiq_arg140_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "c4350ad27b4eb31064e7939178f94b16d50e70a6"
+      },
+      {
+        "repository": "skpawar1305/ros2_robotiq_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "fb847c86f0ba43f2e8e64856daee325391b2095e"
+      },
+      {
+        "repository": "zx0975/robotiq_arg85_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "5ac9daaa0c2afabd046493d026984163e89ff93a"
+      },
+      {
+        "repository": "MIT-CLEAR-Lab/cortado_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "2e2c0f11199c059b8aef633fb5599e8255c64b30"
+      },
+      {
+        "repository": "peterdavidfagan/franka_robotiq",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "472e1c53444d95c9ae5cc6630e3271deae08f45e"
+      },
+      {
+        "repository": "ripl/robotiq-s-interface",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "bad35af42837160546caf8a568149d07876453e8"
+      },
+      {
+        "repository": "girardellon/robotiq-2f-140-custom-ros2",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "780e0a3dbf34be851a99b4b91a4fc7b0788212cb"
+      },
+      {
+        "repository": "zitongbai/robotiq_2f_85_gripper_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "7319acab715f98c97a18cd08f2c24c09bd55b322"
+      },
+      {
+        "repository": "raphaelcherney/ur7e_robotiq",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "60dd27f0ea9b9d91ac51843671f854101681ceb9"
+      },
+      {
+        "repository": "UR5-Robotic-Intelligence/uji_ur5",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "24f83c05770a909a8b615598ac4d638caabb358c"
+      },
+      {
+        "repository": "Usaali/ur5_hand-e_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "32f0a5fefd5159fde48fd9605b28c7b1806271c1"
+      },
+      {
+        "repository": "patsyuk03/UR5eWithRobotiqHandE",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "9346d3a4bc3aff9b42311a1deac2af34ba373a6a"
+      },
+      {
+        "repository": "tarekokashha/ros2-ur5e-ceiling-workcell",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "e19c87f9f08aec06a1bc5622826e2feadeabff1a"
+      },
+      {
+        "repository": "KUKAnauten/iiwa14_s_model",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "9ed78776aaee2d9d3c99f06cb6683f549323102e"
+      },
+      {
+        "repository": "XingYu59/mobile_manipulator_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "a20cda55a4ac8544ac4891ca7afda6acc707bfa3"
+      },
+      {
+        "repository": "NASA-JSC-Robotics/dextivr_hande",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "9b2351cadcf6990ea63b93457b8d531ed9a69268"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
