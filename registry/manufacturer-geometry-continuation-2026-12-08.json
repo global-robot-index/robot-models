@@ -1284796,6 +1284796,2961 @@
           "label_matches": []
         }
       ]
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?search=mujoco&limit=100&full=true",
+      "pages": [
+        {
+          "url": "https://huggingface.co/api/datasets?search=mujoco&limit=100&full=true",
+          "status": 200,
+          "final_url": "https://huggingface.co/api/datasets?search=mujoco&limit=100&full=true",
+          "link": "<https://huggingface.co/api/datasets?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2OWMyYzU4YzdlYTEyOGFlOTNkZTQ2MDcifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dfQ%3D%3D>; rel=\"next\"",
+          "file": "responses/http-7a97c478e9bd9945aa6c554f.txt",
+          "sha256": "9c5f5591b46a440a7cb24356f8fa3d27959bf6895825e8089dc0bedc1ae67a48",
+          "bytes": 99842,
+          "page": 1
+        },
+        {
+          "url": "https://huggingface.co/api/datasets?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2OWMyYzU4YzdlYTEyOGFlOTNkZTQ2MDcifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dfQ%3D%3D",
+          "status": 200,
+          "final_url": "https://huggingface.co/api/datasets?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2OWMyYzU4YzdlYTEyOGFlOTNkZTQ2MDcifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dfQ%3D%3D",
+          "link": "<https://huggingface.co/api/datasets?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2YWFiZTJlNjUxZTE1MDhjY2ViMGI5M2MifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dfQ%3D%3D>; rel=\"next\"",
+          "file": "responses/http-b1441405e89bd751f7e28ab8.txt",
+          "sha256": "b8d078d78f0d9f726777e73c1e130a447f07e174ce2a6431632491bf6aaada2c",
+          "bytes": 134565,
+          "page": 2
+        },
+        {
+          "url": "https://huggingface.co/api/datasets?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2YWFiZTJlNjUxZTE1MDhjY2ViMGI5M2MifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dfQ%3D%3D",
+          "status": 200,
+          "final_url": "https://huggingface.co/api/datasets?search=mujoco&limit=100&full=true&cursor=eyIkb3IiOlt7InRyZW5kaW5nU2NvcmUiOjAsIl9pZCI6eyIkZ3QiOiI2YWFiZTJlNjUxZTE1MDhjY2ViMGI5M2MifX0seyJ0cmVuZGluZ1Njb3JlIjp7IiRsdCI6MH19LHsidHJlbmRpbmdTY29yZSI6bnVsbH1dfQ%3D%3D",
+          "link": null,
+          "file": "responses/http-101981da29c6ec5c158f21e7.txt",
+          "sha256": "03225f80fe551d9689a71d9631f2864cc59b76ce97bc3d38df07792a6085ebe5",
+          "bytes": 66352,
+          "page": 3
+        }
+      ],
+      "repositories": [
+        {
+          "id": "bendca61/so101_mujoco_demo",
+          "sha": "fe81948400ead57bcd6d4e0253cc1977da80aac7",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/push_block_mujoco",
+          "sha": "e32ec6568438ed8f88a40237ce537bd83c9a1ed8",
+          "tags": [
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "kimjw31/g1-mujoco-sim-test",
+          "sha": "8b99d75633e89d84b334132778369125ec020929",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/push_box_mujoco",
+          "sha": "24cccb8d9a3cd8946543ae4426bd3e9d6f776363",
+          "tags": [
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/mujoco_walk_to_table",
+          "sha": "288a6fc9f34ad8495990c427326863deb5171d3f",
+          "tags": [
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/mujoco_walk_to_table_2",
+          "sha": "95f3cc0bb8189da0d29844fecf87e55b1b62a571",
+          "tags": [
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "pravsels/arx5-mujoco-trajectories",
+          "sha": "d4f65c9a598360c515597d3078a317c950273b55",
+          "tags": [
+            "task_categories:robotics",
+            "license:mit",
+            "size_categories:n<1K",
+            "format:json",
+            "modality:tabular",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "arx5",
+            "mujoco",
+            "world-model",
+            "trajectories"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/svla_so101_mujoco_pickplace",
+          "sha": "9b921a249ffdb67f5ed8df86a8ecb4c4f8d607a0",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Juanchix/svla_so101_mujoco_pickplace",
+          "sha": "8145fa60c5e43921c46dd7f2405a46edca7fad0c",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "hamza-adnan/dcs_mujoco_with_masks2",
+          "sha": "c4f1380ea94ea7a8b4a13c95754a5380be2a6684",
+          "tags": [
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "format:optimized-parquet",
+            "modality:image",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "hamza-adnan/dcs_mujoco_with_masks",
+          "sha": "9dbf90f7b16d2062dd823cc97196e2b9eaa2068d",
+          "tags": [
+            "size_categories:100M<n<1B",
+            "format:parquet",
+            "format:optimized-parquet",
+            "modality:image",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/mujoco-so101-cube_on_tray-mouse-v1",
+          "sha": "74e9ec1780673a72626badefcbfb09280f834c31",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/mujoco-so101-cube_on_tray-leader-v1",
+          "sha": "4db7e65c33ef4f5ae6edc55089ff35defe7c51a6",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bendca61/vla-mujoco-so101-cube_on_tray-leader-v1",
+          "sha": "e0317f174c5be66e406658874f837c3633018c74",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/mujoco-so101-stack_cubes-mouse-v1",
+          "sha": "6fdd56e24929035232f2cf4671df443f7a8a210d",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/mujoco-so101-stack_cubes-keyboard-v1",
+          "sha": "1d10f77439496bf720546c11673b955e8a65faaa",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/mujoco-so101-stack_cubes-joystick-v1",
+          "sha": "410393345876001fc6ff6b1fc775b397234ee28e",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Celeste-02/mujoco-so101-push_cube_to_tray",
+          "sha": "d25504d85909c1dbc6fd63b1547abd979627bd6f",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "hirotakaster/so101-mujoco-sorting2",
+          "sha": "57ea90094fc184f76a52f41219b1ea50f5a6b422",
+          "tags": [
+            "size_categories:n<1K",
+            "modality:video",
+            "library:datasets",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Juanchix/mujoco-so101-take_out_box-mouse-v1",
+          "sha": "e0c7676136b86111f56b4bf933c0bc5c6c4384b0",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Juanchix/mujoco-so101-take_out_box-mouse-v1.0",
+          "sha": "24c8819dcce9cc84e5e3ddbd58bbd3f16c4d373f",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-stack_cubes-joystick-v1",
+          "sha": "a357148e8b8b3964d3022e04226d67f517a74d27",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-push_cube_to_tray",
+          "sha": "e85f82c67fe2aa136cb598bcf734e33d5c2b3f80",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-take_out_box-mouse-v1.0",
+          "sha": "bce32ac900fee6a1aaa5123bdafe8b3fe42bc25e",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-merged-v1",
+          "sha": "6e50429f4077315f92c53bbee730aed745b8f88d",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Silicon23/mujoco-kinematics-probing",
+          "sha": "d938716ef9445388497ae1f1addcf961c7fd3327",
+          "tags": [
+            "task_categories:video-classification",
+            "license:cc-by-4.0",
+            "size_categories:10K<n<100K",
+            "region:us",
+            "physics",
+            "simulation",
+            "mujoco",
+            "world-models",
+            "vjepa",
+            "probing",
+            "synthetic"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Juanchix/mujoco-so101-stack_cubes-mouse-v1",
+          "sha": "2fca257f277c6f42a479950074eeb8b2fd028daf",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "enactic/openarm-2-cell-pick_up_cube_mujoco-lerobot-past",
+          "sha": "80ce668a3a06cc3c5b3e5ed29b9980ed0daf0ed5",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Celeste-02/mujoco-so101-cube_on_tray-joystick-v1",
+          "sha": "743d4bfa6c9d8af0574ed9bcbef1fa72bf2844e0",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Juanchix/mujoco-so101-cube_on_tray-mouse-v2",
+          "sha": "d933cde1b41dcda856228ca323fb3b23394a8447",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-cube_on_tray-mouse-v2",
+          "sha": "a5198e3a0f377d6ff5e2d83cb8ac71c6234bb19c",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-cube_on_tray-joystick-v1",
+          "sha": "ea5cbd5b98ffa45c691d60d792ab7203fb581294",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-stack_cubes-joystick-v2",
+          "sha": "1d16898aebde4b1cbd9c36897f11e10c1e1dcfa0",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-stack_cubes-mouse-v1",
+          "sha": "47cc5f1afc8d8cf122fd0f84769ed75cc2734373",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-merged-4-tasks-v2",
+          "sha": "952cc2c77cd649348c69acf214caed199ad97c86",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/mujoco-so101-stack_cubes-joystick-v2",
+          "sha": "462e1831b2aae3210f9f53a3b7b7012f2479799e",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-stack_cubes-joystick-v2.1",
+          "sha": "742e6880971b80591ca1fc02d1cfe53195f34b5f",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-stack_cubes-mouse-v2.1",
+          "sha": "825d947af545a35a2201a82d991af7a24b96d522",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-push_cube_to_tray-v2.1",
+          "sha": "e893d23e80c1f7bfc6e0e09112225b725a11617b",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-take_out_box-mouse-v2.1",
+          "sha": "7e480c2649c33121373b1a375012204d7d262b13",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-cube_on_tray-mouse-v2.1",
+          "sha": "db66775ea1ad0bb3ddcf07f7c7fe2f934c21c979",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-cube_on_tray-joystick-v2.1",
+          "sha": "f827d2629b4c42ed06c4ea0bd9d49dc21fa2df79",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "CarlosMunoz0/vla-mujoco-so101-merged-4-tasks-v2.1",
+          "sha": "8a989df15b55b27cbf68d6b536d77d6f8a0c35da",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "theconstruct-ai/sort_boxes_mujoco",
+          "sha": "47bb0a66dc7a60ba55ff989771b6fd30bb02cdb0",
+          "tags": [
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ngocthuong2212/so101_pick_red_block_sim_mujoco_fllower",
+          "sha": "6ec64eeea2a45c1dcf3e46f83d5ce3cd41606009",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot",
+            "sim",
+            "mujoco",
+            "so101",
+            "local_test",
+            "640x480"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ngocthuong2212/so101_pick_red_block_mujoco_fllower_degrees",
+          "sha": "3307fa1ace9cc245c7306d35d999537f90dbd3ca",
+          "tags": [
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "cagataydev/cosmos3-droid-mujoco",
+          "sha": "8e7b31efcf7c48e1149113efb0ae9f38b3acd3a9",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot",
+            "cosmos3",
+            "droid",
+            "mujoco",
+            "strands-robots"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "cagataydev/cosmos3-droid-mujoco-3k",
+          "sha": "2d6950bfc4aec5f68c13aba4712c33e4a5d24a2b",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "LeRobot",
+            "cosmos3",
+            "droid",
+            "mujoco",
+            "strands-robots"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Adai1/DFCData_Only_Mujoco",
+          "sha": "f8902f41446651871645757716c427d5430b0383",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bathri06visahl/so101-mujoco-pick-place-50eps",
+          "sha": "95d4146558a09b8149a16e992c6ecba8b806b00c",
+          "tags": [
+            "license:mit",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "tianyuez2002/rl-landscape-mujoco-ppo-policies",
+          "sha": "28840d718d1bd77267f22b398b7664527810c85b",
+          "tags": [
+            "task_categories:reinforcement-learning",
+            "license:mit",
+            "region:us",
+            "mujoco",
+            "ppo",
+            "policy-landscape",
+            "locomotion",
+            "n-envs-ablation"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "k1000dai/openarm-2-cell-mujoco_pick_cube-dataset",
+          "sha": "a9d0e0c08e40d5260a0bb7fce85220edea70c661",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "region:us",
+            "OpenArm"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "szk1ck/so101-pickplace-sim-mujoco",
+          "sha": "1405bdc99f86b646938599155d49b9d339fc987f",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1M<n<10M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "lerobot",
+            "so101",
+            "pick-and-place",
+            "simulation",
+            "mujoco"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "yrpark/sim_mujoco_pick_cube",
+          "sha": "9388a22c0c5c43681bda6102921e34e025bfaa81",
+          "tags": [
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Kujohi/mujoco-vla",
+          "sha": "49bd68f6cdd9c59757acf64a0fdde36e05b61cac",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "gubam/ur5e_mujoco_new_test",
+          "sha": "89b956916f949fa867748df16db0f1070dec8972",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "gubam/mujoco_test-v3.0",
+          "sha": "2b02abf70a23d992492ab09e7ef9f1a665939184",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "region:us",
+            "LeRobot",
+            "gr00t",
+            "UR5e",
+            "manipulation"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "johnsutor/MuJoCoPickLift",
+          "sha": "837be049a565040bfb08d35d793db1c3f923d68e",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Kashu7100/mujoco_menagerie",
+          "sha": "4d15f26e083973ae7e7f4b7f7b801a396d0e64b1",
+          "tags": [
+            "size_categories:n<1K",
+            "modality:3d",
+            "library:datasets",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "shuteng0608/forceawareact-peg-hole-mujoco",
+          "sha": "c9cf0bc30b9b008d9c9c17a5e3d8fe9c0973cdee",
+          "tags": [
+            "size_categories:n<1K",
+            "modality:tabular",
+            "modality:text",
+            "modality:timeseries",
+            "region:us",
+            "robotics",
+            "mujoco",
+            "hdf5",
+            "imitation-learning",
+            "peg-in-hole",
+            "contact-rich-manipulation",
+            "force-torque",
+            "teleoperation",
+            "timeseries"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "zzanu31/so101_mujoco_PickPlace_test",
+          "sha": "b423917187516958028afadad9df44e9186fff62",
+          "tags": [
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:image",
+            "modality:timeseries",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "zzanu31/so101_mujoco_PickPlace_test_02",
+          "sha": "a2ea0084e2316dfcf61dccbb55a41e3a80375917",
+          "tags": [
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:image",
+            "modality:timeseries",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "omkarmayekar555/so101_mujoco_demo_20260711_160156",
+          "sha": "a4c9232e0d7588bd94f17c00fb80f5c21a0cafa7",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "omkarmayekar555/so101_mujoco_demo_20260713_174900",
+          "sha": "7be657750ba8af46ab86d1e7ec8f045390cefb2c",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "omkarmayekar555/so101_mujoco_demo2_20260713_175409",
+          "sha": "fe4fca2f60529d0f6470de542225b4e95b965614",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "johnsutor/MuJoCoPickLift-v1",
+          "sha": "a9fb1da540fd319d651c847ca4a620df294b9a81",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "johnsutor/MuJoCoPickAndPlace-v1",
+          "sha": "8e295eba4e3c07e16af6a77b6b973e43b361adff",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "waaah15/so101_mujoco_pickplace",
+          "sha": "9038c883468eb5e82fb4012f580c31cd0d793535",
+          "tags": [
+            "task_categories:robotics",
+            "language:en",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "mujoco",
+            "so-arm101",
+            "manipulation",
+            "pick-and-place"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "mickeykang/dvla-mujoco-assets",
+          "sha": "64367a024059c0b6bdf684b9080d94f608f6be79",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "tuygun/mujoco-franka-reach-spatial",
+          "sha": "3e7041e24d10baf643eea96152f5c8e3df08029c",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "robotics",
+            "trajectories",
+            "lerobot",
+            "traceplane",
+            "mujoco",
+            "simulation",
+            "spatial-context",
+            "franka_panda"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ngocthuong2212/so101_mujoco_follower_7_31",
+          "sha": "de301f7afe016cef14ac46a238714f52e15bf932",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "sim",
+            "mujoco",
+            "so101",
+            "real-leader",
+            "5x9-real-rule",
+            "green-object",
+            "clean-camera",
+            "degree",
+            "640x480",
+            "top-camera",
+            "front-camera"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "JackLiu0228/MiniVLA-MuJoCo-ACT",
+          "sha": "e0be2b69f27e29ac6dc7fcd812755628ec5d8e99",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Zhanguang/libero_mujoco3.3.2",
+          "sha": "67ef60c39a63d5be75a38c123d90338e193a91b4",
+          "tags": [
+            "license:cc-by-4.0",
+            "size_categories:1K<n<10K",
+            "modality:video",
+            "library:datasets",
+            "library:mlcroissant",
+            "library:lerobot",
+            "arxiv:2603.16666",
+            "region:us",
+            "robotics",
+            "robot-learning",
+            "imitation-learning",
+            "lerobot",
+            "libero",
+            "embodied-ai"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "tmeynier/hepha_mujoco_ik",
+          "sha": "e71c64ce7dc840ef06d49ca6bfa4ef580c0bdd06",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "hepha",
+            "mujoco",
+            "ik"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "mimiminsoo/mujoco",
+          "sha": "7a9731b11569503bd82faf0b7213f68334ba2591",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "THULab/johnsutor_MuJoCoPickAndPlace-v1",
+          "sha": "f995d188a435197481d6a5ff6f0bae696aa3b988",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "modality:timeseries",
+            "modality:tabular",
+            "region:us",
+            "LeRobot",
+            "tsfile",
+            "timeseries",
+            "tabular",
+            "format:tsfile"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "tmeynier/hepha_mujoco_camera_preview",
+          "sha": "3642426dc5aaf81761d94724ea35c4aeb5a42a3f",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "hepha",
+            "mujoco",
+            "ik"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "tmeynier/hepha_mujoco_task_phase",
+          "sha": "46d348b38de884e722b1382b99161fe09a423399",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "hepha",
+            "mujoco",
+            "ik"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "tmeynier/hepha_mujoco_ik_phase",
+          "sha": "91fe9b2ba35bac99712995b06dbadcf510c2e7ba",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "tmeynier/hepha_mujoco_ik_phase_200",
+          "sha": "321121d59129028a0b9f09d8f8c222fd6caf9475",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "flex-pi/libero_mujoco3.3.2_depth",
+          "sha": "0dedf7fcce85b4de2b82687c4f99c148b97b3a90",
+          "tags": [
+            "task_categories:robotics",
+            "license:cc-by-4.0",
+            "size_categories:1K<n<10K",
+            "modality:video",
+            "library:datasets",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "robotics",
+            "manipulation",
+            "libero",
+            "simulation",
+            "depth"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Tron-Hayato/mujoco-data-wrong-shape",
+          "sha": "af6d2385aa48a3999c85f3421e4a04e7d570fc76",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Tron-Hayato/mujoco-data",
+          "sha": "edfa3317c4fb4c9f5fc5a64d880c87778795d064",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "enactic/openarm-2-cell-pick_up_cube_mujoco-lerobot",
+          "sha": "c37b77992de5004bf0f6f582cbe2e369fc8f9fe4",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "OpenArm",
+            "bimanual",
+            "mujoco",
+            "simulation"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Prajith7roboq/franka_pick_mujoco",
+          "sha": "7db22d16c8cfea1ae6211285bda7feb3a3137398",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Prajith7roboq/franka_pick_mujoco_v2",
+          "sha": "32a8283b35c68d3fce4ff1e42526485a111eccf5",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "anhquoc29/so101_mujoco_stack_3_blocks",
+          "sha": "aff861f82a21cc9d16c52105dbdd2ecff4991444",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "sim",
+            "mujoco",
+            "so101",
+            "leader-teleop",
+            "stack-3-blocks",
+            "random-reset",
+            "degree",
+            "640x480"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "mklovin/icub_mujoco",
+          "sha": "0874ffc784fc2472c892ec8a199b4b19df131c1a",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "praneetnayak/mujoco_bimanual_demo_20260907_190143",
+          "sha": "2be9d3eb879b26e391df2d43b4d7f685fde23811",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "praneetnayak/mujoco_bimanual_demo_20260907_190800",
+          "sha": "e7b9d06001456c7303e0d773dc66f4b5f9d762a6",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "praneetnayak/mujoco_bimanual_demo_20260907_201225",
+          "sha": "548cd7e890c959b90a96b9b8d3c2ff8637693c95",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "praneetnayak/mujoco_bimanual_demo_20260907_201918",
+          "sha": "4f396bb9c4df705da4c4eeb25966e8deb2a579fa",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse-push_cube-mujocoE100",
+          "sha": "b53e91c74d53dd0e5a3bde1362c64110745c54ec",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "praneetnayak/mujoco_bimanual_demo_20260908_113314",
+          "sha": "16eea03de3ac587bb6bc66ce552af6a1dba15a1e",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "praneetnayak/mujoco_bimanual_dummy_20260908_165948",
+          "sha": "44de5eec463750ecf73c287318da232255df05ff",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Dharnish08/Franka_pick_mujoco",
+          "sha": "928ef2dc4dc023fbc655f3a76308327b6a8b2c19",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "THULab/insert_mujoco",
+          "sha": "8f70a4b2c5e73e68ee7093c01b3b3cb67c0d3437",
+          "tags": [
+            "task_categories:robotics",
+            "license:mit",
+            "size_categories:10K<n<100K",
+            "modality:timeseries",
+            "region:us",
+            "tsfile",
+            "timeseries",
+            "time-series",
+            "format:tsfile"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ases200q2/roboverse-pick_cube-mujoco-E100",
+          "sha": "a1925be015d22fe8c389c9935c0f1df92a581f60",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "qualiadev/qsim-shelf-restocking-mujoco-300",
+          "sha": "3d9646a39e0c4c466ebe159753d44fc48c2e240d",
+          "tags": [
+            "language:en",
+            "size_categories:n<1K",
+            "format:json",
+            "modality:tabular",
+            "modality:text",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "robotics",
+            "mujoco",
+            "openarm",
+            "shelf-restocking",
+            "synthetic",
+            "hdf5"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "qualiadev/qsim-shelf-restocking-mujoco-300-lerobot",
+          "sha": "bda883c1d6dc5f86d0660e64160500df947be6f5",
+          "tags": [
+            "task_categories:robotics",
+            "language:en",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "robotics",
+            "mujoco",
+            "openarm",
+            "shelf-restocking",
+            "synthetic"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Long27/rollout_act_sim2real_mujoco_36sim_v2_72",
+          "sha": "559066fa1fb8298fa6ca8e0743ff863989d7bb3e",
+          "tags": [
+            "size_categories:n<1K",
+            "modality:video",
+            "library:datasets",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "dorisjlee/so101-mujoco-inspection-sample-v3",
+          "sha": "d40a6e941c2b65f140ed21c8c85cb0a3e9f88451",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Long27/so101_mujoco_osc",
+          "sha": "71a7c29d87d2cc5e510188be3c418ff285fbd1a2",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "so101",
+            "mujoco",
+            "osc",
+            "pi0.5",
+            "crossview"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/stationary_sort_cube_mujoco_teleop",
+          "sha": "f41b91e1c7881f9ea253a0524b6ceb85f6f93935",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/stationary_sort_cube_mujoco_mixed",
+          "sha": "794297beb660b0b3577d19efe1a537d4243a5efc",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "cagataydev/strands-isaaclab-reach-franka-mujoco-sim2sim",
+          "sha": "4abea7c9f3b244d42abf13a05b7586e1ffcc68b8",
+          "tags": [
+            "task_categories:robotics",
+            "license:cc-by-4.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "lerobot",
+            "strands-robots",
+            "mujoco",
+            "isaaclab",
+            "sim2sim",
+            "robotics",
+            "reinforcement-learning",
+            "franka",
+            "reach"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "1006labs/so101-table-clean-mujoco",
+          "sha": "32491ac9aa4953fa031dce03bd3764ccad203518",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1M<n<10M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "so101",
+            "mujoco",
+            "simulation",
+            "gr00t",
+            "dagger"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "2sin0/deux-mujoco-random-start-5cm-10",
+          "sha": "10f531f24f9593f3a982ac9ed0ad8b81aa4e1bd4",
+          "tags": [
+            "language:en",
+            "size_categories:n<1K",
+            "format:json",
+            "modality:tabular",
+            "modality:text",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "robotics",
+            "lerobot",
+            "mujoco",
+            "simulation",
+            "imitation-learning"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "2sin0/deux-mujoco-urdf-head-1",
+          "sha": "f259d346ced3a519392c5b7bd966c2d8498a2a19",
+          "tags": [
+            "language:en",
+            "size_categories:n<1K",
+            "format:json",
+            "modality:tabular",
+            "modality:text",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "robotics",
+            "lerobot",
+            "mujoco",
+            "simulation",
+            "imitation-learning"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "johnsutor/MuJoCoPickLift-Black-Arm",
+          "sha": "cec436ea9b8d585769331aeb5d25ff062767164b",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "matteuscruz/g1-dex1-cylinder-isaac-mujoco",
+          "sha": "a980dffe74489f795de709336947bc818574d0ed",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "modality:video",
+            "library:datasets",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "unitree-g1",
+            "dex1",
+            "isaac-lab",
+            "mujoco"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "mklovin/icub_mujoco_demo_curated",
+          "sha": "47003d2404f341d7d4b055268897e6d6e161d1fd",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "icub",
+            "mujoco"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "aravindsuresh16/cathlab_handover_mujoco_v1",
+          "sha": "45a592416f3f4e0a74a89394da7e5dc645b5f2a7",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "robotics",
+            "mujoco",
+            "franka",
+            "fr3",
+            "bimanual",
+            "synthetic",
+            "language-conditioned"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/stationary_sort_cube_mujoco_mixed_paired",
+          "sha": "11c46d88c7e53dcdd02406867bbba83429463f56",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/stationary_sort_cube_mujoco_augment_paused",
+          "sha": "8160429839879168f8f48de3275c0087877779df",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/stationary_sort_cube_mujoco_augment_paused_color",
+          "sha": "2a71863418965399339f55d4587f3b439859ee7c",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/mobile_chain_orig_mujoco_augment",
+          "sha": "e53bc123d96d5a9eea897177e6d098335bdacf52",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1M<n<10M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/stationary_sort_cube_mujoco_augment_paused_colorwords",
+          "sha": "2cbb86f06591f61805051f521c36f9f536d8cd35",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/kt_pick_pringles_spam_modular_merge_mujoco",
+          "sha": "be9ef910a6b07102fcfc1e85546dcf9ee92b2210",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "simulation",
+            "real2sim",
+            "mujoco"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/kt_pick_pringles_spam_recollection_merge_mujoco",
+          "sha": "c48a707addca7be30ace016b558ad8a727f3e0d0",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "simulation",
+            "real2sim",
+            "mujoco"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "lbajaj14/ur5e_mujoco_pick_place",
+          "sha": "68d421d3eb670772c182ccf70a2fcdfdad2320ab",
+          "tags": [
+            "size_categories:n<1K",
+            "modality:video",
+            "library:datasets",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "zjrwtxtechstudio/soarm101_randomized_mujoco_v1",
+          "sha": "2df7c341f3cb4a792dabc53dfe6f830c5efd8b48",
+          "tags": [
+            "task_categories:robotics",
+            "license:cc-by-4.0",
+            "region:us",
+            "LeRobot",
+            "SO-101",
+            "MuJoCo",
+            "synthetic",
+            "domain-randomization"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "hotaitbollonist/aiworker-sg2-mujoco",
+          "sha": "70ca78a6c3ed9578ae107ec024b5e887e0b83d3c",
+          "tags": [
+            "size_categories:n<1K",
+            "modality:video",
+            "library:datasets",
+            "library:mlcroissant",
+            "region:us",
+            "robotis",
+            "cyclo_intelligence",
+            "robotics"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "HoonheeCho/dvla-mujoco-mt3w2-val-20261112",
+          "sha": "405056fdaa0152568605c0706c6152c0166afdb9",
+          "tags": [
+            "license:other",
+            "size_categories:n<1K",
+            "modality:tabular",
+            "modality:text",
+            "region:us",
+            "robotics",
+            "event-camera",
+            "mujoco"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "SeanZheng/so101-mujoco-assembly",
+          "sha": "c4642e3a373b344aac6e03f08ab278c1adfdec41",
+          "tags": [
+            "license:other",
+            "region:us",
+            "robotics",
+            "mujoco",
+            "simulation",
+            "assembly",
+            "so-101"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "tanquangduong/microduck-mujoco-decisions",
+          "sha": "e6b3e36eef66a49142939da394a93e3fe604d5f6",
+          "tags": [
+            "language:en",
+            "size_categories:1K<n<10K",
+            "format:imagefolder",
+            "modality:image",
+            "modality:text",
+            "library:datasets",
+            "library:mlcroissant",
+            "region:us",
+            "robotics",
+            "mujoco",
+            "visual-decision-making",
+            "spatial-reasoning",
+            "imagefolder"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jcamaraideko/mujoco",
+          "sha": "c86362df0141a3fb3e37e1dd406e557091cb7f2d",
+          "tags": [
+            "size_categories:n<1K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "jwhong1209/mobile_chain_orig_mujoco_augment_extra",
+          "sha": "e31236b768976a9d5cefe924293392fcb1e7454c",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "ketiholo/stack8_mujoco_sim",
+          "sha": "f7bd41c44a6778e08deff1521d6e2fa191796051",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1M<n<10M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "piper",
+            "block-stacking",
+            "lerobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "DecisionFacts/MuJoCo_Sim_Cup_Nesting_Task",
+          "sha": "6ada720822524f294ae71403a9fc4ecd51ec2f4e",
+          "tags": [
+            "license:cc-by-nc-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:text",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "johyeongseob725/so101-mujoco-scripted-pick-place",
+          "sha": "3431abcf3555c348c82179d0df4cd74242677c29",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "so101",
+            "mujoco",
+            "simulation",
+            "act"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "kfstiger/mujoco_inspire29_obst_pick",
+          "sha": "63b6a5380e0e5efc37741d87b24af72581140fe2",
+          "tags": [
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "kfstiger/cart_inspire_mujoco",
+          "sha": "393e951d6da82b0ac959bdf82c3b5cf1996a4d14",
+          "tags": [
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "matteuscruz/g1-dex1-cylinder-mujoco",
+          "sha": "53d27086787286b91480285501436749696bbf0f",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "unitree-g1",
+            "dex1",
+            "mujoco",
+            "sim"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "sbandred/mujoco-tabletop-pc6d",
+          "sha": "b5920ed11053cf1009ed47c6c1a1f9743d9ae911",
+          "tags": [
+            "task_categories:robotics",
+            "license:mit",
+            "size_categories:1M<n<10M",
+            "region:us",
+            "point-cloud",
+            "mujoco",
+            "ogbench",
+            "manipulation",
+            "world-model"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "scalingX/mujoco-lab-instruments-dataset",
+          "sha": "453f8cf42ee39abbec82b6e2260eb2adf7a06934",
+          "tags": [
+            "task_categories:robotics",
+            "task_categories:image-classification",
+            "task_categories:object-detection",
+            "language:zh",
+            "language:en",
+            "license:mit",
+            "size_categories:n<1K",
+            "format:imagefolder",
+            "modality:image",
+            "library:datasets",
+            "library:mlcroissant",
+            "region:us",
+            "mujoco",
+            "simulation",
+            "robotics",
+            "synthetic-data",
+            "laboratory-instruments",
+            "asset-library",
+            "multi-view-rendering"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "scalingX/mujoco-lab-instruments-hifi",
+          "sha": "ad986d374861294da2a5045ae703ce166b8d153c",
+          "tags": [
+            "task_categories:robotics",
+            "task_categories:image-classification",
+            "task_categories:object-detection",
+            "language:zh",
+            "language:en",
+            "license:mit",
+            "size_categories:n<1K",
+            "format:imagefolder",
+            "modality:3d",
+            "modality:image",
+            "library:datasets",
+            "library:mlcroissant",
+            "region:us",
+            "mujoco",
+            "blender",
+            "simulation",
+            "robotics",
+            "synthetic-data",
+            "laboratory-instruments",
+            "asset-library",
+            "mesh-assets",
+            "multi-view-rendering"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "scalingX/mujoco-lab-instruments-cad",
+          "sha": "8ed0ac15e1367476dab9e9b4a5154a5ee9789551",
+          "tags": [
+            "task_categories:robotics",
+            "task_categories:image-classification",
+            "language:zh",
+            "language:en",
+            "license:mit",
+            "size_categories:n<1K",
+            "format:imagefolder",
+            "modality:3d",
+            "modality:image",
+            "library:datasets",
+            "library:mlcroissant",
+            "region:us",
+            "mujoco",
+            "cad",
+            "cadquery",
+            "freecad",
+            "blender",
+            "simulation",
+            "robotics",
+            "laboratory-instruments",
+            "asset-library",
+            "mesh-assets"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "king1atilade/rc-mujoco-demos-v1",
+          "sha": "705926036539aac4614e7b00870f607c1bfd4e9b",
+          "tags": [
+            "task_categories:robotics",
+            "license:mit",
+            "size_categories:1M<n<10M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "simulation",
+            "mujoco",
+            "ur12e"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "bravo-robots/g10-sam2-pick-and-place-mujoco",
+          "sha": "706ab7055bc0bdbe100b0e7d5d47c69e9eacb7c1",
+          "tags": [
+            "language:es",
+            "license:mit",
+            "size_categories:1K<n<10K",
+            "format:csv",
+            "modality:tabular",
+            "modality:text",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "robotics",
+            "mujoco",
+            "synthetic",
+            "evaluation",
+            "sam2"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "rohitchan/mujoco_reacher_smolvla",
+          "sha": "7ec35edf75cba01151dab771b4f6037b8cb4a424",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:1K<n<10K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/posco_square_cylinder_tray_mp_mujoco",
+          "sha": "fe61b06adb8d339ddcf8b63b52dd16091284d220",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "ffw_sh5",
+            "posco",
+            "simulation",
+            "motion-planning"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "Sadrev25/so101_duplo_mujoco_456",
+          "sha": "ac0a8649baeb030a9b7fdb0d107ee1d27ea0cbcf",
+          "tags": [
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:tabular",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/posco_square_cylinder_tray_mp_dart_mujoco",
+          "sha": "7eb033247ee42de823313ebbcb08b6a5cf50aae3",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "ffw_sh5",
+            "posco",
+            "simulation",
+            "motion-planning"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/posco_square_cylinder_tray_mp_dart_dense_mujoco",
+          "sha": "6e8a2882fdc0c5f50d07b2eb276129027c39a863",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "ffw_sh5",
+            "posco",
+            "simulation",
+            "motion-planning"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/posco_square_cylinder_tray_mp_dart_small_mujoco",
+          "sha": "9e98a9a2c6b0a46ace7be757a90b7d29e2ef0107",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:10K<n<100K",
+            "format:parquet",
+            "modality:tabular",
+            "modality:timeseries",
+            "modality:video",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "ffw_sh5",
+            "posco",
+            "simulation",
+            "motion-planning"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/posco_square_round_tray_mp_mujoco",
+          "sha": "0c5fcb5242df9268e03cf02ca133b13004358242",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "modality:video",
+            "library:datasets",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "FFW-SH5",
+            "POSCO"
+          ],
+          "label_matches": []
+        },
+        {
+          "id": "learner1119/posco_square_round_tray_mp_dart_mujoco",
+          "sha": "c1b3b2cd3771d4fda2b745fb8751690ffc6d1abc",
+          "tags": [
+            "task_categories:robotics",
+            "license:apache-2.0",
+            "size_categories:n<1K",
+            "modality:video",
+            "library:datasets",
+            "library:mlcroissant",
+            "library:lerobot",
+            "region:us",
+            "LeRobot",
+            "FFW-SH5",
+            "POSCO"
+          ],
+          "label_matches": []
+        }
+      ]
     }
   ]
 }
