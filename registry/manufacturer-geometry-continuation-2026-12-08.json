@@ -1281058,7 +1281058,7 @@
   "steps": {
     "1_top40": "complete_with_api_limits",
     "2_community": "complete_top40_searches_with_limits",
-    "3_fuel": "pending",
+    "3_fuel": "needs_lead_review",
     "4_portals": "pending",
     "5_hf": "pending"
   },
@@ -1282003,6 +1282003,91 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "1d4af2fcc9ff4c3f65cf297673a9bf5f199e9da4"
+      }
+    ]
+  },
+  "fuel": {
+    "pages": [
+      {
+        "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=6",
+        "status": 200,
+        "final_url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=6",
+        "link": "</1.0/OpenRobotics/models?page=7&per_page=100>; rel=\"next\", </1.0/OpenRobotics/models?page=11&per_page=100>; rel=\"last\", </1.0/OpenRobotics/models?page=1&per_page=100>; rel=\"first\", </1.0/OpenRobotics/models?page=5&per_page=100>; rel=\"prev\"",
+        "file": "responses/http-1c7d968a524727e5cbb48241.txt",
+        "sha256": "527085293de56bb1b0fc6e9faee2c8246f4c91bfcc4382633078ce1827ed8f76",
+        "bytes": 66443,
+        "page": 6,
+        "returned": 100
+      },
+      {
+        "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=7",
+        "status": 200,
+        "final_url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=7",
+        "link": "</1.0/OpenRobotics/models?page=8&per_page=100>; rel=\"next\", </1.0/OpenRobotics/models?page=11&per_page=100>; rel=\"last\", </1.0/OpenRobotics/models?page=1&per_page=100>; rel=\"first\", </1.0/OpenRobotics/models?page=6&per_page=100>; rel=\"prev\"",
+        "file": "responses/http-aaa5e3ee918af098e7d27d4e.txt",
+        "sha256": "d5b5ef77341d039c2dfc785c09c5d191c6302417b79ff904724c4b8b08fe6deb",
+        "bytes": 66834,
+        "page": 7,
+        "returned": 100
+      },
+      {
+        "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=8",
+        "status": 200,
+        "final_url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=8",
+        "link": "</1.0/OpenRobotics/models?page=9&per_page=100>; rel=\"next\", </1.0/OpenRobotics/models?page=11&per_page=100>; rel=\"last\", </1.0/OpenRobotics/models?page=1&per_page=100>; rel=\"first\", </1.0/OpenRobotics/models?page=7&per_page=100>; rel=\"prev\"",
+        "file": "responses/http-44018272cadd992d484db45f.txt",
+        "sha256": "6b5110ba02d855dd8f3252af32088bd96e81ea31ace0b4d733515ad929ab5733",
+        "bytes": 64295,
+        "page": 8,
+        "returned": 100
+      },
+      {
+        "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=9",
+        "status": 200,
+        "final_url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=9",
+        "link": "</1.0/OpenRobotics/models?page=10&per_page=100>; rel=\"next\", </1.0/OpenRobotics/models?page=11&per_page=100>; rel=\"last\", </1.0/OpenRobotics/models?page=1&per_page=100>; rel=\"first\", </1.0/OpenRobotics/models?page=8&per_page=100>; rel=\"prev\"",
+        "file": "responses/http-81477f2ba1a483e4dd9b5d4f.txt",
+        "sha256": "262ede723257ed8b6e68f6393ecf13b70cfcb51434f585e0d2c52a5ad42e6729",
+        "bytes": 66181,
+        "page": 9,
+        "returned": 100
+      }
+    ],
+    "leads": [
+      {
+        "model": {
+          "createdAt": "2018-01-27T00:51:07Z",
+          "updatedAt": "2026-12-07T07:39:29Z",
+          "name": "RoboCup 2014 SPL Goal",
+          "owner": "OpenRobotics",
+          "description": "A RoboCup Standard Platform League goal according to 2014 rules.",
+          "likes": 0,
+          "downloads": 1746,
+          "filesize": 303391,
+          "upload_date": "2018-01-27T00:51:07Z",
+          "modify_date": "2023-09-27T16:55:41Z",
+          "license_id": 1,
+          "license_name": "Creative Commons Zero v1.0 Universal",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_image": "https://i.creativecommons.org/p/88x31.png",
+          "permission": 0,
+          "url_name": "",
+          "thumbnail_url": "/OpenRobotics/models/RoboCup%202014%20SPL%20Goal/tip/files/thumbnails/1.png",
+          "private": false
+        },
+        "possible_matches": [
+          {
+            "slug": "kofon-transmission-spl",
+            "name": "SPL",
+            "manufacturer": "Hubei Kofon Transmission Equipment",
+            "category": "reducer",
+            "status": "source_audit_pending",
+            "source": null,
+            "blocker": null,
+            "outreach": null
+          }
+        ],
+        "status": "needs_identity_screen"
       }
     ]
   }
