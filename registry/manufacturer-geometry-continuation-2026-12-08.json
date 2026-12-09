@@ -1279827,6 +1279827,87 @@
         "Linux-Luminarium/readme.md",
         "OvertheWire/readme.md"
       ]
+    },
+    "mraditya01/carla_toyota_prius_description": {
+      "repository": "mraditya01/carla_toyota_prius_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/mraditya01/carla_toyota_prius_description/commits/HEAD",
+          "requested_at": "2026-12-09T08:43:59Z",
+          "status": 200,
+          "file": "responses/c4b160c2018ea13e8a00.json",
+          "sha256": "3e4c081106ecbf7ff8b668bde80f244d1dc66e0a14f932fa45e0be2109fae912",
+          "bytes": 12251,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4319",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/mraditya01/carla_toyota_prius_description/git/trees/46fa5b3795d689e612ff62e90ecb5afdbed85c7f?recursive=1",
+          "requested_at": "2026-12-09T08:44:01Z",
+          "status": 200,
+          "file": "responses/390811643b6744b64bb4.json",
+          "sha256": "5286d389b00d8e7a58cde0104bdbf7b19c829e36c73677e457d90dc629dcdebf",
+          "bytes": 7861,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4318",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "46fa5b3795d689e612ff62e90ecb5afdbed85c7f",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 20,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "carla_toyota_prius_description/mesh/lexus.dae",
+          "git_blob": "fbe69fbf44ee3de6a1cf26b84e19a4166f7e9d11",
+          "bytes": 15023336
+        },
+        {
+          "path": "carla_toyota_prius_description/urdf/vehicle.xacro",
+          "git_blob": "a09433adf1db1bdb112493f81b4854244bf01f97",
+          "bytes": 567
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "carla_toyota_prius_description/LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "carla_toyota_prius_description/README.md"
+      ]
+    },
+    "sallowjacob/high-chrome-mills-internals-hcmis-market-size-share-trend-register-exponential-growth-business": {
+      "repository": "SallowJacob/High-Chrome-Mills-Internals-HCMIs-Market-Size-Share-Trend-Register-Exponential-Growth-Business",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/SallowJacob/High-Chrome-Mills-Internals-HCMIs-Market-Size-Share-Trend-Register-Exponential-Growth-Business/commits/HEAD",
+          "requested_at": "2026-12-09T08:44:02Z",
+          "status": 409,
+          "error": "{\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"409\"}",
+          "file": "responses/ccd8b3e2d17756323532.json",
+          "sha256": "0ee7ecbdc5ea4744e325f2eac6e29ee99a41579cea52a07d7ecf6355cd805722",
+          "bytes": 133,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4317",
+            "x-ratelimit-reset": "1796806937",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "status": "empty_repository"
     }
   },
   "candidates": [
@@ -1281959,6 +1282040,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "TOYO Automation",
+        "query": "\"Toyo\" urdf OR \"Toyo\" mujoco OR \"Toyo\" isaac OR \"Toyo\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Toyo%22+urdf+OR+%22Toyo%22+mujoco+OR+%22Toyo%22+isaac+OR+%22Toyo%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:43:58Z",
+            "status": 200,
+            "file": "responses/2b2389a73ea37bac5c5e.json",
+            "sha256": "e367750f6cc27acb2b10330af6606cc4ee8c5af99d0cea95e39da4efa92dcda1",
+            "bytes": 32176,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "26",
+              "x-ratelimit-reset": "1796805868",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1282063,6 +1282164,18 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "1d4af2fcc9ff4c3f65cf297673a9bf5f199e9da4"
+      },
+      {
+        "repository": "mraditya01/carla_toyota_prius_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "46fa5b3795d689e612ff62e90ecb5afdbed85c7f"
+      },
+      {
+        "repository": "SallowJacob/High-Chrome-Mills-Internals-HCMIs-Market-Size-Share-Trend-Register-Exponential-Growth-Business",
+        "status": "empty_repository",
+        "geometry": false,
+        "pin": null
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
