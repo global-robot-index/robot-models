@@ -1292405,6 +1292405,201 @@
         }
       ],
       "status": "empty_repository"
+    },
+    "fiveages-sim/robot-descriptions-dobot": {
+      "repository": "fiveages-sim/robot-descriptions-dobot",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/fiveages-sim/robot-descriptions-dobot/commits/HEAD",
+          "requested_at": "2026-12-09T09:08:02Z",
+          "status": 200,
+          "file": "responses/423509aec62f023091bf.json",
+          "sha256": "6f278b467142c039e794776c0a0479780dffaa8f64dd70c44f470449393d25c3",
+          "bytes": 19888,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4915",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/fiveages-sim/robot-descriptions-dobot/git/trees/ac62a415469b3ee7ceb5cc3787648b5818a3f704?recursive=1",
+          "requested_at": "2026-12-09T09:08:03Z",
+          "status": 200,
+          "file": "responses/69777e70501fd51bf0e0.json",
+          "sha256": "adc4334d218c4dcecee070fc32d7d99c3e570ac352eb8ae1f542ef7c3d67a6ca",
+          "bytes": 21710,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4914",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "ac62a415469b3ee7ceb5cc3787648b5818a3f704",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 62,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "cr5_description/meshes/collision/Link1_0.stl",
+          "git_blob": "d69b686c36b8171551b7351085683adf244d4c2e",
+          "bytes": 99984
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link1_1.stl",
+          "git_blob": "b5d6a4763bb85eb15e8c704fe9c7fbfda60fc960",
+          "bytes": 476084
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link2_0.stl",
+          "git_blob": "6cd12b03852e0652ef9ecb0d20d02bc9dbeabbc5",
+          "bytes": 22484
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link2_1.stl",
+          "git_blob": "d1d376c0204c207167fa2dcff0fac7ac24b22d07",
+          "bytes": 178284
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link2_2.stl",
+          "git_blob": "358cfdd9c8db01e02b2337754d228f3815071abe",
+          "bytes": 177984
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link3_0.stl",
+          "git_blob": "fb06e8751f0ef44374ce08a1599ed8d43f39d9c3",
+          "bytes": 18184
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link3_1.stl",
+          "git_blob": "1857bfdd1b15e4a8225302f7ac94a89ea2f41a14",
+          "bytes": 218684
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link3_2.stl",
+          "git_blob": "1ef7e312d862d8b06adad74a1d5c6965b0f73ec6",
+          "bytes": 138084
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link4.stl",
+          "git_blob": "eb40c7bdc90fc6a63346204f21e0a4ab5c73b909",
+          "bytes": 356784
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link5.stl",
+          "git_blob": "12704006b799d3b7aabf1e7730af41e1d15b7a1f",
+          "bytes": 386984
+        },
+        {
+          "path": "cr5_description/meshes/collision/Link6.stl",
+          "git_blob": "c49333f8699643be67a63e6c4924c3785252be81",
+          "bytes": 182584
+        },
+        {
+          "path": "cr5_description/meshes/collision/base_link.stl",
+          "git_blob": "eb3e82bac7b0229de8514a170a7d90b66a63fb27",
+          "bytes": 166584
+        },
+        {
+          "path": "cr5_description/meshes/visual/Link1.obj",
+          "git_blob": "fec4cb79f9beb4f9c0fc714ca3d206e014683999",
+          "bytes": 541110
+        },
+        {
+          "path": "cr5_description/meshes/visual/Link2.obj",
+          "git_blob": "ad3b4849671984c2b1cb3bdae0789aafe1037608",
+          "bytes": 1374533
+        },
+        {
+          "path": "cr5_description/meshes/visual/Link3.obj",
+          "git_blob": "50d1d9fb0e7be05d3dfe555ac2e5d9f059a72c0b",
+          "bytes": 1006629
+        },
+        {
+          "path": "cr5_description/meshes/visual/Link4.obj",
+          "git_blob": "98980939a0705184c052a10b4f2ad1d56cde8f4e",
+          "bytes": 498240
+        },
+        {
+          "path": "cr5_description/meshes/visual/Link5.obj",
+          "git_blob": "153fc20e5e9f7d754df90e16b37265649dc45e71",
+          "bytes": 697485
+        },
+        {
+          "path": "cr5_description/meshes/visual/Link6.obj",
+          "git_blob": "725f9d65ab7a387ec3e360f8bece82d88e223f68",
+          "bytes": 543429
+        },
+        {
+          "path": "cr5_description/meshes/visual/base_link.obj",
+          "git_blob": "c3d34dc231084c038115c58189a58f3df53c25cf",
+          "bytes": 200715
+        },
+        {
+          "path": "cr5_description/xacro/arm.xacro",
+          "git_blob": "8d3ed7fbe61c0ec1289e3f33c25df92db4ae08c5",
+          "bytes": 9484
+        },
+        {
+          "path": "cr5_description/xacro/grippers.xacro",
+          "git_blob": "62e8ac5ab8e9cd98287894dc857cc73e6eef9c17",
+          "bytes": 2814
+        },
+        {
+          "path": "cr5_description/xacro/robot.xacro",
+          "git_blob": "67e6bc0e117f36ee1a7deb952cfa297f017a5001",
+          "bytes": 3048
+        },
+        {
+          "path": "cr5_description/xacro/ros2_control/interfaces.xacro",
+          "git_blob": "17554f95429398520e4bde202ce691c1405a5fce",
+          "bytes": 1996
+        },
+        {
+          "path": "cr5_description/xacro/ros2_control/robot.xacro",
+          "git_blob": "06f8415cf702524986325c013d5d5082a88469ea",
+          "bytes": 3337
+        },
+        {
+          "path": "cr5_dual_description/meshes/base.obj",
+          "git_blob": "5329e935016ae0556e9e073a231914fcf06cd4fc",
+          "bytes": 2183793
+        },
+        {
+          "path": "cr5_dual_description/urdf/cr5_dual.urdf",
+          "git_blob": "bd64b22b70969a8645564715f91ff6e22f49e4af",
+          "bytes": 15487
+        },
+        {
+          "path": "cr5_dual_description/xacro/grippers.xacro",
+          "git_blob": "35e6161d04a569c689a66a07ffbba688247194b7",
+          "bytes": 1995
+        },
+        {
+          "path": "cr5_dual_description/xacro/robot.xacro",
+          "git_blob": "f7c9c45fce5472dad4cc253f48da10306883fa60",
+          "bytes": 2908
+        },
+        {
+          "path": "cr5_dual_description/xacro/ros2_control/robot.xacro",
+          "git_blob": "d2f4977558f274f15d422e7f584ae3a826552edf",
+          "bytes": 5771
+        }
+      ],
+      "license_paths": [
+        "LICENSE",
+        "cr5_description/LICENSE"
+      ],
+      "readme_paths": [
+        "README.md",
+        "cr5_description/README.md",
+        "cr5_dual_description/README.md"
+      ]
     }
   },
   "candidates": [
@@ -1296437,6 +1296632,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Dobot",
+        "query": "\"Dobot\" urdf OR \"Dobot\" mujoco OR \"Dobot\" isaac OR \"Dobot\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Dobot%22+urdf+OR+%22Dobot%22+mujoco+OR+%22Dobot%22+isaac+OR+%22Dobot%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:08:01Z",
+            "status": 200,
+            "file": "responses/473fa18e09d08de36654.json",
+            "sha256": "858ed5a1f10b1dd0c25a9c7d419685371131ea09e7ba3c9d0c181d7e419c77e9",
+            "bytes": 6175,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "24",
+              "x-ratelimit-reset": "1796807297",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1297519,6 +1297734,12 @@
         "status": "empty_repository",
         "geometry": false,
         "pin": null
+      },
+      {
+        "repository": "fiveages-sim/robot-descriptions-dobot",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "ac62a415469b3ee7ceb5cc3787648b5818a3f704"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
