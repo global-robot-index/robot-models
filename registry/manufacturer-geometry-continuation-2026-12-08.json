@@ -1316922,6 +1316922,159 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "yuusuke0126/robotino_description": {
+      "repository": "yuusuke0126/robotino_description",
+      "geometry": true,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/yuusuke0126/robotino_description/commits/HEAD",
+          "requested_at": "2026-12-09T09:42:15Z",
+          "status": 200,
+          "file": "responses/37d21b9484d6b8ec0c60.json",
+          "sha256": "5721bad1bc60c89bbe8987bb36d84d40d6d1b1b7b12223485c07b4794d4ef890",
+          "bytes": 4697,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4470",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/yuusuke0126/robotino_description/git/trees/c16abedd1f6781c60efd91ab2a18e983e38b2873?recursive=1",
+          "requested_at": "2026-12-09T09:42:16Z",
+          "status": 200,
+          "file": "responses/8fff69d8392ab7d18f2c.json",
+          "sha256": "404bcce88758f6d2afd28bc8086ef1842b0033ffbf2177c328fb386d588fbd70",
+          "bytes": 24467,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4469",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "c16abedd1f6781c60efd91ab2a18e983e38b2873",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 77,
+      "submodules": [],
+      "geometry_files": [
+        {
+          "path": "meshes/parts/angle_bracket_usb_hub.dae",
+          "git_blob": "aef517b0a2c22c412b5a8bd8a7952d4847833641",
+          "bytes": 16789
+        },
+        {
+          "path": "meshes/parts/robotino_base.dae",
+          "git_blob": "04eae9cb39105dcaa1c2b72341cabdff158cad26",
+          "bytes": 403064
+        },
+        {
+          "path": "meshes/parts/robotino_wheel.dae",
+          "git_blob": "0c759aa8f637978f9b05018d3139ca9ae22c2d93",
+          "bytes": 61977
+        },
+        {
+          "path": "meshes/sensors/asus_xtion_pro_live.dae",
+          "git_blob": "71ead438d73baa5cb5584a265d1d06136147f08d",
+          "bytes": 381584
+        },
+        {
+          "path": "meshes/sensors/camera.dae",
+          "git_blob": "56818b9db6363c928a3afdbf73f5aa86225e648f",
+          "bytes": 276044
+        },
+        {
+          "path": "meshes/sensors/hokuyo.dae",
+          "git_blob": "c91ec6c3725113dfa3e1f0bd1001e4e9119f9845",
+          "bytes": 25418
+        },
+        {
+          "path": "meshes/sensors/kinect.dae",
+          "git_blob": "70b9630d5d5b7fa824f7bf68bfee7842a326a5b2",
+          "bytes": 576739
+        },
+        {
+          "path": "urdf/robotino.urdf",
+          "git_blob": "62070c38b733ca19b069a7c2ce984f0e12abf070",
+          "bytes": 5801
+        },
+        {
+          "path": "urdf/robotino.urdf.xacro",
+          "git_blob": "19448e7ae2276aa06d3a6992ca3caf8a8063e072",
+          "bytes": 421
+        },
+        {
+          "path": "urdf/robotino_body.urdf.xacro",
+          "git_blob": "f3c3a9324c9d1272b2813b5e9f94e93478ccc0ea",
+          "bytes": 3076
+        },
+        {
+          "path": "urdf/robotino_parts.urdf.xacro",
+          "git_blob": "41e08453653050a9c8dbe992f282a708e36c97b9",
+          "bytes": 4448
+        },
+        {
+          "path": "urdf/robotino_platform.urdf",
+          "git_blob": "d5dcfdef8f6bd0231ee60966e9df79e0cafed936",
+          "bytes": 6679
+        },
+        {
+          "path": "urdf/robotino_platform.urdf.xacro",
+          "git_blob": "bfcfe39a0bb62367cbb88e818fdb6e892d17f024",
+          "bytes": 440
+        },
+        {
+          "path": "urdf/robotino_platform_kinect.urdf",
+          "git_blob": "acfcdab6ae4b03e3e8138ec8fecdd28617e4c886",
+          "bytes": 8988
+        },
+        {
+          "path": "urdf/robotino_platform_kinect.urdf.xacro",
+          "git_blob": "f222c73efa5b87c693275cc02aeb328595fee176",
+          "bytes": 685
+        },
+        {
+          "path": "urdf/sensors/3dsensor_gazebo.urdf.xacro",
+          "git_blob": "0887e4811978478146aa8222be1520d7b50c2467",
+          "bytes": 2023
+        },
+        {
+          "path": "urdf/sensors/asus_xtion_pro.urdf.xacro",
+          "git_blob": "70ad1b1b19ab3b1d70b9e27a757243df5cc7a9af",
+          "bytes": 3656
+        },
+        {
+          "path": "urdf/sensors/camera.urdf.xacro",
+          "git_blob": "9012e727b65c205aea51753809983fcda0141fa1",
+          "bytes": 919
+        },
+        {
+          "path": "urdf/sensors/hokuyo.urdf.xacro",
+          "git_blob": "15574fd7407bb7b24bc5ed87022525a726e23181",
+          "bytes": 1246
+        },
+        {
+          "path": "urdf/sensors/kinect.urdf.xacro",
+          "git_blob": "024cec91c75b6a3eb00ffba7cfe51713fa3d169a",
+          "bytes": 1485
+        },
+        {
+          "path": "urdf/sensors/zed.urdf.xacro",
+          "git_blob": "506824392b26bab4d3392cf740dea15af124c10e",
+          "bytes": 2331
+        },
+        {
+          "path": "urdf/test.urdf",
+          "git_blob": "02d2ca75ebe4dac09ed7328d28738e353bfcbfba",
+          "bytes": 8018
+        }
+      ],
+      "license_paths": [],
+      "readme_paths": []
     }
   },
   "candidates": [
@@ -1323368,6 +1323521,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Robotin Inc",
+        "query": "\"Robotin\" urdf OR \"Robotin\" mujoco OR \"Robotin\" isaac OR \"Robotin\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Robotin%22+urdf+OR+%22Robotin%22+mujoco+OR+%22Robotin%22+isaac+OR+%22Robotin%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:42:14Z",
+            "status": 200,
+            "file": "responses/82bc5ae82520f515676f.json",
+            "sha256": "3285eaabe6a4241a13e98094f0675cfdd809caf4b26a5cd7b8370124cda46a2a",
+            "bytes": 5776,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "27",
+              "x-ratelimit-reset": "1796809336",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1325860,6 +1326033,12 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "36d6bb72c24dab6b11f4c0de7bfcfd95a78946fa"
+      },
+      {
+        "repository": "yuusuke0126/robotino_description",
+        "status": "tree_checked",
+        "geometry": true,
+        "pin": "c16abedd1f6781c60efd91ab2a18e983e38b2873"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete.",
