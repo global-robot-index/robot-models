@@ -1280180,6 +1280180,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Yaskawa Motoman",
+        "query": "\"Yaskawa Motoman\" urdf OR \"Yaskawa Motoman\" mujoco OR \"Yaskawa Motoman\" isaac OR \"Yaskawa Motoman\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Yaskawa+Motoman%22+urdf+OR+%22Yaskawa+Motoman%22+mujoco+OR+%22Yaskawa+Motoman%22+isaac+OR+%22Yaskawa+Motoman%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:26:05Z",
+            "status": 200,
+            "file": "responses/a3cc87fcf9cc98cac7ed.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796804813",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
