@@ -1289290,6 +1289290,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Xense Robotics Technology (Shanghai) Co., Ltd.",
+        "query": "\"Xense Robotics\" urdf OR \"Xense Robotics\" mujoco OR \"Xense Robotics\" isaac OR \"Xense Robotics\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Xense+Robotics%22+urdf+OR+%22Xense+Robotics%22+mujoco+OR+%22Xense+Robotics%22+isaac+OR+%22Xense+Robotics%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:56:08Z",
+            "status": 200,
+            "file": "responses/38eabb583481d6eb795b.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "25",
+              "x-ratelimit-reset": "1796806592",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
