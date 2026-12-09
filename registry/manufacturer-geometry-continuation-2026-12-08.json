@@ -1364375,10 +1364375,10 @@
   ],
   "steps": {
     "1_top40": "complete_with_api_limits",
-    "2_community": "complete_top40_searches_with_limits",
+    "2_community": "complete_253_manufacturer_queries_with_limits",
     "3_fuel": "complete_openrobotics_pagination",
-    "4_portals": "complete_cached_link_expansion_needs_lead_review",
-    "5_hf": "complete_search_pagination_asset_selection_pending"
+    "4_portals": "complete_cached_links_and_selected_archives_with_holds",
+    "5_hf": "complete_two_capped_query_paginations_and_five_selected_asset_trees"
   },
   "limits": [
     "GitHub search API exposes at most1000 results/query. Owner repository enumeration safety ceiling100 pages; errors retained, not absence findings."
@@ -1410453,5 +1410453,709 @@
         "status": "hold_asset_licence_and_series_identity"
       }
     ]
+  },
+  "final_summary": {
+    "completed_on": "2026-12-09",
+    "result": "No fully eligible exact-product candidate; no build instructions issued.",
+    "frozen_baseline": {
+      "live": 223,
+      "published_listings": 2142,
+      "pending": 1305
+    },
+    "baseline_note": "Uses verified d14a37c queue snapshot; concurrent RealMan queue disposition change preserved. No new live census claimed.",
+    "top_manufacturers": 40,
+    "owner_result_rows": 4788,
+    "unique_returned_owners": 4788,
+    "additional_repository_records": 18818,
+    "geometry_positive": 337,
+    "geometry_negative": 18372,
+    "geometry_unresolved": 109,
+    "community_manufacturer_queries": 253,
+    "fuel_additional_entries": 590,
+    "fuel_openrobotics_total_checked": 1090,
+    "leadshine_distinct_links": 33,
+    "leadshine_rar_links": 12,
+    "leadshine_selected_download_attempts": 18,
+    "leadshine_successful_downloads": 15,
+    "hf_additional_repositories": 257,
+    "hf_additional_selected_asset_trees": 5,
+    "hf_selected_geometry_files": 4315,
+    "receipt_references_checked": 41746,
+    "unique_retained_files_checked": 41735,
+    "receipt_mismatches": [
+      {
+        "location": "root.repositories.vishan5/traffice-hand-gesture-detection.receipts[0]",
+        "file": "responses/4e3ef3c272cf9c5f49f2.json",
+        "expected_sha256": "81c88e2fc7db57f820714b63939fee76aa24ab77cee2c7d700aa408e68c273bd",
+        "retained_sha256": "68f02541db1d98a8be0c0ed16267e9788c8660fcf897f205ead4a2b62f467714",
+        "disposition": "Earlier response bytes were overwritten by another fetch to the same URL-derived filename. Historical receipt is not independently reproducible; not eligibility evidence."
+      }
+    ],
+    "unresolved_repositories": [
+      {
+        "repository": "vishantinet/openapi-generator",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "ee2b82488b38fb38da55d46a7cf8904232a93275"
+      },
+      {
+        "repository": "vishanthan8055/MagiskOnWSA",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "VishankSingh/chromium",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "e4afb48bc920df1b3291804ba90fcd2e29532688"
+      },
+      {
+        "repository": "VishankSingh/llvm-project",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "0855aa8e9f0681b53f9fe4a92ce682dbd8728d6e"
+      },
+      {
+        "repository": "charith14/freeCodeCamp",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "f9ee83dee63ae64c5c34aa5e9c24af4218e617af"
+      },
+      {
+        "repository": "vishangl/unwrap",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "ee0222c5016a1d2e394538e75b6cda50e569f37f"
+      },
+      {
+        "repository": "Vishanse/my-browser",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "30836f35e275a1f6d53142469acee1504906d62d"
+      },
+      {
+        "repository": "Vishanth/platform",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "e5ac79db4820b88b739694ded697384854a3afba"
+      },
+      {
+        "repository": "vishan25/Signs-model",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "cd1be7a5ea3f9e283ffd76ee80d3e8117e7b23bd"
+      },
+      {
+        "repository": "vishansh/pyplayready",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "vishankgoel/Online-Resume",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "4dac5f17365849ee0879143c29ef08509f676657"
+      },
+      {
+        "repository": "VishantOwO/camel",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "88e4b6b57bbc2349c0eddfc99e6d10754f09c517"
+      },
+      {
+        "repository": "Vishankdhiraj/Paytm-frontpage",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "vishantbhadana/amazonclone",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "VISHANKAGGARWAL/React-project-1",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "AjayYugox/docs-alfresco",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "77445116facb94e3b813f9ccbc28f2853de3c986"
+      },
+      {
+        "repository": "vishant777/Test4",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "2195dbb0b027635c7bd8ee95e49c37a548faaddf"
+      },
+      {
+        "repository": "vishanksingh1/datavizweek1",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "c9bfaa81a90a6d44592840d99ebc1dada32da2c0"
+      },
+      {
+        "repository": "vishanpatel07/Trendycart",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "d4788932455291f9c59487ad97a1c2de64dd8710"
+      },
+      {
+        "repository": "vishant010/MagiskOnWSA",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Vishannimsara/NADEEN-MD",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "vishantc-lgtm/resume-analyzer",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "c54673959ef3264b30832444cf32553373a02515"
+      },
+      {
+        "repository": "topstarwebking/remote-tv",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "500965762c091577393a1c6916fc75beab858267"
+      },
+      {
+        "repository": "onestar1/asp.net-",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "3599f6be29cce28d2b4cea94d0bdc433ef20da00"
+      },
+      {
+        "repository": "onestar1/cursor-rules",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "onestar1/DeepFaceLab",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "onestar1/dsshop",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "c745fa1372206a59c57d60dd3f36de924eb4d846"
+      },
+      {
+        "repository": "onestar1/openbilibili-go-common",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "onestar1/Ryujinx",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Topstar0520/expo",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "ca63d56b522a94d2a6947d7a5905542c7b8370cd"
+      },
+      {
+        "repository": "topstar0210/Svelte-Boilerplate-Application",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "topstarxxx/bl-mt798x-dhcpd",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "ec758711a4622d97f284a19511b1970d47c83e02"
+      },
+      {
+        "repository": "TOPSTARSX/rdpgrabber",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "TOpStaRwArs35/Eaglercraft-Java-1.20",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "InfinityWei/kernel",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "19272b37aa4f83ca52bdf9c16d5d81bdd1354494"
+      },
+      {
+        "repository": "kincoy/cvc",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "kincody/linux",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "2df0193e62cf887f373995fb8a91068562784adc"
+      },
+      {
+        "repository": "Kincosmos/QUEEN-ELISA-MD",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Kincosmos/whatsapp-bot-md",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Kincosmos/ZUSYCO-MD",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "kincoxu/tkt",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "MaxonT/flisk",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "maxonxie/linux",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "25faec9ce61c01fb45abf812a222c5b43c3cd5c5"
+      },
+      {
+        "repository": "parshimers/incubator-asterixdb",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "0e758d79a2a943103c64f63bb4404122930cd3dc"
+      },
+      {
+        "repository": "Aealen/unlock-music",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "MaxOnNet/CobaltStrike",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "MaxOnNet/IntelliJ-IDEA-2020.2.1-solve",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "maxoncodes/OpenAI-Chatbot",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "maxon2288/opzt",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "d68e1a6377b310a122808fb8d08a5ff24a8cb5fe"
+      },
+      {
+        "repository": "MAXON-BY/landing_WP_yt",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "53e3bf7f1e7ca51004578756a525cfc3b0905585"
+      },
+      {
+        "repository": "MAXON-BY/webschool",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "1328605f5615fb15f64673432bc61873c7e47248"
+      },
+      {
+        "repository": "Maxon1203/ikskurs",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "9caba788f7cf181fb7987101cf363cb0768be37c"
+      },
+      {
+        "repository": "maxond/DeepFaceLab",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "maxongin/choin",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "276b8283f85706fde88354087bf7a03ec85594eb"
+      },
+      {
+        "repository": "Maxone1384/Planet-Village",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "4f9d84ed56f705fc31d8fbc4042a7c24818f18d2"
+      },
+      {
+        "repository": "maxonkart0n/ClickHouse",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "b1eff66e61376bb090cc1560339374e45c3fe598"
+      },
+      {
+        "repository": "Maxonchik-Domkrat/Homework-v2",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "70ed11ef0b57bcaac19d54a41bbf3856c5dd9452"
+      },
+      {
+        "repository": "Maxoneone/docs",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "9585ae0e93efeb2faab2e12dc3fce9721d68ad9f"
+      },
+      {
+        "repository": "MaXoN23241424/Repozitory2",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "c8c831c2673ae0a3b3501df3ca58baca574edf41"
+      },
+      {
+        "repository": "Maxon228007/lucky-tap-casino",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "db451a8fa347d746e5313994acda5f50f3248f02"
+      },
+      {
+        "repository": "Maxonavtik/Maxonavtik",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "71729228f218ec954537ab3471f32c6d4f28d66b"
+      },
+      {
+        "repository": "Maxonchik7/1-_-7",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "00e86ba9a0c8842d54be6b63cda281da205f4c7d"
+      },
+      {
+        "repository": "huiwenhan/arangodb",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "5db9ec52eca10180c14d6921429fae7b12376084"
+      },
+      {
+        "repository": "huiwenhan/material-design-icons",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "224895a86501195e7a7ff3dde18e39f00b8e3d5a"
+      },
+      {
+        "repository": "hanhuiwen/anon-kode",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "huiwenxue122/fern",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "367ef6aaa102ace0d70fb70a15d19769211475bc"
+      },
+      {
+        "repository": "huiwenke/tljh",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "0036b8e92e2571dd84d113386c9e4364e39049d2"
+      },
+      {
+        "repository": "HuiwenZhu/Unit14_giphyParty",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "8413a1554d662f87f67933c601a80bb904f1daa9"
+      },
+      {
+        "repository": "HuiWen0507/chong-hui-wen.github.io",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "3607ed9c197633e72ed41688e9757169330e37cf"
+      },
+      {
+        "repository": "HuiWen0507/googleanalytics.github.io",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "aa57daa4c0fc2c9b87285490933c3aa6155b3312"
+      },
+      {
+        "repository": "HuiWen0507/huiwen.github.io",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "1c5bfba38371f59daba96789c1f145bd302d3cf4"
+      },
+      {
+        "repository": "alexxiew/MagiskOnWSA",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "lianghongli/xray-paas",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "lianghongle/goagent",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "e492ed0283f5cde7cf71d7ac47429f64aa48cd13"
+      },
+      {
+        "repository": "lianghongli2/IBMYes",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "lianghongli2/iptv",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "lianghongli2/xray-paas",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "lianghongh/go-common-bilibili",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "lianghongjia6/elasticsearch",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "37105872289b566c0237d5cac4d2a975233f1309"
+      },
+      {
+        "repository": "LzAngle/lzBlog",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "lianghongqing/dsshop",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "4d48517ddd038173e417b1a1923272b773438446"
+      },
+      {
+        "repository": "LiangHongsen/test",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "c2ab58b6da52e4893f86627a96e8e3d31da19c39"
+      },
+      {
+        "repository": "lianghongc/jeeplus",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "LuminarLeaf/nixpkgs",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "a311c1ad9374873053967de2a6b0c0f6bfddfcf4"
+      },
+      {
+        "repository": "Luminary-S/Surface-Defect-Detection",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "276ebeaef5886703b080e99e93167d2c47f39a72"
+      },
+      {
+        "repository": "luminary19/n8n-workflows",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "LuminarHub/turf_Booking",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "LuminarySage/MagiskOnWSA",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Luminary-Five/Books",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Luminary-Five/MagiskOnWSA",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Luminaric/WeatherProject",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "a4be5a7b5c033c178355583b3bb47eeab4bd0f73"
+      },
+      {
+        "repository": "Luminarity-lol/camocraft",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "RentalCroc/Luminar4New",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "mohammedShanid8428/EasyBank",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "fidhaism/OldFacebookLoginPage",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "LuminarTeam/MusicMaker",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Aci1D/AutoApiSecret",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Le-ywin/Projects",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "f5062de0e4fa5c4ff03f61b41676fcc41c802cc6"
+      },
+      {
+        "repository": "Luminare1/freeRDP2022",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Luminare1/RDP-FREE2023",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "LuminaryHwa/repogui",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "fd099c8623ca5c8813224c6d3668e6ce8fedd420"
+      },
+      {
+        "repository": "LuminarProd/Luminar4New",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "AnjanaAjayakumar/html-css-bootstrap-using-clone",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "prolivernash/Luminar4New",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "Luminar-media/Luminar4New",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "arnubiswas20-dot/Nyay-AI-website7",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "f23c70ed8b3276d6dcf271a9c8cda185e4282ec7"
+      },
+      {
+        "repository": "luminaryworldtrekker-afk/Wand-Enhancer",
+        "status": "commit_lookup_error",
+        "truncated": null,
+        "pin": null
+      },
+      {
+        "repository": "luminargh/notemare-trauma",
+        "status": "tree_checked",
+        "truncated": true,
+        "pin": "50be9e43a569ad9db5132c26fd4340a43f2e41c9"
+      },
+      {
+        "repository": "muhammadalishihab/shapeaiproject",
+        "status": "tree_lookup_error",
+        "truncated": null,
+        "pin": "289fdb6c3afaa7c6957229997470064a0187f3c6"
+      }
+    ],
+    "remaining_unexamined": [
+      "109 repository results remain unknown because commit/tree requests failed or recursive trees were truncated without geometry. These are not geometry-absence findings.",
+      "GitHub results outside the chosen queries or1000-result API window; unindexed/private sources and alternate product spellings. Community search used manufacturer aliases, not an exhaustive query for every product.",
+      "HF repositories outside the eight original searches; interiors of unselected policy/dataset archives and shards; only five additional likely asset/model repositories tree-inspected from257 further results.",
+      "Fuel owners other than OpenRobotics. No remaining pages in the inspected1090-entry OpenRobotics listing.",
+      "JS/login-gated portal flows, manufacturer portals outside the selected14 entry URLs, three failed DH116S downloads, and unselected linked assets. Cached HTML link inventory has no150-link cap.",
+      "Held-source payload gaps: Galbot LFS objects/material closure and package-path repairs; exact hand configuration differs. No blanket mesh verification claimed for geometry-positive trees.",
+      "One historical response body overwritten by a later fetch; mismatch retained explicitly in receipt validation."
+    ],
+    "actions": "Registry-only changes. No outreach, browser, paid service, conversion build, site edit or publication performed."
   }
 }
