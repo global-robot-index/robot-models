@@ -1282051,6 +1282051,17 @@
         "bytes": 66181,
         "page": 9,
         "returned": 100
+      },
+      {
+        "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=10",
+        "status": 200,
+        "final_url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models?per_page=100&page=10",
+        "link": "</1.0/OpenRobotics/models?page=11&per_page=100>; rel=\"next\", </1.0/OpenRobotics/models?page=11&per_page=100>; rel=\"last\", </1.0/OpenRobotics/models?page=1&per_page=100>; rel=\"first\", </1.0/OpenRobotics/models?page=9&per_page=100>; rel=\"prev\"",
+        "file": "responses/http-7e5f37f0f8ff9e2e11676c60.txt",
+        "sha256": "5bc55acdd8fa253aa8c2522e58abaf0cadb511a9346c30bb0740d0f62a1b90c2",
+        "bytes": 63723,
+        "page": 10,
+        "returned": 100
       }
     ],
     "leads": [
@@ -1282081,6 +1282092,112 @@
             "name": "SPL",
             "manufacturer": "Hubei Kofon Transmission Equipment",
             "category": "reducer",
+            "status": "source_audit_pending",
+            "source": null,
+            "blocker": null,
+            "outreach": null
+          }
+        ],
+        "status": "rejected_identity",
+        "disposition": "RoboCup Standard Platform League goal, not Kofon SPL reducer; acronym collision."
+      },
+      {
+        "model": {
+          "createdAt": "2018-01-27T00:37:19Z",
+          "updatedAt": "2026-12-08T06:27:21Z",
+          "name": "RoboCup SPL Ball",
+          "owner": "OpenRobotics",
+          "description": "A RoboCup SPL ball.",
+          "likes": 0,
+          "downloads": 7977,
+          "filesize": 185645,
+          "upload_date": "2018-01-27T00:37:19Z",
+          "modify_date": "2023-09-27T17:13:16Z",
+          "license_id": 1,
+          "license_name": "Creative Commons Zero v1.0 Universal",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_image": "https://i.creativecommons.org/p/88x31.png",
+          "permission": 0,
+          "url_name": "",
+          "thumbnail_url": "/OpenRobotics/models/RoboCup%20SPL%20Ball/tip/files/thumbnails/1.png",
+          "private": false
+        },
+        "possible_matches": [
+          {
+            "slug": "kofon-transmission-spl",
+            "name": "SPL",
+            "manufacturer": "Hubei Kofon Transmission Equipment",
+            "category": "reducer",
+            "status": "source_audit_pending",
+            "source": null,
+            "blocker": null,
+            "outreach": null
+          }
+        ],
+        "status": "needs_identity_screen"
+      },
+      {
+        "model": {
+          "createdAt": "2018-01-27T00:36:06Z",
+          "updatedAt": "2026-12-07T07:38:44Z",
+          "name": "RoboCup 2009 SPL Field",
+          "owner": "OpenRobotics",
+          "description": "A RoboCup Standard Platform League field according to 2009 rules.",
+          "likes": 1,
+          "downloads": 202,
+          "filesize": 2034430,
+          "upload_date": "2018-01-27T00:36:05Z",
+          "modify_date": "2023-09-27T17:14:27Z",
+          "license_id": 1,
+          "license_name": "Creative Commons Zero v1.0 Universal",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_image": "https://i.creativecommons.org/p/88x31.png",
+          "permission": 0,
+          "url_name": "",
+          "thumbnail_url": "/OpenRobotics/models/RoboCup%202009%20SPL%20Field/tip/files/thumbnails/1.png",
+          "private": false
+        },
+        "possible_matches": [
+          {
+            "slug": "kofon-transmission-spl",
+            "name": "SPL",
+            "manufacturer": "Hubei Kofon Transmission Equipment",
+            "category": "reducer",
+            "status": "source_audit_pending",
+            "source": null,
+            "blocker": null,
+            "outreach": null
+          }
+        ],
+        "status": "needs_identity_screen"
+      },
+      {
+        "model": {
+          "createdAt": "2018-01-27T00:33:49Z",
+          "updatedAt": "2026-12-09T02:22:18Z",
+          "name": "Iris with Standoffs",
+          "owner": "OpenRobotics",
+          "description": "A copy of the 3DR Iris model taken from\n    https://github.com/PX4/sitl_gazebo/tree/master/models\n    Local modifications include adding standoffs,\n    inertia and collision updates..",
+          "likes": 0,
+          "downloads": 639,
+          "filesize": 6289387,
+          "upload_date": "2018-01-27T00:33:48Z",
+          "modify_date": "2023-09-27T17:16:24Z",
+          "license_id": 1,
+          "license_name": "Creative Commons Zero v1.0 Universal",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_image": "https://i.creativecommons.org/p/88x31.png",
+          "permission": 0,
+          "url_name": "",
+          "thumbnail_url": "/OpenRobotics/models/Iris%20with%20Standoffs/tip/files/thumbnails/1.png",
+          "private": false
+        },
+        "possible_matches": [
+          {
+            "slug": "luminar-iris",
+            "name": "IRIS",
+            "manufacturer": "Luminar",
+            "category": "lidar",
             "status": "source_audit_pending",
             "source": null,
             "blocker": null,
