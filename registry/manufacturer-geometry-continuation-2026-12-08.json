@@ -1285834,6 +1285834,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Suzhou Vaxor-motor CO.,LTD.",
+        "query": "\"Vaxor-motor\" urdf OR \"Vaxor-motor\" mujoco OR \"Vaxor-motor\" isaac OR \"Vaxor-motor\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Vaxor-motor%22+urdf+OR+%22Vaxor-motor%22+mujoco+OR+%22Vaxor-motor%22+isaac+OR+%22Vaxor-motor%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:47:42Z",
+            "status": 200,
+            "file": "responses/dfc2392f6c49aa362a15.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796806114",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
