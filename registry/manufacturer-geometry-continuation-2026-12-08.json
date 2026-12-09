@@ -1289430,6 +1289430,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Dongguan JEO Co.,Ltd.",
+        "query": "\"Dongguan JEO Co.,Ltd.\" urdf OR \"Dongguan JEO Co.,Ltd.\" mujoco OR \"Dongguan JEO Co.,Ltd.\" isaac OR \"Dongguan JEO Co.,Ltd.\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Dongguan+JEO+Co.%2CLtd.%22+urdf+OR+%22Dongguan+JEO+Co.%2CLtd.%22+mujoco+OR+%22Dongguan+JEO+Co.%2CLtd.%22+isaac+OR+%22Dongguan+JEO+Co.%2CLtd.%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:57:13Z",
+            "status": 200,
+            "file": "responses/a5375da4bee8c838cbf7.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "25",
+              "x-ratelimit-reset": "1796806656",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
