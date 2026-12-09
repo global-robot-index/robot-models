@@ -1298553,6 +1298553,160 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "maumagnaguagno/locus": {
+      "repository": "Maumagnaguagno/Locus",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Maumagnaguagno/Locus/commits/HEAD",
+          "requested_at": "2026-12-09T09:16:35Z",
+          "status": 200,
+          "file": "responses/3b8917fb3508c0158a28.json",
+          "sha256": "5d0f18e47e3a7b78ab369190298013bf4399c4a71a9ccf6f6583892f2747b9d8",
+          "bytes": 4399,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4703",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Maumagnaguagno/Locus/git/trees/d2b0bbd86436e4990b64e98aa0fb29b8aaed844b?recursive=1",
+          "requested_at": "2026-12-09T09:16:37Z",
+          "status": 200,
+          "file": "responses/08ebf2f2e13243326557.json",
+          "sha256": "c693ff193f06fb3aa7d3967cd0b95d7d6e328689fd65c72783d2684516e9dd30",
+          "bytes": 8099,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4702",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d2b0bbd86436e4990b64e98aa0fb29b8aaed844b",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 27,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "dhananjay66/locust": {
+      "repository": "Dhananjay66/Locust",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Dhananjay66/Locust/commits/HEAD",
+          "requested_at": "2026-12-09T09:16:38Z",
+          "status": 200,
+          "file": "responses/d68868ce394f8cfc2e87.json",
+          "sha256": "eecddddb2ed50608addcccb71a758903c11aa6c7187b5a5eaaa0ad9c200112ed",
+          "bytes": 5368,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4701",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Dhananjay66/Locust/git/trees/ca3d677dce990873fa66c393148c7b069361c1c4?recursive=1",
+          "requested_at": "2026-12-09T09:16:40Z",
+          "status": 200,
+          "file": "responses/a68df5ad1fff9c293bb1.json",
+          "sha256": "1d92b222ccfff1315a7d615fd874c69f494591d423733e596c3a39bedb02fdf4",
+          "bytes": 6547,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4700",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "ca3d677dce990873fa66c393148c7b069361c1c4",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 21,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
+    },
+    "nuclear-tests/ah-locus-frontend": {
+      "repository": "nuclear-tests/ah-Locus-frontend",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/nuclear-tests/ah-Locus-frontend/commits/HEAD",
+          "requested_at": "2026-12-09T09:16:42Z",
+          "status": 409,
+          "error": "{\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"409\"}",
+          "file": "responses/bb75e2aa0a556156bbd0.json",
+          "sha256": "0ee7ecbdc5ea4744e325f2eac6e29ee99a41579cea52a07d7ecf6355cd805722",
+          "bytes": 133,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4699",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "status": "empty_repository"
+    },
+    "edfuselier/mrsa_genematch": {
+      "repository": "edfuselier/MRSA_genematch",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/edfuselier/MRSA_genematch/commits/HEAD",
+          "requested_at": "2026-12-09T09:16:44Z",
+          "status": 200,
+          "file": "responses/8d0872983e0ed294fba4.json",
+          "sha256": "0ece1e8de9a2ca4e9f8834c50dd178f642065fda4b050be5ba980cf3f7ff6b3d",
+          "bytes": 5920,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4698",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/edfuselier/MRSA_genematch/git/trees/31bb53fd094f8d99f2403d16027d198f4e6b7ac6?recursive=1",
+          "requested_at": "2026-12-09T09:16:45Z",
+          "status": 200,
+          "file": "responses/5a4da4c34bee0800f9a4.json",
+          "sha256": "45a574472004125f660f09e9316e4a3f8f2e52d35997acbe51ba844f243d9b44",
+          "bytes": 6295,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4697",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "31bb53fd094f8d99f2403d16027d198f4e6b7ac6",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 24,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md"
+      ]
     }
   },
   "candidates": [
@@ -1302885,6 +1303039,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Locus Robotics",
+        "query": "\"Locus\" urdf OR \"Locus\" mujoco OR \"Locus\" isaac OR \"Locus\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Locus%22+urdf+OR+%22Locus%22+mujoco+OR+%22Locus%22+isaac+OR+%22Locus%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:16:33Z",
+            "status": 200,
+            "file": "responses/34e6681e722cda0d77bc.json",
+            "sha256": "01ae73588822c7da111ab9617daa8157edc550f43c6266ae1f056c03700cc09b",
+            "bytes": 21986,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796807846",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1304621,6 +1304795,30 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "fd28a5c4412f49f5be91dddf0d6677c6d6ac2856"
+      },
+      {
+        "repository": "Maumagnaguagno/Locus",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "d2b0bbd86436e4990b64e98aa0fb29b8aaed844b"
+      },
+      {
+        "repository": "Dhananjay66/Locust",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "ca3d677dce990873fa66c393148c7b069361c1c4"
+      },
+      {
+        "repository": "nuclear-tests/ah-Locus-frontend",
+        "status": "empty_repository",
+        "geometry": false,
+        "pin": null
+      },
+      {
+        "repository": "edfuselier/MRSA_genematch",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "31bb53fd094f8d99f2403d16027d198f4e6b7ac6"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
