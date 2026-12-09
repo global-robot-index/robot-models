@@ -1289370,6 +1289370,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "AutoStore",
+        "query": "\"AutoStore\" urdf OR \"AutoStore\" mujoco OR \"AutoStore\" isaac OR \"AutoStore\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22AutoStore%22+urdf+OR+%22AutoStore%22+mujoco+OR+%22AutoStore%22+isaac+OR+%22AutoStore%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:56:46Z",
+            "status": 200,
+            "file": "responses/5073548b96cce803d12f.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796806656",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
