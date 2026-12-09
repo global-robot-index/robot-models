@@ -1281599,6 +1281599,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "Bluepath Robotics",
+        "query": "\"Bluepath Robotics\" urdf OR \"Bluepath Robotics\" mujoco OR \"Bluepath Robotics\" isaac OR \"Bluepath Robotics\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Bluepath+Robotics%22+urdf+OR+%22Bluepath+Robotics%22+mujoco+OR+%22Bluepath+Robotics%22+isaac+OR+%22Bluepath+Robotics%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T08:33:51Z",
+            "status": 200,
+            "file": "responses/fb0902816aac74885aba.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796805279",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
