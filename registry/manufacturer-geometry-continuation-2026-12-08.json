@@ -1369529,6 +1369529,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "安诺机器人（深圳）有限公司",
+        "query": "\"安诺机器人\" urdf OR \"安诺机器人\" mujoco OR \"安诺机器人\" isaac OR \"安诺机器人\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22%E5%AE%89%E8%AF%BA%E6%9C%BA%E5%99%A8%E4%BA%BA%22+urdf+OR+%22%E5%AE%89%E8%AF%BA%E6%9C%BA%E5%99%A8%E4%BA%BA%22+mujoco+OR+%22%E5%AE%89%E8%AF%BA%E6%9C%BA%E5%99%A8%E4%BA%BA%22+isaac+OR+%22%E5%AE%89%E8%AF%BA%E6%9C%BA%E5%99%A8%E4%BA%BA%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T10:38:04Z",
+            "status": 200,
+            "file": "responses/7757835927561c4867b4.json",
+            "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+            "bytes": 55,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796812733",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
