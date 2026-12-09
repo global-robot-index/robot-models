@@ -1298889,6 +1298889,93 @@
       "readme_paths": [
         "README.md"
       ]
+    },
+    "uvision-technology/.github": {
+      "repository": "UVISION-Technology/.github",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/UVISION-Technology/.github/commits/HEAD",
+          "requested_at": "2026-12-09T09:19:04Z",
+          "status": 200,
+          "file": "responses/b590cb03c906f842d3fa.json",
+          "sha256": "d74d4352e3576e2d673566bf6ceefbd3b1882868f904dc757974c3f8cdd2612f",
+          "bytes": 5198,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4688",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/UVISION-Technology/.github/git/trees/53365e2dc1452f4a2bee197dd1b6ead5682e36b6?recursive=1",
+          "requested_at": "2026-12-09T09:19:05Z",
+          "status": 200,
+          "file": "responses/93ff0ca8ea3b902aa204.json",
+          "sha256": "4ba3b5bdb5ec1eda7616f46d2eb7f1b41d60f32015ca192db946e5e3c83f4dc8",
+          "bytes": 1106,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4687",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "53365e2dc1452f4a2bee197dd1b6ead5682e36b6",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 3,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": [
+        "README.md",
+        "profile/README.md"
+      ]
+    },
+    "chinmay014/uvision-rotate-servo": {
+      "repository": "Chinmay014/uvision-rotate-servo",
+      "geometry": false,
+      "receipts": [
+        {
+          "url": "https://api.github.com/repos/Chinmay014/uvision-rotate-servo/commits/HEAD",
+          "requested_at": "2026-12-09T09:19:07Z",
+          "status": 200,
+          "file": "responses/2a2718b32f613e8a97eb.json",
+          "sha256": "024e5a9ee289392caa134d23eb75dea589aad1f080bf619b5d618ed291ff6c72",
+          "bytes": 684764,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4686",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Chinmay014/uvision-rotate-servo/git/trees/d6e0bcb5857ddfda5caef83269ba1bd4f1d125f9?recursive=1",
+          "requested_at": "2026-12-09T09:19:12Z",
+          "status": 200,
+          "file": "responses/fc38d7eda710ad92fe46.json",
+          "sha256": "1375606740d7266fd5185f75baaf5fb7447a61b43a858942ee4adcfb87ca45cd",
+          "bytes": 20427,
+          "rate": {
+            "x-ratelimit-limit": "5000",
+            "x-ratelimit-remaining": "4685",
+            "x-ratelimit-reset": "1796810538",
+            "x-ratelimit-resource": "core"
+          }
+        }
+      ],
+      "pin": "d6e0bcb5857ddfda5caef83269ba1bd4f1d125f9",
+      "status": "tree_checked",
+      "truncated": false,
+      "files": 73,
+      "submodules": [],
+      "geometry_files": [],
+      "license_paths": [],
+      "readme_paths": []
     }
   },
   "candidates": [
@@ -1303481,6 +1303568,26 @@
             }
           }
         ]
+      },
+      {
+        "manufacturer": "SHENZHEN UVISION TECHNOLOGY CO.,LTD.",
+        "query": "\"Uvision\" urdf OR \"Uvision\" mujoco OR \"Uvision\" isaac OR \"Uvision\" description",
+        "pages": [
+          {
+            "url": "https://api.github.com/search/repositories?q=%22Uvision%22+urdf+OR+%22Uvision%22+mujoco+OR+%22Uvision%22+isaac+OR+%22Uvision%22+description&per_page=100&page=1",
+            "requested_at": "2026-12-09T09:19:01Z",
+            "status": 200,
+            "file": "responses/070fdf41a8eca36e6941.json",
+            "sha256": "a434cf813c9aaca0585dc8fdbd86c28e24ce5855c0c56d3b53d8e036d5541a1d",
+            "bytes": 11449,
+            "rate": {
+              "x-ratelimit-limit": "30",
+              "x-ratelimit-remaining": "28",
+              "x-ratelimit-reset": "1796807993",
+              "x-ratelimit-resource": "search"
+            }
+          }
+        ]
       }
     ],
     "repositories": [
@@ -1305265,6 +1305372,18 @@
         "status": "tree_checked",
         "geometry": false,
         "pin": "9e2e6e9d29f6714eb3fb32a14b5c944ccf5fb05c"
+      },
+      {
+        "repository": "UVISION-Technology/.github",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "53365e2dc1452f4a2bee197dd1b6ead5682e36b6"
+      },
+      {
+        "repository": "Chinmay014/uvision-rotate-servo",
+        "status": "tree_checked",
+        "geometry": false,
+        "pin": "d6e0bcb5857ddfda5caef83269ba1bd4f1d125f9"
       }
     ],
     "extended_scope": "Extend community package searches to all253 previously swept makers, ranked by frozen pending count; top40 already complete."
