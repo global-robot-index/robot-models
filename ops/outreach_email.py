@@ -47,6 +47,7 @@ STRINGS = {
         'question': 'One question',
         'also': 'Also',
         'forward': 'If someone else handles this, please forward it to them.',
+        'unsubscribe': 'If you would rather not hear from us again, reply STOP and we will not write again.',
         'thanks': 'Thank you,',
         'greeting': 'Hello {maker} team,',
     },
@@ -62,6 +63,7 @@ STRINGS = {
         'question': '一个问题',
         'also': '补充',
         'forward': '如有其他同事负责此事，请转发给他们。',
+        'unsubscribe': '如果您不希望再收到我们的邮件，请回复 STOP（reply STOP），我们不会再联系您。',
         'thanks': '谢谢！',
         'greeting': '您好，{maker}团队：',
     },
@@ -122,6 +124,7 @@ class Doc:
         self.options = [t(x) for x in part.get('options', [])]
         self.also = [t(x) for x in part.get('also', [])]
         self.site = utm_url(SITE, slug, medium)
+        self.unsubscribe = bool(spec.get('unsubscribe'))
 
 
 def docs(spec: dict) -> list:
@@ -209,6 +212,8 @@ def _html_part(d: Doc, first: bool) -> str:
     b.append(f'<div style="margin:0 0 24px">{"".join(q)}</div>')
 
     b.append(f'<p style="{P}">{html.escape(s["forward"])}</p>')
+    if d.unsubscribe:
+        b.append(f'<p style="margin:0 0 16px;font:14px/1.5 {FONT};color:#555">{html.escape(s["unsubscribe"])}</p>')
     site = f'<a href="{html.escape(d.site, quote=True)}" style="{LINK}">globalrobotindex.com</a>'
     b.append(f'<p style="margin:0;font:16px/1.6 {FONT};color:#111">{html.escape(s["thanks"])}<br>Julien Gadea<br>Global Robot Index<br>{site}</p>')
     return ''.join(b)
@@ -244,7 +249,10 @@ def _md_part(d: Doc) -> str:
     lines += [f'- {x}' for x in d.options] + ([''] if d.options else [])
     for a in d.also:
         lines += [f'**{s["also"]}{s["colon"]}** {a}', '']
-    lines += [s['forward'], '', f'{s["thanks"]}  ', 'Julien Gadea  ', 'Global Robot Index  ', f'[globalrobotindex.com]({d.site})']
+    lines += [s['forward'], '']
+    if d.unsubscribe:
+        lines += [s['unsubscribe'], '']
+    lines += [f'{s["thanks"]}  ', 'Julien Gadea  ', 'Global Robot Index  ', f'[globalrobotindex.com]({d.site})']
     return '\n'.join(lines)
 
 
