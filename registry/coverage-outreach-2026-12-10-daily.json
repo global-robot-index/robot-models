@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-10",
+ "generated": "2026-12-21T01:17:06Z",
+ "campaign": "3d-permission-2026-12",
+ "note": "Written by ops/outreach_daily.py; one row per email sent by the daily job. Do not edit by hand.",
+ "sends": [
+  {
+   "at": "2026-12-11T01:18:15Z",
+   "day": "2026-12-11",
+   "address": "sales@vishanmotor.com",
+   "maker": "vishan",
+   "kind": "new",
+   "subject": "Official 3D files for Vishan robots — Global Robot Index / 官方 3D 文件",
+   "ok": true,
+   "highlevel": "highlevel:FrQhvS1bCJxGBOkouY2r",
+   "html_file": "/Users/julieng/.local/share/gri-models/outreach/outbox/2026-12-11/01-vishan.html",
+   "source_url": "https://www.vishanmotor.com/contact.html",
+   "listings": [
+    "shenzhen-vishan-technology-co-ltd-bd1632",
+    "shenzhen-vishan-technology-co-ltd-bd2438",
+    "shenzhen-vishan-technology-co-ltd-bd2854",
+    "shenzhen-vishan-technology-co-ltd-bd3238",
+    "shenzhen-vishan-technology-co-ltd-bd3248"
+   ]
+  },
+  {
+   "at": "2026-12-14T01:18:17Z",
+   "day": "2026-12-14",
+   "address": "info@molinkrobot.com",
+   "maker": "molink-intelligent-control",
+   "kind": "new",
+   "subject": "Official 3D files for Molink Intelligent Control robots — Global Robot Index / 官方 3D 文件",
+   "ok": true,
+   "highlevel": "highlevel:ScyFtOb8NuZ3TO4NEQh2",
+   "html_file": "/Users/julieng/.local/share/gri-models/outreach/outbox/2026-12-14/01-molink-intelligent-control.html",
+   "source_url": "https://www.molinkrobot.com/en/contact/",
+   "listings": [
+    "shenzhen-molink-intelligent-control-technology-co-ltd-ml-hr-11-52-e",
+    "shenzhen-molink-intelligent-control-technology-co-ltd-ml-hr-14-60-e",
+    "shenzhen-molink-intelligent-control-technology-co-ltd-ml-hr-14-70-e",
+    "shenzhen-molink-intelligent-control-technology-co-ltd-ml-hr-17-72-e",
+    "shenzhen-molink-intelligent-control-technology-co-ltd-ml-hr-20-82-e"
+   ]
+  },
+  {
+   "at": "2026-12-15T01:17:57Z",
+   "day": "2026-12-15",
+   "address": "info@seyond.com",
+   "maker": "seyond",
+   "kind": "new",
+   "subject": "Official 3D files for Seyond robots — Global Robot Index / 官方 3D 文件",
+   "ok": true,
+   "highlevel": "highlevel:mWRv4L7fJ7nqPDUbcy6u",
+   "html_file": "/Users/julieng/.local/share/gri-models/outreach/outbox/2026-12-15/01-seyond.html",
+   "source_url": "https://seyond.com/contact/",
+   "listings": [
+    "seyond-falcon-k",
+    "seyond-falcon-lidar",
+    "seyond-hummingbird-d1",
+    "seyond-hummingbird-d1r",
+    "seyond-robin-e1x"
+   ]
+  },
+  {
+   "at": "2026-12-16T01:18:43Z",
+   "day": "2026-12-16",
+   "address": "sales@avidbots.com",
+   "maker": "avidbots",
+   "kind": "new",
+   "subject": "Official 3D files for Avidbots robots — Global Robot Index",
+   "ok": true,
+   "highlevel": "highlevel:TrR9otnXUDNFyMeIN5Sh",
+   "html_file": "/Users/julieng/.local/share/gri-models/outreach/outbox/2026-12-16/01-avidbots.html",
+   "source_url": "https://avidbots.com/company/contact/",
+   "listings": [
+    "avidbots-kas",
+    "avidbots-neo",
+    "avidbots-neo-2",
+    "avidbots-neo-2w"
+   ]
+  },
+  {
+   "at": "2026-12-21T01:17:06Z",
+   "day": "2026-12-21",
+   "address": "sales@vishanmotor.com",
+   "maker": "vishan",
+   "kind": "followup",
+   "subject": "Re: Official 3D files for Vishan robots — Global Robot Index / 官方 3D 文件",
+   "ok": true,
+   "highlevel": "highlevel:sKF2gm7fcsTG9IK2gxik",
+   "html_file": "/Users/julieng/.local/share/gri-models/outreach/outbox/2026-12-21/01-followup-vishan.html",
+   "source_url": "https://www.vishanmotor.com/contact.html",
+   "listings": [
+    "shenzhen-vishan-technology-co-ltd-bd1632",
+    "shenzhen-vishan-technology-co-ltd-bd2438",
+    "shenzhen-vishan-technology-co-ltd-bd2854"
+   ]
+  }
+ ],
+ "suppressed": {
+  "service@xiaopeng.com": {
+   "reason": "UNSUBSCRIBE",
+   "source": "hl:v6TpaHVIuzeZ0SsfHbGY",
+   "at": "2026-12-14T02:04:57Z"
+  },
+  "xiaopeng.com": {
+   "reason": "UNSUBSCRIBE (whole maker)",
+   "source": "hl:v6TpaHVIuzeZ0SsfHbGY",
+   "at": "2026-12-14T02:04:57Z"
+  }
+ },
+ "github_bumps": {
+  "https://github.com/AuboRobot/aubo_description/issues/6": "2026-12-17T01:16:51Z",
+  "https://github.com/FAIR-INNOVATION/frcobot_ros2/issues/40": "2026-12-17T01:16:51Z",
+  "https://github.com/FFTAI/Wiki-GRx-Models/issues/6": "2026-12-17T01:16:51Z",
+  "https://github.com/JakaCobot/jaka_ros2/issues/6": "2026-12-18T01:16:35Z",
+  "https://github.com/Kawasaki-Robotics/khi_robot/issues/100": "2026-12-18T01:16:35Z",
+  "https://github.com/RokaeRobot/rokae_ros2/issues/1": "2026-12-18T01:16:35Z"
+ }
+}
