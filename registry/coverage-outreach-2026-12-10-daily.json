@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated": "2026-12-21T01:17:06Z",
+ "generated": "2026-12-22T01:17:39Z",
  "campaign": "3d-permission-2026-12",
  "note": "Written by ops/outreach_daily.py; one row per email sent by the daily job. Do not edit by hand.",
  "sends": [
@@ -95,6 +95,23 @@
     "shenzhen-vishan-technology-co-ltd-bd2438",
     "shenzhen-vishan-technology-co-ltd-bd2854"
    ]
+  },
+  {
+   "at": "2026-12-22T01:17:39Z",
+   "day": "2026-12-22",
+   "address": "info@molinkrobot.com",
+   "maker": "molink-intelligent-control",
+   "kind": "followup",
+   "subject": "Re: Official 3D files for Molink Intelligent Control robots — Global Robot Index / 官方 3D 文件",
+   "ok": true,
+   "highlevel": "highlevel:Unl8UCkCHuE9SQiNEE0T",
+   "html_file": "/Users/julieng/.local/share/gri-models/outreach/outbox/2026-12-22/01-followup-molink-intelligent-control.html",
+   "source_url": "https://www.molinkrobot.com/en/contact/",
+   "listings": [
+    "shenzhen-molink-intelligent-control-technology-co-ltd-ml-hr-11-52-e",
+    "shenzhen-molink-intelligent-control-technology-co-ltd-ml-hr-14-60-e",
+    "shenzhen-molink-intelligent-control-technology-co-ltd-ml-hr-14-70-e"
+   ]
   }
  ],
  "suppressed": {
@@ -115,6 +132,9 @@
   "https://github.com/FFTAI/Wiki-GRx-Models/issues/6": "2026-12-17T01:16:51Z",
   "https://github.com/JakaCobot/jaka_ros2/issues/6": "2026-12-18T01:16:35Z",
   "https://github.com/Kawasaki-Robotics/khi_robot/issues/100": "2026-12-18T01:16:35Z",
-  "https://github.com/RokaeRobot/rokae_ros2/issues/1": "2026-12-18T01:16:35Z"
+  "https://github.com/RokaeRobot/rokae_ros2/issues/1": "2026-12-18T01:16:35Z",
+  "https://github.com/engineai-robotics/engineai_robotics_description/issues/1": "2026-12-21T01:17:12Z",
+  "https://github.com/linker-bot/linkerhand-urdf/issues/37": "2026-12-21T01:17:12Z",
+  "https://github.com/pollen-robotics/reachy_mini/issues/1435": "2026-12-21T01:17:12Z"
  }
 }
