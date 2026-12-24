@@ -96,7 +96,8 @@ def _robot(slug: str) -> dict:
 
 
 def _specs(robot_id: str) -> dict:
-    rows = rest('GET', f'robot_specs?select=field_key,value_num,value_max,value_text,unit&robot_id=eq.{robot_id}&is_current=eq.true')
+    from ..sources.figures import as_specs
+    rows = as_specs(robot_id)
     out = {}
     for s in rows:
         v = s.get('value_text') or (f"{s['value_num']}" + (f"-{s['value_max']}" if s.get('value_max') else '') if s.get('value_num') is not None else None)

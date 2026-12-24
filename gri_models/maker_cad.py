@@ -142,24 +142,63 @@ def _model_mm(m: dict, spec: dict, verts=None) -> float:
     return {'height': h, 'width': w, 'depth': d, 'max': max(w, d, h), 'xz_max': max(w, d)}[how]
 
 
-def db_figure(robot_slug: str, field: str) -> float | None:
+def _published(robot_slug: str, field: str) -> dict | None:
+    """The figure the listing shows for a field (confirmed figures first), or None when offline or absent."""
     try:
-        from .sources import gri_db
+        from .sources import figures, gri_db
         r = gri_db.robot_by_slug(robot_slug)
-        rows = gri_db.rest('GET', f"robot_specs?select=value_num,unit&robot_id=eq.{r['id']}&field_key=eq.{field}&is_current=eq.true")
-        v = next((x['value_num'] for x in rows if x.get('value_num') is not None), None)
-        return float(v) if v is not None else None
+        return figures.figures([r['id']]).get(r['id'], {}).get(field)
     except Exception:  # offline: the figure recorded in the catalog is used and flagged
         return None
 
 
-def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None) -> tuple[bool, str]:
+def db_figure(robot_slug: str, field: str) -> float | None:
+    v = (_published(robot_slug, field) or {}).get('num')
+    return float(v) if v is not None else None
+
+
+def db_text(robot_slug: str, field: str) -> str | None:
+    return (_published(robot_slug, field) or {}).get('text')
+
+
+def box_fit(size_mm, box, tol: float = TOLERANCE, abs_mm: float = 1.0, third: float = 0.15) -> tuple[bool, str]:
+    """Compare the model's three sides with the two or three sides the maker prints, in the order that fits best.
+
+    Passes when the longest printed side and at least one more are within 3 % (or 1 mm on small parts) and no side
+    is off by more than 15 %: a wrong unit, a scaled file or another size of the series fails."""
+    from itertools import permutations
+    best = None
+    for p in permutations(range(3), len(box)):
+        dev = [abs(size_mm[i] - b) for i, b in zip(p, box)]
+        fits = [d <= max(tol * b, abs_mm) for d, b in zip(dev, box)]
+        score = (-sum(fits), sum(d / b for d, b in zip(dev, box)))
+        if best is None or score < best[0]:
+            best = (score, p, dev, fits)
+    _, p, dev, fits = best
+    big = max(range(len(box)), key=lambda i: box[i])
+    ok = fits[big] and sum(fits) >= 2 and all(f or d / b <= third for f, d, b in zip(fits, dev, box))
+    sides = ' × '.join(f'{size_mm[i]:.1f}' for i in p)
+    off = [f'{size_mm[i]:.1f} against {b:g} mm ({d / b * 100:.0f} %)' for i, b, d, f in zip(p, box, dev, fits) if not f]
+    return ok, (f"model {sides} mm vs maker {' × '.join(f'{b:g}' for b in box)} mm: {sum(fits)} of {len(box)} sides within {tol * 100:g} %"
+                + (f' or {abs_mm:g} mm' if abs_mm else '') + (f"; differs: {', '.join(off)}" if off else ''))
+
+
+def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None, live_text=db_text) -> tuple[bool, str]:
     """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
     if not spec:
         return False, 'no maker figure to compare with (size_check missing): not publishable'
+    slug = m.get('robot') or m['slug']
+    if spec.get('text') is not None:   # sizes read from a dimension text: the same text must still be on the page
+        now = live_text(slug, spec['spec'])
+        if now is not None and now != spec['text']:
+            return False, f"catalog size '{spec['text']}' differs from the live {spec['spec']} '{now}'"
+    if spec.get('measure') == 'box':
+        res = [(*box_fit([x * 1000 for x in m['size_m']], b['mm']), b.get('note', '')) for b in spec['boxes']]
+        ok, detail, note = next((r for r in res if r[0]), res[0])
+        return ok, f"{detail} ({spec.get('spec', 'catalog')}{'; ' + note if note else ''})"
     fig = float(spec['figure_mm'])
-    if spec.get('spec'):
-        now = live(m.get('robot') or m['slug'], spec['spec'])
+    if spec.get('spec') and spec.get('text') is None:
+        now = live(slug, spec['spec'])
         if now is not None:
             now *= {'cm': 10, 'm': 1000}.get(str(spec['spec']).rsplit('_', 1)[-1], 1)
         if now is not None and abs(now - fig) > 1e-6 * max(fig, 1):
@@ -168,9 +207,10 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
         return _arm_check(m, spec, fig, verts, zero)
     got = _model_mm(m, spec, verts)
     tol = float(spec.get('tol', TOLERANCE))
-    off = abs(got - fig) / fig
+    top = float(spec.get('figure_max_mm') or fig)   # an adjustable height: anywhere in the printed range
+    off = 0.0 if fig <= got <= top else min(abs(got - fig) / fig, abs(got - top) / top)
     return off <= tol, (f"model {got:.1f} mm ({spec.get('measure', 'max')}{'; ' + spec['how'] if spec.get('how') else ''}) "
-                        f"vs maker figure {fig:g} mm ({spec.get('spec', 'catalog')}): {off * 100:.1f} % (limit {tol * 100:g} %)")
+                        f"vs maker figure {fig:g}{f' to {top:g}' if top != fig else ''} mm ({spec.get('spec', 'catalog')}): {off * 100:.1f} % (limit {tol * 100:g} %)")
 
 
 def _arm_check(m: dict, spec: dict, fig: float, verts, zero=None) -> tuple[bool, str]:

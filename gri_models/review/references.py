@@ -241,7 +241,11 @@ def maker_pages(robot: dict, extra: list[str] | None = None) -> list[str]:
     if robot.get('image_source_url') and robot['image_source_url'] not in pages:
         pages.append(robot['image_source_url'])
     if robot.get('id'):
-        rows = rest('GET', f"robot_specs?select=sources(url)&robot_id=eq.{robot['id']}&is_current=eq.true")
+        # the pages the confirmed figures were read from name exactly this model: most used first
+        from collections import Counter
+        read = Counter(r['source_url'] for r in rest('GET', f"claim_review_approved?select=source_url&robot_id=eq.{robot['id']}") or [] if r.get('source_url'))
+        rows = [{'sources': {'url': u}} for u, _ in read.most_common()]
+        rows += rest('GET', f"robot_specs?select=sources(url)&robot_id=eq.{robot['id']}&is_current=eq.true")
         for r in rows:
             u = (r.get('sources') or {}).get('url')
             if u and u not in pages and (not dom or dom in u.lower()) and not u.lower().endswith('.pdf'):

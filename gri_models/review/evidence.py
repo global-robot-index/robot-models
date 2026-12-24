@@ -223,8 +223,8 @@ def robot_row(slug: str) -> dict:
 
 
 def specs(robot_id: str) -> list[dict]:
-    rows = rest('GET', f'robot_specs?select=field_key,value_num,value_max,value_text,unit,grade&robot_id=eq.{robot_id}&is_current=eq.true')
-    return [{k: v for k, v in r.items() if v is not None} for r in rows]
+    from ..sources.figures import as_specs
+    return as_specs(robot_id)
 
 
 def model_names(entry: dict) -> dict:

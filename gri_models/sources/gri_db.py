@@ -59,6 +59,6 @@ def robot_by_slug(slug: str) -> dict | None:
 
 def height_spec(robot_id: str) -> float | None:
     """Height in metres from the GRI specs, used to sanity-check model scale."""
-    rows = rest('GET', f'robot_specs?select=field_key,value_num,unit&robot_id=eq.{robot_id}&field_key=eq.height_cm')
-    v = next((r['value_num'] for r in rows if r.get('value_num')), None)
-    return v / 100 if v else None
+    from .figures import figures
+    v = (figures([robot_id]).get(robot_id, {}).get('height_cm') or {}).get('num')
+    return float(v) / 100 if v else None
