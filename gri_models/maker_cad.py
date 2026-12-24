@@ -93,11 +93,30 @@ def is_maker_cad(manifest: dict) -> bool:
 
 # ---- size against the maker's figure ---------------------------------------------------------
 
-def _model_mm(m: dict, spec: dict) -> float:
+def _model_mm(m: dict, spec: dict, verts=None) -> float:
     w, d, h = (x * 1000 for x in m['size_m'])
     how = spec.get('measure', 'max')
     if how == 'value':
         return float(spec['value_mm'])
+    if how == 'reach':
+        # farthest point of the model from a joint pivot (default: the second joint, the shoulder), in the
+        # model's own pose; the pose must be the stretched one for this to equal the maker's reach.
+        import numpy as np
+        if verts is None:
+            raise ValueError("measure 'reach' needs the model vertices")
+        p = np.asarray(m['joints'][int(spec.get('pivot', 1))]['origin'], float)
+        v = np.asarray(verts, float)
+        return float(np.linalg.norm(v - p, axis=1).max() * 1000) + float(spec.get('plus_mm', 0))
+    if how == 'radial':
+        # horizontal distance from the base (first joint) axis to the farthest point, arm stretched at zero pose
+        import numpy as np
+        if verts is None:
+            raise ValueError("measure 'radial' needs the model vertices")
+        p = np.asarray(m['joints'][int(spec.get('pivot', 0))]['origin'], float)
+        v = np.asarray(verts, float)
+        return float(np.hypot(v[:, 0] - p[0], v[:, 2] - p[2]).max() * 1000) + float(spec.get('plus_mm', 0))
+    if how == 'diameter':
+        return sorted((w, d, h))[1]   # a cylinder has two equal sides (its diameter): the middle one
     return {'height': h, 'width': w, 'depth': d, 'max': max(w, d, h), 'xz_max': max(w, d)}[how]
 
 
@@ -112,16 +131,18 @@ def db_figure(robot_slug: str, field: str) -> float | None:
         return None
 
 
-def size_check(m: dict, spec: dict | None, live=db_figure) -> tuple[bool, str]:
+def size_check(m: dict, spec: dict | None, live=db_figure, verts=None) -> tuple[bool, str]:
     """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
     if not spec:
         return False, 'no maker figure to compare with (size_check missing): not publishable'
     fig = float(spec['figure_mm'])
     if spec.get('spec'):
         now = live(m.get('robot') or m['slug'], spec['spec'])
+        if now is not None:
+            now *= {'cm': 10, 'm': 1000}.get(str(spec['spec']).rsplit('_', 1)[-1], 1)
         if now is not None and abs(now - fig) > 1e-6 * max(fig, 1):
             return False, f"catalog figure {fig:g} mm differs from the live database {spec['spec']} = {now:g}"
-    got = _model_mm(m, spec)
+    got = _model_mm(m, spec, verts)
     tol = float(spec.get('tol', TOLERANCE))
     off = abs(got - fig) / fig
     return off <= tol, (f"model {got:.1f} mm ({spec.get('measure', 'max')}{'; ' + spec['how'] if spec.get('how') else ''}) "

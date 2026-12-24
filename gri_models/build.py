@@ -382,7 +382,7 @@ def build(entry: dict, render: bool = True) -> dict:
         'bodies': bodies, 'parts': parts, 'joints': joints,
         'source': src_name if mc else f'{src_name} / {folder}', 'source_url': entry['source_page'] if mc else res.page_url,
         'license': (f"{entry['maker']}'s own public CAD file; no licence stated by the maker; not offered as open data" if mc else f'{spdx or "unknown"}: {attribution}'),
-        'provenance': {'repository': entry['source_page'] if mc else res.repo_url, 'commit': sha[:12] if mc else res.commit, 'file': str(res.path.relative_to(res.repo_dir)) if res.repo_dir in res.path.parents else res.path.name,
+        'provenance': {'repository': entry['source_page'] if mc else res.repo_url, 'commit': (res.commit or sha[:12]) if mc else res.commit, 'file': str(res.path.relative_to(res.repo_dir)) if res.repo_dir in res.path.parents else res.path.name,
                        'format': res.fmt, 'author': entry.get('author', ''), 'origin': 'maker-cad' if mc else entry.get('origin', 'lab'),
                        'converted': {'tool': f'gri-models {__version__}', 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())},
                        'ai': {'used': False}, 'import_notes': ir.notes[:20],
@@ -395,7 +395,8 @@ def build(entry: dict, render: bool = True) -> dict:
         # known differences from the real product, shown to visitors next to the viewer
         'limitations': list(entry.get('limits', [])),
     }
-    manifest['verification'] = validate.run(manifest, glb, opts, gri_height(entry['gri']))
+    vopts = {**opts, '_verts': np.concatenate([v for v, _, _ in meshes.values()])} if mc else opts
+    manifest['verification'] = validate.run(manifest, glb, vopts, gri_height(entry['gri']))
     if corresponding_source:
         manifest['corresponding_source'] = corresponding_source
         manifest['corresponding_source_verification'] = source_verification
