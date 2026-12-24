@@ -2237,6 +2237,19 @@ CATALOG += [
                  "'Walker TienKung is a full-size humanoid robot under UBTECH.'",
                  'urdf/tiangong2.0_pro_with_hands.urdf at the same commit: 54 revolute joints, 12 of them with a <mimic> '
                  'element (coupled finger joints), so 42 independently driven joints; links sum to about 69 kg.']),
+    # UBTECH (WalkerS2-Model, OpenAtom Open Hardware Licence 1.0, (c) 2026 UBT). The README says the files are for
+    # the Walker S2 EDU explorer edition; the folder walker_s2_urdf_with_hand3 carries the third-generation
+    # dexterous hands (50 revolute joints). The listing photo showed Cruzr S2 (GRI#18 photo check); the view is
+    # compared with the maker's own picture of Walker S2.
+    dict(gri='ubtech-walker-s2', cat='humanoid',
+         src='git:https://github.com/UBTECH-Robot/WalkerS2-Model@ca2ab983363d52a5e22ddf3a4d979ceaa675c374:walker_s2_urdf_with_hand3/walker_s2.urdf',
+         variant='Walker S2 with third-generation dexterous hands (UBTECH model file "walker_s2_urdf_with_hand3")',
+         author='UBTECH (WalkerS2-Model)', origin='maker',
+         limits=(dict(en="The maker publishes this file for the Walker S2 EDU explorer edition; it has 50 revolute joints including the dexterous hands. Industrial configurations may differ.",
+                      zh='厂商将该文件标注为适用于Walker S2 EDU探索者版，含灵巧手共50个旋转关节。工业版配置可能不同。'),),
+         claims=['https://raw.githubusercontent.com/UBTECH-Robot/WalkerS2-Model/ca2ab983363d52a5e22ddf3a4d979ceaa675c374/README.md: '
+                 "'该模型文件适用于 Walker S2 EDU 探索者' (this model file is for the Walker S2 EDU explorer) and the folder "
+                 "'walker_s2_urdf_with_hand3/  # 带 3 代灵巧手的 URDF'; the file has 50 revolute joints."]),
     # Leju Robotics (kuavo-ros-opensource, MIT). The model readme groups biped5x as the 5th-generation humanoid
     # and lists biped_s200053 / biped_s200055 as the 53 / 55 bodies with the two-finger gripper (二指夹爪);
     # Leju's KUAVO 5 Advanced Edition manual: 29 DoF without end effectors (head 2, arms 7x2, legs 6x2,
@@ -3070,11 +3083,13 @@ CATALOG.append(dict(
     declared_license=dict(spdx='Apache-2.0', holder='Botyard Intelligence (no copyright year stated)', where=[
         'Email from sales@botyard.ai to Global Robot Index, 24 Dec 2026 12:58 HKT, answering whether the URDF may be '
         'converted into an interactive 3D view, credited to Botyard and free to view and download: '
-        '"Yes, the urdf files can be converted, we can follow Apache 2.0 license."']),
-    opts=dict(parts={r'^(fabase|falink1|pmbase)$': 'forearm', r'^palm$': 'palm', r'^th': 'thumb', r'^ff': 'index finger',
-                     r'^mf': 'middle finger', r'^rf': 'ring finger', r'^lf': 'little finger'}),
-    limits=[dict(en="The maker's file shows the right forearm and hand of the Gaoshan S1 only, not the whole robot. Four finger joints follow another joint (coupled), so 22 joints move but 18 are driven.",
-                 zh='厂商文件仅包含高山S1的右前臂和右手，不含整台机器人。四个手指关节随另一关节联动，因此共22个关节运动、18个为主动驱动。')],
+        '"Yes, the urdf files can be converted, we can follow Apache 2.0 license."',
+        "The maker supplied the URDF and its 24 STL mesh files together in one package (s1_dexhand_urdf.zip) for this conversion; the URDF cannot be shown without them."]),
+    opts=dict(parts={r'^(fabase|falink1|pmbase)$': 'forearm', r'^palm$': 'palm', r'^th': 'thumb', r'^ff': 'finger ff',
+                     r'^mf': 'finger mf', r'^rf': 'finger rf', r'^lf': 'finger lf'},
+              part_colours={r'^(fabase|falink1|pmbase)$': (0.62, 0.63, 0.66, 1.0)}),
+    limits=[dict(en="The maker's file contains the right forearm and hand of the Gaoshan S1. Finger parts are named after the maker's links (ff, mf, rf, lf); on this model lf is next to the thumb. Four finger joints follow another joint (coupled), so 22 joints move but 18 are driven. The forearm is shown in one grey colour.",
+                 zh='厂商文件包含高山S1的右前臂和右手。手指部件按厂商的连杆名称命名（ff、mf、rf、lf），在本模型中lf靠近拇指。四个手指关节随另一关节联动，因此共22个关节运动、18个为主动驱动。前臂以单一灰色显示。')],
 ))
 
 
