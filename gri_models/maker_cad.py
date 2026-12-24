@@ -101,6 +101,18 @@ def _arm_sum(m: dict) -> float:
     return float((np.linalg.norm(o[2] - o[1]) + np.linalg.norm(o[3] - o[2]) + np.linalg.norm(o[5] - o[4])) * 1000)
 
 
+def _arm_plane(joints: list) -> float:
+    """Elephant Robotics' definition of reach, in mm: joint 2 to 3, plus joint 3 to 4 measured in the arm plane (the part of the
+    offset that is not along the elbow axis), plus the length of the origin of joint 5 (joint 4 to 5). Needs the zero-pose joints."""
+    import numpy as np
+    o = [np.asarray(j['origin'], float) for j in joints[:6]]
+    a = np.asarray(joints[2]['axis'], float)
+    a = a / np.linalg.norm(a)
+    v = o[3] - o[2]
+    planar = np.linalg.norm(v - np.dot(v, a) * a)
+    return float((np.linalg.norm(o[2] - o[1]) + planar + np.linalg.norm(o[4] - o[3])) * 1000)
+
+
 def _model_mm(m: dict, spec: dict, verts=None) -> float:
     w, d, h = (x * 1000 for x in m['size_m'])
     how = spec.get('measure', 'max')
@@ -141,7 +153,7 @@ def db_figure(robot_slug: str, field: str) -> float | None:
         return None
 
 
-def size_check(m: dict, spec: dict | None, live=db_figure, verts=None) -> tuple[bool, str]:
+def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None) -> tuple[bool, str]:
     """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
     if not spec:
         return False, 'no maker figure to compare with (size_check missing): not publishable'
@@ -153,7 +165,7 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None) -> tuple[
         if now is not None and abs(now - fig) > 1e-6 * max(fig, 1):
             return False, f"catalog figure {fig:g} mm differs from the live database {spec['spec']} = {now:g}"
     if spec.get('measure') == 'arm_sum':
-        return _arm_check(m, spec, fig, verts)
+        return _arm_check(m, spec, fig, verts, zero)
     got = _model_mm(m, spec, verts)
     tol = float(spec.get('tol', TOLERANCE))
     off = abs(got - fig) / fig
@@ -161,13 +173,15 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None) -> tuple[
                         f"vs maker figure {fig:g} mm ({spec.get('spec', 'catalog')}): {off * 100:.1f} % (limit {tol * 100:g} %)")
 
 
-def _arm_check(m: dict, spec: dict, fig: float, verts) -> tuple[bool, str]:
+def _arm_check(m: dict, spec: dict, fig: float, verts, zero=None) -> tuple[bool, str]:
     """Six-axis arms: both distances are computed (flange centre as for any reach, and upper arm + forearm + joint 5 to 6).
     Passes when one fits within 1 % AND that definition is proven by at least two models of the maker (spec 'fits': slugs)
     or by the maker's drawing / DH table (spec 'drawing'). The evidence names the definition used."""
-    arm = _arm_sum(m)
     tol = float(spec.get('tol', 0.01))
-    rows = {'arm sum (upper arm + forearm + joint 5 to 6)': arm}
+    if spec.get('definition') == 'arm_plane':
+        rows = {'arm plane (joint 2 to 3 + joint 3 to 4 in the arm plane + origin of joint 5)': _arm_plane(zero or m['joints'])}
+    else:
+        rows = {'arm sum (upper arm + forearm + joint 5 to 6)': _arm_sum(m)}
     if not spec.get('posed'):   # the flange distance only means something in the stretched zero pose
         rows = {'flange centre': _model_mm(m, {**spec, 'measure': 'reach'}, verts), **rows}
     fit = [k for k, v in rows.items() if abs(v - fig) / fig <= tol]

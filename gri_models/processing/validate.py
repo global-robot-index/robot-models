@@ -62,7 +62,7 @@ def run(m: dict, glb: Path, opts: dict, gri_height_m: float | None = None) -> di
         add('height-vs-spec', 0.75 < r < 1.3, f'model {h} m vs GRI spec {gri_height_m} m', level='warn')
     if m.get('access'):  # class "built from the maker's public CAD file": a maker figure must confirm the size
         from ..maker_cad import size_check
-        ok, detail = size_check(m, opts.get('size_check'), verts=opts.get('_verts'))
+        ok, detail = size_check(m, opts.get('size_check'), verts=opts.get('_verts'), zero=opts.get('_zero_joints'))
         add('size-vs-maker', ok, detail)
     status = 'auto-checked' if all(c['ok'] for c in checks if c['level'] == 'block') else 'failed'
     return {'status': status, 'checks': checks, 'reviewed_by': None, 'reviewed_at': None}

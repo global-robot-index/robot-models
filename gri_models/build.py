@@ -396,6 +396,11 @@ def build(entry: dict, render: bool = True) -> dict:
         'limitations': list(entry.get('limits', [])),
     }
     vopts = {**opts, '_verts': np.concatenate([v for v, _, _ in meshes.values()])} if mc else opts
+    if mc and opts.get('cfg') and (opts.get('size_check') or {}).get('definition'):
+        # the maker's reach definition is read on the zero pose, whatever pose the view is shown in
+        nz = normalize.normalize(load_ir(res, {**opts, 'cfg': None}), upright=opts.get('upright', False),
+                                 yaw_deg=opts.get('yaw_deg', 0.0), scale=opts.get('scale', 1.0))
+        vopts['_zero_joints'] = [{'name': j['name'], 'origin': r4(j['origin']), 'axis': r4(j['axis'])} for j in nz['joints']]
     manifest['verification'] = validate.run(manifest, glb, vopts, gri_height(entry['gri']))
     if corresponding_source:
         manifest['corresponding_source'] = corresponding_source
