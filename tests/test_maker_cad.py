@@ -123,3 +123,19 @@ def test_arm_sum_is_pose_independent_and_posed_skips_flange():
     ok1, d1 = mc.size_check(straight, spec, live=lambda *a: None)
     ok2, d2 = mc.size_check(bent, spec, live=lambda *a: None)
     assert ok1 and ok2 and 'flange centre' not in d2
+
+
+def test_collada_dangling_material_does_not_drop_geometry(tmp_path):
+    import numpy as np
+    from gri_models.importers import urdf
+    dae = '''<?xml version="1.0"?><COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+<asset><unit meter="0.001" name="millimeters"/><up_axis>Z_UP</up_axis></asset>
+<library_geometries><geometry id="g"><mesh><source id="p"><float_array id="pa" count="9">0 0 0 1 0 0 0 1 0</float_array>
+<technique_common><accessor source="#pa" count="3" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+<vertices id="v"><input semantic="POSITION" source="#p"/></vertices><triangles count="1"><input semantic="VERTEX" source="#v" offset="0"/><p>0 1 2</p></triangles></mesh></geometry></library_geometries>
+<library_visual_scenes><visual_scene id="s"><node id="n"><instance_geometry url="#g"><bind_material><technique_common><instance_material symbol="m" target="#missing"/></technique_common></bind_material></instance_geometry></node></visual_scene></library_visual_scenes>
+<scene><instance_visual_scene url="#s"/></scene></COLLADA>'''
+    f = tmp_path / 'a.dae'
+    f.write_text(dae)
+    scene, unit = urdf._load_collada(f)
+    assert unit == 0.001 and sum(len(g.faces) for g in scene.geometry.values()) == 1

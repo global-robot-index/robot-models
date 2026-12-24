@@ -49,8 +49,25 @@ def _load_collada(path: Path):
     if units:
         units[0].set('meter', '1')
         units[0].set('name', 'meter')
-    loaded = trimesh.load(BytesIO(etree.tostring(root)), file_type='dae', force=None,
-                          resolver=trimesh.resolvers.FilePathResolver(path))
+    def read():
+        return trimesh.load(BytesIO(etree.tostring(root)), file_type='dae', force=None,
+                            resolver=trimesh.resolvers.FilePathResolver(path))
+    loaded = read()
+    if isinstance(loaded, trimesh.Scene) and not len(loaded.geometry) and root.findall('.//' + tag('geometry')):
+        # trimesh silently drops a whole geometry whose bind_material points at a material the file does not define
+        # (seen in myCobot 280 Pi joint5.dae); geometry is unchanged, only that dangling colour reference is removed
+        defined = {m.get('id') for m in root.iter(tag('material'))}
+        dropped = 0
+        for im in list(root.iter(tag('instance_material'))):
+            if (im.get('target') or '').lstrip('#') not in defined:
+                bm = im.getparent().getparent()
+                if bm is not None and bm.tag == tag('bind_material') and bm.getparent() is not None:
+                    bm.getparent().remove(bm)
+                    dropped += 1
+        if dropped:
+            loaded = read()
+        if not len(loaded.geometry):
+            raise ValueError('COLLADA geometry could not be read')
     return loaded, unit
 
 
@@ -291,6 +308,9 @@ def load(path: str | Path, mesh_dir: str | Path | None = None, cfg: dict | None 
 
     joints = []
     for j in u.robot.joints:
+        if j.type == 'floating':  # places the base in the world (simulation convention); it is not a joint of the robot
+            notes.append(f'floating joint {j.name} ({j.parent} -> {j.child}) is the base pose in the world, not a robot joint: not counted')
+            continue
         Tc = T[j.child]
         ax = np.asarray(j.axis if j.axis is not None else [1, 0, 0], float)
         ax = Tc[:3, :3] @ ax
