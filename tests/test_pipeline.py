@@ -156,7 +156,7 @@ def test_built_packages_follow_schema():
         assert all(n in nodes for part in m['parts'] for n in part['nodes'])
         assert all(n in nodes for j in m['joints'] for n in j['moves'])
         assert m['provenance']['ai']['used'] is False or m['fidelity']['level'] <= 2
-        assert m['license_info']['status'] in ('allowed', 'share-alike', 'review', 'blocked')
+        assert m['license_info']['status'] in ('allowed', 'share-alike', 'review', 'blocked', 'maker-cad')
         assert m['explode_note']
 
 
