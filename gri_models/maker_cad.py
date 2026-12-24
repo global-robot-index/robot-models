@@ -94,6 +94,13 @@ def is_maker_cad(manifest: dict) -> bool:
 
 # ---- size against the maker's figure ---------------------------------------------------------
 
+def _arm_sum(m: dict) -> float:
+    """Published reach of a six-axis arm as the makers' files give it: upper arm + forearm + joint 5 to joint 6, in mm."""
+    import numpy as np
+    o = [np.asarray(j['origin'], float) for j in m['joints'][:6]]
+    return float((np.linalg.norm(o[2] - o[1]) + np.linalg.norm(o[3] - o[2]) + np.linalg.norm(o[5] - o[4])) * 1000)
+
+
 def _model_mm(m: dict, spec: dict, verts=None) -> float:
     w, d, h = (x * 1000 for x in m['size_m'])
     how = spec.get('measure', 'max')
@@ -116,6 +123,8 @@ def _model_mm(m: dict, spec: dict, verts=None) -> float:
         p = np.asarray(m['joints'][int(spec.get('pivot', 0))]['origin'], float)
         v = np.asarray(verts, float)
         return float(np.hypot(v[:, 0] - p[0], v[:, 2] - p[2]).max() * 1000) + float(spec.get('plus_mm', 0))
+    if how == 'arm_sum':
+        return _arm_sum(m)
     if how == 'diameter':
         return sorted((w, d, h))[1]   # a cylinder has two equal sides (its diameter): the middle one
     return {'height': h, 'width': w, 'depth': d, 'max': max(w, d, h), 'xz_max': max(w, d)}[how]
@@ -143,11 +152,31 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None) -> tuple[
             now *= {'cm': 10, 'm': 1000}.get(str(spec['spec']).rsplit('_', 1)[-1], 1)
         if now is not None and abs(now - fig) > 1e-6 * max(fig, 1):
             return False, f"catalog figure {fig:g} mm differs from the live database {spec['spec']} = {now:g}"
+    if spec.get('measure') == 'arm_sum':
+        return _arm_check(m, spec, fig, verts)
     got = _model_mm(m, spec, verts)
     tol = float(spec.get('tol', TOLERANCE))
     off = abs(got - fig) / fig
     return off <= tol, (f"model {got:.1f} mm ({spec.get('measure', 'max')}{'; ' + spec['how'] if spec.get('how') else ''}) "
                         f"vs maker figure {fig:g} mm ({spec.get('spec', 'catalog')}): {off * 100:.1f} % (limit {tol * 100:g} %)")
+
+
+def _arm_check(m: dict, spec: dict, fig: float, verts) -> tuple[bool, str]:
+    """Six-axis arms: both distances are computed (flange centre as for any reach, and upper arm + forearm + joint 5 to 6).
+    Passes when one fits within 1 % AND that definition is proven by at least two models of the maker (spec 'fits': slugs)
+    or by the maker's drawing / DH table (spec 'drawing'). The evidence names the definition used."""
+    flange = _model_mm(m, {**spec, 'measure': 'reach'}, verts)
+    arm = _arm_sum(m)
+    tol = float(spec.get('tol', 0.01))
+    rows = {'flange centre': flange, 'arm sum (upper arm + forearm + joint 5 to 6)': arm}
+    fit = [k for k, v in rows.items() if abs(v - fig) / fig <= tol]
+    proof = len(set(spec.get('fits') or [])) >= 2 or bool(spec.get('drawing'))
+    detail = '; '.join(f'{k} {v:.1f} mm ({abs(v - fig) / fig * 100:.1f} %)' for k, v in rows.items())
+    if fit and proof:
+        return True, (f"model {detail} vs maker figure {fig:g} mm ({spec.get('spec', 'catalog')}); definition used: {fit[0]}, limit {tol * 100:g} %, "
+                      f"shown on {', '.join(spec['fits']) if spec.get('fits') else 'the maker drawing: ' + str(spec['drawing'])}")
+    return False, (f"model {detail} vs maker figure {fig:g} mm ({spec.get('spec', 'catalog')}): "
+                   + ('no definition within ' + f'{tol * 100:g} %' if not fit else 'definition not proven by two models of the maker or a drawing'))
 
 
 # ---- approval and takedown ------------------------------------------------------------------
