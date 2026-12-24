@@ -4,14 +4,51 @@ The painter's algorithm drew long thin triangles in the wrong order (slivers acr
 fingers cut by the body behind them) and reviewers rightly took that for broken meshes. Here every
 pixel keeps the nearest surface. Small triangles are sampled on a barycentric grid finer than a
 pixel; large ones are filled pixel by pixel inside their bounding box.
+
+raster_fast.c does the same in compiled code (seconds instead of minutes for one review packet). It is
+built once with the system compiler into the user cache; GRI_RASTER=numpy or a missing compiler falls
+back to numpy. tests/test_raster.py compares the two.
 """
 from __future__ import annotations
+
+import ctypes
+import hashlib
+import os
+import subprocess
+import tempfile
+from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
 
 STEP = 0.6          # max sample spacing along an edge, pixels
 BIG = 24.0          # triangles with a longer edge (px) are filled per pixel
 CHUNK = 6_000_000   # samples per batch
+
+
+@lru_cache(maxsize=1)
+def _compiled():
+    """The compiled rasteriser, or None. The file name carries the source hash, so an edit rebuilds it."""
+    if os.environ.get('GRI_RASTER') == 'numpy':
+        return None
+    src = Path(__file__).with_name('raster_fast.c')
+    try:
+        lib = Path.home() / '.cache' / 'gri-models' / f'raster-{hashlib.sha256(src.read_bytes()).hexdigest()[:16]}.so'
+        if not lib.exists():
+            lib.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.TemporaryDirectory(dir=lib.parent) as d:
+                tmp = Path(d) / 'raster.so'
+                subprocess.run(['cc', '-O3', '-ffp-contract=off', '-shared', '-fPIC', '-o', str(tmp), str(src), '-lm'],
+                               check=True, capture_output=True, timeout=300)
+                os.replace(tmp, lib)
+        fn = ctypes.CDLL(str(lib)).gri_zbuffer
+    except (OSError, subprocess.SubprocessError, AttributeError):
+        return None
+    f8 = np.ctypeslib.ndpointer(np.float64, flags='C_CONTIGUOUS')
+    fn.argtypes = [f8, f8, f8, ctypes.c_int64, ctypes.c_int64, ctypes.c_int64, ctypes.c_double, ctypes.c_double, f8,
+                   np.ctypeslib.ndpointer(np.int64, flags='C_CONTIGUOUS')]
+    fn.restype = None
+    return fn
 
 
 def _grid(k: int) -> np.ndarray:
@@ -26,6 +63,14 @@ def zbuffer(px: np.ndarray, py: np.ndarray, pz: np.ndarray, rgb: np.ndarray, W: 
     """px, py, pz: (n, 3) pixel x, pixel y (row, top = 0) and depth (larger = nearer) per vertex;
     rgb: (n, 3) float colour per triangle. Returns an (H, W, 3) float image, plus an (H, W) bool
     mask of covered pixels when with_mask is set."""
+    fn = _compiled()
+    if fn:
+        zb, tb = np.empty(H * W), np.full(H * W, -1, np.int64)
+        fn(*(np.ascontiguousarray(a, np.float64) for a in (px, py, pz)), len(px), W, H, STEP, BIG, zb, tb)
+        img, hit = np.empty((H * W, 3)), tb >= 0
+        img[:] = bg
+        img[hit] = rgb[tb[hit]]
+        return (img.reshape(H, W, 3), hit.reshape(H, W)) if with_mask else img.reshape(H, W, 3)
     flat_all, z_all, t_all = [], [], []
     inside = (px.max(1) >= 0) & (px.min(1) < W) & (py.max(1) >= 0) & (py.min(1) < H)
     e = np.stack([np.hypot(px[:, 1] - px[:, 0], py[:, 1] - py[:, 0]),
