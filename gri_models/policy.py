@@ -18,11 +18,18 @@ REVIEW = {'GPL-2.0', 'GPL-3.0', 'LGPL-2.1', 'LGPL-3.0', 'NASA-1.3',
           'Universal Robots Terms for Graphical Documentation'}  # needs a human reading of the terms
 
 
+# Class "built from the maker's public CAD file" (GRI decision of 24 Dec 2026, data/DECISIONS.md): the maker's own
+# public file, no licence stated, shown with credit and a source link. Never CC BY, never offered for download.
+MAKER_CAD = 'LicenseRef-Maker-Public-CAD'
+
+
 def license_status(spdx: str | None) -> str:
-    """'allowed' | 'share-alike' | 'review' | 'blocked'."""
+    """'allowed' | 'share-alike' | 'maker-cad' | 'review' | 'blocked'."""
     if not spdx:
         return 'review'
     s = spdx.strip()
+    if s == MAKER_CAD:
+        return 'maker-cad'
     if s in ALLOWED:
         return 'allowed'
     if s in SHARE_ALIKE:

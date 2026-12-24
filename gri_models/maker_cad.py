@@ -1,0 +1,274 @@
+"""Class "built from the maker's public CAD file" (GRI decision of 24 Dec 2026, data/DECISIONS.md).
+
+A 3D view built from a file the maker itself published (its own site or account) goes live without a
+licence file: it names the maker and links to the source, then the maker is shown it and may say no.
+What makes it a different class from the open-licence models:
+
+  * credit and source link on the page, never "CC BY", never a download, never open data
+    (manifest.access.no_download, provenance.origin == 'maker-cad', licence LicenseRef-Maker-Public-CAD);
+  * the package, review files and catalog entry stay out of the public GitHub repository
+    (untracked: catalog_private.py, robots/<key>/, review/<key>/ listed in .git/info/exclude);
+  * publication is explicit (`approve`), never automatic; entries held by a written promise are never
+    approved without a yes from the maker or from Julien;
+  * one command takes a view down: `python -m gri_models.maker_cad takedown <listing-slug>`.
+
+Never published at all (rights status 'blocked'): files whose own text forbids commercial use or changes,
+files marked confidential, models drawn by independent artists (the maker cannot allow those).
+
+    python -m gri_models.maker_cad status
+    python -m gri_models.maker_cad approve <key>... --by julien|director|maker --note "..."
+    python -m gri_models.maker_cad takedown <listing-slug> --reason "maker said no" [--dry]
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+HOME = Path.home() / '.local' / 'share' / 'gri-models' / 'maker-cad'
+APPROVED = HOME / 'approved.json'
+TAKEDOWNS = HOME / 'takedowns.jsonl'
+TOLERANCE = 0.03
+
+ARTIST_SITES = re.compile(r'grabcad|sketchfab|cgtrader|thingiverse|turbosquid|printables|myminifactory|traceparts|3dcontentcentral|free3d|blenderkit|polyhaven', re.I)
+FORBIDDEN = re.compile(r'non-?commercial|\bNC\b|no[- ]derivativ|\bND\b|confidential|proprietary|internal use only|do not (distribute|redistribute|publish)', re.I)
+REQUIRED = ('maker', 'source_page', 'source_file_url', 'retrieved', 'maker_licence')
+
+
+def rights_status(entry: dict, res=None) -> str:
+    """'maker-cad' when the file is the maker's own public file with nothing forbidding display; else 'blocked'."""
+    if any(not entry.get(k) for k in REQUIRED):
+        return 'blocked'
+    if entry.get('private') or entry.get('independent_artist'):
+        return 'blocked'
+    if ARTIST_SITES.search(entry['source_page'] + ' ' + entry['source_file_url']):
+        return 'blocked'
+    if FORBIDDEN.search(str(entry['maker_licence'])):
+        return 'blocked'
+    return 'maker-cad'
+
+
+def notice(entry: dict, res) -> Path:
+    """The LICENSE file of the package: what the maker states (usually nothing) and what GRI does with the file."""
+    text = (f"Source: {entry['maker']}'s own public CAD file\n"
+            f"Page: {entry['source_page']}\nFile: {entry['source_file_url']}\nRetrieved: {entry['retrieved']}\n"
+            f"Licence or terms stated by the maker with the file: {entry['maker_licence']}\n\n"
+            "Global Robot Index shows a 3D view built from this file with credit to the maker and a link to the page above.\n"
+            "The view is not offered under an open licence, and the original file is not offered for download.\n"
+            "The maker can ask for the view to be changed or removed at any time (see data/DECISIONS.md, 24 Dec 2026).\n")
+    out = ROOT / 'cache' / 'licenses' / f"maker-cad-{hashlib.sha256(text.encode()).hexdigest()[:10]}.txt"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(text)
+    return out
+
+
+def access_record(entry: dict, res, sha: str) -> dict:
+    return {'class': 'maker-cad', 'maker': entry['maker'], 'source_page': entry['source_page'],
+            'source_file_url': entry['source_file_url'], 'retrieved': entry['retrieved'], 'sha256': sha,
+            'maker_licence': entry['maker_licence'], 'no_download': True, 'open_data': False,
+            **({'hold': entry['promise_hold']} if entry.get('promise_hold') else {})}
+
+
+def exclude_from_git(key: str) -> None:
+    """Keep the package and its review files out of the public repository (shared .git/info/exclude)."""
+    common = subprocess.run(['git', 'rev-parse', '--git-common-dir'], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    f = (ROOT / common if not Path(common).is_absolute() else Path(common)) / 'info' / 'exclude'
+    f.parent.mkdir(parents=True, exist_ok=True)
+    have = f.read_text().splitlines() if f.exists() else []
+    want = [f'/robots/{key}/', f'/review/{key}/', '/catalog_private.py']
+    add = [w for w in want if w not in have]
+    if add:
+        with f.open('a') as fh:
+            fh.write(('\n' if have and have[-1] else '') + '\n'.join(add) + '\n')
+
+
+def is_maker_cad(manifest: dict) -> bool:
+    return (manifest.get('provenance') or {}).get('origin') == 'maker-cad' or bool(manifest.get('access'))
+
+
+# ---- size against the maker's figure ---------------------------------------------------------
+
+def _model_mm(m: dict, spec: dict) -> float:
+    w, d, h = (x * 1000 for x in m['size_m'])
+    how = spec.get('measure', 'max')
+    if how == 'value':
+        return float(spec['value_mm'])
+    return {'height': h, 'width': w, 'depth': d, 'max': max(w, d, h), 'xz_max': max(w, d)}[how]
+
+
+def db_figure(robot_slug: str, field: str) -> float | None:
+    try:
+        from .sources import gri_db
+        r = gri_db.robot_by_slug(robot_slug)
+        rows = gri_db.rest('GET', f"robot_specs?select=value_num,unit&robot_id=eq.{r['id']}&field_key=eq.{field}&is_current=eq.true")
+        v = next((x['value_num'] for x in rows if x.get('value_num') is not None), None)
+        return float(v) if v is not None else None
+    except Exception:  # offline: the figure recorded in the catalog is used and flagged
+        return None
+
+
+def size_check(m: dict, spec: dict | None, live=db_figure) -> tuple[bool, str]:
+    """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
+    if not spec:
+        return False, 'no maker figure to compare with (size_check missing): not publishable'
+    fig = float(spec['figure_mm'])
+    if spec.get('spec'):
+        now = live(m.get('robot') or m['slug'], spec['spec'])
+        if now is not None and abs(now - fig) > 1e-6 * max(fig, 1):
+            return False, f"catalog figure {fig:g} mm differs from the live database {spec['spec']} = {now:g}"
+    got = _model_mm(m, spec)
+    tol = float(spec.get('tol', TOLERANCE))
+    off = abs(got - fig) / fig
+    return off <= tol, (f"model {got:.1f} mm ({spec.get('measure', 'max')}{'; ' + spec['how'] if spec.get('how') else ''}) "
+                        f"vs maker figure {fig:g} mm ({spec.get('spec', 'catalog')}): {off * 100:.1f} % (limit {tol * 100:g} %)")
+
+
+# ---- approval and takedown ------------------------------------------------------------------
+
+def _load(p: Path, default):
+    return json.loads(p.read_text()) if p.exists() else default
+
+
+def approvals() -> dict:
+    return _load(APPROVED, {})
+
+
+def takedowns() -> set[str]:
+    if not TAKEDOWNS.exists():
+        return set()
+    out = set()
+    for ln in TAKEDOWNS.read_text().splitlines():
+        if ln.strip():
+            r = json.loads(ln)
+            out.add(r['key'])
+    return out
+
+
+def approved(m: dict, key: str) -> tuple[bool, str]:
+    """May the gates release this maker-CAD package? Explicit approval, never taken down, and a promise hold
+    needs a yes from the maker or from Julien."""
+    if key in takedowns():
+        return False, 'taken down after the maker asked: never published again without a new decision'
+    a = approvals().get(key)
+    if not a:
+        return False, 'not approved for release (see approve)'
+    hold = (m.get('access') or {}).get('hold')
+    if hold and a.get('by') not in ('maker', 'julien'):
+        return False, f"held by written promise ({hold}): needs a yes from the maker or from Julien"
+    return True, f"approved by {a.get('by')} on {a.get('at')}"
+
+
+def approve(keys: list[str], by: str, note: str) -> None:
+    HOME.mkdir(parents=True, exist_ok=True)
+    cur = approvals()
+    for k in keys:
+        cur[k] = {'by': by, 'note': note, 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}
+    APPROVED.write_text(json.dumps(cur, indent=1))
+
+
+def keys_for(listing: str) -> list[str]:
+    sys.path.insert(0, str(ROOT))
+    from catalog import CATALOG
+    return [e.get('asset') or e['gri'] for e in CATALOG if e.get('access') == 'maker-cad' and listing in (e['gri'], e.get('asset'))]
+
+
+def takedown(listing: str, reason: str, dry: bool = False, withdraw=None, delete=None, now=None) -> list[dict]:
+    """Take every maker-CAD view of one listing down within minutes: hide it on the site, delete the stored
+    files, forbid republishing, and write the record. `withdraw`/`delete` are injectable for tests."""
+    keys = keys_for(listing)
+    if not keys:
+        raise SystemExit(f'{listing}: no maker-CAD view in the catalog (nothing taken down)')
+    if withdraw is None:
+        from .review import run
+
+        def withdraw(key):
+            r = run.service(run.SITE, key, 'withdraw', reason=reason)
+            run.service(run.SITE, 'site', 'refresh')
+            return r
+    if delete is None:
+        delete = delete_storage
+    out = []
+    for key in keys:
+        rec = {'key': key, 'listing': listing, 'reason': reason, 'at': (now or time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))}
+        if dry:
+            rec['dry'] = True
+        else:
+            rec['site'] = withdraw(key)
+            rec['storage'] = delete(key)
+            HOME.mkdir(parents=True, exist_ok=True)
+            with TAKEDOWNS.open('a') as f:
+                f.write(json.dumps(rec) + '\n')
+            cur = approvals()
+            cur.pop(key, None)
+            APPROVED.write_text(json.dumps(cur, indent=1))
+        out.append(rec)
+    return out
+
+
+def delete_storage(key: str) -> dict:
+    """Remove every stored file of the package (GLB versions, preview, front image) from the media bucket."""
+    from .publish import KEY, URL
+    import urllib.request
+    gone, failed = [], []
+    listing = json.loads(urllib.request.urlopen(urllib.request.Request(
+        f'{URL}/storage/v1/object/list/media', data=json.dumps({'prefix': 'models/', 'search': key, 'limit': 200}).encode(),
+        method='POST', headers={'Authorization': f'Bearer {KEY}', 'apikey': KEY, 'Content-Type': 'application/json'}), timeout=60).read())
+    names = [f"models/{x['name']}" for x in listing if x['name'].startswith(key)]
+    prev = json.loads(urllib.request.urlopen(urllib.request.Request(
+        f'{URL}/storage/v1/object/list/media', data=json.dumps({'prefix': 'models/previews/', 'search': key, 'limit': 200}).encode(),
+        method='POST', headers={'Authorization': f'Bearer {KEY}', 'apikey': KEY, 'Content-Type': 'application/json'}), timeout=60).read())
+    names += [f"models/previews/{x['name']}" for x in prev if x['name'].startswith(key)]
+    for n in names:
+        try:
+            urllib.request.urlopen(urllib.request.Request(f'{URL}/storage/v1/object/media/{n}', method='DELETE',
+                                                          headers={'Authorization': f'Bearer {KEY}', 'apikey': KEY}), timeout=60).read()
+            gone.append(n)
+        except Exception as x:  # noqa: BLE001
+            failed.append(f'{n}: {x}')
+    return {'deleted': gone, 'failed': failed}
+
+
+def status() -> None:
+    sys.path.insert(0, str(ROOT))
+    from catalog import CATALOG
+    ap, td = approvals(), takedowns()
+    for e in CATALOG:
+        if e.get('access') != 'maker-cad':
+            continue
+        key = e.get('asset') or e['gri']
+        built = (ROOT / 'robots' / key / 'manifest.json').exists()
+        print(f"{key}\tmaker={e['maker']}\tbuilt={built}\tapproved={ap.get(key, {}).get('by', '-')}\t"
+              f"{'TAKEN DOWN' if key in td else ''}\t{'HELD: ' + e['promise_hold'] if e.get('promise_hold') else ''}")
+
+
+def main(argv: list[str]) -> int:
+    if not argv:
+        print(__doc__)
+        return 1
+    cmd, rest = argv[0], argv[1:]
+    opt = lambda n, d=None: rest[rest.index(n) + 1] if n in rest else d  # noqa: E731
+    if cmd == 'status':
+        status()
+    elif cmd == 'approve':
+        keys = [a for a in rest if not a.startswith('--') and a not in (opt('--by'), opt('--note'))]
+        if opt('--by') not in ('julien', 'director', 'maker'):
+            raise SystemExit('--by julien|director|maker is required')
+        approve(keys, opt('--by'), opt('--note', ''))
+        print('approved:', ', '.join(keys))
+    elif cmd == 'takedown':
+        listing = next(a for a in rest if not a.startswith('--') and a != opt('--reason'))
+        for r in takedown(listing, opt('--reason', 'maker asked for removal'), dry='--dry' in rest):
+            print(json.dumps(r, ensure_ascii=False))
+    else:
+        print(__doc__)
+        return 1
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

@@ -9,6 +9,9 @@
 | review | GPL/LGPL, NASA, "UR Terms for Graphical Documentation", unknown, **no licence file** | build stops; a person decides (no licence = held until the owner gives written permission) |
 | blocked | anything NC (non-commercial), ND (no derivatives), proprietary | never hosted |
 
+Exception (24 Dec 2026): a file the maker itself published, with no licence stated, is built as a
+credit-and-link view, never as an open model: see `docs/maker-cad.md`.
+
 Mulan PSL v2 (AgiBot, 29 Nov 2026): permissive. Section 4 allows redistribution of the
 original or modified work provided a copy of the licence is kept and the copyright, patent,
 trademark and disclaimer statements are retained; section 3 grants no trademark rights; the

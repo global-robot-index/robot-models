@@ -1,0 +1,100 @@
+"""STEP importer: names, units, colours, and what is removed (fasteners, envelopes, enclosed parts)."""
+import numpy as np
+import pytest
+import trimesh
+
+from gri_models.importers import step
+
+
+def box(size, at=(0, 0, 0), rgba=None):
+    m = trimesh.creation.box(size)
+    m.apply_translation(at)
+    if rgba is not None:
+        m.visual = trimesh.visual.TextureVisuals(material=trimesh.visual.material.PBRMaterial(baseColorFactor=rgba))
+    return m
+
+
+def fake_tessellate(parts, tmp_path):
+    sc = trimesh.Scene()
+    for name, m in parts.items():
+        sc.add_geometry(m, node_name=name, geom_name=name)
+    out = tmp_path / 'fake.glb'
+    out.write_bytes(trimesh.exchange.gltf.export_glb(sc))
+    return lambda *a, **k: out
+
+
+def load(monkeypatch, tmp_path, parts, **kw):
+    monkeypatch.setattr(step, 'tessellate', fake_tessellate(parts, tmp_path))
+    f = tmp_path / 'x.step'
+    f.write_text('x')
+    return step.load(f, **kw)
+
+
+ROBOT = {
+    'Base': box((0.4, 0.4, 0.2), (0, 0, 0.1), [200, 30, 30, 255]),
+    'Link 1': box((0.15, 0.15, 0.5), (0, 0, 0.45)),
+    'Link 2': box((0.12, 0.12, 0.4), (0, 0, 0.9)),
+}
+
+
+def test_parts_names_and_colours(monkeypatch, tmp_path):
+    ir = load(monkeypatch, tmp_path, ROBOT, colours={'^Link': [0.1, 0.1, 0.1, 1.0]})
+    by = {b.name: b for b in ir.bodies}
+    assert set(by) == {'Base', 'Link 1', 'Link 2'} and not ir.joints and ir.source_format == 'step'
+    assert np.allclose(by['Base'].pieces[0].rgba[:3], [200 / 255, 30 / 255, 30 / 255], atol=0.01)
+    assert np.allclose(by['Link 1'].pieces[0].rgba, [0.1, 0.1, 0.1, 1.0])
+
+
+def test_unit_scale(monkeypatch, tmp_path):
+    ir = load(monkeypatch, tmp_path, ROBOT, unit_scale=0.001)
+    v = np.concatenate([p.v for b in ir.bodies for p in b.pieces])
+    assert np.ptp(v[:, 2]) == pytest.approx(1.1 * 0.001, rel=1e-3)
+
+
+def test_fasteners_and_envelopes_removed_by_name(monkeypatch, tmp_path):
+    parts = {**ROBOT, 'Screw M4x10': box((0.01, 0.01, 0.02), (0.2, 0, 0.1)), 'DIN912 bolt': box((0.01, 0.01, 0.02), (-0.2, 0, 0.1)),
+             'Work Envelope': box((2, 2, 2), (0, 0, 1))}
+    ir = load(monkeypatch, tmp_path, parts)
+    assert {b.name for b in ir.bodies} == {'Base', 'Link 1', 'Link 2'}
+    assert any('fastener' in n for n in ir.notes) and any('envelope' in n for n in ir.notes)
+
+
+def test_oversized_unnamed_body_is_an_envelope(monkeypatch, tmp_path):
+    ir = load(monkeypatch, tmp_path, {**ROBOT, 'NAUO10': box((3, 3, 3), (0, 0, 1))})
+    assert 'NAUO10' not in {b.name for b in ir.bodies}
+    assert any('oversized' in n for n in ir.notes)
+
+
+def test_enclosed_part_is_removed_and_keep_protects(monkeypatch, tmp_path):
+    parts = {'Shell': trimesh.creation.box((0.4, 0.4, 0.4)), 'Motor': box((0.1, 0.1, 0.1)), 'Arm': box((0.1, 0.1, 0.6), (0, 0, 0.5))}
+    ir = load(monkeypatch, tmp_path, parts, envelope_ratio=99)
+    assert 'Motor' not in {b.name for b in ir.bodies} and any('enclosed' in n for n in ir.notes)
+    ir = load(monkeypatch, tmp_path, parts, envelope_ratio=99, keep='Motor')
+    assert 'Motor' in {b.name for b in ir.bodies}
+
+
+def test_drop_rule_must_match(monkeypatch, tmp_path):
+    ir = load(monkeypatch, tmp_path, {**ROBOT, 'Cable guide': box((0.02, 0.02, 0.2), (0.3, 0, 0.5))},
+              drop=[{'match': 'cable', 'why': 'cable, not hardware'}])
+    assert 'Cable guide' not in {b.name for b in ir.bodies} and any('cable, not hardware' in n for n in ir.notes)
+    with pytest.raises(ValueError):
+        load(monkeypatch, tmp_path, ROBOT, drop=[{'match': 'nothing-like-this', 'why': 'x'}])
+
+
+def test_gbk_mojibake_names_are_repaired():
+    assert step.fix_name('底座'.encode('gbk').decode('latin-1')) == '底座'
+    assert step.fix_name('Base') == 'Base'
+
+
+def test_zip_member_is_extracted(tmp_path, monkeypatch):
+    import zipfile
+    monkeypatch.setattr(step, 'CACHE', tmp_path / 'cache')
+    z = tmp_path / 'a.zip'
+    with zipfile.ZipFile(z, 'w') as f:
+        f.writestr('doc/readme.txt', 'x')
+        f.writestr('cad/small.step', 'a')
+        f.writestr('cad/big.step', 'bbbb')
+    assert step.extract(z).read_text() == 'bbbb'
+    assert step.extract(z, 'small.step').read_text() == 'a'
+    with pytest.raises(FileNotFoundError):
+        step.extract(z, 'missing.step')

@@ -76,6 +76,12 @@ EVIDENCE_CRITERIA = {
 }
 
 
+LICENCE_RULE = ('Missing licence, non-commercial (NC), no-derivatives (ND) or "all rights reserved" terms are a FAIL for licence_permits_use. '
+                'Licences that only require attribution / notice preservation (Apache-2.0, BSD, MIT, CC-BY) are acceptable.')
+MC_RULE = ("This model is built from the maker's own public CAD file (facts.maker_cad): there is no licence file to judge and none is required. "
+           "Judge maker_source as described. Non-commercial, no-derivatives, confidential or independent-artist sources are a FAIL for maker_source.")
+
+
 def _criteria(c: dict) -> str:
     return '\n'.join(f'- "{k}": {v}' for k, v in c.items())
 
@@ -122,6 +128,17 @@ Reply with only this JSON:
 def evidence_prompt(key: str, facts: dict) -> str:
     criteria = dict(EVIDENCE_CRITERIA)
     source_instructions = ''
+    mc = bool(facts.get('maker_cad'))
+    if mc:
+        criteria.pop('licence_covers_asset')
+        criteria.pop('licence_permits_use')
+        criteria['maker_source'] = (
+            "Gate B (maker's own public file). facts.maker_cad names the file and the page where the maker itself published it. "
+            "Open facts.maker_cad.source_page yourself and confirm: (1) the page is the maker's own site or official account, "
+            "not an independent artist or third-party model site; (2) it offers this file for this exact product; (3) neither the page "
+            "nor the file says it is confidential, internal, non-commercial or no-changes. The maker stating no licence at all is NOT a "
+            "defect for this class (GRI credits the maker, links the source, never offers the file, and removes the view if the maker asks). "
+            "fail only on evidence of (1)-(3) being false; uncertain if the page cannot be opened.")
     if needs_source_review(facts):
         criteria['corresponding_source_complete'] = (
             'Gate B. Inspect the actual pinned archive contents: original selected URDF and ALL referenced '
@@ -167,8 +184,8 @@ Your fetch tool cannot read PDF files. When asset.configurator_assembly.source_d
 Evaluate each criterion with pass, fail or uncertain:
 {_criteria(criteria)}{source_instructions}
 
-Rules: a robot with a similar name but a different generation, size class or payload is a FAIL for identity (for example UR5 vs UR5e, ANYmal C vs ANYmal X, CR5 vs CR5A). Missing licence, non-commercial (NC), no-derivatives (ND) or "all rights reserved" terms are a FAIL for licence_permits_use. Licences that only require attribution / notice preservation (Apache-2.0, BSD, MIT, CC-BY) are acceptable.
-verdict = "fail" if identity or any licence criterion fails, or any criterion fails with a critical defect; "uncertain" if identity or licence cannot be established; otherwise "pass".
+Rules: a robot with a similar name but a different generation, size class or payload is a FAIL for identity (for example UR5 vs UR5e, ANYmal C vs ANYmal X, CR5 vs CR5A). {MC_RULE if mc else LICENCE_RULE}
+verdict = "fail" if identity or any licence/source criterion fails, or any criterion fails with a critical defect; "uncertain" if identity or licence/source cannot be established; otherwise "pass".
 
 Reply with only this JSON:
 {_schema(criteria)}"""

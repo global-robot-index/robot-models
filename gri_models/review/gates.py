@@ -17,6 +17,7 @@ import json
 from pathlib import Path
 
 from . import reviewers
+from ..policy import MAKER_CAD
 
 ROOT = Path(__file__).resolve().parents[2]
 from .. import WEBSITE
@@ -112,8 +113,17 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     if m['license_info']['spdx'] == 'GPL-3.0':
         lb += (_crit(evi, 'corresponding_source_complete'),)
     pol = pol and not source_problem
-    G['B'] = _g(False if not pol or 'fail' in lb else (True if all(x == 'pass' for x in lb) else None),
-                f"policy {m['license_info']['spdx']} -> {m['license_info']['status']}; reviewer coverage/use/source {lb}; {source_problem or 'source integrity OK (completeness requires reviewer)'}", det + eby)
+    mc = m['license_info']['spdx'] == MAKER_CAD
+    if mc:
+        # Maker's own public file: no licence file expected; rights are the deterministic checks in maker_cad.
+        from ..maker_cad import rights_status
+        rs = rights_status(m.get('access') or {})
+        mcs = _crit(evi, 'maker_source')
+        G['B'] = _g(False if rs != 'maker-cad' or mcs == 'fail' else (True if mcs == 'pass' else None),
+                    f'maker public CAD: rights check {rs}; reviewer maker_source {mcs}', det + eby)
+    else:
+        G['B'] = _g(False if not pol or 'fail' in lb else (True if all(x == 'pass' for x in lb) else None),
+                    f"policy {m['license_info']['spdx']} -> {m['license_info']['status']}; reviewer coverage/use/source {lb}; {source_problem or 'source integrity OK (completeness requires reviewer)'}", det + eby)
     # C geometry
     bad = failed(GEOMETRY_CHECKS, vchk) + failed(['component-boundaries', 'meshes-complete', 'plausible-scale', 'explode-finite'], build)
     vc_names = ['proportions', 'limb_count', 'completeness', 'attachment', 'mesh_quality', 'materials']
@@ -159,7 +169,7 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     badg = failed(PERF_CHECKS, vchk) + ([] if m['bytes'] <= 2_500_000 else [f"size {m['bytes']} bytes"])
     G['G'] = _g(not badg, '; '.join(badg) or f"{m['bytes'] // 1024} KB, {vc.get('stats', {}).get('faces')} faces", det)
     # H transparency
-    notice = LICENCE_FILE.exists() and key in LICENCE_FILE.read_text()
+    notice = mc or (LICENCE_FILE.exists() and key in LICENCE_FILE.read_text())
     h_ok = all([m.get('source'), m.get('source_url'), m.get('license'), m['provenance'].get('commit'), m['fidelity'].get('label')]) and notice
     h_ok = h_ok and not source_problem
     G['H'] = _g(h_ok, 'source, commit, licence, fidelity label and public licence notice present' if h_ok
@@ -176,4 +186,10 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     open_ = [k for k, g in G.items() if g['pass'] is None]
     if open_:
         return G, 'evidence_insufficient', '; '.join(f"{k}: {G[k]['note']}" for k in open_)
+    if mc:
+        from ..maker_cad import approved
+        ok, why = approved(m, key)
+        if not ok:
+            # no new database stage: stays unpublishable (and out of nightly) until approve is recorded
+            return G, 'evidence_insufficient', f'all gates passed, but awaiting approval: {why}'
     return G, 'ready_to_publish', 'all gates passed'

@@ -16,8 +16,8 @@ from pathlib import Path
 import numpy as np
 
 from . import __version__
-from .importers import mesh as mesh_imp, mjcf, urdf
-from .policy import FIDELITY, detect_spdx, license_status, modes
+from .importers import mesh as mesh_imp, mjcf, step as step_imp, urdf
+from .policy import FIDELITY, MAKER_CAD, detect_spdx, license_status, modes
 from .processing import explode, export, normalize, segmentation, validate
 from .sources.resolve import resolve, spdx_of
 
@@ -153,6 +153,8 @@ def load_ir(res, opts):
         for k, r in extra.items():
             ir.notes.append(f'xacro package {k} taken from {r.repo_url} at {r.commit[:12]}')
         return ir
+    if res.fmt == 'step':
+        return step_imp.load(res.path, up=opts.get('up', 'z'), unit_scale=opts.get('unit_scale', 1.0), **(opts.get('step') or {}))
     return mesh_imp.load(res.path, up=opts.get('up', 'y'), unit_scale=opts.get('unit_scale', 1.0))
 
 
@@ -315,8 +317,17 @@ def build(entry: dict, render: bool = True) -> dict:
     elif entry.get('declared_license'):
         res.license_file = declared_license(entry['declared_license'])
         res.license_text = res.license_file.read_text()
-    spdx = spdx_of(res, entry.get('license') or (entry.get('declared_license') or {}).get('spdx'))
-    lic_status = license_status(spdx)
+    mc = entry.get('access') == 'maker-cad'
+    if mc:
+        from . import maker_cad
+        res.license_file = maker_cad.notice(entry, res)
+        res.license_text = res.license_file.read_text()
+        spdx = MAKER_CAD
+        lic_status = maker_cad.rights_status(entry, res)
+        maker_cad.exclude_from_git(slug)
+    else:
+        spdx = spdx_of(res, entry.get('license') or (entry.get('declared_license') or {}).get('spdx'))
+        lic_status = license_status(spdx)
     corresponding_source = source_verification = None
     if spdx == 'GPL-3.0' and entry.get('corresponding_source'):
         from .copyleft import prepare
@@ -344,13 +355,14 @@ def build(entry: dict, render: bool = True) -> dict:
         res.license_text = res.license_file.read_text()
     fid = entry.get('fidelity', 3)
     w, h, d = n['size']
-    src_name = 'MuJoCo Menagerie' if entry['src'].startswith('menagerie:') else res.repo_url.split('github.com/')[-1]
+    src_name = f"{entry['maker']} public CAD file" if mc else 'MuJoCo Menagerie' if entry['src'].startswith('menagerie:') else res.repo_url.split('github.com/')[-1]
     folder = entry['src'].split(':', 1)[1].split('/')[0] if entry['src'].startswith('menagerie:') else res.path.parent.name
     if folder.lower() == 'xacro':  # '<pkg>/xacro/robot.xacro' -> '<pkg>'
         folder = res.path.parent.parent.name
     elif folder.lower() in GENERIC_DIRS:  # '.../urdf/m1013.urdf' -> 'm1013', not 'urdf'
         folder = res.path.name.split('.')[0]
     attribution = next((x for x in res.license_text.strip().splitlines() if x.strip() and not x.startswith('== ')), '')[:160]
+    sha = hashlib.sha256(res.path.read_bytes()).hexdigest() if mc else ''
     if res.license_file:
         shutil.copy(res.license_file, out_dir / 'LICENSE')
     manifest = {
@@ -368,9 +380,10 @@ def build(entry: dict, render: bool = True) -> dict:
         'modes': (modes(fid, len(parts), len(joints), opts.get('internals', False)) if opts.get('explode', 1.0) != 0 else
                   [x for x in modes(fid, len(parts), len(joints), opts.get('internals', False)) if x != 'explode']),
         'bodies': bodies, 'parts': parts, 'joints': joints,
-        'source': f'{src_name} / {folder}', 'source_url': res.page_url, 'license': f'{spdx or "unknown"}: {attribution}',
-        'provenance': {'repository': res.repo_url, 'commit': res.commit, 'file': str(res.path.relative_to(res.repo_dir)) if res.repo_dir in res.path.parents else res.path.name,
-                       'format': res.fmt, 'author': entry.get('author', ''), 'origin': entry.get('origin', 'lab'),
+        'source': src_name if mc else f'{src_name} / {folder}', 'source_url': entry['source_page'] if mc else res.page_url,
+        'license': (f"{entry['maker']}'s own public CAD file; no licence stated by the maker; not offered as open data" if mc else f'{spdx or "unknown"}: {attribution}'),
+        'provenance': {'repository': entry['source_page'] if mc else res.repo_url, 'commit': sha[:12] if mc else res.commit, 'file': str(res.path.relative_to(res.repo_dir)) if res.repo_dir in res.path.parents else res.path.name,
+                       'format': res.fmt, 'author': entry.get('author', ''), 'origin': 'maker-cad' if mc else entry.get('origin', 'lab'),
                        'converted': {'tool': f'gri-models {__version__}', 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())},
                        'ai': {'used': False}, 'import_notes': ir.notes[:20],
                        # other repositories whose files (meshes) this model uses, with their licences
@@ -378,6 +391,7 @@ def build(entry: dict, render: bool = True) -> dict:
         'license_info': {'spdx': spdx, 'status': lic_status, 'file': 'LICENSE' if res.license_file else None,
                          'attribution': attribution},
         'explode_note': explode_note(opts.get('split')),
+        **({'access': maker_cad.access_record(entry, res, sha)} if mc else {}),
         # known differences from the real product, shown to visitors next to the viewer
         'limitations': list(entry.get('limits', [])),
     }

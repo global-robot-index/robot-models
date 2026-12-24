@@ -31,8 +31,8 @@ def sections():
     groups = OrderedDict()
     for mf in sorted((ROOT / 'robots').glob('*/manifest.json')):
         m = json.loads(mf.read_text())
-        if m['verification']['status'] != 'auto-checked':
-            continue
+        if m['verification']['status'] != 'auto-checked' or m.get('access'):
+            continue  # maker-cad views are not open data: no public notice, no download
         lic = mf.parent / 'LICENSE'
         text = lic.read_text(errors='replace').strip() if lic.exists() else ''
         repo = m['provenance'].get('repository') or m.get('source_url')

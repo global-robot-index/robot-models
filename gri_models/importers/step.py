@@ -1,0 +1,217 @@
+"""STEP (ISO 10303 AP203/214/242) importer: maker CAD assemblies -> RobotIR.
+
+Open CASCADE (the `cascadio` package) tessellates the file. Every named solid of the assembly becomes
+one Body with a name and no joints (a static view with parts). The importer only removes what a
+visitor never sees or what is not hardware:
+
+  * fasteners and pins (by name: screws, bolts, nuts, washers, dowel pins ...),
+  * working envelopes and keep-out volumes (by name, or a body several times larger than the rest),
+  * parts that are fully enclosed (no surface point has a free line of sight to the outside),
+  * anything the catalog entry names in `drop` (regular expression on the part name, with a reason).
+
+Each removal is written to RobotIR.notes, so the package and its review show what was left out.
+Nothing is repaired, closed or moved.
+"""
+from __future__ import annotations
+
+import hashlib
+import re
+import zipfile
+from pathlib import Path
+
+import numpy as np
+import trimesh
+
+from ..ir import Body, Piece, RobotIR
+from .urdf import GREY
+
+CACHE = Path(__file__).resolve().parents[2] / 'cache' / 'step'
+STEP_EXT = ('.step', '.stp')
+
+FASTENER = re.compile(
+    r'(^|[^a-z])(screw|bolt|nut|washer|rivet|dowel|pin|circlip|retaining[ _-]?ring|o[ _-]?ring|stud|spacer|key|'
+    r'gb[ _-]?t?[ _-]?\d+|din[ _-]?\d+|iso[ _-]?\d+|m\d{1,2}([x*×]\d+)?)([^a-z]|$)|螺钉|螺栓|螺母|垫圈|垫片|销|卡簧|挡圈|密封圈|铆钉|沉头|内六角',
+    re.I)
+ENVELOPE = re.compile(
+    r'work[ _-]?(space|envelope|range|area|zone)|working[ _-]?(space|envelope|range|area|zone)|envelope|'
+    r'reach[ _-]?(zone|sphere|range)|keep[ _-]?out|safety[ _-]?(zone|space)|danger[ _-]?zone|motion[ _-]?range|'
+    r'工作(空间|范围|区域|包络)|运动范围|干涉区|包络|3dwork', re.I)
+
+
+def fix_name(name: str) -> str:
+    """Repair names stored in an old Chinese code page (GBK read as Latin-1/CP437)."""
+    if not name or name.isascii():
+        return name
+    for enc in ('latin-1', 'cp437', 'cp1252'):
+        try:
+            fixed = name.encode(enc).decode('gbk')
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            continue
+        if any('一' <= c <= '鿿' for c in fixed):
+            return fixed
+    return name
+
+
+def extract(path: str | Path, member: str | None = None) -> Path:
+    """The STEP file itself; from a ZIP the named member, or its largest STEP file."""
+    path = Path(path)
+    if path.suffix.lower() != '.zip':
+        return path
+    with zipfile.ZipFile(path) as z:
+        items = [i for i in z.infolist() if i.filename.lower().endswith(STEP_EXT)]
+        if member:
+            items = [i for i in items if i.filename == member or i.filename.endswith(member)]
+        if not items:
+            raise FileNotFoundError(f'no STEP file{" " + member if member else ""} in {path.name}')
+        i = max(items, key=lambda x: x.file_size)
+        out = CACHE / 'zip' / (hashlib.sha256(path.read_bytes()).hexdigest()[:16] + '-' + hashlib.sha256(i.filename.encode()).hexdigest()[:8] + '.step')
+        out.parent.mkdir(parents=True, exist_ok=True)
+        if not out.exists():
+            out.write_bytes(z.read(i))
+        return out
+
+
+def tessellate(step: Path, tol_linear: float = 0.2, tol_angular: float = 0.5) -> Path:
+    """STEP -> GLB with Open CASCADE (metres, one primitive per part), cached by file hash."""
+    import cascadio
+    h = hashlib.sha256()
+    with open(step, 'rb') as f:
+        for chunk in iter(lambda: f.read(1 << 20), b''):
+            h.update(chunk)
+    out = CACHE / f'{h.hexdigest()[:20]}-{tol_linear:g}-{tol_angular:g}.glb'
+    if not out.exists():
+        out.parent.mkdir(parents=True, exist_ok=True)
+        cascadio.step_to_glb(str(step), str(out), tol_linear, tol_angular, False, True, False, False, set(), True)
+    return out
+
+
+def _colour(gm) -> np.ndarray | None:
+    mat = getattr(getattr(gm, 'visual', None), 'material', None)
+    c = getattr(mat, 'baseColorFactor', None)
+    if c is None:
+        return None
+    c = np.asarray(c, float)
+    return c / 255.0 if c.max() > 1 else c
+
+
+def exposed(parts: dict[str, trimesh.Trimesh], samples: int = 120, seed: int = 7) -> dict[str, float]:
+    """Share of surface sample points with a free line of sight to the outside (ray casting).
+
+    A point is exposed when, along its outward normal or one of 26 grid directions on that side, no
+    surface of the assembly (its own part included) is hit. Parts with 0 are enclosed: a visitor
+    could never see them."""
+    keys = list(parts)
+    whole = trimesh.util.concatenate([parts[k] for k in keys])
+    from trimesh.ray.ray_pyembree import RayMeshIntersector
+    isect = RayMeshIntersector(whole)
+    g = np.array([(x, y, z) for x in (-1, 0, 1) for y in (-1, 0, 1) for z in (-1, 0, 1) if (x, y, z) != (0, 0, 0)], float)
+    g /= np.linalg.norm(g, axis=1, keepdims=True)
+    eps = 2e-4 * max(float(np.ptp(whole.vertices, 0).max()), 1e-3)
+    rng = np.random.default_rng(seed)
+    share = {}
+    for k in keys:
+        m = parts[k]
+        n = min(samples, max(8, len(m.faces)))
+        pts, fi = trimesh.sample.sample_surface(m, n, seed=int(rng.integers(1 << 30)))
+        nor = m.face_normals[fi]
+        free = np.zeros(len(pts), bool)
+        for d in [None, *range(len(g))]:
+            dirs = nor if d is None else np.tile(g[d], (len(pts), 1))
+            ok = (nor * dirs).sum(1) > 0.05 if d is not None else np.ones(len(pts), bool)
+            ok &= ~free
+            if not ok.any():
+                continue
+            hit = isect.intersects_any(pts[ok] + nor[ok] * eps, dirs[ok])
+            idx = np.flatnonzero(ok)
+            free[idx[~hit]] = True
+        share[k] = float(free.mean())
+    return share
+
+
+def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str | None = None,
+         drop: list[dict] | None = None, keep: str | None = None, hide_enclosed: bool = True,
+         tol: tuple[float, float] = (0.2, 0.5), colours: dict | None = None, default_colour=None,
+         envelope_ratio: float = 3.0) -> RobotIR:
+    """STEP (or a ZIP holding one) -> RobotIR with one body per named solid, outside only.
+
+    drop     [{'match': regex, 'why': text}] removes parts by name; each rule must match something.
+    keep     regex: parts that are never removed by the automatic rules (a name like 'pin' that is real hardware).
+    colours  {regex: rgba} for parts the maker photos show with a clear colour; default_colour for the rest.
+    """
+    step = extract(path, member)
+    glb = tessellate(step, *tol)
+    sc = trimesh.load(str(glb), force='scene')
+    notes: list[str] = [f'source: STEP {step.name}, tessellated with Open CASCADE (linear tolerance {tol[0]:g} mm-scale units, angular {tol[1]:g} rad)']
+    parts: dict[str, trimesh.Trimesh] = {}
+    names: dict[str, str] = {}
+    cols: dict[str, np.ndarray | None] = {}
+    for i, node in enumerate(sc.graph.nodes_geometry):
+        T, gname = sc.graph[node]
+        gm = sc.geometry[gname]
+        if not len(getattr(gm, 'faces', [])):
+            continue
+        m = trimesh.Trimesh(trimesh.transform_points(np.asarray(gm.vertices, float), T) * unit_scale,
+                            np.asarray(gm.faces, np.int64), process=False)
+        k = f'p{i}'
+        parts[k] = m
+        names[k] = fix_name(str(node if not str(node).startswith('=>') else gname))
+        cols[k] = _colour(gm)
+    if not parts:
+        raise ValueError('STEP file has no solid geometry')
+    total = len(parts)
+    diag = float(np.linalg.norm(np.ptp(np.concatenate([m.vertices for m in parts.values()]), 0)))
+    removed: dict[str, list[str]] = {}
+
+    def remove(k, why):
+        removed.setdefault(why, []).append(names[k])
+        parts.pop(k)
+
+    protect = re.compile(keep, re.I) if keep else None
+    for k in list(parts):
+        if protect and protect.search(names[k]):
+            continue
+        if ENVELOPE.search(names[k]):
+            remove(k, 'working envelope / keep-out volume (by name)')
+        elif FASTENER.search(names[k]):
+            remove(k, 'fastener or pin (by name)')
+    for r in drop or []:
+        rx = re.compile(r['match'], re.I)
+        hit = [k for k in parts if rx.search(names[k])]
+        if not hit:
+            raise ValueError(f"drop: nothing matches {r['match']!r}")
+        for k in hit:
+            remove(k, r['why'])
+    if len(parts) > 3:  # an oversized body (an envelope drawn as a solid) next to hardware a third its size
+        ext = {k: float(np.ptp(m.vertices, 0).max()) for k, m in parts.items()}
+        med = float(np.median(list(ext.values())))
+        core = sorted(ext.values())[(len(ext) - 1) * 3 // 4]
+        for k, e in ext.items():
+            if e > envelope_ratio * max(core, 1e-6) and e > 2.0 * med and not (protect and protect.search(names[k])):
+                remove(k, f'oversized body ({e:.2f} m against {core:.2f} m for the rest): working envelope')
+    if hide_enclosed and len(parts) > 1:
+        share = exposed({k: m for k, m in parts.items() if len(m.faces) >= 4})
+        for k, s in share.items():
+            if s == 0.0 and not (protect and protect.search(names[k])):
+                remove(k, 'enclosed inside the housing: no line of sight to the outside')
+    for why, ns in removed.items():
+        notes.append(f'removed {len(ns)} part(s), {why}: ' + ', '.join(sorted(set(ns))[:8]) + (' ...' if len(set(ns)) > 8 else ''))
+    if not parts:
+        raise ValueError('every part was removed')
+    notes.append(f'kept {len(parts)} of {total} parts')
+
+    cx = [(re.compile(rx, re.I), np.asarray(c, float)) for rx, c in (colours or {}).items()]
+    dflt = np.asarray(default_colour, float) if default_colour is not None else GREY
+    bodies = []
+    for k, m in parts.items():
+        c = next((rgba for rx, rgba in cx if rx.search(names[k])), None)
+        if c is None:
+            c = cols[k] if cols[k] is not None else dflt
+        bodies.append(Body(key=k, name=names[k], parent=None, origin=m.vertices.mean(0),
+                           pieces=[Piece(np.asarray(m.vertices, float), np.asarray(m.faces, np.int64), np.asarray(c, float))]))
+    if len({b.name for b in bodies}) < len(bodies):  # unique names: repeated instances get a counter
+        seen: dict[str, int] = {}
+        for b in bodies:
+            seen[b.name] = seen.get(b.name, 0) + 1
+            if seen[b.name] > 1:
+                b.name = f'{b.name} #{seen[b.name]}'
+    return RobotIR(bodies=bodies, joints=[], up=up, source_format='step', notes=notes)

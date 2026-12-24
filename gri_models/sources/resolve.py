@@ -64,6 +64,8 @@ def _fmt(p: Path) -> str:
         return 'urdf'
     if s == '.xacro' or p.name.endswith('.urdf.xacro'):
         return 'xacro'
+    if s in ('.step', '.stp', '.zip'):
+        return 'step'
     return 'mesh'
 
 

@@ -331,6 +331,9 @@ def build(entry: dict) -> Path:
     }
     if (m.get('license_info') or {}).get('spdx') == 'GPL-3.0' and m.get('corresponding_source'):
         facts['corresponding_source'] = source_packet(m, out)
+    if m.get('access'):
+        facts['maker_cad'] = {k: v for k, v in m['access'].items() if k != 'no_download'}
+        facts['licence'] = {'note': "No licence file: the maker's own public file (class maker-cad, see facts.maker_cad)."}
     (out / 'facts.json').write_text(json.dumps(facts, indent=1, ensure_ascii=False))
     sheet(out, files, refs, f"{facts['gri_listing']['maker']} {facts['gri_listing']['name']} - {m.get('variant') or key}")
     for f in ('dump.bin',):

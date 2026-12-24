@@ -3058,3 +3058,12 @@ REJECTED = {
     **{(c, 'pal-robotics-tiago-pro-arm'): _TIAGO for c in ('rd:tiago++_mj_description', 'rd:tiago_description',
                                                             'rd:tiago_official_description', 'menagerie:pal_tiago_dual')},
 }
+
+
+# Entries of the class "built from the maker's public CAD file" live outside this public repository
+# (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
+try:
+    from catalog_private import PRIVATE
+    CATALOG.extend(PRIVATE)
+except ImportError:
+    pass
