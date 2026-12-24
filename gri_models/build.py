@@ -366,7 +366,7 @@ def build(entry: dict, render: bool = True) -> dict:
         res.license_text = res.license_file.read_text()
     fid = entry.get('fidelity', 3)
     w, h, d = n['size']
-    src_name = f"{entry['maker']} public CAD file" if mc else 'MuJoCo Menagerie' if entry['src'].startswith('menagerie:') else res.repo_url.split('github.com/')[-1]
+    src_name = entry['source_label'] if entry.get('source_label') else f"{entry['maker']} public CAD file" if mc else 'MuJoCo Menagerie' if entry['src'].startswith('menagerie:') else res.repo_url.split('github.com/')[-1]
     folder = entry['src'].split(':', 1)[1].split('/')[0] if entry['src'].startswith('menagerie:') else res.path.parent.name
     if folder.lower() == 'xacro':  # '<pkg>/xacro/robot.xacro' -> '<pkg>'
         folder = res.path.parent.parent.name

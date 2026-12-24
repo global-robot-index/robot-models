@@ -3066,6 +3066,7 @@ CATALOG.append(dict(
         'review/botyard-intelligence-gaoshan-s1/sources/prepared/s1_dexhand_right.urdf',
     variant='Gaoshan S1 - right forearm and hand',
     author='Botyard Intelligence', origin='maker', license='Apache-2.0', fidelity=3,
+    source_label='Botyard Intelligence, Gaoshan S1 hand URDF supplied by the maker',
     declared_license=dict(spdx='Apache-2.0', holder='Botyard Intelligence (no copyright year stated)', where=[
         'Email from sales@botyard.ai to Global Robot Index, 24 Dec 2026 12:58 HKT, answering whether the URDF may be '
         'converted into an interactive 3D view, credited to Botyard and free to view and download: '
