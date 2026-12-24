@@ -20,6 +20,7 @@ import http.cookiejar
 import io
 import json
 import math
+import os
 import re
 import ssl
 import urllib.error
@@ -293,6 +294,23 @@ def media(robot_id: str, keep, seen: set, n_img: int = 2, n_vid: int = 2) -> Non
                 break
 
 
+WRONG_PHOTOS = Path(os.environ.get('GRI_WRONG_PHOTOS') or
+                    '/Users/julieng/Projects/GRI/data/reports/deep-research/check-gri18-20261224/photos-to-replace.tsv')
+
+
+def wrong_photo(slug: str) -> dict | None:
+    """Row of the GRI#18 list of public photos that are wrong or poor (slug, photo_shows, right_picture, right_page)."""
+    try:
+        import csv
+        with open(WRONG_PHOTOS, newline='', encoding='utf-8') as fh:
+            for row in csv.DictReader(fh, delimiter='\t'):
+                if row.get('slug') == slug:
+                    return row
+    except OSError:
+        pass
+    return None
+
+
 def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dict]:
     d = out / 'refs'
     d.mkdir(parents=True, exist_ok=True)
@@ -340,7 +358,18 @@ def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dic
     def warn(page: str) -> str:
         w = other_model(page, toks)
         return f" WARNING: the source page address names '{w}', which may be a different product" if w else ''
-    if robot.get('image_url'):
+    wrong = wrong_photo(entry.get('gri') or robot.get('slug') or '')
+    if wrong:  # GRI#18 photo check: our listing photo shows another product; use the maker's own picture of this model
+        pic = wrong.get('right_picture') or ''
+        if pic:
+            try:
+                im = _image(_get(pic, 60))
+                if _reference_ok(im, False):
+                    keep(im, 'maker', pic, wrong.get('right_page') or '',
+                         f"the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows {wrong.get('photo_shows') or 'another product'} and is not used)")
+            except Exception:
+                pass
+    if robot.get('image_url') and not wrong:
         try:
             im = _image(_get(robot['image_url'], 60))
             if im:
