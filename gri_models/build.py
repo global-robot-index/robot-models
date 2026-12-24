@@ -227,6 +227,17 @@ def build(entry: dict, render: bool = True) -> dict:
             for p in b.pieces:
                 p.rgba = np.asarray(opts['colour'], dtype=float)
         ir.notes.append(f'colours: source colours replaced by one neutral finish {list(opts["colour"])}')
+    if opts.get('part_colours'):
+        # one main colour for a whole part where the maker's photo clearly shows one: {body-name regex: rgba}; mixed parts stay as they are
+        done = []
+        for b in ir.bodies:
+            for pat, rgba in opts['part_colours'].items():
+                if re.search(pat, b.name):
+                    for p in b.pieces:
+                        p.rgba = np.asarray(rgba, dtype=float)
+                    done.append(b.name)
+                    break
+        ir.notes.append('colours: one main colour per part as shown in the maker\'s photo for ' + ', '.join(done))
     n = normalize.normalize(ir, upright=opts.get('upright', False), yaw_deg=opts.get('yaw_deg', 0.0),
                             scale=opts.get('scale', 1.0))
     meshes, xpos = n['meshes'], n['xpos']
@@ -394,6 +405,7 @@ def build(entry: dict, render: bool = True) -> dict:
         **({'access': maker_cad.access_record(entry, res, sha)} if mc else {}),
         # known differences from the real product, shown to visitors next to the viewer
         'limitations': list(entry.get('limits', [])),
+        'photo_resolution': list(entry.get('photo_resolution', [])),
     }
     vopts = {**opts, '_verts': np.concatenate([v for v, _, _ in meshes.values()])} if mc else opts
     if mc and opts.get('cfg') and (opts.get('size_check') or {}).get('definition'):

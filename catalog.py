@@ -3060,6 +3060,23 @@ REJECTED = {
 }
 
 
+CATALOG.append(dict(
+    gri='botyard-intelligence-gaoshan-s1', cat='dexterous-hand',
+    src='git:https://github.com/global-robot-index/robot-models@302f4f65094180aa1dfdc653d49ece92843b6837:'
+        'review/botyard-intelligence-gaoshan-s1/sources/prepared/s1_dexhand_right.urdf',
+    variant='Gaoshan S1 - right forearm and hand',
+    author='Botyard Intelligence', origin='maker', license='Apache-2.0', fidelity=3,
+    declared_license=dict(spdx='Apache-2.0', holder='Botyard Intelligence (no copyright year stated)', where=[
+        'Email from sales@botyard.ai to Global Robot Index, 24 Dec 2026 12:58 HKT, answering whether the URDF may be '
+        'converted into an interactive 3D view, credited to Botyard and free to view and download: '
+        '"Yes, the urdf files can be converted, we can follow Apache 2.0 license."']),
+    opts=dict(parts={r'^(fabase|falink1|pmbase)$': 'forearm', r'^palm$': 'palm', r'^th': 'thumb', r'^ff': 'index finger',
+                     r'^mf': 'middle finger', r'^rf': 'ring finger', r'^lf': 'little finger'}),
+    limits=[dict(en="The maker's file shows the right forearm and hand of the Gaoshan S1 only, not the whole robot. Four finger joints follow another joint (coupled), so 22 joints move but 18 are driven.",
+                 zh='厂商文件仅包含高山S1的右前臂和右手，不含整台机器人。四个手指关节随另一关节联动，因此共22个关节运动、18个为主动驱动。')],
+))
+
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

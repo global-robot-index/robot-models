@@ -21,8 +21,11 @@ CHECKS = sorted(gates.GEOMETRY_CHECKS | gates.FUNCTION_CHECKS | gates.PERF_CHECK
 def review(role, verdict='pass', family='openai', session='s1', version=V, **crit):
     names = VISUAL if role == 'visual' else EVIDENCE
     criteria = {n: {'result': crit.get(n, 'pass'), 'note': ''} for n in names}
+    result = {'verdict': verdict, 'criteria': criteria, 'defects': [], 'summary': ''}
+    if role == 'visual':
+        result['parts_check'] = crit.get('parts_check', [{'part': 'base', 'same_shape': 'yes', 'note': ''}])
     return {'role': role, 'protocol': reviewers.PROTOCOL, 'version': version, 'model': f'{family}/m', 'family': family,
-            'session': session, 'result': {'verdict': verdict, 'criteria': criteria, 'defects': [], 'summary': ''}}
+            'session': session, 'result': result}
 
 
 MANIFEST = {
@@ -188,3 +191,14 @@ def test_evidence_review_carries_over_only_while_evidence_is_unchanged(pkg, tmp_
 def test_visual_review_never_carries_over_to_a_new_file(pkg):
     _, stage, _ = pkg(visual=review('visual', session='v1', version='0ld0ld0ld0ld'))
     assert stage == 'awaiting_review'
+
+
+def test_part_by_part_no_needs_written_resolution(pkg):
+    bad = [{'part': 'base', 'same_shape': 'no', 'note': 'cone, photo shows cylinder'}]
+    G, stage, why = pkg(visual=review('visual', session='v1', parts_check=bad))
+    assert not G['C']['pass'] and 'base' in G['C']['note']
+    m = dict(MANIFEST, photo_resolution=[{'part': 'base', 'kind': 'b', 'note': 'listing photo is of the C variant', 'page': 'https://x'}])
+    G, stage, _ = pkg(manifest=m, visual=review('visual', session='v1', parts_check=bad))
+    assert G['C']['pass']
+    G, stage, _ = pkg(visual=review('visual', session='v1', parts_check=[]))
+    assert not G['C']['pass'] and G['C']['pass'] is not True

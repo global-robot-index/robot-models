@@ -70,6 +70,28 @@ def _g(ok: bool | None, note: str, by: list[str]) -> dict:
     return {'pass': ok, 'note': note[:600], 'by': by}
 
 
+def parts_check(vis: dict | None, m: dict) -> tuple[list[str], str]:
+    """The reviewer's part-by-part answers. Any 'no' stops the view until the entry records, for that part, either
+    (b) our photo shows another model (kind 'b', with the maker's page for exactly this model) or (c) a part missing from the
+    maker's file, said on the page (kind 'c'). A file of another model or generation (a) is never published."""
+    if not vis:
+        return [], 'parts: no visual review'
+    rows = (vis.get('result') or {}).get('parts_check')
+    if not rows:
+        return [], 'parts missing: the part-by-part check is part of the visual review, run visual again'
+    res = m.get('photo_resolution') or []
+    bad = []
+    for r in rows:
+        if str(r.get('same_shape', '')).lower() != 'no':
+            continue
+        part = str(r.get('part', '')).lower()
+        ok = any(x.get('kind') in ('b', 'c') and x.get('note') and (x.get('part', '*') == '*' or x['part'].lower() in part or part in x['part'].lower())
+                 for x in res)
+        if not ok:
+            bad.append(f"part differs from the photo and no resolution is written down: {r.get('part')} ({str(r.get('note', ''))[:160]})")
+    return bad, (f"parts ok ({len(rows)} parts, {sum(1 for r in rows if str(r.get('same_shape')).lower() == 'no')} different, all resolved)")
+
+
 def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     """-> (gates, stage, reason)."""
     d = ROOT / 'robots' / key
@@ -135,8 +157,9 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
              if d.get('severity') == 'minor']
     if vis and vis['result'].get('verdict') == 'pass' and not serious:
         vr = {n: ('pass' if v == 'fail' else v) for n, v in vr.items()}
-    G['C'] = _g(False if (bad or serious or 'fail' in vr.values()) else (True if all(v == 'pass' for v in vr.values()) else None),
-                '; '.join(bad + serious) or f'visual: {vr}' + (f"; accepted {'; '.join(minor)}" if minor else ''), det + vby)
+    pc_bad, pc_note = parts_check(vis, m)
+    G['C'] = _g(False if (bad or serious or pc_bad or 'fail' in vr.values()) else (True if all(v == 'pass' for v in vr.values()) and pc_note.startswith('parts ok') else None),
+                '; '.join(bad + serious + pc_bad) or f'visual: {vr}; {pc_note}' + (f"; accepted {'; '.join(minor)}" if minor else ''), det + vby)
     # D technical functionality
     badd = failed(FUNCTION_CHECKS, vchk)
     ev = _crit(vis, 'exploded_view') if 'explode' in m['modes'] else 'pass'

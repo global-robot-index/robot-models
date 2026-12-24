@@ -86,9 +86,19 @@ def _criteria(c: dict) -> str:
     return '\n'.join(f'- "{k}": {v}' for k, v in c.items())
 
 
+PARTS_RULE = """PART-BY-PART CHECK (mandatory, in "parts_check"). Go through the outside of the model one part at a time against the photos
+that really show this product, and answer for EACH part whether its shape is the same as in the photo: "yes", "no" or "not_visible"
+(not visible in any reference). List at least the parts that exist on this kind of robot: base or feet, body/torso, each arm or leg
+segment (upper arm, forearm, thigh, shin...), wrist or hand/gripper, head, wheels or tracks, connectors and ports, covers. A pose
+difference is not a "no"; a different shape is (for example a cone-shaped base where the photo shows a straight cylinder, a connector
+on the side that the model does not have, another hand, other covers). Do not excuse a "no" because the rest looks right: one wrong
+part means the file or the photo shows another model, generation or variant. Say in the note what differs."""
+
+
 def _schema(c: dict) -> str:
     items = ', '.join(f'"{k}": {{"result": "pass|fail|uncertain", "note": "..."}}' for k in c)
-    return ('{"verdict": "pass|fail|uncertain", "criteria": {' + items + '}, '
+    parts = ('"parts_check": [{"part": "...", "same_shape": "yes|no|not_visible", "note": "..."}], ' if 'proportions' in c else '')
+    return ('{"verdict": "pass|fail|uncertain", "criteria": {' + items + '}, ' + parts +
             '"defects": [{"severity": "critical|major|minor", "issue": "...", "where": "view or file", "fix_hint": "..."}], '
             '"sources_checked": ["urls or files you actually opened"], "summary": "one sentence"}')
 
@@ -116,6 +126,8 @@ Fidelity level 3 means an engineering description (URDF/MJCF) from the maker or 
 
 Evaluate each criterion with pass, fail or uncertain:
 {_criteria(VISUAL_CRITERIA)}
+
+{PARTS_RULE}
 
 A "fail" needs a concrete defect you can point to in a named view. Use severity critical for wrong robot / wrong generation / missing or duplicated limbs / broken geometry; major for clearly misleading parts or exploded views; minor for cosmetic issues.
 Visitors read model_on_gri.limitations_shown_to_visitors next to the 3D view. A difference from the references that is named there, and that the source model really has (for example the upstream render shows it too), is a disclosed limitation: record it as a minor defect. If the text is missing, wrong or understates what is missing, that is a major defect.
