@@ -71,6 +71,7 @@ def access_record(entry: dict, res, sha: str) -> dict:
     return {'class': 'maker-cad', 'maker': entry['maker'], 'source_page': entry['source_page'],
             'source_file_url': entry['source_file_url'], 'retrieved': entry['retrieved'], 'sha256': sha,
             'maker_licence': entry['maker_licence'], 'no_download': True, 'open_data': False,
+            **({'maker_confirmation': entry['maker_confirmation']} if entry.get('maker_confirmation') else {}),
             **({'hold': entry['promise_hold']} if entry.get('promise_hold') else {})}
 
 
