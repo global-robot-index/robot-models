@@ -109,3 +109,17 @@ def test_public_repository_outputs_skip_maker_cad(tmp_path, monkeypatch):
     monkeypatch.setattr(monitor, 'folder', lambda f: f)
     monitor.__dict__.get('main')  # main also writes files; the manifest filter is exercised in test_gates/pipeline
     assert 'called' not in seen
+
+
+def _arm(o):
+    return {'slug': 'x', 'size_m': [1, 1, 1], 'joints': [{'origin': p} for p in o]}
+
+
+def test_arm_sum_is_pose_independent_and_posed_skips_flange():
+    from gri_models import maker_cad as mc
+    straight = _arm([(0, 0, 0), (0, 0, 0), (.4, 0, 0), (.8, 0, 0), (.8, .1, 0), (.8, 0, 0)])
+    bent = _arm([(0, 0, 0), (0, 0, 0), (0, .4, 0), (-.4, .4, 0), (-.4, .5, 0), (-.4, .4, 0)])
+    spec = {'figure_mm': 900, 'measure': 'arm_sum', 'fits': ['a', 'b'], 'posed': True}
+    ok1, d1 = mc.size_check(straight, spec, live=lambda *a: None)
+    ok2, d2 = mc.size_check(bent, spec, live=lambda *a: None)
+    assert ok1 and ok2 and 'flange centre' not in d2

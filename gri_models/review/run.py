@@ -184,7 +184,7 @@ def stage_version(key: str, v: str, robot_id: str) -> None:
     meta = db_meta(m)
     url = upload(f'models/{key}--{v}.glb', (d / 'model.glb').read_bytes(), 'model/gltf-binary').split('?')[0]
     # the reviewed perspective render of this exact file doubles as the static fallback image
-    pv = next((p for p in (ROOT / 'review' / key / 'renders' / 'perspective.png', d / 'preview.png') if p.exists()), None)
+    pv = next((p for p in (ROOT / 'review' / key / 'preview-still.png', ROOT / 'review' / key / 'renders' / 'perspective.png', d / 'preview.png') if p.exists()), None)
     if pv:
         meta['preview_url'] = upload(f'models/previews/{key}--{v}.png', pv.read_bytes(), 'image/png').split('?')[0]
     # the line-up front image belongs to the version too: publishing or rolling back brings its own

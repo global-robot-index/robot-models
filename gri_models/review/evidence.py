@@ -118,10 +118,11 @@ def draw(ax, V, C, yaw, pitch, frame=None):
 
 def _save(path: Path, V, C, yaw, pitch, title, frame=None, legend=None):
     fig = plt.figure(figsize=(8, 8), dpi=100, facecolor=BG)
-    ax = fig.add_axes([0, 0, 1, 0.95])
+    ax = fig.add_axes([0, 0, 1, 0.95 if title else 1])
     ax.set_facecolor(BG)
     draw(ax, V, C, yaw, pitch, frame)
-    fig.text(0.02, 0.965, title, fontsize=13, color='#222')
+    if title:
+        fig.text(0.02, 0.965, title, fontsize=13, color='#222')
     if legend:
         for i, (name, rgb) in enumerate(legend):
             fig.text(0.02, 0.92 - i * 0.032, '\u25A0 ' + name, fontsize=12, color=np.array(rgb) / 255)
@@ -139,6 +140,8 @@ def renders(out: Path, m: dict) -> list[tuple[str, Path]]:
         f = rd / f'{v}.png'
         _save(f, V, C, yaw, pitch, f'{name} - {v} (assembled)')
         files.append((v, f))
+    # same perspective without the review caption: the still image visitors see before the 3D view loads
+    _save(out / 'preview-still.png', V, C, *next((y, p) for v, y, p in VIEWS if v == 'perspective'), '')
     # exploded exactly as the viewer opens it at full slider (k = 1)
     off = np.zeros_like(V)
     for p in pieces:

@@ -165,10 +165,11 @@ def _arm_check(m: dict, spec: dict, fig: float, verts) -> tuple[bool, str]:
     """Six-axis arms: both distances are computed (flange centre as for any reach, and upper arm + forearm + joint 5 to 6).
     Passes when one fits within 1 % AND that definition is proven by at least two models of the maker (spec 'fits': slugs)
     or by the maker's drawing / DH table (spec 'drawing'). The evidence names the definition used."""
-    flange = _model_mm(m, {**spec, 'measure': 'reach'}, verts)
     arm = _arm_sum(m)
     tol = float(spec.get('tol', 0.01))
-    rows = {'flange centre': flange, 'arm sum (upper arm + forearm + joint 5 to 6)': arm}
+    rows = {'arm sum (upper arm + forearm + joint 5 to 6)': arm}
+    if not spec.get('posed'):   # the flange distance only means something in the stretched zero pose
+        rows = {'flange centre': _model_mm(m, {**spec, 'measure': 'reach'}, verts), **rows}
     fit = [k for k, v in rows.items() if abs(v - fig) / fig <= tol]
     proof = len(set(spec.get('fits') or [])) >= 2 or bool(spec.get('drawing'))
     detail = '; '.join(f'{k} {v:.1f} mm ({abs(v - fig) / fig * 100:.1f} %)' for k, v in rows.items())
