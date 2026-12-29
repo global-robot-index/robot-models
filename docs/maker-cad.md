@@ -19,6 +19,17 @@ What is different from the open-licence models:
 Never published at all (rights status `blocked`): files whose own text forbids commercial use or changes,
 files marked confidential, models by independent artists or on artist sites (GrabCAD, Sketchfab, CGTrader ...).
 
+## The maker's website terms come first
+
+Before the first build from a maker's website, open its terms of use. If they forbid copies, changes or commercial use without
+written consent, add the maker to `SITE_TERMS` in `catalog_private.py` (blocks approval) and to `TERMS` in
+`data/pipeline/source_files/gather.py` (marks the files `private`), and ask for permission. A STEP file can also carry its own
+marking: `facts.json` lists any restriction wording found inside it. Files in a maker's public GitHub account are judged by the
+repository's licence, not by the website terms.
+
+When several files fit one listing, a person picks: `~/.local/share/gri-models/maker-cad/choices.json` (file, member, reason).
+Look inside first: for two DH-Robotics grippers the maker's STEP file is only the mounting flange.
+
 ## Building
 
 Catalog entries live in `catalog_private.py` (untracked; `catalog.py` extends `CATALOG` with it when present):

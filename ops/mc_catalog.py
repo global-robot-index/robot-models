@@ -324,11 +324,23 @@ def arm_sum_mm(path: Path, kind: str, repo_dir: Path | None = None) -> tuple[flo
 
 # ---- one row -> entry ----------------------------------------------------------------------------
 
+CHOICES = Path.home() / '.local/share/gri-models/maker-cad/choices.json'   # {slug: {file, member?, use?, why}}: picked by a person
+
+
+def choices() -> dict:
+    return json.loads(CHOICES.read_text()) if CHOICES.exists() else {}
+
+
 def build_entry(row: dict, robot: dict, db: Db, src_root: Path = SRC) -> tuple[dict | None, str, object]:
     """(entry without size check, reason, detail). reason '' means the row can become an entry and detail is a dict
     {kind, path, repo_dir}."""
     from gri_models import maker_cad
     slug, lic = row['listing'], row['licence']
+    pick = choices().get(slug) or {}
+    if pick and pick['file'] not in row['file']:
+        return None, 'not-chosen', pick['why']
+    if pick.get('use'):   # the drawing taken out of an archive the importers cannot read
+        row = {**row, 'file': pick['use']}
     if WAIT.search(lic):
         return None, 'wait', lic[:120]
     if maker_cad.ARTIST_SITES.search(row['source'] + ' ' + row['page']):
@@ -357,6 +369,10 @@ def build_entry(row: dict, robot: dict, db: Db, src_root: Path = SRC) -> tuple[d
             return None, 'format', 'zip unreadable'
         if not steps:
             return None, 'format', 'zip without STEP file'
+        if pick.get('member'):
+            steps = [x for x in steps if pick['member'] in x]
+            if len(steps) != 1:
+                return None, 'ambiguous', f"choice {pick['member']} fits {len(steps)} files"
         if len(steps) > 1:
             return None, 'ambiguous', f'{len(steps)} STEP files in the zip: ' + ', '.join(sorted(steps)[:4])
         opts['step'] = {'member': steps[0]}

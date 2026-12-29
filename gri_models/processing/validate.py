@@ -31,6 +31,9 @@ def plausible_scale_ok(m: dict) -> tuple[bool, str]:
         ok = 0.005 < mx < 2.0
         return ok, f'max extent {mx:.3f} m (need 0.005 < max < 2.0)'
     h = float(m['height_m'])
+    if m.get('access') and m['category'] == 'dexterous-hand':   # small grippers lie flat; size-vs-maker checks their real size
+        mx = float(np.max(np.asarray(m['size_m'], dtype=float)))
+        return 0.03 < mx < 4.0, f'longest side {mx:.3f} m (need 0.03 < longest side < 4.0)'
     ok = 0.03 < h < 4.0
     return ok, f'{h} m (need 0.03 < height < 4.0)'
 

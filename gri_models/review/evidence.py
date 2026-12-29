@@ -4,7 +4,7 @@ review/<key>/
   view.json            what the website viewer reads (same fields as the DB meta)
   viewer-check.json    headless viewer test (website loader + explode/joint maths, scripts/model-check.ts)
   renders/*.png        800 px views drawn from the delivered GLB (front, rear, left, right, two
-                       perspectives, exploded, part map, close-ups)
+                       perspectives, underside, exploded, part map, close-ups)
   sheet.png            1600 x 1200 contact sheet of the renders + up to two reference images
   refs/, refs.json     reference images with their origin (see references.py)
   facts.json           identity, source, licence, specs and measurements; no production verdicts
@@ -39,7 +39,7 @@ from .. import WEBSITE as SITE
 BG = '#d3d7dd'
 LIGHT = np.array([0.35, 0.6, 0.72]) / np.linalg.norm([0.35, 0.6, 0.72])
 VIEWS = [('front', -90, 0), ('rear', 90, 0), ('left', 180, 0), ('right', 0, 0),
-         ('perspective', -50, 18), ('perspective-rear', 130, 18)]
+         ('perspective', -50, 18), ('perspective-rear', 130, 18), ('underside', -50, -35)]
 CLOSE = ['hand', 'gripper', 'fingers', 'flange', 'wrist', 'head', 'foot', 'sensor']
 PALETTE = (np.array(plt.get_cmap('tab10').colors) * 255).astype(np.uint8)
 

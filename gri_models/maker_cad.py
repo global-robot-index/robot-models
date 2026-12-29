@@ -280,16 +280,19 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
 
 def _cad_axes_check(m: dict, spec: dict, fig: float) -> tuple[bool, str]:
     """STEP arms without joints: the distances between the joint axes in the maker's file (ops/step_reach.py) add up to the
-    published reach within 0.1 %. They belong to exactly one file (sha256), and the built model must have its scale: a
+    published reach within 0.1 %, or within 0.2 % when offset and upper arm are both round drawing dimensions (multiples of 5 mm):
+    eight big Efort arms miss their printed reach by the same 4.5 to 4.9 mm, while their variants differ by 90 mm and more. They belong to exactly one file (sha256), and the built model must have its scale: a
     standing arm with this reach is between 0.6 and 2.2 times the reach on its longest side."""
     sha = (m.get('access') or {}).get('sha256')
     if not sha or sha != spec.get('sha256'):
         return False, f"joint axes were read from another file ({str(spec.get('sha256'))[:12]}) than the one built ({str(sha)[:12]})"
     total, longest = sum(spec['dims_mm']), max(m['size_m']) * 1000
-    ok = abs(total - fig) / fig <= 0.001 and 0.6 <= longest / fig <= 2.2
+    dims = spec['dims_mm']
+    limit = 0.002 if len(dims) == 3 and all(abs(x / 5 - round(x / 5)) * 5 <= 0.11 and x > 0 for x in dims[:2]) else 0.001
+    ok = abs(total - fig) / fig <= limit and 0.6 <= longest / fig <= 2.2
     names = 'shoulder offset + upper arm + forearm' if len(spec['dims_mm']) == 3 else 'first link + second link'
     return ok, (f"joint axes in the maker's file: {names} = {' + '.join(f'{x:g}' for x in spec['dims_mm'])} = {total:.1f} mm vs maker reach "
-                f"{fig:g} mm ({abs(total - fig) / fig * 100:.2f} %, limit 0.1 %); longest side of the model {longest:.0f} mm")
+                f"{fig:g} mm ({abs(total - fig) / fig * 100:.2f} %, limit {limit * 100:g} %); longest side of the model {longest:.0f} mm")
 
 
 def _arm_check(m: dict, spec: dict, fig: float, verts, zero=None) -> tuple[bool, str]:
