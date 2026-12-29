@@ -28,7 +28,7 @@ marking: `facts.json` lists any restriction wording found inside it. Files in a 
 repository's licence, not by the website terms.
 
 When several files fit one listing, a person picks: `~/.local/share/gri-models/maker-cad/choices.json` (file, member, reason).
-Look inside first: for two DH-Robotics grippers the maker's STEP file is only the mounting flange.
+Look inside first: a file named after a product can hold only one part of it.
 
 ## Building
 
