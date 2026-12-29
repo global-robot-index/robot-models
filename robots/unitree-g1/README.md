@@ -1,7 +1,8 @@
 # Unitree Robotics G1 3D model
 
 **Model shown:** G1 29-DoF with 3-finger hands  
-Interactive 3D, specs and sources: [Unitree Robotics G1 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-g1#model3d).
+Interactive 3D, specs and sources: [Unitree Robotics G1 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-g1#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/unitree-g1) · [all Unitree Robotics robots](https://globalrobotindex.com/en/companies/unitree-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

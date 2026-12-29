@@ -1,7 +1,8 @@
 # UFACTORY xArm 6 3D model
 
 **Model shown:** xArm 6  
-Interactive 3D, specs and sources: [UFACTORY xArm 6 on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-xarm-6#model3d).
+Interactive 3D, specs and sources: [UFACTORY xArm 6 on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-xarm-6#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/ufactory-xarm-6) · [all UFACTORY robots](https://globalrobotindex.com/en/companies/ufactory) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

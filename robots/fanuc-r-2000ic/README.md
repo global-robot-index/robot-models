@@ -1,7 +1,8 @@
 # Fanuc R-2000iC 3D model
 
 **Model shown:** R-2000iC/165F (the variant whose specs the listing shows)  
-Interactive 3D, specs and sources: [Fanuc R-2000iC on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-r-2000ic#model3d).
+Interactive 3D, specs and sources: [Fanuc R-2000iC on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-r-2000ic#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-r-2000ic) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

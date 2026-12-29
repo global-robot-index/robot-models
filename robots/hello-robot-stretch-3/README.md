@@ -1,7 +1,8 @@
 # Hello Robot Stretch 3 3D model
 
 **Model shown:** Stretch 3  
-Interactive 3D, specs and sources: [Hello Robot Stretch 3 on Global Robot Index](https://globalrobotindex.com/en/robots/hello-robot-stretch-3#model3d).
+Interactive 3D, specs and sources: [Hello Robot Stretch 3 on Global Robot Index](https://globalrobotindex.com/en/robots/hello-robot-stretch-3#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/hello-robot-stretch-3) · [all Hello Robot robots](https://globalrobotindex.com/en/companies/hello-robot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

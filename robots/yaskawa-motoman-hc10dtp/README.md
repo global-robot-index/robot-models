@@ -1,7 +1,8 @@
 # Yaskawa Motoman HC10DTP 3D model
 
 **Model shown:** HC10DTP (Yaskawa model file "hc10dtp_b00")  
-Interactive 3D, specs and sources: [Yaskawa Motoman HC10DTP on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-hc10dtp#model3d).
+Interactive 3D, specs and sources: [Yaskawa Motoman HC10DTP on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-hc10dtp#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/yaskawa-motoman-hc10dtp) · [all Yaskawa Motoman robots](https://globalrobotindex.com/en/companies/yaskawa-motoman) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
 # LinkerBot Linker Hand O6 3D model
 
 **Model shown:** Linker Hand O6 (right)  
-Interactive 3D, specs and sources: [LinkerBot Linker Hand O6 on Global Robot Index](https://globalrobotindex.com/en/robots/linkerbot-linker-hand-o6#model3d).
+Interactive 3D, specs and sources: [LinkerBot Linker Hand O6 on Global Robot Index](https://globalrobotindex.com/en/robots/linkerbot-linker-hand-o6#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/linkerbot-linker-hand-o6) · [all LinkerBot robots](https://globalrobotindex.com/en/companies/linkerbot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

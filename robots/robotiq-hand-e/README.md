@@ -1,7 +1,8 @@
 # Robotiq Hand-E 3D model
 
 **Model shown:** Hand-E, 50 mm stroke (Robotiq model file "robotiq_hand_e_gripper")  
-Interactive 3D, specs and sources: [Robotiq Hand-E on Global Robot Index](https://globalrobotindex.com/en/robots/robotiq-hand-e#model3d).
+Interactive 3D, specs and sources: [Robotiq Hand-E on Global Robot Index](https://globalrobotindex.com/en/robots/robotiq-hand-e#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/robotiq-hand-e) · [all Robotiq robots](https://globalrobotindex.com/en/companies/robotiq) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

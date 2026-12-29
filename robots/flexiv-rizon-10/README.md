@@ -1,7 +1,8 @@
 # Flexiv RIZON 10 3D model
 
 **Model shown:** Rizon 10  
-Interactive 3D, specs and sources: [Flexiv RIZON 10 on Global Robot Index](https://globalrobotindex.com/en/robots/flexiv-rizon-10#model3d).
+Interactive 3D, specs and sources: [Flexiv RIZON 10 on Global Robot Index](https://globalrobotindex.com/en/robots/flexiv-rizon-10#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/flexiv-rizon-10) · [all Flexiv robots](https://globalrobotindex.com/en/companies/flexiv) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
-# RobStride EduLite 05 3D model
+# Robstride EduLite 05 3D model
 
-**Model shown:** EduLite 05 — supplier-simplified static exterior; hardware revision unmarked
-Interactive 3D, specs and sources: [RobStride EduLite 05 on Global Robot Index](https://globalrobotindex.com/en/robots/robstride-edulite-05#model3d).
+**Model shown:** EduLite 05 — supplier-simplified static exterior; hardware revision unmarked  
+Interactive 3D, specs and sources: [Robstride EduLite 05 on Global Robot Index](https://globalrobotindex.com/en/robots/robstride-edulite-05#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/robstride-edulite-05) · [all Robstride robots](https://globalrobotindex.com/en/companies/robstride) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

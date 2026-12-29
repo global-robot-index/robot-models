@@ -1,7 +1,8 @@
-# R-Series Actuator 3D model
+# HEBI Robotics R-Series Actuator 3D model
 
-**Model shown:** HEBI R-Series — R8 straight-connector exterior; gear ratio unspecified
-Interactive 3D, specs and sources: [R-Series Actuator on Global Robot Index](https://globalrobotindex.com/en/robots/hebi-robotics-r-series-actuator#model3d).
+**Model shown:** HEBI R-Series — R8 straight-connector exterior; gear ratio unspecified  
+Interactive 3D, specs and sources: [HEBI Robotics R-Series Actuator on Global Robot Index](https://globalrobotindex.com/en/robots/hebi-robotics-r-series-actuator#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/hebi-robotics-r-series-actuator) · [all HEBI Robotics robots](https://globalrobotindex.com/en/companies/hebi-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

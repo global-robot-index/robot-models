@@ -1,7 +1,8 @@
 # Unitree Robotics R1 3D model, configurator version
 
 **Model shown:** R1 AIR (Unitree model file R1_AIR: 20 joints, 4-DoF arms, no waist or head joints)  
-An add-on version shown in the official configurator on [Unitree Robotics R1 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-r1#configure) for: edition air.
+An add-on version shown in the official configurator on [Unitree Robotics R1 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-r1#configure) for: edition air.  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/unitree-r1) · [all Unitree Robotics robots](https://globalrobotindex.com/en/companies/unitree-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

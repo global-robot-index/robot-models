@@ -1,7 +1,8 @@
 # UFACTORY xArm 6 3D model, configurator version
 
 **Model shown:** xArm 6 with the Vacuum Gripper (UFACTORY model files, xacro argument add_vacuum_gripper)  
-An add-on version shown in the official configurator on [UFACTORY xArm 6 on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-xarm-6#configure) for: vacuum-gripper.
+An add-on version shown in the official configurator on [UFACTORY xArm 6 on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-xarm-6#configure) for: vacuum-gripper.  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/ufactory-xarm-6) · [all UFACTORY robots](https://globalrobotindex.com/en/companies/ufactory) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

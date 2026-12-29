@@ -1,7 +1,8 @@
 # Kinova Gen3 3D model, configurator version
 
 **Model shown:** Gen3 6-DoF with the vision module (Kinova model file gen3.xacro)  
-An add-on version shown in the official configurator on [Kinova Gen3 on Global Robot Index](https://globalrobotindex.com/en/robots/kinova-gen3#configure) for: edition gen3-6dof, vision-module.
+An add-on version shown in the official configurator on [Kinova Gen3 on Global Robot Index](https://globalrobotindex.com/en/robots/kinova-gen3#configure) for: edition gen3-6dof, vision-module.  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kinova-gen3) · [all Kinova robots](https://globalrobotindex.com/en/companies/kinova) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

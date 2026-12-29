@@ -1,7 +1,8 @@
 # Yaskawa Motoman GP200R 3D model
 
 **Model shown:** GP200R (Yaskawa model file "gp200r")  
-Interactive 3D, specs and sources: [Yaskawa Motoman GP200R on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-gp200r#model3d).
+Interactive 3D, specs and sources: [Yaskawa Motoman GP200R on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-gp200r#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/yaskawa-motoman-gp200r) · [all Yaskawa Motoman robots](https://globalrobotindex.com/en/companies/yaskawa-motoman) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
 # Unitree Robotics H2 3D model
 
 **Model shown:** H2  
-Interactive 3D, specs and sources: [Unitree Robotics H2 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-h2#model3d).
+Interactive 3D, specs and sources: [Unitree Robotics H2 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-h2#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/unitree-h2) · [all Unitree Robotics robots](https://globalrobotindex.com/en/companies/unitree-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

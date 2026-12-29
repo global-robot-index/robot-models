@@ -1,7 +1,8 @@
 # KUKA KR FORTEC 3D model
 
 **Model shown:** KR 340 R3400-2 (one type of the KR FORTEC family)  
-Interactive 3D, specs and sources: [KUKA KR FORTEC on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-fortec#model3d).
+Interactive 3D, specs and sources: [KUKA KR FORTEC on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-fortec#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-kr-fortec) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

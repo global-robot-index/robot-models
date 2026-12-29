@@ -1,7 +1,8 @@
 # Shadow Robot Shadow Dexterous Hand Lite 3D model
 
 **Model shown:** Shadow Dexterous Hand Lite (right; Shadow model "hand_g", fingers th ff mf rf)  
-Interactive 3D, specs and sources: [Shadow Robot Shadow Dexterous Hand Lite on Global Robot Index](https://globalrobotindex.com/en/robots/shadow-robot-shadow-dexterous-hand-lite#model3d).
+Interactive 3D, specs and sources: [Shadow Robot Shadow Dexterous Hand Lite on Global Robot Index](https://globalrobotindex.com/en/robots/shadow-robot-shadow-dexterous-hand-lite#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/shadow-robot-shadow-dexterous-hand-lite) · [all Shadow Robot robots](https://globalrobotindex.com/en/companies/shadow-robot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

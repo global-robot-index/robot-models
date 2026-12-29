@@ -1,7 +1,8 @@
 # Shadow Robot DEX-EE 3D model
 
 **Model shown:** DEX-EE  
-Interactive 3D, specs and sources: [Shadow Robot DEX-EE on Global Robot Index](https://globalrobotindex.com/en/robots/shadow-robot-dex-ee#model3d).
+Interactive 3D, specs and sources: [Shadow Robot DEX-EE on Global Robot Index](https://globalrobotindex.com/en/robots/shadow-robot-dex-ee#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/shadow-robot-dex-ee) · [all Shadow Robot robots](https://globalrobotindex.com/en/companies/shadow-robot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

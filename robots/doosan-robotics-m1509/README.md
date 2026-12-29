@@ -1,7 +1,8 @@
 # Doosan Robotics M1509 3D model
 
 **Model shown:** M1509  
-Interactive 3D, specs and sources: [Doosan Robotics M1509 on Global Robot Index](https://globalrobotindex.com/en/robots/doosan-robotics-m1509#model3d).
+Interactive 3D, specs and sources: [Doosan Robotics M1509 on Global Robot Index](https://globalrobotindex.com/en/robots/doosan-robotics-m1509#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/doosan-robotics-m1509) · [all Doosan Robotics robots](https://globalrobotindex.com/en/companies/doosan-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
-# ABB IRB 2600 3D model
+# ABB Robotics IRB 2600 3D model
 
 **Model shown:** IRB 2600-12/1.85 (12 kg, 1.85 m; explicit family representative)  
-Interactive 3D, specs and sources: [ABB IRB 2600 on Global Robot Index](https://globalrobotindex.com/en/robots/abb-irb-2600#model3d).
+Interactive 3D, specs and sources: [ABB Robotics IRB 2600 on Global Robot Index](https://globalrobotindex.com/en/robots/abb-irb-2600#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/abb-irb-2600) · [all ABB Robotics robots](https://globalrobotindex.com/en/companies/abb-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

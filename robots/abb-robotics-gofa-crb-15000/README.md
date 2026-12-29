@@ -1,7 +1,8 @@
 # ABB Robotics GoFa (CRB 15000) 3D model
 
 **Model shown:** GoFa CRB 15000-5/0.95 (ROS-Industrial model file "crb15000_5_95")  
-Interactive 3D, specs and sources: [ABB Robotics GoFa (CRB 15000) on Global Robot Index](https://globalrobotindex.com/en/robots/abb-robotics-gofa-crb-15000#model3d).
+Interactive 3D, specs and sources: [ABB Robotics GoFa (CRB 15000) on Global Robot Index](https://globalrobotindex.com/en/robots/abb-robotics-gofa-crb-15000#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/abb-robotics-gofa-crb-15000) · [all ABB Robotics robots](https://globalrobotindex.com/en/companies/abb-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

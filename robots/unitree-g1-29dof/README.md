@@ -1,7 +1,8 @@
 # Unitree Robotics G1 3D model, configurator version
 
 **Model shown:** G1 29-DoF (rev 1.0)  
-An add-on version shown in the official configurator on [Unitree Robotics G1 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-g1#configure) for: waist-3dof, wrist-2dof.
+An add-on version shown in the official configurator on [Unitree Robotics G1 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-g1#configure) for: waist-3dof, wrist-2dof.  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/unitree-g1) · [all Unitree Robotics robots](https://globalrobotindex.com/en/companies/unitree-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

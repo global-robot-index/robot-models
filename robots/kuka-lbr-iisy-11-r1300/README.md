@@ -1,7 +1,8 @@
 # KUKA LBR iisy 11 R1300 3D model
 
 **Model shown:** LBR iisy 11 R1300  
-Interactive 3D, specs and sources: [KUKA LBR iisy 11 R1300 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-lbr-iisy-11-r1300#model3d).
+Interactive 3D, specs and sources: [KUKA LBR iisy 11 R1300 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-lbr-iisy-11-r1300#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-lbr-iisy-11-r1300) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

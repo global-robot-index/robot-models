@@ -1,7 +1,8 @@
 # RobStride 00 3D model
 
-**Model shown:** RobStride 00 — supplier-simplified static exterior; hardware revision unmarked
-Interactive 3D, specs and sources: [RobStride 00 on Global Robot Index](https://globalrobotindex.com/en/robots/robstride-00#model3d).
+**Model shown:** RobStride 00 — supplier-simplified static exterior; hardware revision unmarked  
+Interactive 3D, specs and sources: [RobStride 00 on Global Robot Index](https://globalrobotindex.com/en/robots/robstride-00#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/robstride-00) · [all Robstride robots](https://globalrobotindex.com/en/companies/robstride) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

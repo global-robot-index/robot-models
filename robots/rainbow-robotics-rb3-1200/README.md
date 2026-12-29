@@ -1,7 +1,8 @@
 # Rainbow Robotics RB3-1200 3D model
 
 **Model shown:** RB3-1200, U-Version (Rainbow model file "rb3_1200e_u")  
-Interactive 3D, specs and sources: [Rainbow Robotics RB3-1200 on Global Robot Index](https://globalrobotindex.com/en/robots/rainbow-robotics-rb3-1200#model3d).
+Interactive 3D, specs and sources: [Rainbow Robotics RB3-1200 on Global Robot Index](https://globalrobotindex.com/en/robots/rainbow-robotics-rb3-1200#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/rainbow-robotics-rb3-1200) · [all Rainbow Robotics robots](https://globalrobotindex.com/en/companies/rainbow-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

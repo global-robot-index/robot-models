@@ -1,7 +1,8 @@
 # Kinova Gen3 lite 3D model
 
 **Model shown:** Gen3 lite with 2-finger gripper  
-Interactive 3D, specs and sources: [Kinova Gen3 lite on Global Robot Index](https://globalrobotindex.com/en/robots/kinova-gen3-lite#model3d).
+Interactive 3D, specs and sources: [Kinova Gen3 lite on Global Robot Index](https://globalrobotindex.com/en/robots/kinova-gen3-lite#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kinova-gen3-lite) · [all Kinova robots](https://globalrobotindex.com/en/companies/kinova) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

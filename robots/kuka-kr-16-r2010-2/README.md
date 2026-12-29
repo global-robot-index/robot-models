@@ -1,7 +1,8 @@
 # KUKA KR 16 R2010-2 3D model
 
 **Model shown:** KR 16 R2010-2  
-Interactive 3D, specs and sources: [KUKA KR 16 R2010-2 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-16-r2010-2#model3d).
+Interactive 3D, specs and sources: [KUKA KR 16 R2010-2 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-16-r2010-2#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-kr-16-r2010-2) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

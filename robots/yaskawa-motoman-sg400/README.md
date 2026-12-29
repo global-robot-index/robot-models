@@ -1,7 +1,8 @@
 # Yaskawa Motoman SG400 3D model
 
 **Model shown:** SG400 YR-1-04SX400-A00 — static exterior; articulation disabled  
-Interactive 3D, specs and sources: [Yaskawa Motoman SG400 on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-sg400#model3d).
+Interactive 3D, specs and sources: [Yaskawa Motoman SG400 on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-sg400#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/yaskawa-motoman-sg400) · [all Yaskawa Motoman robots](https://globalrobotindex.com/en/companies/yaskawa-motoman) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

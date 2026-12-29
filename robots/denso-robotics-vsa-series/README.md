@@ -1,7 +1,8 @@
-# DENSO VSA series — VS060 representative 3D model
+# Denso Robotics VSA Series 3D model
 
 **Model shown:** VSA Series representative: VS060A3-AV6-NNN-NNN A (VS-060), 605 mm arm length  
-Interactive 3D, specs and sources: [DENSO VSA series — VS060 representative on Global Robot Index](https://globalrobotindex.com/en/robots/denso-robotics-vsa-series#model3d).
+Interactive 3D, specs and sources: [Denso Robotics VSA Series on Global Robot Index](https://globalrobotindex.com/en/robots/denso-robotics-vsa-series#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/denso-robotics-vsa-series) · [all Denso Robotics robots](https://globalrobotindex.com/en/companies/denso-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

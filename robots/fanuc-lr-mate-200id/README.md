@@ -1,7 +1,8 @@
 # Fanuc LR Mate 200iD 3D model
 
 **Model shown:** LR Mate 200iD (7 kg, 717 mm)  
-Interactive 3D, specs and sources: [Fanuc LR Mate 200iD on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-lr-mate-200id#model3d).
+Interactive 3D, specs and sources: [Fanuc LR Mate 200iD on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-lr-mate-200id#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-lr-mate-200id) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

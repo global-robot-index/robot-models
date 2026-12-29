@@ -1,7 +1,8 @@
-# Noetix N2 3D model
+# Noetix Robotics N2 3D model
 
 **Model shown:** N2 maker simulation configuration (18 moving joints)  
-Interactive 3D, specs and sources: [Noetix N2 on Global Robot Index](https://globalrobotindex.com/en/robots/noetix-n2#model3d).
+Interactive 3D, specs and sources: [Noetix Robotics N2 on Global Robot Index](https://globalrobotindex.com/en/robots/noetix-n2#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/noetix-n2) · [all Noetix Robotics robots](https://globalrobotindex.com/en/companies/noetix-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

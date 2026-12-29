@@ -1,7 +1,8 @@
-# FANUC CRX-25iA 3D model
+# Fanuc CRX-25iA 3D model
 
-**Model shown:** CRX-25iA (official shared CRX-30iA description)
-Interactive 3D, specs and sources: [FANUC CRX-25iA on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-crx-25ia#model3d).
+**Model shown:** CRX-25iA (official shared CRX-30iA description)  
+Interactive 3D, specs and sources: [Fanuc CRX-25iA on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-crx-25ia#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-crx-25ia) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

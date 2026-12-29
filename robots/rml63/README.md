@@ -1,7 +1,8 @@
-# RML63 Standard 3D model
+# RealMan Robotics RML63 Standard 3D model
 
 **Model shown:** RML63 Standard — 6 axes, 3 kg payload, 900 mm reach; no 6F/6FB sensor  
-Interactive 3D, specs and sources: [RML63 Standard on Global Robot Index](https://globalrobotindex.com/en/robots/rml63#model3d).
+Interactive 3D, specs and sources: [RealMan Robotics RML63 Standard on Global Robot Index](https://globalrobotindex.com/en/robots/rml63#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/rml63) · [all RealMan Robotics robots](https://globalrobotindex.com/en/companies/realman-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

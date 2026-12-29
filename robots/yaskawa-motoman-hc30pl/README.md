@@ -1,7 +1,8 @@
 # Yaskawa Motoman HC30PL 3D model
 
 **Model shown:** HC30PL (Yaskawa model file "hc30pl")  
-Interactive 3D, specs and sources: [Yaskawa Motoman HC30PL on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-hc30pl#model3d).
+Interactive 3D, specs and sources: [Yaskawa Motoman HC30PL on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-hc30pl#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/yaskawa-motoman-hc30pl) · [all Yaskawa Motoman robots](https://globalrobotindex.com/en/companies/yaskawa-motoman) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

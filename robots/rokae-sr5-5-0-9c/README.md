@@ -1,7 +1,8 @@
 # Rokae SR5-5/0.9C 3D model
 
 **Model shown:** xMate SR5  
-Interactive 3D, specs and sources: [Rokae SR5-5/0.9C on Global Robot Index](https://globalrobotindex.com/en/robots/rokae-sr5-5-0-9c#model3d).
+Interactive 3D, specs and sources: [Rokae SR5-5/0.9C on Global Robot Index](https://globalrobotindex.com/en/robots/rokae-sr5-5-0-9c#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/rokae-sr5-5-0-9c) · [all Rokae robots](https://globalrobotindex.com/en/companies/rokae) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

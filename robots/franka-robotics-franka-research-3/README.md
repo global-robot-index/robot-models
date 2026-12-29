@@ -1,7 +1,8 @@
 # Franka Robotics Franka Research 3 3D model
 
 **Model shown:** FR3  
-Interactive 3D, specs and sources: [Franka Robotics Franka Research 3 on Global Robot Index](https://globalrobotindex.com/en/robots/franka-robotics-franka-research-3#model3d).
+Interactive 3D, specs and sources: [Franka Robotics Franka Research 3 on Global Robot Index](https://globalrobotindex.com/en/robots/franka-robotics-franka-research-3#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/franka-robotics-franka-research-3) · [all Franka Robotics robots](https://globalrobotindex.com/en/companies/franka-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

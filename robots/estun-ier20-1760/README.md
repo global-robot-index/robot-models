@@ -1,7 +1,8 @@
 # Estun iER20-1760 3D model
 
 **Model shown:** iER20-1760 (ESTUN model file "iER20-1760")  
-Interactive 3D, specs and sources: [Estun iER20-1760 on Global Robot Index](https://globalrobotindex.com/en/robots/estun-ier20-1760#model3d).
+Interactive 3D, specs and sources: [Estun iER20-1760 on Global Robot Index](https://globalrobotindex.com/en/robots/estun-ier20-1760#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/estun-ier20-1760) · [all Estun robots](https://globalrobotindex.com/en/companies/estun) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

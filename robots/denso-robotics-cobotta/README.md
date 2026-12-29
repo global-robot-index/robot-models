@@ -1,7 +1,8 @@
 # Denso Robotics COBOTTA 3D model
 
 **Model shown:** COBOTTA (DENSO model files "cobotta")  
-Interactive 3D, specs and sources: [Denso Robotics COBOTTA on Global Robot Index](https://globalrobotindex.com/en/robots/denso-robotics-cobotta#model3d).
+Interactive 3D, specs and sources: [Denso Robotics COBOTTA on Global Robot Index](https://globalrobotindex.com/en/robots/denso-robotics-cobotta#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/denso-robotics-cobotta) · [all Denso Robotics robots](https://globalrobotindex.com/en/companies/denso-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

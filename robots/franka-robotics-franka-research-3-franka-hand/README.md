@@ -1,7 +1,8 @@
 # Franka Robotics Franka Research 3 3D model, configurator version
 
 **Model shown:** FR3 with the Franka Hand (Franka model file fr3, end effector "franka_hand")  
-An add-on version shown in the official configurator on [Franka Robotics Franka Research 3 on Global Robot Index](https://globalrobotindex.com/en/robots/franka-robotics-franka-research-3#configure) for: franka-hand.
+An add-on version shown in the official configurator on [Franka Robotics Franka Research 3 on Global Robot Index](https://globalrobotindex.com/en/robots/franka-robotics-franka-research-3#configure) for: franka-hand.  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/franka-robotics-franka-research-3) · [all Franka Robotics robots](https://globalrobotindex.com/en/companies/franka-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

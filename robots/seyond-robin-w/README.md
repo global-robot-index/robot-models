@@ -1,7 +1,8 @@
 # Seyond ROBIN W 3D model
 
 **Model shown:** ROBIN W — static exterior with connector; hardware revision unmarked  
-Interactive 3D, specs and sources: [Seyond ROBIN W on Global Robot Index](https://globalrobotindex.com/en/robots/seyond-robin-w#model3d).
+Interactive 3D, specs and sources: [Seyond ROBIN W on Global Robot Index](https://globalrobotindex.com/en/robots/seyond-robin-w#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/seyond-robin-w) · [all Seyond robots](https://globalrobotindex.com/en/companies/seyond) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

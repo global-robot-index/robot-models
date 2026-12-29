@@ -1,7 +1,8 @@
 # Doosan Robotics M0609 3D model
 
 **Model shown:** M0609  
-Interactive 3D, specs and sources: [Doosan Robotics M0609 on Global Robot Index](https://globalrobotindex.com/en/robots/doosan-robotics-m0609#model3d).
+Interactive 3D, specs and sources: [Doosan Robotics M0609 on Global Robot Index](https://globalrobotindex.com/en/robots/doosan-robotics-m0609#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/doosan-robotics-m0609) · [all Doosan Robotics robots](https://globalrobotindex.com/en/companies/doosan-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

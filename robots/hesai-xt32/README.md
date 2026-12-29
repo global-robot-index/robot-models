@@ -1,7 +1,8 @@
 # Hesai XT32 3D model
 
 **Model shown:** XT32 — static exterior; hardware revision unmarked in source  
-Interactive 3D, specs and sources: [Hesai XT32 on Global Robot Index](https://globalrobotindex.com/en/robots/hesai-xt32#model3d).
+Interactive 3D, specs and sources: [Hesai XT32 on Global Robot Index](https://globalrobotindex.com/en/robots/hesai-xt32#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/hesai-xt32) · [all Hesai robots](https://globalrobotindex.com/en/companies/hesai) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

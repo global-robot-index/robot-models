@@ -1,7 +1,8 @@
 # LinkerBot Linker Hand L30 Pro 3D model
 
 **Model shown:** Linker Hand L30 Pro (right; LinkerBot model file "l30_right", linker-sim-assets v1.0.0)  
-Interactive 3D, specs and sources: [LinkerBot Linker Hand L30 Pro on Global Robot Index](https://globalrobotindex.com/en/robots/linkerbot-linker-hand-l30-pro#model3d).
+Interactive 3D, specs and sources: [LinkerBot Linker Hand L30 Pro on Global Robot Index](https://globalrobotindex.com/en/robots/linkerbot-linker-hand-l30-pro#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/linkerbot-linker-hand-l30-pro) · [all LinkerBot robots](https://globalrobotindex.com/en/companies/linkerbot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

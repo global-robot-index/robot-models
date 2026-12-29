@@ -1,7 +1,8 @@
-# Clearpath Warthog W200 3D model
+# Clearpath Robotics Warthog UGV 3D model
 
 **Model shown:** Warthog W200 — standard yellow four-wheel platform  
-Interactive 3D, specs and sources: [Clearpath Warthog W200 on Global Robot Index](https://globalrobotindex.com/en/robots/clearpath-robotics-warthog-ugv#model3d).
+Interactive 3D, specs and sources: [Clearpath Robotics Warthog UGV on Global Robot Index](https://globalrobotindex.com/en/robots/clearpath-robotics-warthog-ugv#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/clearpath-robotics-warthog-ugv) · [all Clearpath Robotics robots](https://globalrobotindex.com/en/companies/clearpath-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

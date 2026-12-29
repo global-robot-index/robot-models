@@ -1,7 +1,8 @@
 # AGIBOT X2 Ultra 3D model
 
 **Model shown:** X2 Ultra (New Version), 31 body DoF without the optional dexterous hands (nameplate "X2 Ultra -N", AgiBot model files v1.4.0)  
-Interactive 3D, specs and sources: [AGIBOT X2 Ultra on Global Robot Index](https://globalrobotindex.com/en/robots/agibot-x2-ultra#model3d).
+Interactive 3D, specs and sources: [AGIBOT X2 Ultra on Global Robot Index](https://globalrobotindex.com/en/robots/agibot-x2-ultra#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/agibot-x2-ultra) · [all AgiBot robots](https://globalrobotindex.com/en/companies/agibot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

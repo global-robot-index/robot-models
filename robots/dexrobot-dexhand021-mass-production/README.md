@@ -1,7 +1,8 @@
 # DexRobot DexHand021 Mass Production 3D model
 
 **Model shown:** DexHand021 Mass Production (left; static exterior, articulation disabled)  
-Interactive 3D, specs and sources: [DexRobot DexHand021 Mass Production on Global Robot Index](https://globalrobotindex.com/en/robots/dexrobot-dexhand021-mass-production#model3d).
+Interactive 3D, specs and sources: [DexRobot DexHand021 Mass Production on Global Robot Index](https://globalrobotindex.com/en/robots/dexrobot-dexhand021-mass-production#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/dexrobot-dexhand021-mass-production) · [all DexRobot robots](https://globalrobotindex.com/en/companies/dexrobot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

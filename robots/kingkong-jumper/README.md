@@ -1,7 +1,8 @@
 # KingKong Jumper 3D model
 
 **Model shown:** Jumper engineering-prototype/reference exterior shown in current maker pre-order imagery  
-Interactive 3D, specs and sources: [KingKong Jumper on Global Robot Index](https://globalrobotindex.com/en/robots/kingkong-jumper#model3d).
+Interactive 3D, specs and sources: [KingKong Jumper on Global Robot Index](https://globalrobotindex.com/en/robots/kingkong-jumper#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kingkong-jumper) · [all KingKong robots](https://globalrobotindex.com/en/companies/kingkong) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

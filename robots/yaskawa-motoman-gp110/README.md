@@ -1,7 +1,8 @@
 # Yaskawa Motoman GP110 3D model
 
 **Model shown:** GP110 (Yaskawa model file "gp110")  
-Interactive 3D, specs and sources: [Yaskawa Motoman GP110 on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-gp110#model3d).
+Interactive 3D, specs and sources: [Yaskawa Motoman GP110 on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-gp110#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/yaskawa-motoman-gp110) · [all Yaskawa Motoman robots](https://globalrobotindex.com/en/companies/yaskawa-motoman) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
 # KUKA KR 8 R2100-2 arc HW 3D model
 
 **Model shown:** KR 8 R2100-2 arc HW  
-Interactive 3D, specs and sources: [KUKA KR 8 R2100-2 arc HW on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-8-r2100-2-arc-hw#model3d).
+Interactive 3D, specs and sources: [KUKA KR 8 R2100-2 arc HW on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-8-r2100-2-arc-hw#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-kr-8-r2100-2-arc-hw) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

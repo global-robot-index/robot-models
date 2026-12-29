@@ -1,7 +1,8 @@
 # Dobot CR16 3D model
 
 **Model shown:** CR16 — maker bare six-axis arm (not CR16A or CR16LA)  
-Interactive 3D, specs and sources: [Dobot CR16 on Global Robot Index](https://globalrobotindex.com/en/robots/dobot-cr16#model3d).
+Interactive 3D, specs and sources: [Dobot CR16 on Global Robot Index](https://globalrobotindex.com/en/robots/dobot-cr16#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/dobot-cr16) · [all Dobot robots](https://globalrobotindex.com/en/companies/dobot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 
@@ -26,7 +27,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/dobot-cr16--3fa3eef8107a.glb) (version `3fa3eef8107a`), or rebuild it with `python -m gri_models.build =dobot-cr16`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/dobot-cr16--0b20be80d2c0.glb) (version `0b20be80d2c0`), or rebuild it with `python -m gri_models.build =dobot-cr16`.
 - Size: 1.232 m tall, 65596 triangles, 328 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/dobot-cr16/`](../../review/dobot-cr16/).

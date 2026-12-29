@@ -1,7 +1,8 @@
 # ABB Robotics IRB 4600 3D model
 
 **Model shown:** IRB 4600-60/2.05 (ROS-Industrial model file "irb4600_60_205")  
-Interactive 3D, specs and sources: [ABB Robotics IRB 4600 on Global Robot Index](https://globalrobotindex.com/en/robots/abb-irb-4600#model3d).
+Interactive 3D, specs and sources: [ABB Robotics IRB 4600 on Global Robot Index](https://globalrobotindex.com/en/robots/abb-irb-4600#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/abb-irb-4600) · [all ABB Robotics robots](https://globalrobotindex.com/en/companies/abb-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

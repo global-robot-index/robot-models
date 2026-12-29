@@ -34,3 +34,6 @@ The build's licence check blocks approval; its height-vs-spec warning remains vi
 Evidence: `review/leju-kuavo-5-w/sources/` contains the live DB snapshot, complete
 maker manual HTML and article text, original maker images, source/notice
 verification and hashes. Independent reviews have not been run for this build.
+
+---
+Specs, photos and sources of the robot: [Leju KUAVO 5-W on Global Robot Index](https://globalrobotindex.com/en/robots/leju-kuavo-5-w).

@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ROBOTS = ROOT / 'robots'
 SITE = 'https://globalrobotindex.com'
+FOOTER = 'Part of [GRI robot-models]'
 ORIGIN = {
     'maker': "the manufacturer's own model files",
     'lab': 'a research lab model',
@@ -23,10 +24,13 @@ ORIGIN = {
 FORMAT = {'mjcf': 'MJCF', 'urdf': 'URDF', 'xacro': 'Xacro', 'sdf': 'SDF', 'mesh': 'mesh files'}
 
 
+MAKERS: dict[str, tuple[str, str]] = {}   # listing -> (maker's address on GRI, maker's name), filled by _names
+
+
 def _names(slugs: list[str]) -> dict[str, str]:
     try:
         from .sources import gri_db
-        rows = gri_db.rest_all('robots?select=slug,name_en,companies(name_en,short_name)&slug=in.(%s)'
+        rows = gri_db.rest_all('robots?select=slug,name_en,companies(slug,name_en,short_name)&slug=in.(%s)'
                                % ','.join(slugs))
     except Exception:
         return {}
@@ -35,12 +39,21 @@ def _names(slugs: list[str]) -> dict[str, str]:
         c = r.get('companies') or {}
         maker = c.get('short_name') or c.get('name_en') or ''
         name = r.get('name_en') or r['slug']
+        if c.get('slug'):
+            MAKERS[r['slug']] = (c['slug'], maker)
         out[r['slug']] = name if maker and name.lower().startswith(maker.lower()) else f'{maker} {name}'.strip()
     return out
 
 
 def _live() -> dict[str, str]:
-    """Live version per package key, from registry/status.json."""
+    """Live version per package key: from the database, else from registry/status.json (which is only as new as its last run)."""
+    try:
+        from .sources import gri_db
+        rows = gri_db.rest_all('asset_states?select=key,version&kind=in.(model,assembly)&stage=eq.published&order=key')
+        if rows:
+            return {r['key']: r['version'] for r in rows}
+    except Exception:
+        pass
     p = ROOT / 'registry' / 'status.json'
     if not p.exists():
         return {}
@@ -71,7 +84,12 @@ def page(key: str, m: dict, name: str, live: str | None) -> str:
         L.append(f'An add-on version shown in the official configurator on [{name} on Global Robot Index]'
                  f'({robot_page}#configure) for: {", ".join(o.replace("edition:", "edition ") for o in m.get("options") or []) or "the base edition"}.')
     else:
-        L.append(f'Interactive 3D, specs and sources: [{name} on Global Robot Index]({robot_page}#model3d).')
+        L.append(f'Interactive 3D, specs and sources: [{name} on Global Robot Index]({robot_page}#model3d).' if live else
+                 f'Specs, photos and sources: [{name} on Global Robot Index]({robot_page}).')
+    see = [f'[中文页面]({SITE}/zh/robots/{slug})']
+    if slug in MAKERS:
+        see.append(f'[all {MAKERS[slug][1]} robots]({SITE}/en/companies/{MAKERS[slug][0]})')
+    L[-1] += f'  \nSee also: {" · ".join([*see, f"[all 3D models]({SITE}/en/3d-models)"])}.'
     L += ['', '## Original source (credit)', '', '| | |', '|---|---|']
     L.append(f'| Geometry by | {p.get("author") or "—"} |')
     L.append(f'| Published as | {ORIGIN.get(p.get("origin") or "", p.get("origin") or "—")} |')
@@ -123,6 +141,13 @@ def page(key: str, m: dict, name: str, live: str | None) -> str:
     return '\n'.join(L)
 
 
+def _showcase(m: dict, key: str, live: str | None) -> str:
+    page = f'{SITE}/en/robots/{m.get("robot") or m.get("slug") or key}'
+    if m.get('asset'):
+        return f'[configurator]({page}#configure)' if live else f'[robot page]({page})'
+    return f'[3D view]({page}#model3d)' if live else f'[robot page]({page})'
+
+
 def index(rows: list[tuple[str, dict, str, str | None]]) -> str:
     L = ['# Robot 3D models', '',
          f'{len(rows)} packages. Each folder credits its original source in full and holds the licence notices. '
@@ -134,7 +159,7 @@ def index(rows: list[tuple[str, dict, str, str | None]]) -> str:
         src = f'[{_repo(repo)}]({repo.removesuffix(".git")})' if repo else '—'
         variant = (m.get('variant') or '').replace('|', '/')
         L.append(f'| [{name}]({key}/) | {variant} | {src} | {(m.get("license_info") or {}).get("spdx") or "—"} '
-                 f'| {"yes" if live else "no"} |')
+                 f'| {_showcase(m, key, live)} |')
     return '\n'.join(L) + '\n'
 
 
@@ -148,7 +173,14 @@ def main() -> None:
     for k, m in mans.items():
         slug = m.get('robot') or m.get('slug') or k
         name = names.get(slug, slug)
-        (ROBOTS / k / 'README.md').write_text(page(k, m, name, live.get(k)))
+        f = ROBOTS / k / 'README.md'
+        old = f.read_text() if f.exists() else ''
+        if old and FOOTER not in old:   # a note written by hand (a candidate): keep it, only make sure it links to the robot
+            link = f'{SITE}/en/robots/{slug}'
+            if link not in old:
+                f.write_text(old.rstrip() + f'\n\n---\nSpecs, photos and sources of the robot: [{name} on Global Robot Index]({link}).\n')
+        else:
+            f.write_text(page(k, m, name, live.get(k)))
         rows.append((k, m, name, live.get(k)))
     (ROBOTS / 'README.md').write_text(index(rows))
     print(f'{len(rows)} package pages written')

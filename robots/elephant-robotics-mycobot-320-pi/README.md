@@ -1,7 +1,8 @@
-# myCobot 320 Pi 3D model
+# Elephant Robotics myCobot 320 PI 3D model
 
 **Model shown:** myCobot 320 PI — maker 2022 bare six-axis arm  
-Interactive 3D, specs and sources: [myCobot 320 Pi on Global Robot Index](https://globalrobotindex.com/en/robots/elephant-robotics-mycobot-320-pi#model3d).
+Interactive 3D, specs and sources: [Elephant Robotics myCobot 320 PI on Global Robot Index](https://globalrobotindex.com/en/robots/elephant-robotics-mycobot-320-pi#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/elephant-robotics-mycobot-320-pi) · [all Elephant Robotics robots](https://globalrobotindex.com/en/companies/elephant-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

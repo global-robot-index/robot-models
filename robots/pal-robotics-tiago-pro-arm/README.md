@@ -1,7 +1,8 @@
 # PAL Robotics TIAGo Pro Arm 3D model
 
 **Model shown:** TIAGo Pro Arm, spherical wrist, without end effector (PAL model "pal_sea_arm", standalone version)  
-Interactive 3D, specs and sources: [PAL Robotics TIAGo Pro Arm on Global Robot Index](https://globalrobotindex.com/en/robots/pal-robotics-tiago-pro-arm#model3d).
+Interactive 3D, specs and sources: [PAL Robotics TIAGo Pro Arm on Global Robot Index](https://globalrobotindex.com/en/robots/pal-robotics-tiago-pro-arm#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/pal-robotics-tiago-pro-arm) · [all PAL Robotics robots](https://globalrobotindex.com/en/companies/pal-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

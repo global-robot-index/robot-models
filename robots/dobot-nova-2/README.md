@@ -1,7 +1,8 @@
 # Dobot Nova 2 3D model
 
 **Model shown:** Nova 2  
-Interactive 3D, specs and sources: [Dobot Nova 2 on Global Robot Index](https://globalrobotindex.com/en/robots/dobot-nova-2#model3d).
+Interactive 3D, specs and sources: [Dobot Nova 2 on Global Robot Index](https://globalrobotindex.com/en/robots/dobot-nova-2#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/dobot-nova-2) · [all Dobot robots](https://globalrobotindex.com/en/companies/dobot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

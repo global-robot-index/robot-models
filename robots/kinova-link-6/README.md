@@ -1,7 +1,8 @@
 # Kinova Link 6 3D model
 
 **Model shown:** Link 6 (Kinova model file link6.urdf.xacro, no gripper)  
-Interactive 3D, specs and sources: [Kinova Link 6 on Global Robot Index](https://globalrobotindex.com/en/robots/kinova-link-6#model3d).
+Interactive 3D, specs and sources: [Kinova Link 6 on Global Robot Index](https://globalrobotindex.com/en/robots/kinova-link-6#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kinova-link-6) · [all Kinova robots](https://globalrobotindex.com/en/companies/kinova) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

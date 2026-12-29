@@ -1,7 +1,8 @@
 # Deep Robotics DR02 3D model, configurator version
 
 **Model shown:** DR02 Pro (Deep Robotics model file DR02_pro: 7-DoF arms, 3-DoF waist, 2-DoF head)  
-An add-on version shown in the official configurator on [Deep Robotics DR02 on Global Robot Index](https://globalrobotindex.com/en/robots/deep-robotics-dr02#configure) for: edition dr02-pro.
+An add-on version shown in the official configurator on [Deep Robotics DR02 on Global Robot Index](https://globalrobotindex.com/en/robots/deep-robotics-dr02#configure) for: edition dr02-pro.  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/deep-robotics-dr02) · [all Deep Robotics robots](https://globalrobotindex.com/en/companies/deep-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
 # AGIBOT G2 3D model
 
 **Model shown:** AGIBOT G2 with OmniPicker grippers (AgiBot Genie Sim model "g2_crs_omnipicker", crs arms)  
-Interactive 3D, specs and sources: [AGIBOT G2 on Global Robot Index](https://globalrobotindex.com/en/robots/agibot-g2#model3d).
+Interactive 3D, specs and sources: [AGIBOT G2 on Global Robot Index](https://globalrobotindex.com/en/robots/agibot-g2#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/agibot-g2) · [all AgiBot robots](https://globalrobotindex.com/en/companies/agibot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
 # KUKA KR CYBERTECH 3D model
 
 **Model shown:** KR 35 R1840-3 (one type of the KR CYBERTECH family)  
-Interactive 3D, specs and sources: [KUKA KR CYBERTECH on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-cybertech#model3d).
+Interactive 3D, specs and sources: [KUKA KR CYBERTECH on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-cybertech#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-kr-cybertech) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

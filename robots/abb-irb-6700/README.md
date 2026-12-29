@@ -1,7 +1,8 @@
 # ABB Robotics IRB 6700 3D model
 
 **Model shown:** IRB 6700-235/2.65 (ROS-Industrial model file "irb6700_235_265")  
-Interactive 3D, specs and sources: [ABB Robotics IRB 6700 on Global Robot Index](https://globalrobotindex.com/en/robots/abb-irb-6700#model3d).
+Interactive 3D, specs and sources: [ABB Robotics IRB 6700 on Global Robot Index](https://globalrobotindex.com/en/robots/abb-irb-6700#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/abb-irb-6700) · [all ABB Robotics robots](https://globalrobotindex.com/en/companies/abb-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

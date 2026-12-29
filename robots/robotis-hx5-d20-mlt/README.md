@@ -1,7 +1,8 @@
-# ROBOTIS HX5-D20-MLT 3D model
+# Robotis HX5-D20-MLT 3D model
 
 **Model shown:** HX5-D20-MLT (left, XM335, tactile fingertips; maker geometry hx5_d20_rev2)  
-Interactive 3D, specs and sources: [ROBOTIS HX5-D20-MLT on Global Robot Index](https://globalrobotindex.com/en/robots/robotis-hx5-d20-mlt#model3d).
+Interactive 3D, specs and sources: [Robotis HX5-D20-MLT on Global Robot Index](https://globalrobotindex.com/en/robots/robotis-hx5-d20-mlt#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/robotis-hx5-d20-mlt) · [all Robotis robots](https://globalrobotindex.com/en/companies/robotis) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

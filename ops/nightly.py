@@ -582,9 +582,9 @@ def conflicting(root: Path, base: str, wt: Path, p: str, ours: bytes) -> bool:
 
 def index_mark_live(text: str, key: str, name: str, m: dict) -> str:
     from gri_models import readmes
-    row = re.compile(rf'^(\| \[[^\]]*\]\({re.escape(key)}/\) .*)\| no \|$', re.M)
+    row = re.compile(rf'^(\| \[[^\]]*\]\({re.escape(key)}/\) .*)\| (?:no|\[robot page\]\([^)]*\)) \|$', re.M)
     if row.search(text):
-        return row.sub(r'\1| yes |', text, count=1)
+        return row.sub(lambda mo: f'{mo.group(1)}| {readmes._showcase(m, key, "live")} |', text, count=1)
     if re.search(rf'\]\({re.escape(key)}/\)', text):
         return text  # already listed as live
     new = readmes.index([(key, m, name, 'live')]).splitlines()[-1]

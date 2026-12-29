@@ -1,7 +1,8 @@
 # Fanuc CRX-20iA/L 3D model
 
 **Model shown:** CRX-20iA/L  
-Interactive 3D, specs and sources: [Fanuc CRX-20iA/L on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-crx-20ia-l#model3d).
+Interactive 3D, specs and sources: [Fanuc CRX-20iA/L on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-crx-20ia-l#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-crx-20ia-l) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

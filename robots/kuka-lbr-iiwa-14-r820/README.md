@@ -1,7 +1,8 @@
 # KUKA LBR iiwa 14 R820 3D model
 
 **Model shown:** LBR iiwa 14 R820  
-Interactive 3D, specs and sources: [KUKA LBR iiwa 14 R820 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-lbr-iiwa-14-r820#model3d).
+Interactive 3D, specs and sources: [KUKA LBR iiwa 14 R820 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-lbr-iiwa-14-r820#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-lbr-iiwa-14-r820) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
-# ECO65 Standard 3D model
+# RealMan Robotics ECO65 3D model
 
 **Model shown:** ECO65 Standard — 6 axes, 5 kg payload, 610 mm reach; no 6F/6FB sensor  
-Interactive 3D, specs and sources: [ECO65 Standard on Global Robot Index](https://globalrobotindex.com/en/robots/eco65#model3d).
+Interactive 3D, specs and sources: [RealMan Robotics ECO65 on Global Robot Index](https://globalrobotindex.com/en/robots/eco65#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/eco65) · [all RealMan Robotics robots](https://globalrobotindex.com/en/companies/realman-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

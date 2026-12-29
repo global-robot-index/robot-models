@@ -1,7 +1,8 @@
 # Unitree Robotics Dex3-1 3D model
 
 **Model shown:** Dex3-1 (right)  
-Interactive 3D, specs and sources: [Unitree Robotics Dex3-1 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-dex3-1#model3d).
+Interactive 3D, specs and sources: [Unitree Robotics Dex3-1 on Global Robot Index](https://globalrobotindex.com/en/robots/unitree-dex3-1#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/unitree-dex3-1) · [all Unitree Robotics robots](https://globalrobotindex.com/en/companies/unitree-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

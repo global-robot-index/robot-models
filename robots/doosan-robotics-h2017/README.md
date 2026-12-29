@@ -1,7 +1,8 @@
 # Doosan Robotics H2017 3D model
 
 **Model shown:** H2017  
-Interactive 3D, specs and sources: [Doosan Robotics H2017 on Global Robot Index](https://globalrobotindex.com/en/robots/doosan-robotics-h2017#model3d).
+Interactive 3D, specs and sources: [Doosan Robotics H2017 on Global Robot Index](https://globalrobotindex.com/en/robots/doosan-robotics-h2017#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/doosan-robotics-h2017) · [all Doosan Robotics robots](https://globalrobotindex.com/en/companies/doosan-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
 # UBTECH Robotics Walker Tienkung · Embodied Intelligence 3D model
 
 **Model shown:** Walker TienKung with 6-DoF hands, 42 active joints (UBTECH model file "tiangong2.0_pro_with_hands")  
-Interactive 3D, specs and sources: [UBTECH Robotics Walker Tienkung · Embodied Intelligence on Global Robot Index](https://globalrobotindex.com/en/robots/ubtech-walker-tienkung-embodied#model3d).
+Interactive 3D, specs and sources: [UBTECH Robotics Walker Tienkung · Embodied Intelligence on Global Robot Index](https://globalrobotindex.com/en/robots/ubtech-walker-tienkung-embodied#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/ubtech-walker-tienkung-embodied) · [all UBTECH Robotics robots](https://globalrobotindex.com/en/companies/ubtech-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

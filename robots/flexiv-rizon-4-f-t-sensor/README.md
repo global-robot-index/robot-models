@@ -1,7 +1,8 @@
 # Flexiv RIZON 4 + F/T Sensor 3D model
 
 **Model shown:** Rizon 4 + F/T Sensor (model files "Rizon4s", flange 43 mm longer than on Rizon 4)  
-Interactive 3D, specs and sources: [Flexiv RIZON 4 + F/T Sensor on Global Robot Index](https://globalrobotindex.com/en/robots/flexiv-rizon-4-f-t-sensor#model3d).
+Interactive 3D, specs and sources: [Flexiv RIZON 4 + F/T Sensor on Global Robot Index](https://globalrobotindex.com/en/robots/flexiv-rizon-4-f-t-sensor#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/flexiv-rizon-4-f-t-sensor) · [all Flexiv robots](https://globalrobotindex.com/en/companies/flexiv) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

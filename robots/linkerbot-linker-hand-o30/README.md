@@ -1,7 +1,8 @@
 # LinkerBot Linker Hand O30 3D model
 
 **Model shown:** Linker Hand O30 (right; model files "linkerhand_O30i", revision 0803)  
-Interactive 3D, specs and sources: [LinkerBot Linker Hand O30 on Global Robot Index](https://globalrobotindex.com/en/robots/linkerbot-linker-hand-o30#model3d).
+Interactive 3D, specs and sources: [LinkerBot Linker Hand O30 on Global Robot Index](https://globalrobotindex.com/en/robots/linkerbot-linker-hand-o30#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/linkerbot-linker-hand-o30) · [all LinkerBot robots](https://globalrobotindex.com/en/companies/linkerbot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 
@@ -27,7 +28,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =linkerbot-linker-hand-o30`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/linkerbot-linker-hand-o30--7fd26a1b049c.glb) (version `7fd26a1b049c`), or rebuild it with `python -m gri_models.build =linkerbot-linker-hand-o30`.
 - Size: 0.203 m tall, 220000 triangles, 1121 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/linkerbot-linker-hand-o30/`](../../review/linkerbot-linker-hand-o30/).

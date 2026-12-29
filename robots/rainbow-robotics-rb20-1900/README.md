@@ -1,7 +1,8 @@
 # Rainbow Robotics RB20-1900 3D model
 
 **Model shown:** RB20-1900, U-Version (Rainbow model file "rb20_1900es_u")  
-Interactive 3D, specs and sources: [Rainbow Robotics RB20-1900 on Global Robot Index](https://globalrobotindex.com/en/robots/rainbow-robotics-rb20-1900#model3d).
+Interactive 3D, specs and sources: [Rainbow Robotics RB20-1900 on Global Robot Index](https://globalrobotindex.com/en/robots/rainbow-robotics-rb20-1900#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/rainbow-robotics-rb20-1900) · [all Rainbow Robotics robots](https://globalrobotindex.com/en/companies/rainbow-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
 # Yaskawa Motoman GP4 3D model
 
 **Model shown:** GP4 (Yaskawa model file "gp4")  
-Interactive 3D, specs and sources: [Yaskawa Motoman GP4 on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-gp4#model3d).
+Interactive 3D, specs and sources: [Yaskawa Motoman GP4 on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-gp4#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/yaskawa-motoman-gp4) · [all Yaskawa Motoman robots](https://globalrobotindex.com/en/companies/yaskawa-motoman) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

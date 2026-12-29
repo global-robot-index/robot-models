@@ -84,6 +84,7 @@ FIGURES = [
     ({'actuator', 'other-component'}, 'wheel_diameter_mm', 'diameter', 1.0, 'wheel diameter (the two equal sides of the round body)'),
     (PART_CATS, 'height_mm', 'height', 1.0, 'height of the model in the maker file orientation'),
 ]
+BOX_FIELDS = ('dimensions_mm', 'folded_dimensions')
 NEEDS = {
     'humanoid': 'height_cm', 'quadruped': 'height_cm', 'mobile-manipulator': 'height_cm',
     'cobot': 'reach_mm', 'industrial-arm': 'reach_mm', 'education': 'reach_mm',
@@ -135,7 +136,17 @@ class Db:
 
     def figure(self, robot, field):
         v = self.specs.get((robot['id'], field))
+        if isinstance(v, dict):
+            v = v['num']
         return float(v) if v is not None else None
+
+    def top(self, robot, field):
+        v = self.specs.get((robot['id'], field))
+        return float(v['max']) if isinstance(v, dict) and v.get('max') else None
+
+    def text(self, robot, field):
+        v = self.specs.get((robot['id'], field))
+        return v.get('text') if isinstance(v, dict) else None
 
 
 def load_db(slugs) -> Db:
@@ -151,12 +162,8 @@ def load_db(slugs) -> Db:
         for c in gri_db.rest_all('companies?select=id,name_en,short_name&id=in.(' + ','.join(cids[i:i + 40]) + ')'):
             companies[c['id']] = c
     ids = sorted(r['id'] for r in robots.values())
-    fields = sorted({f[1] for f in FIGURES})
-    specs = {}
-    for i in range(0, len(ids), 40):
-        for s in gri_db.rest_all('robot_specs?select=robot_id,field_key,value_num&is_current=eq.true&value_num=not.is.null&field_key=in.('
-                                 + ','.join(fields) + ')&robot_id=in.(' + ','.join(ids[i:i + 40]) + ')'):
-            specs.setdefault((s['robot_id'], s['field_key']), s['value_num'])
+    from gri_models.sources.figures import figures
+    specs = {(rid, k): v for rid, fs in figures(ids).items() for k, v in fs.items()}
     return Db(robots, companies, specs)
 
 
@@ -230,12 +237,32 @@ def in_commit(repo_dir: Path, commit: str, rel: str) -> bool:
 
 
 def pick_figure(cat: str, robot, db: Db):
-    """(field, measure, mm, how) or None."""
+    """(field, measure, mm, how[, extra size-check keys]) or None. A printed box says more than one height, so it comes first."""
+    from gri_models.sources.figures import boxes, named
+    upright = cat in HEIGHT_CATS
+    if not upright and cat not in ARM_CATS - {'education'}:
+        for field in BOX_FIELDS:
+            text = db.text(robot, field)
+            bx = boxes(text)
+            if bx:
+                return field, 'box', max(bx[0]['mm']), 'the printed sides', {'boxes': bx, 'text': text}
     for cats, field, measure, factor, how in FIGURES:
         if cat in cats:
             v = db.figure(robot, field)
             if v and v > 0:
-                return field, measure, v * factor, how
+                top = db.top(robot, field)
+                return field, measure, v * factor, how, ({'figure_max_mm': top * factor} if top and top > v and measure == 'height' else {})
+    if cat in ARM_CATS:
+        return None
+    for field in BOX_FIELDS:
+        text = db.text(robot, field)
+        n = named(text)
+        for name, measure in (('height', 'height'), ('diameter', 'diameter'), ('length', 'max')):
+            if n.get(name) and (measure == 'height' or not upright):
+                return field, measure, n[name], f'{name} printed by the maker', {'text': text}
+        if upright and boxes(text):
+            bx = boxes(text)
+            return field, 'box', max(bx[0]['mm']), 'the printed sides', {'boxes': bx, 'text': text}
     return None
 
 
@@ -364,8 +391,11 @@ def build_entry(row: dict, robot: dict, db: Db, src_root: Path = SRC) -> tuple[d
 
 
 def size_check_for(entry: dict, kind: str, fig: tuple, arm_mm: float | None) -> dict:
-    field, measure, mm, how = fig
+    field, measure, mm, how, *extra = fig
+    if measure == 'box':
+        return {'measure': 'box', 'spec': field, 'how': how, **extra[0]}
     sc = {'figure_mm': round(mm, 3), 'spec': field, 'measure': measure, 'how': how}
+    sc.update(extra[0] if extra else {})
     if measure == 'arm_sum':
         if kind in ('urdf', 'xacro'):
             sc['pivot'] = 1

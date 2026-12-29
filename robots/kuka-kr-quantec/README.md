@@ -1,7 +1,8 @@
 # KUKA KR QUANTEC 3D model
 
 **Model shown:** KR 120 R2700-2 (one type of the KR QUANTEC family)  
-Interactive 3D, specs and sources: [KUKA KR QUANTEC on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-quantec#model3d).
+Interactive 3D, specs and sources: [KUKA KR QUANTEC on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-quantec#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-kr-quantec) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

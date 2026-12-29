@@ -1,7 +1,8 @@
-# PAL TIAGo OMNI Base 3D model
+# PAL Robotics TIAGo OMNI Base 3D model
 
 **Model shown:** TIAGo OMNI Base — four mecanum wheels, two SICK TIM571 laser sensors  
-Interactive 3D, specs and sources: [PAL TIAGo OMNI Base on Global Robot Index](https://globalrobotindex.com/en/robots/pal-robotics-tiago-omni-base#model3d).
+Interactive 3D, specs and sources: [PAL Robotics TIAGo OMNI Base on Global Robot Index](https://globalrobotindex.com/en/robots/pal-robotics-tiago-omni-base#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/pal-robotics-tiago-omni-base) · [all PAL Robotics robots](https://globalrobotindex.com/en/companies/pal-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

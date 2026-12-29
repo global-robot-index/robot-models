@@ -1,7 +1,8 @@
-# TM25S 3D model
+# Techman Robot TM25S 3D model
 
-**Model shown:** TM25S — official FT configuration (camera and integrated force-torque sensor)
-Interactive 3D, specs and sources: [TM25S on Global Robot Index](https://globalrobotindex.com/en/robots/techman-tm25s#model3d).
+**Model shown:** TM25S — official FT configuration (camera and integrated force-torque sensor)  
+Interactive 3D, specs and sources: [Techman Robot TM25S on Global Robot Index](https://globalrobotindex.com/en/robots/techman-tm25s#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/techman-tm25s) · [all Techman Robot robots](https://globalrobotindex.com/en/companies/techman-robot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

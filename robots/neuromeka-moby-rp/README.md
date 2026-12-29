@@ -71,3 +71,6 @@ The root MIT grant has no mesh exclusion; no contradictory third-party restricti
 was found. A missing file-specific header is not a restriction. The independent
 reviewer must judge root-grant coverage and the provenance evidence; this package
 does not assert those questions are resolved.
+
+---
+Specs, photos and sources of the robot: [Neuromeka Moby-RP on Global Robot Index](https://globalrobotindex.com/en/robots/neuromeka-moby-rp).

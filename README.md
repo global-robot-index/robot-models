@@ -13,9 +13,10 @@ It turns published robot descriptions (URDF, MJCF, Xacro, meshes) into one compr
 (GLB) per robot, with real component boundaries, documented joints and a manifest recording
 where every part came from, under which licence, and who checked it.
 
-- **187 packages** from **41 source repositories**: 165 robots (76 cobots, 43 industrial arms,
-  15 humanoids, 15 hands and grippers, 11 quadrupeds, 4 mobile manipulators, 1 service robot)
-  and 22 add-on versions such as hands, grippers and editions for configurators.
+- **265 packages** from **70 source repositories**: 243 robots and components (89 cobots, 63 industrial
+  arms, 24 hands, 20 humanoids, 15 quadrupeds, 6 mobile robots, 6 lidars, 5 mobile manipulators and others)
+  and 22 add-on versions such as hands, grippers and editions for configurators. The
+  [list of all packages](robots/README.md) links each one to its robot's page.
 - Most come from the makers' own repositories (Unitree, KUKA, FANUC, Doosan, Franka, Rainbow
   Robotics, Yaskawa, AgiBot, Deep Robotics, UBTECH, ...), the rest from
   [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie),

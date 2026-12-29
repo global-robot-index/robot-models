@@ -1,7 +1,8 @@
 # Booster Robotics T1 3D model
 
 **Model shown:** T1  
-Interactive 3D, specs and sources: [Booster Robotics T1 on Global Robot Index](https://globalrobotindex.com/en/robots/booster-t1#model3d).
+Interactive 3D, specs and sources: [Booster Robotics T1 on Global Robot Index](https://globalrobotindex.com/en/robots/booster-t1#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/booster-t1) · [all Booster Robotics robots](https://globalrobotindex.com/en/companies/booster-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

@@ -1,7 +1,8 @@
 # PSYONIC Ability Hand 3D model
 
 **Model shown:** Ability Hand  
-Interactive 3D, specs and sources: [PSYONIC Ability Hand on Global Robot Index](https://globalrobotindex.com/en/robots/psyonic-ability-hand#model3d).
+Interactive 3D, specs and sources: [PSYONIC Ability Hand on Global Robot Index](https://globalrobotindex.com/en/robots/psyonic-ability-hand#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/psyonic-ability-hand) · [all PSYONIC robots](https://globalrobotindex.com/en/companies/psyonic) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

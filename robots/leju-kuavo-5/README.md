@@ -1,7 +1,8 @@
 # Leju KUAVO 5 3D model
 
 **Model shown:** KUAVO 5 Advanced Edition with two-finger grippers (Leju model file "biped_s200055", body revision 5.5)  
-Interactive 3D, specs and sources: [Leju KUAVO 5 on Global Robot Index](https://globalrobotindex.com/en/robots/leju-kuavo-5#model3d).
+Interactive 3D, specs and sources: [Leju KUAVO 5 on Global Robot Index](https://globalrobotindex.com/en/robots/leju-kuavo-5#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/leju-kuavo-5) · [all Leju robots](https://globalrobotindex.com/en/companies/leju) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

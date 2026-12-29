@@ -1,7 +1,8 @@
 # Denso Robotics HSR Series 3D model
 
 **Model shown:** HSR065A1-N32, 650 mm reach (DENSO model files "hsr065a1_n32")  
-Interactive 3D, specs and sources: [Denso Robotics HSR Series on Global Robot Index](https://globalrobotindex.com/en/robots/denso-robotics-hsr-series#model3d).
+Interactive 3D, specs and sources: [Denso Robotics HSR Series on Global Robot Index](https://globalrobotindex.com/en/robots/denso-robotics-hsr-series#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/denso-robotics-hsr-series) · [all Denso Robotics robots](https://globalrobotindex.com/en/companies/denso-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

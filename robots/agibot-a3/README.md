@@ -1,7 +1,8 @@
 # AGIBOT A3 3D model
 
 **Model shown:** A3, body version P1.0 (AgiBot model file a3_p1d0, the latest of four versions)  
-Interactive 3D, specs and sources: [AGIBOT A3 on Global Robot Index](https://globalrobotindex.com/en/robots/agibot-a3#model3d).
+Interactive 3D, specs and sources: [AGIBOT A3 on Global Robot Index](https://globalrobotindex.com/en/robots/agibot-a3#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/agibot-a3) · [all AgiBot robots](https://globalrobotindex.com/en/companies/agibot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

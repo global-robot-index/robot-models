@@ -1,7 +1,8 @@
 # Techman Robot TM5-700 3D model
 
 **Model shown:** TM5-700  
-Interactive 3D, specs and sources: [Techman Robot TM5-700 on Global Robot Index](https://globalrobotindex.com/en/robots/techman-robot-tm5-700#model3d).
+Interactive 3D, specs and sources: [Techman Robot TM5-700 on Global Robot Index](https://globalrobotindex.com/en/robots/techman-robot-tm5-700#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/techman-robot-tm5-700) · [all Techman Robot robots](https://globalrobotindex.com/en/companies/techman-robot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

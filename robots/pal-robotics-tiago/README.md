@@ -1,7 +1,8 @@
 # PAL Robotics TIAGo 3D model
 
 **Model shown:** TIAGo  
-Interactive 3D, specs and sources: [PAL Robotics TIAGo on Global Robot Index](https://globalrobotindex.com/en/robots/pal-robotics-tiago#model3d).
+Interactive 3D, specs and sources: [PAL Robotics TIAGo on Global Robot Index](https://globalrobotindex.com/en/robots/pal-robotics-tiago#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/pal-robotics-tiago) · [all PAL Robotics robots](https://globalrobotindex.com/en/companies/pal-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

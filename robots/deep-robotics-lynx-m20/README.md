@@ -1,7 +1,8 @@
 # Deep Robotics Lynx M20 3D model
 
 **Model shown:** Lynx M20, standing pose (standard M20; M20 Pro and M20S are separate versions)  
-Interactive 3D, specs and sources: [Deep Robotics Lynx M20 on Global Robot Index](https://globalrobotindex.com/en/robots/deep-robotics-lynx-m20#model3d).
+Interactive 3D, specs and sources: [Deep Robotics Lynx M20 on Global Robot Index](https://globalrobotindex.com/en/robots/deep-robotics-lynx-m20#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/deep-robotics-lynx-m20) · [all Deep Robotics robots](https://globalrobotindex.com/en/companies/deep-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

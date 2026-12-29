@@ -1,7 +1,8 @@
 # ABB Robotics Dual-arm YuMi® - IRB 14000 3D model
 
 **Model shown:** YuMi IRB 14000 (dual arm)  
-Interactive 3D, specs and sources: [ABB Robotics Dual-arm YuMi® - IRB 14000 on Global Robot Index](https://globalrobotindex.com/en/robots/abb-robotics-dual-arm-yumi-irb-14000#model3d).
+Specs, photos and sources: [ABB Robotics Dual-arm YuMi® - IRB 14000 on Global Robot Index](https://globalrobotindex.com/en/robots/abb-robotics-dual-arm-yumi-irb-14000).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/abb-robotics-dual-arm-yumi-irb-14000) · [all ABB Robotics robots](https://globalrobotindex.com/en/companies/abb-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

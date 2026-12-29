@@ -1,7 +1,8 @@
 # Yaskawa Motoman GP25-12 3D model
 
 **Model shown:** GP25-12 (Yaskawa model file "gp25_12")  
-Interactive 3D, specs and sources: [Yaskawa Motoman GP25-12 on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-gp25-12#model3d).
+Interactive 3D, specs and sources: [Yaskawa Motoman GP25-12 on Global Robot Index](https://globalrobotindex.com/en/robots/yaskawa-motoman-gp25-12#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/yaskawa-motoman-gp25-12) · [all Yaskawa Motoman robots](https://globalrobotindex.com/en/companies/yaskawa-motoman) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

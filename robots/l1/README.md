@@ -1,7 +1,8 @@
-# Genisom L1 3D model
+# GenisomAI L1 3D model
 
 **Model shown:** GENISOM base L1 (point feet; illustrative standing pose)  
-Interactive 3D, specs and sources: [Genisom L1 on Global Robot Index](https://globalrobotindex.com/en/robots/l1#model3d).
+Interactive 3D, specs and sources: [GenisomAI L1 on Global Robot Index](https://globalrobotindex.com/en/robots/l1#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/l1) · [all GenisomAI robots](https://globalrobotindex.com/en/companies/genisomai) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

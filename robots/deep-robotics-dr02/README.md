@@ -1,7 +1,8 @@
 # Deep Robotics DR02 3D model
 
 **Model shown:** DR02 standard edition (Deep Robotics model file DR02_std: 21 joints, 4-DoF arms ending in caps)  
-Interactive 3D, specs and sources: [Deep Robotics DR02 on Global Robot Index](https://globalrobotindex.com/en/robots/deep-robotics-dr02#model3d).
+Interactive 3D, specs and sources: [Deep Robotics DR02 on Global Robot Index](https://globalrobotindex.com/en/robots/deep-robotics-dr02#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/deep-robotics-dr02) · [all Deep Robotics robots](https://globalrobotindex.com/en/companies/deep-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

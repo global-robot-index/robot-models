@@ -1,7 +1,8 @@
 # Agile Robots Diana 7 3D model
 
 **Model shown:** Diana 7 — bare seven-axis arm, no tool or control box  
-Interactive 3D, specs and sources: [Agile Robots Diana 7 on Global Robot Index](https://globalrobotindex.com/en/robots/agile-robots-diana-7#model3d).
+Interactive 3D, specs and sources: [Agile Robots Diana 7 on Global Robot Index](https://globalrobotindex.com/en/robots/agile-robots-diana-7#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/agile-robots-diana-7) · [all Agile Robots robots](https://globalrobotindex.com/en/companies/agile-robots) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 

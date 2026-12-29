@@ -1,7 +1,8 @@
 # Rokae CR20-20/1.8C 3D model
 
 **Model shown:** CR20-20/1.8C (ROKAE model file xMateCR20)  
-Interactive 3D, specs and sources: [Rokae CR20-20/1.8C on Global Robot Index](https://globalrobotindex.com/en/robots/rokae-cr20-20-1-8c#model3d).
+Interactive 3D, specs and sources: [Rokae CR20-20/1.8C on Global Robot Index](https://globalrobotindex.com/en/robots/rokae-cr20-20-1-8c#model3d).  
+See also: [中文页面](https://globalrobotindex.com/zh/robots/rokae-cr20-20-1-8c) · [all Rokae robots](https://globalrobotindex.com/en/companies/rokae) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
 
