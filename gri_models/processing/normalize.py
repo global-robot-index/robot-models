@@ -10,7 +10,16 @@ from ..ir import RobotIR
 def to_yup(v: np.ndarray, up: str) -> np.ndarray:
     if up == 'y':
         return v
-    return np.stack([v[..., 0], v[..., 2], -v[..., 1]], axis=-1)  # z-up -> y-up (glTF)
+    x, y, z = v[..., 0], v[..., 1], v[..., 2]
+    if up == '-z':
+        return np.stack([x, -z, y], axis=-1)
+    if up == '-y':
+        return np.stack([x, -y, -z], axis=-1)
+    if up == 'x':
+        return np.stack([-y, x, z], axis=-1)
+    if up == '-x':
+        return np.stack([y, -x, z], axis=-1)
+    return np.stack([x, z, -y], axis=-1)  # z-up -> y-up (glTF)
 
 
 def _rot_y(deg: float) -> np.ndarray:
