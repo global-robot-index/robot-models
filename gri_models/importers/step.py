@@ -128,6 +128,21 @@ def exposed(parts: dict[str, trimesh.Trimesh], samples: int = 120, seed: int = 7
     return share
 
 
+def drop_stray(faces: np.ndarray, verts: np.ndarray) -> tuple[np.ndarray, int]:
+    """Remove a lone triangle that shoots across the model. On a closed surface the longest edge belongs to two triangles,
+    so one triangle more than twice as long as every other is a tessellation fault, not something the maker drew."""
+    n = 0
+    while len(faces) > 50 and n < 5:
+        t = verts[faces]
+        longest = np.linalg.norm(t - np.roll(t, -1, axis=1), axis=2).max(1)
+        i = np.argsort(-longest)[:2]
+        if longest[i[0]] <= 2.0 * longest[i[1]]:
+            break
+        faces = np.delete(faces, i[0], axis=0)
+        n += 1
+    return faces, n
+
+
 def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str | None = None,
          drop: list[dict] | None = None, keep: str | None = None, hide_enclosed: bool = True,
          tol: tuple[float, float] = (0.2, 0.5), colours: dict | None = None, default_colour=None,
@@ -145,17 +160,24 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
     parts: dict[str, trimesh.Trimesh] = {}
     names: dict[str, str] = {}
     cols: dict[str, np.ndarray | None] = {}
+    stray = 0
     for i, node in enumerate(sc.graph.nodes_geometry):
         T, gname = sc.graph[node]
         gm = sc.geometry[gname]
         if not len(getattr(gm, 'faces', [])):
             continue
-        m = trimesh.Trimesh(trimesh.transform_points(np.asarray(gm.vertices, float), T) * unit_scale,
-                            np.asarray(gm.faces, np.int64), process=False)
+        pts = trimesh.transform_points(np.asarray(gm.vertices, float), T) * unit_scale
+        faces, bad = drop_stray(np.asarray(gm.faces, np.int64), pts)
+        stray += bad
+        m = trimesh.Trimesh(pts, faces, process=False)
+        if bad:
+            m.remove_unreferenced_vertices()
         k = f'p{i}'
         parts[k] = m
         names[k] = fix_name(str(node if not str(node).startswith('=>') else gname))
         cols[k] = _colour(gm)
+    if stray:
+        notes.append(f'removed {stray} stray triangle(s) made by the conversion (one long triangle with no neighbour)')
     if not parts:
         raise ValueError('STEP file has no solid geometry')
     total = len(parts)

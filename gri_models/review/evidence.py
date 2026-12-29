@@ -227,12 +227,43 @@ def specs(robot_id: str) -> list[dict]:
     return as_specs(robot_id)
 
 
+RESTRICTED = re.compile(r'confidential|proprietary|non-?commercial|not for (?:public|distribution|resale)|do not (?:copy|distribute)|'
+                        r'internal use|all rights reserved|\u4fdd\u5bc6|\u673a\u5bc6|\u5185\u90e8\u8d44\u6599|\u7981\u6b62', re.I)
+
+
+def _not_utf8(raw: bytes) -> bool:
+    try:
+        raw.decode('utf-8')
+        return False
+    except UnicodeDecodeError:
+        return True
+
+
+def step_names(path, member=None) -> dict:
+    """Header, product names and any restriction wording written inside a STEP file (from a ZIP: the member that was converted)."""
+    from ..importers.step import extract, fix_name
+    f = extract(path, member)
+    raw = f.read_bytes()
+    text = raw.decode('utf-8', 'ignore') if raw.isascii() or not _not_utf8(raw) else raw.decode('gb18030', 'ignore')
+    text = re.sub(r'\\X2\\((?:[0-9A-Fa-f]{4})+)\\X0\\', lambda m: bytes.fromhex(m[1]).decode('utf-16-be', 'ignore'), text)
+    head = text[:text.find('ENDSEC;')]
+    strings = r"'((?:[^']|'')*)'"
+    products = list(dict.fromkeys(fix_name(x) for x in re.findall(r'\bPRODUCT\s*\(\s*' + strings, text)))
+    hits = sorted({fix_name(x)[:200] for x in re.findall(strings, text) if RESTRICTED.search(fix_name(x))})
+    return {'file': member or f.name, 'format': 'STEP', 'archive': Path(path).name if f.name != Path(path).name else None,
+            'header': re.sub(r'\s+', ' ', fix_name(head))[:900], 'product_names': products[:60], 'product_count': len(products),
+            'restriction_wording_in_file': hits[:20] or 'none found (every text string in the file was searched for confidential, proprietary, '
+                                                        'non-commercial, internal-use and all-rights-reserved wording, English and Chinese)'}
+
+
 def model_names(entry: dict) -> dict:
     """Names written inside the source file (robot / model name, link and joint names)."""
     from ..sources.resolve import resolve
     try:
         res = resolve(entry['src'])
         p = res.path
+        if res.fmt == 'step' or p.suffix.lower() in ('.step', '.stp', '.zip'):
+            return step_names(p, ((entry.get('opts') or {}).get('step') or {}).get('member'))
         if res.fmt == 'xacro':
             c = ROOT / 'cache' / 'xacro' / f"{entry.get('asset') or entry['gri']}.urdf"
             p = c if c.exists() else p
@@ -269,6 +300,19 @@ def model_names(entry: dict) -> dict:
         return out
     except Exception as e:  # source not cached: reviewer still has the repository link
         return {'error': str(e)[:200]}
+
+
+def joint_axes(entry: dict) -> dict:
+    """Arms built from a STEP file: the reach read from the joint axes, so nobody compares a posed outline with the reach."""
+    spec = (entry.get('opts') or {}).get('size_check') or {}
+    if spec.get('measure') != 'cad_axes':
+        return {}
+    return {'reach_from_joint_axes': {
+        'distances_mm': spec['dims_mm'], 'sum_mm': round(sum(spec['dims_mm']), 1), 'published_reach_mm': spec['figure_mm'],
+        'file_sha256': spec['sha256'],
+        'how': 'GRI read the joint axes (long cylinders shared by neighbouring parts) in this STEP file and measured the distances '
+               'between them: shoulder offset, upper arm, forearm (or first link, second link for a SCARA). Their sum is the reach to '
+               'the wrist centre, as arm makers define it. The height and outline of the posed model are not the reach.'}}
 
 
 def measured(V, m: dict, pieces=None) -> dict:
@@ -328,7 +372,7 @@ def build(entry: dict) -> Path:
                          'limitations_shown_to_visitors': [x['en'] for x in m.get('limitations', [])],
                          **coupled_joints(m)},
         'reference_images': refs,
-        'measured': measured(V, m, pieces),
+        'measured': {**measured(V, m, pieces), **joint_axes(entry)},
         'technical_checks': {'build': [c for c in m['verification']['checks']],
                              'viewer': chk.get('checks', []), 'stats': chk.get('stats', {})},
     }
