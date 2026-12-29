@@ -401,7 +401,7 @@ def build(entry: dict, render: bool = True) -> dict:
                        **({'packages': others} if others else {})},
         'license_info': {'spdx': spdx, 'status': lic_status, 'file': 'LICENSE' if res.license_file else None,
                          'attribution': attribution},
-        'explode_note': 'No exploded view: the file is one piece.' if mc and len(parts) < 2 else explode_note(opts.get('split')),
+        'explode_note': 'No exploded view: all parts are shown together as one group.' if mc and len(parts) < 2 else explode_note(opts.get('split')),
         **({'access': maker_cad.access_record(entry, res, sha)} if mc else {}),
         # known differences from the real product, shown to visitors next to the viewer
         'limitations': list(entry.get('limits', [])),
