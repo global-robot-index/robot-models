@@ -1,0 +1,156 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "1cf5ebf489e8",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d58b9b961ffe7NiBmAs46l9UCj",
+ "started": "2026-12-24T08:58:49Z",
+ "seconds": 26,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/04-upstream.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective-rear.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The rounded camera bar and four front optical features in renders/perspective.png match the arrangement in refs/01-maker.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The elongated front face, rounded ends and relative spacing of the optical features are plausible against refs/01-maker.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "This is a camera component; arms, legs and wheels are not applicable."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The housing, front cover and four visible optical features are represented. The maker image does not show the rear or ports, so those cannot be independently checked."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The visible housing and front features appear integrated in renders/perspective.png and renders/perspective-rear.png."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe repeated mesh defect is evident in the opened assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The grey housing, dark faceplate and green optical feature are consistent with the maker image at engineering-model fidelity."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "The single component is sensibly labelled body in renders/parts.png."
+   },
+   "exploded_view": {
+    "result": "uncertain",
+    "note": "Only orbit mode is enabled and the model has one component; no exploded view is available to inspect."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The opened renders show exterior housing and optical features, not apparent added internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Camera body and rounded housing",
+    "same_shape": "yes",
+    "note": "The elongated, rounded front outline matches refs/01-maker.jpg."
+   },
+   {
+    "part": "Front cover and optical features",
+    "same_shape": "yes",
+    "note": "The black rounded cover and four features follow the maker image's arrangement; the optics are simplified."
+   },
+   {
+    "part": "Rear and side covers",
+    "same_shape": "not_visible",
+    "note": "The maker reference shows the front, not enough of the rear or sides to compare their shapes."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The maker reference does not show the connector side clearly enough to compare it with renders/perspective-rear.png."
+   },
+   {
+    "part": "Base or feet",
+    "same_shape": "not_visible",
+    "note": "Only a thin lower edge is visible in the maker image; a separate base or feet cannot be assessed."
+   },
+   {
+    "part": "Arms, legs, hands, head and wheels",
+    "same_shape": "not_visible",
+    "note": "Not applicable to this camera component."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/perspective-rear.png",
+   "renders/parts.png",
+   "refs/01-maker.jpg",
+   "refs/03-maker.jpg",
+   "refs/04-upstream.jpg"
+  ],
+  "summary": "The model matches the visible D435i camera face and housing, though the supplied maker photo does not permit a rear or port comparison."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The rounded camera bar and four front optical features in renders/perspective.png match the arrangement in refs/01-maker.jpg.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The elongated front face, rounded ends and relative spacing of the optical features are plausible against refs/01-maker.jpg.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"This is a camera component; arms, legs and wheels are not applicable.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The housing, front cover and four visible optical features are represented. The maker image does not show the rear or ports, so those cannot be independently checked.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The visible housing and front features appear integrated in renders/perspective.png and renders/perspective-rear.png.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe repeated mesh defect is evident in the opened assembled views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The grey housing, dark faceplate and green optical feature are consistent with the maker image at engineering-model fidelity.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"The single component is sensibly labelled body in renders/parts.png.\"},\"exploded_view\":{\"result\":\"uncertain\",\"note\":\"Only orbit mode is enabled and the model has one component; no exploded view is available to inspect.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The opened renders show exterior housing and optical features, not apparent added internal hardware.\"}},\"parts_check\":[{\"part\":\"Camera body and rounded housing\",\"same_shape\":\"yes\",\"note\":\"The elongated, rounded front outline matches refs/01-maker.jpg.\"},{\"part\":\"Front cover and optical features\",\"same_shape\":\"yes\",\"note\":\"The black rounded cover and four features follow the maker image's arrangement; the optics are simplified.\"},{\"part\":\"Rear and side covers\",\"same_shape\":\"not_visible\",\"note\":\"The maker reference shows the front, not enough of the rear or sides to compare their shapes.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"The maker reference does not show the connector side clearly enough to compare it with renders/perspective-rear.png.\"},{\"part\":\"Base or feet\",\"same_shape\":\"not_visible\",\"note\":\"Only a thin lower edge is visible in the maker image; a separate base or feet cannot be assessed.\"},{\"part\":\"Arms, legs, hands, head and wheels\",\"same_shape\":\"not_visible\",\"note\":\"Not applicable to this camera component.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/perspective-rear.png\",\"renders/parts.png\",\"refs/01-maker.jpg\",\"refs/03-maker.jpg\",\"refs/04-upstream.jpg\"],\"summary\":\"The model matches the visible D435i camera face and housing, though the supplied maker photo does not permit a rear or port comparison.\"}",
+ "sandbox": true,
+ "listing_sha": "feaaab462b48",
+ "evidence_basis": "5cb9f36b891e"
+}

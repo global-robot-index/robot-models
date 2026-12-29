@@ -13,22 +13,126 @@
  },
  "gri_specs": [
   {
+   "field_key": "applications",
+   "value_text": "palletizing, material handling",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/cn/product-solutions/product/p-series/p3020/"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "5-axis collaborative robot, optimized for palletizing",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/external_P3020_leaflet_2p_en.pdf"
+  },
+  {
+   "field_key": "certifications",
+   "value_text": "KCs, CE, NRTL, EN ISO 10218-1, EN ISO 13849-1",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Modbus TCP, Modbus RTU, PROFINET IO, EtherNet/IP, TCP/IP",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "CS-01P",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 5,
+   "unit": "axes",
+   "value_text": "5 axes",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP54",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/external_P3020_leaflet_2p_en.pdf"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "J1 ±360°, J2 ±125°, J3 ±160°, J5 ±360°, J6 ±360°",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "J1 100°/s, J2 80°/s, J3 80°/s, J5 200°/s, J6 360°/s",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "floor",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "noise_db",
+   "value_num": 65,
+   "unit": "dB",
+   "value_text": "up to 65 dB",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 45,
+   "unit": "°C",
+   "value_text": "0 to 45 °C",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/external_P3020_leaflet_2p_en.pdf"
+  },
+  {
    "field_key": "payload_kg",
-   "value_num": 30.0,
+   "value_num": 30,
    "unit": "kg",
-   "grade": "C"
+   "value_text": "30 kg",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/external_P3020_leaflet_2p_en.pdf"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 307,
+   "unit": "W",
+   "value_text": "307 W (typical)",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
   },
   {
    "field_key": "reach_mm",
-   "value_num": 2030.0,
+   "value_num": 2030,
    "unit": "mm",
-   "grade": "C"
+   "value_text": "2030 mm",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/external_P3020_leaflet_2p_en.pdf"
   },
   {
    "field_key": "repeatability_mm",
    "value_num": 0.1,
    "unit": "mm",
-   "grade": "C"
+   "value_text": "±0.1 mm",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/external_P3020_leaflet_2p_en.pdf"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "emergency stop PL e Cat. 4, other safety functions PL d Cat. 3",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "joint torque sensor in each joint",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "software",
+   "value_text": "teach pendant, DART-Platform, DART-Studio (DRL), App Builder",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "100-240 V AC, 50-60 Hz (controller CS-01P)",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 83,
+   "unit": "kg",
+   "value_text": "83 kg",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/external_P3020_leaflet_2p_en.pdf"
   }
  ],
  "asset": {
@@ -109,24 +213,24 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/doosan-robotics-p3020.png?v=1795881497",
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.doosanrobotics.com/images/main/product-thumbnail-1.webp",
    "page": "https://www.doosanrobotics.com",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+   "note": "the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows cut off, with text and is not used)"
   },
   {
    "file": "refs/02-maker.jpg",
    "kind": "maker",
    "image_url": "https://www.doosanrobotics.com/images/product/p3020-slide01.jpg",
-   "page": "https://www.doosanrobotics.com/en/product-solutions/product/p-series/p3020/",
+   "page": "https://www.doosanrobotics.com/cn/product-solutions/product/p-series/p3020/",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   },
   {
    "file": "refs/03-maker.jpg",
    "kind": "maker",
    "image_url": "https://www.doosanrobotics.com/images/product/p3020-slide02.jpg",
-   "page": "https://www.doosanrobotics.com/en/product-solutions/product/p-series/p3020/",
+   "page": "https://www.doosanrobotics.com/cn/product-solutions/product/p-series/p3020/",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   }
  ],

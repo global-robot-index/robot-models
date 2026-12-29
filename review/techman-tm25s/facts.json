@@ -9,7 +9,7 @@
   "family": "TM",
   "category": "cobot",
   "page": "https://globalrobotindex.com/en/robots/techman-tm25s",
-  "photo_source_page": "https://www.tm-robot.com"
+  "photo_source_page": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm25s"
  },
  "gri_specs": [
   {
@@ -67,31 +67,8 @@
   "names_inside_file": {
    "file": "tm25sft.urdf.xacro",
    "name_attr": "tm25sft",
-   "links": [
-    "base_link",
-    "link_1",
-    "link_2",
-    "link_3",
-    "link_4",
-    "link_5",
-    "link_6",
-    "ft_frame",
-    "base",
-    "flange",
-    "tool0"
-   ],
-   "joints": [
-    "joint_1 (revolute)",
-    "joint_2 (revolute)",
-    "joint_3 (revolute)",
-    "joint_4 (revolute)",
-    "joint_5 (revolute)",
-    "joint_6 (revolute)",
-    "link_6-ft_frame (fixed)",
-    "base_link-base (fixed)",
-    "joint_6-flange (fixed)",
-    "flange-tool0 (fixed)"
-   ],
+   "links": [],
+   "joints": [],
    "xacro_arguments_used": {
     "ns": "",
     "prefix": "",
@@ -158,16 +135,16 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/techman-tm25s.png?v=1795891767",
-   "page": "https://www.tm-robot.com",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://tmwebtest.blob.core.windows.net/triwebtest/images/d7ed3fe8b2658a5d/Product-TM25S_img.png",
+   "page": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm25s",
+   "note": "the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows TM5-700 and is not used)"
   },
   {
    "file": "refs/02-maker.jpg",
    "kind": "maker",
-   "image_url": "https://web.archive.org/web/20260215175519im_/https://tm-robot.oss-cn-hongkong.aliyuncs.com/wp-content/uploads/2023/06/TMS_Flexible_figure-1.png",
+   "image_url": "https://web.archive.org/web/20260215175519im_/https://tm-robot.oss-cn-hongkong.aliyuncs.com/wp-content/uploads/2023/06/TMS_Flexible_figure2.png",
    "page": "https://web.archive.org/web/20260215175519/https://www.tm-robot.com/en/tm25s/",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   },

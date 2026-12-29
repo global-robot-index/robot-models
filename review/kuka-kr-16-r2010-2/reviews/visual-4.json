@@ -1,0 +1,158 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "af14d8d3aa31",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d58e0934fffeoAQPHqZMYjicuu",
+ "started": "2026-12-24T08:16:18Z",
+ "seconds": 44,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The cylindrical base, long curved arm, elbow assembly, tapered forearm and compact wrist in renders/perspective.png correspond to the Cybertech design in refs/01-maker.jpg. The different pose is expected."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The long primary arm and shorter forearm are plausibly proportioned against refs/01-maker.jpg, allowing for the different joint pose."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated industrial arm is visible, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible base, arm links, joint housings, wrist and tool flange are present in renders/perspective.png. No gripper is expected on the bare robot."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The visible links and wrist connect plausibly in renders/front.png and renders/perspective.png; no clearly floating component is apparent."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views. Faceting is visible but does not prevent recognition."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The uniform grey engineering-model appearance is acceptable."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "renders/parts.png assigns the base, arm, wrist and flange colours to corresponding regions."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognisable base, arm, forearm and wrist pieces along their assembly relationships."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded view shows link surfaces and joint interfaces, not apparent added internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting foot",
+    "same_shape": "yes",
+    "note": "The cylindrical base and square mounting plate resemble refs/01-maker.jpg; refs/02-maker.jpg shows a different pedestal arrangement."
+   },
+   {
+    "part": "Rotating body and shoulder",
+    "same_shape": "yes",
+    "note": "The lower rotating housing, round shoulder and side-mounted drive housing are recognisable in renders/perspective.png and refs/01-maker.jpg."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "The long, gently curved link between shoulder and elbow matches the broad form in refs/01-maker.jpg, despite the different pose."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The elongated housing with a tapered wristward section and rear projection is recognisable against refs/01-maker.jpg."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The compact articulated wrist and circular end flange correspond in broad form to refs/01-maker.jpg; no gripper is shown there."
+   },
+   {
+    "part": "Connectors and cables",
+    "same_shape": "yes",
+    "note": "Cable routing and connector housings are represented around the joints and base, though individual small ports cannot all be compared from these views."
+   },
+   {
+    "part": "Joint and arm covers",
+    "same_shape": "yes",
+    "note": "The main circular joint covers and arm shells have corresponding broad forms; the model is faceted and uniformly grey."
+   },
+   {
+    "part": "Head, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "These are not parts of the pictured industrial arm."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-maker.jpg",
+   "refs/02-maker.jpg"
+  ],
+  "summary": "The rendered arm is visually consistent with the pictured Cybertech family, with no significant assembly or mesh defect apparent in the inspected views."
+ },
+ "raw": "s\",\n      \"note\": \"The cylindrical base, long curved arm, elbow assembly, tapered forearm and compact wrist in renders/perspective.png correspond to the Cybertech design in refs/01-maker.jpg. The different pose is expected.\"\n    },\n    \"proportions\": {\n      \"result\": \"pass\",\n      \"note\": \"The long primary arm and shorter forearm are plausibly proportioned against refs/01-maker.jpg, allowing for the different joint pose.\"\n    },\n    \"limb_count\": {\n      \"result\": \"pass\",\n      \"note\": \"One articulated industrial arm is visible, with no duplicated limb.\"\n    },\n    \"completeness\": {\n      \"result\": \"pass\",\n      \"note\": \"The visible base, arm links, joint housings, wrist and tool flange are present in renders/perspective.png. No gripper is expected on the bare robot.\"\n    },\n    \"attachment\": {\n      \"result\": \"pass\",\n      \"note\": \"The visible links and wrist connect plausibly in renders/front.png and renders/perspective.png; no clearly floating component is apparent.\"\n    },\n    \"mesh_quality\": {\n      \"result\": \"pass\",\n      \"note\": \"No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views. Faceting is visible but does not prevent recognition.\"\n    },\n    \"materials\": {\n      \"result\": \"pass\",\n      \"note\": \"The uniform grey engineering-model appearance is acceptable.\"\n    },\n    \"parts_labels\": {\n      \"result\": \"pass\",\n      \"note\": \"renders/parts.png assigns the base, arm, wrist and flange colours to corresponding regions.\"\n    },\n    \"exploded_view\": {\n      \"result\": \"pass\",\n      \"note\": \"renders/exploded-perspective.png separates recognisable base, arm, forearm and wrist pieces along their assembly relationships.\"\n    },\n    \"no_invented_internals\": {\n      \"result\": \"pass\",\n      \"note\": \"The exploded view shows link surfaces and joint interfaces, not apparent added internal hardware.\"\n    }\n  },\n  \"parts_check\": [\n    {\n      \"part\": \"Base and mounting foot\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The cylindrical base and square mounting plate resemble refs/01-maker.jpg; refs/02-maker.jpg shows a different pedestal arrangement.\"\n    },\n    {\n      \"part\": \"Rotating body and shoulder\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The lower rotating housing, round shoulder and side-mounted drive housing are recognisable in renders/perspective.png and refs/01-maker.jpg.\"\n    },\n    {\n      \"part\": \"Upper arm\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The long, gently curved link between shoulder and elbow matches the broad form in refs/01-maker.jpg, despite the different pose.\"\n    },\n    {\n      \"part\": \"Forearm\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The elongated housing with a tapered wristward section and rear projection is recognisable against refs/01-maker.jpg.\"\n    },\n    {\n      \"part\": \"Wrist and tool flange\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The compact articulated wrist and circular end flange correspond in broad form to refs/01-maker.jpg; no gripper is shown there.\"\n    },\n    {\n      \"part\": \"Connectors and cables\",\n      \"same_shape\": \"yes\",\n      \"note\": \"Cable routing and connector housings are represented around the joints and base, though individual small ports cannot all be compared from these views.\"\n    },\n    {\n      \"part\": \"Joint and arm covers\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The main circular joint covers and arm shells have corresponding broad forms; the model is faceted and uniformly grey.\"\n    },\n    {\n      \"part\": \"Head, legs and wheels\",\n      \"same_shape\": \"not_visible\",\n      \"note\": \"These are not parts of the pictured industrial arm.\"\n    }\n  ],\n  \"defects\": [],\n  \"sources_checked\": [\n    \"renders/front.png\",\n    \"renders/perspective.png\",\n    \"renders/parts.png\",\n    \"renders/exploded-perspective.png\",\n    \"refs/01-maker.jpg\",\n    \"refs/02-maker.jpg\"\n  ],\n  \"summary\": \"The rendered arm is visually consistent with the pictured Cybertech family, with no significant assembly or mesh defect apparent in the inspected views.\"\n}",
+ "sandbox": true,
+ "listing_sha": "6fde29386b0b",
+ "evidence_basis": "410d34fa4d10"
+}

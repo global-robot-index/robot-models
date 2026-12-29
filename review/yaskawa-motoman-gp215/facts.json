@@ -9,58 +9,96 @@
   "family": "GP",
   "category": "industrial-arm",
   "page": "https://globalrobotindex.com/en/robots/yaskawa-motoman-gp215",
-  "photo_source_page": "https://www.motoman.com"
+  "photo_source_page": "https://www.yaskawa.co.th/products/products-robotic-motoman-robot/gp/gp215-robot"
  },
  "gri_specs": [
   {
-   "field_key": "payload_kg",
-   "value_num": 215.0,
-   "unit": "kg",
-   "grade": "C"
+   "field_key": "applications",
+   "value_text": "die casting, machine tending, material handling, part transfer, press tending",
+   "confirmed_twice_on": "https://www.yaskawa.co.th/products/products-robotic-motoman-robot/gp/gp215-robot"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "vertically articulated",
+   "confirmed_twice_on": "https://www.yaskawa.co.th/products/products-robotic-motoman-robot/gp/gp215-robot"
   },
   {
    "field_key": "controller",
    "value_text": "YRC1000",
-   "grade": "B"
+   "confirmed_twice_on": "https://www.yaskawa.si/Global%20Assets/Downloads/Brochures_Catalogues/Robotics/MOTOMAN_Robots/GP-Series/Flyer_Robot_GP215_E_03.2022.pdf"
   },
   {
-   "field_key": "arm_type",
-   "value_text": "6-axis",
-   "grade": "D"
-  },
-  {
-   "field_key": "repeatability_mm",
-   "value_num": 0.05,
-   "unit": "mm",
-   "grade": "D"
+   "field_key": "dimensions_mm",
+   "value_text": "816 mm (W)",
+   "confirmed_twice_on": "https://www.yaskawa.si/Global%20Assets/Downloads/Brochures_Catalogues/Robotics/MOTOMAN_Robots/GP-Series/Flyer_Robot_GP215_E_03.2022.pdf"
   },
   {
    "field_key": "dof",
-   "value_num": 6.0,
+   "value_num": 6,
    "unit": "axes",
-   "grade": "D"
-  },
-  {
-   "field_key": "mounting",
-   "value_text": "Ceiling",
-   "grade": "D"
-  },
-  {
-   "field_key": "weight_kg",
-   "value_num": 1360.0,
-   "unit": "kg",
-   "grade": "D"
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://www.yaskawa.si/Global%20Assets/Downloads/Brochures_Catalogues/Robotics/MOTOMAN_Robots/GP-Series/Flyer_Robot_GP215_E_03.2022.pdf"
   },
   {
    "field_key": "ip_rating",
-   "value_text": "IP54/IP67",
-   "grade": "D"
+   "value_text": "IP54 body, IP67 wrist (optional drip-proof version: body IP65)",
+   "confirmed_twice_on": "https://www.yaskawa.co.th/products/products-robotic-motoman-robot/gp/gp215-robot"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "S ±180°, L -60° to +76°, U -77.8° to +197°, R ±360°, B ±125°, T ±360°",
+   "confirmed_twice_on": "https://www.yaskawa.co.th/products/products-robotic-motoman-robot/gp/gp215-robot"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "S 100°/s, L 90°/s, U 97°/s, R 120°/s, B 120°/s, T 190°/s",
+   "confirmed_twice_on": "https://www.yaskawa.co.th/products/products-robotic-motoman-robot/gp/gp215-robot"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "floor",
+   "confirmed_twice_on": "https://www.yaskawa.si/Global%20Assets/Downloads/Brochures_Catalogues/Robotics/MOTOMAN_Robots/GP-Series/Flyer_Robot_GP215_E_03.2022.pdf"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 45,
+   "unit": "°C",
+   "value_text": "0 to 45 °C",
+   "confirmed_twice_on": "https://www.yaskawa.si/Global%20Assets/Downloads/Brochures_Catalogues/Robotics/MOTOMAN_Robots/GP-Series/Flyer_Robot_GP215_E_03.2022.pdf"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 215,
+   "unit": "kg",
+   "value_text": "215 kg",
+   "confirmed_twice_on": "https://www.yaskawa.si/Global%20Assets/Downloads/Brochures_Catalogues/Robotics/MOTOMAN_Robots/GP-Series/Flyer_Robot_GP215_E_03.2022.pdf"
   },
   {
    "field_key": "reach_mm",
    "value_num": 2912,
    "unit": "mm",
-   "grade": "C"
+   "value_text": "2912 mm",
+   "confirmed_twice_on": "https://www.yaskawa.si/Global%20Assets/Downloads/Brochures_Catalogues/Robotics/MOTOMAN_Robots/GP-Series/Flyer_Robot_GP215_E_03.2022.pdf"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.05,
+   "unit": "mm",
+   "value_text": "±0.05 mm",
+   "confirmed_twice_on": "https://www.yaskawa.si/Global%20Assets/Downloads/Brochures_Catalogues/Robotics/MOTOMAN_Robots/GP-Series/Flyer_Robot_GP215_E_03.2022.pdf"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 1340,
+   "unit": "kg",
+   "value_text": "1340 kg",
+   "confirmed_twice_on": "https://www.yaskawa.si/Global%20Assets/Downloads/Brochures_Catalogues/Robotics/MOTOMAN_Robots/GP-Series/Flyer_Robot_GP215_E_03.2022.pdf"
+  },
+  {
+   "field_key": "wrist_moment",
+   "value_text": "R 1176 N·m, B 1176 N·m, T 710 N·m",
+   "confirmed_twice_on": "https://www.yaskawa.co.th/products/products-robotic-motoman-robot/gp/gp215-robot"
   }
  ],
  "asset": {
@@ -75,29 +113,8 @@
   "names_inside_file": {
    "file": "gp215.xacro",
    "name_attr": "motoman_gp215",
-   "links": [
-    "base_link",
-    "link_1",
-    "link_2",
-    "link_3",
-    "link_4",
-    "link_5",
-    "link_6",
-    "base",
-    "flange",
-    "tool0"
-   ],
-   "joints": [
-    "joint_1 (revolute)",
-    "joint_2 (revolute)",
-    "joint_3 (revolute)",
-    "joint_4 (revolute)",
-    "joint_5 (revolute)",
-    "joint_6 (revolute)",
-    "base_link-base (fixed)",
-    "joint_6-flange (fixed)",
-    "flange-tool0 (fixed)"
-   ],
+   "links": [],
+   "joints": [],
    "xacro_arguments_used": {},
    "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
   },
@@ -147,11 +164,11 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/yaskawa-motoman-gp215.png?v=1795876373",
-   "page": "https://www.motoman.com",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.yaskawa.co.th/uploads/YZGhA20230810151148.webp",
+   "page": "https://www.yaskawa.co.th/products/products-robotic-motoman-robot/gp/gp215-robot",
+   "note": "the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows white cobot HC and is not used)"
   },
   {
    "file": "refs/02-maker.jpg",

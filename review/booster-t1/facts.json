@@ -1,5 +1,6 @@
 {
  "key": "booster-t1",
+ "model_version": "8da262f12ca1",
  "gri_listing": {
   "slug": "booster-t1",
   "name": "T1",
@@ -12,41 +13,137 @@
  },
  "gri_specs": [
   {
-   "field_key": "height_cm",
-   "value_num": 118,
-   "unit": "cm",
-   "grade": "C"
+   "field_key": "applications",
+   "value_text": "competition, research, development",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
   },
   {
-   "field_key": "weight_kg",
-   "value_num": 30,
-   "unit": "kg",
-   "grade": "C"
+   "field_key": "battery",
+   "value_text": "10.5 Ah",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "battery_capacity_mah",
+   "value_num": 10500,
+   "unit": "mAh",
+   "value_text": "10,500 mAh",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "USB, Ethernet, WiFi 6, Bluetooth 5.2",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "Nvidia AGX Orin (200 TOPS), Intel i7 1370p (Intel CPU in Standard and Customized versions only)",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "118 × 47 × 23 cm",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "dof_arm",
+   "value_num": 4,
+   "value_max": 7,
+   "unit": "DoF",
+   "value_text": "4 to 7 DoF (depending on version)",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "dof_hand",
+   "value_num": 1,
+   "value_max": 6,
+   "unit": "DoF",
+   "value_text": "1 to 6 DoF (depending on version; gripper 1, dexterous hand 6)",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "dof_leg",
+   "value_num": 6,
+   "unit": "DoF",
+   "value_text": "6 DoF",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
   },
   {
    "field_key": "dof_total",
-   "value_num": 41,
-   "value_max": 23,
+   "value_num": 23,
+   "value_max": 41,
    "unit": "DoF",
-   "grade": "C"
+   "value_text": "23 to 41 DoF (depending on version; 31 with gripper, 41 with dexterous hands)",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "gripper",
+   "value_text": "gripper or dexterous hand (customized version)",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "height_cm",
+   "value_num": 118,
+   "unit": "cm",
+   "value_text": "118 cm",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "joint_encoder",
+   "value_text": "dual encoder",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "locomotion",
+   "value_text": "legs",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "microphone_array",
+   "value_text": "circular 6-mic array, speaker",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
   },
   {
    "field_key": "peak_joint_torque_nm",
    "value_num": 130,
    "unit": "N·m",
-   "grade": "C"
+   "value_text": "130 N·m",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
   },
   {
    "field_key": "runtime_h",
    "value_num": 2,
    "unit": "h",
-   "grade": "C"
+   "value_text": "2 h (walking; 4 h standing)",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
   },
   {
-   "field_key": "compute",
-   "value_text": "NVIDIA AGX Orin (200 TOPS)",
-   "unit": "",
-   "grade": "C"
+   "field_key": "sensing_suite",
+   "value_text": "depth camera, 9-axis IMU",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "software",
+   "value_text": "API, open-source framework, open-source tools",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "warranty_months",
+   "value_num": 12,
+   "unit": "months",
+   "value_text": "12 months",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 30,
+   "unit": "kg",
+   "value_text": "about 30 kg",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
+  },
+  {
+   "field_key": "wireless_interfaces",
+   "value_text": "WiFi 6, Bluetooth 5.2",
+   "confirmed_twice_on": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/"
   }
  ],
  "asset": {
@@ -159,39 +256,47 @@
     "components": 4
    }
   ],
-  "explode_note": "Visual separation of the documented links; not a disassembly procedure."
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": []
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/booster-t1.png?v=1795889341",
-   "page": "https://www.booster.tech/zh/",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
-  },
-  {
-   "file": "refs/02-maker.jpg",
+   "file": "refs/01-maker.jpg",
    "kind": "maker",
-   "image_url": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.22/og/booster-robotics.webp",
-   "page": "https://www.booster.tech/zh/",
+   "image_url": "https://web.archive.org/web/20260615233612im_/https://www.booster.tech/_astro/specification-t1.CmWYO9Pz_zox76.webp",
+   "page": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   },
   {
-   "file": "refs/03-video.jpg",
+   "file": "refs/02-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/booster-t1/cf0045ec200ec7bc1bef2a8d1c0bf0469ff7ef052dafb3fd77f3e1d0086beffe.webp",
+   "page": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/",
+   "note": "photo from GRI's media library (Booster Robotics); may show another variant"
+  },
+  {
+   "file": "refs/03-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/booster-t1/bafa28a45718b569fd70fa8650e919bd4e326260f97bd89c94e7866280ebc471.webp",
+   "page": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/",
+   "note": "photo from GRI's media library (Booster Robotics); may show another variant"
+  },
+  {
+   "file": "refs/04-video.jpg",
    "kind": "video",
    "image_url": "https://i.ytimg.com/vi/2JkBcs7tNsI/maxresdefault.jpg",
    "page": "https://www.youtube.com/watch?v=2JkBcs7tNsI",
    "note": "thumbnail of the video 'Booster T1 at CES is Unstoppable' (Booster Robotics, official channel); may show other robots, people or a mock-up"
   },
   {
-   "file": "refs/04-video.jpg",
+   "file": "refs/05-video.jpg",
    "kind": "video",
    "image_url": "https://i.ytimg.com/vi/fNKPdvkGzLg/maxresdefault.jpg",
    "page": "https://www.youtube.com/watch?v=fNKPdvkGzLg",
    "note": "thumbnail of the video '🤖Booster T1 Standard Version V1.1 Firmware Officially Released!' (Booster Robotics, official channel); may show other robots, people or a mock-up"
   },
   {
-   "file": "refs/05-upstream.jpg",
+   "file": "refs/06-upstream.jpg",
    "kind": "upstream",
    "image_url": "t1.png",
    "page": "menagerie:booster_t1/t1.xml",
@@ -200,15 +305,21 @@
  ],
  "measured": {
   "height_m": 1.16,
-  "footprint_m": [
+  "overall_extent_m": [
    0.234,
    0.505
   ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
   "moving_joints": 23,
   "components": 24,
   "joint_types": [
    "revolute"
-  ]
+  ],
+  "base_footprint_m": [
+   0.182,
+   0.243
+  ],
+  "base_footprint_note": "width x depth of the root link only (Trunk)"
  },
  "technical_checks": {
   "build": [
@@ -259,6 +370,12 @@
     "ok": true,
     "level": "block",
     "detail": "1.16 m"
+   },
+   {
+    "id": "height-vs-spec",
+    "ok": true,
+    "level": "warn",
+    "detail": "model 1.16 m vs GRI spec 1.18 m"
    }
   ],
   "viewer": [
@@ -396,6 +513,5 @@
    "minY": -0.4738198352536101,
    "gpuMB": 4.7
   }
- },
- "model_version": "8da262f12ca1"
+ }
 }

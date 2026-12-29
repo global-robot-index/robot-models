@@ -17,6 +17,57 @@
    "value_num": 2013.0,
    "unit": "mm",
    "grade": "C"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 16.0,
+   "unit": "kg",
+   "grade": "B"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.04,
+   "unit": "mm",
+   "grade": "B"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6.0,
+   "unit": "axes",
+   "grade": "B"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "KR C5-2",
+   "grade": "B"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "Floor, Ceiling, Wall, Desired angle",
+   "grade": "B"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP65",
+   "grade": "B"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 5.0,
+   "value_max": 55.0,
+   "unit": "°C",
+   "grade": "B"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 255.0,
+   "unit": "kg",
+   "grade": "D"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "Articulated",
+   "grade": "D"
   }
  ],
  "asset": {
@@ -32,29 +83,10 @@
    "file": "kr16_r2010_2.urdf.xacro",
    "name_attr": "kr16_r2010_2",
    "links": [
-    "world",
-    "base_link",
-    "link_1",
-    "link_2",
-    "link_3",
-    "link_4",
-    "link_5",
-    "link_6",
-    "base",
-    "flange",
-    "tool0"
+    "world"
    ],
    "joints": [
-    "joint_1 (revolute)",
-    "joint_2 (revolute)",
-    "joint_3 (revolute)",
-    "joint_4 (revolute)",
-    "joint_5 (revolute)",
-    "joint_6 (revolute)",
-    "base_link-base (fixed)",
-    "link6-flange (fixed)",
-    "link6-tool0 (fixed)",
-    "world-base_link (fixed)"
+    "$(arg prefix)world-base_link (fixed)"
    ],
    "xacro_arguments_used": {},
    "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"

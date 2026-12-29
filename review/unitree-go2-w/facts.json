@@ -9,44 +9,112 @@
   "family": "Go",
   "category": "quadruped",
   "page": "https://globalrobotindex.com/en/robots/unitree-go2-w",
-  "photo_source_page": "https://www.unitree.com"
+  "photo_source_page": "https://www.unitree.com/go2-w"
  },
  "gri_specs": [
   {
-   "field_key": "payload_kg",
-   "value_num": 8.0,
-   "unit": "kg",
-   "grade": "B"
+   "field_key": "battery",
+   "value_text": "long-endurance type, 15000 mAh",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Wi-Fi 6, 4G, Bluetooth",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "8-core CPU (optional expansion module, e.g. Orin NX)",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "70 × 43 × 50 cm standing",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 16,
+   "unit": "DoF",
+   "value_text": "16 DoF (16 joint motors)",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "drive_type",
+   "value_text": "in-wheel motors, 7-inch pneumatic tires",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "max_slope_deg",
+   "value_num": 35,
+   "unit": "°",
+   "value_text": "35°",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
   },
   {
    "field_key": "max_speed_ms",
    "value_num": 2.5,
    "unit": "m/s",
-   "grade": "B"
-  },
-  {
-   "field_key": "runtime_h",
-   "value_num": 3.0,
-   "value_max": 1.5,
-   "unit": "h",
-   "grade": "B"
+   "value_text": "2.5 m/s",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
   },
   {
    "field_key": "max_step_cm",
-   "value_num": 70.0,
+   "value_num": 70,
    "unit": "cm",
-   "grade": "B"
+   "value_text": "70 cm (listed as max climb drop height)",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
   },
   {
-   "field_key": "max_slope_deg",
-   "value_num": 35.0,
-   "unit": "°",
-   "grade": "B"
+   "field_key": "payload_kg",
+   "value_num": 8,
+   "unit": "kg",
+   "value_text": "about 8 kg (max about 12 kg)",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
   },
   {
-   "field_key": "dof",
-   "value_num": 16.0,
-   "grade": "B"
+   "field_key": "peak_joint_torque_nm",
+   "value_num": 45,
+   "unit": "N·m",
+   "value_text": "about 45 N·m (largest joint motor)",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "runtime_h",
+   "value_num": 1.5,
+   "value_max": 3,
+   "unit": "h",
+   "value_text": "1.5 to 3 h",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "super-wide-angle 3D LiDAR, HD wide-angle camera",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "software",
+   "value_text": "app support, secondary development, OTA upgrades",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "33.6 V",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "warranty_months",
+   "value_num": 12,
+   "unit": "months",
+   "value_text": "12 months",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 18,
+   "unit": "kg",
+   "value_text": "about 18 kg (with battery)",
+   "confirmed_twice_on": "https://www.unitree.com/go2-w"
   }
  ],
  "asset": {
@@ -142,32 +210,32 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/unitree-go2-w.png?v=1795887311",
-   "page": "https://www.unitree.com",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
-  },
-  {
-   "file": "refs/02-maker.jpg",
+   "file": "refs/01-maker.jpg",
    "kind": "maker",
    "image_url": "https://www.unitree.com/images/b5fffd3e4fc04e6f9fcafedb9516b341_3840x2146.jpg",
    "page": "https://www.unitree.com/go2",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   },
   {
-   "file": "refs/03-video.jpg",
-   "kind": "video",
-   "image_url": "https://i.ytimg.com/vi/6zPvT0ig1VM/maxresdefault.jpg",
-   "page": "https://www.youtube.com/watch?v=6zPvT0ig1VM",
-   "note": "thumbnail of the video 'Introducing Unitree Go2 - Quadruped Robot of Embodied AI from $1600' (Unitree Robotics, official channel); may show other robots, people or a mock-up"
+   "file": "refs/02-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/unitree-go2-w/1.jpg?v=1796341936",
+   "page": "https://www.unitree.com/go2-w",
+   "note": "photo from GRI's media library (unitree.com); may show another variant"
   },
   {
-   "file": "refs/04-video.jpg",
+   "file": "refs/03-video.jpg",
    "kind": "video",
    "image_url": "https://i.ytimg.com/vi/iaBDDpuJglY/maxresdefault.jpg",
    "page": "https://www.youtube.com/watch?v=iaBDDpuJglY",
    "note": "thumbnail of the video 'Unitree Go2 New Upgrade' (Unitree Robotics, official channel); may show other robots, people or a mock-up"
+  },
+  {
+   "file": "refs/04-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/6FG_AfPAS0k/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=6FG_AfPAS0k",
+   "note": "thumbnail of the video 'Unitree GO2-W Overview: The All-Terrain Quadruped Robot' (RoboStore); may show other robots, people or a mock-up"
   }
  ],
  "measured": {

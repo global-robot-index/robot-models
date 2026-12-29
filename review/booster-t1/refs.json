@@ -1,34 +1,41 @@
 [
  {
-  "file": "refs/01-photo.jpg",
-  "kind": "photo",
-  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/booster-t1.png?v=1795889341",
-  "page": "https://www.booster.tech/zh/",
-  "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
- },
- {
-  "file": "refs/02-maker.jpg",
+  "file": "refs/01-maker.jpg",
   "kind": "maker",
-  "image_url": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.22/og/booster-robotics.webp",
-  "page": "https://www.booster.tech/zh/",
+  "image_url": "https://web.archive.org/web/20260615233612im_/https://www.booster.tech/_astro/specification-t1.CmWYO9Pz_zox76.webp",
+  "page": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/",
   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
  },
  {
-  "file": "refs/03-video.jpg",
+  "file": "refs/02-media.jpg",
+  "kind": "media",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/booster-t1/cf0045ec200ec7bc1bef2a8d1c0bf0469ff7ef052dafb3fd77f3e1d0086beffe.webp",
+  "page": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/",
+  "note": "photo from GRI's media library (Booster Robotics); may show another variant"
+ },
+ {
+  "file": "refs/03-media.jpg",
+  "kind": "media",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/booster-t1/bafa28a45718b569fd70fa8650e919bd4e326260f97bd89c94e7866280ebc471.webp",
+  "page": "https://web.archive.org/web/20260615233612/https://www.booster.tech/booster-t1/",
+  "note": "photo from GRI's media library (Booster Robotics); may show another variant"
+ },
+ {
+  "file": "refs/04-video.jpg",
   "kind": "video",
   "image_url": "https://i.ytimg.com/vi/2JkBcs7tNsI/maxresdefault.jpg",
   "page": "https://www.youtube.com/watch?v=2JkBcs7tNsI",
   "note": "thumbnail of the video 'Booster T1 at CES is Unstoppable' (Booster Robotics, official channel); may show other robots, people or a mock-up"
  },
  {
-  "file": "refs/04-video.jpg",
+  "file": "refs/05-video.jpg",
   "kind": "video",
   "image_url": "https://i.ytimg.com/vi/fNKPdvkGzLg/maxresdefault.jpg",
   "page": "https://www.youtube.com/watch?v=fNKPdvkGzLg",
   "note": "thumbnail of the video '\ud83e\udd16Booster T1 Standard Version V1.1 Firmware Officially Released!' (Booster Robotics, official channel); may show other robots, people or a mock-up"
  },
  {
-  "file": "refs/05-upstream.jpg",
+  "file": "refs/06-upstream.jpg",
   "kind": "upstream",
   "image_url": "t1.png",
   "page": "menagerie:booster_t1/t1.xml",

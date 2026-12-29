@@ -9,32 +9,56 @@
   "family": "IRB",
   "category": "industrial-arm",
   "page": "https://globalrobotindex.com/en/robots/abb-irb-2600",
-  "photo_source_page": "https://new.abb.com/products/robotics"
+  "photo_source_page": "https://one.robotics.abb.com/en/robots/p/IRB-2600"
  },
  "gri_specs": [
   {
+   "field_key": "applications",
+   "value_text": "arc welding, assembly, machine tending, material handling, spraying",
+   "confirmed_twice_on": "https://one.robotics.abb.com/en/Robots/p/IRB-2600"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "OmniCore V250XT/V400XT, IRC5",
+   "confirmed_twice_on": "https://one.robotics.abb.com/en/Robots/p/IRB-2600"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP67 (standard; Foundry Plus 2 optional)",
+   "confirmed_twice_on": "https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/medium-robots/irb-2600"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "floor, wall, shelf, tilted, inverted",
+   "confirmed_twice_on": "https://one.robotics.abb.com/en/Robots/p/IRB-2600"
+  },
+  {
    "field_key": "payload_kg",
-   "value_num": 20,
+   "value_num": 12,
+   "value_max": 20,
    "unit": "kg",
-   "grade": "C"
+   "value_text": "12 to 20 kg (depending on version)",
+   "confirmed_twice_on": "https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/medium-robots/irb-2600"
   },
   {
    "field_key": "reach_mm",
-   "value_num": 1850,
+   "value_num": 1650,
+   "value_max": 1850,
    "unit": "mm",
-   "grade": "C"
+   "value_text": "1650 to 1850 mm (depending on version)",
+   "confirmed_twice_on": "https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/medium-robots/irb-2600"
   },
   {
    "field_key": "repeatability_mm",
    "value_num": 0.04,
    "unit": "mm",
-   "grade": "C"
+   "value_text": "0.04 mm (path repeatability as low as 0.13 mm)",
+   "confirmed_twice_on": "https://one.robotics.abb.com/en/Robots/p/IRB-2600"
   },
   {
-   "field_key": "mounting",
-   "value_text": "Floor, Wall, Ceiling/Inverted",
-   "unit": "",
-   "grade": "C"
+   "field_key": "software",
+   "value_text": "TrueMove, QuickMove and MultiMove motion control, RobotStudio simulation",
+   "confirmed_twice_on": "https://one.robotics.abb.com/en/Robots/p/IRB-2600"
   }
  ],
  "asset": {
@@ -49,29 +73,8 @@
   "names_inside_file": {
    "file": "irb2600_12_185.xacro",
    "name_attr": "abb_irb2600_12_185",
-   "links": [
-    "base_link",
-    "link_1",
-    "link_2",
-    "link_3",
-    "link_4",
-    "link_5",
-    "link_6",
-    "base",
-    "flange",
-    "tool0"
-   ],
-   "joints": [
-    "joint_1 (revolute)",
-    "joint_2 (revolute)",
-    "joint_3 (revolute)",
-    "joint_4 (revolute)",
-    "joint_5 (revolute)",
-    "joint_6 (revolute)",
-    "base_link-base (fixed)",
-    "joint_6-flange (fixed)",
-    "link_6-tool0 (fixed)"
-   ],
+   "links": [],
+   "joints": [],
    "xacro_arguments_used": {},
    "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
   },
@@ -130,11 +133,11 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/abb-irb-2600.png?v=1795888976",
-   "page": "https://new.abb.com/products/robotics",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://api.one.robotics.abb.com/medias/515Wx515H-IRB-2600-1-main.jpeg?context=bWFzdGVyfHJvYm90c3wyMzM4OXxpbWFnZS9qcGVnfGFHTm1MMmd6Tmk4NE9EQTBOall3T1RNMk56TTBMelV4TlZkNE5URTFTRjlKVWtJZ01qWXdNRjh4WDIxaGFXNHVhbkJsWnd8MzMwYTMyOTRmODBhYzdkZjcwMGQyM2I3NjdjODljNWI0YTNmOTIwM2E0NTVkODg2MTZmMjQwYTU1OWU3ZjNlYw",
+   "page": "https://one.robotics.abb.com/en/robots/p/IRB-2600",
+   "note": "the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows cut off and is not used)"
   },
   {
    "file": "refs/02-maker.jpg",

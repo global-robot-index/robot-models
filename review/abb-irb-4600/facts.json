@@ -9,7 +9,7 @@
   "family": "IRB",
   "category": "industrial-arm",
   "page": "https://globalrobotindex.com/en/robots/abb-irb-4600",
-  "photo_source_page": "http://www.abbrobot-hz.com/news/xingyedongtai/515.html"
+  "photo_source_page": null
  },
  "gri_specs": [
   {
@@ -49,29 +49,8 @@
   "names_inside_file": {
    "file": "irb4600_60_205.xacro",
    "name_attr": "abb_irb4600_60_205",
-   "links": [
-    "base_link",
-    "link_1",
-    "link_2",
-    "link_3",
-    "link_4",
-    "link_5",
-    "link_6",
-    "base",
-    "flange",
-    "tool0"
-   ],
-   "joints": [
-    "joint_1 (revolute)",
-    "joint_2 (revolute)",
-    "joint_3 (revolute)",
-    "joint_4 (revolute)",
-    "joint_5 (revolute)",
-    "joint_6 (revolute)",
-    "base_link-base (fixed)",
-    "joint_6-flange (fixed)",
-    "link_6-tool0 (fixed)"
-   ],
+   "links": [],
+   "joints": [],
    "xacro_arguments_used": {},
    "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
   },
@@ -123,28 +102,21 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/abb-irb-4600.png?v=1795889019",
-   "page": "http://www.abbrobot-hz.com/news/xingyedongtai/515.html",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume WARNING: the source page address names '515', which may be a different product"
-  },
-  {
-   "file": "refs/02-maker.jpg",
+   "file": "refs/01-maker.jpg",
    "kind": "maker",
-   "image_url": "http://www.abbrobot-hz.com/uploads/allimg/20231229/1-231229133222960.jpg",
-   "page": "http://www.abbrobot-hz.com/news/xingyedongtai/515.html",
-   "note": "image published on the maker's page (product shot, may be a variant or an accessory) WARNING: the source page address names '515', which may be a different product"
+   "image_url": "https://api.one.robotics.abb.com/medias/515Wx515H-IRB-4600-1-main.jpeg?context=bWFzdGVyfHJvYm90c3wyMjc3N3xpbWFnZS9qcGVnfGFEQXlMMmc0TlM4NE9EQTBOall5TWpRM05EVTBMelV4TlZkNE5URTFTRjlKVWtJZ05EWXdNRjh4WDIxaGFXNHVhbkJsWnd8NTUxYzQzNjQ3ZDgzNDFjZDc1NTUyOWJmNjg0OGE2ZjcyYTQ2ZTY0YjA0YTdhY2U1NTBlNmI5NzI5OGU0OTYxYg",
+   "page": "https://one.robotics.abb.com/en/robots/p/IRB-4600",
+   "note": "the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows IRB 2600 and is not used)"
   },
   {
-   "file": "refs/03-video.jpg",
+   "file": "refs/02-video.jpg",
    "kind": "video",
    "image_url": "https://i.ytimg.com/vi/eCCb4lVfWrM/maxresdefault.jpg",
    "page": "https://www.youtube.com/watch?v=eCCb4lVfWrM",
    "note": "thumbnail of the video 'ABB IRB 4600 + OmniCore | 45kg Payload, 2m Reach, High Performance Industrial Robot at Eur' (Eurobots); may show other robots, people or a mock-up"
   },
   {
-   "file": "refs/04-video.jpg",
+   "file": "refs/03-video.jpg",
    "kind": "video",
    "image_url": "https://i.ytimg.com/vi/Z2n9fjQvTuA/maxresdefault.jpg",
    "page": "https://www.youtube.com/watch?v=Z2n9fjQvTuA",

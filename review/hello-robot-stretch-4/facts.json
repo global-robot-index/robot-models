@@ -13,41 +13,148 @@
  },
  "gri_specs": [
   {
-   "field_key": "payload_kg",
-   "value_num": 4,
-   "unit": "kg",
-   "grade": "B"
+   "field_key": "applications",
+   "value_text": "research, development, laboratory use",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
   },
   {
-   "field_key": "reach_mm",
-   "value_num": 550,
-   "unit": "mm",
-   "grade": "B"
+   "field_key": "battery",
+   "value_text": "512 Wh LiFePO4, quick-swap, integrated BMS",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
   },
   {
-   "field_key": "weight_kg",
-   "value_num": 46,
-   "unit": "kg",
-   "grade": "C"
+   "field_key": "battery_capacity_wh",
+   "value_num": 512,
+   "unit": "Wh",
+   "value_text": "512 Wh",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
   },
   {
-   "field_key": "runtime_h",
-   "value_num": 8,
-   "unit": "h",
-   "grade": "C"
+   "field_key": "charging",
+   "value_text": "36 V charger, battery swap",
+   "confirmed_twice_on": "https://docs.hello-robot.com/stretch4-hardware-guide/stretch-4-hardware-guide"
   },
   {
-   "field_key": "price_usd",
-   "value_num": 29950,
-   "unit": "USD",
-   "grade": "C"
+   "field_key": "communication",
+   "value_text": "Ethernet, USB 3.2, USB 2.0, HDMI, RS-485 (tool plate), Wi-Fi",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "Intel NUC 15 (Core Ultra 5 225H), auxiliary NVIDIA Jetson Orin NX",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "43 cm diameter × 160 cm height",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 9,
+   "unit": "DoF",
+   "value_text": "9 DoF (including optional end-of-arm tool)",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "gripper",
+   "value_text": "Stretch Gripper 4, 200 mm aperture; Parallel Gripper 4 supported",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "height_cm",
+   "value_num": 160,
+   "unit": "cm",
+   "value_text": "160 cm",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP20",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
   },
   {
    "field_key": "lead_time_weeks",
    "value_num": 2,
    "value_max": 4,
-   "unit": "weeks",
-   "grade": "C"
+   "unit": "weeks"
+  },
+  {
+   "field_key": "lift_height_mm",
+   "value_num": 1200,
+   "unit": "mm",
+   "value_text": "1200 mm (lift range of motion)",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "max_speed_ms",
+   "value_num": 0.6,
+   "unit": "m/s",
+   "value_text": "0.6 m/s",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 10,
+   "value_max": 30,
+   "unit": "°C",
+   "value_text": "10 to 30 °C",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 2.5,
+   "unit": "kg",
+   "value_text": "2.5 kg (arm extended; 4 kg with arm retracted)",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "price_usd",
+   "value_num": 29950,
+   "unit": "USD"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 550,
+   "unit": "mm",
+   "value_text": "550 mm (arm extension; plus 6 cm wrist)",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "runtime_h",
+   "value_num": 8,
+   "unit": "h",
+   "value_text": "8 h (light CPU load)",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "force limiting, tilt avoidance, self-collision avoidance, cliff and hazard monitoring, Runstop button",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "12 MP RGB camera, wrist stereo depth camera, 6 laser line sensors",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "software",
+   "value_text": "open-source robotics stack, ROS 2, URDF, MuJoCo",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "warranty_months",
+   "value_num": 12,
+   "unit": "months",
+   "value_text": "12 months (optional 2-year service plan)",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 46,
+   "unit": "kg",
+   "value_text": "46 kg (33 kg with ballast off for transport)",
+   "confirmed_twice_on": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf"
   }
  ],
  "asset": {
@@ -63,118 +170,9 @@
    "file": "SE4.xacro",
    "name_attr": "stretch",
    "links": [
-    "base_footprint",
-    "base_link",
-    "line_sensor_5_link",
-    "line_sensor_5_optical_link",
-    "line_sensor_4_link",
-    "line_sensor_4_optical_link",
-    "line_sensor_3_link",
-    "line_sensor_3_optical_link",
-    "line_sensor_2_link",
-    "line_sensor_2_optical_link",
-    "line_sensor_1_link",
-    "line_sensor_1_optical_link",
-    "line_sensor_0_link",
-    "line_sensor_0_optical_link",
-    "head_link",
-    "lidar_right_link",
-    "lidar_left_link",
-    "lidar_left_imu_link",
-    "lidar_right_imu_link",
-    "camera_right_link",
-    "camera_right_optical_link",
-    "camera_left_link",
-    "camera_left_optical_link",
-    "camera_center_link",
-    "camera_center_optical_link",
-    "mast_link",
-    "lift_link",
-    "arm_l0_link",
-    "arm_l1_link",
-    "arm_l2_link",
-    "arm_l3_link",
-    "arm_l4_link",
-    "wrist_link",
-    "wrist_yaw_link",
-    "wrist_pitch_link",
-    "wrist_roll_link",
-    "gripper_camera_link",
-    "gripper_stereo_camera_color_optical_frame",
-    "gripper_right_camera_color_optical_frame",
-    "gripper_left_camera_color_optical_frame",
-    "tool_attachment_site_link",
-    "wrist_aruco_link",
-    "wrist_reflector_link",
-    "wheel_2_link",
-    "wheel_1_link",
-    "wheel_0_link",
-    "docking_contact_link",
-    "quick_connect_interface_link",
-    "gripper_finger_right_link",
-    "gripper_fingertip_right_link",
-    "aruco_fingertip_right_link",
-    "gripper_finger_left_link",
-    "gripper_fingertip_left_link",
-    "aruco_fingertip_left_link",
-    "grasp_center_link",
     "laser"
    ],
    "joints": [
-    "base_ref (fixed)",
-    "line_sensor_5_joint (fixed)",
-    "line_sensor_5_optical_joint (fixed)",
-    "line_sensor_4_joint (fixed)",
-    "line_sensor_4_optical_joint (fixed)",
-    "line_sensor_3_joint (fixed)",
-    "line_sensor_3_optical_joint (fixed)",
-    "line_sensor_2_joint (fixed)",
-    "line_sensor_2_optical_joint (fixed)",
-    "line_sensor_1_joint (fixed)",
-    "line_sensor_1_optical_joint (fixed)",
-    "line_sensor_0_joint (fixed)",
-    "line_sensor_0_optical_joint (fixed)",
-    "head_joint (fixed)",
-    "lidar_right_joint (fixed)",
-    "lidar_left_joint (fixed)",
-    "lidar_left_imu_joint (fixed)",
-    "lidar_right_imu_joint (fixed)",
-    "camera_right_joint (fixed)",
-    "camera_right_optical_joint (fixed)",
-    "camera_left_joint (fixed)",
-    "camera_left_optical_joint (fixed)",
-    "camera_center_joint (fixed)",
-    "camera_center_optical_joint (fixed)",
-    "mast_joint (fixed)",
-    "lift_joint (prismatic)",
-    "arm_l0_joint (fixed)",
-    "arm_l1_joint (prismatic)",
-    "arm_l2_joint (prismatic)",
-    "arm_l3_joint (prismatic)",
-    "arm_l4_joint (prismatic)",
-    "wrist_joint (fixed)",
-    "wrist_yaw_joint (revolute)",
-    "wrist_pitch_joint (revolute)",
-    "wrist_roll_joint (revolute)",
-    "gripper_camera_joint (fixed)",
-    "gripper_stereo_camera_color_optical_joint (fixed)",
-    "gripper_right_camera_color_optical_joint (fixed)",
-    "gripper_left_camera_color_optical_joint (fixed)",
-    "tool_attachment_site_joint (fixed)",
-    "wrist_aruco_joint (fixed)",
-    "wrist_reflector_joint (fixed)",
-    "wheel_2_joint (continuous)",
-    "wheel_1_joint (continuous)",
-    "wheel_0_joint (continuous)",
-    "docking_contact_frame (fixed)",
-    "gripper_finger_right_joint (revolute)",
-    "gripper_fingertip_right_joint (fixed)",
-    "aruco_fingertip_right_joint (fixed)",
-    "gripper_finger_left_joint (revolute)",
-    "gripper_fingertip_left_joint (fixed)",
-    "aruco_fingertip_left_joint (fixed)",
-    "grasp_center_joint (fixed)",
-    "tool_connection_joint (fixed)",
     "laser_joint (fixed)"
    ],
    "xacro_arguments_used": {
@@ -234,28 +232,21 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/hello-robot-stretch-4.png?v=1795927723",
-   "page": "https://docs.hello-robot.com/stretch4-hardware-guide/stretch-4-hardware-guide",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
-  },
-  {
-   "file": "refs/02-maker.jpg",
+   "file": "refs/01-maker.jpg",
    "kind": "maker",
    "image_url": "https://docs.hello-robot.com/~gitbook/image?url=https%3A%2F%2F2685607141-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Forganizations%252Fk2Fbt4GqFYG0ewHtaiW5%252Fsites%252Fsite_RPWQ9%252Fsocialpreview%252Fm9HN3AWSFsscE1Tj1u45%252Fimage%2520%289%29.png%3Falt%3Dmedia%26token%3D55e90cc8-d710-4e43-a4df-ce819a282863&width=1200&height=630&sign=37831258d8f62da3404e8886b1891fba&sv=3",
    "page": "https://docs.hello-robot.com/stretch4-hardware-guide/stretch-4-hardware-guide",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   },
   {
-   "file": "refs/03-maker.jpg",
+   "file": "refs/02-maker.jpg",
    "kind": "maker",
    "image_url": "https://docs.hello-robot.com/~gitbook/image?url=https%3A%2F%2F4125145456-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F5az5ocOmcIzrlNNAT5eH%252Fuploads%252FzD52eESrVozZqcL9QeMK%252Fstretch%2520gripper%2520overview.png%3Falt%3Dmedia%26token%3D19df1c29-3ee6-47e5-b506-d893d0a35654&width=768&dpr=3&quality=100&sign=366e3cc0b2a12dfd66a6ef0e5dbbe111&sv=3",
    "page": "https://docs.hello-robot.com/stretch4-hardware-guide/stretch-4-hardware-guide",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   },
   {
-   "file": "refs/04-upstream.jpg",
+   "file": "refs/03-upstream.jpg",
    "kind": "upstream",
    "image_url": "stretch4_robot_model.png",
    "page": "git:https://github.com/hello-robot/stretch4_urdf@46aaace1c235d1d828352f5f06593380e4401e9e:stretch4_urdf/SE4.xacro",

@@ -1,30 +1,30 @@
 [
  {
-  "file": "refs/01-photo.jpg",
-  "kind": "photo",
-  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/unitree-go2-w.png?v=1795887311",
-  "page": "https://www.unitree.com",
-  "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
- },
- {
-  "file": "refs/02-maker.jpg",
+  "file": "refs/01-maker.jpg",
   "kind": "maker",
   "image_url": "https://www.unitree.com/images/b5fffd3e4fc04e6f9fcafedb9516b341_3840x2146.jpg",
   "page": "https://www.unitree.com/go2",
   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
  },
  {
-  "file": "refs/03-video.jpg",
-  "kind": "video",
-  "image_url": "https://i.ytimg.com/vi/6zPvT0ig1VM/maxresdefault.jpg",
-  "page": "https://www.youtube.com/watch?v=6zPvT0ig1VM",
-  "note": "thumbnail of the video 'Introducing Unitree Go2 - Quadruped Robot of Embodied AI from $1600' (Unitree Robotics, official channel); may show other robots, people or a mock-up"
+  "file": "refs/02-media.jpg",
+  "kind": "media",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/unitree-go2-w/1.jpg?v=1796341936",
+  "page": "https://www.unitree.com/go2-w",
+  "note": "photo from GRI's media library (unitree.com); may show another variant"
  },
  {
-  "file": "refs/04-video.jpg",
+  "file": "refs/03-video.jpg",
   "kind": "video",
   "image_url": "https://i.ytimg.com/vi/iaBDDpuJglY/maxresdefault.jpg",
   "page": "https://www.youtube.com/watch?v=iaBDDpuJglY",
   "note": "thumbnail of the video 'Unitree Go2 New Upgrade' (Unitree Robotics, official channel); may show other robots, people or a mock-up"
+ },
+ {
+  "file": "refs/04-video.jpg",
+  "kind": "video",
+  "image_url": "https://i.ytimg.com/vi/6FG_AfPAS0k/maxresdefault.jpg",
+  "page": "https://www.youtube.com/watch?v=6FG_AfPAS0k",
+  "note": "thumbnail of the video 'Unitree GO2-W Overview: The All-Terrain Quadruped Robot' (RoboStore); may show other robots, people or a mock-up"
  }
 ]

@@ -9,32 +9,132 @@
   "family": "M-Series",
   "category": "cobot",
   "page": "https://globalrobotindex.com/en/robots/doosan-robotics-m0617",
-  "photo_source_page": "https://www.doosanrobotics.com/en/"
+  "photo_source_page": "https://www.doosanrobotics.com/en/product-solutions/product/m-series/m0617/"
  },
  "gri_specs": [
   {
+   "field_key": "applications",
+   "value_text": "assembly, machine tending, welding, polishing and deburring, gluing and bonding",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/en/product-solutions/product/m-series/m0617/"
+  },
+  {
+   "field_key": "certifications",
+   "value_text": "KCs, CE, NRTL, EN ISO 10218-1, EN ISO 13849-1",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Modbus TCP, Modbus RTU, PROFINET IO, EtherNet/IP, TCP/IP, RS-232/RS-422/RS-485 (via USB converter)",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "CS-01 (AC), CS-02 (DC), CS-11 (AC), CS-12 (DC), CS-11P (AC), CS-12P (DC)",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
    "field_key": "dof",
-   "value_num": 6.0,
+   "value_num": 6,
    "unit": "axes",
-   "grade": "C"
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "force_sensing",
+   "value_text": "joint torque sensors in all 6 joints",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP54 (robot arm; controller CS-01 IP30, CS-02 IP20)",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "J1 ±360°, J2 ±360°, J3 ±165°, J4 ±360°, J5 ±360°, J6 ±360°",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "J1 100°/s, J2 100°/s, J3 150°/s, J4 225°/s, J5 225°/s, J6 225°/s",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "max_tcp_speed_ms",
+   "value_num": 1,
+   "unit": "m/s",
+   "value_text": "at least 1 m/s",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "any orientation",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "noise_db",
+   "value_num": 65,
+   "unit": "dB",
+   "value_text": "up to 65 dB",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 45,
+   "unit": "°C",
+   "value_text": "0 to 45 °C",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
   },
   {
    "field_key": "payload_kg",
-   "value_num": 6.0,
+   "value_num": 6,
    "unit": "kg",
-   "grade": "C"
+   "value_text": "6 kg",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/en/product-solutions/product/m-series/m0617/"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 390,
+   "unit": "W",
+   "value_text": "390 W (typical)",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
   },
   {
    "field_key": "reach_mm",
-   "value_num": 1700.0,
+   "value_num": 1700,
    "unit": "mm",
-   "grade": "C"
+   "value_text": "1700 mm",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/en/product-solutions/product/m-series/m0617/"
   },
   {
    "field_key": "repeatability_mm",
    "value_num": 0.1,
    "unit": "mm",
-   "grade": "C"
+   "value_text": "±0.1 mm",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/en/product-solutions/product/m-series/m0617/"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "emergency stop PL e Cat. 4, other safety functions PL d Cat. 3",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "software",
+   "value_text": "teach pendant, DART-Platform (Windows), DART-Studio (DRL, simulator), App Builder",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "100–240 V AC, 50–60 Hz (depending on controller)",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 35.5,
+   "unit": "kg",
+   "value_text": "35.5 kg",
+   "confirmed_twice_on": "https://www.doosanrobotics.com/pdf/catalog/External_DoosanRobotics_renew_eng.pdf"
   }
  ],
  "asset": {
@@ -115,11 +215,11 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/doosan-robotics-m0617.png?v=1795868263",
-   "page": "https://www.doosanrobotics.com/en/",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.doosanrobotics.com/images/product/m0617-slide02.jpg",
+   "page": "https://www.doosanrobotics.com/en/product-solutions/product/m-series/m0617/",
+   "note": "the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows cut off and is not used)"
   },
   {
    "file": "refs/02-maker.jpg",
@@ -131,22 +231,28 @@
   {
    "file": "refs/03-maker.jpg",
    "kind": "maker",
-   "image_url": "https://www.doosanrobotics.com/images/product/m0617-slide02.jpg",
+   "image_url": "https://www.doosanrobotics.com/images/product/m0617-slide03.jpg",
    "page": "https://www.doosanrobotics.com/en/product-solutions/product/m-series/m0617/",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   }
  ],
  "measured": {
   "height_m": 1.897,
-  "footprint_m": [
+  "overall_extent_m": [
    0.206,
    0.662
   ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
   "moving_joints": 6,
   "components": 7,
   "joint_types": [
    "revolute"
   ],
+  "base_footprint_m": [
+   0.206,
+   0.431
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)",
   "reach_from_joint2_m": 1.699,
   "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
  },

@@ -1,27 +1,20 @@
 [
  {
-  "file": "refs/01-photo.jpg",
-  "kind": "photo",
-  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/hello-robot-stretch-4.png?v=1795927723",
-  "page": "https://docs.hello-robot.com/stretch4-hardware-guide/stretch-4-hardware-guide",
-  "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
- },
- {
-  "file": "refs/02-maker.jpg",
+  "file": "refs/01-maker.jpg",
   "kind": "maker",
   "image_url": "https://docs.hello-robot.com/~gitbook/image?url=https%3A%2F%2F2685607141-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Forganizations%252Fk2Fbt4GqFYG0ewHtaiW5%252Fsites%252Fsite_RPWQ9%252Fsocialpreview%252Fm9HN3AWSFsscE1Tj1u45%252Fimage%2520%289%29.png%3Falt%3Dmedia%26token%3D55e90cc8-d710-4e43-a4df-ce819a282863&width=1200&height=630&sign=37831258d8f62da3404e8886b1891fba&sv=3",
   "page": "https://docs.hello-robot.com/stretch4-hardware-guide/stretch-4-hardware-guide",
   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
  },
  {
-  "file": "refs/03-maker.jpg",
+  "file": "refs/02-maker.jpg",
   "kind": "maker",
   "image_url": "https://docs.hello-robot.com/~gitbook/image?url=https%3A%2F%2F4125145456-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F5az5ocOmcIzrlNNAT5eH%252Fuploads%252FzD52eESrVozZqcL9QeMK%252Fstretch%2520gripper%2520overview.png%3Falt%3Dmedia%26token%3D19df1c29-3ee6-47e5-b506-d893d0a35654&width=768&dpr=3&quality=100&sign=366e3cc0b2a12dfd66a6ef0e5dbbe111&sv=3",
   "page": "https://docs.hello-robot.com/stretch4-hardware-guide/stretch-4-hardware-guide",
   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
  },
  {
-  "file": "refs/04-upstream.jpg",
+  "file": "refs/03-upstream.jpg",
   "kind": "upstream",
   "image_url": "stretch4_robot_model.png",
   "page": "git:https://github.com/hello-robot/stretch4_urdf@46aaace1c235d1d828352f5f06593380e4401e9e:stretch4_urdf/SE4.xacro",

@@ -9,7 +9,7 @@
   "family": "H",
   "category": "cobot",
   "page": "https://globalrobotindex.com/en/robots/doosan-robotics-h2515",
-  "photo_source_page": "https://www.doosanrobotics.com"
+  "photo_source_page": "https://www.doosanrobotics.com/en/product-solutions/product/h-series/h2515/"
  },
  "gri_specs": [
   {
@@ -109,38 +109,51 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/doosan-robotics-h2515.png?v=1795885056",
-   "page": "https://www.doosanrobotics.com",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.doosanrobotics.com/images/product/h2515-slide01.jpg",
+   "page": "https://www.doosanrobotics.com/en/product-solutions/product/h-series/h2515/",
+   "note": "the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows white arm at a fryer and is not used)"
   },
   {
    "file": "refs/02-maker.jpg",
    "kind": "maker",
-   "image_url": "https://www.doosanrobotics.com/images/product/h2515-slide01.jpg",
+   "image_url": "https://www.doosanrobotics.com/images/product/h2515-slide02.jpg",
    "page": "https://www.doosanrobotics.com/en/product-solutions/product/h-series/h2515/",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   },
   {
    "file": "refs/03-maker.jpg",
    "kind": "maker",
-   "image_url": "https://www.doosanrobotics.com/images/product/h2515-slide02.jpg",
+   "image_url": "https://www.doosanrobotics.com/images/product/h2515-slide03.jpg",
    "page": "https://www.doosanrobotics.com/en/product-solutions/product/h-series/h2515/",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/doosan-robotics-h2515/1b98948a17b7c0b1bc4142d1cb9e5d431b8e363e193201d4008899906e90e8de.webp",
+   "page": "https://www.doosanrobotics.com/cn/product-solutions/product/h-series/h2515/",
+   "note": "photo from GRI's media library (Doosan Robotics); may show another variant"
   }
  ],
  "measured": {
   "height_m": 1.844,
-  "footprint_m": [
+  "overall_extent_m": [
    0.248,
    0.538
   ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
   "moving_joints": 6,
   "components": 7,
   "joint_types": [
    "revolute"
   ],
+  "base_footprint_m": [
+   0.248,
+   0.248
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)",
   "reach_from_joint2_m": 1.5,
   "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
  },

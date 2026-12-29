@@ -1,0 +1,174 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "628b7534dca0",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d58bba104ffesT4JQW8lw5GLH2",
+ "started": "2026-12-24T08:56:45Z",
+ "seconds": 29,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/closeup-gripper.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-upstream.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The mast, wide sensor head, wheeled base and telescoping arm match the Stretch 4 in refs/01-maker.jpg. The compliant gripper matches the separately pictured tool in refs/02-maker.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The tall mast, compact base and head are plausibly proportioned against refs/01-maker.jpg. The arm is retracted and lowered in the model rather than extended and raised as in the reference."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One arm, two main wheels and two gripper suction cups are visible; no duplicated limbs are apparent."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible major assemblies—the base, wheels, mast, head, arm, wrist and compliant gripper—are present."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/perspective.png and renders/closeup-gripper.png, the visible assemblies appear connected. The low arm pose places the gripper close to the base."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or duplicated surfaces are evident in the opened views; faceting is visible."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The model uses predominantly flat grey with colored gripper tips, acceptable for the stated engineering-description fidelity."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, the head, torso, base, arm and gripper colors broadly correspond to their labelled assemblies."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates the head, mast, carriage, base, wheels and tool into recognizable pieces near the assembly."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The opened renders show exterior links and recognizable joint and tool geometry, without apparent added internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and exterior cover",
+    "same_shape": "yes",
+    "note": "The low rounded wheeled body is consistent with refs/01-maker.jpg, allowing for simplified grey surfaces."
+   },
+   {
+    "part": "Mast and lift carriage",
+    "same_shape": "yes",
+    "note": "A tall straight mast and surrounding arm carriage are visible in both; the carriage is lower in the model's pose."
+   },
+   {
+    "part": "Arm telescoping segments",
+    "same_shape": "yes",
+    "note": "The nested horizontal arm segments correspond to the maker image; they are more retracted in renders/perspective.png."
+   },
+   {
+    "part": "Wrist",
+    "same_shape": "yes",
+    "note": "The articulated wrist is present, although its pose and the small scale of the maker image limit detailed comparison."
+   },
+   {
+    "part": "Compliant gripper and suction cups",
+    "same_shape": "yes",
+    "note": "The tapered housing, flexible fingers and two cups correspond to refs/02-maker.jpg; the fingers are nearly closed in renders/closeup-gripper.png."
+   },
+   {
+    "part": "Head and sensor cover",
+    "same_shape": "yes",
+    "note": "The broad head with a recessed sensor face and rounded ends is consistent with refs/01-maker.jpg."
+   },
+   {
+    "part": "Wheels",
+    "same_shape": "yes",
+    "note": "The two large side wheels have the segmented outer profile visible in refs/01-maker.jpg."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "External connector and port details cannot be compared reliably in the supplied maker images."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "renders/closeup-gripper.png",
+   "refs/01-maker.jpg",
+   "refs/02-maker.jpg",
+   "refs/03-upstream.jpg"
+  ],
+  "summary": "The model is visually consistent with Stretch 4 and its compliant gripper, with the main differences attributable to its lowered, retracted pose and simplified engineering materials."
+ },
+ "raw": "liant gripper matches the separately pictured tool in refs/02-maker.jpg.\"\n    },\n    \"proportions\": {\n      \"result\": \"pass\",\n      \"note\": \"The tall mast, compact base and head are plausibly proportioned against refs/01-maker.jpg. The arm is retracted and lowered in the model rather than extended and raised as in the reference.\"\n    },\n    \"limb_count\": {\n      \"result\": \"pass\",\n      \"note\": \"One arm, two main wheels and two gripper suction cups are visible; no duplicated limbs are apparent.\"\n    },\n    \"completeness\": {\n      \"result\": \"pass\",\n      \"note\": \"The visible major assemblies—the base, wheels, mast, head, arm, wrist and compliant gripper—are present.\"\n    },\n    \"attachment\": {\n      \"result\": \"pass\",\n      \"note\": \"In renders/perspective.png and renders/closeup-gripper.png, the visible assemblies appear connected. The low arm pose places the gripper close to the base.\"\n    },\n    \"mesh_quality\": {\n      \"result\": \"pass\",\n      \"note\": \"No severe holes, spikes or duplicated surfaces are evident in the opened views; faceting is visible.\"\n    },\n    \"materials\": {\n      \"result\": \"pass\",\n      \"note\": \"The model uses predominantly flat grey with colored gripper tips, acceptable for the stated engineering-description fidelity.\"\n    },\n    \"parts_labels\": {\n      \"result\": \"pass\",\n      \"note\": \"In renders/parts.png, the head, torso, base, arm and gripper colors broadly correspond to their labelled assemblies.\"\n    },\n    \"exploded_view\": {\n      \"result\": \"pass\",\n      \"note\": \"renders/exploded-perspective.png separates the head, mast, carriage, base, wheels and tool into recognizable pieces near the assembly.\"\n    },\n    \"no_invented_internals\": {\n      \"result\": \"pass\",\n      \"note\": \"The opened renders show exterior links and recognizable joint and tool geometry, without apparent added internal hardware.\"\n    }\n  },\n  \"parts_check\": [\n    {\n      \"part\": \"Base and exterior cover\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The low rounded wheeled body is consistent with refs/01-maker.jpg, allowing for simplified grey surfaces.\"\n    },\n    {\n      \"part\": \"Mast and lift carriage\",\n      \"same_shape\": \"yes\",\n      \"note\": \"A tall straight mast and surrounding arm carriage are visible in both; the carriage is lower in the model's pose.\"\n    },\n    {\n      \"part\": \"Arm telescoping segments\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The nested horizontal arm segments correspond to the maker image; they are more retracted in renders/perspective.png.\"\n    },\n    {\n      \"part\": \"Wrist\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The articulated wrist is present, although its pose and the small scale of the maker image limit detailed comparison.\"\n    },\n    {\n      \"part\": \"Compliant gripper and suction cups\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The tapered housing, flexible fingers and two cups correspond to refs/02-maker.jpg; the fingers are nearly closed in renders/closeup-gripper.png.\"\n    },\n    {\n      \"part\": \"Head and sensor cover\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The broad head with a recessed sensor face and rounded ends is consistent with refs/01-maker.jpg.\"\n    },\n    {\n      \"part\": \"Wheels\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The two large side wheels have the segmented outer profile visible in refs/01-maker.jpg.\"\n    },\n    {\n      \"part\": \"Connectors and ports\",\n      \"same_shape\": \"not_visible\",\n      \"note\": \"External connector and port details cannot be compared reliably in the supplied maker images.\"\n    }\n  ],\n  \"defects\": [],\n  \"sources_checked\": [\n    \"renders/front.png\",\n    \"renders/perspective.png\",\n    \"renders/parts.png\",\n    \"renders/exploded-perspective.png\",\n    \"renders/closeup-gripper.png\",\n    \"refs/01-maker.jpg\",\n    \"refs/02-maker.jpg\",\n    \"refs/03-upstream.jpg\"\n  ],\n  \"summary\": \"The model is visually consistent with Stretch 4 and its compliant gripper, with the main differences attributable to its lowered, retracted pose and simplified engineering materials.\"\n}",
+ "sandbox": true,
+ "listing_sha": "97d140bca262",
+ "evidence_basis": "3ec3ab1109eb"
+}

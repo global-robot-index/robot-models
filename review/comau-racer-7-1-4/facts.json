@@ -9,7 +9,7 @@
   "family": null,
   "category": "industrial-arm",
   "page": "https://globalrobotindex.com/en/robots/comau-racer-7-1-4",
-  "photo_source_page": "https://www.comau.com"
+  "photo_source_page": null
  },
  "gri_specs": [
   {
@@ -44,24 +44,9 @@
    "file": "racer7-14_robot.urdf.xacro",
    "name_attr": "racer7-14",
    "links": [
-    "base_link",
-    "link_1",
-    "link_2",
-    "link_3",
-    "link_4",
-    "link_5",
-    "link_6",
-    "ee_link",
     "world"
    ],
    "joints": [
-    "joint_1 (revolute)",
-    "joint_2 (revolute)",
-    "joint_3 (revolute)",
-    "joint_4 (revolute)",
-    "joint_5 (revolute)",
-    "joint_6 (revolute)",
-    "joint_ee_link (fixed)",
     "world_joint (fixed)"
    ],
    "xacro_arguments_used": {},
@@ -117,11 +102,11 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/comau-racer-7-1-4.png?v=1795893982",
-   "page": "https://www.comau.com",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.comau.com/wp-content/webp-express/webp-images/uploads/2021/06/racer-14_1.jpg.webp",
+   "page": "https://www.comau.com/zh-hans/competencies/products-solutions/robot-team/racer-7-1-4/",
+   "note": "the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows cobot MyCo and is not used)"
   },
   {
    "file": "refs/02-maker.jpg",

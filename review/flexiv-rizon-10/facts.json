@@ -9,7 +9,7 @@
   "family": "RIZON",
   "category": "cobot",
   "page": "https://globalrobotindex.com/en/robots/flexiv-rizon-10",
-  "photo_source_page": "https://www.flexiv.com"
+  "photo_source_page": "https://www.flexiv.us/products/rizon"
  },
  "gri_specs": [
   {
@@ -40,6 +40,18 @@
    "value_max": 45.0,
    "unit": "°C",
    "grade": "C"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 10,
+   "unit": "kg",
+   "grade": "C"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 38,
+   "unit": "kg",
+   "grade": "C"
   }
  ],
  "asset": {
@@ -53,30 +65,9 @@
   "publisher_type": "maker",
   "names_inside_file": {
    "file": "flexiv.urdf.xacro",
-   "name_attr": "Rizon10",
-   "links": [
-    "world",
-    "base_link",
-    "link1",
-    "link2",
-    "link3",
-    "link4",
-    "link5",
-    "link6",
-    "link7",
-    "flange"
-   ],
-   "joints": [
-    "base_joint (fixed)",
-    "joint1 (revolute)",
-    "joint2 (revolute)",
-    "joint3 (revolute)",
-    "joint4 (revolute)",
-    "joint5 (revolute)",
-    "joint6 (revolute)",
-    "joint7 (revolute)",
-    "link7_to_flange (fixed)"
-   ],
+   "name_attr": "$(arg robot_type)",
+   "links": [],
+   "joints": [],
    "xacro_arguments_used": {
     "robot_type": "Rizon10"
    },
@@ -128,24 +119,24 @@
  },
  "reference_images": [
   {
-   "file": "refs/01-photo.jpg",
-   "kind": "photo",
-   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/flexiv-rizon-10.png?v=1795896568",
-   "page": "https://www.flexiv.com",
-   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://flexiv-web-us.flexiv.us/uploaded/en/ProductParameter/cover/2024/02/01/g80n1jj813j.png",
+   "page": "https://www.flexiv.us/products/rizon",
+   "note": "the maker's own picture of exactly this model (GRI#18 photo check: the GRI listing photo shows cut off, model not named and is not used)"
   },
   {
    "file": "refs/02-maker.jpg",
    "kind": "maker",
-   "image_url": "https://oss-flexiv-web-com.flexiv.com/image/index/rizon.png?x-oss-process=image/resize,w_2000,limit_0/format,jpg/interlace,1/quality,Q_90",
-   "page": "https://www.flexiv.com",
+   "image_url": "https://flexiv-web-us.flexiv.us/image/product/rizon/product.png?x-oss-process=image/resize,w_2000,limit_0/format,jpg/interlace,1/quality,Q_90",
+   "page": "https://www.flexiv.us/products/rizon",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   },
   {
    "file": "refs/03-maker.jpg",
    "kind": "maker",
-   "image_url": "https://oss-flexiv-web-com.flexiv.com/image/index/story-flexibility.jpg?x-oss-process=image/resize,w_1000,limit_0/format,jpg/interlace,1/quality,Q_90",
-   "page": "https://www.flexiv.com",
+   "image_url": "https://flexiv-web-us.flexiv.us/image/product/rizon/if.png?x-oss-process=image/resize,w_2000,limit_0/format,jpg/interlace,1/quality,Q_90",
+   "page": "https://www.flexiv.us/products/rizon",
    "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
   }
  ],
