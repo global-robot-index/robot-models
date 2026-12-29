@@ -228,6 +228,9 @@ def load(path: str | Path, mesh_dir: str | Path | None = None, cfg: dict | None 
     mesh_dir = Path(mesh_dir) if mesh_dir else None
     kw = dict(build_scene_graph=True, load_meshes=False, build_collision_scene_graph=False, load_collision_meshes=False)
     tree = etree.parse(str(path))
+    for c in tree.getroot().iter('color'):   # "0.753, 0.753, 0.753, 1": commas instead of spaces
+        if ',' in (c.get('rgba') or ''):
+            c.set('rgba', ' '.join(c.get('rgba').replace(',', ' ').split()))
     omitted, notes = _visual_markers(tree, omit_visual_markers)
     notes += _flatten_mimics(tree)
     try:

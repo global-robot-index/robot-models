@@ -401,13 +401,17 @@ def build(entry: dict, render: bool = True) -> dict:
                        **({'packages': others} if others else {})},
         'license_info': {'spdx': spdx, 'status': lic_status, 'file': 'LICENSE' if res.license_file else None,
                          'attribution': attribution},
-        'explode_note': explode_note(opts.get('split')),
+        'explode_note': 'No exploded view: the file is one piece.' if mc and len(parts) < 2 else explode_note(opts.get('split')),
         **({'access': maker_cad.access_record(entry, res, sha)} if mc else {}),
         # known differences from the real product, shown to visitors next to the viewer
         'limitations': list(entry.get('limits', [])),
         'photo_resolution': list(entry.get('photo_resolution', [])),
     }
     vopts = {**opts, '_verts': np.concatenate([v for v, _, _ in meshes.values()])} if mc else opts
+    if mc and (opts.get('size_check') or {}).get('core'):
+        import trimesh
+        whole = trimesh.util.concatenate([trimesh.Trimesh(v, f, process=False) for v, f, _ in meshes.values()])
+        vopts['_points'] = trimesh.sample.sample_surface(whole, 300_000, seed=7)[0] * 1000
     if mc and opts.get('cfg') and (opts.get('size_check') or {}).get('definition'):
         # the maker's reach definition is read on the zero pose, whatever pose the view is shown in
         nz = normalize.normalize(load_ir(res, {**opts, 'cfg': None}), upright=opts.get('upright', False),

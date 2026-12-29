@@ -183,7 +183,60 @@ def box_fit(size_mm, box, tol: float = TOLERANCE, abs_mm: float = 1.0, third: fl
                 + (f' or {abs_mm:g} mm' if abs_mm else '') + (f"; differs: {', '.join(off)}" if off else ''))
 
 
-def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None, live_text=db_text) -> tuple[bool, str]:
+def core_fit(points_mm, box, tol: float = TOLERANCE, abs_mm: float = 1.0, share: float = 0.8) -> tuple[bool, str]:
+    """The size of the main body alone, for figures that leave out what sticks out of it (shaft, cable, connector, open
+    fingers). Makers print those as "body", so the whole file is longer than the figure.
+
+    Only a side longer than printed is trimmed: the longest stretch is kept where the body still fills `share` of at least one
+    of the other printed sides (a round body narrows on one side towards its edge, a shaft or cable is thin on both). What remains is measured, never scaled: every printed side must fit within 3 % (or 1 mm)."""
+    from itertools import permutations
+    import numpy as np
+    pts0 = np.asarray(points_mm, float)
+    best = None
+    for perm in permutations(range(3), len(box)):
+        want = dict(zip(perm, box))
+        pts = pts0
+        for _ in range(8):
+            before = len(pts)
+            for ax in sorted(range(3), key=lambda a: -np.ptp(pts[:, a]) / want.get(a, 1e9)):
+                if ax in want and np.ptp(pts[:, ax]) <= max(want[ax] * (1 + tol), want[ax] + abs_mm):
+                    continue
+                others = [(o, want[o]) for o in want if o != ax]
+                lo, hi = pts[:, ax].min(), pts[:, ax].max()
+                n = int(np.clip((hi - lo) / max(0.4, (hi - lo) / 150), 8, 150))
+                idx = np.minimum(((pts[:, ax] - lo) / max(hi - lo, 1e-9) * n).astype(int), n - 1)
+                full = np.zeros(n, bool)
+                for o, w in others:
+                    mn, mx = np.full(n, np.inf), np.full(n, -np.inf)
+                    np.minimum.at(mn, idx, pts[:, o]); np.maximum.at(mx, idx, pts[:, o])
+                    full |= (mx - mn) >= share * w
+                runs, start = [], None
+                for i, f in enumerate([*full, False]):
+                    if f and start is None:
+                        start = i
+                    elif not f and start is not None:
+                        runs.append((i - start, start, i)); start = None
+                if not runs:
+                    pts = pts[:0]
+                    break
+                _, a, b = max(runs)
+                pts = pts[(idx >= a) & (idx < b)]
+            if not len(pts) or len(pts) == before:
+                break
+        if len(pts) < 0.3 * len(pts0):   # the body must be most of the file, not a detail that happens to fit
+            continue
+        got = np.ptp(pts, 0)
+        dev = [abs(got[i] - b) for i, b in want.items()]
+        ok = all(d <= max(tol * b, abs_mm) for d, b in zip(dev, box))
+        score = (not ok, sum(d / b for d, b in zip(dev, box)))
+        if best is None or score < best[0]:
+            best = (score, ok, ' × '.join(f'{got[i]:.1f}' for i in want))
+    if best is None:
+        return False, 'no main body of the printed size found'
+    return best[1], f"main body without protruding parts {best[2]} mm vs maker {' × '.join(f'{b:g}' for b in box)} mm (limit {tol * 100:g} % or {abs_mm:g} mm)"
+
+
+def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None, live_text=db_text, points=None) -> tuple[bool, str]:
     """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
     if not spec:
         return False, 'no maker figure to compare with (size_check missing): not publishable'
@@ -195,6 +248,12 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
     if spec.get('measure') == 'box':
         res = [(*box_fit([x * 1000 for x in m['size_m']], b['mm']), b.get('note', '')) for b in spec['boxes']]
         ok, detail, note = next((r for r in res if r[0]), res[0])
+        if not ok and points is not None and spec.get('core'):
+            for b in spec['boxes']:
+                fit, why = next((r for r in (core_fit(points, b['mm'], share=x) for x in (0.8, 0.55)) if r[0]), (False, ''))
+                if fit:
+                    ok, detail, note = True, f'{why}; whole file: {detail}', b.get('note', '')
+                    break
         return ok, f"{detail} ({spec.get('spec', 'catalog')}{'; ' + note if note else ''})"
     fig = float(spec['figure_mm'])
     if spec.get('spec') and spec.get('text') is None:
@@ -209,6 +268,10 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
     tol = float(spec.get('tol', TOLERANCE))
     top = float(spec.get('figure_max_mm') or fig)   # an adjustable height: anywhere in the printed range
     off = 0.0 if fig <= got <= top else min(abs(got - fig) / fig, abs(got - top) / top)
+    if off > tol and points is not None and spec.get('core') and spec.get('measure') == 'diameter':
+        fit, why = next((r for r in (core_fit(points, [fig, fig], share=x) for x in (0.8, 0.55)) if r[0]), (False, ''))
+        if fit:
+            return True, f"{why}; whole file: {got:.1f} mm ({spec.get('spec', 'catalog')})"
     return off <= tol, (f"model {got:.1f} mm ({spec.get('measure', 'max')}{'; ' + spec['how'] if spec.get('how') else ''}) "
                         f"vs maker figure {fig:g}{f' to {top:g}' if top != fig else ''} mm ({spec.get('spec', 'catalog')}): {off * 100:.1f} % (limit {tol * 100:g} %)")
 

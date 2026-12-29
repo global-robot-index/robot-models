@@ -139,3 +139,20 @@ def test_collada_dangling_material_does_not_drop_geometry(tmp_path):
     f.write_text(dae)
     scene, unit = urdf._load_collada(f)
     assert unit == 0.001 and sum(len(g.faces) for g in scene.geometry.values()) == 1
+
+
+def _cyl(radius, height, z=0.0, axis=2, n=20000):
+    import numpy as np
+    rng = np.random.default_rng(1)
+    a, h = rng.uniform(0, 2 * np.pi, n), rng.uniform(0, height, n)
+    p = np.stack([radius * np.cos(a), radius * np.sin(a), h + z], 1)
+    return p if axis == 2 else p[:, [2, 1, 0]]
+
+
+def test_core_fit_measures_the_body_without_shaft_and_cable():
+    import numpy as np
+    pts = np.concatenate([_cyl(16, 48), _cyl(2, 20, 48, n=2000), _cyl(1.5, 40, 16, axis=0, n=2000) + [0, 0, 10]])
+    ok, why = mc.core_fit(pts, [32, 32, 48])
+    assert ok, why
+    assert not mc.core_fit(pts, [32, 32, 60])[0]      # another length of the same series
+    assert not mc.core_fit(pts * 1.1, [32, 32, 48])[0]   # a scaled file
