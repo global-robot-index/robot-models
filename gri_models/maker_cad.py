@@ -262,6 +262,8 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
             now *= {'cm': 10, 'm': 1000}.get(str(spec['spec']).rsplit('_', 1)[-1], 1)
         if now is not None and abs(now - fig) > 1e-6 * max(fig, 1):
             return False, f"catalog figure {fig:g} mm differs from the live database {spec['spec']} = {now:g}"
+    if spec.get('measure') == 'cad_axes':
+        return _cad_axes_check(m, spec, fig)
     if spec.get('measure') == 'arm_sum':
         return _arm_check(m, spec, fig, verts, zero)
     got = _model_mm(m, spec, verts)
@@ -274,6 +276,20 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
             return True, f"{why}; whole file: {got:.1f} mm ({spec.get('spec', 'catalog')})"
     return off <= tol, (f"model {got:.1f} mm ({spec.get('measure', 'max')}{'; ' + spec['how'] if spec.get('how') else ''}) "
                         f"vs maker figure {fig:g}{f' to {top:g}' if top != fig else ''} mm ({spec.get('spec', 'catalog')}): {off * 100:.1f} % (limit {tol * 100:g} %)")
+
+
+def _cad_axes_check(m: dict, spec: dict, fig: float) -> tuple[bool, str]:
+    """STEP arms without joints: the distances between the joint axes in the maker's file (ops/step_reach.py) add up to the
+    published reach within 0.1 %. They belong to exactly one file (sha256), and the built model must have its scale: a
+    standing arm with this reach is between 0.6 and 2.2 times the reach on its longest side."""
+    sha = (m.get('access') or {}).get('sha256')
+    if not sha or sha != spec.get('sha256'):
+        return False, f"joint axes were read from another file ({str(spec.get('sha256'))[:12]}) than the one built ({str(sha)[:12]})"
+    total, longest = sum(spec['dims_mm']), max(m['size_m']) * 1000
+    ok = abs(total - fig) / fig <= 0.001 and 0.6 <= longest / fig <= 2.2
+    names = 'shoulder offset + upper arm + forearm' if len(spec['dims_mm']) == 3 else 'first link + second link'
+    return ok, (f"joint axes in the maker's file: {names} = {' + '.join(f'{x:g}' for x in spec['dims_mm'])} = {total:.1f} mm vs maker reach "
+                f"{fig:g} mm ({abs(total - fig) / fig * 100:.2f} %, limit 0.1 %); longest side of the model {longest:.0f} mm")
 
 
 def _arm_check(m: dict, spec: dict, fig: float, verts, zero=None) -> tuple[bool, str]:

@@ -156,3 +156,13 @@ def test_core_fit_measures_the_body_without_shaft_and_cable():
     assert ok, why
     assert not mc.core_fit(pts, [32, 32, 60])[0]      # another length of the same series
     assert not mc.core_fit(pts * 1.1, [32, 32, 48])[0]   # a scaled file
+
+
+def test_cad_axes_needs_the_same_file_and_an_exact_sum():
+    m = {'robot': 'x', 'slug': 'x', 'size_m': [0.9, 0.4, 1.5], 'access': {'sha256': 'abc'}}
+    sc = {'measure': 'cad_axes', 'figure_mm': 1473, 'dims_mm': [85, 640, 748.6], 'sha256': 'abc'}
+    off = lambda *a: None  # noqa: E731
+    assert mc.size_check(m, sc, live=off)[0]
+    assert not mc.size_check(m, {**sc, 'sha256': 'other'}, live=off)[0]
+    assert not mc.size_check(m, {**sc, 'dims_mm': [85, 640, 760]}, live=off)[0]
+    assert not mc.size_check({**m, 'size_m': [0.09, 0.04, 0.15]}, sc, live=off)[0]   # wrong unit
