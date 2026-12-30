@@ -326,10 +326,55 @@ def _cad_axes_check(m: dict, spec: dict, fig: float) -> tuple[bool, str]:
                 f"{fig:g} mm ({abs(total - fig) / fig * 100:.2f} %, limit {limit * 100:g} %); longest side of the model {longest:.0f} mm")
 
 
+def _axial_reach(joints: list, spec: dict, fig: float) -> tuple[bool, str]:
+    """Stretched six-axis chains: project shoulder to terminal joint onto the first axis.
+
+    Cross-axis housing offsets don't extend the arm. For dual-arm robots validate
+    each named chain separately, never the total span or the better-fitting arm.
+    """
+    import numpy as np
+    fits = sorted(set(spec.get('fits') or []))
+    if len(fits) < 2 or not np.isfinite(fig) or fig <= 0:
+        return False, 'axial reach needs two maker examples and a positive published reach'
+    names = {j['name']: j for j in joints}
+    chains = spec.get('chains', [list(names)])
+    order = [n for chain in chains for n in chain]
+    if (not order or len(order) != len(set(order)) or len(names) != len(joints)
+            or not set(order) <= names.keys()):
+        return False, 'missing or repeated joints in axial reach check'
+    values = []
+    for chain in chains:
+        rows = [names[n] for n in chain]
+        if len(rows) != 6 or any(j['type'] not in ('revolute', 'continuous') for j in rows):
+            return False, 'expected six rotary joints per arm'
+        for j, nxt in zip(rows, rows[1:]):
+            if (j['child'] != nxt['parent'] if 'parent' in nxt else nxt['child'] not in j['moves']):
+                return False, 'not a serial arm chain'
+        axes = np.array([j['axis'] for j in rows], float)
+        origins = np.array([j['origin'] for j in rows], float)
+        if not np.isfinite(origins).all() or not np.allclose(np.linalg.norm(axes, axis=1), 1, atol=.001):
+            return False, 'invalid joint data'
+        axis = axes[0] / np.linalg.norm(axes[0])
+        if abs(axis @ axes[4]) < .999 or np.max(np.abs(axes[1:4] @ axis)) > .001:
+            return False, 'joint axes do not match the stretched reference layout'
+        steps = np.diff(origins[1:], axis=0) @ axis * 1000
+        if np.any(steps < -.1) or np.any(steps[:2] < 1):
+            return False, 'arm is not extended along the first joint axis'
+        values.append(float(steps.sum()))
+    ok = all(abs(mm - fig) / fig <= .01 for mm in values)
+    detail = ', '.join(f'{mm:.1f}' for mm in values)
+    return ok, (f'zero pose, joint 2 to 6 projected along joint 1: {detail} mm vs maker {fig:g} mm '
+                f'(limit 1 %); definition checked on {", ".join(fits)}')
+
+
 def _arm_check(m: dict, spec: dict, fig: float, verts, zero=None) -> tuple[bool, str]:
     """Six-axis arms: both distances are computed (flange centre as for any reach, and upper arm + forearm + joint 5 to 6).
     Passes when one fits within 1 % AND that definition is proven by at least two models of the maker (spec 'fits': slugs)
     or by the maker's drawing / DH table (spec 'drawing'). The evidence names the definition used."""
+    if spec.get('definition') == 'axial_reach':
+        if spec.get('posed') and not zero:
+            return False, 'missing zero-pose joints for axial reach'
+        return _axial_reach(zero or m['joints'], spec, fig)
     tol = float(spec.get('tol', 0.01))
     if spec.get('definition') == 'arm_plane':
         rows = {'arm plane (joint 2 to 3 + joint 3 to 4 in the arm plane + origin of joint 5)': _arm_plane(zero or m['joints'])}

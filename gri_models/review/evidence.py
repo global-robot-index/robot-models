@@ -271,8 +271,9 @@ def model_names(entry: dict) -> dict:
         if res.fmt == 'xacro':
             c = ROOT / 'cache' / 'xacro' / f"{entry.get('asset') or entry['gri']}.urdf"
             p = c if c.exists() else p
-        from lxml import etree
-        root = etree.parse(str(p)).getroot()
+        from ..importers.urdf import parse_robot_xml
+        tree, _ = parse_robot_xml(p)
+        root = tree.getroot()
         if root.tag == 'robot':  # URDF: only top-level joints (transmission / ros2_control blocks repeat names)
             links = [e.get('name') for e in root.findall('link')]
             joints = [f"{e.get('name')} ({e.get('type')})" for e in root.findall('joint')]

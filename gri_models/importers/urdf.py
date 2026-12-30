@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from io import BytesIO
 from pathlib import Path
+import re
 
 import numpy as np
 import trimesh
@@ -13,6 +14,22 @@ from ..ir import Body, Joint, Piece, RobotIR
 
 GREY = np.array([0.7, 0.7, 0.72, 1.0])
 MAX_COLLADA_BYTES = 256 * 1024 * 1024
+
+
+def parse_robot_xml(path: Path) -> tuple[etree._ElementTree, list[str]]:
+    """Some makers put a URDF release number in the XML declaration itself."""
+    data = Path(path).read_bytes()
+    bad_version = re.match(br'^<\?xml version="(1\.0\.[12]|2\.0)"(?=\s|\?>)', data)
+    notes = []
+    if bad_version and Path(path).suffix.lower() == '.urdf':
+        v = bad_version.group(1).decode('ascii')
+        data = data[:bad_version.start(1)] + b'1.0' + data[bad_version.end(1):]
+        notes.append(f'URDF: parsed XML declaration version {v} as 1.0; original file unchanged')
+    parser = etree.XMLParser(resolve_entities=False, load_dtd=False, no_network=True)
+    tree = etree.parse(BytesIO(data), parser)
+    if tree.docinfo.doctype:
+        raise ValueError('robot XML DTDs are unsupported')
+    return tree, notes
 
 
 def _load_collada(path: Path):
@@ -227,11 +244,12 @@ def load(path: str | Path, mesh_dir: str | Path | None = None, cfg: dict | None 
     renames = renames or {}
     mesh_dir = Path(mesh_dir) if mesh_dir else None
     kw = dict(build_scene_graph=True, load_meshes=False, build_collision_scene_graph=False, load_collision_meshes=False)
-    tree = etree.parse(str(path))
+    tree, xml_notes = parse_robot_xml(path)
     for c in tree.getroot().iter('color'):   # "0.753, 0.753, 0.753, 1": commas instead of spaces
         if ',' in (c.get('rgba') or ''):
             c.set('rgba', ' '.join(c.get('rgba').replace(',', ' ').split()))
     omitted, notes = _visual_markers(tree, omit_visual_markers)
+    notes += xml_notes
     notes += _flatten_mimics(tree)
     try:
         u = yourdfpy.URDF.load(BytesIO(etree.tostring(tree)), **kw)

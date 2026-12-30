@@ -81,6 +81,19 @@ def test_urdf_import_resolves_package_paths(arm_urdf):
     assert {j.name for j in ir.joints} == {'j1', 'j2'}
 
 
+@pytest.mark.parametrize('version', ['1.0.1', '1.0.2', '2.0'])
+def test_urdf_mislabelled_xml_declaration(arm_urdf, version):
+    from lxml import etree
+    raw = arm_urdf.read_bytes().replace(b'version="1.0"', f'version="{version}"'.encode())
+    arm_urdf.write_bytes(raw)
+    ir = urdf.load(arm_urdf)
+    assert len(ir.joints) == 2 and any(version in n for n in ir.notes)
+    assert arm_urdf.read_bytes() == raw
+    arm_urdf.write_bytes(raw.replace(b'</robot>', b'</wrong>'))
+    with pytest.raises(etree.XMLSyntaxError):
+        urdf.load(arm_urdf)
+
+
 def test_urdf_cfg_moves_child(arm_urdf):
     rest = urdf.load(arm_urdf)
     bent = urdf.load(arm_urdf, cfg={'j2': 1.0})

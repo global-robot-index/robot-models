@@ -102,9 +102,9 @@ def with_package_licences(main: Path | None, main_label: str, used) -> Path:
 
 def initial_pose(path):
     """Joint positions from the maker's ros2_control block (state_interface position initial_value)."""
-    from lxml import etree
     out = {}
-    for rc in etree.parse(str(path)).getroot().iter('ros2_control'):
+    tree, _ = urdf.parse_robot_xml(path)
+    for rc in tree.getroot().iter('ros2_control'):
         for j in rc.iter('joint'):
             for s in j.findall('state_interface'):
                 p = s.find('param[@name="initial_value"]')

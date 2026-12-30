@@ -125,6 +125,23 @@ def test_arm_sum_is_pose_independent_and_posed_skips_flange():
     assert ok1 and ok2 and 'flange centre' not in d2
 
 
+def test_axial_reach_excludes_offsets_and_requires_both_arms():
+    chains = [[f'{side}{j}' for j in range(6)] for side in ('L', 'R')]
+    spec = dict(figure_mm=280, measure='arm_sum', definition='axial_reach',
+                chains=chains, fits=['arm-280', 'arm-350'])
+    joints = []
+    for names, sign in zip(chains, [-1, 1]):
+        for i, d in enumerate([0, 0, .110, .207, .242, .2795]):
+            joints.append(dict(name=names[i], parent=names[i-1] if i else 'base', child=names[i],
+                               type='revolute', axis=[0, 0, sign] if i in (0, 4) else [1, 0, 0],
+                               origin=[.03 * i, 0, sign * d]))
+    m = dict(slug='dual', joints=joints)
+    assert mc.size_check(m, spec, live=lambda *a: None)[0]
+    assert not mc.size_check(m, dict(spec, fits=['arm-280']), live=lambda *a: None)[0]
+    joints[-1]['origin'][2] = .305
+    assert not mc.size_check(m, spec, live=lambda *a: None)[0]
+
+
 def test_collada_dangling_material_does_not_drop_geometry(tmp_path):
     import numpy as np
     from gri_models.importers import urdf
