@@ -285,7 +285,10 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
             if not pts.size or not np.isfinite(pts).all():
                 return False, 'missing shank surface'
             i = 'xyz'.index(axis)
-            length = m['size_m'][i] * 1000
+            # Mesh coordinates are XYZ (Y up); manifest dimensions are W, D, H.
+            length = m['size_m'][(0, 2, 1)[i]] * 1000
+            if abs(np.ptp(pts[:, i]) - length) > 1:
+                return False, 'surface length differs from the assembled model'
             middle = pts[np.abs(pts[:, i] - (pts[:, i].min() + pts[:, i].max()) / 2) <= length / 6]
             xy = np.delete(middle, i, axis=1)
             if not len(xy):
