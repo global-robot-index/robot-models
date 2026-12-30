@@ -1,7 +1,7 @@
 # Fanuc R-2000/300F-27E 3D model
 
 **Model shown:** R-2000/300F-27E  
-Specs, photos and sources: [Fanuc R-2000/300F-27E on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-r-2000-300f-27e).  
+Interactive 3D, specs and sources: [Fanuc R-2000/300F-27E on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-r-2000-300f-27e#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-r-2000-300f-27e) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -25,7 +25,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =fanuc-r-2000-300f-27e`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/fanuc-r-2000-300f-27e--c6d4e723ce86.glb) (version `c6d4e723ce86`), or rebuild it with `python -m gri_models.build =fanuc-r-2000-300f-27e`.
 - Size: 2.141 m tall, 181686 triangles, 904 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/fanuc-r-2000-300f-27e/`](../../review/fanuc-r-2000-300f-27e/).

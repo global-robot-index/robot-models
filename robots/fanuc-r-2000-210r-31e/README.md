@@ -1,7 +1,7 @@
 # Fanuc R-2000/210R-31E 3D model
 
 **Model shown:** R-2000/210R-31E  
-Specs, photos and sources: [Fanuc R-2000/210R-31E on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-r-2000-210r-31e).  
+Interactive 3D, specs and sources: [Fanuc R-2000/210R-31E on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-r-2000-210r-31e#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-r-2000-210r-31e) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -25,7 +25,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =fanuc-r-2000-210r-31e`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/fanuc-r-2000-210r-31e--eaeb8ede2d62.glb) (version `eaeb8ede2d62`), or rebuild it with `python -m gri_models.build =fanuc-r-2000-210r-31e`.
 - Size: 2.064 m tall, 176607 triangles, 880 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/fanuc-r-2000-210r-31e/`](../../review/fanuc-r-2000-210r-31e/).
