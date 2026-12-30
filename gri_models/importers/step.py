@@ -143,15 +143,45 @@ def drop_stray(faces: np.ndarray, verts: np.ndarray) -> tuple[np.ndarray, int]:
     return faces, n
 
 
+def _join_split_shells(parts, names, cols, rgba, notes):
+    """Join complementary caps and walls that the STEP exporter split by material."""
+    by_box = {}
+    for k, m in parts.items():
+        by_box.setdefault(tuple(m.bounds.ravel()), []).append(k)
+    joined = 0
+    for keys in by_box.values():
+        if len(keys) != 2:
+            continue
+        a, b = keys
+        x, y = parts[a], parts[b]
+        if x.is_watertight or y.is_watertight:
+            continue
+        if not np.array_equal(np.unique(x.vertices, axis=0), np.unique(y.vertices, axis=0)):
+            continue
+        shell = trimesh.util.concatenate([x, y])
+        shell.merge_vertices()
+        if not (shell.is_volume and shell.body_count == 1 and shell.unique_faces().all()):
+            continue
+        parts[a] = shell
+        del parts[b]
+        cols[a] = np.asarray(rgba, float)
+        notes.append(f'joined complementary surface patches {names[a]} and {names[b]} into one closed '
+                     f'solid ({len(shell.faces)} faces retained); uniform display colour')
+        joined += 1
+    if not joined:
+        raise ValueError('no complementary STEP surfaces forming one closed solid')
+
+
 def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str | None = None,
          drop: list[dict] | None = None, keep: str | None = None, hide_enclosed: bool = True,
          tol: tuple[float, float] = (0.2, 0.5), colours: dict | None = None, default_colour=None,
-         envelope_ratio: float = 3.0) -> RobotIR:
+         envelope_ratio: float = 3.0, join_shell_colour: list[float] | None = None) -> RobotIR:
     """STEP (or a ZIP holding one) -> RobotIR with one body per named solid, outside only.
 
     drop     [{'match': regex, 'why': text}] removes parts by name; each rule must match something.
     keep     regex: parts that are never removed by the automatic rules (a name like 'pin' that is real hardware).
     colours  {regex: rgba} for parts the maker photos show with a clear colour; default_colour for the rest.
+    join_shell_colour  opt in to joining split caps and walls with identical vertices, in this RGBA.
     """
     step = extract(path, member)
     glb = tessellate(step, *tol)
@@ -180,6 +210,8 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
         notes.append(f'removed {stray} stray triangle(s) made by the conversion (one long triangle with no neighbour)')
     if not parts:
         raise ValueError('STEP file has no solid geometry')
+    if join_shell_colour is not None:
+        _join_split_shells(parts, names, cols, join_shell_colour, notes)
     total = len(parts)
     diag = float(np.linalg.norm(np.ptp(np.concatenate([m.vertices for m in parts.values()]), 0)))
     removed: dict[str, list[str]] = {}

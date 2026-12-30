@@ -51,6 +51,21 @@ def test_unit_scale(monkeypatch, tmp_path):
     assert np.ptp(v[:, 2]) == pytest.approx(1.1 * 0.001, rel=1e-3)
 
 
+def test_material_split_solid_keeps_every_triangle(monkeypatch, tmp_path):
+    cube = box((1, 1, 1))
+    caps = np.abs(cube.face_normals[:, 2]) == 1
+    parts = {name: trimesh.Trimesh(cube.vertices, cube.faces[mask], process=False)
+             for name, mask in [('ends', caps), ('walls', ~caps)]}
+    ir = load(monkeypatch, tmp_path, parts, join_shell_colour=[0.5, 0.5, 0.5, 1])
+    assert len(ir.bodies) == 1
+    piece = ir.bodies[0].pieces[0]
+    solid = trimesh.Trimesh(piece.v, piece.f)
+    assert len(solid.faces) == 12 and solid.is_volume and solid.volume == pytest.approx(1)
+    with pytest.raises(ValueError, match='no complementary'):
+        load(monkeypatch, tmp_path, {'ends': parts['ends'], 'copy': parts['ends']},
+             join_shell_colour=[0.5, 0.5, 0.5, 1])
+
+
 def test_fasteners_and_envelopes_removed_by_name(monkeypatch, tmp_path):
     parts = {**ROBOT, 'Screw M4x10': box((0.01, 0.01, 0.02), (0.2, 0, 0.1)), 'DIN912 bolt': box((0.01, 0.01, 0.02), (-0.2, 0, 0.1)),
              'Work Envelope': box((2, 2, 2), (0, 0, 1))}
