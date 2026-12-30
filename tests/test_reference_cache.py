@@ -44,6 +44,15 @@ def prior(monkeypatch, tmp_path):
     return result[0]
 
 
+def test_explicit_reference_excludes_unlabelled_product_index_fallback(monkeypatch, tmp_path):
+    fetch(monkeypatch, image_bytes(2))
+    monkeypatch.setattr(refs, 'maker_pages', lambda *a: ['https://maker.example/catalog'])
+    other, matched = 'https://maker.example/other.png', 'https://maker.example/rm65-2.png'
+    monkeypatch.setattr(refs, 'page_images', lambda *a: [(0, other), (2, matched)])
+    result = refs.collect(ENTRY, {'name_en': 'RM65'}, tmp_path)
+    assert [r['image_url'] for r in result] == [URL, matched]
+
+
 @pytest.mark.parametrize('error', [
     URLError('temporary failure'), ssl.SSLError('TLS interrupted'), TimeoutError(),
     HTTPError(URL, 503, 'unavailable', {}, None),

@@ -408,6 +408,9 @@ def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dic
         except Exception:
             pass
     seen = {r['image_url'] for r in refs}
+    # A generic product index may start with a completely different model. Its
+    # first unlabelled image is only a fallback when we lack a maker reference.
+    have_maker = any(r['kind'] == 'maker' for r in refs)
     got = 0
     home = ((robot.get('companies') or {}).get('website') or '').lower()
     # images that also appear on the home page are site-wide banners (e.g. a quadruped og:image on an arm page)
@@ -417,6 +420,8 @@ def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dic
             break
         for score, u in page_images(page, toks)[:8]:
             if got >= max_maker or u in seen:
+                continue
+            if have_maker and score <= 0:
                 continue
             if page != home and u in banners and not any(t in u.lower() for t in toks):
                 continue

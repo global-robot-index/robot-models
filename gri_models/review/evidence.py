@@ -151,6 +151,10 @@ def renders(out: Path, m: dict) -> list[tuple[str, Path]]:
             f = rd / f'{v}.png'
             _save(f, V + off, C, yaw, pitch, f'{name} - {v} (viewer explode slider at 100%)')
             files.append((v, f))
+    else:
+        # drop exploded renders left by an older build before the mode was disabled
+        for v in ('exploded-front', 'exploded-perspective'):
+            (rd / f'{v}.png').unlink(missing_ok=True)
     # part map: every component group in its own colour, as labelled in the viewer
     parts = sorted({p['part'] for p in pieces})
     PC = np.zeros_like(C)
