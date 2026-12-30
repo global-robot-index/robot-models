@@ -1,0 +1,434 @@
+{
+  "schema": "gri-robot-package/1",
+  "slug": "ufactory-xarm-5",
+  "robot": "ufactory-xarm-5",
+  "asset": false,
+  "options": [],
+  "category": "cobot",
+  "variant": "xArm 5 (xarm_device with dof=5)",
+  "model": {
+    "file": "model.glb",
+    "format": "glb",
+    "compression": "EXT_meshopt_compression",
+    "units": "m",
+    "up": "+y",
+    "ground": "y=0",
+    "nodes": 6,
+    "faces": 51421,
+    "bytes": 267560
+  },
+  "height_m": 0.594,
+  "size_m": [
+    0.337,
+    0.205,
+    0.594
+  ],
+  "faces": 51421,
+  "bytes": 267560,
+  "fidelity": {
+    "level": 3,
+    "key": "engineering-description",
+    "label": "Engineering description"
+  },
+  "modes": [
+    "orbit",
+    "explode",
+    "parts",
+    "joints"
+  ],
+  "bodies": [
+    {
+      "node": "n0",
+      "name": "link_base",
+      "part": "base",
+      "parent": null,
+      "ex": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "c": [
+        -0.0896,
+        0.0239,
+        0.0152
+      ],
+      "faces": 2464
+    },
+    {
+      "node": "n1",
+      "name": "link1",
+      "part": "arm",
+      "parent": "n0",
+      "ex": [
+        0.0139,
+        0.2007,
+        -0.0021
+      ],
+      "c": [
+        -0.0757,
+        0.2246,
+        0.0131
+      ],
+      "faces": 3760
+    },
+    {
+      "node": "n2",
+      "name": "link2",
+      "part": "arm",
+      "parent": "n1",
+      "ex": [
+        0.0252,
+        0.3987,
+        -0.03
+      ],
+      "c": [
+        -0.0644,
+        0.4226,
+        -0.0148
+      ],
+      "faces": 26118
+    },
+    {
+      "node": "n3",
+      "name": "link3",
+      "part": "arm",
+      "parent": "n2",
+      "ex": [
+        0.1363,
+        0.3578,
+        0.0008
+      ],
+      "c": [
+        0.0467,
+        0.3817,
+        0.016
+      ],
+      "faces": 8824
+    },
+    {
+      "node": "n4",
+      "name": "link4",
+      "part": "wrist",
+      "parent": "n3",
+      "ex": [
+        0.1657,
+        0.1845,
+        -0.0317
+      ],
+      "c": [
+        0.0761,
+        0.2084,
+        -0.0165
+      ],
+      "faces": 7659
+    },
+    {
+      "node": "n5",
+      "name": "link5",
+      "part": "flange",
+      "parent": "n4",
+      "ex": [
+        0.2212,
+        0.0931,
+        -0.0022
+      ],
+      "c": [
+        0.1316,
+        0.117,
+        0.013
+      ],
+      "faces": 2596
+    }
+  ],
+  "parts": [
+    {
+      "part": "base",
+      "nodes": [
+        "n0"
+      ],
+      "anchor": [
+        -0.0896,
+        0.0239,
+        0.0152
+      ],
+      "fields": [
+        "mounting",
+        "controller"
+      ]
+    },
+    {
+      "part": "arm",
+      "nodes": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "anchor": [
+        0.0467,
+        0.3817,
+        0.016
+      ],
+      "fields": [
+        "joint_speed_dps",
+        "dof",
+        "force_sensing"
+      ]
+    },
+    {
+      "part": "wrist",
+      "nodes": [
+        "n4"
+      ],
+      "anchor": [
+        0.0761,
+        0.2084,
+        -0.0165
+      ],
+      "fields": [
+        "repeatability_mm",
+        "max_tcp_speed_ms"
+      ]
+    },
+    {
+      "part": "flange",
+      "nodes": [
+        "n5"
+      ],
+      "anchor": [
+        0.1316,
+        0.117,
+        0.013
+      ],
+      "fields": [
+        "payload_kg",
+        "reach_mm"
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "name": "joint1",
+      "type": "revolute",
+      "origin": [
+        -0.0761,
+        0.267,
+        0.0164
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limit": [
+        -6.2832,
+        6.2832
+      ],
+      "depth": 2,
+      "child": "n1",
+      "moves": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5"
+      ]
+    },
+    {
+      "name": "joint2",
+      "type": "revolute",
+      "origin": [
+        -0.0761,
+        0.267,
+        0.0164
+      ],
+      "axis": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "limit": [
+        -2.059,
+        2.0944
+      ],
+      "depth": 3,
+      "child": "n2",
+      "moves": [
+        "n2",
+        "n3",
+        "n4",
+        "n5"
+      ]
+    },
+    {
+      "name": "joint3",
+      "type": "revolute",
+      "origin": [
+        -0.0226,
+        0.5515,
+        0.0164
+      ],
+      "axis": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "limit": [
+        -3.927,
+        0.192
+      ],
+      "depth": 4,
+      "child": "n3",
+      "moves": [
+        "n3",
+        "n4",
+        "n5"
+      ]
+    },
+    {
+      "name": "joint4",
+      "type": "revolute",
+      "origin": [
+        0.0549,
+        0.209,
+        0.0164
+      ],
+      "axis": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "limit": [
+        -1.693,
+        3.1416
+      ],
+      "depth": 5,
+      "child": "n4",
+      "moves": [
+        "n4",
+        "n5"
+      ]
+    },
+    {
+      "name": "joint5",
+      "type": "revolute",
+      "origin": [
+        0.1309,
+        0.112,
+        0.0164
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "limit": [
+        -6.2832,
+        6.2832
+      ],
+      "depth": 6,
+      "child": "n5",
+      "moves": [
+        "n5"
+      ]
+    }
+  ],
+  "source": "xArm-Developer/xarm_ros2 / xarm_device",
+  "source_url": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+  "license": "BSD-3-Clause: Copyright (c) 2018, UFACTORY Inc.",
+  "provenance": {
+    "repository": "https://github.com/xArm-Developer/xarm_ros2",
+    "commit": "ac736c92b02de7ca7e0be6f737d77d46707464d8",
+    "file": "xarm_description/urdf/xarm_device.urdf.xacro",
+    "format": "xacro",
+    "author": "UFACTORY (xarm_ros2)",
+    "origin": "maker",
+    "converted": {
+      "tool": "gri-models 0.2.1",
+      "at": "2026-12-30T23:37:50Z"
+    },
+    "ai": {
+      "used": false
+    },
+    "import_notes": []
+  },
+  "license_info": {
+    "spdx": "BSD-3-Clause",
+    "status": "allowed",
+    "file": "LICENSE",
+    "attribution": "Copyright (c) 2018, UFACTORY Inc."
+  },
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations": [
+    {
+      "en": "The arm is shown without its control box. The wrist connector is simplified; the socket detail is omitted.",
+      "zh": "模型仅展示机械臂，不含控制箱。腕部接头经过简化，未展示插座细节。"
+    }
+  ],
+  "photo_resolution": [
+    {
+      "part": "Wrist connector and ports",
+      "kind": "c",
+      "note": "The supplied wrist mesh simplifies the socket, as disclosed."
+    },
+    {
+      "part": "Control box",
+      "kind": "c",
+      "note": "The separate controller is not included in the arm file, as disclosed."
+    }
+  ],
+  "verification": {
+    "status": "auto-checked",
+    "checks": [
+      {
+        "id": "component-boundaries",
+        "ok": true,
+        "level": "block",
+        "detail": "6 nodes in GLB, 6 in manifest"
+      },
+      {
+        "id": "parts",
+        "ok": true,
+        "level": "block",
+        "detail": "4 parts"
+      },
+      {
+        "id": "explode-finite",
+        "ok": true,
+        "level": "block",
+        "detail": ""
+      },
+      {
+        "id": "joint-pivots-inside",
+        "ok": true,
+        "level": "warn",
+        "detail": ""
+      },
+      {
+        "id": "size",
+        "ok": true,
+        "level": "block",
+        "detail": "261 KB"
+      },
+      {
+        "id": "licence",
+        "ok": true,
+        "level": "block",
+        "detail": "BSD-3-Clause -> allowed"
+      },
+      {
+        "id": "meshes-complete",
+        "ok": true,
+        "level": "block",
+        "detail": ""
+      },
+      {
+        "id": "plausible-scale",
+        "ok": true,
+        "level": "block",
+        "detail": "0.594 m (need 0.03 < height < 4.0)"
+      }
+    ],
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

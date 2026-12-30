@@ -1,6 +1,6 @@
 # Robot 3D models
 
-302 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+303 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -83,9 +83,9 @@
 | [Epson Robots ProSix CX4-A601S](epson-robots-prosix-cx4-a601s/) | ProSix CX4-A601S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx4-a601s#model3d) |
 | [Epson Robots ProSix CX7-A701S](epson-robots-prosix-cx7-a701s/) | ProSix CX7-A701S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx7-a701s#model3d) |
 | [Epson Robots ProSix CX7-A901S](epson-robots-prosix-cx7-a901s/) | ProSix CX7-A901S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx7-a901s#model3d) |
-| [Epson Robots SCARA GX4-C251S](epson-robots-scara-gx4-c251s/) | SCARA GX4-C251S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/epson-robots-scara-gx4-c251s) |
-| [Epson Robots SCARA GX4-C301S](epson-robots-scara-gx4-c301s/) | SCARA GX4-C301S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/epson-robots-scara-gx4-c301s) |
-| [Epson Robots SCARA GX4-C351S](epson-robots-scara-gx4-c351s/) | SCARA GX4-C351S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/epson-robots-scara-gx4-c351s) |
+| [Epson Robots SCARA GX4-C251S](epson-robots-scara-gx4-c251s/) | SCARA GX4-C251S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/epson-robots-scara-gx4-c251s#model3d) |
+| [Epson Robots SCARA GX4-C301S](epson-robots-scara-gx4-c301s/) | SCARA GX4-C301S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/epson-robots-scara-gx4-c301s#model3d) |
+| [Epson Robots SCARA GX4-C351S](epson-robots-scara-gx4-c351s/) | SCARA GX4-C351S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/epson-robots-scara-gx4-c351s#model3d) |
 | [Epson Robots SCARA RS4-C351S](epson-robots-scara-rs4-c351s/) | SCARA RS4-C351S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/epson-robots-scara-rs4-c351s#model3d) |
 | [Epson Robots SCARA RS6-C552S](epson-robots-scara-rs6-c552s/) | SCARA RS6-C552S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/epson-robots-scara-rs6-c552s#model3d) |
 | [Estun iER12-1510](estun-ier12-1510/) | iER12-1510 (ESTUN model file "iER12-1510") | [ESTUN-R-D/estun_description](https://github.com/ESTUN-R-D/estun_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/estun-ier12-1510#model3d) |
@@ -251,6 +251,7 @@
 | [UBTECH Robotics Walker Tienkung · Embodied Intelligence](ubtech-walker-tienkung-embodied/) | Walker TienKung with 6-DoF hands, 42 active joints (UBTECH model file "tiangong2.0_pro_with_hands") | [UBTECH-Robot/Walker_TienKung_URDF](https://github.com/UBTECH-Robot/Walker_TienKung_URDF) | OpenAtom-OHL-1.0 | [3D view](https://globalrobotindex.com/en/robots/ubtech-walker-tienkung-embodied#model3d) |
 | [UFACTORY 850](ufactory-850/) | UFACTORY 850 | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/ufactory-850#model3d) |
 | [UFACTORY Lite 6](ufactory-lite-6/) | Lite 6 | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/ufactory-lite-6#model3d) |
+| [UFACTORY xArm 5](ufactory-xarm-5/) | xArm 5 (xarm_device with dof=5) | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [robot page](https://globalrobotindex.com/en/robots/ufactory-xarm-5) |
 | [UFACTORY xArm 6](ufactory-xarm-6/) | xArm 6 | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/ufactory-xarm-6#model3d) |
 | [UFACTORY xArm 6](ufactory-xarm-6-bio-gripper-g2/) | xArm 6 with the BIO Gripper G2 (UFACTORY model files, xacro argument add_bio_gripper) | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [configurator](https://globalrobotindex.com/en/robots/ufactory-xarm-6#configure) |
 | [UFACTORY xArm 6](ufactory-xarm-6-gripper-g2/) | xArm 6 with the Gripper G2 (UFACTORY model files, xacro argument add_gripper) | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [configurator](https://globalrobotindex.com/en/robots/ufactory-xarm-6#configure) |

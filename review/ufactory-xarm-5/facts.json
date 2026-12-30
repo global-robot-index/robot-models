@@ -1,0 +1,466 @@
+{
+ "key": "ufactory-xarm-5",
+ "model_version": "c319e743593d",
+ "gri_listing": {
+  "slug": "ufactory-xarm-5",
+  "name": "xArm 5",
+  "maker": "UFACTORY",
+  "maker_website": "https://www.ufactory.cc",
+  "family": null,
+  "category": "cobot",
+  "page": "https://globalrobotindex.com/en/robots/ufactory-xarm-5",
+  "photo_source_page": "https://www.shop.ufactory.cc/products/bio-gripper-g2"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "research labs, prototyping, light manufacturing, pick and place",
+   "confirmed_twice_on": "https://www.ufactory.us/product/ufactory-xarm-5"
+  },
+  {
+   "field_key": "certifications",
+   "value_text": "CE",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Ethernet, RS-485, Modbus RTU (control box and tool interface)",
+   "confirmed_twice_on": "https://www.ufactory.us/product/ufactory-xarm-5"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "AC control box, UFACTORY Studio (DC control box optional)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 5,
+   "unit": "axes",
+   "value_text": "5 axes",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "footprint",
+   "value_text": "Ø 126 mm",
+   "confirmed_twice_on": "https://www.ufactory.us/product/ufactory-xarm-5"
+  },
+  {
+   "field_key": "force_sensing",
+   "value_text": "UFACTORY 6-axis force/torque sensor (optional accessory)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "joint_speed_dps",
+   "value_num": 180,
+   "unit": "°/s",
+   "value_text": "180°/s",
+   "confirmed_twice_on": "https://www.ufactory.cc/upfiles/download/202610/96G8QQ6TT5AQ.pdf"
+  },
+  {
+   "field_key": "max_tcp_speed_ms",
+   "value_num": 1,
+   "unit": "m/s",
+   "value_text": "1 m/s",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 50,
+   "unit": "°C",
+   "value_text": "0 to 50 °C",
+   "confirmed_twice_on": "https://www.ufactory.us/product/ufactory-xarm-5"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 3,
+   "unit": "kg",
+   "value_text": "3 kg",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 200,
+   "unit": "W",
+   "value_text": "200 W (typical; min 8.4 W, max 400 W)",
+   "confirmed_twice_on": "https://www.ufactory.us/product/ufactory-xarm-5"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 700,
+   "unit": "mm",
+   "value_text": "700 mm",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.1,
+   "unit": "mm",
+   "value_text": "±0.1 mm",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "collision detection, self-collision protection, configurable safety boundaries",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "software",
+   "value_text": "UFACTORY Studio, ROS 1, ROS 2, Python SDK, C++ SDK",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "24 V DC, 16.5 A (arm input; AC control box 100-240 V AC)",
+   "confirmed_twice_on": "https://www.ufactory.us/product/ufactory-xarm-5"
+  },
+  {
+   "field_key": "warranty_months",
+   "value_num": 12,
+   "unit": "months",
+   "value_text": "12 months",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 11.3,
+   "unit": "kg",
+   "value_text": "11.3 kg (elsewhere the maker says 11.2 kg)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/xarm-5"
+  }
+ ],
+ "asset": {
+  "variant_label": "xArm 5 (xarm_device with dof=5)",
+  "options_shown": [],
+  "source_repository": "https://github.com/xArm-Developer/xarm_ros2",
+  "commit": "ac736c92b02de7ca7e0be6f737d77d46707464d8",
+  "file_in_repository": "xarm_description/urdf/xarm_device.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "xarm_device.urdf.xacro",
+   "name_attr": "UF_ROBOT",
+   "links": [
+    "world",
+    "link_base",
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "link_eef"
+   ],
+   "joints": [
+    "world_joint (fixed)",
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "joint_eef (fixed)"
+   ],
+   "xacro_arguments_used": {
+    "dof": "5",
+    "robot_type": "xarm"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": []
+ },
+ "licence": {
+  "detected": {
+   "spdx": "BSD-3-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright (c) 2018, UFACTORY Inc."
+  },
+  "licence_file_excerpt": "Copyright (c) 2018, UFACTORY Inc.\n\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n    * Redistributions of source code must retain the above copyright notice,\n      this list of conditions and the following disclaimer.\n    * Redistributions in binary form must reproduce the above copyright notice,\n      this list of conditions and the following disclaimer in the documentation\n      and/or other materials provided with the distribution.\n    * Neither the name of the copyright holder nor the names of its contributors\n      may be used to endorse or promote products derived from this software\n      without specific prior written permission.\n      \nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT \nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR \nA PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR \nCONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, \nEXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, \nPROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR \nPROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF \nLIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING \nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS \nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts",
+   "joints"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 3
+   },
+   {
+    "part": "wrist",
+    "components": 1
+   },
+   {
+    "part": "flange",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The arm is shown without its control box. The wrist connector is simplified; the socket detail is omitted."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/ufactory-xarm-5-07de79f4028fa0893db712453780f2bec91ebfd56fc55fa0cf181f87d07d8021.png",
+   "page": "https://www.shop.ufactory.cc/products/bio-gripper-g2",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume WARNING: the source page address names 'g2', which may be a different product"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.ufactory.cc/upfiles/products/0928fc4b890f27a6.webp",
+   "page": "https://www.ufactory.cc/products/ufactory-xarm-series",
+   "note": "Manufacturer image labelled UFACTORY xArm 5 on the xArm series page."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "http://cdn.shopify.com/s/files/1/0012/6979/2886/files/01_31ba4646-13bd-4834-8075-990539bab9dc.jpg?v=1778750587",
+   "page": "https://www.shop.ufactory.cc/products/xarm-5",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0012/6979/2886/files/xarm5_AC_1.5m_09c3c487-b3c1-4923-89ee-093a3fea8df0.jpg?v=1797584373&width=3840",
+   "page": "https://www.shop.ufactory.cc/products/xarm-5",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/ufactory-xarm-5/8bb07e8029be975a51bb8bb1dec446765576f0a9389890075566b7039184253a.webp",
+   "page": "https://www.shop.ufactory.cc/products/bio-gripper-g2",
+   "note": "photo from GRI's media library (UFACTORY); may show another variant"
+  },
+  {
+   "file": "refs/06-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/ufactory-xarm-5/499758f25681daf09326de2a353181d49a616d85b9a2865eb254a2a886b5df73.webp",
+   "page": "https://www.shop.ufactory.cc/products/bio-gripper-g2",
+   "note": "photo from GRI's media library (UFACTORY); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 0.594,
+  "overall_extent_m": [
+   0.337,
+   0.205
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 5,
+  "components": 6,
+  "joint_types": [
+   "revolute"
+  ],
+  "base_footprint_m": [
+   0.155,
+   0.126
+  ],
+  "base_footprint_note": "width x depth of the root link only (link_base)",
+  "reach_from_joint2_m": 0.341,
+  "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "6 nodes in GLB, 6 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "261 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.594 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "267560 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "6 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "5 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.337 x 0.594 x 0.205 m vs manifest h 0.594"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "51421 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "6 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "6/6 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.41 m from centre (size 0.59 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "joints-valid",
+    "ok": true,
+    "level": "block",
+    "detail": "5 moving joints; unknown nodes 0"
+   },
+   {
+    "id": "joint-motion-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece while moving 0.34 m"
+   },
+   {
+    "id": "joints-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "1.4 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 51421,
+   "verts": 23824,
+   "meshes": 6,
+   "bytes": 267560,
+   "size": [
+    0.33678358793258667,
+    0.5943809151649475,
+    0.20524603128433228
+   ],
+   "minY": -0.05134890166746504,
+   "gpuMB": 1.4
+  }
+ }
+}

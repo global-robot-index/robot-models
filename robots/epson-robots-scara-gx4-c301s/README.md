@@ -1,7 +1,7 @@
 # Epson Robots SCARA GX4-C301S 3D model
 
 **Model shown:** SCARA GX4-C301S  
-Specs, photos and sources: [Epson Robots SCARA GX4-C301S on Global Robot Index](https://globalrobotindex.com/en/robots/epson-robots-scara-gx4-c301s).  
+Interactive 3D, specs and sources: [Epson Robots SCARA GX4-C301S on Global Robot Index](https://globalrobotindex.com/en/robots/epson-robots-scara-gx4-c301s#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/epson-robots-scara-gx4-c301s) · [all Epson Robots robots](https://globalrobotindex.com/en/companies/epson-robots) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -28,7 +28,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =epson-robots-scara-gx4-c301s`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/epson-robots-scara-gx4-c301s--d50bba5c2ebc.glb) (version `d50bba5c2ebc`), or rebuild it with `python -m gri_models.build =epson-robots-scara-gx4-c301s`.
 - Size: 0.562 m tall, 42136 triangles, 213 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/epson-robots-scara-gx4-c301s/`](../../review/epson-robots-scara-gx4-c301s/).

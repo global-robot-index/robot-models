@@ -1957,6 +1957,16 @@ CATALOG = [
     # --- Maker-published descriptions (robot_descriptions.py index) ---
     dict(gri='unitree-b2', cat='quadruped', src='rd:b2_description', variant='B2 (standing pose)', author='Unitree Robotics (unitree_ros)', origin='maker',
          opts=dict(cfg={f'{l}_{j}_joint': v for l in ('FL', 'FR', 'RL', 'RR') for j, v in (('thigh', 0.8), ('calf', -1.5))})),
+    dict(gri='ufactory-xarm-5', cat='cobot', src='rd:xarm6_description', variant='xArm 5 (xarm_device with dof=5)', author='UFACTORY (xarm_ros2)', origin='maker',
+         opts=dict(xacro_args={'robot_type': 'xarm', 'dof': '5'}),
+         limits=(dict(en="The arm is shown without its control box. The wrist connector is simplified; the socket detail is omitted.",
+                      zh="模型仅展示机械臂，不含控制箱。腕部接头经过简化，未展示插座细节。"),),
+         photo_resolution=[dict(part='Wrist connector and ports', kind='c', note='The supplied wrist mesh simplifies the socket, as disclosed.'),
+                           dict(part='Control box', kind='c', note='The separate controller is not included in the arm file, as disclosed.')],
+         ref_images=[dict(page='https://www.ufactory.cc/products/ufactory-xarm-series',
+                          url='https://www.ufactory.cc/upfiles/products/0928fc4b890f27a6.webp',
+                          note='Manufacturer image labelled UFACTORY xArm 5 on the xArm series page.')],
+         ref_pages=['https://www.shop.ufactory.cc/products/xarm-5']),
     dict(gri='ufactory-xarm-6', cat='cobot', src='rd:xarm6_description', variant='xArm 6', author='UFACTORY (xarm_ros2)', origin='maker',
          limits=(XARM_BOX,)),
     # Configurator assemblies: UFACTORY's xArm page lists Gripper G2, BIO Gripper G2 and the Vacuum

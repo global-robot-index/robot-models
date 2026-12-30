@@ -1,0 +1,168 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "c319e743593d",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36ae0a7fffeIw6fTc0bYM6qX9",
+ "started": "2026-12-30T23:38:41Z",
+ "seconds": 50,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.shop.ufactory.cc/products/xarm-5",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.shop.ufactory.cc/products/xarm-5)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.ufactory.cc/products/ufactory-xarm-series",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.ufactory.us/product/ufactory-xarm-5",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/_private_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/common/common.link.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes/xarm5/visual",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The maker links to this ROS 2 repository. Its device macro selects the xArm 5 model for dof=5; the maker describes xArm 5 as a five-axis, 3 kg-payload arm with 700 mm reach. The supplied expanded-joint list is consistent with that identity."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The supplied expansion uses robot_type=xarm and dof=5. The source selects xarm5 for dof=5 and defaults the gripper options to false, consistent with the label and no options shown."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root BSD-3-Clause licence; the inspected description and xarm5 mesh directories show no separate mesh licence or exclusion. The package manifest leaves its licence declaration as TODO, but does not state a contrary restriction."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned licence permits redistribution and use with or without modification, subject to notice preservation and non-endorsement conditions. facts.json reports that the matching licence is shipped in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured root-link bounds are 155 × 126 mm versus the listed Ø126 mm footprint; the 155 mm dimension is about 23% larger and may include a protrusion. The 341 mm reach measurement is from joint 2 in a fixed pose, not the maker's 700 mm maximum reach, so it is not directly comparable."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The maker states five physical degrees of freedom; facts.json reports five revolute source joints and five moving viewer joints, with fixed world and end-effector joints. The reported viewer checks establish joint validity and reversibility, not a full independent visual assessment of motion."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The stated groups describe the six documented arm links, the explode note limits the view to visual link separation, and the omitted control box and simplified connector are disclosed. No optional equipment is claimed in the model."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes/xarm5/visual",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/LICENSE",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/package.xml",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device.urdf.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device_macro.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/_private_macro.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/common/common.link.xacro",
+   "https://www.ufactory.cc/products/ufactory-xarm-series",
+   "https://www.ufactory.us/product/ufactory-xarm-5",
+   "https://www.shop.ufactory.cc/products/xarm-5 (fetch returned 429)"
+  ],
+  "summary": "The source and licence support publication as an xArm 5, although the supplied footprint and reach measurements do not fully establish dimensional consistency."
+ },
+ "raw": "rdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker links to this ROS 2 repository. Its device macro selects the xArm 5 model for dof=5; the maker describes xArm 5 as a five-axis, 3 kg-payload arm with 700 mm reach. The supplied expanded-joint list is consistent with that identity.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The supplied expansion uses robot_type=xarm and dof=5. The source selects xarm5 for dof=5 and defaults the gripper options to false, consistent with the label and no options shown.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository has a root BSD-3-Clause licence; the inspected description and xarm5 mesh directories show no separate mesh licence or exclusion. The package manifest leaves its licence declaration as TODO, but does not state a contrary restriction.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned licence permits redistribution and use with or without modification, subject to notice preservation and non-endorsement conditions. facts.json reports that the matching licence is shipped in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The measured root-link bounds are 155 × 126 mm versus the listed Ø126 mm footprint; the 155 mm dimension is about 23% larger and may include a protrusion. The 341 mm reach measurement is from joint 2 in a fixed pose, not the maker's 700 mm maximum reach, so it is not directly comparable.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker states five physical degrees of freedom; facts.json reports five revolute source joints and five moving viewer joints, with fixed world and end-effector joints. The reported viewer checks establish joint validity and reversibility, not a full independent visual assessment of motion.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The stated groups describe the six documented arm links, the explode note limits the view to visual link separation, and the omitted control box and simplified connector are disclosed. No optional equipment is claimed in the model.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes/xarm5/visual\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/LICENSE\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/package.xml\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device.urdf.xacro\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device_macro.xacro\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/_private_macro.xacro\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/common/common.link.xacro\",\n    \"https://www.ufactory.cc/products/ufactory-xarm-series\",\n    \"https://www.ufactory.us/product/ufactory-xarm-5\",\n    \"https://www.shop.ufactory.cc/products/xarm-5 (fetch returned 429)\"\n  ],\n  \"summary\": \"The source and licence support publication as an xArm 5, although the supplied footprint and reach measurements do not fully establish dimensional consistency.\"\n}",
+ "sandbox": true,
+ "listing_sha": "995c55d0f750",
+ "evidence_basis": "5722e637103b"
+}
