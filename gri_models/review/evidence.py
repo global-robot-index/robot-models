@@ -328,13 +328,21 @@ def measured(V, m: dict, pieces=None) -> dict:
            'moving_joints': len(m['joints']), 'components': len(m['bodies']),
            'joint_types': sorted({j['type'] for j in m['joints']})}
     roots = {b['node'] for b in m['bodies'] if not b.get('parent')}
-    sel = [V[p['start']:p['start'] + p['count']] for p in pieces or [] if p['node'] in roots]
-    if sel and len(V) > 1:
-        R = np.concatenate(sel)
-        ext = np.ptp(R, axis=0)
+    if len(roots) == 1 and m['joints']:
+        base, label = roots, 'root link'
+    else:
+        # STEP solids are all roots. A default part map can also call every solid “base”.
+        base = roots & {node for p in m.get('parts') or [] if p.get('part') == 'base'
+                        for node in p.get('nodes') or []}
+        if base == roots:
+            base = set()
+        label = 'labelled base component(s)'
+    sel = [V[p['start']:p['start'] + p['count']] for p in pieces or [] if p['node'] in base and p['count']]
+    if sel:
+        ext = np.ptp(np.concatenate(sel), axis=0)
         out['base_footprint_m'] = [round(float(ext[0]), 3), round(float(ext[2]), 3)]
-        out['base_footprint_note'] = 'width x depth of the root link only (' + ', '.join(
-            b['name'] for b in m['bodies'] if b['node'] in roots)[:120] + ')'
+        out['base_footprint_note'] = f'width x depth of the {label} only (' + ', '.join(
+            b['name'] for b in m['bodies'] if b['node'] in base)[:120] + ')'
     if m['category'] in ('cobot', 'industrial-arm') and len(m['joints']) > 1:
         sh = np.array(sorted(m['joints'], key=lambda j: j['depth'])[1]['origin'])
         out['reach_from_joint2_m'] = round(float(np.linalg.norm(V - sh, axis=1).max()), 3)

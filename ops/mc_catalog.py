@@ -100,9 +100,9 @@ GROUPS = [('humanoid', {'humanoid'}), ('legged', {'quadruped', 'biped'}), ('cobo
 STEP_EXT = ('.step', '.stp')
 # The evidence review fails dof_vs_specs (gate E) for a listing with axes when the view does not say it is static
 # (rokae-nb12h and robstride-06, 24 Dec 2026): every file without joints carries this notice.
-STATIC = dict(en="Built from the maker's public CAD file, a static assembly: the joints are not modelled and nothing moves in the view. "
-                 'Fasteners and parts hidden inside the housing are left out.',
-              zh='基于厂商公开的CAD文件，为静态装配体：关节未建模，视图中各部分不会运动。紧固件及完全隐藏在外壳内部的零件已省略。')
+STATIC = dict(en="This static assembly comes from the maker’s public CAD file. Joints do not move. "
+                 'Some fasteners and internal parts may be missing.',
+              zh='基于厂商公开 CAD 文件的静态视图，关节不可活动。部分紧固件和内部零件可能未显示。')
 # A STEP arm has no kinematic tree, so the part map would call every body 'base' (the visual review fails that,
 # 24 Dec 2026, rokae-nb12h). Part names inside the maker's file say which body is which; what names nothing is 'arm'.
 ARM_PARTS = {r'base|pedestal|基座|底座|jizuo|dizuo': 'base', r'wrist|flange|法兰|手腕|falan|shouwan': 'wrist', r'.': 'arm'}
