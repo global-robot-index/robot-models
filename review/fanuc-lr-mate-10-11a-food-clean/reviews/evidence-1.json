@@ -1,0 +1,164 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "bceb45f46fc0",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36e01cafffei3nn45xd3LexMV",
+ "started": "2026-12-30T22:43:59Z",
+ "seconds": 41,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/robot/lrmate10_11afc.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.eu/eu-en/product/robot/lr-mate10-11a-foodclean",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/urdf/lrmate10_11afc_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/meshes/lrmate10_11afc",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/meshes/lrmate10_11afc/visual",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "FANUC's source macro explicitly identifies itself as “URDF for LR Mate/10-11A Food/Clean,” matching the listing and FANUC's product page, which specifies 10 kg payload and 1101 mm reach."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The Food/Clean label matches the source macro; no optional equipment is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The LR Mate package declares Apache-2.0, and the model macro carries an Apache-2.0 SPDX notice and references the model-specific visual meshes. The inspected mesh directory contains no separate restrictive licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The repository's Apache-2.0 licence permits public display, derivative works and redistribution in source or object form, subject to its notice and licence-copy conditions. The supplied facts state that the licence copy ships with the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured 869 mm reach is a zero-pose geometry distance from joint 2, not the maker's maximum 1101 mm reach. The 298 × 223 mm root-link bounds are not necessarily the 204 × 204 mm mounting footprint; no directly comparable height is provided."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "FANUC specifies six axes; the source macro defines six revolute joints, and the supplied viewer checks report six moving joints with valid nodes. The evidence does not independently establish animation accuracy beyond those checks."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The reported seven components and base, arm, wrist and flange groups are consistent with the seven visual link meshes in the source; the explode note describes link separation rather than internal disassembly, and no options are claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/robot/lrmate10_11afc.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/urdf/lrmate10_11afc_urdf_macro.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/package.xml",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/meshes/lrmate10_11afc/visual",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "https://www.fanuc.eu/eu-en/product/robot/lr-mate10-11a-foodclean"
+  ],
+  "summary": "The maker's source matches the listed Food/Clean robot and has permissive licensing, although the supplied measurements cannot directly verify the published reach or footprint."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"FANUC's source macro explicitly identifies itself as “URDF for LR Mate/10-11A Food/Clean,” matching the listing and FANUC's product page, which specifies 10 kg payload and 1101 mm reach.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The Food/Clean label matches the source macro; no optional equipment is claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The LR Mate package declares Apache-2.0, and the model macro carries an Apache-2.0 SPDX notice and references the model-specific visual meshes. The inspected mesh directory contains no separate restrictive licence.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The repository's Apache-2.0 licence permits public display, derivative works and redistribution in source or object form, subject to its notice and licence-copy conditions. The supplied facts state that the licence copy ships with the package.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The measured 869 mm reach is a zero-pose geometry distance from joint 2, not the maker's maximum 1101 mm reach. The 298 × 223 mm root-link bounds are not necessarily the 204 × 204 mm mounting footprint; no directly comparable height is provided.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"FANUC specifies six axes; the source macro defines six revolute joints, and the supplied viewer checks report six moving joints with valid nodes. The evidence does not independently establish animation accuracy beyond those checks.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The reported seven components and base, arm, wrist and flange groups are consistent with the seven visual link meshes in the source; the explode note describes link separation rather than internal disassembly, and no options are claimed.\"}},\"defects\":[],\"sources_checked\":[\"./facts.json\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/robot/lrmate10_11afc.urdf.xacro\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/urdf/lrmate10_11afc_urdf_macro.xacro\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/package.xml\",\"https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/meshes/lrmate10_11afc/visual\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt\",\"https://www.fanuc.eu/eu-en/product/robot/lr-mate10-11a-foodclean\"],\"summary\":\"The maker's source matches the listed Food/Clean robot and has permissive licensing, although the supplied measurements cannot directly verify the published reach or footprint.\"}",
+ "sandbox": true,
+ "listing_sha": "d4cd4e8ce08f",
+ "evidence_basis": "87096190af99"
+}

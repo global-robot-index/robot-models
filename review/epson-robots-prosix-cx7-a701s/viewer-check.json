@@ -1,0 +1,137 @@
+{
+ "checks": [
+  {
+   "id": "loads",
+   "ok": true,
+   "level": "block",
+   "detail": "369540 bytes"
+  },
+  {
+   "id": "nodes-present",
+   "ok": true,
+   "level": "block",
+   "detail": "7 meshes; missing none; orphan meshes 0"
+  },
+  {
+   "id": "unique-ids",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "finite-geometry",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "vertex-colours",
+   "ok": true,
+   "level": "block",
+   "detail": "5 meshes use their material colour (no COLOR_0)"
+  },
+  {
+   "id": "scale-matches-manifest",
+   "ok": true,
+   "level": "block",
+   "detail": "GLB 0.228 x 0.712 x 0.672 m vs manifest h 0.712"
+  },
+  {
+   "id": "grounded",
+   "ok": true,
+   "level": "block",
+   "detail": "lowest point y=0.0000 m"
+  },
+  {
+   "id": "centred",
+   "ok": true,
+   "level": "warn",
+   "detail": "centre x=0.000 z=0.000"
+  },
+  {
+   "id": "duplicate-geometry",
+   "ok": true,
+   "level": "warn",
+   "detail": "0 faces in meshes duplicated at the same place"
+  },
+  {
+   "id": "face-budget",
+   "ok": true,
+   "level": "block",
+   "detail": "69999 faces (budget 250000)"
+  },
+  {
+   "id": "draw-calls",
+   "ok": true,
+   "level": "block",
+   "detail": "7 meshes (budget 400)"
+  },
+  {
+   "id": "selectable",
+   "ok": true,
+   "level": "block",
+   "detail": "0 meshes outside any part; empty parts none"
+  },
+  {
+   "id": "rest-is-original",
+   "ok": true,
+   "level": "block",
+   "detail": "max deviation 0.00e+0"
+  },
+  {
+   "id": "explode-separates",
+   "ok": true,
+   "level": "block",
+   "detail": "7/7 meshes move > 1% of size"
+  },
+  {
+   "id": "explode-in-frame",
+   "ok": true,
+   "level": "block",
+   "detail": "farthest piece 0.77 m from centre (size 0.71 m)"
+  },
+  {
+   "id": "explode-reversible",
+   "ok": true,
+   "level": "block",
+   "detail": "return-to-rest deviation 0.00e+0"
+  },
+  {
+   "id": "joints-valid",
+   "ok": true,
+   "level": "block",
+   "detail": "6 moving joints; unknown nodes 0"
+  },
+  {
+   "id": "joint-motion-in-frame",
+   "ok": true,
+   "level": "block",
+   "detail": "farthest piece while moving 0.59 m"
+  },
+  {
+   "id": "joints-reversible",
+   "ok": true,
+   "level": "block",
+   "detail": "return-to-rest deviation 0.00e+0"
+  },
+  {
+   "id": "mobile-memory",
+   "ok": true,
+   "level": "block",
+   "detail": "2 MB estimated GPU buffers"
+  }
+ ],
+ "stats": {
+  "faces": 69999,
+  "verts": 34987,
+  "meshes": 7,
+  "bytes": 369540,
+  "size": [
+   0.22801756858825684,
+   0.7120113968849182,
+   0.6719563603401184
+  ],
+  "minY": -0.027293215584623345,
+  "gpuMB": 2
+ }
+}

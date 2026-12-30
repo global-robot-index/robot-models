@@ -1,0 +1,153 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "bceb45f46fc0",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36e06686ffesMK3wSwFaa3Rzu",
+ "started": "2026-12-30T22:43:40Z",
+ "seconds": 19,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective-rear.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The tapered pedestal, forked shoulder, upright link and slim forearm match the family shown in refs/01-photo.jpg; the pose differs."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "Link and joint proportions are plausible relative to refs/01-photo.jpg, allowing for the different pose."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated arm is present, with no visible duplicated limbs."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible pedestal, arm links, covers, wrist and tool flange are represented in renders/perspective.png."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The links and flange appear connected in renders/front.png and renders/perspective.png."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe mesh damage is apparent in the assembled views; faceting and small silhouette artifacts are visible."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The light grey and white finish is not misleading relative to the white reference robot."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, base, arm, wrist and flange labels correspond sensibly to the coloured regions."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognisable links along the assembly without sending pieces to unrelated locations."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded view shows link shells and joint surfaces, not apparent added internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting plate",
+    "same_shape": "yes",
+    "note": "Tapered pedestal and rectangular mounting plate match the visible reference silhouette."
+   },
+   {
+    "part": "Shoulder/body and lower joint covers",
+    "same_shape": "yes",
+    "note": "Rounded shoulder housing and forked support correspond to refs/01-photo.jpg."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "The long tapered upright link and its side cover match the reference in overall shape."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The elongated forearm and side cover correspond to the reference, though the pose differs."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "A short cylindrical wrist and circular tool flange are present; their finish is simplified compared with the photograph."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The rear base connectors visible in renders/perspective-rear.png cannot be compared with the photographed side of the robot."
+   },
+   {
+    "part": "Head, gripper, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "Not applicable to the pictured bare industrial arm; no gripper is shown in the reference."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "renders/perspective-rear.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model visually matches the referenced robot family and has no evident major visual defect."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The tapered pedestal, forked shoulder, upright link and slim forearm match the family shown in refs/01-photo.jpg; the pose differs.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"Link and joint proportions are plausible relative to refs/01-photo.jpg, allowing for the different pose.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated arm is present, with no visible duplicated limbs.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The visible pedestal, arm links, covers, wrist and tool flange are represented in renders/perspective.png.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The links and flange appear connected in renders/front.png and renders/perspective.png.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe mesh damage is apparent in the assembled views; faceting and small silhouette artifacts are visible.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The light grey and white finish is not misleading relative to the white reference robot.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, base, arm, wrist and flange labels correspond sensibly to the coloured regions.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates recognisable links along the assembly without sending pieces to unrelated locations.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The exploded view shows link shells and joint surfaces, not apparent added internal hardware.\"}},\"parts_check\":[{\"part\":\"Base and mounting plate\",\"same_shape\":\"yes\",\"note\":\"Tapered pedestal and rectangular mounting plate match the visible reference silhouette.\"},{\"part\":\"Shoulder/body and lower joint covers\",\"same_shape\":\"yes\",\"note\":\"Rounded shoulder housing and forked support correspond to refs/01-photo.jpg.\"},{\"part\":\"Upper arm\",\"same_shape\":\"yes\",\"note\":\"The long tapered upright link and its side cover match the reference in overall shape.\"},{\"part\":\"Forearm\",\"same_shape\":\"yes\",\"note\":\"The elongated forearm and side cover correspond to the reference, though the pose differs.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"A short cylindrical wrist and circular tool flange are present; their finish is simplified compared with the photograph.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"The rear base connectors visible in renders/perspective-rear.png cannot be compared with the photographed side of the robot.\"},{\"part\":\"Head, gripper, legs and wheels\",\"same_shape\":\"not_visible\",\"note\":\"Not applicable to the pictured bare industrial arm; no gripper is shown in the reference.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"renders/perspective-rear.png\",\"refs/01-photo.jpg\"],\"summary\":\"The model visually matches the referenced robot family and has no evident major visual defect.\"}",
+ "sandbox": true,
+ "listing_sha": "d4cd4e8ce08f",
+ "evidence_basis": "87096190af99"
+}

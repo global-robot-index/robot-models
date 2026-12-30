@@ -1,0 +1,127 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "08e62c091e90",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36dd5be8ffedjFDZTqdsFYxDT",
+ "started": "2026-12-30T22:47:00Z",
+ "seconds": 37,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/CX7-A701S/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/CX7-A701S/urdf/epson_robot.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/git/trees/9b3cdb3acf633f61affcb91a473b272950b718b2?recursive=1",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned source xacro names the robot EPSON_CX7-A701S; Epson's product page identifies the same CX7-A701S as a 700 mm, maximum 7 kg, six-axis robot."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "ProSix CX7-A701S matches the source robot name and model directory. No options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The description package declares Apache-2.0 in package.xml. The pinned repository tree includes the model meshes and no separate mesh licence was identified."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 permits public display, derivatives and distribution in source or object form. The package-LICENSE.txt includes the licence, Epson copyright and repository NOTICE; redistribution remains subject to its notice and modification requirements."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "Epson specifies 700 mm maximum horizontal reach; the measured 553 mm is from joint 2 in the shipped pose, not maximum horizontal reach. No directly comparable height or base-footprint specification was established."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source xacro contains six revolute joints, matching Epson's six-axis specification. facts.json reports six moving viewer joints; the supplied checks report them valid and reversible."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source contains a base and six link meshes and six revolute joints, consistent with the reported seven components and joint mode. The explode note describes link separation rather than internal disassembly, and no optional equipment is claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/CX7-A701S/urdf",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/CX7-A701S/urdf/epson_robot.urdf.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/package.xml",
+   "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE",
+   "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/git/trees/9b3cdb3acf633f61affcb91a473b272950b718b2?recursive=1",
+   "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  ],
+  "summary": "The source matches the listed Epson model and has a permissive licence; the measured dimensions cannot be directly compared with the published maximum reach."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned source xacro names the robot EPSON_CX7-A701S; Epson's product page identifies the same CX7-A701S as a 700 mm, maximum 7 kg, six-axis robot.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"ProSix CX7-A701S matches the source robot name and model directory. No options are claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The description package declares Apache-2.0 in package.xml. The pinned repository tree includes the model meshes and no separate mesh licence was identified.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"Apache-2.0 permits public display, derivatives and distribution in source or object form. The package-LICENSE.txt includes the licence, Epson copyright and repository NOTICE; redistribution remains subject to its notice and modification requirements.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"Epson specifies 700 mm maximum horizontal reach; the measured 553 mm is from joint 2 in the shipped pose, not maximum horizontal reach. No directly comparable height or base-footprint specification was established.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source xacro contains six revolute joints, matching Epson's six-axis specification. facts.json reports six moving viewer joints; the supplied checks report them valid and reversible.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The source contains a base and six link meshes and six revolute joints, consistent with the reported seven components and joint mode. The explode note describes link separation rather than internal disassembly, and no optional equipment is claimed.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/CX7-A701S/urdf\",\n    \"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/CX7-A701S/urdf/epson_robot.urdf.xacro\",\n    \"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/package.xml\",\n    \"https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE\",\n    \"https://api.github.com/repos/Epson-Robots/epson-robot-ros2/git/trees/9b3cdb3acf633f61affcb91a473b272950b718b2?recursive=1\",\n    \"https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300\"\n  ],\n  \"summary\": \"The source matches the listed Epson model and has a permissive licence; the measured dimensions cannot be directly compared with the published maximum reach.\"\n}",
+ "sandbox": true,
+ "listing_sha": "36ec44778faa",
+ "evidence_basis": "d832cc6b7fff"
+}

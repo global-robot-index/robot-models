@@ -1,6 +1,6 @@
 # Robot 3D models
 
-269 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+273 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -80,6 +80,8 @@
 | [Elephant Robotics myCobot 320 M5](elephant-robotics-mycobot-320-m5/) | myCobot 320 M5 — maker 2022 bare six-axis arm | [elephantrobotics/mycobot_ros](https://github.com/elephantrobotics/mycobot_ros) | BSD-2-Clause | [3D view](https://globalrobotindex.com/en/robots/elephant-robotics-mycobot-320-m5#model3d) |
 | [Elephant Robotics myCobot 320 PI](elephant-robotics-mycobot-320-pi/) | myCobot 320 PI — maker 2022 bare six-axis arm | [elephantrobotics/mycobot_ros](https://github.com/elephantrobotics/mycobot_ros) | BSD-2-Clause | [3D view](https://globalrobotindex.com/en/robots/elephant-robotics-mycobot-320-pi#model3d) |
 | [Epson Robots GX8](epson-gx8/) | GX8-C452S — C-generation, 450 mm reach, 200 mm Z stroke, standard tabletop | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/epson-gx8) |
+| [Epson Robots ProSix CX4-A601S](epson-robots-prosix-cx4-a601s/) | ProSix CX4-A601S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx4-a601s) |
+| [Epson Robots ProSix CX7-A701S](epson-robots-prosix-cx7-a701s/) | ProSix CX7-A701S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx7-a701s) |
 | [Epson Robots ProSix CX7-A901S](epson-robots-prosix-cx7-a901s/) | ProSix CX7-A901S | [Epson-Robots/epson-robot-ros2](https://github.com/Epson-Robots/epson-robot-ros2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx7-a901s) |
 | [Estun iER12-1510](estun-ier12-1510/) | iER12-1510 (ESTUN model file "iER12-1510") | [ESTUN-R-D/estun_description](https://github.com/ESTUN-R-D/estun_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/estun-ier12-1510#model3d) |
 | [Estun iER20-1760](estun-ier20-1760/) | iER20-1760 (ESTUN model file "iER20-1760") | [ESTUN-R-D/estun_description](https://github.com/ESTUN-R-D/estun_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/estun-ier20-1760#model3d) |
@@ -91,6 +93,8 @@
 | [Fanuc CRX-3iA](fanuc-crx-3ia/) | CRX-3iA | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-crx-3ia) |
 | [Fanuc CRX-5iA](fanuc-crx-5ia/) | CRX-5iA | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-crx-5ia#model3d) |
 | [Fanuc LR Mate 200iD](fanuc-lr-mate-200id/) | LR Mate 200iD (7 kg, 717 mm) | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-lr-mate-200id#model3d) |
+| [Fanuc LR Mate/10-11A Food/Clean](fanuc-lr-mate-10-11a-food-clean/) | LR Mate/10-11A Food/Clean | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-lr-mate-10-11a-food-clean) |
+| [Fanuc M-10/16-11D](fanuc-m-10-16-11d/) | M-10/16-11D | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-m-10-16-11d) |
 | [Fanuc M-10/8-20D](fanuc-m-10-8-20d/) | M-10/8-20D | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-m-10-8-20d) |
 | [Fanuc M-10iD](fanuc-m-10id/) | M-10iD/12 (the variant whose specs the listing shows) | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-m-10id#model3d) |
 | [Fanuc M-20iD](fanuc-m-20id/) | M-20iD/25 (the variant whose specs the listing shows) | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-m-20id#model3d) |

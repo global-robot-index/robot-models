@@ -1,0 +1,427 @@
+{
+ "key": "fanuc-m-10-16-11d",
+ "model_version": "4354c2b1792c",
+ "gri_listing": {
+  "slug": "fanuc-m-10-16-11d",
+  "name": "M-10/16-11D",
+  "maker": "FANUC",
+  "maker_website": "https://www.fanuc.co.jp",
+  "family": null,
+  "category": "industrial-arm",
+  "page": "https://globalrobotindex.com/en/robots/fanuc-m-10-16-11d",
+  "photo_source_page": "https://www.fanuc.eu/eu-en/product/robot/m-10id16s"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "handling, assembling, arc welding, sealing, deburring",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/Robot_General(E)-06.pdf"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "articulated",
+   "confirmed_twice_on": "https://robochallenge.pl/wp-content/uploads/2026/04/AM-100_M-10_operator_manual_B-84714EN_02.pdf"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Ethernet, DeviceNet, PROFINET, CC-Link, CC-Link IE, EtherNet/IP, EtherCAT (with controller R-50iA or R-50iA Mate)",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/R-50iA(E)-05.pdf"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "R-50iA (A-, B-, C-Cabinet), R-50iA Mate",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/robot/model/f_r_mini.html"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/RM-10(E)-01.pdf"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP67 wrist and J3 arm, IP54 other parts (standard; severe dust/liquid protection package: other parts IP65)",
+   "confirmed_twice_on": "https://robochallenge.pl/wp-content/uploads/2026/04/AM-100_M-10_operator_manual_B-84714EN_02.pdf"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "J1 370°, J2 235°, J3 455°, J4 380°, J5 360°, J6 900° (J5 280° and J6 540° with the cable inside the J3 arm, as delivered; J1 340° with mechanical stopper)",
+   "confirmed_twice_on": "https://robochallenge.pl/wp-content/uploads/2026/04/AM-100_M-10_operator_manual_B-84714EN_02.pdf"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "J1 290°/s, J2 270°/s, J3 270°/s, J4 430°/s, J5 450°/s, J6 730°/s",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/RM-10(E)-01.pdf"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "floor, upside-down, angle (J1 and J2 range restricted at angle mount)",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/RM-10(E)-01.pdf"
+  },
+  {
+   "field_key": "noise_db",
+   "value_num": 70,
+   "unit": "dB",
+   "value_text": "up to 70 dB (at maximum load and speed)",
+   "confirmed_twice_on": "https://robochallenge.pl/wp-content/uploads/2026/04/AM-100_M-10_operator_manual_B-84714EN_02.pdf"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 45,
+   "unit": "°C",
+   "value_text": "0 to 45 °C",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/RM-10(E)-01.pdf"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 16,
+   "unit": "kg",
+   "value_text": "16 kg",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/RM-10(E)-01.pdf"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 1103,
+   "unit": "mm",
+   "value_text": "1103 mm",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/RM-10(E)-01.pdf"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.02,
+   "unit": "mm",
+   "value_text": "±0.02 mm (ISO 9283; the operator's manual prints ±0.03 mm)",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/RM-10(E)-01.pdf"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 145,
+   "unit": "kg",
+   "value_text": "145 kg (without controller)",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/RM-10(E)-01.pdf"
+  },
+  {
+   "field_key": "wrist_moment",
+   "value_text": "J4 26.0 N·m, J5 26.0 N·m, J6 11.0 N·m",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/RM-10(E)-01.pdf"
+  }
+ ],
+ "asset": {
+  "variant_label": "M-10/16-11D",
+  "options_shown": [],
+  "source_repository": "https://github.com/FANUC-CORPORATION/fanuc_description",
+  "commit": "fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+  "file_in_repository": "fanuc_m10_description/robot/m10_16_11d.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m10_description/robot",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "m10_16_11d.urdf.xacro",
+   "name_attr": "m10_16_11d",
+   "links": [
+    "world",
+    "ee_link",
+    "base_link",
+    "J1_link",
+    "J2_link",
+    "J3_link",
+    "J4_link",
+    "J5_link",
+    "J6_link",
+    "wbase",
+    "flange",
+    "fanuc_flange"
+   ],
+   "joints": [
+    "J1 (revolute)",
+    "J2 (revolute)",
+    "J3 (revolute)",
+    "J4 (revolute)",
+    "J5 (revolute)",
+    "J6 (revolute)",
+    "base_link-wbase (fixed)",
+    "J6-flange (fixed)",
+    "flange-fanuc_flange (fixed)",
+    "base_joint (fixed)",
+    "child_joint (fixed)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": []
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "Apache License\nVersion 2.0, January 2004\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\n\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\n\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\n\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\n\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\n\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\n\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\n\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\n\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, ve"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts",
+   "joints"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 4
+   },
+   {
+    "part": "wrist",
+    "components": 1
+   },
+   {
+    "part": "flange",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": []
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/fanuc-m-10-16-11d-70ed014423eec1251c24dd6825ca43b46ece333559b2926397c4b496e4d91907.png",
+   "page": "https://www.fanuc.eu/eu-en/product/robot/m-10id16s",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://d16ohktstcjvly.cloudfront.net/image/513891251684/image_8t6paj5t7h14n4mgrbmlnr0309/-T4%3A3-FJPG",
+   "page": "https://www.fanuc.eu/eu-en/product/robot/m-10id16s",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://d16ohktstcjvly.cloudfront.net/image/513891251684/image_8t6paj5t7h14n4mgrbmlnr0309/-T3%3A2s-FJPG,Q85",
+   "page": "https://www.fanuc.eu/eu-en/product/robot/m-10id16s",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 1.191,
+  "overall_extent_m": [
+   0.926,
+   0.455
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 6,
+  "components": 7,
+  "joint_types": [
+   "revolute"
+  ],
+  "base_footprint_m": [
+   0.41,
+   0.412
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)",
+  "reach_from_joint2_m": 0.939,
+  "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "522 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.191 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "534552 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.926 x 1.191 x 0.455 m vs manifest h 1.191"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "106272 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 1.20 m from centre (size 1.19 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "joints-valid",
+    "ok": true,
+    "level": "block",
+    "detail": "6 moving joints; unknown nodes 0"
+   },
+   {
+    "id": "joint-motion-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece while moving 0.81 m"
+   },
+   {
+    "id": "joints-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "3 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 106272,
+   "verts": 53577,
+   "meshes": 7,
+   "bytes": 534552,
+   "size": [
+    0.9259999394416809,
+    1.190999984741211,
+    0.45482489466667175
+   ],
+   "minY": -0.05775777006229489,
+   "gpuMB": 3
+  }
+ }
+}

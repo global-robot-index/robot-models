@@ -1,0 +1,135 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "752434a390f5",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36dd512cffe2jxrLE31jxL8FB",
+ "started": "2026-12-30T22:47:02Z",
+ "seconds": 38,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/CX4-A601S/urdf/epson_robot.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/CX4-A601S/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf63/README.md",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf63/README.md)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf63/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx4-a601s-rc800-a-rc%2B-8/p/57294",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/6Axis/epson_robot_property.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/git/trees/9b3cdb3acf633f61affcb91a473b272950b718b2?recursive=1",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned Epson source names the robot EPSON_CX4-A601S. Epson's product page identifies the same CX4-A601S as a six-axis, 600 mm reach robot with a 4 kg maximum payload."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label ProSix CX4-A601S matches the source robot name and model directory. No options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The description package declares Apache-2.0, and its model-specific mesh paths are in that package. The pinned repository tree shows no separate mesh licence or exclusion; the package includes the repository licence and notice."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 permits public display, derivatives and distribution in source or object form, including commercial use, subject to its notice and redistribution conditions. The shipped package-LICENSE.txt contains the licence and NOTICE."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "Epson specifies 600 mm maximum horizontal reach, whereas facts.json reports 472 mm from joint 2 to the farthest geometry point in the shipped pose. These are not equivalent measurements; no comparable height or base-footprint specification was established."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source has six revolute joints, matching Epson's six-axis specification. The supplied viewer checks report six moving joints and valid, reversible joint motion; those checks do not independently establish the accuracy of every animated pose."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The disclosed base, arm, wrist and flange groups are consistent with the source's seven visual links. The explode note describes visual separation rather than internal disassembly, and no optional equipment is claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/CX4-A601S/urdf",
+   "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf63/LICENSE",
+   "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/git/trees/9b3cdb3acf633f61affcb91a473b272950b718b2?recursive=1",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/CX4-A601S/urdf/epson_robot.urdf.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/6Axis/epson_robot_property.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/package.xml",
+   "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx4-a601s-rc800-a-rc%2B-8/p/57294"
+  ],
+  "summary": "The maker's source matches the listing and has a suitable licence, although the supplied measurements do not establish a direct comparison with Epson's maximum reach."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned Epson source names the robot EPSON_CX4-A601S. Epson's product page identifies the same CX4-A601S as a six-axis, 600 mm reach robot with a 4 kg maximum payload.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The label ProSix CX4-A601S matches the source robot name and model directory. No options are claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The description package declares Apache-2.0, and its model-specific mesh paths are in that package. The pinned repository tree shows no separate mesh licence or exclusion; the package includes the repository licence and notice.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"Apache-2.0 permits public display, derivatives and distribution in source or object form, including commercial use, subject to its notice and redistribution conditions. The shipped package-LICENSE.txt contains the licence and NOTICE.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"Epson specifies 600 mm maximum horizontal reach, whereas facts.json reports 472 mm from joint 2 to the farthest geometry point in the shipped pose. These are not equivalent measurements; no comparable height or base-footprint specification was established.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source has six revolute joints, matching Epson's six-axis specification. The supplied viewer checks report six moving joints and valid, reversible joint motion; those checks do not independently establish the accuracy of every animated pose.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The disclosed base, arm, wrist and flange groups are consistent with the source's seven visual links. The explode note describes visual separation rather than internal disassembly, and no optional equipment is claimed.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/CX4-A601S/urdf\",\n    \"https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf63/LICENSE\",\n    \"https://api.github.com/repos/Epson-Robots/epson-robot-ros2/git/trees/9b3cdb3acf633f61affcb91a473b272950b718b2?recursive=1\",\n    \"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/CX4-A601S/urdf/epson_robot.urdf.xacro\",\n    \"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/6Axis/epson_robot_property.xacro\",\n    \"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/package.xml\",\n    \"https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx4-a601s-rc800-a-rc%2B-8/p/57294\"\n  ],\n  \"summary\": \"The maker's source matches the listing and has a suitable licence, although the supplied measurements do not establish a direct comparison with Epson's maximum reach.\"\n}",
+ "sandbox": true,
+ "listing_sha": "48361233170b",
+ "evidence_basis": "2a1e96d62445"
+}

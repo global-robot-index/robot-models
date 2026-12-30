@@ -1,0 +1,430 @@
+{
+ "key": "epson-robots-prosix-cx7-a701s",
+ "model_version": "08e62c091e90",
+ "gri_listing": {
+  "slug": "epson-robots-prosix-cx7-a701s",
+  "name": "ProSix CX7-A701S",
+  "maker": "Epson Robots",
+  "maker_website": "https://epson.com/robots",
+  "family": null,
+  "category": "industrial-arm",
+  "page": "https://globalrobotindex.com/en/robots/epson-robots-prosix-cx7-a701s",
+  "photo_source_page": "https://epson.com/For-Work/Robots/6-Axis/Epson-CX7A-6-Axis-Robot/p/RCX7-A701SYT8S"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "precision assembly, handling, machine tending",
+   "confirmed_twice_on": "https://www.epson.jp/products/robots/lineup/6axis/cx"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "articulated, 6 rotary joints",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "certifications",
+   "value_text": "CE, KCs, NRTL (Epson Europe prints KC, NRTL and ISO 10218 by TÜV Süd, but no CE)",
+   "confirmed_twice_on": "https://www.epson.com.cn/products/robots/cx7-a701s"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "DeviceNet, PROFINET, PROFIBUS, CC-Link, EtherNet/IP, EtherCAT, RS-232C (optional cards)",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "RC800-A",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP20 (standard version S; the protected version CX7-A701P is IP67)",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "J1 ±180°, J2 -155° to +67°, J3 -63° to +193°, J4 ±270°, J5 ±135°, J6 ±540°",
+   "confirmed_twice_on": "https://epson.com/For-Work/Robots/6-Axis/Epson-CX7A-6-Axis-Robot/p/RCX7-A701SYT8S"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "J1 414°/s, J2 389°/s, J3 487°/s, J4 558°/s, J5 547°/s, J6 851°/s",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "wall, ceiling, pedestal",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 5,
+   "value_max": 40,
+   "unit": "°C",
+   "value_text": "5 to 40 °C",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 3,
+   "unit": "kg",
+   "value_text": "3 kg (nominal; maximum 7 kg)",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 700,
+   "unit": "mm",
+   "value_text": "700 mm",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.015,
+   "unit": "mm",
+   "value_text": "±0.015 mm",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "safe zones, safe speed (safety function manager; SLS/SLP licence optional)",
+   "confirmed_twice_on": "https://neon.epson-europe.com/content/open/datasheet.php?id=57300&cc=XE&lc=en"
+  },
+  {
+   "field_key": "software",
+   "value_text": "Epson RC+ 8.0, SPEL+ language",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "200–240 V AC, single phase",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "warranty_months",
+   "value_num": 12,
+   "unit": "months",
+   "value_text": "12 months",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 33,
+   "unit": "kg",
+   "value_text": "33 kg",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/6-axis-robots/epson-prosix-cx7-a701s-rc800-a-rc%2B-8/p/57300"
+  }
+ ],
+ "asset": {
+  "variant_label": "ProSix CX7-A701S",
+  "options_shown": [],
+  "source_repository": "https://github.com/Epson-Robots/epson-robot-ros2",
+  "commit": "9b3cdb3acf633f61affcb91a473b272950b718b2",
+  "file_in_repository": "epson_robot_description/models/CX7-A701S/urdf/epson_robot.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/CX7-A701S/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "epson_robot.urdf.xacro",
+   "name_attr": "EPSON_CX7-A701S",
+   "links": [
+    "world",
+    "base_link",
+    "j1_link",
+    "j2_link",
+    "j3_link",
+    "j4_link",
+    "j5_link",
+    "j6_link"
+   ],
+   "joints": [
+    "base_joint (fixed)",
+    "j1_joint (revolute)",
+    "j2_joint (revolute)",
+    "j3_joint (revolute)",
+    "j4_joint (revolute)",
+    "j5_joint (revolute)",
+    "j6_joint (revolute)"
+   ],
+   "xacro_arguments_used": {
+    "rb_model": "CX7-A701S"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": []
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Work\n[...]\n== NOTICE.txt ==\n\n﻿                    OPEN SOURCE SOFTWARE LICENSE\n\nA-1) This product includes open source software programs listed in Section B) according to the license terms of each open source software program.\nA-2) We provide the source code of several open source software programs, such as GPL Programs and LGPL Programs (each is defined in Section B) according to the license terms of each open source software program until five (5) years after the discontinuation of the products. If you desire to receive the source code above, please contact Epson's customer support of your region. You shall comply with the license terms of each open source software program.\nA-3) We provide the binary code of several open source software programs, such as Artistic-1.0 Programs (each is defined in Section B) according to the license terms of each open source software program until five (5) years after the discontinuation of the products. If you desire to receive the binary code above, please contact Epson's customer support of your region. You shall comply with the license terms of each open source software program.\n\nB) The list of open source software programs which this product includes are as follows.\n\n\n[...]\n======================================================================\nApache License 2.0\n\n  <ros2_controllers 4.41.0>\n    \n\n-----\n\nApache License\nVersion 2.0, January 2004\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\n\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\n\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\n\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\n\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\n\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\n\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\n\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\n\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity auth\n[...]\n======================================================================\n\n2026-09-11T09:35:48+09:00 0002 00 C29E1D90\n",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts",
+   "joints"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 4
+   },
+   {
+    "part": "wrist",
+    "components": 1
+   },
+   {
+    "part": "flange",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": []
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/epson-robots-prosix-cx7-a701s-ae7b301cdaee996274d049cdb8d23e7344cdc302642a1e8b6b02b2c9ea6b24f1.png",
+   "page": "https://epson.com/For-Work/Robots/6-Axis/Epson-CX7A-6-Axis-Robot/p/RCX7-A701SYT8S",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=0bf1302487a15aef610ea729229e98ee2d501453&vid=0bf1302487a15aef610ea729229e98ee2d501453&prid=1200Wx1200H&clid=SAPDAM&prclid=banner&assetDescr=CX7A_hero_Product_03_FN_690x460%402x",
+   "page": "https://epson.com/For-Work/Robots/6-Axis/Epson-CX7A-6-Axis-Robot/p/RCX7-A701SYT8S",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.712,
+  "overall_extent_m": [
+   0.228,
+   0.672
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 6,
+  "components": 7,
+  "joint_types": [
+   "revolute"
+  ],
+  "base_footprint_m": [
+   0.185,
+   0.295
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)",
+  "reach_from_joint2_m": 0.553,
+  "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "360 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.712 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "369540 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "5 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.228 x 0.712 x 0.672 m vs manifest h 0.712"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "69999 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.77 m from centre (size 0.71 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "joints-valid",
+    "ok": true,
+    "level": "block",
+    "detail": "6 moving joints; unknown nodes 0"
+   },
+   {
+    "id": "joint-motion-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece while moving 0.59 m"
+   },
+   {
+    "id": "joints-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "2 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 69999,
+   "verts": 34987,
+   "meshes": 7,
+   "bytes": 369540,
+   "size": [
+    0.22801756858825684,
+    0.7120113968849182,
+    0.6719563603401184
+   ],
+   "minY": -0.027293215584623345,
+   "gpuMB": 2
+  }
+ }
+}

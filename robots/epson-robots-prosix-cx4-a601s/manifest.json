@@ -1,0 +1,464 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "epson-robots-prosix-cx4-a601s",
+ "robot": "epson-robots-prosix-cx4-a601s",
+ "asset": false,
+ "options": [],
+ "category": "industrial-arm",
+ "variant": "ProSix CX4-A601S",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 7,
+  "faces": 69999,
+  "bytes": 369760
+ },
+ "height_m": 0.662,
+ "size_m": [
+  0.228,
+  0.613,
+  0.662
+ ],
+ "faces": 69999,
+ "bytes": 369760,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts",
+  "joints"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0097,
+    0.0914,
+    0.1637
+   ],
+   "faces": 10000
+  },
+  {
+   "node": "n1",
+   "name": "j1_link",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.0114,
+    0.16,
+    -0.0891
+   ],
+   "c": [
+    0.0017,
+    0.2515,
+    0.0746
+   ],
+   "faces": 10000
+  },
+  {
+   "node": "n2",
+   "name": "j2_link",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.0128,
+    0.3707,
+    -0.106
+   ],
+   "c": [
+    0.0031,
+    0.4621,
+    0.0577
+   ],
+   "faces": 10000
+  },
+  {
+   "node": "n3",
+   "name": "j3_link",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.014,
+    0.5022,
+    -0.1324
+   ],
+   "c": [
+    0.0043,
+    0.5937,
+    0.0313
+   ],
+   "faces": 9999
+  },
+  {
+   "node": "n4",
+   "name": "j4_link",
+   "part": "arm",
+   "parent": "n3",
+   "ex": [
+    0.0099,
+    0.5185,
+    -0.2985
+   ],
+   "c": [
+    0.0002,
+    0.6099,
+    -0.1349
+   ],
+   "faces": 10000
+  },
+  {
+   "node": "n5",
+   "name": "j5_link",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    0.0053,
+    0.5202,
+    -0.4152
+   ],
+   "c": [
+    -0.0044,
+    0.6116,
+    -0.2515
+   ],
+   "faces": 10000
+  },
+  {
+   "node": "n6",
+   "name": "j6_link",
+   "part": "flange",
+   "parent": "n5",
+   "ex": [
+    0.0098,
+    0.5198,
+    -0.465
+   ],
+   "c": [
+    -0.0001,
+    0.6112,
+    -0.2993
+   ],
+   "faces": 10000
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0097,
+    0.0914,
+    0.1637
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+   ],
+   "anchor": [
+    0.0031,
+    0.4621,
+    0.0577
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n5"
+   ],
+   "anchor": [
+    -0.0044,
+    0.6116,
+    -0.2515
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  },
+  {
+   "part": "flange",
+   "nodes": [
+    "n6"
+   ],
+   "anchor": [
+    -0.0001,
+    0.6112,
+    -0.2993
+   ],
+   "fields": [
+    "payload_kg",
+    "reach_mm"
+   ]
+  }
+ ],
+ "joints": [
+  {
+   "name": "j1_joint",
+   "type": "revolute",
+   "origin": [
+    0.0,
+    0.1601,
+    0.106
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "limit": [
+    -3.1416,
+    3.1416
+   ],
+   "depth": 2,
+   "child": "n1",
+   "moves": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "j2_joint",
+   "type": "revolute",
+   "origin": [
+    0.0,
+    0.3201,
+    0.046
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "limit": [
+    -2.7053,
+    1.1694
+   ],
+   "depth": 3,
+   "child": "n2",
+   "moves": [
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "j3_joint",
+   "type": "revolute",
+   "origin": [
+    0.0,
+    0.5801,
+    0.046
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "limit": [
+    -1.0996,
+    3.3685
+   ],
+   "depth": 4,
+   "child": "n3",
+   "moves": [
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "j4_joint",
+   "type": "revolute",
+   "origin": [
+    0.0,
+    0.6101,
+    -0.0395
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "limit": [
+    -4.7124,
+    4.7124
+   ],
+   "depth": 5,
+   "child": "n4",
+   "moves": [
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "j5_joint",
+   "type": "revolute",
+   "origin": [
+    0.0,
+    0.6101,
+    -0.234
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "limit": [
+    -2.3562,
+    2.3562
+   ],
+   "depth": 6,
+   "child": "n5",
+   "moves": [
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "j6_joint",
+   "type": "revolute",
+   "origin": [
+    0.0,
+    0.6101,
+    -0.3065
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "limit": [
+    -9.4248,
+    9.4248
+   ],
+   "depth": 7,
+   "child": "n6",
+   "moves": [
+    "n6"
+   ]
+  }
+ ],
+ "source": "Epson-Robots/epson-robot-ros2 / epson_robot",
+ "source_url": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/CX4-A601S/urdf",
+ "license": "Apache-2.0: Apache License",
+ "provenance": {
+  "repository": "https://github.com/Epson-Robots/epson-robot-ros2",
+  "commit": "9b3cdb3acf633f61affcb91a473b272950b718b2",
+  "file": "epson_robot_description/models/CX4-A601S/urdf/epson_robot.urdf.xacro",
+  "format": "xacro",
+  "author": "Epson (epson_robot_description)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-30T22:40:11Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": []
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [],
+ "photo_resolution": [],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "361 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.662 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}
