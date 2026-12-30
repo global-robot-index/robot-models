@@ -113,7 +113,9 @@ def pdf_image(url: str, page: int = 0, index: int = 0, *,
                 width, height = pdf_page.get_size()
                 if not all(math.isfinite(n) and 0 < n <= MAX_PDF_PAGE_POINTS for n in (width, height)):
                     raise ValueError('PDF page dimensions out of bounds')
-                scale = MAX_SIDE / max(width, height)
+                # PDFium rounds pixel dimensions up. Avoid e.g. 1000.0000000000001
+                # on fractional point widths without relaxing the output limit.
+                scale = math.nextafter(MAX_SIDE / max(width, height), 0.0)
                 with closing(pdf_page.render(scale=scale)) as bitmap:
                     # Detach from PDFium's buffer before closing page/document/bitmap.
                     im = bitmap.to_pil().convert('RGB').copy()

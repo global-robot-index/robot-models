@@ -52,6 +52,12 @@ def fetch(monkeypatch, data):
     monkeypatch.setattr(refs, '_get', get)
 
 
+def test_fractional_point_drawing_fits_the_raster_limit(monkeypatch):
+    fetch(monkeypatch, vector_pdf(width=1207.56, height=824.882))
+    im, _ = refs.pdf_image(URL, full_page=True)
+    assert im.size == (refs.MAX_SIDE, 684)
+
+
 def test_vector_only_page_preserves_diagram_legend_and_provenance(monkeypatch, tmp_path):
     data = vector_pdf()
     assert len(PdfReader(io.BytesIO(data)).pages[0].images) == 0
