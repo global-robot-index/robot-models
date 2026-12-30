@@ -412,11 +412,14 @@ def build(entry: dict, render: bool = True) -> dict:
         import trimesh
         whole = trimesh.util.concatenate([trimesh.Trimesh(v, f, process=False) for v, f, _ in meshes.values()])
         vopts['_points'] = trimesh.sample.sample_surface(whole, 300_000, seed=7)[0] * 1000
-    if mc and opts.get('cfg') and (opts.get('size_check') or {}).get('definition'):
-        # the maker's reach definition is read on the zero pose, whatever pose the view is shown in
-        nz = normalize.normalize(load_ir(res, {**opts, 'cfg': None}), upright=opts.get('upright', False),
-                                 yaw_deg=opts.get('yaw_deg', 0.0), scale=opts.get('scale', 1.0))
-        vopts['_zero_joints'] = [{'name': j['name'], 'origin': r4(j['origin']), 'axis': r4(j['axis'])} for j in nz['joints']]
+    definition = (opts.get('size_check') or {}).get('definition')
+    if mc and definition and (opts.get('cfg') or definition == 'axial_reach'):
+        # Check the maker's complete kinematic chain even when the web view is static.
+        nz = n
+        if opts.get('cfg'):
+            nz = normalize.normalize(load_ir(res, {**opts, 'cfg': None}), upright=opts.get('upright', False),
+                                     yaw_deg=opts.get('yaw_deg', 0.0), scale=opts.get('scale', 1.0))
+        vopts['_zero_joints'] = nz['joints']
     manifest['verification'] = validate.run(manifest, glb, vopts, gri_height(entry['gri']))
     if corresponding_source:
         manifest['corresponding_source'] = corresponding_source

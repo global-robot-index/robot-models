@@ -166,7 +166,9 @@ def index(rows: list[tuple[str, dict, str, str | None]]) -> str:
 def main() -> None:
     keys = sorted(d.name for d in ROBOTS.iterdir() if (d / 'manifest.json').exists())
     mans = {k: json.loads((ROBOTS / k / 'manifest.json').read_text()) for k in keys}
-    mans = {k: m for k, m in mans.items() if not m.get('access')}  # maker-cad views never appear in the public repository
+    # Private view-only packages must not appear in the public index or get a download link.
+    mans = {k: m for k, m in mans.items() if not m.get('access')
+            and (m.get('provenance') or {}).get('origin') != 'photo-illustration'}
     names = _names(sorted({m.get('robot') or m.get('slug') or k for k, m in mans.items()}))
     live = _live()
     rows = []

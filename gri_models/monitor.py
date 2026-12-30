@@ -138,7 +138,7 @@ def main(argv: list[str]) -> None:
     for p in sorted((ROOT / 'robots').glob('*/manifest.json')):
         m = json.loads(p.read_text())
         pr = m.get('provenance') or {}
-        if m.get('access'):
+        if m.get('access') or pr.get('origin') == 'photo-illustration':
             continue
         if pr.get('repository', '').startswith('https://github.com/') and pr.get('commit'):
             groups[(pr['repository'], pr['commit'])].append((m['slug'], folder(pr.get('file', ''))))

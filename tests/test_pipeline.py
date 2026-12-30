@@ -445,6 +445,21 @@ def test_package_licences_ship_with_geometry_from_other_repositories(tmp_path, m
     assert '== https://github.com/x/grippers grippers/LICENSE (at aaaaaaaaaaaa) ==' in text
 
 
+def test_readme_index_omits_private_views(tmp_path, monkeypatch):
+    import json
+    from gri_models import readmes
+    monkeypatch.setattr(readmes, 'ROBOTS', tmp_path)
+    monkeypatch.setattr(readmes, '_names', lambda keys: {})
+    monkeypatch.setattr(readmes, '_live', lambda: {'photo': '123456789abc'})
+    for k, fields in [('photo', {'provenance': {'origin': 'photo-illustration'}}),
+                      ('cad', {'access': {'class': 'maker-cad'}})]:
+        (tmp_path / k).mkdir()
+        (tmp_path / k / 'manifest.json').write_text(json.dumps(fields))
+    readmes.main()
+    assert '0 packages' in (tmp_path / 'README.md').read_text()
+    assert not list(tmp_path.glob('*/README.md'))
+
+
 def test_package_page_credits_the_original_source():
     import json
     from gri_models import readmes

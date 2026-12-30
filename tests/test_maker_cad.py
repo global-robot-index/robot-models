@@ -137,8 +137,12 @@ def test_axial_reach_excludes_offsets_and_requires_both_arms():
                                origin=[.03 * i, 0, sign * d]))
     m = dict(slug='dual', joints=joints)
     assert mc.size_check(m, spec, live=lambda *a: None)[0]
+    static = dict(slug='dual', joints=[])
+    assert mc.size_check(static, spec, live=lambda *a: None, zero=joints)[0]
+    assert not mc.size_check(static, spec, live=lambda *a: None)[0]
     assert not mc.size_check(m, dict(spec, fits=['arm-280']), live=lambda *a: None)[0]
     joints[-1]['origin'][2] = .305
+    assert not mc.size_check(static, spec, live=lambda *a: None, zero=joints)[0]
     assert not mc.size_check(m, spec, live=lambda *a: None)[0]
 
 
