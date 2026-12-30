@@ -274,6 +274,33 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
         if now is not None and now != spec['text']:
             return False, f"catalog size '{spec['text']}' differs from the live {spec['spec']} '{now}'"
     if spec.get('measure') == 'box':
+        if 'rectangular_shank' in spec:
+            # Dimensioned length includes jaws. The drawing gives the housing
+            # cross-section away from the end-mounted strain relief and jaws.
+            import numpy as np
+            axis = spec['rectangular_shank']
+            if axis not in ('x', 'y', 'z') or points is None or len(spec['boxes']) != 1:
+                return False, 'need a shank axis, sampled surface and one dimensioned variant'
+            pts = np.asarray(points, dtype=float)
+            if not pts.size or not np.isfinite(pts).all():
+                return False, 'missing shank surface'
+            i = 'xyz'.index(axis)
+            length = m['size_m'][i] * 1000
+            middle = pts[np.abs(pts[:, i] - (pts[:, i].min() + pts[:, i].max()) / 2) <= length / 6]
+            xy = np.delete(middle, i, axis=1)
+            if not len(xy):
+                return False, 'empty middle third of shank'
+            for j in (0, 1):
+                for edge in (xy[:, j].min(), xy[:, j].max()):
+                    side = middle[abs(xy[:, j] - edge) <= .25]
+                    if (np.ptp(side[:, i]) < length * .28 or
+                            np.ptp(np.delete(side, i, axis=1)[:, 1-j]) < .75 * np.ptp(xy[:, 1-j])):
+                        return False, 'missing continuous rectangular housing faces'
+            got = [length, *sorted(np.ptp(xy, axis=0), reverse=True)]
+            want = spec['boxes'][0]['mm']
+            ok = len(want) == 3 and all(abs(a-b) <= max(1, TOLERANCE*b) for a, b in zip(got, want))
+            return ok, (f"full length and middle-third housing, excluding side connector: "
+                        f"{' × '.join(f'{x:.1f}' for x in got)} mm vs maker {want} mm; whole file {m['size_m']} m")
         if 'round_mount' in spec:
             ok, detail = _round_mount(verts, spec['round_mount'], spec['boxes'][0]['mm'])
             return ok, f"{detail} ({spec.get('spec', 'catalog')}; whole file: {m['size_m']} m)"

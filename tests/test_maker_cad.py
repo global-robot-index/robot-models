@@ -179,6 +179,19 @@ def test_core_fit_measures_the_body_without_shaft_and_cable():
     assert not mc.core_fit(pts * 1.1, [32, 32, 48])[0]   # a scaled file
 
 
+def test_shank_checks_four_broad_faces_and_full_length():
+    import numpy as np
+    import trimesh
+    m = dict(robot='gripper', size_m=[.018, .089, .066])
+    spec = dict(measure='box', rectangular_shank='y', boxes=[dict(mm=[89, 30, 18])])
+    pts = trimesh.sample.sample_surface(trimesh.creation.box([18, 89, 30]), 30000, seed=1)[0]
+    pts = np.vstack([pts, [0, -37, 51]])
+    assert mc.size_check(m, spec, points=pts)[0]
+    assert not mc.size_check(m, spec, points=pts * [1, 1, .85])[0]
+    assert not mc.size_check(dict(m, size_m=[.018, .094, .066]), spec, points=pts)[0]
+    assert not mc.size_check(m, spec, points=np.vstack([pts, [0, 0, 20]]))[0]
+
+
 def test_mounting_diameter_excludes_the_side_lead_but_checks_whole_length():
     import numpy as np
     m = {'robot': 'x', 'size_m': [.116, .068, .133]}
