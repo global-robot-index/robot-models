@@ -1,0 +1,112 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "935277cd6694",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d37a380aeffeeF7Ob771Z7cveu",
+ "started": "2026-12-30T19:10:34Z",
+ "seconds": 33,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/dobot_rviz/urdf/me6_robot.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.dobot-robots.com/products/education/magician-e6.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/7807ef8fb31e/dobot_rviz/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/dobot_rviz/meshes/me6",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "Dobot's pinned README identifies E6 / ME6 as a supported model, and the source URDF names the robot me6_robot. The maker describes Magician E6 as a six-axis desktop cobot with a 750 g payload and 450 mm working radius; the model's scale is consistent with that class."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The URDF contains a base and six arm links, with no gripper or other option specified, consistent with the bare six-axis arm label."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository README identifies the project licence as MIT and identifies its robot descriptions and meshes. The ME6 mesh directory contains the seven referenced STL files and no separate licence notice; no mesh exclusion was found in the checked sources."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence permits use, modification, publication, distribution and sale, subject to preservation of the copyright and permission notices. facts.json records that licence text as the copy shipped in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured base footprint is 175 × 124 mm versus the maker's 162 × 120 mm base dimensions, within approximately 8% and 4%. The 656 mm posed height and overall extent are not directly comparable to the 450 mm maximum working radius."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The maker specifies six axes; the URDF has six independent revolute joints and one fixed dummy joint. facts.json reports six moving joints and successful joint validity and reversibility checks; these checks do not independently establish the visual quality of the animation."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The seven reported components correspond to the URDF's base and six arm links. The listed groups, six joints, empty options list and visual-link separation note do not claim internal hardware or accessories absent from the source."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/7807ef8fb31e/dobot_rviz/urdf",
+   "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/dobot_rviz/meshes/me6",
+   "https://raw.githubusercontent.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/dobot_rviz/urdf/me6_robot.urdf",
+   "https://raw.githubusercontent.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/README.md",
+   "https://raw.githubusercontent.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/LICENSE",
+   "https://www.dobot-robots.com/products/education/magician-e6.html"
+  ],
+  "summary": "The pinned Dobot ME6 description matches the listing and is distributed under permissive MIT terms, with no evidence of a material product-truth defect."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"Dobot's pinned README identifies E6 / ME6 as a supported model, and the source URDF names the robot me6_robot. The maker describes Magician E6 as a six-axis desktop cobot with a 750 g payload and 450 mm working radius; the model's scale is consistent with that class.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The URDF contains a base and six arm links, with no gripper or other option specified, consistent with the bare six-axis arm label.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository README identifies the project licence as MIT and identifies its robot descriptions and meshes. The ME6 mesh directory contains the seven referenced STL files and no separate licence notice; no mesh exclusion was found in the checked sources.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned MIT licence permits use, modification, publication, distribution and sale, subject to preservation of the copyright and permission notices. facts.json records that licence text as the copy shipped in the package.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The measured base footprint is 175 × 124 mm versus the maker's 162 × 120 mm base dimensions, within approximately 8% and 4%. The 656 mm posed height and overall extent are not directly comparable to the 450 mm maximum working radius.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The maker specifies six axes; the URDF has six independent revolute joints and one fixed dummy joint. facts.json reports six moving joints and successful joint validity and reversibility checks; these checks do not independently establish the visual quality of the animation.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The seven reported components correspond to the URDF's base and six arm links. The listed groups, six joints, empty options list and visual-link separation note do not claim internal hardware or accessories absent from the source.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/7807ef8fb31e/dobot_rviz/urdf\",\"https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/dobot_rviz/meshes/me6\",\"https://raw.githubusercontent.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/dobot_rviz/urdf/me6_robot.urdf\",\"https://raw.githubusercontent.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/README.md\",\"https://raw.githubusercontent.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/7807ef8fb31e8f86a76cd474a4a9cddffef6eca9/LICENSE\",\"https://www.dobot-robots.com/products/education/magician-e6.html\"],\"summary\":\"The pinned Dobot ME6 description matches the listing and is distributed under permissive MIT terms, with no evidence of a material product-truth defect.\"}",
+ "sandbox": true,
+ "listing_sha": "4ac58aa74fae",
+ "evidence_basis": "46418250ff4e"
+}

@@ -1,0 +1,420 @@
+{
+ "key": "dobot-magician-e6",
+ "model_version": "935277cd6694",
+ "gri_listing": {
+  "slug": "dobot-magician-e6",
+  "name": "Magician E6",
+  "maker": "Dobot",
+  "maker_website": "https://www.dobot-robots.com",
+  "family": null,
+  "category": "education",
+  "page": "https://globalrobotindex.com/en/robots/dobot-magician-e6",
+  "photo_source_page": "https://www.dobot-robots.com/products/education/magician-e6.html"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "education, scientific research, simulation of automation scenarios",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "digital I/O (base: 16 DI, 16 DO; arm tip: 2 DI, 2 DO)",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "162 mm × 120 mm × 103 mm (base) (base only)",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "DoF",
+   "value_text": "6 DoF",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP20",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "material",
+   "value_text": "aluminum alloy, ABS plastic",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "max_speed_ms",
+   "value_num": 0.5,
+   "unit": "m/s",
+   "value_text": "0.5 m/s (TCP speed)",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "noise_db",
+   "value_num": 60,
+   "unit": "dB",
+   "value_text": "60 dB",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 40,
+   "unit": "°C",
+   "value_text": "0 to 40 °C",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 0.75,
+   "unit": "kg",
+   "value_text": "0.75 kg",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 130,
+   "unit": "W",
+   "value_text": "130 W",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "programming",
+   "value_text": "drag-to-teach, graphical programming",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 450,
+   "unit": "mm",
+   "value_text": "450 mm",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.1,
+   "unit": "mm",
+   "value_text": "±0.1 mm",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "software",
+   "value_text": "DobotStudio Pro (Windows, Android)",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "100–240 V AC, 50/60 Hz; rated voltage 48 V DC, 5 A",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 7.2,
+   "unit": "kg",
+   "value_text": "up to 7.2 kg",
+   "confirmed_twice_on": "https://www.dobot-robots.com/products/education/magician-e6.html"
+  }
+ ],
+ "asset": {
+  "variant_label": "Magician E6 (ME6), bare six-axis arm",
+  "options_shown": [],
+  "source_repository": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4",
+  "commit": "7807ef8fb31e8f86a76cd474a4a9cddffef6eca9",
+  "file_in_repository": "dobot_rviz/urdf/me6_robot.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/7807ef8fb31e/dobot_rviz/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "me6_robot.urdf",
+   "name_attr": "me6_robot",
+   "links": [
+    "dummy_link",
+    "base_link",
+    "Link1",
+    "Link2",
+    "Link3",
+    "Link4",
+    "Link5",
+    "Link6"
+   ],
+   "joints": [
+    "dummy_joint (fixed)",
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "joint6 (revolute)"
+   ]
+  },
+  "import_notes": []
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 Dobot\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts",
+   "joints"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 3
+   },
+   {
+    "part": "wrist",
+    "components": 3
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": []
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/dobot-magician-e6-746c0d3afcf569fc41fab6202222deed81298ef0f59e1a2d68c93b942357b6a7.png",
+   "page": "https://www.dobot-robots.com/products/education/magician-e6.html",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.dobot-robots.com/media/upload/2023/e6/e6-menu.jpg",
+   "page": "https://www.dobot-robots.com/products/education/magician-e6.html",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.dobot-robots.com/media/upload/2026/e6/tab.jpg",
+   "page": "https://www.dobot-robots.com/products/education/magician-e6.html",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.656,
+  "overall_extent_m": [
+   0.211,
+   0.124
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 6,
+  "components": 7,
+  "joint_types": [
+   "revolute"
+  ],
+  "base_footprint_m": [
+   0.175,
+   0.124
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1108 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.656 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1135272 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.211 x 0.656 x 0.124 m vs manifest h 0.656"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "220063 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.69 m from centre (size 0.66 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "joints-valid",
+    "ok": true,
+    "level": "block",
+    "detail": "6 moving joints; unknown nodes 0"
+   },
+   {
+    "id": "joint-motion-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece while moving 0.34 m"
+   },
+   {
+    "id": "joints-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.2 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 220063,
+   "verts": 109876,
+   "meshes": 7,
+   "bytes": 1135272,
+   "size": [
+    0.21087835729122162,
+    0.6561596393585205,
+    0.12434367835521698
+   ],
+   "minY": -0.11185717719540776,
+   "gpuMB": 6.2
+  }
+ }
+}

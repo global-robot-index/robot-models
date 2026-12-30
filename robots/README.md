@@ -1,6 +1,6 @@
 # Robot 3D models
 
-265 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+266 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -63,6 +63,7 @@
 | [Dobot CR5AF](dobot-cr5af/) | CR5AF | [Dobot-Arm/DOBOT_6Axis_ROS2_V4](https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4) | MIT | [3D view](https://globalrobotindex.com/en/robots/dobot-cr5af#model3d) |
 | [Dobot CR7](dobot-cr7/) | CR7 | [Dobot-Arm/DOBOT_6Axis_ROS2_V4](https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4) | MIT | [3D view](https://globalrobotindex.com/en/robots/dobot-cr7#model3d) |
 | [Dobot M1 Pro](dobot-m1-pro/) | M1 Pro (Dobot model file m1pro_description) | [Dobot-Arm/M1Pro-ROS](https://github.com/Dobot-Arm/M1Pro-ROS) | MIT | [3D view](https://globalrobotindex.com/en/robots/dobot-m1-pro#model3d) |
+| [Dobot Magician E6](dobot-magician-e6/) | Magician E6 (ME6), bare six-axis arm | [Dobot-Arm/DOBOT_6Axis_ROS2_V4](https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4) | MIT | [robot page](https://globalrobotindex.com/en/robots/dobot-magician-e6) |
 | [Dobot MG400](dobot-mg400/) | MG400 (Dobot model file mg400_description) | [Dobot-Arm/MG400_ROS](https://github.com/Dobot-Arm/MG400_ROS) | MIT | [3D view](https://globalrobotindex.com/en/robots/dobot-mg400#model3d) |
 | [Dobot Nova 2](dobot-nova-2/) | Nova 2 | [Dobot-Arm/DOBOT_6Axis_ROS2_V4](https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4) | MIT | [3D view](https://globalrobotindex.com/en/robots/dobot-nova-2#model3d) |
 | [Dobot Nova 5](dobot-nova-5/) | Nova 5 | [Dobot-Arm/DOBOT_6Axis_ROS2_V4](https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4) | MIT | [3D view](https://globalrobotindex.com/en/robots/dobot-nova-5#model3d) |

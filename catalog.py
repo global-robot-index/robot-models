@@ -2556,6 +2556,12 @@ CATALOG += [
          ]),
     *[dict(gri=f'techman-robot-{m}', cat='cobot', src=TM + f'{m}-nominal.urdf', variant=v, author='Techman Robot (tmr_ros2)', origin='maker')
       for m, v in (('tm5-700', 'TM5-700'), ('tm5-900', 'TM5-900'), ('tm12', 'TM12'), ('tm14', 'TM14'), ('tm16', 'TM16'), ('tm20', 'TM20'))],
+    # Dobot's README explicitly identifies the education E6 as ME6.
+    dict(gri='dobot-magician-e6', cat='education', src=DOBOT + 'me6_robot.urdf',
+         variant='Magician E6 (ME6), bare six-axis arm', author='Dobot (DOBOT_6Axis_ROS2_V4)',
+         origin='maker', license='MIT', license_file='LICENSE',
+         ref_pages=['https://www.dobot-robots.com/products/education/magician-e6.html'],
+         opts=dict(parts={'^base_link$': 'base', '^Link[123]$': 'arm', '^Link[456]$': 'wrist'})),
     # Dobot (DOBOT_6Axis_ROS2_V4, MIT) - README: "CR Series: CR3, CR5, CR7, CR10, CR12, CR16, CR20, CR30H"
     *[dict(gri=f'dobot-{g}', cat='cobot', src=DOBOT + f'{f}_robot.urdf', variant=v, author='Dobot (DOBOT_6Axis_ROS2_V4)', origin='maker')
       for g, f, v in (('cr3', 'cr3', 'CR3'), ('cr5', 'cr5', 'CR5'), ('cr7', 'cr7', 'CR7'), ('cr10', 'cr10', 'CR10'), ('cr12', 'cr12', 'CR12'),
