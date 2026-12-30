@@ -1,7 +1,7 @@
 # Epson Robots SCARA RS6-C552S 3D model
 
 **Model shown:** SCARA RS6-C552S  
-Specs, photos and sources: [Epson Robots SCARA RS6-C552S on Global Robot Index](https://globalrobotindex.com/en/robots/epson-robots-scara-rs6-c552s).  
+Interactive 3D, specs and sources: [Epson Robots SCARA RS6-C552S on Global Robot Index](https://globalrobotindex.com/en/robots/epson-robots-scara-rs6-c552s#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/epson-robots-scara-rs6-c552s) · [all Epson Robots robots](https://globalrobotindex.com/en/companies/epson-robots) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -25,7 +25,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =epson-robots-scara-rs6-c552s`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/epson-robots-scara-rs6-c552s--1958284d04af.glb) (version `1958284d04af`), or rebuild it with `python -m gri_models.build =epson-robots-scara-rs6-c552s`.
 - Size: 0.728 m tall, 40000 triangles, 211 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/epson-robots-scara-rs6-c552s/`](../../review/epson-robots-scara-rs6-c552s/).

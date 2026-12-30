@@ -1,0 +1,150 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "819686e5a3e5",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36e1656bffe7OYEtYBs6wVCZR",
+ "started": "2026-12-30T22:42:35Z",
+ "seconds": 25,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The long slender forearm, paired elbow housings, upright arm and large shoulder cover match the family shown in refs/01-photo.jpg; the poses differ."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The long forearm, shorter upright arm and substantial shoulder housing have plausible relative proportions compared with refs/01-photo.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated industrial arm is visible, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The base, shoulder and elbow housings, arm segments, wrist and tool flange are present in renders/perspective.png. No gripper is shown in the reference."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The visible links and flange appear connected at their joints in renders/front.png and renders/perspective.png."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded geometry are apparent in the opened assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The yellow arm and dark base broadly match refs/01-photo.jpg; simplified shading is appropriate for this engineering model."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, the base, arm, wrist and flange colours correspond sensibly to their labelled regions."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates the base, arm links, elbow assembly and wrist along a recognisable assembly arrangement."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The opened exploded view shows separated exterior link pieces, with no apparent added motors, boards or gears."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base",
+    "same_shape": "yes",
+    "note": "Low rectangular mounting base and circular turntable are present, with simplified detail."
+   },
+   {
+    "part": "Body and shoulder cover",
+    "same_shape": "yes",
+    "note": "Large faceted shoulder housing and circular joint region broadly match the photo."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "Long tapered upright link connects the shoulder to the elbow; its pose differs from the reference."
+   },
+   {
+    "part": "Elbow housings and covers",
+    "same_shape": "yes",
+    "note": "The paired box-like housings and circular joint are recognisable, although simplified."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "Long slender arm with a widened distal section matches the reference's general form."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "A compact wrist and terminal flange are present; small face details are not resolved in the reference."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The reference does not clearly resolve the connector details visible on the model's elbow housing."
+   },
+   {
+    "part": "Head, hands, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "These are not visible in the reference and are not expected on this bare industrial arm."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The rendered model matches the visible M-710iC/12L reference in overall geometry and appears complete, with sensible part labels and exploded separation."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The long slender forearm, paired elbow housings, upright arm and large shoulder cover match the family shown in refs/01-photo.jpg; the poses differ.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The long forearm, shorter upright arm and substantial shoulder housing have plausible relative proportions compared with refs/01-photo.jpg.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated industrial arm is visible, with no duplicated limb.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The base, shoulder and elbow housings, arm segments, wrist and tool flange are present in renders/perspective.png. No gripper is shown in the reference.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The visible links and flange appear connected at their joints in renders/front.png and renders/perspective.png.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded geometry are apparent in the opened assembled views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The yellow arm and dark base broadly match refs/01-photo.jpg; simplified shading is appropriate for this engineering model.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, the base, arm, wrist and flange colours correspond sensibly to their labelled regions.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates the base, arm links, elbow assembly and wrist along a recognisable assembly arrangement.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The opened exploded view shows separated exterior link pieces, with no apparent added motors, boards or gears.\"}},\"parts_check\":[{\"part\":\"Base\",\"same_shape\":\"yes\",\"note\":\"Low rectangular mounting base and circular turntable are present, with simplified detail.\"},{\"part\":\"Body and shoulder cover\",\"same_shape\":\"yes\",\"note\":\"Large faceted shoulder housing and circular joint region broadly match the photo.\"},{\"part\":\"Upper arm\",\"same_shape\":\"yes\",\"note\":\"Long tapered upright link connects the shoulder to the elbow; its pose differs from the reference.\"},{\"part\":\"Elbow housings and covers\",\"same_shape\":\"yes\",\"note\":\"The paired box-like housings and circular joint are recognisable, although simplified.\"},{\"part\":\"Forearm\",\"same_shape\":\"yes\",\"note\":\"Long slender arm with a widened distal section matches the reference's general form.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"A compact wrist and terminal flange are present; small face details are not resolved in the reference.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"The reference does not clearly resolve the connector details visible on the model's elbow housing.\"},{\"part\":\"Head, hands, legs and wheels\",\"same_shape\":\"not_visible\",\"note\":\"These are not visible in the reference and are not expected on this bare industrial arm.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\"],\"summary\":\"The rendered model matches the visible M-710iC/12L reference in overall geometry and appears complete, with sensible part labels and exploded separation.\"}",
+ "sandbox": true,
+ "listing_sha": "df603afa6719",
+ "evidence_basis": "d038629dd9c5"
+}

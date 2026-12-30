@@ -1,0 +1,464 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "fanuc-m-710ic-20l",
+ "robot": "fanuc-m-710ic-20l",
+ "asset": false,
+ "options": [],
+ "category": "industrial-arm",
+ "variant": "M-710iC/20L",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 7,
+  "faces": 29190,
+  "bytes": 164892
+ },
+ "height_m": 2.033,
+ "size_m": [
+  2.388,
+  0.632,
+  2.033
+ ],
+ "faces": 29190,
+ "bytes": 164892,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts",
+  "joints"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.9583,
+    0.1296,
+    0.0263
+   ],
+   "faces": 3726
+  },
+  {
+   "node": "n1",
+   "name": "J1_link",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.1249,
+    0.2144,
+    -0.0307
+   ],
+   "c": [
+    -0.7612,
+    0.4679,
+    -0.0222
+   ],
+   "faces": 4980
+  },
+  {
+   "node": "n2",
+   "name": "J2_link",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.1546,
+    0.4564,
+    -0.0859
+   ],
+   "c": [
+    -0.7055,
+    0.9215,
+    -0.1257
+   ],
+   "faces": 2794
+  },
+  {
+   "node": "n3",
+   "name": "J3_link",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.1956,
+    0.7003,
+    -0.0498
+   ],
+   "c": [
+    -0.5493,
+    1.8504,
+    0.0118
+   ],
+   "faces": 4564
+  },
+  {
+   "node": "n4",
+   "name": "J4_link",
+   "part": "arm",
+   "parent": "n3",
+   "ex": [
+    0.4448,
+    0.72,
+    -0.0463
+   ],
+   "c": [
+    0.1738,
+    1.9075,
+    0.0221
+   ],
+   "faces": 11026
+  },
+  {
+   "node": "n5",
+   "name": "J5_link",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    0.6948,
+    0.7195,
+    -0.0465
+   ],
+   "c": [
+    1.1451,
+    1.9057,
+    0.0213
+   ],
+   "faces": 1504
+  },
+  {
+   "node": "n6",
+   "name": "J6_link",
+   "part": "flange",
+   "parent": "n5",
+   "ex": [
+    0.7447,
+    0.7212,
+    -0.0436
+   ],
+   "c": [
+    1.1912,
+    1.9073,
+    0.024
+   ],
+   "faces": 596
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.9583,
+    0.1296,
+    0.0263
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+   ],
+   "anchor": [
+    -0.7055,
+    0.9215,
+    -0.1257
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n5"
+   ],
+   "anchor": [
+    1.1451,
+    1.9057,
+    0.0213
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  },
+  {
+   "part": "flange",
+   "nodes": [
+    "n6"
+   ],
+   "anchor": [
+    1.1912,
+    1.9073,
+    0.024
+   ],
+   "fields": [
+    "payload_kg",
+    "reach_mm"
+   ]
+  }
+ ],
+ "joints": [
+  {
+   "name": "J1",
+   "type": "revolute",
+   "origin": [
+    -0.8558,
+    0.565,
+    0.024
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "limit": [
+    -3.1416,
+    3.1416
+   ],
+   "depth": 2,
+   "child": "n1",
+   "moves": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J2",
+   "type": "revolute",
+   "origin": [
+    -0.7058,
+    0.565,
+    0.024
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "limit": [
+    -1.5708,
+    2.3562
+   ],
+   "depth": 3,
+   "child": "n2",
+   "moves": [
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J3",
+   "type": "revolute",
+   "origin": [
+    -0.7058,
+    1.715,
+    0.024
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "limit": [
+    -1.405,
+    3.5779
+   ],
+   "depth": 4,
+   "child": "n3",
+   "moves": [
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J4",
+   "type": "revolute",
+   "origin": [
+    -0.7058,
+    1.905,
+    0.024
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limit": [
+    -3.4907,
+    3.4907
+   ],
+   "depth": 5,
+   "child": "n4",
+   "moves": [
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J5",
+   "type": "revolute",
+   "origin": [
+    1.0942,
+    1.905,
+    0.024
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "limit": [
+    -2.4435,
+    2.4435
+   ],
+   "depth": 6,
+   "child": "n5",
+   "moves": [
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J6",
+   "type": "revolute",
+   "origin": [
+    1.0942,
+    1.905,
+    0.024
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limit": [
+    -7.854,
+    7.854
+   ],
+   "depth": 7,
+   "child": "n6",
+   "moves": [
+    "n6"
+   ]
+  }
+ ],
+ "source": "FANUC-CORPORATION/fanuc_description / m710ic_20l",
+ "source_url": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m710_description/robot",
+ "license": "Apache-2.0: Apache License",
+ "provenance": {
+  "repository": "https://github.com/FANUC-CORPORATION/fanuc_description",
+  "commit": "fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+  "file": "fanuc_m710_description/robot/m710ic_20l.urdf.xacro",
+  "format": "xacro",
+  "author": "FANUC (fanuc_description)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-30T22:37:08Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": []
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [],
+ "photo_resolution": [],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "161 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "2.033 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

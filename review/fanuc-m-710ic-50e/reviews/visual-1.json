@@ -1,0 +1,158 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "f81742e1d0db",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36e03a7cffeS5LQMkT47ZL7HA",
+ "started": "2026-12-30T22:43:52Z",
+ "seconds": 19,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/left.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The articulated arm, shoulder housings, tubular forearm and offset wrist match the FANUC family shown in refs/01-photo.jpg; the pose differs."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative lengths and sizes of the main arm links and wrist are plausible against refs/01-photo.jpg, allowing for the different pose."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One industrial arm is visible, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The base, rotating body, arm links, wrist and tool flange are present in renders/perspective.png. Exterior details are simplified."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The components appear connected in the assembled front, left and perspective views."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are evident in the inspected views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The yellow arm and dark base and joint areas are consistent with the reference; flat shading is acceptable."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, base, arm, wrist and flange labels correspond sensibly to the coloured regions."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognisable links along the assembly without sending pieces to unrelated locations."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded view shows separated link shells and joint interfaces, not conspicuously added internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base",
+    "same_shape": "yes",
+    "note": "The dark rectangular mounting base has the same general form as refs/01-photo.jpg, with simplified edges and feet."
+   },
+   {
+    "part": "Rotating body and shoulder",
+    "same_shape": "yes",
+    "note": "The low rotating body and large shoulder joint match the reference in overall arrangement."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "The long, tapered link between shoulder and elbow matches the reference in overall shape; it is upright in the render."
+   },
+   {
+    "part": "Elbow housing and covers",
+    "same_shape": "yes",
+    "note": "The boxy elbow housing and side cover are recognisable, though faceted and simplified in renders/perspective.png."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The long tubular forearm and enlarged joint ends match the reference in overall form."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The offset multi-axis wrist and circular flange are present; the wrist is posed differently from the photo."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "yes",
+    "note": "A dark circular feature at the lower body is visible in both renders/front.png and the photo; fine port details cannot be fully compared from these views."
+   },
+   {
+    "part": "Head, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "Not applicable to this industrial arm; none is shown in the reference."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/left.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model is visually consistent with the referenced FANUC arm, with simplified engineering shells and no major defect apparent in the inspected views."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The articulated arm, shoulder housings, tubular forearm and offset wrist match the FANUC family shown in refs/01-photo.jpg; the pose differs.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative lengths and sizes of the main arm links and wrist are plausible against refs/01-photo.jpg, allowing for the different pose.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One industrial arm is visible, with no duplicated limb.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The base, rotating body, arm links, wrist and tool flange are present in renders/perspective.png. Exterior details are simplified.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The components appear connected in the assembled front, left and perspective views.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are evident in the inspected views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The yellow arm and dark base and joint areas are consistent with the reference; flat shading is acceptable.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, base, arm, wrist and flange labels correspond sensibly to the coloured regions.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates recognisable links along the assembly without sending pieces to unrelated locations.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The exploded view shows separated link shells and joint interfaces, not conspicuously added internal hardware.\"}},\"parts_check\":[{\"part\":\"Base\",\"same_shape\":\"yes\",\"note\":\"The dark rectangular mounting base has the same general form as refs/01-photo.jpg, with simplified edges and feet.\"},{\"part\":\"Rotating body and shoulder\",\"same_shape\":\"yes\",\"note\":\"The low rotating body and large shoulder joint match the reference in overall arrangement.\"},{\"part\":\"Upper arm\",\"same_shape\":\"yes\",\"note\":\"The long, tapered link between shoulder and elbow matches the reference in overall shape; it is upright in the render.\"},{\"part\":\"Elbow housing and covers\",\"same_shape\":\"yes\",\"note\":\"The boxy elbow housing and side cover are recognisable, though faceted and simplified in renders/perspective.png.\"},{\"part\":\"Forearm\",\"same_shape\":\"yes\",\"note\":\"The long tubular forearm and enlarged joint ends match the reference in overall form.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"The offset multi-axis wrist and circular flange are present; the wrist is posed differently from the photo.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"yes\",\"note\":\"A dark circular feature at the lower body is visible in both renders/front.png and the photo; fine port details cannot be fully compared from these views.\"},{\"part\":\"Head, legs and wheels\",\"same_shape\":\"not_visible\",\"note\":\"Not applicable to this industrial arm; none is shown in the reference.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/left.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\"],\"summary\":\"The model is visually consistent with the referenced FANUC arm, with simplified engineering shells and no major defect apparent in the inspected views.\"}",
+ "sandbox": true,
+ "listing_sha": "246ba63072fd",
+ "evidence_basis": "1cd840e1963a"
+}

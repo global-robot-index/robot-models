@@ -1,0 +1,157 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "a41a5b17cdc1",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36df078bffeaVyZoXeNSJTqRR",
+ "started": "2026-12-30T22:45:10Z",
+ "seconds": 43,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m710_description/robot",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/robot/m710ic_50s.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.eu/eu-en/product/robot/m-710ic50s",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/urdf/m710ic_50s_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/FANUC-CORPORATION/fanuc_description/git/trees/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2?recursive=1",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/meshes/m710ic_50s",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned source identifies the robot as m710ic_50s and its macro as M-710iC/50S. FANUC's product page identifies the same model as a 50 kg, six-axis short-arm robot."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The M-710iC/50S label matches the source macro and its variant-specific mesh paths; no options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The repository README describes the repository as containing robot descriptions and meshes, and the M-710 package declares Apache-2.0. The checked model mesh directory shows no separate licence; the source macro also declares Apache-2.0."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned Apache-2.0 licence grants public display, derivative works and distribution in source or object form, subject to its notice and redistribution conditions. facts.json states that the licence copy ships in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured base is 535 × 552 mm versus the listing's 535 × 550 mm footprint. The 906 mm zero-pose distance from J2 is not directly comparable to FANUC's 1359 mm maximum reach; no comparable height specification was supplied."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints, matching FANUC's six axes. facts.json reports six moving joints in the enabled joint mode; the fixed coordinate-frame joints do not add physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The listed base, arm, wrist and flange groups and six-joint mode are consistent with the source link structure. No optional equipment or internal components are claimed, and the explode note describes visual link separation rather than disassembly."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m710_description/robot",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/robot/m710ic_50s.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/urdf/m710ic_50s_urdf_macro.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/package.xml",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/meshes/m710ic_50s",
+   "https://api.github.com/repos/FANUC-CORPORATION/fanuc_description/git/trees/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2?recursive=1",
+   "https://www.fanuc.eu/eu-en/product/robot/m-710ic50s"
+  ],
+  "summary": "The maker's source matches the listed M-710iC/50S, its six-axis structure and measured footprint, and the applicable Apache-2.0 terms permit the intended use."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned source identifies the robot as m710ic_50s and its macro as M-710iC/50S. FANUC's product page identifies the same model as a 50 kg, six-axis short-arm robot.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The M-710iC/50S label matches the source macro and its variant-specific mesh paths; no options are claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The repository README describes the repository as containing robot descriptions and meshes, and the M-710 package declares Apache-2.0. The checked model mesh directory shows no separate licence; the source macro also declares Apache-2.0.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned Apache-2.0 licence grants public display, derivative works and distribution in source or object form, subject to its notice and redistribution conditions. facts.json states that the licence copy ships in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The measured base is 535 × 552 mm versus the listing's 535 × 550 mm footprint. The 906 mm zero-pose distance from J2 is not directly comparable to FANUC's 1359 mm maximum reach; no comparable height specification was supplied.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source macro defines six revolute joints, matching FANUC's six axes. facts.json reports six moving joints in the enabled joint mode; the fixed coordinate-frame joints do not add physical DoF.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The listed base, arm, wrist and flange groups and six-joint mode are consistent with the source link structure. No optional equipment or internal components are claimed, and the explode note describes visual link separation rather than disassembly.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m710_description/robot\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/robot/m710ic_50s.urdf.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/urdf/m710ic_50s_urdf_macro.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/package.xml\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m710_description/meshes/m710ic_50s\",\n    \"https://api.github.com/repos/FANUC-CORPORATION/fanuc_description/git/trees/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2?recursive=1\",\n    \"https://www.fanuc.eu/eu-en/product/robot/m-710ic50s\"\n  ],\n  \"summary\": \"The maker's source matches the listed M-710iC/50S, its six-axis structure and measured footprint, and the applicable Apache-2.0 terms permit the intended use.\"\n}",
+ "sandbox": true,
+ "listing_sha": "6e27d5b18e84",
+ "evidence_basis": "a97d13e533a3"
+}

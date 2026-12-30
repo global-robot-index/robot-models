@@ -1,7 +1,7 @@
 # Fanuc M-20/12-23D 3D model
 
 **Model shown:** M-20/12-23D  
-Specs, photos and sources: [Fanuc M-20/12-23D on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-m-20-12-23d).  
+Interactive 3D, specs and sources: [Fanuc M-20/12-23D on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-m-20-12-23d#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-m-20-12-23d) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -27,7 +27,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =fanuc-m-20-12-23d`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/fanuc-m-20-12-23d--f0d79884259e.glb) (version `f0d79884259e`), or rebuild it with `python -m gri_models.build =fanuc-m-20-12-23d`.
 - Size: 1.598 m tall, 118019 triangles, 608 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/fanuc-m-20-12-23d/`](../../review/fanuc-m-20-12-23d/).

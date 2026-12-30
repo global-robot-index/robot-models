@@ -1,0 +1,150 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "ceec711a2375",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36debcbaffeIph2H1Kzn9xZyq",
+ "started": "2026-12-30T22:45:29Z",
+ "seconds": 21,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The curved arm, tapered forearm, wrist, side connector panel and pedestal match the M-710iD/70 shown in refs/01-photo.jpg; the pose differs."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative lengths and sizes of the curved arm, forearm, wrist and base are plausible against refs/01-photo.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated industrial arm is visible, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The base, arm links, wrist, tool flange and major housings are present in renders/perspective.png and renders/front.png."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The assembled links appear connected at their joints in renders/front.png and renders/perspective.png."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the opened assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The yellow arm and dark base and flange are consistent with the reference."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, base, arm, wrist and flange colours correspond sensibly to those components."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognizable links along the assembly without sending pieces to unrelated locations."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded pieces show link shells and simple joint faces; no added internal hardware is apparent."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and rotating pedestal",
+    "same_shape": "yes",
+    "note": "The dark mounting base and yellow rotating pedestal have the same general form as refs/01-photo.jpg."
+   },
+   {
+    "part": "Lower joint housing and support",
+    "same_shape": "yes",
+    "note": "The bulky lower housing and side support are present; their surface detail is simplified."
+   },
+   {
+    "part": "Curved main arm",
+    "same_shape": "yes",
+    "note": "The long curved link has a similar profile to the reference, accounting for pose."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The long tapered forearm matches the reference's general shape."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The compact wrist and dark circular tool flange are present; fine details are simplified."
+   },
+   {
+    "part": "Connector panel",
+    "same_shape": "yes",
+    "note": "A dark rectangular panel with ports is present near the upper joint, as in the reference."
+   },
+   {
+    "part": "Covers",
+    "same_shape": "yes",
+    "note": "The major joint housings are present, though small cover outlines and fasteners are simplified in the render."
+   },
+   {
+    "part": "Head, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "These are not applicable to the pictured industrial arm."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model matches the pictured FANUC arm's overall design, with simplified exterior detail appropriate to an engineering description."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The curved arm, tapered forearm, wrist, side connector panel and pedestal match the M-710iD/70 shown in refs/01-photo.jpg; the pose differs.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative lengths and sizes of the curved arm, forearm, wrist and base are plausible against refs/01-photo.jpg.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated industrial arm is visible, with no duplicated limb.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The base, arm links, wrist, tool flange and major housings are present in renders/perspective.png and renders/front.png.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The assembled links appear connected at their joints in renders/front.png and renders/perspective.png.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are apparent in the opened assembled views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The yellow arm and dark base and flange are consistent with the reference.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, base, arm, wrist and flange colours correspond sensibly to those components.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates recognizable links along the assembly without sending pieces to unrelated locations.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The exploded pieces show link shells and simple joint faces; no added internal hardware is apparent.\"}},\"parts_check\":[{\"part\":\"Base and rotating pedestal\",\"same_shape\":\"yes\",\"note\":\"The dark mounting base and yellow rotating pedestal have the same general form as refs/01-photo.jpg.\"},{\"part\":\"Lower joint housing and support\",\"same_shape\":\"yes\",\"note\":\"The bulky lower housing and side support are present; their surface detail is simplified.\"},{\"part\":\"Curved main arm\",\"same_shape\":\"yes\",\"note\":\"The long curved link has a similar profile to the reference, accounting for pose.\"},{\"part\":\"Forearm\",\"same_shape\":\"yes\",\"note\":\"The long tapered forearm matches the reference's general shape.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"The compact wrist and dark circular tool flange are present; fine details are simplified.\"},{\"part\":\"Connector panel\",\"same_shape\":\"yes\",\"note\":\"A dark rectangular panel with ports is present near the upper joint, as in the reference.\"},{\"part\":\"Covers\",\"same_shape\":\"yes\",\"note\":\"The major joint housings are present, though small cover outlines and fasteners are simplified in the render.\"},{\"part\":\"Head, legs and wheels\",\"same_shape\":\"not_visible\",\"note\":\"These are not applicable to the pictured industrial arm.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\"],\"summary\":\"The model matches the pictured FANUC arm's overall design, with simplified exterior detail appropriate to an engineering description.\"}",
+ "sandbox": true,
+ "listing_sha": "6676617801c8",
+ "evidence_basis": "714197a83541"
+}
