@@ -72,6 +72,46 @@ def _cut(ir: RobotIR, b: Body, beyond: float, keep: list, moved: list) -> str:
     return f'triangles beyond {beyond} m along the axis of {j.name}'
 
 
+def shared_visual(ir: RobotIR, pair: dict) -> None:
+    """Collapse two successive links whose visual geometry is identical into one rendered copy.
+
+    Some descriptions (Epson SCARA: j3_link and j4_link) give two successive links exactly the
+    same visual geometry in the same world position, so rendering both draws one surface twice.
+    The opt-in names the two links; GRI verifies that the child is a direct kinematic child of the
+    parent and that both carry nonempty geometry that matches exactly in the shared world space
+    (same pieces, same faces and colours, in the same order). It then clears only the parent's
+    pieces, so the child's copy is the single rendered one: both links, the joint between them and
+    the child's downstream joints stay in the model, so the motion graph is unchanged.
+
+        opts['shared_visual'] = {'parent': 'j3_link', 'child': 'j4_link'}
+    """
+    if not isinstance(pair, dict) or set(pair) != {'parent', 'child'}:
+        raise ValueError('shared_visual: requires exactly {"parent": link-name, "child": link-name}')
+    p = next((b for b in ir.bodies if b.name == pair['parent']), None)
+    c = next((b for b in ir.bodies if b.name == pair['child']), None)
+    if p is None:
+        raise ValueError(f"shared_visual: no body named {pair['parent']!r}")
+    if c is None:
+        raise ValueError(f"shared_visual: no body named {pair['child']!r}")
+    if c.parent != p.key:
+        raise ValueError(f"shared_visual: {c.name!r} is not a direct child of {p.name!r}")
+    if not p.pieces or not c.pieces:
+        raise ValueError(f"shared_visual: {p.name!r} and {c.name!r} must both carry nonempty geometry")
+    if len(p.pieces) != len(c.pieces):
+        raise ValueError(f"shared_visual: {p.name!r} has {len(p.pieces)} piece(s) but {c.name!r} has {len(c.pieces)}")
+    for i, (a, b) in enumerate(zip(p.pieces, c.pieces), 1):
+        exact = (a.v.shape == b.v.shape and np.array_equal(a.v, b.v)
+                 and a.f.shape == b.f.shape and np.array_equal(a.f, b.f)
+                 and np.array_equal(np.asarray(a.rgba, float), np.asarray(b.rgba, float)))
+        if not exact:
+            raise ValueError(f"shared_visual: {c.name!r} piece {i} does not exactly match {p.name!r} "
+                             f'in world space (faces and colours, in the same order)')
+    p.pieces = []
+    ir.notes.append(f"shared_visual: {c.name} is a direct child of {p.name} and carries exactly the same "
+                    f"geometry in the same world position; the pieces of {p.name} are cleared so the "
+                    f"geometry is rendered once (from {c.name}), with both links and joints kept")
+
+
 def drop(ir: RobotIR, rules: list[dict]) -> None:
     """Remove stray surfaces that are not hardware (e.g. CAD construction planes exported with a camera
     mesh). A rule removes connected components with at most `max_faces` faces from one body and must

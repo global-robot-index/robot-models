@@ -2733,12 +2733,13 @@ CATALOG += [
                f'epson_robot_description/models/{model}/urdf/epson_robot.urdf.xacro',
            variant=f'{family} {model}', author='Epson (epson_robot_description)', origin='maker',
            license='Apache-2.0', license_file=['LICENSE', 'NOTICE.txt'],
-           limits=([dict(en="The overhead cable is shown as a smooth loop without the ribs of the protective hose.",
-                         zh="顶部线缆以光滑弧线表示，未展示保护套管的波纹。")] if model.startswith('GX4-') else []),
+           limits=([dict(en="The overhead cable is grouped with the arm in the parts view. Its protective hose is shown as a smooth loop without ribs.",
+                         zh="在部件视图中，顶部线缆与机械臂归为一组。保护套管以光滑弧线表示，未展示波纹。")] if model.startswith('GX4-') else []),
            photo_resolution=([dict(part=part, kind='c', note='The hose ribs are omitted in the supplied mesh and this is disclosed.')
                               for part in ('Overhead cable loop', 'Cable arch', 'Cable loop and support')]
                              if model.startswith('GX4-') else []),
            opts=dict(xacro_args=dict(rb_model=model),
+                     **(dict(shared_visual=dict(parent='j3_link', child='j4_link')) if model.startswith('GX4-') else {}),
                      parts={r'^j[12]_link$': 'arm', r'^j[34]_link$': 'flange'} if family == 'SCARA' else {}))
       for family, models in (
           ('SCARA', ('GX4-C251S', 'GX4-C301S', 'GX4-C351S', 'RS4-C351S', 'RS6-C552S')),

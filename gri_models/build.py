@@ -202,6 +202,9 @@ def build(entry: dict, render: bool = True) -> dict:
     opts = {**entry.get('opts', {}), '_slug': slug}
     res = resolve(entry['src'])
     ir = load_ir(res, opts)
+    if opts.get('shared_visual'):  # two successive links with identical geometry render once (see split.shared_visual)
+        from .processing import split
+        split.shared_visual(ir, opts['shared_visual'])
     if opts.get('drop'):
         from .processing import split
         split.drop(ir, opts['drop'])
