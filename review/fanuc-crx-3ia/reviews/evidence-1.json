@@ -1,0 +1,144 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "625bb5ce2293",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36e39d37ffem0VQ2NvqvRD64M",
+ "started": "2026-12-30T22:40:10Z",
+ "seconds": 46,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.eu/eu-en/product/robot/crx-3ia",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/robot/crx3ia.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_crx_description/robot",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/urdf/crx3ia_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx3ia",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx3ia/visual",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "FANUC's pinned source names the robot crx3ia and its macro says 'URDF for CRX-3iA'. FANUC's product page identifies CRX-3iA as a 3 kg, 692 mm, six-axis robot, matching the listing."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The CRX-3iA label matches the source macro and referenced crx3ia meshes; no optional equipment is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned CRX package declares Apache-2.0, the robot macro carries that SPDX identifier, and the repository describes the package as containing both descriptions and visual meshes. The inspected CRX-3iA visual directory contains no separate licence file or exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The repository's Apache-2.0 licence, sections 2 and 4, permits public display, derivatives and redistribution, subject to licence and notice conditions. facts.json reports that the licence copy ships with the package; attribution and applicable change notices must also be preserved."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured zero-pose reach from joint 2 is 523 mm, not directly comparable to FANUC's 692 mm maximum reach. The root-link footprint is 174 × 128 mm versus the listing's 129 mm; the differing measurement definitions prevent a reliable overall comparison."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints J1–J6, matching FANUC's six axes. facts.json reports six moving viewer joints with valid nodes and reversible motion; it does not establish a detailed visual assessment of the animation."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source provides seven visual links for the base and J1–J6; the seven displayed components and the link-separation explode note are consistent with those files. No optional equipment or internal components are claimed in facts.json."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_crx_description/robot",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/robot/crx3ia.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/urdf/crx3ia_urdf_macro.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/package.xml",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx3ia",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx3ia/visual",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "https://www.fanuc.eu/eu-en/product/robot/crx-3ia"
+  ],
+  "summary": "The manufacturer-sourced CRX-3iA model and permissive licence pass the identity and licence gates, although the supplied measurements do not independently establish dimensional agreement."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"FANUC's pinned source names the robot crx3ia and its macro says 'URDF for CRX-3iA'. FANUC's product page identifies CRX-3iA as a 3 kg, 692 mm, six-axis robot, matching the listing.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The CRX-3iA label matches the source macro and referenced crx3ia meshes; no optional equipment is claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned CRX package declares Apache-2.0, the robot macro carries that SPDX identifier, and the repository describes the package as containing both descriptions and visual meshes. The inspected CRX-3iA visual directory contains no separate licence file or exclusion.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The repository's Apache-2.0 licence, sections 2 and 4, permits public display, derivatives and redistribution, subject to licence and notice conditions. facts.json reports that the licence copy ships with the package; attribution and applicable change notices must also be preserved.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The measured zero-pose reach from joint 2 is 523 mm, not directly comparable to FANUC's 692 mm maximum reach. The root-link footprint is 174 × 128 mm versus the listing's 129 mm; the differing measurement definitions prevent a reliable overall comparison.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source macro defines six revolute joints J1–J6, matching FANUC's six axes. facts.json reports six moving viewer joints with valid nodes and reversible motion; it does not establish a detailed visual assessment of the animation.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source provides seven visual links for the base and J1–J6; the seven displayed components and the link-separation explode note are consistent with those files. No optional equipment or internal components are claimed in facts.json.\"}},\"defects\":[],\"sources_checked\":[\"./facts.json\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_crx_description/robot\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/robot/crx3ia.urdf.xacro\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/urdf/crx3ia_urdf_macro.xacro\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/package.xml\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx3ia\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_crx_description/meshes/crx3ia/visual\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt\",\"https://www.fanuc.eu/eu-en/product/robot/crx-3ia\"],\"summary\":\"The manufacturer-sourced CRX-3iA model and permissive licence pass the identity and licence gates, although the supplied measurements do not independently establish dimensional agreement.\"}",
+ "sandbox": true,
+ "listing_sha": "5a8f2734e7d4",
+ "evidence_basis": "582ca7290e15"
+}

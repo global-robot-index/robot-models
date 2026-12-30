@@ -1,0 +1,150 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "625bb5ce2293",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36e40367ffe3TzyyWo44y8NQy",
+ "started": "2026-12-30T22:39:41Z",
+ "seconds": 29,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The flared base, rounded offset arm links, green joint bands and black tool flange match the CRX-3iA in refs/01-photo.jpg; the pose differs."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative lengths and thicknesses of the base, upright link and distal arm are plausible against refs/01-photo.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated arm is present, with no duplicated limbs."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible base, arm shells, wrist and tool flange are present. The reference does not show an attached gripper."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The links and flange meet in the assembled front and perspective views; no component visibly floats or intersects badly."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "The front and perspective views show faceted shading but no severe, repeatable mesh damage."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The white shells, green bands and black base and flange are consistent with refs/01-photo.jpg."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, base, arm, wrist and flange labels correspond sensibly to the coloured regions."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates the links into recognisable pieces near their assembled positions."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded view shows link shells and plain separation faces, not added internal machinery."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base",
+    "same_shape": "yes",
+    "note": "The black flared base and rear projection match the visible form in refs/01-photo.jpg."
+   },
+   {
+    "part": "Body / shoulder housing",
+    "same_shape": "yes",
+    "note": "The rounded white housing above the green base band is consistent with the reference."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "The long, gently tapered link and rounded joint ends match the reference despite the different pose."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The tapered distal link and green band match the reference."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The rounded wrist and black cylindrical flange are consistent with the reference; no gripper is shown there."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The side connector visible in renders/perspective.png is not clearly visible from the reference photo's angle."
+   },
+   {
+    "part": "Covers",
+    "same_shape": "yes",
+    "note": "Rounded joint covers and panel outlines are represented, though some surface detail is simplified."
+   },
+   {
+    "part": "Head, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "These are not applicable to the reference's fixed-base robot arm."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The delivered model visually matches the referenced CRX-3iA arm, with no significant defect evident in the checked views."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The flared base, rounded offset arm links, green joint bands and black tool flange match the CRX-3iA in refs/01-photo.jpg; the pose differs.\"\n    },\n    \"proportions\": {\n      \"result\": \"pass\",\n      \"note\": \"The relative lengths and thicknesses of the base, upright link and distal arm are plausible against refs/01-photo.jpg.\"\n    },\n    \"limb_count\": {\n      \"result\": \"pass\",\n      \"note\": \"One articulated arm is present, with no duplicated limbs.\"\n    },\n    \"completeness\": {\n      \"result\": \"pass\",\n      \"note\": \"The visible base, arm shells, wrist and tool flange are present. The reference does not show an attached gripper.\"\n    },\n    \"attachment\": {\n      \"result\": \"pass\",\n      \"note\": \"The links and flange meet in the assembled front and perspective views; no component visibly floats or intersects badly.\"\n    },\n    \"mesh_quality\": {\n      \"result\": \"pass\",\n      \"note\": \"The front and perspective views show faceted shading but no severe, repeatable mesh damage.\"\n    },\n    \"materials\": {\n      \"result\": \"pass\",\n      \"note\": \"The white shells, green bands and black base and flange are consistent with refs/01-photo.jpg.\"\n    },\n    \"parts_labels\": {\n      \"result\": \"pass\",\n      \"note\": \"In renders/parts.png, base, arm, wrist and flange labels correspond sensibly to the coloured regions.\"\n    },\n    \"exploded_view\": {\n      \"result\": \"pass\",\n      \"note\": \"renders/exploded-perspective.png separates the links into recognisable pieces near their assembled positions.\"\n    },\n    \"no_invented_internals\": {\n      \"result\": \"pass\",\n      \"note\": \"The exploded view shows link shells and plain separation faces, not added internal machinery.\"\n    }\n  },\n  \"parts_check\": [\n    {\n      \"part\": \"Base\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The black flared base and rear projection match the visible form in refs/01-photo.jpg.\"\n    },\n    {\n      \"part\": \"Body / shoulder housing\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The rounded white housing above the green base band is consistent with the reference.\"\n    },\n    {\n      \"part\": \"Upper arm\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The long, gently tapered link and rounded joint ends match the reference despite the different pose.\"\n    },\n    {\n      \"part\": \"Forearm\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The tapered distal link and green band match the reference.\"\n    },\n    {\n      \"part\": \"Wrist and tool flange\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The rounded wrist and black cylindrical flange are consistent with the reference; no gripper is shown there.\"\n    },\n    {\n      \"part\": \"Connectors and ports\",\n      \"same_shape\": \"not_visible\",\n      \"note\": \"The side connector visible in renders/perspective.png is not clearly visible from the reference photo's angle.\"\n    },\n    {\n      \"part\": \"Covers\",\n      \"same_shape\": \"yes\",\n      \"note\": \"Rounded joint covers and panel outlines are represented, though some surface detail is simplified.\"\n    },\n    {\n      \"part\": \"Head, legs and wheels\",\n      \"same_shape\": \"not_visible\",\n      \"note\": \"These are not applicable to the reference's fixed-base robot arm.\"\n    }\n  ],\n  \"defects\": [],\n  \"sources_checked\": [\n    \"renders/front.png\",\n    \"renders/perspective.png\",\n    \"renders/parts.png\",\n    \"renders/exploded-perspective.png\",\n    \"refs/01-photo.jpg\"\n  ],\n  \"summary\": \"The delivered model visually matches the referenced CRX-3iA arm, with no significant defect evident in the checked views.\"\n}",
+ "sandbox": true,
+ "listing_sha": "5a8f2734e7d4",
+ "evidence_basis": "582ca7290e15"
+}

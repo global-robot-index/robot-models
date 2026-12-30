@@ -2660,6 +2660,12 @@ CATALOG += [
     # Exact FANUC robot descriptions. Food/Clean uses the fc file, not the standard arm.
     *[dict(gri=f'fanuc-{g}', cat='cobot' if g.startswith('crx-') else 'industrial-arm',
            src=FANUC_ALL + file, variant=name, author='FANUC (fanuc_description)', origin='maker',
+           limits=([dict(en="FANUC’s engineering model shows the black and red drive housings without the yellow lower-joint cover seen in the product photo.",
+                         zh="发那科工程模型未包含产品照片中的黄色下关节罩，可见黑红色驱动器外壳。")]
+                   if g in ('m-20-12-23d', 'm-20-35-18d') else []),
+           photo_resolution=([dict(part='Lower rotating body and ' + ('joint cover' if g == 'm-20-12-23d' else 'shoulder cover'),
+                                   kind='c', note='Lower-joint cover absent in the manufacturer file; disclosed alongside the view.')]
+                             if g in ('m-20-12-23d', 'm-20-35-18d') else []),
            license='Apache-2.0', license_file='LICENSES/Apache-2.0.txt')
       for g, file, name in (
           ('crx-3ia', 'fanuc_crx_description/robot/crx3ia.urdf.xacro', 'CRX-3iA'),
@@ -2702,7 +2708,13 @@ CATALOG += [
                f'epson_robot_description/models/{model}/urdf/epson_robot.urdf.xacro',
            variant=f'{family} {model}', author='Epson (epson_robot_description)', origin='maker',
            license='Apache-2.0', license_file=['LICENSE', 'NOTICE.txt'],
-           opts=dict(xacro_args=dict(rb_model=model)))
+           limits=([dict(en="The overhead cable is shown as a smooth loop without the ribs of the protective hose.",
+                         zh="顶部线缆以光滑弧线表示，未展示保护套管的波纹。")] if model.startswith('GX4-') else []),
+           photo_resolution=([dict(part=part, kind='c', note='The hose ribs are omitted in the supplied mesh and this is disclosed.')
+                              for part in ('Overhead cable loop', 'Cable arch', 'Cable loop and support')]
+                             if model.startswith('GX4-') else []),
+           opts=dict(xacro_args=dict(rb_model=model),
+                     parts={r'^j[12]_link$': 'arm', r'^j[34]_link$': 'flange'} if family == 'SCARA' else {}))
       for family, models in (
           ('SCARA', ('GX4-C251S', 'GX4-C301S', 'GX4-C351S', 'RS4-C351S', 'RS6-C552S')),
           ('ProSix', ('CX4-A601S', 'CX7-A701S', 'CX7-A901S')),

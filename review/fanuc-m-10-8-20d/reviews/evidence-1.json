@@ -1,0 +1,172 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "13cc0778f196",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36e2f486ffeXkdpIE9uuIZu2j",
+ "started": "2026-12-30T22:40:53Z",
+ "seconds": 50,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/robot/m10_8_20d.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.eu/eu-en/product/robot/m-10id8l",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m10_description/robot",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/urdf/m10_8_20d_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.co.jp/en/product/robot/model/f_r_mini.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/meshes/m10_8_20d",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/meshes/m10_8_20d/visual",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/meshes/m10_8_20d/visual/base.dae",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned FANUC macro explicitly identifies the robot as “M-10/8-20D(M-10iD/8L)”. FANUC Japan lists M-10/8-20D with 8 kg payload, 2032 mm motion range and six axes, matching the listing."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label M-10/8-20D matches the source macro and its model-specific mesh paths; no options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The M-10 package declares Apache-2.0, and the source macro bears an Apache-2.0 SPDX identifier. The repository describes its robot description files and meshes together; the inspected model mesh directory shows no separate licence or mesh exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The repository's Apache-2.0 licence, sections 2 and 4, permits public display, derivatives and redistribution, subject to licence and notice conditions. facts.json identifies the shipped LICENSE as a copy of the source licence; preserve applicable attribution and modification notices."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured 1.594 m is the farthest geometry point from joint 2 in the shipped pose, not the maker's 2.032 m maximum horizontal motion range. No comparable height or base-footprint specification was provided, so scale consistency cannot be established from these measurements alone."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints, J1–J6, matching FANUC's six controlled axes. facts.json reports six moving viewer joints and a reversible-motion check; this supports the displayed joint count, although animation was not independently observed."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source contains base and J1–J6 visual links, consistent with the seven reported components and the base, arm, wrist and flange groups. No options are claimed, and the explode note describes visual link separation rather than internal disassembly."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m10_description/robot",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/meshes/m10_8_20d/visual",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/robot/m10_8_20d.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/urdf/m10_8_20d_urdf_macro.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/package.xml",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "https://www.fanuc.co.jp/en/product/robot/model/f_r_mini.html",
+   "https://www.fanuc.eu/eu-en/product/robot/m-10id8l"
+  ],
+  "summary": "The maker's source matches the listing and is Apache-2.0 licensed; dimensional consistency remains uncertain because the supplied measurements are not directly comparable to the published reach."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned FANUC macro explicitly identifies the robot as “M-10/8-20D(M-10iD/8L)”. FANUC Japan lists M-10/8-20D with 8 kg payload, 2032 mm motion range and six axes, matching the listing.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The label M-10/8-20D matches the source macro and its model-specific mesh paths; no options are claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The M-10 package declares Apache-2.0, and the source macro bears an Apache-2.0 SPDX identifier. The repository describes its robot description files and meshes together; the inspected model mesh directory shows no separate licence or mesh exclusion.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The repository's Apache-2.0 licence, sections 2 and 4, permits public display, derivatives and redistribution, subject to licence and notice conditions. facts.json identifies the shipped LICENSE as a copy of the source licence; preserve applicable attribution and modification notices.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The measured 1.594 m is the farthest geometry point from joint 2 in the shipped pose, not the maker's 2.032 m maximum horizontal motion range. No comparable height or base-footprint specification was provided, so scale consistency cannot be established from these measurements alone.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source macro defines six revolute joints, J1–J6, matching FANUC's six controlled axes. facts.json reports six moving viewer joints and a reversible-motion check; this supports the displayed joint count, although animation was not independently observed.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source contains base and J1–J6 visual links, consistent with the seven reported components and the base, arm, wrist and flange groups. No options are claimed, and the explode note describes visual link separation rather than internal disassembly.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m10_description/robot\",\"https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/meshes/m10_8_20d/visual\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/robot/m10_8_20d.urdf.xacro\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/urdf/m10_8_20d_urdf_macro.xacro\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m10_description/package.xml\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt\",\"https://www.fanuc.co.jp/en/product/robot/model/f_r_mini.html\",\"https://www.fanuc.eu/eu-en/product/robot/m-10id8l\"],\"summary\":\"The maker's source matches the listing and is Apache-2.0 licensed; dimensional consistency remains uncertain because the supplied measurements are not directly comparable to the published reach.\"}",
+ "sandbox": true,
+ "listing_sha": "4706243120d1",
+ "evidence_basis": "441454ecb286"
+}
