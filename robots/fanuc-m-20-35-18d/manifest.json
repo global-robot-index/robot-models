@@ -1,0 +1,480 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "fanuc-m-20-35-18d",
+ "robot": "fanuc-m-20-35-18d",
+ "asset": false,
+ "options": [],
+ "category": "industrial-arm",
+ "variant": "M-20/35-18D",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 7,
+  "faces": 125363,
+  "bytes": 664396
+ },
+ "height_m": 1.598,
+ "size_m": [
+  1.515,
+  0.532,
+  1.598
+ ],
+ "faces": 125363,
+ "bytes": 664396,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts",
+  "joints"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.3325,
+    0.097,
+    -0.034
+   ],
+   "faces": 14394
+  },
+  {
+   "node": "n1",
+   "name": "J1_link",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.0459,
+    0.2332,
+    0.0477
+   ],
+   "c": [
+    -0.2866,
+    0.3302,
+    0.0137
+   ],
+   "faces": 27760
+  },
+  {
+   "node": "n2",
+   "name": "J2_link",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.0451,
+    0.4728,
+    0.119
+   ],
+   "c": [
+    -0.2884,
+    0.8441,
+    0.1665
+   ],
+   "faces": 20037
+  },
+  {
+   "node": "n3",
+   "name": "J3_link",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.1437,
+    0.6877,
+    0.0378
+   ],
+   "c": [
+    -0.0507,
+    1.3619,
+    -0.029
+   ],
+   "faces": 33498
+  },
+  {
+   "node": "n4",
+   "name": "J4_link",
+   "part": "arm",
+   "parent": "n3",
+   "ex": [
+    0.38,
+    0.7541,
+    0.0855
+   ],
+   "c": [
+    0.3563,
+    1.4762,
+    0.0532
+   ],
+   "faces": 9258
+  },
+  {
+   "node": "n5",
+   "name": "J5_link",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    0.624,
+    0.757,
+    0.0312
+   ],
+   "c": [
+    0.6913,
+    1.4802,
+    -0.0213
+   ],
+   "faces": 18188
+  },
+  {
+   "node": "n6",
+   "name": "J6_link",
+   "part": "flange",
+   "parent": "n5",
+   "ex": [
+    0.6736,
+    0.7568,
+    0.0249
+   ],
+   "c": [
+    0.7409,
+    1.48,
+    -0.0277
+   ],
+   "faces": 2228
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.3325,
+    0.097,
+    -0.034
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+   ],
+   "anchor": [
+    -0.2884,
+    0.8441,
+    0.1665
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n5"
+   ],
+   "anchor": [
+    0.6913,
+    1.4802,
+    -0.0213
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  },
+  {
+   "part": "flange",
+   "nodes": [
+    "n6"
+   ],
+   "anchor": [
+    0.7409,
+    1.48,
+    -0.0277
+   ],
+   "fields": [
+    "payload_kg",
+    "reach_mm"
+   ]
+  }
+ ],
+ "joints": [
+  {
+   "name": "J1",
+   "type": "revolute",
+   "origin": [
+    -0.2974,
+    0.425,
+    -0.0278
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "limit": [
+    -3.2289,
+    3.2289
+   ],
+   "depth": 2,
+   "child": "n1",
+   "moves": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J2",
+   "type": "revolute",
+   "origin": [
+    -0.2224,
+    0.425,
+    -0.0278
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "limit": [
+    -1.7453,
+    2.7925
+   ],
+   "depth": 3,
+   "child": "n2",
+   "moves": [
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J3",
+   "type": "revolute",
+   "origin": [
+    -0.2224,
+    1.265,
+    -0.0278
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "limit": [
+    -1.5708,
+    3.8397
+   ],
+   "depth": 4,
+   "child": "n3",
+   "moves": [
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J4",
+   "type": "revolute",
+   "origin": [
+    -0.2224,
+    1.48,
+    -0.0278
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limit": [
+    -3.4907,
+    3.4907
+   ],
+   "depth": 5,
+   "child": "n4",
+   "moves": [
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J5",
+   "type": "revolute",
+   "origin": [
+    0.6676,
+    1.48,
+    -0.0278
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "limit": [
+    -3.1416,
+    3.1416
+   ],
+   "depth": 6,
+   "child": "n5",
+   "moves": [
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "J6",
+   "type": "revolute",
+   "origin": [
+    0.6676,
+    1.48,
+    -0.0278
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limit": [
+    -7.854,
+    7.854
+   ],
+   "depth": 7,
+   "child": "n6",
+   "moves": [
+    "n6"
+   ]
+  }
+ ],
+ "source": "FANUC-CORPORATION/fanuc_description / m20_35_18d",
+ "source_url": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m20_description/robot",
+ "license": "Apache-2.0: Apache License",
+ "provenance": {
+  "repository": "https://github.com/FANUC-CORPORATION/fanuc_description",
+  "commit": "fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+  "file": "fanuc_m20_description/robot/m20_35_18d.urdf.xacro",
+  "format": "xacro",
+  "author": "FANUC (fanuc_description)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-30T22:45:35Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": []
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "FANUC’s engineering model shows the black and red drive housings without the yellow lower-joint cover seen in the product photo.",
+   "zh": "发那科工程模型未包含产品照片中的黄色下关节罩，可见黑红色驱动器外壳。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Lower rotating body and joint housing",
+   "kind": "c",
+   "note": "The maker description omits the outer yellow cover. The exposed lower drive housings are disclosed next to the viewer."
+  },
+  {
+   "part": "Lower-joint cover",
+   "kind": "c",
+   "note": "The maker description omits the outer yellow cover. The exposed lower drive housings are disclosed next to the viewer."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "648 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.598 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

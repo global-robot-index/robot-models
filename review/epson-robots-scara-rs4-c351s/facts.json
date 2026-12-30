@@ -1,0 +1,444 @@
+{
+ "key": "epson-robots-scara-rs4-c351s",
+ "model_version": "9135bed3a1d5",
+ "gri_listing": {
+  "slug": "epson-robots-scara-rs4-c351s",
+  "name": "SCARA RS4-C351S",
+  "maker": "Epson Robots",
+  "maker_website": "https://epson.com/robots",
+  "family": null,
+  "category": "industrial-arm",
+  "page": "https://globalrobotindex.com/en/robots/epson-robots-scara-rs4-c351s",
+  "photo_source_page": "https://epson.com/For-Work/Robots/SCARA/Epson-RS4C-SCARA-Robot/p/RRS-C351SSR8"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "pick-and-place, precision assembly, automotive component assembly, mobile phone and computer part assembly, making medical equipment, medication packaging, lab automation, scientific analysis",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "SCARA (Spider)",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "certifications",
+   "value_text": "CE Mark, KCs Mark, NRTL (TÜV Süd), ISO 10218 (TÜV Süd)",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "DeviceNet, PROFINET, PROFIBUS, CC-Link, EtherNet/IP, EtherCAT, RS-232C, expansion I/O (optional cards)",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "RC800-A",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "cycle_time_s",
+   "value_num": 0.322,
+   "unit": "s",
+   "value_text": "0.322 s (round trip 300 mm horizontal, 25 mm vertical, rated load of 1 kg, boost mode)",
+   "confirmed_twice_on": "https://www.epson.com.cn/products/robots/rs4-c351s"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 4,
+   "unit": "axes",
+   "value_text": "4 axes",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP20",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "J1 ±270°, J2 ±225°, J3 130 mm, J4 ±720°",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "J1 + J2 6237 mm/s, J3 1100 mm/s, J4 2600°/s",
+   "confirmed_twice_on": "https://www.epson.com.cn/products/robots/rs4-c351s"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "ceiling",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 5,
+   "value_max": 40,
+   "unit": "°C",
+   "value_text": "5 to 40 °C",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 1,
+   "unit": "kg",
+   "value_text": "1 kg (rated; maximum 4 kg)",
+   "confirmed_twice_on": "https://www.epson.com.cn/products/robots/rs4-c351s"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 350,
+   "unit": "mm",
+   "value_text": "350 mm (horizontal)",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.01,
+   "unit": "mm",
+   "value_text": "±0.01 mm (horizontal and vertical)",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "motor overload detection, irregular torque detection, dynamic brake, emergency stop switch, low power mode, overheat detection, overspeed detection",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "software",
+   "value_text": "Epson RC+ 8.0, SPEL+ language",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "200–240 V AC, single phase",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "warranty_months",
+   "value_num": 12,
+   "unit": "months",
+   "value_text": "12 months",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 16,
+   "unit": "kg",
+   "value_text": "16 kg",
+   "confirmed_twice_on": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  }
+ ],
+ "asset": {
+  "variant_label": "SCARA RS4-C351S",
+  "options_shown": [],
+  "source_repository": "https://github.com/Epson-Robots/epson-robot-ros2",
+  "commit": "9b3cdb3acf633f61affcb91a473b272950b718b2",
+  "file_in_repository": "epson_robot_description/models/RS4-C351S/urdf/epson_robot.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS4-C351S/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "epson_robot.urdf.xacro",
+   "name_attr": "EPSON_RS4-C351S",
+   "links": [
+    "world",
+    "base_link",
+    "j1_link",
+    "j2_link",
+    "j3_link",
+    "j4_link"
+   ],
+   "joints": [
+    "base_joint (fixed)",
+    "j1_joint (revolute)",
+    "j2_joint (revolute)",
+    "j3_joint (prismatic)",
+    "j4_joint (revolute)"
+   ],
+   "xacro_arguments_used": {
+    "rb_model": "RS4-C351S"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": []
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Work\n[...]\n== NOTICE.txt ==\n\n﻿                    OPEN SOURCE SOFTWARE LICENSE\n\nA-1) This product includes open source software programs listed in Section B) according to the license terms of each open source software program.\nA-2) We provide the source code of several open source software programs, such as GPL Programs and LGPL Programs (each is defined in Section B) according to the license terms of each open source software program until five (5) years after the discontinuation of the products. If you desire to receive the source code above, please contact Epson's customer support of your region. You shall comply with the license terms of each open source software program.\nA-3) We provide the binary code of several open source software programs, such as Artistic-1.0 Programs (each is defined in Section B) according to the license terms of each open source software program until five (5) years after the discontinuation of the products. If you desire to receive the binary code above, please contact Epson's customer support of your region. You shall comply with the license terms of each open source software program.\n\nB) The list of open source software programs which this product includes are as follows.\n\n\n[...]\n======================================================================\nApache License 2.0\n\n  <ros2_controllers 4.41.0>\n    \n\n-----\n\nApache License\nVersion 2.0, January 2004\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\n\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\n\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\n\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\n\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\n\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\n\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\n\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\n\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity auth\n[...]\n======================================================================\n\n2026-09-11T09:35:48+09:00 0002 00 C29E1D90\n",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts",
+   "joints"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 2
+   },
+   {
+    "part": "flange",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": []
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/epson-robots-scara-rs4-c351s-bb1128264ca6eae677681b5dcd6101590c04ffe9a70a7ae2e2e4004918ed5331.png",
+   "page": "https://epson.com/For-Work/Robots/SCARA/Epson-RS4C-SCARA-Robot/p/RRS-C351SSR8",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=ea431a93dcbcc23b3a18430cb1f73462722560de&vid=ea431a93dcbcc23b3a18430cb1f73462722560de&prid=1200Wx1200H&clid=SAPDAM&prclid=banner&assetDescr=RS4C_RS4-C351S_SCARA_Product_01_690x460%402x",
+   "page": "https://epson.com/For-Work/Robots/SCARA/Epson-RS4C-SCARA-Robot/p/RRS-C351SSR8",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=7366a286279008b798aac6995d344343b3943c77&vid=7366a286279008b798aac6995d344343b3943c77&prid=1200Wx1200H&clid=SAPDAM&prclid=banner&assetDescr=RS4C_RS4-C351S_SCARA_Product_02_690x460%402x",
+   "page": "https://epson.com/For-Work/Robots/SCARA/Epson-RS4C-SCARA-Robot/p/RRS-C351SSR8",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/epson-robots-scara-rs4-c351s/0b277b51290a53fe2b821112191f69f3e2ac8faeb2b9aad9e4f2285d28dcbb55.webp",
+   "page": "https://epson.com/For-Work/Robots/SCARA/Epson-RS4C-SCARA-Robot/p/RRS-C351SSR8",
+   "note": "photo from GRI's media library (Epson Robots); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 0.678,
+  "overall_extent_m": [
+   0.333,
+   0.206
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 4,
+  "components": 4,
+  "joint_types": [
+   "prismatic",
+   "revolute"
+  ],
+  "base_footprint_m": [
+   0.175,
+   0.206
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)",
+  "reach_from_joint2_m": 0.42,
+  "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "4 nodes in GLB, 4 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "207 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.678 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "212796 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "4 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "2 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.333 x 0.678 x 0.206 m vs manifest h 0.678"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "39999 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "4 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "4/4 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.53 m from centre (size 0.68 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "joints-valid",
+    "ok": true,
+    "level": "block",
+    "detail": "4 moving joints; unknown nodes 0"
+   },
+   {
+    "id": "joint-motion-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece while moving 0.26 m"
+   },
+   {
+    "id": "joints-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "1.1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 39999,
+   "verts": 20052,
+   "meshes": 4,
+   "bytes": 212796,
+   "size": [
+    0.3327038586139679,
+    0.6779875755310059,
+    0.20601139962673187
+   ],
+   "minY": -0.2808367141438097,
+   "gpuMB": 1.1
+  }
+ }
+}

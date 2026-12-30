@@ -1,7 +1,7 @@
 # Fanuc M-10/16-11D 3D model
 
 **Model shown:** M-10/16-11D  
-Specs, photos and sources: [Fanuc M-10/16-11D on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-m-10-16-11d).  
+Interactive 3D, specs and sources: [Fanuc M-10/16-11D on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-m-10-16-11d#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-m-10-16-11d) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -25,7 +25,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =fanuc-m-10-16-11d`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/fanuc-m-10-16-11d--4354c2b1792c.glb) (version `4354c2b1792c`), or rebuild it with `python -m gri_models.build =fanuc-m-10-16-11d`.
 - Size: 1.191 m tall, 106272 triangles, 522 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/fanuc-m-10-16-11d/`](../../review/fanuc-m-10-16-11d/).

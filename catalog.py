@@ -2663,8 +2663,9 @@ CATALOG += [
            limits=([dict(en="FANUC’s engineering model shows the black and red drive housings without the yellow lower-joint cover seen in the product photo.",
                          zh="发那科工程模型未包含产品照片中的黄色下关节罩，可见黑红色驱动器外壳。")]
                    if g in ('m-20-12-23d', 'm-20-35-18d') else []),
-           photo_resolution=([dict(part='Lower rotating body and ' + ('joint cover' if g == 'm-20-12-23d' else 'shoulder cover'),
-                                   kind='c', note='Lower-joint cover absent in the manufacturer file; disclosed alongside the view.')]
+           photo_resolution=([dict(part=part, kind='c', note='The maker description omits the outer yellow cover. The exposed lower drive housings are disclosed next to the viewer.')
+                              for part in (['Lower joint and cover'] if g == 'm-20-12-23d' else
+                                           ['Lower rotating body and joint housing', 'Lower-joint cover'])]
                              if g in ('m-20-12-23d', 'm-20-35-18d') else []),
            license='Apache-2.0', license_file='LICENSES/Apache-2.0.txt')
       for g, file, name in (

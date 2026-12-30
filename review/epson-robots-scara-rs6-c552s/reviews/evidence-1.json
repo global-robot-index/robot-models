@@ -1,0 +1,135 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "1958284d04af",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36da69bfffeI7jEiTXJcm2pOZ",
+ "started": "2026-12-30T22:50:12Z",
+ "seconds": 47,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/RS6-C552S/urdf/epson_robot.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs6-c552s-rc800-a-rc%2B8/p/57167",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS6-C552S/urdf",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS6-C552S/urdf)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/SCARA/epson_robot_property.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/contents/epson_robot_description/models/RS6-C552S?ref=9b3cdb3acf633f61affcb91a473b272950b718b2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/git/trees/9b3cdb3acf633f61affcb91a473b272950b718b2?recursive=1",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned source names the robot EPSON_RS6-C552S, matching Epson’s RS6-C552S product and the GRI listing. Epson specifies a 550 mm, maximum 6 kg SCARA; the source has two 275 mm horizontal joint offsets."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label SCARA RS6-C552S matches the source robot name and model folder; no optional equipment is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository contains the model’s description and meshes under its Apache-2.0 root licence. The repository tree shows no separate licence in the model or mesh folders."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivative works and distribution in source or object form; section 4 requires licence and notice preservation and change notices. The package-LICENSE.txt contains the licence and repository NOTICE."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The source’s two 275 mm horizontal offsets are consistent with Epson’s 550 mm reach. The measured 491 mm from joint 2 is a geometry extent in the folded shipped pose, not the rated reach; no directly comparable height or footprint specification was supplied."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "Epson specifies four axes; the source defines three revolute joints and one prismatic joint. The supplied viewer checks report four moving joints and reversible motion; they do not independently establish the visual accuracy of every animated pose."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The reported base, arm and flange groups correspond to the source’s links; the explode note describes visual separation rather than internal disassembly, and no optional equipment is claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS6-C552S/urdf (fetch failed)",
+   "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/contents/epson_robot_description/models/RS6-C552S?ref=9b3cdb3acf633f61affcb91a473b272950b718b2",
+   "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/git/trees/9b3cdb3acf633f61affcb91a473b272950b718b2?recursive=1",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/RS6-C552S/urdf/epson_robot.urdf.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/SCARA/epson_robot_property.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE",
+   "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs6-c552s-rc800-a-rc%2B8/p/57167"
+  ],
+  "summary": "The pinned Epson model matches the listing, its four-axis description and reach, and the repository licence permits the proposed use subject to its notice requirements."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned source names the robot EPSON_RS6-C552S, matching Epson’s RS6-C552S product and the GRI listing. Epson specifies a 550 mm, maximum 6 kg SCARA; the source has two 275 mm horizontal joint offsets.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The label SCARA RS6-C552S matches the source robot name and model folder; no optional equipment is claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository contains the model’s description and meshes under its Apache-2.0 root licence. The repository tree shows no separate licence in the model or mesh folders.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"Apache-2.0 section 2 permits public display, derivative works and distribution in source or object form; section 4 requires licence and notice preservation and change notices. The package-LICENSE.txt contains the licence and repository NOTICE.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The source’s two 275 mm horizontal offsets are consistent with Epson’s 550 mm reach. The measured 491 mm from joint 2 is a geometry extent in the folded shipped pose, not the rated reach; no directly comparable height or footprint specification was supplied.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"Epson specifies four axes; the source defines three revolute joints and one prismatic joint. The supplied viewer checks report four moving joints and reversible motion; they do not independently establish the visual accuracy of every animated pose.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The reported base, arm and flange groups correspond to the source’s links; the explode note describes visual separation rather than internal disassembly, and no optional equipment is claimed.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"package-LICENSE.txt\",\"https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS6-C552S/urdf (fetch failed)\",\"https://api.github.com/repos/Epson-Robots/epson-robot-ros2/contents/epson_robot_description/models/RS6-C552S?ref=9b3cdb3acf633f61affcb91a473b272950b718b2\",\"https://api.github.com/repos/Epson-Robots/epson-robot-ros2/git/trees/9b3cdb3acf633f61affcb91a473b272950b718b2?recursive=1\",\"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/RS6-C552S/urdf/epson_robot.urdf.xacro\",\"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/SCARA/epson_robot_property.xacro\",\"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE\",\"https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs6-c552s-rc800-a-rc%2B8/p/57167\"],\"summary\":\"The pinned Epson model matches the listing, its four-axis description and reach, and the repository licence permits the proposed use subject to its notice requirements.\"}",
+ "sandbox": true,
+ "listing_sha": "cc79703155df",
+ "evidence_basis": "dd4986575a20"
+}

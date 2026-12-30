@@ -1,0 +1,181 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "e8ceb54a1702",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36db0ae6ffeEBKJJZB6D3tpc8",
+ "started": "2026-12-30T22:49:31Z",
+ "seconds": 66,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/robot/lrmate25_19a.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/catalog-0.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.eu/eu-en/product/robot/m-20ib25",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/urdf/lrmate25_19a_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/FANUC-CORPORATION/fanuc_description/contents/fanuc_lrmate_description?ref=fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/FANUC-CORPORATION/fanuc_description/git/trees/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2?recursive=1",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned FANUC macro explicitly identifies the robot as “LR Mate/25-19A (M-20iB/25)”; the listing uses the first name. The FANUC catalogue image identifies the LR Mate/25-19A as a 25 kg, 1853 mm-reach, six-axis model, consistent with the listing."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source macro names LR Mate/25-19A, matching the variant label. It references the corresponding lrmate25_19a meshes and does not specify an optional tool."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned package.xml declares Apache-2.0, the macro carries the same SPDX identifier, and the repository README describes the repository as containing robot descriptions and meshes. No separate restrictive mesh licence was identified in the repository tree."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form, including commercial use; section 4 requires licence and applicable notice preservation. facts.json states that the package ships a copy of the licence."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The catalogue specifies 1853 mm maximum reach. The reported 1434 mm measurement is from joint 2 to the farthest geometry in the shipped pose, not the same maximum-reach measurement. No directly comparable height or base-footprint specification is established."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints J1–J6, matching the catalogue's six controlled axes. facts.json reports six moving viewer joints and successful joint-validity and reversibility checks. The actual animation was not independently viewed."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The reported base, arm, wrist and flange groups are consistent with the source's base and J1–J6 visual links. No optional equipment is claimed, and the explode note explicitly says link separation is not a disassembly procedure."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "refs/catalog-0.jpg",
+   "refs/01-photo.jpg",
+   "refs/02-maker.jpg",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot (fetch failed)",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/robot/lrmate25_19a.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/urdf/lrmate25_19a_urdf_macro.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/package.xml",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "https://api.github.com/repos/FANUC-CORPORATION/fanuc_description/contents/fanuc_lrmate_description?ref=fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "https://api.github.com/repos/FANUC-CORPORATION/fanuc_description/git/trees/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2?recursive=1",
+   "https://www.fanuc.eu/eu-en/product/robot/m-20ib25"
+  ],
+  "summary": "The maker's source identifies the listed variant and supplies an Apache-2.0-licensed six-axis model, although the available measurements do not independently verify maximum reach."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned FANUC macro explicitly identifies the robot as “LR Mate/25-19A (M-20iB/25)”; the listing uses the first name. The FANUC catalogue image identifies the LR Mate/25-19A as a 25 kg, 1853 mm-reach, six-axis model, consistent with the listing.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The source macro names LR Mate/25-19A, matching the variant label. It references the corresponding lrmate25_19a meshes and does not specify an optional tool.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned package.xml declares Apache-2.0, the macro carries the same SPDX identifier, and the repository README describes the repository as containing robot descriptions and meshes. No separate restrictive mesh licence was identified in the repository tree.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form, including commercial use; section 4 requires licence and applicable notice preservation. facts.json states that the package ships a copy of the licence.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The catalogue specifies 1853 mm maximum reach. The reported 1434 mm measurement is from joint 2 to the farthest geometry in the shipped pose, not the same maximum-reach measurement. No directly comparable height or base-footprint specification is established.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source macro defines six revolute joints J1–J6, matching the catalogue's six controlled axes. facts.json reports six moving viewer joints and successful joint-validity and reversibility checks. The actual animation was not independently viewed.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The reported base, arm, wrist and flange groups are consistent with the source's base and J1–J6 visual links. No optional equipment is claimed, and the explode note explicitly says link separation is not a disassembly procedure.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"refs/catalog-0.jpg\",\n    \"refs/01-photo.jpg\",\n    \"refs/02-maker.jpg\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot (fetch failed)\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/robot/lrmate25_19a.urdf.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/urdf/lrmate25_19a_urdf_macro.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/package.xml\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt\",\n    \"https://api.github.com/repos/FANUC-CORPORATION/fanuc_description/contents/fanuc_lrmate_description?ref=fb40c9803a826ba68c7c8e28ba904a25efa7fcd2\",\n    \"https://api.github.com/repos/FANUC-CORPORATION/fanuc_description/git/trees/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2?recursive=1\",\n    \"https://www.fanuc.eu/eu-en/product/robot/m-20ib25\"\n  ],\n  \"summary\": \"The maker's source identifies the listed variant and supplies an Apache-2.0-licensed six-axis model, although the available measurements do not independently verify maximum reach.\"\n}",
+ "sandbox": true,
+ "listing_sha": "84a4f1ee2c19",
+ "evidence_basis": "0dd413f3fc29"
+}

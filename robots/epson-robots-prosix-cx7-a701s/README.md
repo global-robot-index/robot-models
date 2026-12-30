@@ -1,7 +1,7 @@
 # Epson Robots ProSix CX7-A701S 3D model
 
 **Model shown:** ProSix CX7-A701S  
-Specs, photos and sources: [Epson Robots ProSix CX7-A701S on Global Robot Index](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx7-a701s).  
+Interactive 3D, specs and sources: [Epson Robots ProSix CX7-A701S on Global Robot Index](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx7-a701s#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/epson-robots-prosix-cx7-a701s) · [all Epson Robots robots](https://globalrobotindex.com/en/companies/epson-robots) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -25,7 +25,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =epson-robots-prosix-cx7-a701s`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/epson-robots-prosix-cx7-a701s--08e62c091e90.glb) (version `08e62c091e90`), or rebuild it with `python -m gri_models.build =epson-robots-prosix-cx7-a701s`.
 - Size: 0.712 m tall, 69999 triangles, 361 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/epson-robots-prosix-cx7-a701s/`](../../review/epson-robots-prosix-cx7-a701s/).

@@ -1,7 +1,7 @@
 # Epson Robots ProSix CX4-A601S 3D model
 
 **Model shown:** ProSix CX4-A601S  
-Specs, photos and sources: [Epson Robots ProSix CX4-A601S on Global Robot Index](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx4-a601s).  
+Interactive 3D, specs and sources: [Epson Robots ProSix CX4-A601S on Global Robot Index](https://globalrobotindex.com/en/robots/epson-robots-prosix-cx4-a601s#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/epson-robots-prosix-cx4-a601s) · [all Epson Robots robots](https://globalrobotindex.com/en/companies/epson-robots) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -25,7 +25,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =epson-robots-prosix-cx4-a601s`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/epson-robots-prosix-cx4-a601s--752434a390f5.glb) (version `752434a390f5`), or rebuild it with `python -m gri_models.build =epson-robots-prosix-cx4-a601s`.
 - Size: 0.662 m tall, 69999 triangles, 361 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/epson-robots-prosix-cx4-a601s/`](../../review/epson-robots-prosix-cx4-a601s/).

@@ -1,0 +1,149 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "9135bed3a1d5",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36db226fffepq9CzTq1gpG8Bz",
+ "started": "2026-12-30T22:49:26Z",
+ "seconds": 56,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/RS4-C351S/urdf/epson_robot.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS4-C351S/urdf",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS4-C351S/urdf)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS4-C351S",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS4-C351S)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/SCARA/epson_robot_property.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/contents/epson_robot_description/models/RS4-C351S?ref=9b3cdb3acf633f61affcb91a473b272950b718b2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/contents/epson_robot_description/models/RS4-C351S/meshes?ref=9b3cdb3acf633f61affcb91a473b272950b718b2",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned xacro names the robot EPSON_RS4-C351S, matching the GRI listing and Epson's RS4-C351S product page. Epson specifies a 350 mm, four-axis SCARA."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label SCARA RS4-C351S matches the source robot name; no optional equipment is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root Apache-2.0 licence. The model's mesh directory contains the referenced STL files and no separate licence file; no mesh exclusion was found in the examined sources."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display and distribution of derivative works; section 4 requires licence and applicable notice preservation and change notices. The package LICENSE includes the licence and NOTICE text."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "Epson specifies 350 mm horizontal reach. The reported 420 mm measurement is to the farthest geometry point from joint 2 in the shipped pose, not the specified operating reach, so it is not directly comparable. No comparable height or footprint specification was established."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "Epson specifies four axes; the source has three revolute joints and one prismatic joint. The package reports four moving joints and enabled joint mode, consistent with that count; the evidence does not independently establish detailed animation fidelity."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The listed base, two arm components and flange are consistent with the source link structure. The explode note describes visual link separation, not internal disassembly, and no optional equipment is claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS4-C351S/urdf (fetch failed)",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/RS4-C351S/urdf/epson_robot.urdf.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/SCARA/epson_robot_property.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE",
+   "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/contents/epson_robot_description/models/RS4-C351S?ref=9b3cdb3acf633f61affcb91a473b272950b718b2",
+   "https://api.github.com/repos/Epson-Robots/epson-robot-ros2/contents/epson_robot_description/models/RS4-C351S/meshes?ref=9b3cdb3acf633f61affcb91a473b272950b718b2",
+   "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173"
+  ],
+  "summary": "The source matches Epson's RS4-C351S and its licence permits the intended use, though the supplied measurements do not independently verify the published reach."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned xacro names the robot EPSON_RS4-C351S, matching the GRI listing and Epson's RS4-C351S product page. Epson specifies a 350 mm, four-axis SCARA.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The label SCARA RS4-C351S matches the source robot name; no optional equipment is claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository has a root Apache-2.0 licence. The model's mesh directory contains the referenced STL files and no separate licence file; no mesh exclusion was found in the examined sources.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"Apache-2.0 section 2 permits public display and distribution of derivative works; section 4 requires licence and applicable notice preservation and change notices. The package LICENSE includes the licence and NOTICE text.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"Epson specifies 350 mm horizontal reach. The reported 420 mm measurement is to the farthest geometry point from joint 2 in the shipped pose, not the specified operating reach, so it is not directly comparable. No comparable height or footprint specification was established.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"Epson specifies four axes; the source has three revolute joints and one prismatic joint. The package reports four moving joints and enabled joint mode, consistent with that count; the evidence does not independently establish detailed animation fidelity.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The listed base, two arm components and flange are consistent with the source link structure. The explode note describes visual link separation, not internal disassembly, and no optional equipment is claimed.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/RS4-C351S/urdf (fetch failed)\",\n    \"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/RS4-C351S/urdf/epson_robot.urdf.xacro\",\n    \"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/SCARA/epson_robot_property.xacro\",\n    \"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE\",\n    \"https://api.github.com/repos/Epson-Robots/epson-robot-ros2/contents/epson_robot_description/models/RS4-C351S?ref=9b3cdb3acf633f61affcb91a473b272950b718b2\",\n    \"https://api.github.com/repos/Epson-Robots/epson-robot-ros2/contents/epson_robot_description/models/RS4-C351S/meshes?ref=9b3cdb3acf633f61affcb91a473b272950b718b2\",\n    \"https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-rs4-c351s-rc800-a-rc%2B8/p/57173\"\n  ],\n  \"summary\": \"The source matches Epson's RS4-C351S and its licence permits the intended use, though the supplied measurements do not independently verify the published reach.\"\n}",
+ "sandbox": true,
+ "listing_sha": "5e6b42506f27",
+ "evidence_basis": "1695027edc26"
+}
