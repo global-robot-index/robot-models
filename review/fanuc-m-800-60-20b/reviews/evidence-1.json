@@ -1,0 +1,174 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "0c133d05ba98",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36d2107bffep80zadVY0gQ7D0",
+ "started": "2026-12-30T22:59:20Z",
+ "seconds": 53,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a82/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a82/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a82/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/robot",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m800_description/robot/m800_60_20b.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.eu/eu-en/product/robot/m-80060-20b",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m800_description/urdf/m800_60_20b_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m800_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/LICENSES",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/meshes/m800_60_20b/visual",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/meshes/m800_60_20b",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "FANUC’s source macro identifies the robot as M800/60-20B, and the product page identifies M-800/60-20B with 60 kg payload and 2040 mm reach."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label matches the source robot name m800_60_20b; no options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The M-800 package declares Apache-2.0, and the source macro references the matching package’s visual meshes. The repository describes its contents as robot descriptions and meshes; no separate restriction was found in the checked mesh directories."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form; section 4 sets licence-copy and notice conditions. The packet reports that the source licence copy ships in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured root-link envelope is 915 × 536 mm versus the listed 678 × 536 mm footprint, but the root-link envelope may include projections beyond the mounting footprint. The 1.541 m zero-pose distance from joint 2 is not directly comparable to the maker’s 2.040 m maximum reach."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The maker specifies six axes; the source macro defines six revolute joints. The packet reports six moving joints in the enabled joint mode, with valid nodes and reversible motion."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source provides a base and six visual joint links, consistent with the seven reported components. The explode note describes link separation rather than disassembly, and no optional equipment or internal hardware is claimed."
+   }
+  },
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The 915 mm root-link envelope exceeds the listed 678 mm footprint by about 35%; the evidence does not establish whether the measurements use the same boundaries.",
+    "where": "facts.json: measured.base_footprint_m and gri_specs.footprint",
+    "fix_hint": "Check the mounting footprint against the maker’s dimension drawing and distinguish it from the full base-link envelope."
+   }
+  ],
+  "sources_checked": [
+   "facts.json",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/robot",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a82/README.md",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/LICENSES",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m800_description/robot/m800_60_20b.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m800_description/urdf/m800_60_20b_urdf_macro.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m800_description/package.xml",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/meshes",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/meshes/m800_60_20b",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/meshes/m800_60_20b/visual",
+   "https://www.fanuc.eu/eu-en/product/robot/m-80060-20b"
+  ],
+  "summary": "The source identity, licence and six-axis model support publication, although the footprint measurement needs clarification."
+ },
+ "raw": " \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"FANUC’s source macro identifies the robot as M800/60-20B, and the product page identifies M-800/60-20B with 60 kg payload and 2040 mm reach.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The label matches the source robot name m800_60_20b; no options are claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The M-800 package declares Apache-2.0, and the source macro references the matching package’s visual meshes. The repository describes its contents as robot descriptions and meshes; no separate restriction was found in the checked mesh directories.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form; section 4 sets licence-copy and notice conditions. The packet reports that the source licence copy ships in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The measured root-link envelope is 915 × 536 mm versus the listed 678 × 536 mm footprint, but the root-link envelope may include projections beyond the mounting footprint. The 1.541 m zero-pose distance from joint 2 is not directly comparable to the maker’s 2.040 m maximum reach.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker specifies six axes; the source macro defines six revolute joints. The packet reports six moving joints in the enabled joint mode, with valid nodes and reversible motion.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The source provides a base and six visual joint links, consistent with the seven reported components. The explode note describes link separation rather than disassembly, and no optional equipment or internal hardware is claimed.\"\n    }\n  },\n  \"defects\": [\n    {\n      \"severity\": \"minor\",\n      \"issue\": \"The 915 mm root-link envelope exceeds the listed 678 mm footprint by about 35%; the evidence does not establish whether the measurements use the same boundaries.\",\n      \"where\": \"facts.json: measured.base_footprint_m and gri_specs.footprint\",\n      \"fix_hint\": \"Check the mounting footprint against the maker’s dimension drawing and distinguish it from the full base-link envelope.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/robot\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a82/README.md\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/LICENSES\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m800_description/robot/m800_60_20b.urdf.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m800_description/urdf/m800_60_20b_urdf_macro.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m800_description/package.xml\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/meshes\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/meshes/m800_60_20b\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_m800_description/meshes/m800_60_20b/visual\",\n    \"https://www.fanuc.eu/eu-en/product/robot/m-80060-20b\"\n  ],\n  \"summary\": \"The source identity, licence and six-axis model support publication, although the footprint measurement needs clarification.\"\n}",
+ "sandbox": true,
+ "listing_sha": "2c6c3ccef494",
+ "evidence_basis": "f9246b5c96ff"
+}

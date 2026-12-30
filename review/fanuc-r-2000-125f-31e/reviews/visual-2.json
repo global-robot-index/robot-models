@@ -1,0 +1,165 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "4024772b08f6",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36d13e7bffes4kTCMjB978iMZ",
+ "started": "2026-12-30T23:00:13Z",
+ "seconds": 33,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/right.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The curved main arm, long tapered forearm, wrist and shoulder housings match the family shown in refs/01-photo.jpg; the pose differs."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative lengths of the curved main arm and forearm, and the wrist and base proportions, are plausible against refs/01-photo.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated industrial arm is present, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The major exterior assemblies and tool flange are present. The two missing oval openings are disclosed to visitors; their presence in the source model cannot be independently checked from the supplied images."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The principal links, wrist and flange are attached in the assembled front and perspective views."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "Yellow covers and dark base and fittings are consistent with the reference; faceting is acceptable for this engineering model."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, base, arm, wrist and flange correspond sensibly to their coloured groups."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognisable links along the assembly without sending pieces to unrelated locations."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The visible pieces look like exterior links and fittings rather than added internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting feet",
+    "same_shape": "yes",
+    "note": "The dark, broad mounting base has a similar overall form to refs/01-photo.jpg; fine details are difficult to see in the shaded render."
+   },
+   {
+    "part": "Lower rotating body and shoulder",
+    "same_shape": "yes",
+    "note": "The yellow yoke and side-mounted motor housings have the same general arrangement as the photo."
+   },
+   {
+    "part": "Curved main arm",
+    "same_shape": "no",
+    "note": "The photo shows two oval side openings; the corresponding cover in renders/perspective.png and renders/right.png is solid. The omission is disclosed to visitors."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The long tapered forearm and larger elbow-end housing match the reference in general shape."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The compact articulated wrist and dark circular flange correspond to the reference; orientation differs with pose."
+   },
+   {
+    "part": "Connectors, ports and cables",
+    "same_shape": "yes",
+    "note": "Visible motor fittings and cable routing have a similar overall arrangement, though small port details cannot be verified from this angle."
+   },
+   {
+    "part": "Covers",
+    "same_shape": "no",
+    "note": "The main-arm side cover lacks the two oval openings visible in refs/01-photo.jpg; other major cover shapes are broadly similar."
+   },
+   {
+    "part": "Head, gripper, wheels and tracks",
+    "same_shape": "not_visible",
+    "note": "These are not visible on the pictured industrial arm; the reference shows a bare tool flange."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "Two oval openings visible on the main-arm side in the reference are absent from the rendered cover. This difference is disclosed; the supplied images do not independently establish whether the omission also exists in the source model.",
+    "where": "renders/perspective.png and renders/right.png compared with refs/01-photo.jpg",
+    "fix_hint": "Retain the visitor limitation, or restore the openings if supported by the source geometry."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "renders/right.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model visually matches the referenced robot family, with the missing main-arm openings disclosed as a limitation."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The curved main arm, long tapered forearm, wrist and shoulder housings match the family shown in refs/01-photo.jpg; the pose differs.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative lengths of the curved main arm and forearm, and the wrist and base proportions, are plausible against refs/01-photo.jpg.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated industrial arm is present, with no duplicated limb.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The major exterior assemblies and tool flange are present. The two missing oval openings are disclosed to visitors; their presence in the source model cannot be independently checked from the supplied images.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The principal links, wrist and flange are attached in the assembled front and perspective views.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"Yellow covers and dark base and fittings are consistent with the reference; faceting is acceptable for this engineering model.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, base, arm, wrist and flange correspond sensibly to their coloured groups.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates recognisable links along the assembly without sending pieces to unrelated locations.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The visible pieces look like exterior links and fittings rather than added internal hardware.\"}},\"parts_check\":[{\"part\":\"Base and mounting feet\",\"same_shape\":\"yes\",\"note\":\"The dark, broad mounting base has a similar overall form to refs/01-photo.jpg; fine details are difficult to see in the shaded render.\"},{\"part\":\"Lower rotating body and shoulder\",\"same_shape\":\"yes\",\"note\":\"The yellow yoke and side-mounted motor housings have the same general arrangement as the photo.\"},{\"part\":\"Curved main arm\",\"same_shape\":\"no\",\"note\":\"The photo shows two oval side openings; the corresponding cover in renders/perspective.png and renders/right.png is solid. The omission is disclosed to visitors.\"},{\"part\":\"Forearm\",\"same_shape\":\"yes\",\"note\":\"The long tapered forearm and larger elbow-end housing match the reference in general shape.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"The compact articulated wrist and dark circular flange correspond to the reference; orientation differs with pose.\"},{\"part\":\"Connectors, ports and cables\",\"same_shape\":\"yes\",\"note\":\"Visible motor fittings and cable routing have a similar overall arrangement, though small port details cannot be verified from this angle.\"},{\"part\":\"Covers\",\"same_shape\":\"no\",\"note\":\"The main-arm side cover lacks the two oval openings visible in refs/01-photo.jpg; other major cover shapes are broadly similar.\"},{\"part\":\"Head, gripper, wheels and tracks\",\"same_shape\":\"not_visible\",\"note\":\"These are not visible on the pictured industrial arm; the reference shows a bare tool flange.\"}],\"defects\":[{\"severity\":\"minor\",\"issue\":\"Two oval openings visible on the main-arm side in the reference are absent from the rendered cover. This difference is disclosed; the supplied images do not independently establish whether the omission also exists in the source model.\",\"where\":\"renders/perspective.png and renders/right.png compared with refs/01-photo.jpg\",\"fix_hint\":\"Retain the visitor limitation, or restore the openings if supported by the source geometry.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"renders/right.png\",\"refs/01-photo.jpg\"],\"summary\":\"The model visually matches the referenced robot family, with the missing main-arm openings disclosed as a limitation.\"}",
+ "sandbox": true,
+ "listing_sha": "42589cf5b4dc",
+ "evidence_basis": "bbb56bfda451"
+}

@@ -2037,6 +2037,26 @@ DOOSAN = 'git:https://github.com/DoosanRobotics/doosan-robot2@243af5d1a071f03081
 TM = 'git:https://github.com/TechmanRobotInc/tmr_ros2@c40bfc0d296337311f311c837861fd6318b00407:tm_description/urdf/'
 DOBOT = 'git:https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4@7807ef8fb31e8f86a76cd474a4a9cddffef6eca9:dobot_rviz/urdf/'
 FANUC_ALL = 'git:https://github.com/FANUC-CORPORATION/fanuc_description@fb40c9803a826ba68c7c8e28ba904a25efa7fcd2:'
+FANUC_DETAILS = {
+    'm-710id-50m': ('Main-arm access cover',
+                    'The circular access cover on the main arm is not shown.',
+                    '模型未展示主臂上的圆形检修盖。'),
+    'm-800-60-20b': ('Connectors and external cabling',
+                    'The shoulder and elbow motors are shown without most external cable bundles and connectors.',
+                    '肩部和肘部电机的大部分外部线束及接头未展示。'),
+    'r-1000ia-80f': ('connectors and ports',
+                     'The elbow panel shows two connectors rather than the three in the product photo.',
+                     '模型肘部面板显示两个接头，产品照片中为三个。'),
+    'r-2000-125f-31e': ('Curved main arm',
+                        'The two oval openings on the side of the main arm are not shown.',
+                        '模型未展示主臂侧面的两个椭圆形开口。'),
+    'r-2000id-100fh': ('Lower pivot cable and connectors',
+                       'The cable loop at the lower pivot is shortened and connector details are simplified.',
+                       '下部转轴处的线缆环已缩短，接头细节已简化。'),
+    'r-2000id-210fh': ('Connectors and cable bundles',
+                       'The cable bundles and connectors at the upper and lower joints and base are simplified or omitted.',
+                       '上下关节和底座处的线束和接头已简化或省略。'),
+}
 FANUC = FANUC_ALL + 'fanuc_crx_description/robot/'
 ROKAE = 'git:https://github.com/RokaeRobot/rokae_ros2@d6a508c38513d4c39b2f10f14275d0e26df7fb43:rokae_description/urdf/'
 KUKA = 'git:https://github.com/kuka-ros/kuka_robot_descriptions@5ddbc41ce8726fd680bcc19562d78bcabfbdf96d:'
@@ -2662,11 +2682,15 @@ CATALOG += [
            src=FANUC_ALL + file, variant=name, author='FANUC (fanuc_description)', origin='maker',
            limits=([dict(en="FANUC’s engineering model shows the black and red drive housings without the yellow lower-joint cover seen in the product photo.",
                          zh="发那科工程模型未包含产品照片中的黄色下关节罩，可见黑红色驱动器外壳。")]
-                   if g in ('m-20-12-23d', 'm-20-35-18d') else []),
+                   if g in ('m-20-12-23d', 'm-20-35-18d') else
+                   [dict(en=FANUC_DETAILS[g][1], zh=FANUC_DETAILS[g][2])] if g in FANUC_DETAILS else []),
            photo_resolution=([dict(part=part, kind='c', note='The maker description omits the outer yellow cover. The exposed lower drive housings are disclosed next to the viewer.')
                               for part in (['Lower joint and cover'] if g == 'm-20-12-23d' else
                                            ['Lower rotating body and joint housing', 'Lower-joint cover'])]
-                             if g in ('m-20-12-23d', 'm-20-35-18d') else []),
+                             if g in ('m-20-12-23d', 'm-20-35-18d') else
+                             [dict(part=part, kind='c', note=FANUC_DETAILS[g][1])
+                              for part in ([FANUC_DETAILS[g][0], 'Covers'] if g == 'r-2000-125f-31e' else [FANUC_DETAILS[g][0]])]
+                             if g in FANUC_DETAILS else []),
            license='Apache-2.0', license_file='LICENSES/Apache-2.0.txt')
       for g, file, name in (
           ('crx-3ia', 'fanuc_crx_description/robot/crx3ia.urdf.xacro', 'CRX-3iA'),

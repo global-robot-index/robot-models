@@ -1,0 +1,166 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "7230fe22f78f",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36d70cacffet6psp8Z0PpR50Y",
+ "started": "2026-12-30T22:53:53Z",
+ "seconds": 26,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The curved upright link, lower drive arrangement, long marked forearm and wrist match the family shown in refs/01-photo.jpg. Exact size variant is not established visually."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The upright link, forearm and base have plausible relative proportions compared with refs/01-photo.jpg; the viewing angle and pose differ."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated industrial arm is present, with no duplicated limbs."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible principal base, links, joint housings, wrist and tool flange are represented; no gripper is shown in the reference."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The assembled links and flange appear connected in renders/front.png and renders/perspective.png."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "Yellow shells, black base and joint components, and red caps are consistent with the reference."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png the base, arm, wrist and flange colours correspond sensibly to those regions."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognisable links, base, wrist and flange while retaining their assembly order."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded render exposes simple link ends; no added internal machinery is apparent."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting plate",
+    "same_shape": "yes",
+    "note": "The black cylindrical pedestal and rectangular mounting structure are recognisable in renders/perspective.png and refs/01-photo.jpg."
+   },
+   {
+    "part": "Rotating body and lower joint",
+    "same_shape": "yes",
+    "note": "The yellow lower cradle, round joint and black/red drive housings correspond in overall arrangement."
+   },
+   {
+    "part": "Upright arm segment",
+    "same_shape": "yes",
+    "note": "The long, curved yellow link matches the reference's general shape."
+   },
+   {
+    "part": "Upper joint housing",
+    "same_shape": "yes",
+    "note": "The yellow joint housing with black drive and red cap is represented."
+   },
+   {
+    "part": "Forearm and cover",
+    "same_shape": "yes",
+    "note": "The elongated yellow tapered housing and black triangular marking are present; surface detail is simplified."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "A compact wrist and dark circular flange are present at the forearm tip."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "yes",
+    "note": "A connector block is present near the upper joint, though its small details are simplified compared with refs/01-photo.jpg."
+   },
+   {
+    "part": "Head, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "These are not features of the industrial arm shown in the reference."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg",
+   "refs/02-maker.jpg",
+   "refs/03-maker.jpg"
+  ],
+  "summary": "The model visually matches the referenced FANUC arm's principal geometry and has no major defect apparent in the inspected views."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The curved upright link, lower drive arrangement, long marked forearm and wrist match the family shown in refs/01-photo.jpg. Exact size variant is not established visually.\"\n    },\n    \"proportions\": {\n      \"result\": \"pass\",\n      \"note\": \"The upright link, forearm and base have plausible relative proportions compared with refs/01-photo.jpg; the viewing angle and pose differ.\"\n    },\n    \"limb_count\": {\n      \"result\": \"pass\",\n      \"note\": \"One articulated industrial arm is present, with no duplicated limbs.\"\n    },\n    \"completeness\": {\n      \"result\": \"pass\",\n      \"note\": \"The visible principal base, links, joint housings, wrist and tool flange are represented; no gripper is shown in the reference.\"\n    },\n    \"attachment\": {\n      \"result\": \"pass\",\n      \"note\": \"The assembled links and flange appear connected in renders/front.png and renders/perspective.png.\"\n    },\n    \"mesh_quality\": {\n      \"result\": \"pass\",\n      \"note\": \"No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views.\"\n    },\n    \"materials\": {\n      \"result\": \"pass\",\n      \"note\": \"Yellow shells, black base and joint components, and red caps are consistent with the reference.\"\n    },\n    \"parts_labels\": {\n      \"result\": \"pass\",\n      \"note\": \"In renders/parts.png the base, arm, wrist and flange colours correspond sensibly to those regions.\"\n    },\n    \"exploded_view\": {\n      \"result\": \"pass\",\n      \"note\": \"renders/exploded-perspective.png separates recognisable links, base, wrist and flange while retaining their assembly order.\"\n    },\n    \"no_invented_internals\": {\n      \"result\": \"pass\",\n      \"note\": \"The exploded render exposes simple link ends; no added internal machinery is apparent.\"\n    }\n  },\n  \"parts_check\": [\n    {\n      \"part\": \"Base and mounting plate\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The black cylindrical pedestal and rectangular mounting structure are recognisable in renders/perspective.png and refs/01-photo.jpg.\"\n    },\n    {\n      \"part\": \"Rotating body and lower joint\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The yellow lower cradle, round joint and black/red drive housings correspond in overall arrangement.\"\n    },\n    {\n      \"part\": \"Upright arm segment\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The long, curved yellow link matches the reference's general shape.\"\n    },\n    {\n      \"part\": \"Upper joint housing\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The yellow joint housing with black drive and red cap is represented.\"\n    },\n    {\n      \"part\": \"Forearm and cover\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The elongated yellow tapered housing and black triangular marking are present; surface detail is simplified.\"\n    },\n    {\n      \"part\": \"Wrist and tool flange\",\n      \"same_shape\": \"yes\",\n      \"note\": \"A compact wrist and dark circular flange are present at the forearm tip.\"\n    },\n    {\n      \"part\": \"Connectors and ports\",\n      \"same_shape\": \"yes\",\n      \"note\": \"A connector block is present near the upper joint, though its small details are simplified compared with refs/01-photo.jpg.\"\n    },\n    {\n      \"part\": \"Head, legs and wheels\",\n      \"same_shape\": \"not_visible\",\n      \"note\": \"These are not features of the industrial arm shown in the reference.\"\n    }\n  ],\n  \"defects\": [],\n  \"sources_checked\": [\n    \"renders/front.png\",\n    \"renders/perspective.png\",\n    \"renders/parts.png\",\n    \"renders/exploded-perspective.png\",\n    \"refs/01-photo.jpg\",\n    \"refs/02-maker.jpg\",\n    \"refs/03-maker.jpg\"\n  ],\n  \"summary\": \"The model visually matches the referenced FANUC arm's principal geometry and has no major defect apparent in the inspected views.\"\n}",
+ "sandbox": true,
+ "listing_sha": "c36a752f36f1",
+ "evidence_basis": "4f0db9025930"
+}

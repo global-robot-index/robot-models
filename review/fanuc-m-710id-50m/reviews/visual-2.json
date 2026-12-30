@@ -1,0 +1,165 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "0e4ab2a5d12d",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36d27a6fffetRR5gHnMiSwVP5",
+ "started": "2026-12-30T22:58:53Z",
+ "seconds": 31,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/right.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The curved main arm, tapered forearm, joint housings and wrist match the product photo in refs/01-photo.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative lengths and housing sizes are plausible against refs/01-photo.jpg; the poses differ."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated arm is present, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "fail",
+    "note": "The circular access cover visible on the main arm in refs/01-photo.jpg is absent in renders/right.png. The visitor-facing limitation discloses this omission."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The base, arm links, wrist and flange appear connected in the assembled front and perspective views."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the inspected views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The yellow arm and black base and wrist details are consistent with the reference."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "renders/parts.png sensibly distinguishes the base, arm, wrist and terminal flange."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognizable links along their assembly sequence."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The inspected views show link shells and connection faces, not apparent invented internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting feet",
+    "same_shape": "yes",
+    "note": "The low black mounting base and raised central turntable are consistent with refs/01-photo.jpg."
+   },
+   {
+    "part": "Lower rotating body and shoulder housing",
+    "same_shape": "yes",
+    "note": "The broad rounded side housing above the base has the same general form as the photo."
+   },
+   {
+    "part": "Main arm",
+    "same_shape": "yes",
+    "note": "The long curved arm has a comparable outline; its missing access cover is assessed separately."
+   },
+   {
+    "part": "Elbow housing",
+    "same_shape": "yes",
+    "note": "The bulky elbow housing and side cover are comparable to the reference."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The long tapered forearm matches the reference's general shape."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "A compact wrist with a dark circular side and terminal flange is present in both."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "yes",
+    "note": "The black connector panel at the elbow is represented, although its small details are simplified."
+   },
+   {
+    "part": "Main-arm access cover",
+    "same_shape": "no",
+    "note": "The circular cover visible midway along the arm in refs/01-photo.jpg is not shown in renders/right.png."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The circular main-arm access cover is omitted; this is disclosed in the visitor-facing limitations. No upstream source render was supplied to independently verify provenance of the omission.",
+    "where": "renders/right.png compared with refs/01-photo.jpg",
+    "fix_hint": "Retain the disclosure or add the cover if supported by the source model."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "renders/right.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model visually matches the robot family, with a disclosed minor omission of the main-arm access cover."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The curved main arm, tapered forearm, joint housings and wrist match the product photo in refs/01-photo.jpg.\"\n    },\n    \"proportions\": {\n      \"result\": \"pass\",\n      \"note\": \"The relative lengths and housing sizes are plausible against refs/01-photo.jpg; the poses differ.\"\n    },\n    \"limb_count\": {\n      \"result\": \"pass\",\n      \"note\": \"One articulated arm is present, with no duplicated limb.\"\n    },\n    \"completeness\": {\n      \"result\": \"fail\",\n      \"note\": \"The circular access cover visible on the main arm in refs/01-photo.jpg is absent in renders/right.png. The visitor-facing limitation discloses this omission.\"\n    },\n    \"attachment\": {\n      \"result\": \"pass\",\n      \"note\": \"The base, arm links, wrist and flange appear connected in the assembled front and perspective views.\"\n    },\n    \"mesh_quality\": {\n      \"result\": \"pass\",\n      \"note\": \"No severe holes, spikes or shredded surfaces are apparent in the inspected views.\"\n    },\n    \"materials\": {\n      \"result\": \"pass\",\n      \"note\": \"The yellow arm and black base and wrist details are consistent with the reference.\"\n    },\n    \"parts_labels\": {\n      \"result\": \"pass\",\n      \"note\": \"renders/parts.png sensibly distinguishes the base, arm, wrist and terminal flange.\"\n    },\n    \"exploded_view\": {\n      \"result\": \"pass\",\n      \"note\": \"renders/exploded-perspective.png separates recognizable links along their assembly sequence.\"\n    },\n    \"no_invented_internals\": {\n      \"result\": \"pass\",\n      \"note\": \"The inspected views show link shells and connection faces, not apparent invented internal hardware.\"\n    }\n  },\n  \"parts_check\": [\n    {\n      \"part\": \"Base and mounting feet\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The low black mounting base and raised central turntable are consistent with refs/01-photo.jpg.\"\n    },\n    {\n      \"part\": \"Lower rotating body and shoulder housing\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The broad rounded side housing above the base has the same general form as the photo.\"\n    },\n    {\n      \"part\": \"Main arm\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The long curved arm has a comparable outline; its missing access cover is assessed separately.\"\n    },\n    {\n      \"part\": \"Elbow housing\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The bulky elbow housing and side cover are comparable to the reference.\"\n    },\n    {\n      \"part\": \"Forearm\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The long tapered forearm matches the reference's general shape.\"\n    },\n    {\n      \"part\": \"Wrist and tool flange\",\n      \"same_shape\": \"yes\",\n      \"note\": \"A compact wrist with a dark circular side and terminal flange is present in both.\"\n    },\n    {\n      \"part\": \"Connectors and ports\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The black connector panel at the elbow is represented, although its small details are simplified.\"\n    },\n    {\n      \"part\": \"Main-arm access cover\",\n      \"same_shape\": \"no\",\n      \"note\": \"The circular cover visible midway along the arm in refs/01-photo.jpg is not shown in renders/right.png.\"\n    }\n  ],\n  \"defects\": [\n    {\n      \"severity\": \"minor\",\n      \"issue\": \"The circular main-arm access cover is omitted; this is disclosed in the visitor-facing limitations. No upstream source render was supplied to independently verify provenance of the omission.\",\n      \"where\": \"renders/right.png compared with refs/01-photo.jpg\",\n      \"fix_hint\": \"Retain the disclosure or add the cover if supported by the source model.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"renders/front.png\",\n    \"renders/perspective.png\",\n    \"renders/parts.png\",\n    \"renders/exploded-perspective.png\",\n    \"renders/right.png\",\n    \"refs/01-photo.jpg\"\n  ],\n  \"summary\": \"The model visually matches the robot family, with a disclosed minor omission of the main-arm access cover.\"\n}",
+ "sandbox": true,
+ "listing_sha": "4315823cacac",
+ "evidence_basis": "458994b1a12a"
+}

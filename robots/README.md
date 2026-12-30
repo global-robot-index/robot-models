@@ -1,6 +1,6 @@
 # Robot 3D models
 
-292 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+299 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -108,9 +108,13 @@
 | [Fanuc M-710iC/20M](fanuc-m-710ic-20m/) | M-710iC/20M | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-m-710ic-20m#model3d) |
 | [Fanuc M-710iC/50E](fanuc-m-710ic-50e/) | M-710iC/50E | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-m-710ic-50e#model3d) |
 | [Fanuc M-710iC/50S](fanuc-m-710ic-50s/) | M-710iC/50S | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-m-710ic-50s#model3d) |
+| [Fanuc M-710iD/50M](fanuc-m-710id-50m/) | M-710iD/50M | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-m-710id-50m) |
 | [Fanuc M-710iD/70](fanuc-m-710id-70/) | M-710iD/70 | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-m-710id-70#model3d) |
+| [Fanuc M-800/60-20B](fanuc-m-800-60-20b/) | M-800/60-20B | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-m-800-60-20b) |
 | [Fanuc R-1000iA/130F](fanuc-r-1000ia-130f/) | R-1000iA/130F | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-r-1000ia-130f#model3d) |
+| [Fanuc R-1000iA/80F](fanuc-r-1000ia-80f/) | R-1000iA/80F | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-r-1000ia-80f) |
 | [Fanuc R-2000/120R-39E](fanuc-r-2000-120r-39e/) | R-2000/120R-39E | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-r-2000-120r-39e#model3d) |
+| [Fanuc R-2000/125F-31E](fanuc-r-2000-125f-31e/) | R-2000/125F-31E | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-r-2000-125f-31e) |
 | [Fanuc R-2000/180F-27E](fanuc-r-2000-180f-27e/) | R-2000/180F-27E | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-r-2000-180f-27e#model3d) |
 | [Fanuc R-2000/210F-31E](fanuc-r-2000-210f-31e/) | R-2000/210F-31E | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-r-2000-210f-31e#model3d) |
 | [Fanuc R-2000/210R-31E](fanuc-r-2000-210r-31e/) | R-2000/210R-31E | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-r-2000-210r-31e#model3d) |
@@ -118,6 +122,9 @@
 | [Fanuc R-2000/270R-31E](fanuc-r-2000-270r-31e/) | R-2000/270R-31E | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-r-2000-270r-31e#model3d) |
 | [Fanuc R-2000/300F-27E](fanuc-r-2000-300f-27e/) | R-2000/300F-27E | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-r-2000-300f-27e#model3d) |
 | [Fanuc R-2000iC](fanuc-r-2000ic/) | R-2000iC/165F (the variant whose specs the listing shows) | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/fanuc-r-2000ic#model3d) |
+| [Fanuc R-2000iD/100FH](fanuc-r-2000id-100fh/) | R-2000iD/100FH | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-r-2000id-100fh) |
+| [Fanuc R-2000iD/165FH](fanuc-r-2000id-165fh/) | R-2000iD/165FH | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-r-2000id-165fh) |
+| [Fanuc R-2000iD/210FH](fanuc-r-2000id-210fh/) | R-2000iD/210FH | [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/fanuc-r-2000id-210fh) |
 | [Flexiv RIZON 10](flexiv-rizon-10/) | Rizon 10 | [flexivrobotics/flexiv_description](https://github.com/flexivrobotics/flexiv_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/flexiv-rizon-10#model3d) |
 | [Flexiv RIZON 10 + F/T Sensor](flexiv-rizon-10-f-t-sensor/) | Rizon 10 + F/T Sensor (model files "Rizon10s", flange 43 mm longer than on Rizon 10) | [flexivrobotics/flexiv_description](https://github.com/flexivrobotics/flexiv_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/flexiv-rizon-10-f-t-sensor#model3d) |
 | [Flexiv RIZON 4](flexiv-rizon-4/) | Rizon 4 | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/flexiv-rizon-4#model3d) |

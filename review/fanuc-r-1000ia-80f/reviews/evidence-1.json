@@ -1,0 +1,174 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "8fccbd3967d6",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36d0db9bffeZn8ilSEwXaKL7u",
+ "started": "2026-12-30T23:00:39Z",
+ "seconds": 64,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/robot/r1000ia_80f.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_r1000ia_description/robot",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.eu/eu-en/product/robot/r-1000ia80f",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/urdf/r1000ia_80f_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/meshes/r1000ia_80f/visual",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/.gitattributes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned source macro explicitly identifies itself as the R-1000/80-22A (R-1000iA/80F). FANUC's product page names the R-1000iA/80F and specifies 80 kg payload, 2230 mm reach and six axes."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label matches the source robot name r1000ia_80f and its model-specific macro and mesh paths. No options are claimed in facts.json."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The model package declares Apache-2.0, and the macro carries an Apache-2.0 SPDX notice. The repository describes its contents as robot description files and meshes; the inspected model and visual-mesh directories show no separate restrictive mesh licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The repository's Apache-2.0 text grants public display, derivative works and distribution in source or object form, subject to its notice and redistribution conditions. facts.json states that the licence copy ships in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured 0.85 × 0.45 m root-link bounding box differs from the listed 605 × 450 mm footprint, but a full mesh bounding box need not equal the mounting footprint. The 1.673 m zero-pose measurement from joint 2 is not directly comparable with FANUC's 2.23 m maximum reach. No comparable height specification is supplied."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints, matching FANUC's six axes. facts.json reports six moving joints and enables joint mode; its checks report valid joint nodes and reversible motion."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source macro contains seven visual link meshes and six revolute joints, consistent with the stated component groups and joint mode. The explode note describes visual link separation rather than internal disassembly; no optional equipment is claimed."
+   }
+  },
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The measured root-link bounding box is wider than the listed footprint, and the available measurements do not establish whether the mounting footprint matches.",
+    "where": "facts.json: measured.base_footprint_m and gri_specs.footprint",
+    "fix_hint": "Compare the model's actual mounting surface or bolt pattern with a manufacturer dimensioned drawing; distinguish it from the root-link bounding box."
+   }
+  ],
+  "sources_checked": [
+   "facts.json",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_r1000ia_description/robot",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/robot/r1000ia_80f.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/urdf/r1000ia_80f_urdf_macro.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/package.xml",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/meshes",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/meshes/r1000ia_80f/visual",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/.gitattributes",
+   "https://www.fanuc.eu/eu-en/product/robot/r-1000ia80f"
+  ],
+  "summary": "The source identifies the correct FANUC variant and supports the stated six-axis model and permitted licence, though the footprint comparison remains unresolved."
+ },
+ "raw": "ptions are claimed in facts.json.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The model package declares Apache-2.0, and the macro carries an Apache-2.0 SPDX notice. The repository describes its contents as robot description files and meshes; the inspected model and visual-mesh directories show no separate restrictive mesh licence.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The repository's Apache-2.0 text grants public display, derivative works and distribution in source or object form, subject to its notice and redistribution conditions. facts.json states that the licence copy ships in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The measured 0.85 × 0.45 m root-link bounding box differs from the listed 605 × 450 mm footprint, but a full mesh bounding box need not equal the mounting footprint. The 1.673 m zero-pose measurement from joint 2 is not directly comparable with FANUC's 2.23 m maximum reach. No comparable height specification is supplied.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source macro defines six revolute joints, matching FANUC's six axes. facts.json reports six moving joints and enables joint mode; its checks report valid joint nodes and reversible motion.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The source macro contains seven visual link meshes and six revolute joints, consistent with the stated component groups and joint mode. The explode note describes visual link separation rather than internal disassembly; no optional equipment is claimed.\"\n    }\n  },\n  \"defects\": [\n    {\n      \"severity\": \"minor\",\n      \"issue\": \"The measured root-link bounding box is wider than the listed footprint, and the available measurements do not establish whether the mounting footprint matches.\",\n      \"where\": \"facts.json: measured.base_footprint_m and gri_specs.footprint\",\n      \"fix_hint\": \"Compare the model's actual mounting surface or bolt pattern with a manufacturer dimensioned drawing; distinguish it from the root-link bounding box.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_r1000ia_description/robot\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/robot/r1000ia_80f.urdf.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/urdf/r1000ia_80f_urdf_macro.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/package.xml\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/meshes\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r1000ia_description/meshes/r1000ia_80f/visual\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/.gitattributes\",\n    \"https://www.fanuc.eu/eu-en/product/robot/r-1000ia80f\"\n  ],\n  \"summary\": \"The source identifies the correct FANUC variant and supports the stated six-axis model and permitted licence, though the footprint comparison remains unresolved.\"\n}",
+ "sandbox": true,
+ "listing_sha": "b8a38e5beb41",
+ "evidence_basis": "d8adb4ff5d8c"
+}
