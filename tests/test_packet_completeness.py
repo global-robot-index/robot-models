@@ -135,6 +135,12 @@ def test_smoke_transient_page_exception_then_passes(monkeypatch, tmp_path):
     assert run.smoke('https://example.com', 'k', 'k', 'v1') is None
 
 
+def test_photo_smoke_requires_preview_without_scale_lineup(monkeypatch, tmp_path):
+    _smoke_setup(monkeypatch, tmp_path, [(200, PAGE), (200, GLB), (200, b'preview')],
+                 {'origin': 'photo-illustration', 'preview_url': 'http://p'})
+    assert run.smoke('https://example.com', 'k', 'k', 'v1') is None
+
+
 def test_smoke_release_image_exception_then_passes(monkeypatch, tmp_path):
     _smoke_setup(monkeypatch, tmp_path, [
         (200, PAGE),                          # attempt 1 page ok

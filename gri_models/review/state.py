@@ -24,6 +24,9 @@ def version(key: str) -> str:
     m = json.loads((d / 'manifest.json').read_text())
     h = hashlib.sha256((d / 'model.glb').read_bytes())
     h.update(json.dumps(db_meta(m), sort_keys=True).encode())
+    if m.get('provenance', {}).get('origin') == 'photo-illustration':
+        h.update(json.dumps([m.get('source'), m.get('source_url'), m.get('license'),
+                             m.get('photo_source'), m.get('license_info')], sort_keys=True).encode())
     if (m.get('license_info') or {}).get('spdx') == 'GPL-3.0':
         # Scope this addition to GPL: active permissive reviews keep their versions.
         h.update(json.dumps({'corresponding_source': m.get('corresponding_source'),

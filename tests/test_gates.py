@@ -71,6 +71,41 @@ def test_all_gates_pass(pkg):
     assert all(G[k]['pass'] is True for k in 'ABCDEFGH')
 
 
+def test_photo_requires_reviewed_exterior_and_matching_approval(pkg, tmp_path):
+    from gri_models.review import illustration as ill
+
+    pkg()
+    out = tmp_path / 'review' / KEY
+    model = tmp_path / 'robots' / KEY / 'model.glb'
+    model.write_bytes(b'glb')
+    m = copy.deepcopy(MANIFEST)
+    p = dict(page=m['source_url'], slug=KEY, eligible=True, maker='Acme', photo='photo.png', model=ill.sha(model))
+    for f in ['sheet.png', 'reference.png', 'preview-still.png']:
+        (out / f).write_bytes(f.encode())
+        p[f] = ill.sha(out / f)
+    p['viewer-check.json'] = ill.sha(out / 'viewer-check.json')
+    m.update(license_info={'spdx': None, 'status': 'editorial-view-only'}, license='View only',
+             photo_source=p, credit='Acme', bytes=3, modes=['orbit'], joints=[], bodies=[{}], parts=[{'fields': []}],
+             fidelity={'level': 1, 'label': 'Illustrative exterior'}, limitations=[ill.NOTICE])
+    m['provenance'].update(origin=ill.ORIGIN, ai=dict(used=True, tool='TripoSR', version=ill.TOOLS['TripoSR'],
+                                                     inputs=[p['page']]))
+    m['verification']['status'] = 'auto-checked'
+    (out / 'facts.json').write_text(json.dumps(dict(model_version=V, manifest=m)))
+    e = review('evidence', session='e1')
+    assert pkg(manifest=m, evidence=e)[1] != 'ready_to_publish'
+    e['result']['criteria'].update(photo_use={'result': 'pass'}, disclosure={'result': 'pass'})
+    assert pkg(manifest=m, evidence=e)[1] == 'evidence_insufficient'
+    path = out / '.editorial-approval.json'
+    for version in ['stale', V]:
+        path.write_text(json.dumps(dict(key=KEY, version=version, reviewer='ed', reason='checked', at='today')))
+        assert (pkg(manifest=m, evidence=e)[1] == 'ready_to_publish') == (version == V)
+    assert pkg(manifest=m, evidence=e, visual=review('visual', session='e1'))[1] != 'ready_to_publish'
+    assert pkg(manifest=m, evidence=e, visual=review('visual', materials='fail'))[1] != 'ready_to_publish'
+    assert pkg(manifest=dict(m, joints=[{'name': 'fake'}]), evidence=e)[1] != 'ready_to_publish'
+    (out / 'sheet.png').write_bytes(b'changed')
+    assert pkg(manifest=m, evidence=e)[1] != 'ready_to_publish'
+
+
 def test_licence_policy_blocks_even_with_passing_reviews(pkg):
     m = copy.deepcopy(MANIFEST)
     m['license_info'] = {'spdx': None, 'status': 'review'}
@@ -81,6 +116,14 @@ def test_licence_policy_blocks_even_with_passing_reviews(pkg):
 def test_missing_review_waits(pkg):
     _, stage, _ = pkg(evidence=None)
     assert stage == 'awaiting_review'
+
+
+def test_batch_stopped_after_visual_failure_needs_a_fix_not_a_reviewer(pkg):
+    visual = review('visual', verdict='fail', attachment='fail')
+    visual['result']['defects'] = [{'severity': 'major', 'issue': 'Floating wrist'}]
+    G, stage, reason = pkg(visual=visual, evidence=None)
+    assert stage == 'corrections_required' and 'Floating wrist' in reason
+    assert G['F']['pass'] is None
 
 
 def test_review_of_another_version_does_not_count(pkg):

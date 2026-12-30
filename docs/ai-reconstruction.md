@@ -1,7 +1,11 @@
 # AI segmentation and reconstruction (investigation + benchmark plan)
 
-**Status: not run.** Every published package is an engineering description (Level 3).
-The benchmark needs a GPU (24–80 GB) or a paid API, which needs Julien's approval first.
+**31 Dec 2026:** Local single-photo trials ran on Apple Silicon with TripoSR,
+Step1X-3D and TRELLIS.2. Nine engineering references and two service products
+were inspected. TRELLIS.2 beat TripoSR on eight of nine aligned surface
+F-scores at 2% of the bounding-box diagonal, but sometimes generated a floor
+or distorted structure. This is a shape comparison, not dimensional accuracy.
+No paid compute. DINOv3 access approved; use independent cut-outs, not RMBG-2.0.
 
 ## When AI is allowed at all
 
@@ -9,6 +13,17 @@ Only for robots with **no** engineering model (no URDF/MJCF/CAD), to produce a L
 (reconstructed exterior) or Level 2 (segmented exterior) asset. AI output never becomes
 Level 3–4, never shows internals, never drives joints, and is always labelled
 "illustrative" with `provenance.ai = {used: true, tool, version, inputs}`.
+
+For a `photo-illustration`, keep the files and review packet private. Record the
+maker page, input hash, generator revision, GLB, preview, original reference,
+eight-view sheet and actual viewer check. `height_m` and `size_m` only frame
+the camera: `unitless` excludes physical comparisons. No line-up front image,
+download, part data, or joint controls. Use `review.illustration.review` for
+separate visual and evidence sessions on the exact version. Both must pass;
+an editorial approval names that version. Reject uncertain identity, missing
+major features, extra props, misleading hidden sides, restricted sources and
+maker holds. A general approval to try this workflow is not a model review.
+Publish through the normal staged release, smoke and maker-review pipeline.
 
 ## Candidates
 
@@ -43,7 +58,7 @@ with a territory restriction (Hunyuan). Accepting licence terms for the company 
 decision, so the benchmark below is ready but not run. All 94 current packages are converted
 engineering descriptions, so no listing is waiting on AI geometry today.
 
-## Benchmark design (ready to run once approved)
+## Proposed multi-view segmentation benchmark (not run)
 
 - **Ground truth set**: 12 robots that already have Level 3 packages (G1, H1, Go2, Spot,
   UR5e, Franka FR3, xArm 7, Shadow Hand, Ability Hand, Booster T1, Stretch 3, TIAGo). Render 4
@@ -57,10 +72,4 @@ engineering descriptions, so no listing is waiting on AI geometry today.
   boundary, human review of every asset.
 - Output: `registry/ai-benchmark.json` + a contact sheet; decision per tool (use / do not use).
 
-## Decisions needed from Julien
-
-GPU rental and the Tripo API are not authorised (zero-spend policy, 29 Nov 2026). Open:
-
-1. Accept the Hugging Face terms of DINOv3 (for TRELLIS.2) and/or Stable Fast 3D with a GRI
-   account, so the local benchmark can run (free, but a licence acceptance for the company).
-2. Hunyuan3D: only if GRI's operating territory is outside the EU, UK and South Korea.
+GPU rental and the Tripo API are not authorised (zero-spend policy, 29 Nov 2026).

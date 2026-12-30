@@ -175,7 +175,7 @@ def stage_version(key: str, v: str, robot_id: str) -> None:
     staged = state.rest('GET', f'asset_versions?select=id,meta&key=eq.{key}&version=eq.{v}')
     if staged:
         meta = staged[0]['meta'] or {}
-        if not meta.get('front_url'):  # staged before front images were part of a release
+        if not meta.get('front_url') and meta.get('origin') != 'photo-illustration':
             front.attach(key, v, meta)
             state.rest('PATCH', f"asset_versions?id=eq.{staged[0]['id']}", {'meta': meta})
         return
@@ -188,7 +188,8 @@ def stage_version(key: str, v: str, robot_id: str) -> None:
     if pv:
         meta['preview_url'] = upload(f'models/previews/{key}--{v}.png', pv.read_bytes(), 'image/png').split('?')[0]
     # the line-up front image belongs to the version too: publishing or rolling back brings its own
-    front.attach(key, v, meta)
+    if meta.get('origin') != 'photo-illustration':
+        front.attach(key, v, meta)
     state.upsert('asset_versions', [{'key': key, 'robot_id': robot_id, 'version': v, 'glb_url': url, 'meta': meta,
                                      'source': m['source'], 'source_url': m['source_url'], 'license': m['license']}], 'key,version')
 
@@ -297,7 +298,8 @@ def _release_files(key: str, v: str) -> str | None:
     """The still image (no-WebGL fallback) and the line-up front image of this version must load too."""
     rows = state.rest('GET', f'asset_versions?select=meta&key=eq.{key}&version=eq.{v}')
     meta = (rows[0]['meta'] if rows else None) or {}
-    for k in ('preview_url', 'front_url'):
+    required = ('preview_url',) if meta.get('origin') == 'photo-illustration' else ('preview_url', 'front_url')
+    for k in required:
         if not meta.get(k):
             return f'{k} missing'
         try:

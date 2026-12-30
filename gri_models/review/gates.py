@@ -99,7 +99,8 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     vc = json.loads((ROOT / 'review' / key / 'viewer-check.json').read_text())
     vchk = {c['id']: c for c in vc.get('checks', [])}
     build = {c['id']: c for c in m['verification']['checks']}
-    vis, evi = latest(key, 'visual', version), latest(key, 'evidence', version, basis_of(key))
+    photo = (m.get('provenance') or {}).get('origin') == 'photo-illustration'
+    vis, evi = latest(key, 'visual', version), latest(key, 'evidence', version, None if photo else basis_of(key))
     vby = [vis['model']] if vis else []
     eby = [evi['model']] if evi else []
     det = ['pipeline']
@@ -136,7 +137,13 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
         lb += (_crit(evi, 'corresponding_source_complete'),)
     pol = pol and not source_problem
     mc = m['license_info']['spdx'] == MAKER_CAD
-    if mc:
+    if photo:
+        from .illustration import check
+        blocked = check(key, m, vc, version, ROOT)
+        use = _crit(evi, 'photo_use')
+        G['B'] = _g(False if blocked or use == 'fail' else True if use == 'pass' else None,
+                    blocked or f'editorial illustration, source and generator review: {use}', det + eby)
+    elif mc:
         # Maker's own public file: no licence file expected; rights are the deterministic checks in maker_cad.
         from ..maker_cad import rights_status
         rs = rights_status(m.get('access') or {})
@@ -155,7 +162,7 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     # (cosmetic) defects does not block; the defects stay on record in the gate note.
     minor = [f"minor: {d.get('issue')}" for d in ((vis or {}).get('result') or {}).get('defects') or []
              if d.get('severity') == 'minor']
-    if vis and vis['result'].get('verdict') == 'pass' and not serious:
+    if not photo and vis and vis['result'].get('verdict') == 'pass' and not serious:
         vr = {n: ('pass' if v == 'fail' else v) for n, v in vr.items()}
     pc_bad, pc_note = parts_check(vis, m)
     G['C'] = _g(False if (bad or serious or pc_bad or 'fail' in vr.values()) else (True if all(v == 'pass' for v in vr.values()) and pc_note.startswith('parts ok') else None),
@@ -179,11 +186,15 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     e_fail = hard_fail or 'fail' in er.values() or internals == 'fail' or any(
         d.get('severity') == 'critical' for d in ((evi or {}).get('result') or {}).get('defects') or [])
     e_pass = er['variant_label'] == 'pass' and er['no_fabrication'] == 'pass' and internals.startswith('pass')
+    if photo:
+        e_pass = e_pass and all(x == 'pass' for x in er.values()) and not _serious(evi)
     G['E'] = _g(False if e_fail else (True if e_pass else None), f'evidence: {er}; visual internals: {internals}', eby + vby)
     # F independence
     fam = {r['family'] for r in (vis, evi) if r}
     conflict = {vis['result']['verdict'], evi['result']['verdict']} == {'pass', 'fail'} if vis and evi else False
     f_ok = bool(vis and evi) and not (fam & PRODUCTION_FAMILIES) and vis.get('session') != evi.get('session') and not conflict
+    if photo and vis and evi:
+        f_ok = f_ok and all(r.get('session') and r['result']['verdict'] == 'pass' for r in (vis, evi))
     G['F'] = _g(f_ok if (vis and evi) else None,
                 f"visual {vis['model'] + ' ' + vis['result']['verdict'] if vis else 'missing'}; evidence "
                 f"{evi['model'] + ' ' + evi['result']['verdict'] if evi else 'missing'}" + ('; reviewers disagree' if conflict else ''),
@@ -192,15 +203,23 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     badg = failed(PERF_CHECKS, vchk) + ([] if m['bytes'] <= 2_500_000 else [f"size {m['bytes']} bytes"])
     G['G'] = _g(not badg, '; '.join(badg) or f"{m['bytes'] // 1024} KB, {vc.get('stats', {}).get('faces')} faces", det)
     # H transparency
-    notice = mc or (LICENCE_FILE.exists() and key in LICENCE_FILE.read_text())
+    notice = photo or mc or (LICENCE_FILE.exists() and key in LICENCE_FILE.read_text())
     h_ok = all([m.get('source'), m.get('source_url'), m.get('license'), m['provenance'].get('commit'), m['fidelity'].get('label')]) and notice
     h_ok = h_ok and not source_problem
-    G['H'] = _g(h_ok, 'source, commit, licence, fidelity label and public licence notice present' if h_ok
+    if photo:
+        h_ok = h_ok and not blocked and _crit(evi, 'disclosure') == 'pass'
+    G['H'] = _g(h_ok, 'labelled photo illustration, attributed input, no reuse or scale' if photo and h_ok
+                else 'source, commit, licence, fidelity label and public licence notice present' if h_ok
                 else f'missing provenance field or licence notice (notice listed: {notice})', det)
 
     # stage
     if G['B']['pass'] is False:
         return G, 'licensing_blocked', G['B']['note']
+    # The batch stops after visual rejection to avoid spending an evidence review on
+    # broken geometry. Report the actual defect, not a wait for a review that won't run.
+    if vis and not evi and vis['result'].get('verdict') == 'fail':
+        defect = '; '.join(f"{k}: {g['note']}" for k, g in G.items() if g['pass'] is False)
+        return G, 'corrections_required', defect or vis['result'].get('summary') or 'visual review failed'
     if not vis or not evi:
         return G, 'awaiting_review', 'independent reviews missing for this version'
     hard = [k for k, g in G.items() if g['pass'] is False]
@@ -209,6 +228,10 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     open_ = [k for k, g in G.items() if g['pass'] is None]
     if open_:
         return G, 'evidence_insufficient', '; '.join(f"{k}: {G[k]['note']}" for k in open_)
+    if photo:
+        from .illustration import approved
+        if not approved(key, version, ROOT):
+            return G, 'evidence_insufficient', 'illustration awaits editorial approval for this version'
     if mc:
         from ..maker_cad import approved
         ok, why = approved(m, key)

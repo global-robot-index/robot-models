@@ -156,6 +156,12 @@ def test_built_packages_follow_schema():
         assert all(n in nodes for part in m['parts'] for n in part['nodes'])
         assert all(n in nodes for j in m['joints'] for n in j['moves'])
         assert m['provenance']['ai']['used'] is False or m['fidelity']['level'] <= 2
+        if m['provenance'].get('origin') == 'photo-illustration':
+            assert m['provenance']['ai']['used'] is True and m['fidelity']['level'] == 1
+            assert m['license_info'] == {'spdx': None, 'status': 'editorial-view-only'}
+            assert m['modes'] == ['orbit'] and not m['joints'] and not m.get('explode_note')
+            assert m['credit'] and m['limitations'] and m['source_url']
+            continue
         assert m['license_info']['status'] in ('allowed', 'share-alike', 'review', 'blocked', 'maker-cad')
         assert m['explode_note']
 

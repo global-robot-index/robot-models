@@ -36,6 +36,8 @@ def db_meta(m: dict) -> dict:
         # documented robot_options keys this geometry shows (configurator matching); never creates an option
         'options': m.get('options', []),
     } | ({'limitations': m['limitations']} if m.get('limitations') else {}) \
+      | ({'ai': m['provenance'].get('ai'), 'credit': m.get('credit'), 'unitless': True}
+         if m['provenance']['origin'] == 'photo-illustration' else {}) \
       | ({'not_shown': m['not_shown']} if m.get('not_shown') else {})
 
 
