@@ -2696,6 +2696,17 @@ CATALOG += [
           ('r-2000id-165fh', 'fanuc_r2000_description/robot/r2000id_165fh.urdf.xacro', 'R-2000iD/165FH'),
           ('r-2000id-210fh', 'fanuc_r2000_description/robot/r2000id_210fh.urdf.xacro', 'R-2000iD/210FH'),
       )],
+    # Epson uses rb_model for the limits and mesh paths as well as the robot file.
+    *[dict(gri=f'epson-robots-{family.lower()}-{model.lower()}', cat='industrial-arm',
+           src='git:https://github.com/Epson-Robots/epson-robot-ros2@9b3cdb3acf633f61affcb91a473b272950b718b2:'
+               f'epson_robot_description/models/{model}/urdf/epson_robot.urdf.xacro',
+           variant=f'{family} {model}', author='Epson (epson_robot_description)', origin='maker',
+           license='Apache-2.0', license_file=['LICENSE', 'NOTICE.txt'],
+           opts=dict(xacro_args=dict(rb_model=model)))
+      for family, models in (
+          ('SCARA', ('GX4-C251S', 'GX4-C301S', 'GX4-C351S', 'RS4-C351S', 'RS6-C552S')),
+          ('ProSix', ('CX4-A601S', 'CX7-A701S', 'CX7-A901S')),
+      ) for model in models],
     # ROKAE (rokae_ros2, Apache-2.0)
     dict(gri='rokae-sr3-3-0-7c', cat='cobot', src=ROKAE + 'xMateSR3.urdf.xacro', variant='xMate SR3', author='ROKAE (rokae_ros2)', origin='maker'),
     dict(gri='rokae-sr5-5-0-9c', cat='cobot', src=ROKAE + 'xMateSR5.urdf.xacro', variant='xMate SR5', author='ROKAE (rokae_ros2)', origin='maker'),

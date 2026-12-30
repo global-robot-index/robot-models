@@ -103,10 +103,15 @@ def resolve(src: str) -> Resolved:
         if not d.exists():
             d.parent.mkdir(parents=True, exist_ok=True)
             subprocess.run(['git', 'clone', '--filter=blob:none', '-q', url, str(d)], check=True)
-        _git(['checkout', '-q', ref], d)
+        # A family batch reads many models at the same immutable pin. Avoid
+        # competing for Git's index lock on every read of that checkout.
+        if not re.fullmatch(r'[0-9a-f]{40}', ref) or _git(['rev-parse', 'HEAD'], d) != ref:
+            _git(['checkout', '-q', ref], d)
         p = d / sub
         lic = _license(p, d)
         commit = _git(['rev-parse', 'HEAD'], d)
+        if re.fullmatch(r'[0-9a-f]{40}', ref) and commit != ref:
+            raise RuntimeError(f'Expected {ref} in {d}, found {commit}')
         return Resolved(p, _fmt(p), url.removesuffix('.git'), d, commit,
                         f"{url.removesuffix('.git')}/tree/{commit[:12]}/{Path(sub).parent}", lic,
                         lic.read_text(errors='ignore') if lic else '', d)
