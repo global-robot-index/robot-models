@@ -1,7 +1,7 @@
 # Dobot Magician E6 3D model
 
 **Model shown:** Magician E6 (ME6), bare six-axis arm  
-Specs, photos and sources: [Dobot Magician E6 on Global Robot Index](https://globalrobotindex.com/en/robots/dobot-magician-e6).  
+Interactive 3D, specs and sources: [Dobot Magician E6 on Global Robot Index](https://globalrobotindex.com/en/robots/dobot-magician-e6#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/dobot-magician-e6) · [all Dobot robots](https://globalrobotindex.com/en/companies/dobot) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -25,7 +25,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =dobot-magician-e6`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/dobot-magician-e6--935277cd6694.glb) (version `935277cd6694`), or rebuild it with `python -m gri_models.build =dobot-magician-e6`.
 - Size: 0.656 m tall, 220000 triangles, 1109 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/dobot-magician-e6/`](../../review/dobot-magician-e6/).

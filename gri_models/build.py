@@ -392,7 +392,7 @@ def build(entry: dict, render: bool = True) -> dict:
                   [x for x in modes(fid, len(parts), len(joints), opts.get('internals', False)) if x != 'explode']),
         'bodies': bodies, 'parts': parts, 'joints': joints,
         'source': src_name if mc else f'{src_name} / {folder}', 'source_url': entry['source_page'] if mc else res.page_url,
-        'license': (f"{entry['maker']}'s own public CAD file; no licence stated by the maker; not offered as open data" if mc else f'{spdx or "unknown"}: {attribution}'),
+        'license': (f"{entry['maker']}'s own public CAD file; view only; not offered as open data" if mc else f'{spdx or "unknown"}: {attribution}'),
         'provenance': {'repository': entry['source_page'] if mc else res.repo_url, 'commit': (res.commit or sha[:12]) if mc else res.commit, 'file': str(res.path.relative_to(res.repo_dir)) if res.repo_dir in res.path.parents else res.path.name,
                        'format': res.fmt, 'author': entry.get('author', ''), 'origin': 'maker-cad' if mc else entry.get('origin', 'lab'),
                        'converted': {'tool': f'gri-models {__version__}', 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())},
