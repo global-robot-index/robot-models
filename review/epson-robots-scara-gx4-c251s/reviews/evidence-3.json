@@ -1,0 +1,197 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "93a14e02d0a1",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36b467bfffeOELzxB6YWVSXu4",
+ "started": "2026-12-30T23:31:44Z",
+ "seconds": 51,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "grep",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S/urdf/epson_robot.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/README.md)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/GX4-C251S/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://epson.com/For-Work/Robots/SCARA/GX4C-SCARA-Robot/p/RGX4-C251SSTS8",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "grep",
+   "target": "[local tool output]",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/SCARA/epson_robot_property.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-gx4-c251s-rc800-a-rc%2B-8/p/56226",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "view.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S/urdf/epson_joint_limits.xacro",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned source identifies EPSON_GX4-C251S, matching the listing and Epson’s GX4-C251S product page. Its 0.124 m and 0.126 m horizontal joint offsets total 250 mm, matching Epson’s published reach."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source robot name and model folder both specify GX4-C251S; the listing shows that label and no additional options."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The description package declares Apache-2.0 in package.xml. The referenced GX4-C251S mesh directory contains the five STL files and no separate mesh licence; no exclusion was found in the checked directories."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivatives and distribution, including converted forms, subject to its notice and redistribution conditions. The package LICENSE contains the licence and NOTICE text."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The source joint offsets total 250 mm from the first axis to the tool axis, matching Epson’s 250 mm horizontal reach. The reported 380 mm farthest-geometry measurement from joint 2 is not the same definition. No comparable published height or footprint was established."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "Epson specifies four axes; the source defines three revolute joints and one prismatic joint. view.json enables those four joint movements, retaining both J3 and J4 after duplicate visual removal. J1’s source range is expressed with a different angular origin from Epson’s symmetric range."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The rendered parts are exterior base, arm and flange groups; the explode note describes visual link separation rather than internal disassembly. The smooth cable hose is disclosed, and no added equipment is claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "sheet.png",
+   "view.json",
+   "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/GX4-C251S/urdf",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S/urdf/epson_robot.urdf.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S/urdf/epson_joint_limits.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/SCARA/epson_robot_property.xacro",
+   "https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/package.xml",
+   "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description",
+   "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S",
+   "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S/meshes",
+   "https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE",
+   "https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-gx4-c251s-rc800-a-rc%2B-8/p/56226",
+   "https://epson.com/For-Work/Robots/SCARA/GX4C-SCARA-Robot/p/RGX4-C251SSTS8"
+  ],
+  "summary": "The maker’s source matches the listed GX4-C251S, its four-axis structure and 250 mm reach, and the checked Apache-2.0 licence permits the intended use."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned source identifies EPSON_GX4-C251S, matching the listing and Epson’s GX4-C251S product page. Its 0.124 m and 0.126 m horizontal joint offsets total 250 mm, matching Epson’s published reach.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The source robot name and model folder both specify GX4-C251S; the listing shows that label and no additional options.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The description package declares Apache-2.0 in package.xml. The referenced GX4-C251S mesh directory contains the five STL files and no separate mesh licence; no exclusion was found in the checked directories.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"Apache-2.0 section 2 permits public display, derivatives and distribution, including converted forms, subject to its notice and redistribution conditions. The package LICENSE contains the licence and NOTICE text.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The source joint offsets total 250 mm from the first axis to the tool axis, matching Epson’s 250 mm horizontal reach. The reported 380 mm farthest-geometry measurement from joint 2 is not the same definition. No comparable published height or footprint was established.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"Epson specifies four axes; the source defines three revolute joints and one prismatic joint. view.json enables those four joint movements, retaining both J3 and J4 after duplicate visual removal. J1’s source range is expressed with a different angular origin from Epson’s symmetric range.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The rendered parts are exterior base, arm and flange groups; the explode note describes visual link separation rather than internal disassembly. The smooth cable hose is disclosed, and no added equipment is claimed.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"package-LICENSE.txt\",\"sheet.png\",\"view.json\",\"https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/GX4-C251S/urdf\",\"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S/urdf/epson_robot.urdf.xacro\",\"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S/urdf/epson_joint_limits.xacro\",\"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/common/urdf/SCARA/epson_robot_property.xacro\",\"https://raw.githubusercontent.com/Epson-Robots/epson-robot-ros2/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/package.xml\",\"https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description\",\"https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S\",\"https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf633f61affcb91a473b272950b718b2/epson_robot_description/models/GX4-C251S/meshes\",\"https://github.com/Epson-Robots/epson-robot-ros2/blob/9b3cdb3acf633f61affcb91a473b272950b718b2/LICENSE\",\"https://www.epson.eu/en_EU/products/robots/scara-robots/epson-scara-gx4-c251s-rc800-a-rc%2B-8/p/56226\",\"https://epson.com/For-Work/Robots/SCARA/GX4C-SCARA-Robot/p/RGX4-C251SSTS8\"],\"summary\":\"The maker’s source matches the listed GX4-C251S, its four-axis structure and 250 mm reach, and the checked Apache-2.0 licence permits the intended use.\"}",
+ "sandbox": true,
+ "listing_sha": "2536b83c1878",
+ "evidence_basis": "73a14bf246c3"
+}

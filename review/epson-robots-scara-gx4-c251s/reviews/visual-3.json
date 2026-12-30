@@ -1,0 +1,165 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "93a14e02d0a1",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36b4d8d3ffecZV0St62i9AG1w",
+ "started": "2026-12-30T23:31:15Z",
+ "seconds": 29,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The base, horizontal SCARA link, distinctive moving housing, vertical shaft and overhead cable support match the GX4C references in refs/01-photo.jpg and refs/03-maker.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative sizes of the base, link, housing and cable support are plausible compared with refs/01-photo.jpg; the poses differ."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One SCARA arm and one vertical tool shaft are visible, with no duplicated limbs."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible base, arm, covers, cable support, overhead hose and tool shaft are represented. The hose ribbing is simplified."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/front.png and renders/perspective.png the visible components meet at plausible attachment points."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the assembled views; the faceting is consistent with a simplified engineering model."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "Flat grey is acceptable for this engineering description."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "renders/parts.png sensibly groups the fixed support with the base, the moving housing and link with the arm, and the vertical shaft with the flange. The hose grouping is disclosed."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognisable links, housing and shaft without sending a piece to an unrelated location."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "No added motors, boards, gears or other invented internals are apparent in the inspected renders."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting feet",
+    "same_shape": "yes",
+    "note": "The box-shaped base and mounting edge correspond to the visible base in refs/01-photo.jpg and refs/03-maker.jpg."
+   },
+   {
+    "part": "Fixed cable-support upright",
+    "same_shape": "yes",
+    "note": "The bent upright rising behind the arm has the same general profile as in refs/01-photo.jpg."
+   },
+   {
+    "part": "Horizontal arm link",
+    "same_shape": "yes",
+    "note": "The low horizontal link joining the base pivot to the moving housing is present in both renders/perspective.png and refs/01-photo.jpg."
+   },
+   {
+    "part": "Moving arm housing and covers",
+    "same_shape": "yes",
+    "note": "The broad tapered housing, lower cover band and recessed shaft surround correspond to refs/01-photo.jpg and refs/03-maker.jpg."
+   },
+   {
+    "part": "Wrist and tool shaft",
+    "same_shape": "yes",
+    "note": "The vertical shaft protrudes above and below the housing as in the references; no gripper is shown in the reference."
+   },
+   {
+    "part": "Overhead protective hose",
+    "same_shape": "no",
+    "note": "The reference hose is ribbed, whereas renders/perspective.png shows a smooth, faceted loop. The smooth hose is disclosed to visitors."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "yes",
+    "note": "Top fittings and the side connector are represented in renders/perspective.png, corresponding to visible features in refs/01-photo.jpg; fine details cannot all be compared."
+   },
+   {
+    "part": "Head, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "These are not visible in the references and are not expected on this SCARA arm."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The overhead protective hose lacks the ribbing visible in the reference. The visitor limitation explicitly describes the smooth loop; the source file or an upstream render was not available to verify whether the simplification originates there.",
+    "where": "renders/perspective.png; refs/01-photo.jpg",
+    "fix_hint": "Retain the disclosure or use a source-supported ribbed hose if available."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg",
+   "refs/03-maker.jpg"
+  ],
+  "summary": "The model visually matches the GX4C family, with a disclosed simplified overhead hose and no other significant defect found in the inspected views."
+ },
+ "raw": "re visible, with no duplicated limbs.\"\n    },\n    \"completeness\": {\n      \"result\": \"pass\",\n      \"note\": \"The visible base, arm, covers, cable support, overhead hose and tool shaft are represented. The hose ribbing is simplified.\"\n    },\n    \"attachment\": {\n      \"result\": \"pass\",\n      \"note\": \"In renders/front.png and renders/perspective.png the visible components meet at plausible attachment points.\"\n    },\n    \"mesh_quality\": {\n      \"result\": \"pass\",\n      \"note\": \"No severe holes, spikes or shredded surfaces are apparent in the assembled views; the faceting is consistent with a simplified engineering model.\"\n    },\n    \"materials\": {\n      \"result\": \"pass\",\n      \"note\": \"Flat grey is acceptable for this engineering description.\"\n    },\n    \"parts_labels\": {\n      \"result\": \"pass\",\n      \"note\": \"renders/parts.png sensibly groups the fixed support with the base, the moving housing and link with the arm, and the vertical shaft with the flange. The hose grouping is disclosed.\"\n    },\n    \"exploded_view\": {\n      \"result\": \"pass\",\n      \"note\": \"renders/exploded-perspective.png separates recognisable links, housing and shaft without sending a piece to an unrelated location.\"\n    },\n    \"no_invented_internals\": {\n      \"result\": \"pass\",\n      \"note\": \"No added motors, boards, gears or other invented internals are apparent in the inspected renders.\"\n    }\n  },\n  \"parts_check\": [\n    {\n      \"part\": \"Base and mounting feet\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The box-shaped base and mounting edge correspond to the visible base in refs/01-photo.jpg and refs/03-maker.jpg.\"\n    },\n    {\n      \"part\": \"Fixed cable-support upright\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The bent upright rising behind the arm has the same general profile as in refs/01-photo.jpg.\"\n    },\n    {\n      \"part\": \"Horizontal arm link\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The low horizontal link joining the base pivot to the moving housing is present in both renders/perspective.png and refs/01-photo.jpg.\"\n    },\n    {\n      \"part\": \"Moving arm housing and covers\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The broad tapered housing, lower cover band and recessed shaft surround correspond to refs/01-photo.jpg and refs/03-maker.jpg.\"\n    },\n    {\n      \"part\": \"Wrist and tool shaft\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The vertical shaft protrudes above and below the housing as in the references; no gripper is shown in the reference.\"\n    },\n    {\n      \"part\": \"Overhead protective hose\",\n      \"same_shape\": \"no\",\n      \"note\": \"The reference hose is ribbed, whereas renders/perspective.png shows a smooth, faceted loop. The smooth hose is disclosed to visitors.\"\n    },\n    {\n      \"part\": \"Connectors and ports\",\n      \"same_shape\": \"yes\",\n      \"note\": \"Top fittings and the side connector are represented in renders/perspective.png, corresponding to visible features in refs/01-photo.jpg; fine details cannot all be compared.\"\n    },\n    {\n      \"part\": \"Head, legs and wheels\",\n      \"same_shape\": \"not_visible\",\n      \"note\": \"These are not visible in the references and are not expected on this SCARA arm.\"\n    }\n  ],\n  \"defects\": [\n    {\n      \"severity\": \"minor\",\n      \"issue\": \"The overhead protective hose lacks the ribbing visible in the reference. The visitor limitation explicitly describes the smooth loop; the source file or an upstream render was not available to verify whether the simplification originates there.\",\n      \"where\": \"renders/perspective.png; refs/01-photo.jpg\",\n      \"fix_hint\": \"Retain the disclosure or use a source-supported ribbed hose if available.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"renders/front.png\",\n    \"renders/perspective.png\",\n    \"renders/parts.png\",\n    \"renders/exploded-perspective.png\",\n    \"refs/01-photo.jpg\",\n    \"refs/03-maker.jpg\"\n  ],\n  \"summary\": \"The model visually matches the GX4C family, with a disclosed simplified overhead hose and no other significant defect found in the inspected views.\"\n}",
+ "sandbox": true,
+ "listing_sha": "2536b83c1878",
+ "evidence_basis": "73a14bf246c3"
+}

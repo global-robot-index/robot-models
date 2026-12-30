@@ -2736,7 +2736,7 @@ CATALOG += [
            limits=([dict(en="The overhead cable is grouped with the arm in the parts view. Its protective hose is shown as a smooth loop without ribs.",
                          zh="在部件视图中，顶部线缆与机械臂归为一组。保护套管以光滑弧线表示，未展示波纹。")] if model.startswith('GX4-') else []),
            photo_resolution=([dict(part=part, kind='c', note='The hose ribs are omitted in the supplied mesh and this is disclosed.')
-                              for part in ('Overhead cable loop', 'Cable arch', 'Cable loop and support')]
+                              for part in ('Overhead protective hose', 'Overhead hose')]
                              if model.startswith('GX4-') else []),
            opts=dict(xacro_args=dict(rb_model=model),
                      **(dict(shared_visual=dict(parent='j3_link', child='j4_link')) if model.startswith('GX4-') else {}),

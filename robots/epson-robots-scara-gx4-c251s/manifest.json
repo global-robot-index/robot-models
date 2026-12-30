@@ -1,0 +1,356 @@
+{
+  "schema": "gri-robot-package/1",
+  "slug": "epson-robots-scara-gx4-c251s",
+  "robot": "epson-robots-scara-gx4-c251s",
+  "asset": false,
+  "options": [],
+  "category": "industrial-arm",
+  "variant": "SCARA GX4-C251S",
+  "model": {
+    "file": "model.glb",
+    "format": "glb",
+    "compression": "EXT_meshopt_compression",
+    "units": "m",
+    "up": "+y",
+    "ground": "y=0",
+    "nodes": 4,
+    "faces": 40808,
+    "bytes": 212008
+  },
+  "height_m": 0.538,
+  "size_m": [
+    0.366,
+    0.238,
+    0.538
+  ],
+  "faces": 40808,
+  "bytes": 212008,
+  "fidelity": {
+    "level": 3,
+    "key": "engineering-description",
+    "label": "Engineering description"
+  },
+  "modes": [
+    "orbit",
+    "explode",
+    "parts",
+    "joints"
+  ],
+  "bodies": [
+    {
+      "node": "n0",
+      "name": "base_link",
+      "part": "base",
+      "parent": null,
+      "ex": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "c": [
+        -0.1124,
+        0.1578,
+        0.0403
+      ],
+      "faces": 23320
+    },
+    {
+      "node": "n1",
+      "name": "j1_link",
+      "part": "arm",
+      "parent": "n0",
+      "ex": [
+        0.0891,
+        0.0192,
+        -0.0974
+      ],
+      "c": [
+        -0.0233,
+        0.1769,
+        -0.0571
+      ],
+      "faces": 3170
+    },
+    {
+      "node": "n2",
+      "name": "j2_link",
+      "part": "arm",
+      "parent": "n1",
+      "ex": [
+        0.1717,
+        0.1396,
+        -0.0961
+      ],
+      "c": [
+        0.0593,
+        0.2974,
+        -0.0557
+      ],
+      "faces": 13052
+    },
+    {
+      "node": "n3",
+      "name": "j4_link",
+      "part": "flange",
+      "parent": "n2",
+      "ex": [
+        0.249,
+        0.1399,
+        -0.1006
+      ],
+      "c": [
+        0.1366,
+        0.2976,
+        -0.0603
+      ],
+      "faces": 1266
+    }
+  ],
+  "parts": [
+    {
+      "part": "base",
+      "nodes": [
+        "n0"
+      ],
+      "anchor": [
+        -0.1124,
+        0.1578,
+        0.0403
+      ],
+      "fields": [
+        "mounting",
+        "controller"
+      ]
+    },
+    {
+      "part": "arm",
+      "nodes": [
+        "n1",
+        "n2"
+      ],
+      "anchor": [
+        0.0593,
+        0.2974,
+        -0.0557
+      ],
+      "fields": [
+        "joint_speed_dps",
+        "dof",
+        "force_sensing"
+      ]
+    },
+    {
+      "part": "flange",
+      "nodes": [
+        "n3"
+      ],
+      "anchor": [
+        0.1366,
+        0.2976,
+        -0.0603
+      ],
+      "fields": [
+        "payload_kg",
+        "reach_mm"
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "name": "j1_joint",
+      "type": "revolute",
+      "origin": [
+        -0.113,
+        0.156,
+        -0.057
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limit": [
+        -0.8727,
+        4.0143
+      ],
+      "depth": 2,
+      "child": "n1",
+      "moves": [
+        "n1",
+        "n2",
+        "n3"
+      ]
+    },
+    {
+      "name": "j2_joint",
+      "type": "revolute",
+      "origin": [
+        0.011,
+        0.166,
+        -0.057
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limit": [
+        -2.4609,
+        2.4609
+      ],
+      "depth": 3,
+      "child": "n2",
+      "moves": [
+        "n2",
+        "n3"
+      ]
+    },
+    {
+      "name": "j3_joint",
+      "type": "prismatic",
+      "origin": [
+        0.137,
+        0.124,
+        -0.057
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limit": [
+        -0.15,
+        0.0
+      ],
+      "depth": 4,
+      "child": null,
+      "moves": [
+        "n3"
+      ]
+    },
+    {
+      "name": "j4_joint",
+      "type": "revolute",
+      "origin": [
+        0.137,
+        0.124,
+        -0.057
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limit": [
+        -6.2832,
+        6.2832
+      ],
+      "depth": 5,
+      "child": "n3",
+      "moves": [
+        "n3"
+      ]
+    }
+  ],
+  "source": "Epson-Robots/epson-robot-ros2 / epson_robot",
+  "source_url": "https://github.com/Epson-Robots/epson-robot-ros2/tree/9b3cdb3acf63/epson_robot_description/models/GX4-C251S/urdf",
+  "license": "Apache-2.0: Apache License",
+  "provenance": {
+    "repository": "https://github.com/Epson-Robots/epson-robot-ros2",
+    "commit": "9b3cdb3acf633f61affcb91a473b272950b718b2",
+    "file": "epson_robot_description/models/GX4-C251S/urdf/epson_robot.urdf.xacro",
+    "format": "xacro",
+    "author": "Epson (epson_robot_description)",
+    "origin": "maker",
+    "converted": {
+      "tool": "gri-models 0.2.1",
+      "at": "2026-12-30T23:29:57Z"
+    },
+    "ai": {
+      "used": false
+    },
+    "import_notes": [
+      "shared_visual: j4_link is a direct child of j3_link and carries exactly the same geometry in the same world position; the pieces of j3_link are cleared so the geometry is rendered once (from j4_link), with both links and joints kept"
+    ]
+  },
+  "license_info": {
+    "spdx": "Apache-2.0",
+    "status": "allowed",
+    "file": "LICENSE",
+    "attribution": "Apache License"
+  },
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations": [
+    {
+      "en": "The overhead cable is grouped with the arm in the parts view. Its protective hose is shown as a smooth loop without ribs.",
+      "zh": "在部件视图中，顶部线缆与机械臂归为一组。保护套管以光滑弧线表示，未展示波纹。"
+    }
+  ],
+  "photo_resolution": [
+    {
+      "part": "Overhead protective hose",
+      "kind": "c",
+      "note": "The hose ribs are omitted in the supplied mesh and this is disclosed."
+    },
+    {
+      "part": "Overhead hose",
+      "kind": "c",
+      "note": "The hose ribs are omitted in the supplied mesh and this is disclosed."
+    }
+  ],
+  "verification": {
+    "status": "auto-checked",
+    "checks": [
+      {
+        "id": "component-boundaries",
+        "ok": true,
+        "level": "block",
+        "detail": "4 nodes in GLB, 4 in manifest"
+      },
+      {
+        "id": "parts",
+        "ok": true,
+        "level": "block",
+        "detail": "3 parts"
+      },
+      {
+        "id": "explode-finite",
+        "ok": true,
+        "level": "block",
+        "detail": ""
+      },
+      {
+        "id": "joint-pivots-inside",
+        "ok": true,
+        "level": "warn",
+        "detail": ""
+      },
+      {
+        "id": "size",
+        "ok": true,
+        "level": "block",
+        "detail": "207 KB"
+      },
+      {
+        "id": "licence",
+        "ok": true,
+        "level": "block",
+        "detail": "Apache-2.0 -> allowed"
+      },
+      {
+        "id": "meshes-complete",
+        "ok": true,
+        "level": "block",
+        "detail": "shared_visual: j4_link is a direct child of j3_link and carries exactly the same geometry in the same world position; the pieces of j3_link are cleared so the geometry is rendered once (from j4_link), with both links and joints kept"
+      },
+      {
+        "id": "plausible-scale",
+        "ok": true,
+        "level": "block",
+        "detail": "0.538 m (need 0.03 < height < 4.0)"
+      }
+    ],
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}
