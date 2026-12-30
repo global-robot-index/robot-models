@@ -1,7 +1,7 @@
 # Fanuc M-710iD/50M 3D model
 
 **Model shown:** M-710iD/50M  
-Specs, photos and sources: [Fanuc M-710iD/50M on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-m-710id-50m).  
+Interactive 3D, specs and sources: [Fanuc M-710iD/50M on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-m-710id-50m#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-m-710id-50m) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -27,7 +27,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =fanuc-m-710id-50m`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/fanuc-m-710id-50m--0e4ab2a5d12d.glb) (version `0e4ab2a5d12d`), or rebuild it with `python -m gri_models.build =fanuc-m-710id-50m`.
 - Size: 2.013 m tall, 72589 triangles, 375 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/fanuc-m-710id-50m/`](../../review/fanuc-m-710id-50m/).
