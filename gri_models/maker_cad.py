@@ -236,6 +236,34 @@ def core_fit(points_mm, box, tol: float = TOLERANCE, abs_mm: float = 1.0, share:
     return best[1], f"main body without protruding parts {best[2]} mm vs maker {' × '.join(f'{b:g}' for b in box)} mm (limit {tol * 100:g} % or {abs_mm:g} mm)"
 
 
+def _round_mount(verts, end: str, box) -> tuple[bool, str]:
+    """Gripper drawings giving flange Ø × Ø × length, excluding the side lead.
+
+    Inspect the mounting end identified on the drawing, not a best-fit section.
+    Verify the full rim as well as length, including the fixed jaws.
+    """
+    import numpy as np
+    if verts is None or end not in ('x', '-x', 'y', '-y', 'z', '-z') or len(box) != 3 or box[0] != box[1]:
+        return False, 'need a mounting end and a diameter × diameter × length drawing'
+    v = np.asarray(verts, dtype=float) * 1000
+    if not v.size or not np.isfinite(v).all():
+        return False, 'missing vertices at mounting end'
+    axis = 'xyz'.index(end[-1])
+    dist = v[:, axis] * (-1 if end.startswith('-') else 1)
+    xy = np.delete(v[dist >= dist.max() - 8], axis, 1)
+    xy -= (xy.max(0) + xy.min(0)) / 2
+    radius = np.linalg.norm(xy, axis=1)
+    outer = xy[radius >= radius.max() - 0.5]
+    counts, _ = np.histogram(np.arctan2(outer[:, 1], outer[:, 0]), bins=24, range=(-np.pi, np.pi))
+    if not counts.all():
+        return False, f'no complete circular rim at {end} mounting end'
+    got = [*np.ptp(xy, axis=0), np.ptp(dist)]
+    ok = all(abs(a - b) <= max(1, TOLERANCE * b) for a, b in zip(got, box))
+    return ok, (f"round mount at {end} and full length excluding side lead: "
+                f"{' × '.join(f'{x:.1f}' for x in got)} mm vs maker {' × '.join(f'{x:g}' for x in box)} mm "
+                f"(limit {TOLERANCE * 100:g} % or 1 mm)")
+
+
 def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None, live_text=db_text, points=None) -> tuple[bool, str]:
     """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
     if not spec:
@@ -246,6 +274,9 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
         if now is not None and now != spec['text']:
             return False, f"catalog size '{spec['text']}' differs from the live {spec['spec']} '{now}'"
     if spec.get('measure') == 'box':
+        if 'round_mount' in spec:
+            ok, detail = _round_mount(verts, spec['round_mount'], spec['boxes'][0]['mm'])
+            return ok, f"{detail} ({spec.get('spec', 'catalog')}; whole file: {m['size_m']} m)"
         res = [(*box_fit([x * 1000 for x in m['size_m']], b['mm']), b.get('note', '')) for b in spec['boxes']]
         ok, detail, note = next((r for r in res if r[0]), res[0])
         if not ok and points is not None and spec.get('core'):

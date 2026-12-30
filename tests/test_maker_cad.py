@@ -158,6 +158,22 @@ def test_core_fit_measures_the_body_without_shaft_and_cable():
     assert not mc.core_fit(pts * 1.1, [32, 32, 48])[0]   # a scaled file
 
 
+def test_mounting_diameter_excludes_the_side_lead_but_checks_whole_length():
+    import numpy as np
+    m = {'robot': 'x', 'size_m': [.116, .068, .133]}
+    spec = {'measure': 'box', 'round_mount': '-z', 'boxes': [{'mm': [68, 68, 133]}]}
+    flange = _cyl(34, 8)
+    body = _cyl(17, 125, z=8)
+    lead = _cyl(3, 82, axis=0) + [0, 0, 24]
+    v = np.concatenate([flange, body, lead]) / 1000
+    assert mc.size_check(m, spec, verts=v)[0]
+    assert not mc.size_check(m, {**spec, 'round_mount': 'z'}, verts=v)[0]
+    assert not mc.size_check(m, spec, verts=v * [1, 1, .9])[0]
+    assert not mc.size_check(m, spec, verts=v * [.9, .9, 1])[0]
+    # An incomplete arc can have the right bounding box.
+    assert not mc.size_check(m, spec, verts=v[(v[:, 0] <= .01) | (v[:, 1] <= .01)])[0]
+
+
 def test_cad_axes_needs_the_same_file_and_an_exact_sum():
     m = {'robot': 'x', 'slug': 'x', 'size_m': [0.9, 0.4, 1.5], 'access': {'sha256': 'abc'}}
     sc = {'measure': 'cad_axes', 'figure_mm': 1473, 'dims_mm': [85, 640, 748.6], 'sha256': 'abc'}
