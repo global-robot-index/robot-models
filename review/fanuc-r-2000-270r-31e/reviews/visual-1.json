@@ -1,0 +1,158 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "ba919d763a67",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36d84617ffeRA5O479M3fvgTJ",
+ "started": "2026-12-30T22:52:33Z",
+ "seconds": 24,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/left.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The base, offset arm, tapered FANUC-branded forearm and compact wrist in renders/perspective.png correspond to the maker photo refs/01-photo.jpg; the pose differs."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative sizes of the base, arm links, tapered forearm and wrist are plausible against refs/01-photo.jpg, allowing for the different joint pose."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated arm with one wrist and tool flange is visible, matching the reference."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The principal visible exterior components, including the base, arm links, covers, wrist, flange and external cable routing, are represented."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/front.png and renders/perspective.png the major links and wrist meet at their joints; no clearly detached component or severe intersection is visible."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the opened assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "Yellow shells, black base and cable details, and red motor ends broadly match refs/01-photo.jpg. The black base appears very dark in renders/perspective.png, though its shape is visible in renders/parts.png."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, base, arm, wrist and flange colours correspond sensibly to those components."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "In renders/exploded-perspective.png the base, arm links, wrist and flange separate along recognisable relationships."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The visible details appear to be exterior link, motor-cover and cable geometry; no added internal hardware is apparent."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting feet",
+    "same_shape": "yes",
+    "note": "The low, flared mounting base and projecting feet are consistent with refs/01-photo.jpg; the shape is clearer in renders/parts.png than in the dark assembled render."
+   },
+   {
+    "part": "Rotating body and shoulder housing",
+    "same_shape": "yes",
+    "note": "The low yellow body, large rounded rear housing and side shoulder drive correspond to the reference."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "The curved link between shoulder and elbow is consistent with the reference, rotated into a different pose."
+   },
+   {
+    "part": "Forearm and covers",
+    "same_shape": "yes",
+    "note": "The long tapered shell and black triangular FANUC panel match the reference in overall shape."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The narrow wrist neck, rounded side joint and end flange correspond to the reference; no gripper is shown in either."
+   },
+   {
+    "part": "Connectors, ports and cables",
+    "same_shape": "yes",
+    "note": "External cable runs and red-ended drive housings are represented; small connector details cannot all be compared from the available reference angle."
+   },
+   {
+    "part": "Head",
+    "same_shape": "not_visible",
+    "note": "Not applicable: this industrial arm has no separate head."
+   },
+   {
+    "part": "Wheels or tracks",
+    "same_shape": "not_visible",
+    "note": "Not applicable: the reference shows a fixed mounting base."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/left.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The delivered model visually matches the referenced FANUC arm in its principal geometry and has no apparent major defect in the inspected views."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The base, offset arm, tapered FANUC-branded forearm and compact wrist in renders/perspective.png correspond to the maker photo refs/01-photo.jpg; the pose differs.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative sizes of the base, arm links, tapered forearm and wrist are plausible against refs/01-photo.jpg, allowing for the different joint pose.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated arm with one wrist and tool flange is visible, matching the reference.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The principal visible exterior components, including the base, arm links, covers, wrist, flange and external cable routing, are represented.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In renders/front.png and renders/perspective.png the major links and wrist meet at their joints; no clearly detached component or severe intersection is visible.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are apparent in the opened assembled views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"Yellow shells, black base and cable details, and red motor ends broadly match refs/01-photo.jpg. The black base appears very dark in renders/perspective.png, though its shape is visible in renders/parts.png.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, base, arm, wrist and flange colours correspond sensibly to those components.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"In renders/exploded-perspective.png the base, arm links, wrist and flange separate along recognisable relationships.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The visible details appear to be exterior link, motor-cover and cable geometry; no added internal hardware is apparent.\"}},\"parts_check\":[{\"part\":\"Base and mounting feet\",\"same_shape\":\"yes\",\"note\":\"The low, flared mounting base and projecting feet are consistent with refs/01-photo.jpg; the shape is clearer in renders/parts.png than in the dark assembled render.\"},{\"part\":\"Rotating body and shoulder housing\",\"same_shape\":\"yes\",\"note\":\"The low yellow body, large rounded rear housing and side shoulder drive correspond to the reference.\"},{\"part\":\"Upper arm\",\"same_shape\":\"yes\",\"note\":\"The curved link between shoulder and elbow is consistent with the reference, rotated into a different pose.\"},{\"part\":\"Forearm and covers\",\"same_shape\":\"yes\",\"note\":\"The long tapered shell and black triangular FANUC panel match the reference in overall shape.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"The narrow wrist neck, rounded side joint and end flange correspond to the reference; no gripper is shown in either.\"},{\"part\":\"Connectors, ports and cables\",\"same_shape\":\"yes\",\"note\":\"External cable runs and red-ended drive housings are represented; small connector details cannot all be compared from the available reference angle.\"},{\"part\":\"Head\",\"same_shape\":\"not_visible\",\"note\":\"Not applicable: this industrial arm has no separate head.\"},{\"part\":\"Wheels or tracks\",\"same_shape\":\"not_visible\",\"note\":\"Not applicable: the reference shows a fixed mounting base.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/left.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\"],\"summary\":\"The delivered model visually matches the referenced FANUC arm in its principal geometry and has no apparent major defect in the inspected views.\"}",
+ "sandbox": true,
+ "listing_sha": "40a8b9461ce9",
+ "evidence_basis": "63f0215e0917"
+}

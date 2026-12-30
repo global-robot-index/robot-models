@@ -1,0 +1,158 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "eaeb8ede2d62",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36d97988ffeYS1b1rn5wSD1yX",
+ "started": "2026-12-30T22:51:14Z",
+ "seconds": 28,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/left.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The base, counterbalance housing, curved arm, tapered forearm and compact wrist in renders/perspective.png correspond to the product in refs/01-photo.jpg, allowing for the different pose."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative lengths and bulk of the main links are plausible against refs/01-photo.jpg; the poses differ."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated industrial arm and one wrist are visible in renders/perspective.png."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The principal external assemblies, including the base, arm covers, wrist and tool flange, are present in renders/perspective.png."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The main assemblies join at plausible joint locations in renders/front.png and renders/perspective.png."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the opened assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "Yellow covers, black base and motor housings, and red motor ends are consistent with refs/01-photo.jpg."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, base, arm, wrist and flange colours identify the corresponding assemblies sensibly."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates the base, arm joints, wrist and flange into recognisable related pieces."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The opened renders show external link and joint geometry, not apparent invented internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting feet",
+    "same_shape": "yes",
+    "note": "The broad mounting base and side projection are consistent with refs/01-photo.jpg; the dark material obscures detail in renders/perspective.png, but the shape is clearer in renders/parts.png."
+   },
+   {
+    "part": "Body and counterbalance housing",
+    "same_shape": "yes",
+    "note": "The large rounded horizontal housing and supporting frame are present in renders/perspective.png, as in refs/01-photo.jpg."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "The curved link between the shoulder and elbow is consistent in overall shape; it is upright in renders/perspective.png and extended in refs/01-photo.jpg."
+   },
+   {
+    "part": "Forearm and covers",
+    "same_shape": "yes",
+    "note": "The tapered forearm and triangular dark side panel match the broad design in refs/01-photo.jpg, with a different joint pose."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The compact wrist with a round side cover and terminal flange is present in renders/perspective.png and refs/01-photo.jpg."
+   },
+   {
+    "part": "External motor housings and cables",
+    "same_shape": "yes",
+    "note": "Black housings with red ends and external cable runs are visible in both renders/perspective.png and refs/01-photo.jpg, though their apparent orientation changes with pose."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "Individual base connectors are not sufficiently visible in refs/01-photo.jpg to compare their shapes."
+   },
+   {
+    "part": "Head, legs, wheels and gripper",
+    "same_shape": "not_visible",
+    "note": "These are not visible as separate components on the referenced industrial arm; no gripper is fitted in the reference."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/left.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model’s principal external geometry matches the referenced FANUC arm, with no significant visual defect identified in the opened views."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The base, counterbalance housing, curved arm, tapered forearm and compact wrist in renders/perspective.png correspond to the product in refs/01-photo.jpg, allowing for the different pose.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative lengths and bulk of the main links are plausible against refs/01-photo.jpg; the poses differ.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated industrial arm and one wrist are visible in renders/perspective.png.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The principal external assemblies, including the base, arm covers, wrist and tool flange, are present in renders/perspective.png.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The main assemblies join at plausible joint locations in renders/front.png and renders/perspective.png.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are apparent in the opened assembled views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"Yellow covers, black base and motor housings, and red motor ends are consistent with refs/01-photo.jpg.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, base, arm, wrist and flange colours identify the corresponding assemblies sensibly.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates the base, arm joints, wrist and flange into recognisable related pieces.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The opened renders show external link and joint geometry, not apparent invented internal hardware.\"}},\"parts_check\":[{\"part\":\"Base and mounting feet\",\"same_shape\":\"yes\",\"note\":\"The broad mounting base and side projection are consistent with refs/01-photo.jpg; the dark material obscures detail in renders/perspective.png, but the shape is clearer in renders/parts.png.\"},{\"part\":\"Body and counterbalance housing\",\"same_shape\":\"yes\",\"note\":\"The large rounded horizontal housing and supporting frame are present in renders/perspective.png, as in refs/01-photo.jpg.\"},{\"part\":\"Upper arm\",\"same_shape\":\"yes\",\"note\":\"The curved link between the shoulder and elbow is consistent in overall shape; it is upright in renders/perspective.png and extended in refs/01-photo.jpg.\"},{\"part\":\"Forearm and covers\",\"same_shape\":\"yes\",\"note\":\"The tapered forearm and triangular dark side panel match the broad design in refs/01-photo.jpg, with a different joint pose.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"The compact wrist with a round side cover and terminal flange is present in renders/perspective.png and refs/01-photo.jpg.\"},{\"part\":\"External motor housings and cables\",\"same_shape\":\"yes\",\"note\":\"Black housings with red ends and external cable runs are visible in both renders/perspective.png and refs/01-photo.jpg, though their apparent orientation changes with pose.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"Individual base connectors are not sufficiently visible in refs/01-photo.jpg to compare their shapes.\"},{\"part\":\"Head, legs, wheels and gripper\",\"same_shape\":\"not_visible\",\"note\":\"These are not visible as separate components on the referenced industrial arm; no gripper is fitted in the reference.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/left.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\"],\"summary\":\"The model’s principal external geometry matches the referenced FANUC arm, with no significant visual defect identified in the opened views.\"}",
+ "sandbox": true,
+ "listing_sha": "8052735b8e15",
+ "evidence_basis": "8503dd9a1848"
+}

@@ -1,0 +1,170 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "dc1dedaaa5e1",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d36da3ef0ffeH4FY81tW412dXv",
+ "started": "2026-12-30T22:50:24Z",
+ "seconds": 50,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/robot/r2000_210f_31e.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.eu/eu-en/product/robot/r-2000210f-31e",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_r2000_description/robot",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/urdf/r2000_210f_31e_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/meshes/r2000_210f_31e",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/meshes/r2000_210f_31e/visual",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "FANUC's source macro explicitly describes R-2000/210F-31E and references meshes for that exact model. FANUC's product page identifies it as the 210 kg, 3,100 mm reach R-2000/E model."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label matches the source robot and macro names; no optional equipment is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The R-2000 package declares Apache-2.0, and the source macro carries the same SPDX identifier. The repository describes its visual meshes as part of the robot descriptions; the inspected model mesh folders contain no separate restrictive licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 sections 2 and 4 permit public display, derivatives and redistribution in object form, subject to licence and applicable notice requirements. facts.json states that the source licence copy ships with the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured root-link bounds are 1,035 × 605 mm versus the listed 812 × 605 mm footprint; the longer dimension differs by about 27%, but mesh bounds and mounting footprint may use different definitions. The 2.417 m zero-pose measurement from J2 is not directly comparable to the maker's 3.1 m maximum reach."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro has six revolute joints, matching FANUC's six axes. facts.json reports six moving joints in the viewer and reversible joint motion; that supports the displayed animation but does not independently establish physical motion accuracy."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source contains a base and six joint-link meshes, consistent with the seven reported components and joint mode. The explode note describes link separation rather than internal disassembly, and no options are claimed."
+   }
+  },
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The measured base-link bounding dimension exceeds the listed footprint by about 27%; the two measurements may not describe the same boundaries.",
+    "where": "facts.json: measured.base_footprint_m and gri_specs.footprint",
+    "fix_hint": "Compare the model's actual mounting-contact dimensions with the maker's dimensioned footprint drawing and document the measurement definition."
+   }
+  ],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_r2000_description/robot",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/robot/r2000_210f_31e.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/urdf/r2000_210f_31e_urdf_macro.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/package.xml",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/meshes/r2000_210f_31e/visual",
+   "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "https://www.fanuc.eu/eu-en/product/robot/r-2000210f-31e"
+  ],
+  "summary": "The maker's source matches the listed robot and carries permissive licensing; the apparent footprint discrepancy needs a like-for-like measurement."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"FANUC's source macro explicitly describes R-2000/210F-31E and references meshes for that exact model. FANUC's product page identifies it as the 210 kg, 3,100 mm reach R-2000/E model.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The label matches the source robot and macro names; no optional equipment is claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The R-2000 package declares Apache-2.0, and the source macro carries the same SPDX identifier. The repository describes its visual meshes as part of the robot descriptions; the inspected model mesh folders contain no separate restrictive licence.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"Apache-2.0 sections 2 and 4 permit public display, derivatives and redistribution in object form, subject to licence and applicable notice requirements. facts.json states that the source licence copy ships with the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The measured root-link bounds are 1,035 × 605 mm versus the listed 812 × 605 mm footprint; the longer dimension differs by about 27%, but mesh bounds and mounting footprint may use different definitions. The 2.417 m zero-pose measurement from J2 is not directly comparable to the maker's 3.1 m maximum reach.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source macro has six revolute joints, matching FANUC's six axes. facts.json reports six moving joints in the viewer and reversible joint motion; that supports the displayed animation but does not independently establish physical motion accuracy.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The source contains a base and six joint-link meshes, consistent with the seven reported components and joint mode. The explode note describes link separation rather than internal disassembly, and no options are claimed.\"\n    }\n  },\n  \"defects\": [\n    {\n      \"severity\": \"minor\",\n      \"issue\": \"The measured base-link bounding dimension exceeds the listed footprint by about 27%; the two measurements may not describe the same boundaries.\",\n      \"where\": \"facts.json: measured.base_footprint_m and gri_specs.footprint\",\n      \"fix_hint\": \"Compare the model's actual mounting-contact dimensions with the maker's dimensioned footprint drawing and document the measurement definition.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_r2000_description/robot\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/robot/r2000_210f_31e.urdf.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/urdf/r2000_210f_31e_urdf_macro.xacro\",\n    \"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/package.xml\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/blob/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md\",\n    \"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description/meshes/r2000_210f_31e/visual\",\n    \"https://www.apache.org/licenses/LICENSE-2.0.txt\",\n    \"https://www.fanuc.eu/eu-en/product/robot/r-2000210f-31e\"\n  ],\n  \"summary\": \"The maker's source matches the listed robot and carries permissive licensing; the apparent footprint discrepancy needs a like-for-like measurement.\"\n}",
+ "sandbox": true,
+ "listing_sha": "f6a02c51a614",
+ "evidence_basis": "17c490fa0d65"
+}

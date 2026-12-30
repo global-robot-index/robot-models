@@ -1,0 +1,449 @@
+{
+ "key": "fanuc-r-2000-270r-31e",
+ "model_version": "ba919d763a67",
+ "gri_listing": {
+  "slug": "fanuc-r-2000-270r-31e",
+  "name": "R-2000/270R-31E",
+  "maker": "FANUC",
+  "maker_website": "https://www.fanuc.co.jp",
+  "family": null,
+  "category": "industrial-arm",
+  "page": "https://globalrobotindex.com/en/robots/fanuc-r-2000-270r-31e",
+  "photo_source_page": "https://www.fanuc.eu/eu-en/product/robot/r-2000270r-31e"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "large panel handling, heavy spot welding, material handling, palletizing, machine tending, assembly",
+   "confirmed_twice_on": "https://www.fanuc.eu/eu-en/product/robot/r-2000270r-31e"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "articulated",
+   "confirmed_twice_on": "https://www.fanuc.eu/eu-en/product/robot/r-2000270r-31e"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Ethernet, DeviceNet, PROFINET, CC-Link, CC-Link IE, EtherNet/IP, EtherCAT (with controller R-50iA)",
+   "confirmed_twice_on": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/R-50iA(E)-05.pdf"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "R-50iA",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "footprint",
+   "value_text": "812 × 605 mm",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP54 body, IP67 wrist and J3 arm",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "J1 370°, J2 200°, J3 395°, J4 720°, J5 250°, J6 720°",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "J1 110°/s, J2 90°/s, J3 90°/s, J4 130°/s, J5 130°/s, J6 210°/s",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "rack-mounted (robot stands upright; the data sheet lists this position as floor)",
+   "confirmed_twice_on": "https://www.fanuc.eu/eu-en/product/robot/r-2000270r-31e"
+  },
+  {
+   "field_key": "noise_db",
+   "value_num": 70,
+   "unit": "dB",
+   "value_text": "up to 70 dB",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 45,
+   "unit": "°C",
+   "value_text": "0 to 45 °C",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 270,
+   "unit": "kg",
+   "value_text": "270 kg",
+   "confirmed_twice_on": "https://www.fanuc.eu/eu-en/product/robot/r-2000270r-31e"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 3000,
+   "unit": "W",
+   "value_text": "3000 W (average)",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 3095,
+   "unit": "mm",
+   "value_text": "3095 mm",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.05,
+   "unit": "mm",
+   "value_text": "±0.05 mm",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ZDT (Zero Down Time), ROBOGUIDE simulation software",
+   "confirmed_twice_on": "https://www.fanuc.eu/eu-en/product/robot/r-2000270r-31e"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "380-575 V, 3-phase, 50/60 Hz",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 1570,
+   "unit": "kg",
+   "value_text": "1570 kg (mechanical weight)",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  },
+  {
+   "field_key": "wrist_moment",
+   "value_text": "J4 1770 N·m, J5 1770 N·m, J6 1020 N·m",
+   "confirmed_twice_on": "https://d16ohktstcjvly.cloudfront.net/asset/513891251684/document_3g4t0tprt575t8ga30dt32bv2g"
+  }
+ ],
+ "asset": {
+  "variant_label": "R-2000/270R-31E",
+  "options_shown": [],
+  "source_repository": "https://github.com/FANUC-CORPORATION/fanuc_description",
+  "commit": "fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+  "file_in_repository": "fanuc_r2000_description/robot/r2000_270r_31e.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_r2000_description/robot",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "r2000_270r_31e.urdf.xacro",
+   "name_attr": "r2000_270r_31e",
+   "links": [
+    "world",
+    "ee_link",
+    "base_link",
+    "J1_link",
+    "J2_link",
+    "J3_link",
+    "J4_link",
+    "J5_link",
+    "J6_link",
+    "wbase",
+    "flange",
+    "fanuc_flange"
+   ],
+   "joints": [
+    "J1 (revolute)",
+    "J2 (revolute)",
+    "J3 (revolute)",
+    "J4 (revolute)",
+    "J5 (revolute)",
+    "J6 (revolute)",
+    "base_link-wbase (fixed)",
+    "J6-flange (fixed)",
+    "flange-fanuc_flange (fixed)",
+    "base_joint (fixed)",
+    "child_joint (fixed)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": []
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "Apache License\nVersion 2.0, January 2004\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\n\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\n\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\n\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\n\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\n\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\n\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\n\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\n\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, ve"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts",
+   "joints"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 3
+   },
+   {
+    "part": "wrist",
+    "components": 2
+   },
+   {
+    "part": "flange",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": []
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/fanuc-r-2000-270r-31e-54c82395b9c16c8a9f47ef3ad81b12f98848e11ccd2bb533b021892159fe87f0.png",
+   "page": "https://www.fanuc.eu/eu-en/product/robot/r-2000270r-31e",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://d16ohktstcjvly.cloudfront.net/image/513891251684/image_svth9nghmh35f74p7og6bqd42u/-T4%3A3-FJPG",
+   "page": "https://www.fanuc.eu/eu-en/product/robot/r-2000270r-31e",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://d16ohktstcjvly.cloudfront.net/image/513891251684/image_svth9nghmh35f74p7og6bqd42u/-T3%3A2s-FJPG,Q85",
+   "page": "https://www.fanuc.eu/eu-en/product/robot/r-2000270r-31e",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 2.071,
+  "overall_extent_m": [
+   2.927,
+   0.944
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 6,
+  "components": 7,
+  "joint_types": [
+   "revolute"
+  ],
+  "base_footprint_m": [
+   1.035,
+   0.605
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)",
+  "reach_from_joint2_m": 2.066,
+  "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1093 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "2.071 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1120216 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 2.927 x 2.071 x 0.944 m vs manifest h 2.071"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219910 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 3.00 m from centre (size 2.93 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "joints-valid",
+    "ok": true,
+    "level": "block",
+    "detail": "6 moving joints; unknown nodes 0"
+   },
+   {
+    "id": "joint-motion-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece while moving 2.12 m"
+   },
+   {
+    "id": "joints-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.3 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219910,
+   "verts": 114077,
+   "meshes": 7,
+   "bytes": 1120216,
+   "size": [
+    2.9267001152038574,
+    2.071000099182129,
+    0.9444999694824219
+   ],
+   "minY": -0.19066693995317927,
+   "gpuMB": 6.3
+  }
+ }
+}
