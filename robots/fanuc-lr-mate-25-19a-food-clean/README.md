@@ -1,7 +1,7 @@
 # Fanuc LR Mate/25-19A Food/Clean 3D model
 
 **Model shown:** LR Mate/25-19A Food/Clean  
-Specs, photos and sources: [Fanuc LR Mate/25-19A Food/Clean on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-lr-mate-25-19a-food-clean).  
+Interactive 3D, specs and sources: [Fanuc LR Mate/25-19A Food/Clean on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-lr-mate-25-19a-food-clean#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-lr-mate-25-19a-food-clean) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -25,7 +25,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =fanuc-lr-mate-25-19a-food-clean`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/fanuc-lr-mate-25-19a-food-clean--1f2f5420e0e9.glb) (version `1f2f5420e0e9`), or rebuild it with `python -m gri_models.build =fanuc-lr-mate-25-19a-food-clean`.
 - Size: 1.76 m tall, 168054 triangles, 808 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/fanuc-lr-mate-25-19a-food-clean/`](../../review/fanuc-lr-mate-25-19a-food-clean/).

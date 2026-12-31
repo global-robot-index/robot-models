@@ -1,7 +1,7 @@
 # Fanuc LR Mate/35-14A 3D model
 
 **Model shown:** LR Mate/35-14A  
-Specs, photos and sources: [Fanuc LR Mate/35-14A on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-lr-mate-35-14a).  
+Interactive 3D, specs and sources: [Fanuc LR Mate/35-14A on Global Robot Index](https://globalrobotindex.com/en/robots/fanuc-lr-mate-35-14a#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/fanuc-lr-mate-35-14a) · [all Fanuc robots](https://globalrobotindex.com/en/companies/fanuc) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -25,7 +25,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =fanuc-lr-mate-35-14a`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/fanuc-lr-mate-35-14a--9eb9b89d7666.glb) (version `9eb9b89d7666`), or rebuild it with `python -m gri_models.build =fanuc-lr-mate-35-14a`.
 - Size: 1.492 m tall, 148424 triangles, 736 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/fanuc-lr-mate-35-14a/`](../../review/fanuc-lr-mate-35-14a/).
