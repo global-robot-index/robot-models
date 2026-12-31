@@ -1,7 +1,7 @@
 # UFACTORY Vacuum Gripper Lite 3D model
 
 **Model shown:** Vacuum Gripper Lite  
-Specs, photos and sources: [UFACTORY Vacuum Gripper Lite on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-vacuum-gripper-lite).  
+Interactive 3D, specs and sources: [UFACTORY Vacuum Gripper Lite on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-vacuum-gripper-lite#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/ufactory-vacuum-gripper-lite) · [all UFACTORY robots](https://globalrobotindex.com/en/companies/ufactory) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -29,7 +29,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =ufactory-vacuum-gripper-lite`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/ufactory-vacuum-gripper-lite--b455b95a37bd.glb) (version `b455b95a37bd`), or rebuild it with `python -m gri_models.build =ufactory-vacuum-gripper-lite`.
 - Size: 0.061 m tall, 5662 triangles, 32 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/ufactory-vacuum-gripper-lite/`](../../review/ufactory-vacuum-gripper-lite/).

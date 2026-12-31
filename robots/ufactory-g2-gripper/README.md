@@ -1,7 +1,7 @@
 # UFACTORY G2 Gripper 3D model
 
 **Model shown:** Gripper G2  
-Specs, photos and sources: [UFACTORY G2 Gripper on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-g2-gripper).  
+Interactive 3D, specs and sources: [UFACTORY G2 Gripper on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-g2-gripper#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/ufactory-g2-gripper) · [all UFACTORY robots](https://globalrobotindex.com/en/companies/ufactory) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -31,7 +31,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =ufactory-g2-gripper`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/ufactory-g2-gripper--6f35a2488f68.glb) (version `6f35a2488f68`), or rebuild it with `python -m gri_models.build =ufactory-g2-gripper`.
 - Size: 0.167 m tall, 75355 triangles, 372 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/ufactory-g2-gripper/`](../../review/ufactory-g2-gripper/).

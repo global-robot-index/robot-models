@@ -1,7 +1,7 @@
 # UFACTORY Gripper Lite 3D model
 
 **Model shown:** Gripper Lite  
-Specs, photos and sources: [UFACTORY Gripper Lite on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-gripper-lite).  
+Interactive 3D, specs and sources: [UFACTORY Gripper Lite on Global Robot Index](https://globalrobotindex.com/en/robots/ufactory-gripper-lite#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/ufactory-gripper-lite) · [all UFACTORY robots](https://globalrobotindex.com/en/companies/ufactory) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -30,7 +30,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =ufactory-gripper-lite`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/ufactory-gripper-lite--0ffca379d817.glb) (version `0ffca379d817`), or rebuild it with `python -m gri_models.build =ufactory-gripper-lite`.
 - Size: 0.081 m tall, 11048 triangles, 59 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/ufactory-gripper-lite/`](../../review/ufactory-gripper-lite/).
