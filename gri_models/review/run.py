@@ -195,7 +195,7 @@ def stage_version(key: str, v: str, robot_id: str) -> None:
                                      'source': m['source'], 'source_url': m['source_url'], 'license': m['license']}], 'key,version')
 
 
-def _http(method: str, url: str, body: dict | None = None, headers: dict | None = None, timeout: int = 60):
+def _request(method: str, url: str, body: dict | None = None, headers: dict | None = None):
     h = {k: v for k, v in (headers or {}).items() if k.lower() != 'x-gri-bypass'}
     data = None
     if body is not None:
@@ -207,6 +207,11 @@ def _http(method: str, url: str, body: dict | None = None, headers: dict | None 
         bypass = _secret('gri-fw-bypass', 'GRI_FW_BYPASS')
         if bypass:
             req.add_unredirected_header('X-gri-bypass', bypass)
+    return req
+
+
+def _http(method: str, url: str, body: dict | None = None, headers: dict | None = None, timeout: int = 60):
+    req = _request(method, url, body, headers)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status, r.read()
@@ -238,14 +243,10 @@ def healthy(site: str) -> str | None:
 
     Measures the time to the response headers (server work), not the download: a 0.5 MB page
     over a slow office connection must not stop publication while the server answers in 1 s."""
-    h = {}
-    bypass = _secret('gri-fw-bypass', 'GRI_FW_BYPASS')
-    if bypass:
-        h['x-gri-bypass'] = bypass
     for path in ('/en', '/en/robots/unitree-g1'):
         t = time.time()
         try:
-            with urllib.request.urlopen(urllib.request.Request(f'{site}{path}', headers=h), timeout=25) as r:
+            with urllib.request.urlopen(_request('GET', f'{site}{path}'), timeout=25) as r:
                 code, wait = r.status, time.time() - t
                 r.read()
         except urllib.error.HTTPError as x:
