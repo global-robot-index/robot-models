@@ -1,0 +1,371 @@
+{
+ "key": "ufactory-vacuum-gripper-lite",
+ "model_version": "b455b95a37bd",
+ "gri_listing": {
+  "slug": "ufactory-vacuum-gripper-lite",
+  "name": "Vacuum Gripper Lite",
+  "maker": "UFACTORY",
+  "maker_website": "https://www.ufactory.cc",
+  "family": null,
+  "category": "dexterous-hand",
+  "page": "https://globalrobotindex.com/en/robots/ufactory-vacuum-gripper-lite",
+  "photo_source_page": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "handling lightweight objects with flat, smooth surfaces",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "certifications",
+   "value_text": "CE",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Digital I/O",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "79 × 78 × 55 mm (L × W × H)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "drive",
+   "value_text": "vacuum",
+   "confirmed_twice_on": "https://www.ufactory.cc/upfiles/download/202611/9YPWVGX05Q0I.pdf"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP40",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "noise_db",
+   "value_num": 60,
+   "unit": "dB",
+   "value_text": "up to 60 dB (at 30 cm)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 50,
+   "unit": "°C",
+   "value_text": "0 to 50 °C",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 1,
+   "unit": "kg",
+   "value_text": "1 kg (hardware manual states 600 g)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 0.5,
+   "unit": "W",
+   "value_text": "0.5 W (static)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "24 V DC, 500 mA max.",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "warranty_months",
+   "value_num": 12,
+   "unit": "months",
+   "value_text": "12 months",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 0.19,
+   "unit": "kg",
+   "value_text": "0.19 kg",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite"
+  }
+ ],
+ "asset": {
+  "variant_label": "Vacuum Gripper Lite",
+  "options_shown": [],
+  "source_repository": "https://github.com/xArm-Developer/xarm_ros2",
+  "commit": "ac736c92b02de7ca7e0be6f737d77d46707464d8",
+  "file_in_repository": "xarm_description/urdf/xarm_device.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "xarm_device.urdf.xacro",
+   "name_attr": "UF_ROBOT",
+   "links": [
+    "world",
+    "link_base",
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "link6",
+    "link_eef",
+    "uflite_vacuum_gripper_link",
+    "link_tcp"
+   ],
+   "joints": [
+    "world_joint (fixed)",
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "joint6 (revolute)",
+    "joint_eef (fixed)",
+    "vacuum_gripper_fix (fixed)",
+    "joint_tcp (fixed)"
+   ],
+   "xacro_arguments_used": {
+    "dof": "6",
+    "robot_type": "lite",
+    "add_vacuum_gripper": "true"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "Standalone tool: uflite_vacuum_gripper_link and all descendants; removed fixed mount vacuum_gripper_fix and host robot.",
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "BSD-3-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright (c) 2018, UFACTORY Inc."
+  },
+  "licence_file_excerpt": "Copyright (c) 2018, UFACTORY Inc.\n\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n    * Redistributions of source code must retain the above copyright notice,\n      this list of conditions and the following disclaimer.\n    * Redistributions in binary form must reproduce the above copyright notice,\n      this list of conditions and the following disclaimer in the documentation\n      and/or other materials provided with the distribution.\n    * Neither the name of the copyright holder nor the names of its contributors\n      may be used to endorse or promote products derived from this software\n      without specific prior written permission.\n      \nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT \nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR \nA PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR \nCONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, \nEXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, \nPROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR \nPROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF \nLIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING \nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS \nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit"
+  ],
+  "component_groups": [
+   {
+    "part": "gripper",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Static tool only. The host arm, external cables and hoses are not shown. The pose does not indicate working stroke.",
+   "The two screw heads in the top recess are omitted. The suction cup is shown opaque."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/ufactory-vacuum-gripper-lite-54cbc5d4ae252638435e62d1b41768f129b21dec59e6bae65e15fb5645843929.png",
+   "page": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "http://cdn.shopify.com/s/files/1/0012/6979/2886/files/P1_db6a2e4b-4537-428b-94e1-f4c5944e6c79.jpg?v=1784528509",
+   "page": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite?variant=43866222198902",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0012/6979/2886/files/P1_db6a2e4b-4537-428b-94e1-f4c5944e6c79.jpg?v=1784528509&width=3840",
+   "page": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite?variant=43866222198902",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/ufactory-vacuum-gripper-lite/637d0bd0a18d6133f70ee558d0fb97496873143aec23f37b996858f39d8ede83.webp",
+   "page": "https://www.shop.ufactory.cc/products/vacuum-gripper-lite",
+   "note": "photo from GRI's media library (UFACTORY); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 0.061,
+  "overall_extent_m": [
+   0.078,
+   0.078
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 1,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "32 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "Standalone tool: uflite_vacuum_gripper_link and all descendants; removed fixed mount vacuum_gripper_fix and host robot.; motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.061 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "32768 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.078 x 0.061 x 0.078 m vs manifest h 0.061"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "5662 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "0.2 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 5662,
+   "verts": 2829,
+   "meshes": 1,
+   "bytes": 32768,
+   "size": [
+    0.07750000059604645,
+    0.06109999865293503,
+    0.07750000059604645
+   ],
+   "minY": 0,
+   "gpuMB": 0.2
+  }
+ }
+}

@@ -1984,7 +1984,7 @@ CATALOG = [
            '为便于辨认，夹指和连杆采用灰色。浅色指垫表面未单独着色。'),
           ('bio-gripper', 'BIO Gripper G2', 'bio_gripper_base_link', 'add_bio_gripper', dict(gripper_version='G2'),
            dict(cfg={'right_finger_joint': .025}, part_colours={'finger': [.59, .60, .62, 1]}),
-           ('Gripper housing and cover', 'Side port'), 'The supplied model omits the metal strip on top of the housing and the round side port. Finger finishes are simplified.',
+           ('Top metal strip', 'Side port'), 'The supplied model omits the metal strip on top of the housing and the round side port. Finger finishes are simplified.',
            '原厂模型未包含外壳顶部的金属条和侧面圆形接口。夹指表面颜色已简化。'),
           ('gripper-lite', 'Gripper Lite', 'uflite_gripper_link', 'add_gripper', dict(robot_type='lite'),
            dict(part_colours={'finger': [.23, .24, .26, 1]}), (), 'Finger colour is approximate.', '夹指颜色为近似效果。'),

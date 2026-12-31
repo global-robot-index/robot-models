@@ -1,0 +1,176 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "0ffca379d817",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d35c9b234ffeP9TFWj0qCpV23K",
+ "started": "2026-12-31T03:48:06Z",
+ "seconds": 50,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.shop.ufactory.cc/products/gripper-lite",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.shop.ufactory.cc/products/gripper-lite)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf/gripper",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper/uflite_gripper.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.shop.ufactory.cc/products/gripper-lite.js",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.shop.ufactory.cc/products/gripper-lite.js)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/meshes/gripper",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/meshes/gripper/lite/visual",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned UFACTORY repository selects the 'Lite Gripper Model URDF' for the Lite robot. Its gripper description contains a shell and two fingers, consistent with the Gripper Lite listing and supplied maker image. The maker’s product page returned HTTP 429, so its product specifications could not be independently checked."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label Gripper Lite matches the source’s Lite gripper description. The extracted model contains the gripper and two fingers, with no additional options claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The repository’s root BSD-style licence applies to the source; the referenced Lite visual mesh directory lists the shell and finger meshes without a separate licence notice. The package is reported to include the repository licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned repository licence permits redistribution and use 'with or without modification', subject to notice preservation and non-endorsement conditions. It does not prohibit commercial display or conversion."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The reported model extent is approximately 78 × 81 × 78 mm, but the listing provides no comparable external dimensions. The 16 mm stroke is not an overall dimension, and the maker page could not be fetched."
+   },
+   "dof_vs_specs": {
+    "result": "uncertain",
+    "note": "The source has two prismatic finger joints, with finger_joint2 mimicking finger_joint1, giving one independent modeled motion. No published physical DoF was available to verify because the maker page returned HTTP 429. The viewer reports zero animated joints and discloses 'Static tool only'; it does not claim zero physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source describes one gripper shell and two fingers, matching the listed component groups. The viewer limits itself to orbit, explode and parts, describes explode as visual separation rather than disassembly, and discloses the static pose and omitted host arm and cables."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "./refs/02-maker.jpg",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/LICENSE",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device.urdf.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device_macro.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper/uflite_gripper.urdf.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/package.xml",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf/gripper",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/meshes",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/meshes/gripper",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/meshes/gripper/lite/visual",
+   "https://www.shop.ufactory.cc/products/gripper-lite (fetch returned HTTP 429)",
+   "https://www.shop.ufactory.cc/products/gripper-lite.js (fetch returned HTTP 429)"
+  ],
+  "summary": "The source and licence support publication, with dimensions and physical DoF left uncertain because comparable maker specifications were unavailable."
+ },
+ "raw": "ria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned UFACTORY repository selects the 'Lite Gripper Model URDF' for the Lite robot. Its gripper description contains a shell and two fingers, consistent with the Gripper Lite listing and supplied maker image. The maker’s product page returned HTTP 429, so its product specifications could not be independently checked.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The label Gripper Lite matches the source’s Lite gripper description. The extracted model contains the gripper and two fingers, with no additional options claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The repository’s root BSD-style licence applies to the source; the referenced Lite visual mesh directory lists the shell and finger meshes without a separate licence notice. The package is reported to include the repository licence.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository licence permits redistribution and use 'with or without modification', subject to notice preservation and non-endorsement conditions. It does not prohibit commercial display or conversion.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The reported model extent is approximately 78 × 81 × 78 mm, but the listing provides no comparable external dimensions. The 16 mm stroke is not an overall dimension, and the maker page could not be fetched.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The source has two prismatic finger joints, with finger_joint2 mimicking finger_joint1, giving one independent modeled motion. No published physical DoF was available to verify because the maker page returned HTTP 429. The viewer reports zero animated joints and discloses 'Static tool only'; it does not claim zero physical DoF.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The source describes one gripper shell and two fingers, matching the listed component groups. The viewer limits itself to orbit, explode and parts, describes explode as visual separation rather than disassembly, and discloses the static pose and omitted host arm and cables.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"./refs/02-maker.jpg\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/LICENSE\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device.urdf.xacro\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device_macro.xacro\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper/uflite_gripper.urdf.xacro\",\n    \"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/package.xml\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf/gripper\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/meshes\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/meshes/gripper\",\n    \"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/meshes/gripper/lite/visual\",\n    \"https://www.shop.ufactory.cc/products/gripper-lite (fetch returned HTTP 429)\",\n    \"https://www.shop.ufactory.cc/products/gripper-lite.js (fetch returned HTTP 429)\"\n  ],\n  \"summary\": \"The source and licence support publication, with dimensions and physical DoF left uncertain because comparable maker specifications were unavailable.\"\n}",
+ "sandbox": true,
+ "listing_sha": "b37aaccc82cc",
+ "evidence_basis": "38a21ffc25db"
+}

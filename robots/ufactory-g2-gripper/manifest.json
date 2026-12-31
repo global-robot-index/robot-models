@@ -1,0 +1,298 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "ufactory-g2-gripper",
+ "robot": "ufactory-g2-gripper",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "Gripper G2",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 7,
+  "faces": 75355,
+  "bytes": 381388
+ },
+ "height_m": 0.167,
+ "size_m": [
+  0.075,
+  0.173,
+  0.167
+ ],
+ "faces": 75355,
+ "bytes": 381388,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "xarm_gripper_base_link",
+   "part": "gripper",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0008,
+    0.0403,
+    -0.0074
+   ],
+   "faces": 50115
+  },
+  {
+   "node": "n1",
+   "name": "left_outer_knuckle",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    0.0008,
+    0.0357,
+    -0.035
+   ],
+   "c": [
+    0.0,
+    0.0759,
+    -0.0423
+   ],
+   "faces": 444
+  },
+  {
+   "node": "n2",
+   "name": "left_finger",
+   "part": "fingers",
+   "parent": "n1",
+   "ex": [
+    0.0008,
+    0.0834,
+    -0.0557
+   ],
+   "c": [
+    0.0,
+    0.1236,
+    -0.063
+   ],
+   "faces": 4852
+  },
+  {
+   "node": "n3",
+   "name": "left_inner_knuckle",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    0.0008,
+    0.0682,
+    -0.0374
+   ],
+   "c": [
+    0.0,
+    0.1085,
+    -0.0448
+   ],
+   "faces": 7324
+  },
+  {
+   "node": "n4",
+   "name": "right_outer_knuckle",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    0.0008,
+    0.0356,
+    0.0497
+   ],
+   "c": [
+    0.0,
+    0.0759,
+    0.0423
+   ],
+   "faces": 444
+  },
+  {
+   "node": "n5",
+   "name": "right_finger",
+   "part": "fingers",
+   "parent": "n4",
+   "ex": [
+    0.0007,
+    0.0832,
+    0.0704
+   ],
+   "c": [
+    -0.0,
+    0.1236,
+    0.063
+   ],
+   "faces": 4852
+  },
+  {
+   "node": "n6",
+   "name": "right_inner_knuckle",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    0.0008,
+    0.0682,
+    0.0522
+   ],
+   "c": [
+    0.0,
+    0.1085,
+    0.0448
+   ],
+   "faces": 7324
+  }
+ ],
+ "parts": [
+  {
+   "part": "gripper",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0008,
+    0.0403,
+    -0.0074
+   ],
+   "fields": []
+  },
+  {
+   "part": "fingers",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ],
+   "anchor": [
+    0.0,
+    0.1085,
+    0.0448
+   ],
+   "fields": [
+    "dof",
+    "fingertip_force_n",
+    "tactile_sensing"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "xArm-Developer/xarm_ros2 / xarm_device",
+ "source_url": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+ "license": "BSD-3-Clause: Copyright (c) 2018, UFACTORY Inc.",
+ "provenance": {
+  "repository": "https://github.com/xArm-Developer/xarm_ros2",
+  "commit": "ac736c92b02de7ca7e0be6f737d77d46707464d8",
+  "file": "xarm_description/urdf/xarm_device.urdf.xacro",
+  "format": "xacro",
+  "author": "UFACTORY (xarm_ros2)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-31T03:45:28Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "Standalone tool: xarm_gripper_base_link and all descendants; removed fixed mount gripper_fix and host robot.",
+   "Removed isolated export speck on xarm_gripper_base_link: 300 faces near [-0.249856, 0.473153, 0.099976] m.",
+   "colours: one main colour per part as shown in the maker's photo for left_outer_knuckle, left_finger, left_inner_knuckle, right_outer_knuckle, right_finger, right_inner_knuckle",
+   "motion: 6 joints are excluded from animation by the package motion filter, which animates only the joints it matches (drive_joint, left_finger_joint, left_inner_knuckle_joint, right_outer_knuckle_joint, right_finger_joint, right_inner_knuckle_joint)"
+  ]
+ },
+ "license_info": {
+  "spdx": "BSD-3-Clause",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Copyright (c) 2018, UFACTORY Inc."
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Static tool only. The host arm, external cables and hoses are not shown. The pose does not indicate working stroke.",
+   "zh": "仅展示静态末端工具，不含机械臂、外接线缆和气管。图示姿态不代表工作行程。"
+  },
+  {
+   "en": "Fingers and linkages use grey finishes for clarity. The lighter pad faces are not separately coloured.",
+   "zh": "为便于辨认，夹指和连杆采用灰色。浅色指垫表面未单独着色。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Finger pads",
+   "kind": "c",
+   "note": "Fingers and linkages use grey finishes for clarity. The lighter pad faces are not separately coloured."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "2 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "372 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "Standalone tool: xarm_gripper_base_link and all descendants; removed fixed mount gripper_fix and host robot.; Removed isolated export speck on xarm_gripper_base_link: 300 faces near [-0.249856, 0.473153, 0.099976] m.; colours: one main colour per part as shown in the maker's photo for left_outer_knuckle, left_finger, left_inner_knuckle, right_outer_knuckle, right_finger, right_inner_knuckle"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.167 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

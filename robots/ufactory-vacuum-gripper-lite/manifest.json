@@ -1,0 +1,171 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "ufactory-vacuum-gripper-lite",
+ "robot": "ufactory-vacuum-gripper-lite",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "Vacuum Gripper Lite",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 1,
+  "faces": 5662,
+  "bytes": 32768
+ },
+ "height_m": 0.061,
+ "size_m": [
+  0.078,
+  0.078,
+  0.061
+ ],
+ "faces": 5662,
+ "bytes": 32768,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "uflite_vacuum_gripper_link",
+   "part": "gripper",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0,
+    0.0384,
+    0.0
+   ],
+   "faces": 5662
+  }
+ ],
+ "parts": [
+  {
+   "part": "gripper",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    0.0,
+    0.0384,
+    0.0
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "xArm-Developer/xarm_ros2 / xarm_device",
+ "source_url": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+ "license": "BSD-3-Clause: Copyright (c) 2018, UFACTORY Inc.",
+ "provenance": {
+  "repository": "https://github.com/xArm-Developer/xarm_ros2",
+  "commit": "ac736c92b02de7ca7e0be6f737d77d46707464d8",
+  "file": "xarm_description/urdf/xarm_device.urdf.xacro",
+  "format": "xacro",
+  "author": "UFACTORY (xarm_ros2)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2026-12-31T03:45:57Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "Standalone tool: uflite_vacuum_gripper_link and all descendants; removed fixed mount vacuum_gripper_fix and host robot.",
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ]
+ },
+ "license_info": {
+  "spdx": "BSD-3-Clause",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Copyright (c) 2018, UFACTORY Inc."
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Static tool only. The host arm, external cables and hoses are not shown. The pose does not indicate working stroke.",
+   "zh": "仅展示静态末端工具，不含机械臂、外接线缆和气管。图示姿态不代表工作行程。"
+  },
+  {
+   "en": "The two screw heads in the top recess are omitted. The suction cup is shown opaque.",
+   "zh": "顶部凹槽中的两颗螺钉头未建模。吸盘以不透明形式显示。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Top recess and fasteners",
+   "kind": "c",
+   "note": "The two screw heads in the top recess are omitted. The suction cup is shown opaque."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "1 nodes in GLB, 1 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "1 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "32 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "Standalone tool: uflite_vacuum_gripper_link and all descendants; removed fixed mount vacuum_gripper_fix and host robot.; motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.061 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

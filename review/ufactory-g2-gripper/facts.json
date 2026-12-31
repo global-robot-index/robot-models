@@ -1,0 +1,338 @@
+{
+ "key": "ufactory-g2-gripper",
+ "model_version": "6f35a2488f68",
+ "gri_listing": {
+  "slug": "ufactory-g2-gripper",
+  "name": "G2 Gripper",
+  "maker": "UFACTORY",
+  "maker_website": "https://www.ufactory.cc",
+  "family": null,
+  "category": "dexterous-hand",
+  "page": "https://globalrobotindex.com/en/robots/ufactory-g2-gripper",
+  "photo_source_page": "https://www.shop.ufactory.cc/products/gripper-g2"
+ },
+ "gri_specs": [
+  {
+   "field_key": "software",
+   "value_text": "UFACTORY Studio",
+   "confirmed_twice_on": "https://www.ufactory.cc/upfiles/download/202611/7G03FG4AX9DZ.pdf"
+  }
+ ],
+ "asset": {
+  "variant_label": "Gripper G2",
+  "options_shown": [],
+  "source_repository": "https://github.com/xArm-Developer/xarm_ros2",
+  "commit": "ac736c92b02de7ca7e0be6f737d77d46707464d8",
+  "file_in_repository": "xarm_description/urdf/xarm_device.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "xarm_device.urdf.xacro",
+   "name_attr": "UF_ROBOT",
+   "links": [
+    "world",
+    "link_base",
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "link6",
+    "link_eef",
+    "xarm_gripper_base_link",
+    "left_outer_knuckle",
+    "left_finger",
+    "left_inner_knuckle",
+    "right_outer_knuckle",
+    "right_finger",
+    "right_inner_knuckle",
+    "link_tcp"
+   ],
+   "joints": [
+    "world_joint (fixed)",
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "joint6 (revolute)",
+    "joint_eef (fixed)",
+    "gripper_fix (fixed)",
+    "drive_joint (revolute)",
+    "left_finger_joint (revolute)",
+    "left_inner_knuckle_joint (revolute)",
+    "right_outer_knuckle_joint (revolute)",
+    "right_finger_joint (revolute)",
+    "right_inner_knuckle_joint (revolute)",
+    "joint_tcp (fixed)"
+   ],
+   "xacro_arguments_used": {
+    "dof": "6",
+    "robot_type": "xarm",
+    "add_gripper": "true",
+    "gripper_version": "G2"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "Standalone tool: xarm_gripper_base_link and all descendants; removed fixed mount gripper_fix and host robot.",
+   "Removed isolated export speck on xarm_gripper_base_link: 300 faces near [-0.249856, 0.473153, 0.099976] m.",
+   "colours: one main colour per part as shown in the maker's photo for left_outer_knuckle, left_finger, left_inner_knuckle, right_outer_knuckle, right_finger, right_inner_knuckle",
+   "motion: 6 joints are excluded from animation by the package motion filter, which animates only the joints it matches (drive_joint, left_finger_joint, left_inner_knuckle_joint, right_outer_knuckle_joint, right_finger_joint, right_inner_knuckle_joint)"
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "BSD-3-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright (c) 2018, UFACTORY Inc."
+  },
+  "licence_file_excerpt": "Copyright (c) 2018, UFACTORY Inc.\n\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n    * Redistributions of source code must retain the above copyright notice,\n      this list of conditions and the following disclaimer.\n    * Redistributions in binary form must reproduce the above copyright notice,\n      this list of conditions and the following disclaimer in the documentation\n      and/or other materials provided with the distribution.\n    * Neither the name of the copyright holder nor the names of its contributors\n      may be used to endorse or promote products derived from this software\n      without specific prior written permission.\n      \nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT \nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR \nA PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR \nCONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, \nEXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, \nPROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR \nPROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF \nLIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING \nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS \nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "gripper",
+    "components": 1
+   },
+   {
+    "part": "fingers",
+    "components": 6
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Static tool only. The host arm, external cables and hoses are not shown. The pose does not indicate working stroke.",
+   "Fingers and linkages use grey finishes for clarity. The lighter pad faces are not separately coloured."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/ufactory-g2-gripper-94b1dca28c8f9e00f1cd7ac062f7049e5304b4c9b51fa13835baa2b719a9cd5e.png",
+   "page": "https://www.shop.ufactory.cc/products/gripper-g2",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "http://cdn.shopify.com/s/files/1/0012/6979/2886/files/P3_3a7eb2b4-5d0d-4703-b6d0-76b349759cab.webp?v=1797570160",
+   "page": "https://www.shop.ufactory.cc/products/gripper-g2?variant=31522202550390",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0012/6979/2886/files/P3_3a7eb2b4-5d0d-4703-b6d0-76b349759cab.webp?v=1797570160&width=3840",
+   "page": "https://www.shop.ufactory.cc/products/gripper-g2?variant=31522202550390",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/ufactory-g2-gripper/e5b7b5dcd640a375e656c51cfd7d805e661aaee2da9b8100452daf42ccee03d3.webp",
+   "page": "https://www.shop.ufactory.cc/products/gripper-g2",
+   "note": "photo from GRI's media library (UFACTORY); may show another variant"
+  },
+  {
+   "file": "refs/05-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/ufactory-g2-gripper/1e4a96af8a11be56ef98827db33c3b90d83207acee11d11498b56260a073e1a7.webp",
+   "page": "https://www.shop.ufactory.cc/products/gripper-g2",
+   "note": "photo from GRI's media library (UFACTORY); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 0.167,
+  "overall_extent_m": [
+   0.075,
+   0.173
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 7,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "2 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "372 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "Standalone tool: xarm_gripper_base_link and all descendants; removed fixed mount gripper_fix and host robot.; Removed isolated export speck on xarm_gripper_base_link: 300 faces near [-0.249856, 0.473153, 0.099976] m.; colours: one main colour per part as shown in the maker's photo for left_outer_knuckle, left_finger, left_inner_knuckle, right_outer_knuckle, right_finger, right_inner_knuckle"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.167 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "381388 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.075 x 0.167 x 0.173 m vs manifest h 0.167"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "75355 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.16 m from centre (size 0.17 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "2.1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 75355,
+   "verts": 37644,
+   "meshes": 7,
+   "bytes": 381388,
+   "size": [
+    0.07499992102384567,
+    0.1671402007341385,
+    0.17292743921279907
+   ],
+   "minY": -0.018095040098431065,
+   "gpuMB": 2.1
+  }
+ }
+}

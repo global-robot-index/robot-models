@@ -1,0 +1,403 @@
+{
+ "key": "ufactory-gripper-lite",
+ "model_version": "0ffca379d817",
+ "gri_listing": {
+  "slug": "ufactory-gripper-lite",
+  "name": "Gripper Lite",
+  "maker": "UFACTORY",
+  "maker_website": "https://www.ufactory.cc",
+  "family": null,
+  "category": "dexterous-hand",
+  "page": "https://globalrobotindex.com/en/robots/ufactory-gripper-lite",
+  "photo_source_page": "https://www.shop.ufactory.cc/products/gripper-lite"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "light-duty handling of small objects, education",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "certifications",
+   "value_text": "CE",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Digital I/O",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "finger_count",
+   "value_num": 2,
+   "unit": "fingers",
+   "value_text": "2 fingers",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "grip_force_n",
+   "value_num": 5,
+   "unit": "N",
+   "value_text": "5 N",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP40",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 50,
+   "unit": "°C",
+   "value_text": "0 to 50 °C",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 1,
+   "unit": "kg",
+   "value_text": "1 kg (hardware manual states 600 g)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 0.5,
+   "unit": "W",
+   "value_text": "0.5 W (static)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "software",
+   "value_text": "Python SDK",
+   "confirmed_twice_on": "https://www.ufactory.cc/upfiles/download/202611/9YPWVGX05Q0I.pdf"
+  },
+  {
+   "field_key": "stroke_mm",
+   "value_num": 16,
+   "unit": "mm",
+   "value_text": "16 mm",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "24 V DC, 500 mA max.",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "warranty_months",
+   "value_num": 12,
+   "unit": "months",
+   "value_text": "12 months",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 0.35,
+   "unit": "kg",
+   "value_text": "0.35 kg (elsewhere the maker says 0.29 kg)",
+   "confirmed_twice_on": "https://www.shop.ufactory.cc/products/gripper-lite"
+  }
+ ],
+ "asset": {
+  "variant_label": "Gripper Lite",
+  "options_shown": [],
+  "source_repository": "https://github.com/xArm-Developer/xarm_ros2",
+  "commit": "ac736c92b02de7ca7e0be6f737d77d46707464d8",
+  "file_in_repository": "xarm_description/urdf/xarm_device.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "xarm_device.urdf.xacro",
+   "name_attr": "UF_ROBOT",
+   "links": [
+    "world",
+    "link_base",
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "link6",
+    "link_eef",
+    "uflite_gripper_link",
+    "uflite_finger1",
+    "uflite_finger2",
+    "link_tcp"
+   ],
+   "joints": [
+    "world_joint (fixed)",
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "joint6 (revolute)",
+    "joint_eef (fixed)",
+    "gripper_fix (fixed)",
+    "finger_joint1 (prismatic)",
+    "finger_joint2 (prismatic)",
+    "joint_tcp (fixed)"
+   ],
+   "xacro_arguments_used": {
+    "dof": "6",
+    "robot_type": "lite",
+    "add_gripper": "true"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "Standalone tool: uflite_gripper_link and all descendants; removed fixed mount gripper_fix and host robot.",
+   "colours: one main colour per part as shown in the maker's photo for uflite_finger1, uflite_finger2",
+   "motion: 2 joints are excluded from animation by the package motion filter, which animates only the joints it matches (finger_joint1, finger_joint2)"
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "BSD-3-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright (c) 2018, UFACTORY Inc."
+  },
+  "licence_file_excerpt": "Copyright (c) 2018, UFACTORY Inc.\n\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n    * Redistributions of source code must retain the above copyright notice,\n      this list of conditions and the following disclaimer.\n    * Redistributions in binary form must reproduce the above copyright notice,\n      this list of conditions and the following disclaimer in the documentation\n      and/or other materials provided with the distribution.\n    * Neither the name of the copyright holder nor the names of its contributors\n      may be used to endorse or promote products derived from this software\n      without specific prior written permission.\n      \nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT \nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR \nA PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR \nCONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, \nEXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, \nPROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR \nPROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF \nLIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING \nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS \nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "gripper",
+    "components": 1
+   },
+   {
+    "part": "fingers",
+    "components": 2
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Static tool only. The host arm, external cables and hoses are not shown. The pose does not indicate working stroke.",
+   "Finger colour is approximate."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/ufactory-gripper-lite-328867851a9d46077e8ae869655fbd5e406f91f7b77b301a6499d38041ebe736.png",
+   "page": "https://www.shop.ufactory.cc/products/gripper-lite",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "http://cdn.shopify.com/s/files/1/0012/6979/2886/files/P1_1f591e74-9ce4-45c4-880f-3c0568d46e8a.webp?v=1786002528",
+   "page": "https://www.shop.ufactory.cc/products/gripper-lite?variant=43866226425974",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0012/6979/2886/files/P1_1f591e74-9ce4-45c4-880f-3c0568d46e8a.webp?v=1786002528&width=3840",
+   "page": "https://www.shop.ufactory.cc/products/gripper-lite?variant=43866226425974",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/ufactory-gripper-lite/25f550f8868f31b549ff9088d0f2f1378bad5fab8824649c26cd63ba1a125c35.webp",
+   "page": "https://www.shop.ufactory.cc/products/gripper-lite",
+   "note": "photo from GRI's media library (UFACTORY); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 0.081,
+  "overall_extent_m": [
+   0.078,
+   0.078
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 3,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "3 nodes in GLB, 3 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "2 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "59 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "Standalone tool: uflite_gripper_link and all descendants; removed fixed mount gripper_fix and host robot.; colours: one main colour per part as shown in the maker's photo for uflite_finger1, uflite_finger2; motion: 2 joints are excluded from animation by the package motion filter, which animates only the joints it matches (finger_joint1, finger_joint2)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.081 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "60824 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "3 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.078 x 0.081 x 0.078 m vs manifest h 0.081"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "11048 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "3 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "3/3 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.06 m from centre (size 0.08 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "0.3 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 11048,
+   "verts": 5497,
+   "meshes": 3,
+   "bytes": 60824,
+   "size": [
+    0.07750000059604645,
+    0.08110000193119049,
+    0.07750000059604645
+   ],
+   "minY": 0,
+   "gpuMB": 0.3
+  }
+ }
+}

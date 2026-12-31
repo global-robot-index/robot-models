@@ -1,0 +1,315 @@
+{
+ "key": "ufactory-bio-gripper",
+ "model_version": "0de1f2343450",
+ "gri_listing": {
+  "slug": "ufactory-bio-gripper",
+  "name": "BIO Gripper",
+  "maker": "UFACTORY",
+  "maker_website": "https://www.ufactory.cc",
+  "family": null,
+  "category": "dexterous-hand",
+  "page": "https://globalrobotindex.com/en/robots/ufactory-bio-gripper",
+  "photo_source_page": "https://www.shop.ufactory.cc/products/bio-gripper-g2"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "liquid handling, lab automation, biotech, pharmaceutical workflows, research",
+   "confirmed_twice_on": "https://www.ufactory.us/product/bio-gripper"
+  }
+ ],
+ "asset": {
+  "variant_label": "BIO Gripper G2",
+  "options_shown": [],
+  "source_repository": "https://github.com/xArm-Developer/xarm_ros2",
+  "commit": "ac736c92b02de7ca7e0be6f737d77d46707464d8",
+  "file_in_repository": "xarm_description/urdf/xarm_device.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "xarm_device.urdf.xacro",
+   "name_attr": "UF_ROBOT",
+   "links": [
+    "world",
+    "link_base",
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "link6",
+    "link_eef",
+    "bio_gripper_base_link",
+    "bio_gripper_left_finger",
+    "bio_gripper_right_finger",
+    "link_tcp"
+   ],
+   "joints": [
+    "world_joint (fixed)",
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "joint6 (revolute)",
+    "joint_eef (fixed)",
+    "bio_gripper_fix (fixed)",
+    "left_finger_joint (prismatic)",
+    "right_finger_joint (prismatic)",
+    "joint_tcp (fixed)"
+   ],
+   "xacro_arguments_used": {
+    "dof": "6",
+    "robot_type": "xarm",
+    "add_bio_gripper": "true",
+    "gripper_version": "G2"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "Standalone tool: bio_gripper_base_link and all descendants; removed fixed mount bio_gripper_fix and host robot.",
+   "colours: one main colour per part as shown in the maker's photo for bio_gripper_left_finger, bio_gripper_right_finger",
+   "motion: 2 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_finger_joint, right_finger_joint)"
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "BSD-3-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright (c) 2018, UFACTORY Inc."
+  },
+  "licence_file_excerpt": "Copyright (c) 2018, UFACTORY Inc.\n\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n    * Redistributions of source code must retain the above copyright notice,\n      this list of conditions and the following disclaimer.\n    * Redistributions in binary form must reproduce the above copyright notice,\n      this list of conditions and the following disclaimer in the documentation\n      and/or other materials provided with the distribution.\n    * Neither the name of the copyright holder nor the names of its contributors\n      may be used to endorse or promote products derived from this software\n      without specific prior written permission.\n      \nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT \nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR \nA PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR \nCONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, \nEXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, \nPROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR \nPROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF \nLIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING \nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS \nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "gripper",
+    "components": 1
+   },
+   {
+    "part": "fingers",
+    "components": 2
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Static tool only. The host arm, external cables and hoses are not shown. The pose does not indicate working stroke.",
+   "The supplied model omits the metal strip on top of the housing and the round side port. Finger finishes are simplified."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/ufactory-bio-gripper-4b7a4886d4efa5802abf25753e034fcdb2d42164f55e8a07deb70c96a09092f8.png",
+   "page": "https://www.shop.ufactory.cc/products/bio-gripper-g2",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "http://cdn.shopify.com/s/files/1/0012/6979/2886/files/P2_9527c517-6b96-453f-ab02-e70c25b40fe9.jpg?v=1778752066",
+   "page": "https://www.shop.ufactory.cc/products/bio-gripper-g2?variant=31824144367734",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0012/6979/2886/files/P2_9527c517-6b96-453f-ab02-e70c25b40fe9.jpg?v=1778752066&width=3840",
+   "page": "https://www.shop.ufactory.cc/products/bio-gripper-g2?variant=31824144367734",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.064,
+  "overall_extent_m": [
+   0.208,
+   0.165
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 3,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "3 nodes in GLB, 3 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "2 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "73 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "Standalone tool: bio_gripper_base_link and all descendants; removed fixed mount bio_gripper_fix and host robot.; colours: one main colour per part as shown in the maker's photo for bio_gripper_left_finger, bio_gripper_right_finger; motion: 2 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_finger_joint, right_finger_joint)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.064 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "75488 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "3 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "1 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.208 x 0.064 x 0.165 m vs manifest h 0.064"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "14214 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "3 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "3/3 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.16 m from centre (size 0.21 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "0.4 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 14214,
+   "verts": 7131,
+   "meshes": 3,
+   "bytes": 75488,
+   "size": [
+    0.20786412060260773,
+    0.06399999558925629,
+    0.16499996185302734
+   ],
+   "minY": -0.00318204632217769,
+   "gpuMB": 0.4
+  }
+ }
+}

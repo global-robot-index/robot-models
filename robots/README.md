@@ -1,6 +1,6 @@
 # Robot 3D models
 
-305 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+309 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -252,7 +252,11 @@
 | [Techman Robot TM5-700](techman-robot-tm5-700/) | TM5-700 | [TechmanRobotInc/tmr_ros2](https://github.com/TechmanRobotInc/tmr_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/techman-robot-tm5-700#model3d) |
 | [UBTECH Robotics Walker Tienkung · Embodied Intelligence](ubtech-walker-tienkung-embodied/) | Walker TienKung with 6-DoF hands, 42 active joints (UBTECH model file "tiangong2.0_pro_with_hands") | [UBTECH-Robot/Walker_TienKung_URDF](https://github.com/UBTECH-Robot/Walker_TienKung_URDF) | OpenAtom-OHL-1.0 | [3D view](https://globalrobotindex.com/en/robots/ubtech-walker-tienkung-embodied#model3d) |
 | [UFACTORY 850](ufactory-850/) | UFACTORY 850 | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/ufactory-850#model3d) |
+| [UFACTORY BIO Gripper](ufactory-bio-gripper/) | BIO Gripper G2 | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [robot page](https://globalrobotindex.com/en/robots/ufactory-bio-gripper) |
+| [UFACTORY G2 Gripper](ufactory-g2-gripper/) | Gripper G2 | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [robot page](https://globalrobotindex.com/en/robots/ufactory-g2-gripper) |
+| [UFACTORY Gripper Lite](ufactory-gripper-lite/) | Gripper Lite | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [robot page](https://globalrobotindex.com/en/robots/ufactory-gripper-lite) |
 | [UFACTORY Lite 6](ufactory-lite-6/) | Lite 6 | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/ufactory-lite-6#model3d) |
+| [UFACTORY Vacuum Gripper Lite](ufactory-vacuum-gripper-lite/) | Vacuum Gripper Lite | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [robot page](https://globalrobotindex.com/en/robots/ufactory-vacuum-gripper-lite) |
 | [UFACTORY xArm 5](ufactory-xarm-5/) | xArm 5 (xarm_device with dof=5) | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/ufactory-xarm-5#model3d) |
 | [UFACTORY xArm 6](ufactory-xarm-6/) | xArm 6 | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/ufactory-xarm-6#model3d) |
 | [UFACTORY xArm 6](ufactory-xarm-6-bio-gripper-g2/) | xArm 6 with the BIO Gripper G2 (UFACTORY model files, xacro argument add_bio_gripper) | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [configurator](https://globalrobotindex.com/en/robots/ufactory-xarm-6#configure) |

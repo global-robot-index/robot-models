@@ -1,0 +1,182 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "0de1f2343450",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d35cab314ffe8aufEj2zy4ZRlS",
+ "started": "2026-12-31T03:47:00Z",
+ "seconds": 46,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.shop.ufactory.cc/products/bio-gripper-g2",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.shop.ufactory.cc/products/bio-gripper-g2)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.ufactory.us/product/bio-gripper",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper/bio_gripper.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper/bio_gripper_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes/gripper/bio",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The listing is UFACTORY BIO Gripper; the maker-linked ROS2 repository selects the BIO gripper and, with the recorded G2 argument, its G2 meshes. The host arm is removed in the packaged standalone tool (facts.json; xarm_device_macro.xacro; bio_gripper.urdf.xacro)."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The recorded gripper_version=G2 selects the _g2 DAE meshes in bio_gripper.urdf.xacro, matching the BIO Gripper G2 label."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a BSD-3-Clause root LICENSE. The checked description and BIO mesh directories show no separate mesh licence or exclusion; package.xml has an unfinished licence declaration, not a contrary restriction."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The repository licence permits redistribution and use with or without modification, subject to retaining the copyright notice, conditions and disclaimer and avoiding implied endorsement. facts.json identifies the shipped LICENSE as the repository licence copy."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The model measures 208 × 165 × 64 mm in its shipped pose, but no comparable dimensional specification was established. The linked G2 shop page returned HTTP 429."
+   },
+   "dof_vs_specs": {
+    "result": "uncertain",
+    "note": "The source has two prismatic finger joints, with the left mimicking the right at multiplier -1, giving one independent modeled movement. A published physical DoF count was not established. The displayed model is static and explicitly disclosed as such; no articulation is advertised in the supplied model details."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source describes a base and two fingers, corresponding to the stated component groups. The explode note describes link separation rather than disassembly, and the limitations disclose the static pose and omitted exterior details (facts.json; bio_gripper.urdf.xacro)."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "refs/01-photo.jpg",
+   "refs/02-maker.jpg",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/LICENSE",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device.urdf.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device_macro.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper/bio_gripper_macro.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper/bio_gripper.urdf.xacro",
+   "https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/package.xml",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description",
+   "https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes/gripper/bio",
+   "https://www.ufactory.us/product/bio-gripper",
+   "https://www.shop.ufactory.cc/products/bio-gripper-g2"
+  ],
+  "summary": "The G2 identity and permissive repository licence are supported, while comparison with published dimensions and physical DoF remains uncertain."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The listing is UFACTORY BIO Gripper; the maker-linked ROS2 repository selects the BIO gripper and, with the recorded G2 argument, its G2 meshes. The host arm is removed in the packaged standalone tool (facts.json; xarm_device_macro.xacro; bio_gripper.urdf.xacro).\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The recorded gripper_version=G2 selects the _g2 DAE meshes in bio_gripper.urdf.xacro, matching the BIO Gripper G2 label.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository has a BSD-3-Clause root LICENSE. The checked description and BIO mesh directories show no separate mesh licence or exclusion; package.xml has an unfinished licence declaration, not a contrary restriction.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The repository licence permits redistribution and use with or without modification, subject to retaining the copyright notice, conditions and disclaimer and avoiding implied endorsement. facts.json identifies the shipped LICENSE as the repository licence copy.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The model measures 208 × 165 × 64 mm in its shipped pose, but no comparable dimensional specification was established. The linked G2 shop page returned HTTP 429.\"},\"dof_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The source has two prismatic finger joints, with the left mimicking the right at multiplier -1, giving one independent modeled movement. A published physical DoF count was not established. The displayed model is static and explicitly disclosed as such; no articulation is advertised in the supplied model details.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source describes a base and two fingers, corresponding to the stated component groups. The explode note describes link separation rather than disassembly, and the limitations disclose the static pose and omitted exterior details (facts.json; bio_gripper.urdf.xacro).\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"refs/01-photo.jpg\",\"refs/02-maker.jpg\",\"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02d/xarm_description/urdf\",\"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/LICENSE\",\"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device.urdf.xacro\",\"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/xarm_device_macro.xacro\",\"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper/bio_gripper_macro.xacro\",\"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/urdf/gripper/bio_gripper.urdf.xacro\",\"https://raw.githubusercontent.com/xArm-Developer/xarm_ros2/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/package.xml\",\"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description\",\"https://github.com/xArm-Developer/xarm_ros2/tree/ac736c92b02de7ca7e0be6f737d77d46707464d8/xarm_description/meshes/gripper/bio\",\"https://www.ufactory.us/product/bio-gripper\",\"https://www.shop.ufactory.cc/products/bio-gripper-g2\"],\"summary\":\"The G2 identity and permissive repository licence are supported, while comparison with published dimensions and physical DoF remains uncertain.\"}",
+ "sandbox": true,
+ "listing_sha": "1d83b7aa5124",
+ "evidence_basis": "10067389f585"
+}
