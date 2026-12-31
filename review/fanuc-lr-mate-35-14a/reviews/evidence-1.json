@@ -1,0 +1,189 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "9eb9b89d7666",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d368a010affeFwWTdSQV5IgjnQ",
+ "started": "2026-12-31T00:18:03Z",
+ "seconds": 46,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/robot/lrmate35_14a.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/detail89.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/catalog-0.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.fanuc.eu/eu-en/product/robot/m-20ib35s",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/urdf/lrmate35_14a_urdf_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/meshes/lrmate35_14a",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/meshes/lrmate35_14a/visual",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "FANUC’s pinned source names the robot lrmate35_14a; its included macro explicitly identifies it as “LR Mate/35-14A (M-20iB/35S)”. The FANUC catalogue crop identifies the /35-14A as a 35 kg, 1445 mm, six-axis robot. The listing photo visibly bears the M-20iB/35S marking, consistent with the source’s stated alternate designation."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label LR Mate/35-14A matches the source robot and macro; no optional equipment is listed as shown."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned FANUC package declares Apache-2.0, and the macro carries the same SPDX identifier. Its seven visual meshes are in the model-specific directory; the inspected visual directory contains no separate restrictive licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivative works and distribution, including commercially; section 4 requires licence and applicable notice preservation. facts.json reports that the package ships the licence."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured neutral-pose joint offsets and flange length in facts.json match the /35-14A drawing in refs/detail89.jpg: 650, 75, 637, 120, 723 and 100 mm. The measured 1.142 m distance in the shipped pose is not the same measurement as the 1.445 m swept reach."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints J1–J6, matching the six physical axes in the FANUC catalogue. facts.json reports six moving viewer joints and reversible motion; this supports the displayed articulation count, though the animation was not independently viewed."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source defines a base and six link meshes, consistent with the seven reported components and six joints. The explode note identifies visual separation rather than disassembly, and no optional equipment or internal hardware is claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "refs/detail89.jpg",
+   "refs/catalog-0.jpg",
+   "refs/01-photo.jpg",
+   "refs/02-maker.jpg",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/robot/lrmate35_14a.urdf.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/urdf/lrmate35_14a_urdf_macro.xacro",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/package.xml",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/meshes/lrmate35_14a/visual",
+   "https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES",
+   "https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt",
+   "https://www.fanuc.eu/eu-en/product/robot/m-20ib35s"
+  ],
+  "summary": "The maker’s source, catalogue drawing and reported conversion measurements support the listed robot identity, six-axis model and Apache-2.0 use."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"FANUC’s pinned source names the robot lrmate35_14a; its included macro explicitly identifies it as “LR Mate/35-14A (M-20iB/35S)”. The FANUC catalogue crop identifies the /35-14A as a 35 kg, 1445 mm, six-axis robot. The listing photo visibly bears the M-20iB/35S marking, consistent with the source’s stated alternate designation.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The label LR Mate/35-14A matches the source robot and macro; no optional equipment is listed as shown.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned FANUC package declares Apache-2.0, and the macro carries the same SPDX identifier. Its seven visual meshes are in the model-specific directory; the inspected visual directory contains no separate restrictive licence.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"Apache-2.0 section 2 permits public display, derivative works and distribution, including commercially; section 4 requires licence and applicable notice preservation. facts.json reports that the package ships the licence.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The measured neutral-pose joint offsets and flange length in facts.json match the /35-14A drawing in refs/detail89.jpg: 650, 75, 637, 120, 723 and 100 mm. The measured 1.142 m distance in the shipped pose is not the same measurement as the 1.445 m swept reach.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source macro defines six revolute joints J1–J6, matching the six physical axes in the FANUC catalogue. facts.json reports six moving viewer joints and reversible motion; this supports the displayed articulation count, though the animation was not independently viewed.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source defines a base and six link meshes, consistent with the seven reported components and six joints. The explode note identifies visual separation rather than disassembly, and no optional equipment or internal hardware is claimed.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"refs/detail89.jpg\",\"refs/catalog-0.jpg\",\"refs/01-photo.jpg\",\"refs/02-maker.jpg\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a82/fanuc_lrmate_description/robot\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/robot/lrmate35_14a.urdf.xacro\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/urdf/lrmate35_14a_urdf_macro.xacro\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/package.xml\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/README.md\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_lrmate_description/meshes/lrmate35_14a/visual\",\"https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES\",\"https://raw.githubusercontent.com/FANUC-CORPORATION/fanuc_description/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/LICENSES/Apache-2.0.txt\",\"https://www.fanuc.eu/eu-en/product/robot/m-20ib35s\"],\"summary\":\"The maker’s source, catalogue drawing and reported conversion measurements support the listed robot identity, six-axis model and Apache-2.0 use.\"}",
+ "sandbox": true,
+ "listing_sha": "18e65e871faa",
+ "evidence_basis": "a50dc6d21b4e"
+}

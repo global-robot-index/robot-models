@@ -1,0 +1,158 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "1f2f5420e0e9",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d368a79acffesLGMp3rJ84nSBv",
+ "started": "2026-12-31T00:17:32Z",
+ "seconds": 26,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/detail89.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The labelled LR Mate/25-19A Food/Clean drawing in refs/detail89.jpg shows the same pedestal, forked lower joint, upright link and horizontal forearm arrangement as the renders. The photo in refs/01-photo.jpg comes from an M-20iB/25C page and is not used to establish identity."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative lengths and arrangement of the upright link and forearm are consistent with the labelled drawing in refs/detail89.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated industrial arm is visible, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The pedestal, arm links, joint housings, wrist and tool flange visible in the labelled drawing are represented in the assembled renders."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/front.png and renders/perspective.png the links and flange appear connected in the expected sequence."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the opened assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The light, mostly neutral finish is not misleading for a Food/Clean engineering model."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, base, arm, wrist and flange colours correspond sensibly to those components."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "In renders/exploded-perspective.png the separated links remain recognisable and aligned with their neighbours."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded render shows separated link shells and joint faces, not visibly invented internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting foot",
+    "same_shape": "yes",
+    "note": "The pedestal and bottom mounting plate correspond in overall form to the labelled drawing in refs/detail89.jpg."
+   },
+   {
+    "part": "Body and lower joint housing",
+    "same_shape": "yes",
+    "note": "The forked lower housing and side joint covers match the general form in the labelled drawing."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "The long upright link and its fork around the upper joint are consistent with the labelled drawing."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The long, narrow horizontal link has the same general arrangement as the labelled drawing."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "A compact wrist and end flange are present at the end of the forearm, consistent with the labelled drawing; fine flange details are difficult to compare."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The labelled drawing does not provide enough detail to compare individual connector shapes reliably."
+   },
+   {
+    "part": "Covers",
+    "same_shape": "yes",
+    "note": "The prominent side joint covers and forearm shell are consistent in general outline with the labelled drawing."
+   },
+   {
+    "part": "Head, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "Not applicable to this fixed industrial arm."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/detail89.jpg",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model is visually consistent with the labelled LR Mate Food/Clean drawing, with no major visual defect identified."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The labelled LR Mate/25-19A Food/Clean drawing in refs/detail89.jpg shows the same pedestal, forked lower joint, upright link and horizontal forearm arrangement as the renders. The photo in refs/01-photo.jpg comes from an M-20iB/25C page and is not used to establish identity.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative lengths and arrangement of the upright link and forearm are consistent with the labelled drawing in refs/detail89.jpg.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated industrial arm is visible, with no duplicated limb.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The pedestal, arm links, joint housings, wrist and tool flange visible in the labelled drawing are represented in the assembled renders.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In renders/front.png and renders/perspective.png the links and flange appear connected in the expected sequence.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are apparent in the opened assembled views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The light, mostly neutral finish is not misleading for a Food/Clean engineering model.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, base, arm, wrist and flange colours correspond sensibly to those components.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"In renders/exploded-perspective.png the separated links remain recognisable and aligned with their neighbours.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The exploded render shows separated link shells and joint faces, not visibly invented internal hardware.\"}},\"parts_check\":[{\"part\":\"Base and mounting foot\",\"same_shape\":\"yes\",\"note\":\"The pedestal and bottom mounting plate correspond in overall form to the labelled drawing in refs/detail89.jpg.\"},{\"part\":\"Body and lower joint housing\",\"same_shape\":\"yes\",\"note\":\"The forked lower housing and side joint covers match the general form in the labelled drawing.\"},{\"part\":\"Upper arm\",\"same_shape\":\"yes\",\"note\":\"The long upright link and its fork around the upper joint are consistent with the labelled drawing.\"},{\"part\":\"Forearm\",\"same_shape\":\"yes\",\"note\":\"The long, narrow horizontal link has the same general arrangement as the labelled drawing.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"A compact wrist and end flange are present at the end of the forearm, consistent with the labelled drawing; fine flange details are difficult to compare.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"The labelled drawing does not provide enough detail to compare individual connector shapes reliably.\"},{\"part\":\"Covers\",\"same_shape\":\"yes\",\"note\":\"The prominent side joint covers and forearm shell are consistent in general outline with the labelled drawing.\"},{\"part\":\"Head, legs and wheels\",\"same_shape\":\"not_visible\",\"note\":\"Not applicable to this fixed industrial arm.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"refs/detail89.jpg\",\"refs/01-photo.jpg\"],\"summary\":\"The model is visually consistent with the labelled LR Mate Food/Clean drawing, with no major visual defect identified.\"}",
+ "sandbox": true,
+ "listing_sha": "2bb3dcd97b2b",
+ "evidence_basis": "8dd213026519"
+}

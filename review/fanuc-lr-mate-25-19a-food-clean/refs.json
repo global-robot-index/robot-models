@@ -1,0 +1,37 @@
+[
+ {
+  "file": "refs/01-photo.jpg",
+  "kind": "photo",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/fanuc-lr-mate-25-19a-food-clean-c52fd27e8ed2b2aa12e256c6e570dc6b7e8e25af37e86f886d5bf28d9c479db2.png",
+  "page": "https://www.fanuc.eu/eu-en/product/robot/m-20ib25c-foodclean",
+  "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+ },
+ {
+  "file": "refs/detail89.jpg",
+  "kind": "maker",
+  "image_url": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/LRMate(E)-02.pdf#page=3",
+  "page": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/LRMate(E)-02.pdf#page=3",
+  "note": "Full resolution crop of the named variant on FANUC Japan p.3. Neutral model measurements (mm) are [650.0, 75.0, 905.0, 120.0, 865.0, np.float64(113.0)] for J2 height, J1 to J2 X, J2 to J3 Y, J3 to J4 Y, J4 to J5 X and J5 to flange. Check against drawing, including variant-specific flange length. EU page heading differs from its own image filename and alt text."
+ },
+ {
+  "file": "refs/02-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://d16ohktstcjvly.cloudfront.net/image/513891251684/image_u2tl1eqvgp0b5anja8vc7bho37/-T4%3A3-FJPG",
+  "page": "https://www.fanuc.eu/eu-en/product/robot/m-20ib25c-foodclean",
+  "note": "Page heading M-20𝑖B/25C Food/Clean; the image itself is specifically labelled by FANUC as FANUC-Robot-LR-Mate-25-19A-Food-Clean.png. HTML alt: The FANUC LR Mate/25-19A Food/Clean is a lighweight robot ideally suited for Cleanroom and Food applications. Compare with Japanese catalog and check visible details on this photo."
+ },
+ {
+  "file": "refs/catalog-0.jpg",
+  "kind": "maker",
+  "image_url": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/LRMate(E)-02.pdf#page=3",
+  "page": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/LRMate(E)-02.pdf",
+  "note": "FANUC model-labelled outlines and specifications for LR Mate/25-19A, Food/Clean and /35-14A. Compare the exact named variant, not just the series."
+ },
+ {
+  "file": "refs/catalog-1.jpg",
+  "kind": "maker",
+  "image_url": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/LRMate(E)-02.pdf#page=1",
+  "page": "https://www.fanuc.co.jp/en/product/catalog/pdf/robot/LRMate(E)-02.pdf",
+  "note": "FANUC LR Mate family photo"
+ }
+]
