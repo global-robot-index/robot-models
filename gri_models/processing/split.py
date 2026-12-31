@@ -112,6 +112,22 @@ def shared_visual(ir: RobotIR, pair: dict) -> None:
                     f"geometry is rendered once (from {c.name}), with both links and joints kept")
 
 
+def remove_export_speck(ir: RobotIR, rule: dict) -> None:
+    """Remove only a reviewed, isolated sub-millimetre export artifact, without remeshing."""
+    body = ir.body(rule['body'])
+    piece, = body.pieces
+    centre = np.asarray(rule['centre_m'], dtype=float)
+    near = np.linalg.norm(piece.v - centre, axis=1) < .0002
+    counts = near[piece.f].sum(axis=1)
+    if (not 0 < rule['faces'] < .01 * len(piece.f) or (counts == 3).sum() != rule['faces']
+            or np.any((counts > 0) & (counts < 3))
+            or np.min(np.linalg.norm(piece.v[~near] - centre, axis=1)) < .1):
+        raise ValueError('export speck does not match the reviewed isolated geometry')
+    indices, inverse = np.unique(piece.f[counts == 0], return_inverse=True)
+    body.pieces = [Piece(piece.v[indices], inverse.reshape(-1, 3), piece.rgba)]
+    ir.notes.append(f"Removed isolated export speck on {body.name}: {rule['faces']} faces near {centre.tolist()} m.")
+
+
 def drop(ir: RobotIR, rules: list[dict]) -> None:
     """Remove stray surfaces that are not hardware (e.g. CAD construction planes exported with a camera
     mesh). A rule removes connected components with at most `max_faces` faces from one body and must

@@ -141,11 +141,11 @@ def load_ir(res, opts):
         pkgs = {**xacro.packages(res.repo_dir), **{k: Path(v) for k, v in found.items()}}
         if cfg != 'ros2_control':
             ir = urdf.load(path, mesh_dir=res.mesh_dir, cfg=cfg, mesh_colours=bool(opts.get('mesh_colours')), renames=_renames(res, opts), packages=pkgs,
-                           omit_visual_markers=opts.get('omit_visual_markers'))
+                           omit_visual_markers=opts.get('omit_visual_markers'), tool_root=opts.get('tool_root'))
         else:
             cfg = initial_pose(path)
             ir = urdf.load(path, mesh_dir=res.mesh_dir, cfg=cfg, mesh_colours=bool(opts.get('mesh_colours')), renames=_renames(res, opts), packages=pkgs,
-                           omit_visual_markers=opts.get('omit_visual_markers'))
+                           omit_visual_markers=opts.get('omit_visual_markers'), tool_root=opts.get('tool_root'))
             ir.notes.append('pose: initial joint positions from the ros2_control block of the source files ' + ', '.join(f'{k}={v:g}' for k, v in cfg.items() if v))
         text = Path(path).read_text(errors='ignore')
         # packages whose files the expanded model really uses (meshes): their licences ship with the package
@@ -202,6 +202,9 @@ def build(entry: dict, render: bool = True) -> dict:
     opts = {**entry.get('opts', {}), '_slug': slug}
     res = resolve(entry['src'])
     ir = load_ir(res, opts)
+    if opts.get('export_speck'):
+        from .processing import split
+        split.remove_export_speck(ir, opts['export_speck'])
     if opts.get('shared_visual'):  # two successive links with identical geometry render once (see split.shared_visual)
         from .processing import split
         split.shared_visual(ir, opts['shared_visual'])

@@ -235,9 +235,42 @@ def _visual_markers(tree, declarations) -> tuple[set[str], list[str]]:
     return omitted, notes
 
 
+def _detach_tool(tree, root):
+    """Keep a complete fixed-mounted tool in its own frame before FK."""
+    robot = tree.getroot()
+    links = robot.findall('link')
+    joints = robot.findall('joint')
+    if not root or sum(l.get('name') == root for l in links) != 1:
+        raise ValueError(f'unknown or ambiguous tool root: {root}')
+    mounts = [j for j in joints if j.find('child').get('link') == root]
+    if len(mounts) != 1 or mounts[0].get('type') != 'fixed':
+        raise ValueError('tool must have one fixed mount')
+    keep = {root}
+    while True:
+        children = {j.find('child').get('link') for j in joints if j.find('parent').get('link') in keep}
+        if root in children:
+            raise ValueError('cycle in tool links')
+        if children <= keep:
+            break
+        keep.update(children)
+    names = {j.get('name') for j in joints if j.find('parent').get('link') in keep}
+    for j in joints:
+        if j.get('name') not in names:
+            robot.remove(j)
+        elif j.find('mimic') is not None and j.find('mimic').get('joint') not in names:
+            raise ValueError('tool mimics a joint outside its assembly')
+    for link in links:
+        if link.get('name') not in keep:
+            robot.remove(link)
+    for tr in robot.findall('transmission'):
+        if any(j.get('name') not in names for j in tr.findall('joint')):
+            robot.remove(tr)
+    return f'Standalone tool: {root} and all descendants; removed fixed mount {mounts[0].get("name")} and host robot.'
+
+
 def load(path: str | Path, mesh_dir: str | Path | None = None, cfg: dict | None = None,
          mesh_colours: bool = False, packages: dict | None = None, renames: dict | None = None,
-         omit_visual_markers: list[dict] | None = None) -> RobotIR:
+         omit_visual_markers: list[dict] | None = None, tool_root: str | None = None) -> RobotIR:
     """renames: mesh file name exactly as written in the file -> path to use instead (corrects a wrong path
     in the source, recorded as an import note)."""
     path = Path(path)
@@ -245,6 +278,8 @@ def load(path: str | Path, mesh_dir: str | Path | None = None, cfg: dict | None 
     mesh_dir = Path(mesh_dir) if mesh_dir else None
     kw = dict(build_scene_graph=True, load_meshes=False, build_collision_scene_graph=False, load_collision_meshes=False)
     tree, xml_notes = parse_robot_xml(path)
+    if tool_root is not None:
+        xml_notes.append(_detach_tool(tree, tool_root))
     for c in tree.getroot().iter('color'):   # "0.753, 0.753, 0.753, 1": commas instead of spaces
         if ',' in (c.get('rgba') or ''):
             c.set('rgba', ' '.join(c.get('rgba').replace(',', ' ').split()))
