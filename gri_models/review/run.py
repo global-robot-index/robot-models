@@ -26,6 +26,7 @@ import os
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -195,15 +196,17 @@ def stage_version(key: str, v: str, robot_id: str) -> None:
 
 
 def _http(method: str, url: str, body: dict | None = None, headers: dict | None = None, timeout: int = 60):
-    h = dict(headers or {})
-    bypass = _secret('gri-fw-bypass', 'GRI_FW_BYPASS')
-    if bypass:
-        h['x-gri-bypass'] = bypass
+    h = {k: v for k, v in (headers or {}).items() if k.lower() != 'x-gri-bypass'}
     data = None
     if body is not None:
         data = json.dumps(body).encode()
         h['content-type'] = 'application/json'
     req = urllib.request.Request(url, data=data, method=method, headers=h)
+    target = urllib.parse.urlsplit(url)
+    if target.scheme == 'https' and target.netloc == 'globalrobotindex.com':
+        bypass = _secret('gri-fw-bypass', 'GRI_FW_BYPASS')
+        if bypass:
+            req.add_unredirected_header('X-gri-bypass', bypass)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status, r.read()
