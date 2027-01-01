@@ -51,6 +51,12 @@ rebuilds the published files byte for byte (checked for UR5e, Unitree B2 and Doo
 source (`doosan`, `git:`, `menagerie:`). Without `--no-render` it also writes a CPU-rendered
 `preview.png`.
 
+For `simready:` sources, download the Hugging Face **dataset** at the commit in `catalog.py`
+into `$GRI_HF_DATASETS/hf__datasets__<owner>__<dataset>`, preserving its package directory
+and hidden `.metadata` directory. The importer checks the manifest hash, licence and every
+file in the bill of materials before reading the OpenUSD stage. It imports visible meshes
+in the authored pose, excluding collision guides.
+
 ## What a package contains
 
 | File | What |

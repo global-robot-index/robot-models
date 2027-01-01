@@ -266,6 +266,18 @@ def model_names(entry: dict) -> dict:
     try:
         res = resolve(entry['src'])
         p = res.path
+        if res.fmt == 'usd':
+            from ..importers import simready
+            ir = simready.load(p)
+            base, = [b for b in ir.bodies if not b.parent]
+            points = 1000 * np.vstack([piece.v for piece in base.pieces])
+            contact = points[points[:, 2] <= points[:, 2].min() + 0.3]
+            return {'file': p.name, 'name_attr': p.stem, 'links': [b.name for b in ir.bodies],
+                    'joints': [f'{j.name} ({j.type}): {j.parent} to {j.child}' for j in ir.joints],
+                    'axes_mm': {j.name: (1000 * j.origin).round(3).tolist() for j in ir.joints},
+                    'base_contact_xy_mm': np.ptp(contact[:, :2], axis=0).round(3).tolist(),
+                    'base_measurement': f'{base.name}: XY span of vertices within 0.3 mm of lowest Z, native USD pose',
+                    'package_manifest_sha256': entry['src'].rsplit('!', 1)[1]}
         if res.fmt == 'step' or p.suffix.lower() in ('.step', '.stp', '.zip'):
             return step_names(p, ((entry.get('opts') or {}).get('step') or {}).get('member'))
         if res.fmt == 'xacro':

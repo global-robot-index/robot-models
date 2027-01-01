@@ -5,6 +5,7 @@
   rd:<module>[:<file relative to repo>] robot_descriptions.py module (cloned to ~/.cache/robot_descriptions)
   git:<url>@<ref>:<path>               any public git repo (cloned to cache/git/)
   git:<url>@<commit>:<zip>!<urdf>      URDF package in a ZIP committed by the publisher
+  simready:<owner>/<dataset>@<commit>:<package>/<root.usd>!<manifest-sha256>  pinned local HF dataset
   file:<path>                          local file (maker submissions, CAD exports, reconstructions)
 """
 from __future__ import annotations
@@ -127,6 +128,9 @@ def _archive_urdf(repo: Path, url: str, commit: str, sub: str) -> Resolved:
 
 def resolve(src: str) -> Resolved:
     kind, _, rest = src.partition(':')
+    if kind == 'simready':
+        from .simready import resolve_dataset
+        return resolve_dataset(rest)
     if kind == 'menagerie':
         folder = rest.split('/')[0]
         if not (MEN / '.git').is_dir():

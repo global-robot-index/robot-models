@@ -120,6 +120,9 @@ def _renames(res, opts):
 
 def load_ir(res, opts):
     cfg = opts.get('cfg')
+    if res.fmt == 'usd':
+        from .importers import simready
+        return simready.load(res.path)
     if res.fmt == 'mjcf':
         return mjcf.load(res.path, keyframe=opts.get('keyframe', 0), cfg=cfg)
     if res.fmt == 'urdf':
@@ -227,6 +230,16 @@ def build(entry: dict, render: bool = True) -> dict:
                 p.rgba = linear_to_display(p.rgba)
         ir.notes.append('colours: the source files store linear colour values; converted to display (sRGB) values'
                         + (f' for {", ".join(done)}' if only else ''))
+    if opts.get('neutral_floor'):
+        # Keep accent colours and pale labels on very dark industrial finishes.
+        floor = opts['neutral_floor']
+        if not 0 < floor < 1:
+            raise ValueError('Expected a display grey between 0 and 1')
+        for b in ir.bodies:
+            for p in b.pieces:
+                if np.ptp(p.rgba[:3]) < 1e-6 and max(p.rgba[:3]) < floor:
+                    p.rgba = np.array([floor, floor, floor, p.rgba[3]])
+        ir.notes.append(f'colours: darkest neutral finishes lifted to display grey {floor} for contrast')
     if opts.get('colour'):
         # one neutral finish when the source colours misrepresent the product (disclosed as a limitation)
         for b in ir.bodies:

@@ -1,7 +1,7 @@
 # Sharpa Wave W01 3D model
 
 **Model shown:** Wave W01 – right hand, standalone  
-Specs, photos and sources: [Sharpa Wave W01 on Global Robot Index](https://globalrobotindex.com/en/robots/sharpa-wave-w01).  
+Interactive 3D, specs and sources: [Sharpa Wave W01 on Global Robot Index](https://globalrobotindex.com/en/robots/sharpa-wave-w01#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/sharpa-wave-w01) · [all Sharpa robots](https://globalrobotindex.com/en/companies/sharpa) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -30,7 +30,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =sharpa-wave-w01`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/sharpa-wave-w01--ac4aad85875b.glb) (version `ac4aad85875b`), or rebuild it with `python -m gri_models.build =sharpa-wave-w01`.
 - Size: 0.204 m tall, 220000 triangles, 1131 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/sharpa-wave-w01/`](../../review/sharpa-wave-w01/).

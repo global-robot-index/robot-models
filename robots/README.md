@@ -1,6 +1,6 @@
 # Robot 3D models
 
-319 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+320 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -251,6 +251,7 @@
 | [Shadow Robot Shadow Dexterous Hand](shadow-robot-shadow-dexterous-hand/) | Shadow Dexterous Hand (right) | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/shadow-robot-shadow-dexterous-hand) |
 | [Shadow Robot Shadow Dexterous Hand Extra Lite](shadow-robot-shadow-dexterous-hand-extra-lite/) | Shadow Dexterous Hand Extra Lite (right; Shadow model "hand_g", fingers th ff rf) | [shadow-robot/sr_common](https://github.com/shadow-robot/sr_common) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/shadow-robot-shadow-dexterous-hand-extra-lite#model3d) |
 | [Shadow Robot Shadow Dexterous Hand Lite](shadow-robot-shadow-dexterous-hand-lite/) | Shadow Dexterous Hand Lite (right; Shadow model "hand_g", fingers th ff mf rf) | [shadow-robot/sr_common](https://github.com/shadow-robot/sr_common) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/shadow-robot-shadow-dexterous-hand-lite#model3d) |
+| [Sharpa Wave W01](sharpa-wave-w01/) | Wave W01 – right hand, standalone | [sharpa-robotics/sharpa-urdf-usd-xml](https://github.com/sharpa-robotics/sharpa-urdf-usd-xml) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/sharpa-wave-w01#model3d) |
 | [Stäubli TX2-60](staubli-tx2-60/) | TX2-60 (ROS-Industrial model file "tx2_60") | [ros-industrial/staubli_experimental](https://github.com/ros-industrial/staubli_experimental) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/staubli-tx2-60#model3d) |
 | [Stäubli TX2-90](staubli-tx2-90/) | TX2-90 (ROS-Industrial model file "tx2_90") | [ros-industrial/staubli_experimental](https://github.com/ros-industrial/staubli_experimental) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/staubli-tx2-90#model3d) |
 | [Techman Robot TM12](techman-robot-tm12/) | TM12 | [TechmanRobotInc/tmr_ros2](https://github.com/TechmanRobotInc/tmr_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/techman-robot-tm12#model3d) |

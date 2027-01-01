@@ -21,7 +21,8 @@ ORIGIN = {
     'lab': 'a research lab model',
     'community': 'a community model',
 }
-FORMAT = {'mjcf': 'MJCF', 'urdf': 'URDF', 'xacro': 'Xacro', 'sdf': 'SDF', 'mesh': 'mesh files'}
+FORMAT = {'mjcf': 'MJCF', 'urdf': 'URDF', 'xacro': 'Xacro', 'sdf': 'SDF', 'mesh': 'mesh files',
+          'usd': 'OpenUSD', 'step': 'STEP'}
 
 
 MAKERS: dict[str, tuple[str, str]] = {}   # listing -> (maker's address on GRI, maker's name), filled by _names
@@ -62,11 +63,11 @@ def _live() -> dict[str, str]:
 
 
 def _repo(url: str) -> str:
-    return url.removeprefix('https://github.com/').removesuffix('.git')
+    return url.removeprefix('https://github.com/').removeprefix('https://huggingface.co/datasets/').removesuffix('.git')
 
 
 def _at(url: str, commit: str, path: str = '', kind: str = 'tree') -> str:
-    if 'github.com' not in url:
+    if 'github.com' not in url and not url.startswith('https://huggingface.co/datasets/'):
         return url
     return f'{url.removesuffix(".git")}/{kind}/{commit}/{path}'.rstrip('/')
 
