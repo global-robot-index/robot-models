@@ -446,6 +446,53 @@ def _servo_housing(m, spec, verts, points, text) -> tuple[bool, str]:
                   f'output offset {measured:.2f}, overall span {hi[0]-lo[0]:.2f}, height {hi[1]-lo[1]:.2f} mm')
 
 
+def _motor_rings(m, spec, verts, stator_text, bore_text):
+    """Coaxial motor, bore along Z. Require the exact drawing row inside both live series ranges.
+
+    Two complete circular edges establish each axial dimension. A wire extending
+    past a winding is not an end face, even when it sets the bounding box.
+    """
+    import numpy as np
+    dims = np.asarray(spec.get('rings_mm', []), dtype=float)
+    sha = (m.get('access') or {}).get('sha256')
+    if (not sha or sha != spec.get('sha256') or not spec.get('how') or
+            dims.shape != (5,) or not np.isfinite(dims).all() or min(dims) <= 0):
+        return False, 'need pinned STEP and stator, rotor and winding dimensions'
+    outer, stack, bore, rotor, length = dims
+    if (spec.get('spec') != 'diameter_mm' or stator_text != spec.get('text') or
+            bore_text != spec.get('bore_text') or bore >= outer or max(stack, rotor) > length):
+        return False, 'invalid drawing or updated stator/bore specifications'
+    for val, text in [(outer, stator_text), (bore, bore_text)]:
+        interval = re.match(r'^(\d+(?:\.\d+)?) to (\d+(?:\.\d+)?) mm\b', text or '')
+        if not interval or not float(interval[1]) <= val <= float(interval[2]):
+            return False, 'selected diameter outside live series range'
+    v = np.asarray(verts, dtype=float) * 1000
+    if v.ndim != 2 or v.shape[1] != 3 or not len(v) or not np.isfinite(v).all():
+        return False, 'missing ring vertices'
+    xy = v[:, :2]
+    xy -= (xy.min(0) + xy.max(0)) / 2
+    radius = np.linalg.norm(xy, axis=1)
+    if abs(2 * radius.min() - bore) > .1 or abs(2 * radius.max() - outer) > .1:
+        return False, 'rotor bore or stator outside diameter differs from drawing'
+    sector = np.floor(np.arctan2(xy[:, 1], xy[:, 0]) * (12 / np.pi)).astype(int) % 24
+
+    def span(mask):
+        # Find the two planes reached in every angular sector, excluding leads.
+        low, high = np.full(24, np.inf), np.full(24, -np.inf)
+        np.minimum.at(low, sector[mask], v[mask, 2])
+        np.maximum.at(high, sector[mask], v[mask, 2])
+        return high.min() - low.max()
+
+    stator = span(abs(radius - outer / 2) <= .05)
+    # A 45-degree chamfer can end up to 0.3 mm radially outside the bore.
+    inner = span(radius <= bore / 2 + .31)
+    total = span(np.ones(len(v), dtype=bool))
+    ok = all(abs(a - b) <= min(.2, TOLERANCE * b)
+             for a, b in [(stator, stack), (inner, rotor), (total, length)])
+    return ok, (f"stator Ø{2*radius.max():.2f} × {stator:.2f}, rotor bore Ø{2*radius.min():.2f} "
+                f"× {inner:.2f}, stack including windings {total:.2f} mm vs {dims.tolist()} mm")
+
+
 def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None, live_text=db_text, points=None,
                workspace=None) -> tuple[bool, str]:
     """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
@@ -456,6 +503,9 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
         now = live_text(slug, spec['spec'])
         if now is not None and now != spec['text']:
             return False, f"catalog size '{spec['text']}' differs from the live {spec['spec']} '{now}'"
+    if spec.get('measure') == 'motor_rings':
+        return _motor_rings(m, spec, verts, now if spec.get('text') else None,
+                            live_text(slug, 'hollow_shaft_mm'))
     if spec.get('measure') == 'box':
         if 'servo_flange' in spec:
             return _servo_flange(m, spec, verts, now if spec.get('text') else None)
