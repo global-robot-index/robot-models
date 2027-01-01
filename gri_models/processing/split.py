@@ -13,6 +13,9 @@ When two real parts were exported as one connected mesh (Unitree G1 23-DoF: fore
 """
 from __future__ import annotations
 
+import csv
+from pathlib import Path
+
 import numpy as np
 import trimesh
 
@@ -110,6 +113,66 @@ def shared_visual(ir: RobotIR, pair: dict) -> None:
     ir.notes.append(f"shared_visual: {c.name} is a direct child of {p.name} and carries exactly the same "
                     f"geometry in the same world position; the pieces of {p.name} are cleared so the "
                     f"geometry is rendered once (from {c.name}), with both links and joints kept")
+
+
+def repeated_component(ir: RobotIR, csv_path: Path, parent: str, child: str) -> None:
+    """Remove a second export of the same CAD instance at a fixed end frame.
+
+    The SolidWorks URDF export identifies the source instance separately from
+    the frame. Require that identity, not just a pair of similar meshes. Keep
+    the parent visual untouched and preserve both frames and the fixed joint.
+    """
+    with csv_path.open(encoding='utf-8-sig', newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    a, = (row for row in rows if row['Link Name'] == parent)
+    b, = (row for row in rows if row['Link Name'] == child)
+    instance = a['SW Components']
+    if (not instance or ';' in instance or instance != b['SW Components']
+            or b['Parent'] != parent or b['Joint Type'] != 'fixed'):
+        raise ValueError('CAD export does not identify a single shared component at a fixed child')
+    p, = (body for body in ir.bodies if body.name == parent)
+    c, = (body for body in ir.bodies if body.name == child)
+    joint, = (j for j in ir.joints if j.child == c.key)
+    if (c.parent != p.key or joint.parent != p.key or joint.type != 'fixed'
+            or any(body.parent == c.key for body in ir.bodies) or any(j.parent == c.key for j in ir.joints)):
+        raise ValueError('repeated component must be on a fixed terminal frame')
+    src, = p.pieces
+    dup, = c.pieces
+    if (not len(src.f) or src.f.shape != dup.f.shape or not np.array_equal(src.rgba, dup.rgba)):
+        raise ValueError('repeated component faces or colours differ')
+    # These two STL files use different origins. Check every ordered triangle
+    # corner in world space against the exporter's rounded frame coordinates.
+    error = np.linalg.norm(src.v[src.f] - dup.v[dup.f], axis=-1).max()
+    if not np.isfinite(error) or error > 3e-6:
+        raise ValueError('repeated component vertices disagree in world space')
+    c.pieces = []
+    ir.notes.append(f'{parent} and fixed frame {child} both reference {instance} in {csv_path.name}; '
+                    f'rendered once on {parent} ({len(src.f)} triangles, max corner difference {error*1e6:.3f} µm).')
+
+
+def colour_component(ir: RobotIR, rule: dict) -> None:
+    """Apply a reference finish to one complete shell, keeping it on its original link."""
+    body, = (b for b in ir.bodies if b.name == rule['body'])
+    piece, = body.pieces
+    mesh = trimesh.Trimesh(piece.v, piece.f, process=False)
+    labels = trimesh.graph.connected_component_labels(mesh.face_adjacency, node_count=len(piece.f))
+    # Identify the shell by its topology and both corners of its measured box.
+    # Do not recolour neighbours, even when the CAD exporter reused vertices.
+    matches = []
+    for label in np.flatnonzero(np.bincount(labels) == rule['faces']):
+        mask = labels == label
+        v = piece.v[piece.f[mask]].reshape(-1, 3)
+        if np.allclose([v.min(0), v.max(0)], rule['bounds_m'], atol=1e-6, rtol=0):
+            matches.append(mask)
+    if len(matches) != 1 or matches[0].all():
+        raise ValueError('finish must identify one distinct source component')
+    selected, = matches
+    pieces = []
+    for faces, rgba in ((piece.f[~selected], piece.rgba), (piece.f[selected], rule['rgba'])):
+        indices, inverse = np.unique(faces, return_inverse=True)
+        pieces.append(Piece(piece.v[indices], inverse.reshape(-1, 3), np.asarray(rgba, dtype=float)))
+    body.pieces = pieces
+    ir.notes.append(f"colours: {body.name}, {selected.sum()} original faces; {rule['why']}")
 
 
 def remove_export_speck(ir: RobotIR, rule: dict) -> None:

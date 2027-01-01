@@ -241,6 +241,13 @@ def build(entry: dict, render: bool = True) -> dict:
     if opts.get('shared_visual'):  # two successive links with identical geometry render once (see split.shared_visual)
         from .processing import split
         split.shared_visual(ir, opts['shared_visual'])
+    if repeated := opts.get('repeated_components'):
+        from .processing import split
+        bom = res.path.with_name(repeated['csv'])
+        if bom.is_symlink() or hashlib.sha256(bom.read_bytes()).hexdigest() != repeated['sha256']:
+            raise ValueError('CAD component list differs from the reviewed export')
+        for parent, child in repeated['pairs']:
+            split.repeated_component(ir, bom, parent, child)
     if opts.get('drop'):
         from .processing import split
         split.drop(ir, opts['drop'])
@@ -287,6 +294,9 @@ def build(entry: dict, render: bool = True) -> dict:
                     done.append(b.name)
                     break
         ir.notes.append('colours: one main colour per part as shown in the maker\'s photo for ' + ', '.join(done))
+    if finish := opts.get('component_colour'):
+        from .processing import split
+        split.colour_component(ir, finish)
     n = normalize.normalize(ir, upright=opts.get('upright', False), yaw_deg=opts.get('yaw_deg', 0.0),
                             scale=opts.get('scale', 1.0))
     meshes, xpos = n['meshes'], n['xpos']
