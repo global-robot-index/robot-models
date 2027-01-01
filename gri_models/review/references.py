@@ -161,6 +161,13 @@ def other_model(page: str, toks: list[str]) -> str | None:
     return words[0] if words else None
 
 
+def _names_model(text: str, toks: list[str]) -> bool:
+    """A reach such as 700 can be a separate token or part of R700, not part of a timestamp."""
+    text = text.lower()
+    return any((re.search(rf'(?<!\d){t}(?!\d)', text) if t.isdecimal() else t in text)
+               for t in toks)
+
+
 def page_images(page: str, toks: list[str]) -> list[tuple[int, str]]:
     """(score, absolute image url) candidates on one web page, best first."""
     try:
@@ -181,7 +188,7 @@ def page_images(page: str, toks: list[str]) -> list[tuple[int, str]]:
         alt = (re.search(r'alt=["\']([^"\']*)', tag) or [None, ''])[1]
         for s in srcs:
             hay = (s + ' ' + alt).lower()
-            score = 2 * any(t in hay for t in toks)
+            score = 2 * _names_model(hay, toks)
             found[s] = max(found.get(s, 0), score)
     out = []
     for u, s in found.items():
@@ -443,10 +450,8 @@ def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dic
                 continue
             if have_maker and score <= 0:
                 continue
-            if page != home and u in banners and not any(t in u.lower() for t in toks):
-                continue
-            if page == home and not any(t in u.lower() for t in toks):
-                continue  # on the home page only images whose address names the model
+            if (page == home or u in banners) and not _names_model(u, toks):
+                continue  # site-wide banners need a model match in the address
             seen.add(u)
             try:
                 im = _image(_get(u))

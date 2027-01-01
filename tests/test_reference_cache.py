@@ -53,6 +53,15 @@ def test_explicit_reference_excludes_unlabelled_product_index_fallback(monkeypat
     assert [r['image_url'] for r in result] == [URL, matched]
 
 
+def test_reach_digits_in_media_ids_are_not_model_references(monkeypatch):
+    page = 'https://maker.example/products'
+    fetch(monkeypatch, b'<img src="/20261231/1798700363_607708.JPG">'
+                       b'<img src="/20251124/1763947090_386008.jpg">'
+                       b'<img src="/arm/R700.jpg"><img alt="TRH002-700-150-S" src="/42.jpg">')
+    result = refs.page_images(page, refs.tokens('TRH002-700-150-S'))
+    assert [url.rsplit('/', 1)[-1] for score, url in result if score] == ['R700.jpg', '42.jpg']
+
+
 @pytest.mark.parametrize('error', [
     URLError('temporary failure'), ssl.SSLError('TLS interrupted'), TimeoutError(),
     HTTPError(URL, 503, 'unavailable', {}, None),
