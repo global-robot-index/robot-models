@@ -1,0 +1,127 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "3e8fe633f1de",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f6df63effeZHkjd4CtHUum8v",
+ "started": "2027-01-01T09:26:01Z",
+ "seconds": 30,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/BrainCoTech/brainco-description/tree/17aefcdbb56efc03c78ac5a4a56f19f3ec71c466/revo3_system",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/BrainCoTech/brainco-description/tree/e85cf1f7bb59/revo3_system/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://brainco.tech/docs/revolimb-hand/en/revo3/parameters.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/BrainCoTech/brainco-description/tree/e85cf1f7bb593551fca5152f4241b59edcda6b59",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/BrainCoTech/brainco-description/git/trees/e85cf1f7bb593551fca5152f4241b59edcda6b59?recursive=1",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (403 GET https://api.github.com/repos/BrainCoTech/brainco-description/git/trees/e85cf1f7bb593551fca5152f4241b59edcda6b59?recursive=1)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/BrainCoTech/brainco-description/e85cf1f7bb593551fca5152f4241b59edcda6b59/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/BrainCoTech/brainco-description/17aefcdbb56efc03c78ac5a4a56f19f3ec71c466/revo3_system/revo3_21dof/README.md",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned repository identifies revo3_right.urdf as a standalone right BrainCo Revo3 hand; the maker’s manual identifies Revo 3 as a 21-DoF dexterous hand. The recorded source joints and measured height are consistent with that product."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The pinned README calls the unsuffixed file non-tactile. The later 21-DoF README maps unsuffixed files to Basic and identifies UBR1 as the right-hand Basic model. The manual calls U21 Base non-tactile."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned README says the repository, including URDF and mesh assets, is Apache-2.0 unless otherwise noted in individual files; it identifies an exception for a conversion script, not the hand assets. No separate restrictive mesh licence was found in the sources opened."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivative works and distribution in source or object form, including commercially; section 4 requires licence and applicable notice preservation and notices of changes."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The maker specifies 216 × 108 × 50 mm. The measured 230.6 mm height includes the 15 mm wrist interface shown separately on the maker drawing, giving approximately 215.6 mm; measured depth is 52.2 mm. The 203.3 mm overall width includes the spread thumb, unlike the drawing’s 108 mm palm width."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The recorded source has 21 revolute joints, five in the thumb and four per other finger, matching the maker’s 21 fully active DoF. The GRI view explicitly says it is static and does not show motion; zero animated joints is not represented as zero physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The listed palm, fingers and thumb correspond to source links; explode is described as visual separation rather than disassembly. The static-view limitation says covers do not imply tactile sensing and does not claim grip force or motion."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "refs/02-maker.jpg",
+   "https://github.com/BrainCoTech/brainco-description/tree/e85cf1f7bb59/revo3_system/urdf",
+   "https://github.com/BrainCoTech/brainco-description/tree/e85cf1f7bb593551fca5152f4241b59edcda6b59",
+   "https://raw.githubusercontent.com/BrainCoTech/brainco-description/e85cf1f7bb593551fca5152f4241b59edcda6b59/LICENSE",
+   "https://brainco.tech/docs/revolimb-hand/en/revo3/parameters.html",
+   "https://github.com/BrainCoTech/brainco-description/tree/17aefcdbb56efc03c78ac5a4a56f19f3ec71c466/revo3_system",
+   "https://raw.githubusercontent.com/BrainCoTech/brainco-description/17aefcdbb56efc03c78ac5a4a56f19f3ec71c466/revo3_system/revo3_21dof/README.md"
+  ],
+  "summary": "The source identifies a BrainCo Revo 3 Basic right hand, with compatible licensing, dimensions and physical joint count, and the static presentation is disclosed."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned repository identifies revo3_right.urdf as a standalone right BrainCo Revo3 hand; the maker’s manual identifies Revo 3 as a 21-DoF dexterous hand. The recorded source joints and measured height are consistent with that product.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The pinned README calls the unsuffixed file non-tactile. The later 21-DoF README maps unsuffixed files to Basic and identifies UBR1 as the right-hand Basic model. The manual calls U21 Base non-tactile.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned README says the repository, including URDF and mesh assets, is Apache-2.0 unless otherwise noted in individual files; it identifies an exception for a conversion script, not the hand assets. No separate restrictive mesh licence was found in the sources opened.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"Apache-2.0 section 2 permits public display, derivative works and distribution in source or object form, including commercially; section 4 requires licence and applicable notice preservation and notices of changes.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The maker specifies 216 × 108 × 50 mm. The measured 230.6 mm height includes the 15 mm wrist interface shown separately on the maker drawing, giving approximately 215.6 mm; measured depth is 52.2 mm. The 203.3 mm overall width includes the spread thumb, unlike the drawing’s 108 mm palm width.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The recorded source has 21 revolute joints, five in the thumb and four per other finger, matching the maker’s 21 fully active DoF. The GRI view explicitly says it is static and does not show motion; zero animated joints is not represented as zero physical DoF.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The listed palm, fingers and thumb correspond to source links; explode is described as visual separation rather than disassembly. The static-view limitation says covers do not imply tactile sensing and does not claim grip force or motion.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"refs/02-maker.jpg\",\"https://github.com/BrainCoTech/brainco-description/tree/e85cf1f7bb59/revo3_system/urdf\",\"https://github.com/BrainCoTech/brainco-description/tree/e85cf1f7bb593551fca5152f4241b59edcda6b59\",\"https://raw.githubusercontent.com/BrainCoTech/brainco-description/e85cf1f7bb593551fca5152f4241b59edcda6b59/LICENSE\",\"https://brainco.tech/docs/revolimb-hand/en/revo3/parameters.html\",\"https://github.com/BrainCoTech/brainco-description/tree/17aefcdbb56efc03c78ac5a4a56f19f3ec71c466/revo3_system\",\"https://raw.githubusercontent.com/BrainCoTech/brainco-description/17aefcdbb56efc03c78ac5a4a56f19f3ec71c466/revo3_system/revo3_21dof/README.md\"],\"summary\":\"The source identifies a BrainCo Revo 3 Basic right hand, with compatible licensing, dimensions and physical joint count, and the static presentation is disclosed.\"}",
+ "sandbox": true,
+ "listing_sha": "3a85542bc1f1",
+ "evidence_basis": "5a700f6a497c"
+}

@@ -1,0 +1,402 @@
+{
+ "key": "brainco-revo-3",
+ "model_version": "3e8fe633f1de",
+ "gri_listing": {
+  "slug": "brainco-revo-3",
+  "name": "Revo 3",
+  "maker": "BrainCo",
+  "maker_website": "https://www.brainco.tech/",
+  "family": null,
+  "category": "dexterous-hand",
+  "category_labels": {
+   "name_en": "Dexterous hands & grippers",
+   "name_zh": "灵巧手与夹爪"
+  },
+  "page": "https://globalrobotindex.com/en/robots/brainco-revo-3",
+  "photo_source_page": "https://robostore.com/products/brainco-revo-3-bionic-dexterous-hand"
+ },
+ "gri_specs": [],
+ "asset": {
+  "variant_label": "Revo 3 U21 – 21-axis Basic right hand (UBR1)",
+  "options_shown": [],
+  "source_repository": "https://github.com/BrainCoTech/brainco-description",
+  "commit": "e85cf1f7bb593551fca5152f4241b59edcda6b59",
+  "file_in_repository": "revo3_system/urdf/revo3_right.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/BrainCoTech/brainco-description/tree/e85cf1f7bb59/revo3_system/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "revo3_right.urdf",
+   "name_attr": "revo3_single",
+   "links": [
+    "world",
+    "right_hand_base_link",
+    "right_middle_MPR_link",
+    "right_middle_MCP_link",
+    "right_middle_PIP_link",
+    "right_middle_DIP_link",
+    "right_middle_DIP_rubber_link",
+    "right_middle_PIP_touch_link",
+    "right_middle_PIP_rubber_link",
+    "right_middle_MCP_touch_link",
+    "right_middle_MCP_rubber_link",
+    "right_thumb_CMP_link",
+    "right_thumb_CMR_link",
+    "right_thumb_MCP_link",
+    "right_thumb_PIP_link",
+    "right_thumb_DIP_link",
+    "right_thumb_DIP_rubber_link",
+    "right_thumb_PIP_touch_link",
+    "right_thumb_PIP_rubber_link",
+    "right_thumb_MCP_touch_link",
+    "right_thumb_MCP_rubber_link",
+    "right_index_MPR_link",
+    "right_index_MCP_link",
+    "right_index_PIP_link",
+    "right_index_DIP_link",
+    "right_index_DIP_rubber_link",
+    "right_index_PIP_touch_link",
+    "right_index_PIP_rubber_link",
+    "right_index_MCP_touch_link",
+    "right_index_MCP_rubber_link",
+    "right_ring_MPR_link",
+    "right_ring_MCP_link",
+    "right_ring_PIP_link",
+    "right_ring_DIP_link",
+    "right_ring_DIP_rubber_link",
+    "right_ring_PIP_touch_link",
+    "right_ring_PIP_rubber_link",
+    "right_ring_MCP_touch_link",
+    "right_ring_MCP_rubber_link",
+    "right_little_MPR_link",
+    "right_little_MCP_link",
+    "right_little_PIP_link",
+    "right_little_DIP_link",
+    "right_little_DIP_rubber_link",
+    "right_little_PIP_touch_link",
+    "right_little_PIP_rubber_link",
+    "right_little_MCP_touch_link",
+    "right_little_MCP_rubber_link",
+    "right_palm_touch_link",
+    "right_palm_rubber_link",
+    "right_palm_link",
+    "right_palm_led_link",
+    "right_palm",
+    "right_thumb_tip_Link",
+    "right_index_tip_Link",
+    "right_middle_tip_Link",
+    "right_ring_tip_Link",
+    "right_little_tip_Link"
+   ],
+   "joints": [
+    "right_hand_base_joint (fixed)",
+    "right_middle_MPR_joint (revolute)",
+    "right_middle_MCP_joint (revolute)",
+    "right_middle_PIP_joint (revolute)",
+    "right_middle_DIP_joint (revolute)",
+    "right_middle_DIP_rubber_joint (fixed)",
+    "right_middle_PIP_touch_joint (fixed)",
+    "right_middle_PIP_rubber_joint (fixed)",
+    "right_middle_MCP_touch_joint (fixed)",
+    "right_middle_MCP_rubber_joint (fixed)",
+    "right_thumb_CMP_joint (revolute)",
+    "right_thumb_CMR_joint (revolute)",
+    "right_thumb_MCP_joint (revolute)",
+    "right_thumb_PIP_joint (revolute)",
+    "right_thumb_DIP_joint (revolute)",
+    "right_thumb_DIP_rubber_joint (fixed)",
+    "right_thumb_PIP_touch_joint (fixed)",
+    "right_thumb_PIP_rubber_joint (fixed)",
+    "right_thumb_MCP_touch_joint (fixed)",
+    "right_thumb_MCP_rubber_joint (fixed)",
+    "right_index_MPR_joint (revolute)",
+    "right_index_MCP_joint (revolute)",
+    "right_index_PIP_joint (revolute)",
+    "right_index_DIP_joint (revolute)",
+    "right_index_DIP_rubber_joint (fixed)",
+    "right_index_PIP_touch_joint (fixed)",
+    "right_index_PIP_rubber_joint (fixed)",
+    "right_index_MCP_touch_joint (fixed)",
+    "right_index_MCP_rubber_joint (fixed)",
+    "right_ring_MPR_joint (revolute)",
+    "right_ring_MCP_joint (revolute)",
+    "right_ring_PIP_joint (revolute)",
+    "right_ring_DIP_joint (revolute)",
+    "right_ring_DIP_rubber_joint (fixed)",
+    "right_ring_PIP_touch_joint (fixed)",
+    "right_ring_PIP_rubber_joint (fixed)",
+    "right_ring_MCP_touch_joint (fixed)",
+    "right_ring_MCP_rubber_joint (fixed)",
+    "right_little_MPR_joint (revolute)",
+    "right_little_MCP_joint (revolute)",
+    "right_little_PIP_joint (revolute)",
+    "right_little_DIP_joint (revolute)",
+    "right_little_DIP_rubber_joint (fixed)",
+    "right_little_PIP_touch_joint (fixed)",
+    "right_little_PIP_rubber_joint (fixed)",
+    "right_little_MCP_touch_joint (fixed)",
+    "right_little_MCP_rubber_joint (fixed)",
+    "right_palm_touch_joint (fixed)",
+    "right_palm_rubber_joint (fixed)",
+    "right_palm_joint (fixed)",
+    "right_palm_led_joint (fixed)",
+    "right_palm_center (fixed)",
+    "right_thumb_tip_joint (fixed)",
+    "right_index_tip_joint (fixed)",
+    "right_middle_tip_joint (fixed)",
+    "right_ring_tip_joint (fixed)",
+    "right_little_tip_joint (fixed)"
+   ]
+  },
+  "import_notes": [
+   "colours: one main colour per part as shown in the maker's photo for right_palm_led_link",
+   "motion: 21 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_middle_MPR_joint, right_middle_MCP_joint, right_middle_PIP_joint, right_middle_DIP_joint, right_thumb_CMP_joint, right_thumb_CMR_joint, ...)"
+  ],
+  "claims_to_verify": [
+   "BrainCo labels the unsuffixed Revo 3 URDFs as non-tactile. In the later https://github.com/BrainCoTech/brainco-description/tree/17aefcdbb56efc03c78ac5a4a56f19f3ec71c466/revo3_system the equivalent 21-axis right Basic URDF is revo3_21dof/urdf/BC_Revo3_URDF_UBR1_V0W0_V100.urdf. All 57 visual mesh Git blobs, visual elements, joint definitions and inertias match the pinned right-hand file. The manual lists U21 Base: no tactile sensing. Four joints per finger plus five in the thumb. The 13-axis, ML and MX variants are separate files.",
+   "At zero within the native joint limits the highest point is 230.63 mm above the wrist end. Subtract the 15 mm interface on the drawing to obtain 215.63 mm, versus 216 nominal. Width excluding the spread thumb is 107.89 mm (108 nominal). The palm varies in thickness, about 50 mm near the wrist, 52.20 mm maximum. The open thumb takes the overall width to 203.31 mm."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work "
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "palm",
+    "components": 5
+   },
+   {
+    "part": "fingers",
+    "components": 36
+   },
+   {
+    "part": "thumb",
+    "components": 10
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The 21-axis Basic right hand, with the thumb spread and the 15 mm wrist interface included. The circular indicator is unlit. The finish, wrist fasteners and small details are simplified. The covers do not imply tactile sensing. This static view does not show grip force, motion or payload."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/brainco-revo-3-0fb6d375b1497a9a4425db2e3ed6336f656ba5d6112dd450ac96baf9eff1b3f0.png",
+   "page": "https://robostore.com/products/brainco-revo-3-bionic-dexterous-hand",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://brainco.tech/docs/revolimb-hand/images/revo3_dimensions.png",
+   "page": "https://brainco.tech/docs/revolimb-hand/en/revo3/parameters.html",
+   "note": "Revo 3 dimensions, dorsal view. Wrist interface extends 15 mm below the 216 mm hand."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://brainco.tech/docs/revolimb-hand/images/revo3_rendering.png",
+   "page": "https://brainco.tech/docs/revolimb-hand/en/revo3/parameters.html",
+   "note": "Revo 3 hand in a flexed pose, from the product manual."
+  }
+ ],
+ "measured": {
+  "height_m": 0.231,
+  "overall_extent_m": [
+   0.203,
+   0.052
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 51,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "51 nodes in GLB, 51 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1185 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: one main colour per part as shown in the maker's photo for right_palm_led_link; motion: 21 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_middle_MPR_joint, right_middle_MCP_joint, right_middle_PIP_joint, right_middle_DIP_joint, right_thumb_CMP_joint, right_thumb_CMR_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.231 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1214440 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "51 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.203 x 0.231 x 0.052 m vs manifest h 0.231"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219952 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "51 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "51/51 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.25 m from centre (size 0.23 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.2 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219952,
+   "verts": 111598,
+   "meshes": 51,
+   "bytes": 1214440,
+   "size": [
+    0.20330891013145447,
+    0.23062972724437714,
+    0.052196212112903595
+   ],
+   "minY": -0.0360224165806194,
+   "gpuMB": 6.2
+  }
+ }
+}

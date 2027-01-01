@@ -1,6 +1,6 @@
 # Robot 3D models
 
-329 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+330 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -270,6 +270,7 @@
 | [Techman Robot TM25S](techman-tm25s/) | TM25S — official FT configuration (camera and integrated force-torque sensor) | [TechmanRobotInc/TM_Cobots_ROS2_Description](https://github.com/TechmanRobotInc/TM_Cobots_ROS2_Description) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/techman-tm25s#model3d) |
 | [Techman Robot TM5 - 900](techman-robot-tm5-900/) | TM5-900 | [TechmanRobotInc/tmr_ros2](https://github.com/TechmanRobotInc/tmr_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/techman-robot-tm5-900#model3d) |
 | [Techman Robot TM5-700](techman-robot-tm5-700/) | TM5-700 | [TechmanRobotInc/tmr_ros2](https://github.com/TechmanRobotInc/tmr_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/techman-robot-tm5-700#model3d) |
+| [The Robot Studio Robot Nano Hand](the-robot-studio-robot-nano-hand/) | Robot Nano Hand – hand assembly 03e | [TheRobotStudio/robot-nano-hand](https://github.com/TheRobotStudio/robot-nano-hand) | MIT | [3D view](https://globalrobotindex.com/en/robots/the-robot-studio-robot-nano-hand#model3d) |
 | [UBTECH Robotics Walker Tienkung · Embodied Intelligence](ubtech-walker-tienkung-embodied/) | Walker TienKung with 6-DoF hands, 42 active joints (UBTECH model file "tiangong2.0_pro_with_hands") | [UBTECH-Robot/Walker_TienKung_URDF](https://github.com/UBTECH-Robot/Walker_TienKung_URDF) | OpenAtom-OHL-1.0 | [3D view](https://globalrobotindex.com/en/robots/ubtech-walker-tienkung-embodied#model3d) |
 | [UFACTORY 850](ufactory-850/) | UFACTORY 850 | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/ufactory-850#model3d) |
 | [UFACTORY BIO Gripper](ufactory-bio-gripper/) | BIO Gripper G2 | [xArm-Developer/xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/ufactory-bio-gripper#model3d) |

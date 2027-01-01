@@ -1,7 +1,7 @@
 # The Robot Studio Robot Nano Hand 3D model
 
 **Model shown:** Robot Nano Hand – hand assembly 03e  
-Specs, photos and sources: [The Robot Studio Robot Nano Hand on Global Robot Index](https://globalrobotindex.com/en/robots/the-robot-studio-robot-nano-hand).  
+Interactive 3D, specs and sources: [The Robot Studio Robot Nano Hand on Global Robot Index](https://globalrobotindex.com/en/robots/the-robot-studio-robot-nano-hand#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/the-robot-studio-robot-nano-hand) · [all The Robot Studio robots](https://globalrobotindex.com/en/companies/the-robot-studio) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -31,7 +31,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =the-robot-studio-robot-nano-hand`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/the-robot-studio-robot-nano-hand--3a060c6d7f60.glb) (version `3a060c6d7f60`), or rebuild it with `python -m gri_models.build =the-robot-studio-robot-nano-hand`.
 - Size: 0.221 m tall, 219999 triangles, 1153 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/the-robot-studio-robot-nano-hand/`](../../review/the-robot-studio-robot-nano-hand/).

@@ -3778,6 +3778,43 @@ CATALOG.append(dict(
            '相机、线缆和肌腱。配色为示意。此静态视图不模拟运动或手势识别。')],
 ))
 
+CATALOG.append(dict(
+    gri='brainco-revo-3', cat='dexterous-hand', variant='Revo 3 U21 – 21-axis Basic right hand (UBR1)',
+    src='git:https://github.com/BrainCoTech/brainco-description@e85cf1f7bb593551fca5152f4241b59edcda6b59:revo3_system/urdf/revo3_right.urdf',
+    author='BrainCo', origin='maker', license='Apache-2.0', license_file='LICENSE',
+    opts=dict(motion=r'(?!)', yaw_deg=90,
+              parts={r'thumb': 'thumb', r'right_(?:index|middle|ring|little|pinky)': 'fingers', r'.': 'palm'},
+              part_colours={r'_led_link$': [.23, .27, .38, 1]}),
+    ref_images=[
+        dict(page='https://brainco.tech/docs/revolimb-hand/en/revo3/parameters.html',
+             url='https://brainco.tech/docs/revolimb-hand/images/revo3_dimensions.png',
+             note='Revo 3 dimensions, dorsal view. Wrist interface extends 15 mm below the 216 mm hand.'),
+        dict(page='https://brainco.tech/docs/revolimb-hand/en/revo3/parameters.html',
+             url='https://brainco.tech/docs/revolimb-hand/images/revo3_rendering.png',
+             note='Revo 3 hand in a flexed pose, from the product manual.')],
+    claims=[
+        'BrainCo labels the unsuffixed Revo 3 URDFs as non-tactile. In the later '
+        'https://github.com/BrainCoTech/brainco-description/tree/17aefcdbb56efc03c78ac5a4a56f19f3ec71c466/revo3_system '
+        'the equivalent 21-axis right Basic URDF is revo3_21dof/urdf/BC_Revo3_URDF_UBR1_V0W0_V100.urdf. '
+        'All 57 visual mesh Git blobs, visual elements, joint definitions and inertias match the pinned right-hand file. '
+        'The manual lists U21 Base: no tactile sensing. Four joints per finger plus five in the thumb. '
+        'The 13-axis, ML and MX variants are separate files.',
+        'At zero within the native joint limits the highest point is 230.63 mm above the wrist end. Subtract the '
+        '15 mm interface on the drawing to obtain 215.63 mm, versus 216 nominal. Width excluding the spread thumb '
+        'is 107.89 mm (108 nominal). The palm varies in thickness, about 50 mm near the wrist, 52.20 mm maximum. '
+        'The open thumb takes the overall width to 203.31 mm.'],
+    photo_resolution=[
+        dict(part='Thumb', kind='c', note='The right thumb is extended in the source zero pose, as in the dimension drawing.'),
+        dict(part='Status light', kind='c', note='The circular LED lens is a plain disc with no light or dot pattern.'),
+        dict(part='Wrist', kind='c', note='The mounting rim is shown with simplified fasteners and no external cable.')],
+    limits=[dict(
+        en='The 21-axis Basic right hand, with the thumb spread and the 15 mm wrist interface included. '
+           'The circular indicator is unlit. The finish, wrist fasteners and small details are simplified. '
+           'The covers do not imply tactile sensing. This static view does not show grip force, motion or payload.',
+        zh='21 轴基础版右手，拇指展开，含 15 毫米腕部接口。圆形指示灯未点亮，表面、腕部紧固件和细节有所简化。'
+           '外覆件不代表具备触觉感知能力。此静态视图不展示握力、动作或负载能力。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

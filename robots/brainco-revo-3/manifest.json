@@ -1,0 +1,1112 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "brainco-revo-3",
+ "robot": "brainco-revo-3",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "Revo 3 U21 – 21-axis Basic right hand (UBR1)",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 51,
+  "faces": 220000,
+  "bytes": 1214440
+ },
+ "height_m": 0.231,
+ "size_m": [
+  0.203,
+  0.052,
+  0.231
+ ],
+ "faces": 220000,
+ "bytes": 1214440,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "right_hand_base_link",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0487,
+    0.0028,
+    -0.0012
+   ],
+   "faces": 7366
+  },
+  {
+   "node": "n1",
+   "name": "right_middle_MPR_link",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    -0.014,
+    0.1165,
+    0.0065
+   ],
+   "c": [
+    0.0347,
+    0.1193,
+    0.0053
+   ],
+   "faces": 5162
+  },
+  {
+   "node": "n2",
+   "name": "right_middle_MCP_link",
+   "part": "fingers",
+   "parent": "n1",
+   "ex": [
+    -0.0137,
+    0.1665,
+    0.0064
+   ],
+   "c": [
+    0.0349,
+    0.1486,
+    0.0053
+   ],
+   "faces": 7038
+  },
+  {
+   "node": "n3",
+   "name": "right_middle_PIP_link",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    -0.0148,
+    0.2165,
+    0.007
+   ],
+   "c": [
+    0.0341,
+    0.1867,
+    0.0057
+   ],
+   "faces": 7925
+  },
+  {
+   "node": "n4",
+   "name": "right_middle_DIP_link",
+   "part": "fingers",
+   "parent": "n3",
+   "ex": [
+    -0.0148,
+    0.2664,
+    0.0088
+   ],
+   "c": [
+    0.0341,
+    0.2101,
+    0.0066
+   ],
+   "faces": 6941
+  },
+  {
+   "node": "n5",
+   "name": "right_middle_DIP_rubber_link",
+   "part": "fingers",
+   "parent": "n4",
+   "ex": [
+    -0.0138,
+    0.2164,
+    0.0091
+   ],
+   "c": [
+    0.0334,
+    0.22,
+    0.0025
+   ],
+   "faces": 3280
+  },
+  {
+   "node": "n6",
+   "name": "right_middle_PIP_touch_link",
+   "part": "fingers",
+   "parent": "n3",
+   "ex": [
+    -0.0148,
+    0.2165,
+    0.007
+   ],
+   "c": [
+    0.0341,
+    0.1878,
+    0.002
+   ],
+   "faces": 2753
+  },
+  {
+   "node": "n7",
+   "name": "right_middle_PIP_rubber_link",
+   "part": "fingers",
+   "parent": "n3",
+   "ex": [
+    -0.0148,
+    0.2165,
+    0.007
+   ],
+   "c": [
+    0.0339,
+    0.1874,
+    0.0017
+   ],
+   "faces": 2552
+  },
+  {
+   "node": "n8",
+   "name": "right_middle_MCP_touch_link",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    -0.0137,
+    0.1665,
+    0.0064
+   ],
+   "c": [
+    0.0348,
+    0.1513,
+    0.0021
+   ],
+   "faces": 2662
+  },
+  {
+   "node": "n9",
+   "name": "right_middle_MCP_rubber_link",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    -0.0137,
+    0.1665,
+    0.0064
+   ],
+   "c": [
+    0.0344,
+    0.1506,
+    0.0015
+   ],
+   "faces": 2504
+  },
+  {
+   "node": "n10",
+   "name": "right_thumb_CMP_link",
+   "part": "thumb",
+   "parent": "n0",
+   "ex": [
+    -0.0203,
+    0.0502,
+    -0.0015
+   ],
+   "c": [
+    0.0284,
+    0.0531,
+    -0.0027
+   ],
+   "faces": 5456
+  },
+  {
+   "node": "n11",
+   "name": "right_thumb_CMR_link",
+   "part": "thumb",
+   "parent": "n10",
+   "ex": [
+    -0.0703,
+    0.0501,
+    -0.0015
+   ],
+   "c": [
+    0.0117,
+    0.0519,
+    -0.0004
+   ],
+   "faces": 3866
+  },
+  {
+   "node": "n12",
+   "name": "right_thumb_MCP_link",
+   "part": "thumb",
+   "parent": "n11",
+   "ex": [
+    -0.1203,
+    0.05,
+    -0.0031
+   ],
+   "c": [
+    -0.0161,
+    0.0518,
+    -0.0013
+   ],
+   "faces": 6374
+  },
+  {
+   "node": "n13",
+   "name": "right_thumb_PIP_link",
+   "part": "thumb",
+   "parent": "n12",
+   "ex": [
+    -0.1703,
+    0.0502,
+    -0.0044
+   ],
+   "c": [
+    -0.0548,
+    0.052,
+    -0.0023
+   ],
+   "faces": 8080
+  },
+  {
+   "node": "n14",
+   "name": "right_thumb_DIP_link",
+   "part": "thumb",
+   "parent": "n13",
+   "ex": [
+    -0.2202,
+    0.0504,
+    -0.001
+   ],
+   "c": [
+    -0.0787,
+    0.052,
+    -0.0007
+   ],
+   "faces": 6960
+  },
+  {
+   "node": "n15",
+   "name": "right_thumb_DIP_rubber_link",
+   "part": "thumb",
+   "parent": "n14",
+   "ex": [
+    -0.2202,
+    0.0504,
+    -0.001
+   ],
+   "c": [
+    -0.0913,
+    0.0523,
+    -0.0035
+   ],
+   "faces": 3420
+  },
+  {
+   "node": "n16",
+   "name": "right_thumb_PIP_touch_link",
+   "part": "thumb",
+   "parent": "n13",
+   "ex": [
+    -0.1703,
+    0.0502,
+    -0.0044
+   ],
+   "c": [
+    -0.0525,
+    0.0525,
+    -0.0059
+   ],
+   "faces": 1996
+  },
+  {
+   "node": "n17",
+   "name": "right_thumb_PIP_rubber_link",
+   "part": "thumb",
+   "parent": "n13",
+   "ex": [
+    -0.1703,
+    0.0502,
+    -0.0044
+   ],
+   "c": [
+    -0.053,
+    0.0524,
+    -0.0053
+   ],
+   "faces": 4148
+  },
+  {
+   "node": "n18",
+   "name": "right_thumb_MCP_touch_link",
+   "part": "thumb",
+   "parent": "n12",
+   "ex": [
+    -0.1203,
+    0.05,
+    -0.0031
+   ],
+   "c": [
+    -0.0191,
+    0.0521,
+    -0.0072
+   ],
+   "faces": 2294
+  },
+  {
+   "node": "n19",
+   "name": "right_thumb_MCP_rubber_link",
+   "part": "thumb",
+   "parent": "n12",
+   "ex": [
+    -0.1203,
+    0.05,
+    -0.0031
+   ],
+   "c": [
+    -0.0213,
+    0.0525,
+    -0.0064
+   ],
+   "faces": 2600
+  },
+  {
+   "node": "n20",
+   "name": "right_index_MPR_link",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    -0.0388,
+    0.1063,
+    0.0059
+   ],
+   "c": [
+    0.0099,
+    0.1091,
+    0.0047
+   ],
+   "faces": 5162
+  },
+  {
+   "node": "n21",
+   "name": "right_index_MCP_link",
+   "part": "fingers",
+   "parent": "n20",
+   "ex": [
+    -0.0406,
+    0.1563,
+    0.0059
+   ],
+   "c": [
+    0.0088,
+    0.1385,
+    0.0047
+   ],
+   "faces": 7038
+  },
+  {
+   "node": "n22",
+   "name": "right_index_PIP_link",
+   "part": "fingers",
+   "parent": "n21",
+   "ex": [
+    -0.0437,
+    0.2062,
+    0.0065
+   ],
+   "c": [
+    0.0065,
+    0.1764,
+    0.0052
+   ],
+   "faces": 7925
+  },
+  {
+   "node": "n23",
+   "name": "right_index_DIP_link",
+   "part": "fingers",
+   "parent": "n22",
+   "ex": [
+    -0.0459,
+    0.2561,
+    0.0083
+   ],
+   "c": [
+    0.0055,
+    0.1998,
+    0.006
+   ],
+   "faces": 6941
+  },
+  {
+   "node": "n24",
+   "name": "right_index_DIP_rubber_link",
+   "part": "fingers",
+   "parent": "n23",
+   "ex": [
+    -0.0459,
+    0.2561,
+    0.0083
+   ],
+   "c": [
+    0.0046,
+    0.2097,
+    0.002
+   ],
+   "faces": 3280
+  },
+  {
+   "node": "n25",
+   "name": "right_index_PIP_touch_link",
+   "part": "fingers",
+   "parent": "n22",
+   "ex": [
+    -0.0437,
+    0.2062,
+    0.0065
+   ],
+   "c": [
+    0.0066,
+    0.1776,
+    0.0014
+   ],
+   "faces": 2753
+  },
+  {
+   "node": "n26",
+   "name": "right_index_PIP_rubber_link",
+   "part": "fingers",
+   "parent": "n22",
+   "ex": [
+    -0.0437,
+    0.2062,
+    0.0065
+   ],
+   "c": [
+    0.0064,
+    0.1772,
+    0.0012
+   ],
+   "faces": 2552
+  },
+  {
+   "node": "n27",
+   "name": "right_index_MCP_touch_link",
+   "part": "fingers",
+   "parent": "n21",
+   "ex": [
+    -0.0406,
+    0.1563,
+    0.0059
+   ],
+   "c": [
+    0.0088,
+    0.1411,
+    0.0015
+   ],
+   "faces": 2662
+  },
+  {
+   "node": "n28",
+   "name": "right_index_MCP_rubber_link",
+   "part": "fingers",
+   "parent": "n21",
+   "ex": [
+    -0.0406,
+    0.1563,
+    0.0059
+   ],
+   "c": [
+    0.0084,
+    0.1404,
+    0.0009
+   ],
+   "faces": 2504
+  },
+  {
+   "node": "n29",
+   "name": "right_ring_MPR_link",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    0.0114,
+    0.1124,
+    0.0067
+   ],
+   "c": [
+    0.0601,
+    0.1152,
+    0.0055
+   ],
+   "faces": 5162
+  },
+  {
+   "node": "n30",
+   "name": "right_ring_MCP_link",
+   "part": "fingers",
+   "parent": "n29",
+   "ex": [
+    0.0137,
+    0.1624,
+    0.0067
+   ],
+   "c": [
+    0.0615,
+    0.1445,
+    0.0055
+   ],
+   "faces": 7038
+  },
+  {
+   "node": "n31",
+   "name": "right_ring_PIP_link",
+   "part": "fingers",
+   "parent": "n30",
+   "ex": [
+    0.0147,
+    0.2123,
+    0.0073
+   ],
+   "c": [
+    0.0622,
+    0.1826,
+    0.006
+   ],
+   "faces": 7925
+  },
+  {
+   "node": "n32",
+   "name": "right_ring_DIP_link",
+   "part": "fingers",
+   "parent": "n31",
+   "ex": [
+    0.0168,
+    0.2623,
+    0.0091
+   ],
+   "c": [
+    0.0632,
+    0.206,
+    0.0069
+   ],
+   "faces": 6941
+  },
+  {
+   "node": "n33",
+   "name": "right_ring_DIP_rubber_link",
+   "part": "fingers",
+   "parent": "n32",
+   "ex": [
+    0.0168,
+    0.2623,
+    0.0091
+   ],
+   "c": [
+    0.0628,
+    0.2159,
+    0.0028
+   ],
+   "faces": 3280
+  },
+  {
+   "node": "n34",
+   "name": "right_ring_PIP_touch_link",
+   "part": "fingers",
+   "parent": "n31",
+   "ex": [
+    0.0147,
+    0.2123,
+    0.0073
+   ],
+   "c": [
+    0.0621,
+    0.1837,
+    0.0023
+   ],
+   "faces": 2753
+  },
+  {
+   "node": "n35",
+   "name": "right_ring_PIP_rubber_link",
+   "part": "fingers",
+   "parent": "n31",
+   "ex": [
+    0.0147,
+    0.2123,
+    0.0073
+   ],
+   "c": [
+    0.0619,
+    0.1834,
+    0.002
+   ],
+   "faces": 2552
+  },
+  {
+   "node": "n36",
+   "name": "right_ring_MCP_touch_link",
+   "part": "fingers",
+   "parent": "n30",
+   "ex": [
+    0.0137,
+    0.1624,
+    0.0067
+   ],
+   "c": [
+    0.0614,
+    0.1472,
+    0.0023
+   ],
+   "faces": 2662
+  },
+  {
+   "node": "n37",
+   "name": "right_ring_MCP_rubber_link",
+   "part": "fingers",
+   "parent": "n30",
+   "ex": [
+    0.0137,
+    0.1624,
+    0.0067
+   ],
+   "c": [
+    0.0609,
+    0.1465,
+    0.0018
+   ],
+   "faces": 2504
+  },
+  {
+   "node": "n38",
+   "name": "right_little_MPR_link",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    0.0358,
+    0.0991,
+    0.0057
+   ],
+   "c": [
+    0.0845,
+    0.1019,
+    0.0045
+   ],
+   "faces": 5162
+  },
+  {
+   "node": "n39",
+   "name": "right_little_MCP_link",
+   "part": "fingers",
+   "parent": "n38",
+   "ex": [
+    0.0402,
+    0.1489,
+    0.0057
+   ],
+   "c": [
+    0.0871,
+    0.1312,
+    0.0045
+   ],
+   "faces": 7038
+  },
+  {
+   "node": "n40",
+   "name": "right_little_PIP_link",
+   "part": "fingers",
+   "parent": "n39",
+   "ex": [
+    0.0433,
+    0.1988,
+    0.0065
+   ],
+   "c": [
+    0.0895,
+    0.1691,
+    0.0051
+   ],
+   "faces": 7925
+  },
+  {
+   "node": "n41",
+   "name": "right_little_DIP_link",
+   "part": "fingers",
+   "parent": "n40",
+   "ex": [
+    0.0475,
+    0.2486,
+    0.0084
+   ],
+   "c": [
+    0.0914,
+    0.1925,
+    0.006
+   ],
+   "faces": 6941
+  },
+  {
+   "node": "n42",
+   "name": "right_little_DIP_rubber_link",
+   "part": "fingers",
+   "parent": "n41",
+   "ex": [
+    0.0475,
+    0.2486,
+    0.0084
+   ],
+   "c": [
+    0.0913,
+    0.2024,
+    0.002
+   ],
+   "faces": 3280
+  },
+  {
+   "node": "n43",
+   "name": "right_little_PIP_touch_link",
+   "part": "fingers",
+   "parent": "n40",
+   "ex": [
+    0.0433,
+    0.1988,
+    0.0065
+   ],
+   "c": [
+    0.0893,
+    0.1703,
+    0.0014
+   ],
+   "faces": 2753
+  },
+  {
+   "node": "n44",
+   "name": "right_little_PIP_rubber_link",
+   "part": "fingers",
+   "parent": "n40",
+   "ex": [
+    0.0433,
+    0.1988,
+    0.0065
+   ],
+   "c": [
+    0.089,
+    0.1699,
+    0.0011
+   ],
+   "faces": 2552
+  },
+  {
+   "node": "n45",
+   "name": "right_little_MCP_touch_link",
+   "part": "fingers",
+   "parent": "n39",
+   "ex": [
+    0.0402,
+    0.1489,
+    0.0057
+   ],
+   "c": [
+    0.087,
+    0.1338,
+    0.0013
+   ],
+   "faces": 2662
+  },
+  {
+   "node": "n46",
+   "name": "right_little_MCP_rubber_link",
+   "part": "fingers",
+   "parent": "n39",
+   "ex": [
+    0.0402,
+    0.1489,
+    0.0057
+   ],
+   "c": [
+    0.0865,
+    0.1332,
+    0.0008
+   ],
+   "faces": 2504
+  },
+  {
+   "node": "n47",
+   "name": "right_palm_touch_link",
+   "part": "palm",
+   "parent": "n0",
+   "ex": [
+    0.0028,
+    0.0662,
+    -0.0125
+   ],
+   "c": [
+    0.0515,
+    0.069,
+    -0.0137
+   ],
+   "faces": 2172
+  },
+  {
+   "node": "n48",
+   "name": "right_palm_rubber_link",
+   "part": "palm",
+   "parent": "n0",
+   "ex": [
+    -0.0021,
+    0.0651,
+    -0.0131
+   ],
+   "c": [
+    0.0466,
+    0.0679,
+    -0.0143
+   ],
+   "faces": 6004
+  },
+  {
+   "node": "n49",
+   "name": "right_palm_link",
+   "part": "palm",
+   "parent": "n0",
+   "ex": [
+    0.0003,
+    0.0621,
+    0.0005
+   ],
+   "c": [
+    0.049,
+    0.0649,
+    -0.0007
+   ],
+   "faces": 16160
+  },
+  {
+   "node": "n50",
+   "name": "right_palm_led_link",
+   "part": "palm",
+   "parent": "n49",
+   "ex": [
+    0.0009,
+    0.0347,
+    0.0423
+   ],
+   "c": [
+    0.0494,
+    0.0486,
+    0.0241
+   ],
+   "faces": 1088
+  }
+ ],
+ "parts": [
+  {
+   "part": "palm",
+   "nodes": [
+    "n0",
+    "n47",
+    "n48",
+    "n49",
+    "n50"
+   ],
+   "anchor": [
+    0.049,
+    0.0649,
+    -0.0007
+   ],
+   "fields": [
+    "grip_force_n",
+    "payload_kg",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "fingers",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n20",
+    "n21",
+    "n22",
+    "n23",
+    "n24",
+    "n25",
+    "n26",
+    "n27",
+    "n28",
+    "n29",
+    "n30",
+    "n31",
+    "n32",
+    "n33",
+    "n34",
+    "n35",
+    "n36",
+    "n37",
+    "n38",
+    "n39",
+    "n40",
+    "n41",
+    "n42",
+    "n43",
+    "n44",
+    "n45",
+    "n46"
+   ],
+   "anchor": [
+    0.0348,
+    0.1513,
+    0.0021
+   ],
+   "fields": [
+    "dof",
+    "fingertip_force_n",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "thumb",
+   "nodes": [
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15",
+    "n16",
+    "n17",
+    "n18",
+    "n19"
+   ],
+   "anchor": [
+    -0.0213,
+    0.0525,
+    -0.0064
+   ],
+   "fields": [
+    "active_dof",
+    "fingertip_force_n"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "BrainCoTech/brainco-description / revo3_right",
+ "source_url": "https://github.com/BrainCoTech/brainco-description/tree/e85cf1f7bb59/revo3_system/urdf",
+ "license": "Apache-2.0: Apache License",
+ "provenance": {
+  "repository": "https://github.com/BrainCoTech/brainco-description",
+  "commit": "e85cf1f7bb593551fca5152f4241b59edcda6b59",
+  "file": "revo3_system/urdf/revo3_right.urdf",
+  "format": "urdf",
+  "author": "BrainCo",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T09:25:16Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: one main colour per part as shown in the maker's photo for right_palm_led_link",
+   "motion: 21 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_middle_MPR_joint, right_middle_MCP_joint, right_middle_PIP_joint, right_middle_DIP_joint, right_thumb_CMP_joint, right_thumb_CMR_joint, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "The 21-axis Basic right hand, with the thumb spread and the 15 mm wrist interface included. The circular indicator is unlit. The finish, wrist fasteners and small details are simplified. The covers do not imply tactile sensing. This static view does not show grip force, motion or payload.",
+   "zh": "21 轴基础版右手，拇指展开，含 15 毫米腕部接口。圆形指示灯未点亮，表面、腕部紧固件和细节有所简化。外覆件不代表具备触觉感知能力。此静态视图不展示握力、动作或负载能力。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Thumb",
+   "kind": "c",
+   "note": "The right thumb is extended in the source zero pose, as in the dimension drawing."
+  },
+  {
+   "part": "Status light",
+   "kind": "c",
+   "note": "The circular LED lens is a plain disc with no light or dot pattern."
+  },
+  {
+   "part": "Wrist",
+   "kind": "c",
+   "note": "The mounting rim is shown with simplified fasteners and no external cable."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "51 nodes in GLB, 51 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1185 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: one main colour per part as shown in the maker's photo for right_palm_led_link; motion: 21 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_middle_MPR_joint, right_middle_MCP_joint, right_middle_PIP_joint, right_middle_DIP_joint, right_thumb_CMP_joint, right_thumb_CMR_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.231 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}
