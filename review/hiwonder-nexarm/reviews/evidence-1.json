@@ -1,0 +1,144 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "5754cb3c6055",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fe0f492ffeHUht4oG94Vo2CC",
+ "started": "2027-01-01T07:20:25Z",
+ "seconds": 71,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/nexarm.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.hiwonder.com/products/nexarm",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.hiwonder.com/products/nexarm)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2/hiwonder_nexarm",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2/hiwonder_nexarm)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/NexArm/ff58207c0092644a5ffcf0223c53261ab9b46816/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/NexArm/ff58207c0092644a5ffcf0223c53261ab9b46816/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/google-deepmind/mujoco_menagerie/contents/hiwonder_nexarm?ref=0b8773ab17a2472e819ac366cd9f73d4df352435",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.hiwonder.com/projects/NexArm/en/esp32-version/docs/1_Getting_Started_NexArm.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/google-deepmind/mujoco_menagerie/contents/hiwonder_nexarm/assets?ref=0b8773ab17a2472e819ac366cd9f73d4df352435",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The source README identifies the model as Hiwonder NexArm, links the listing’s exact product page, and says it is derived from Hiwonder’s NexArm files. The maker’s manual also identifies NexArm as a desktop robotic arm. No evidence of a different generation or size class was found."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The MJCF contains one arm and two coupled jaws; the README calls it a 5-DoF desktop arm with a parallel gripper and says the optional camera was dropped. This supports the standalone-arm label."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The source README says the model is released under its folder MIT licence and explicitly describes derivation and simplification of the meshes. The assets directory contains the referenced STL files and no separate licence notice. Hiwonder’s pinned repository has the same MIT licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The MIT licence permits use, modification, publication, distribution and sale, provided the copyright and permission notices are included. The supplied package licence excerpt matches the source licence."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The converted model’s 111 mm overall width agrees numerically with the listing’s 111 mm follower dimension, but its bent-pose 350 mm height and 318 mm depth are not directly comparable to the listed 614 mm dimension. The maker product page returned HTTP 429, and the claimed 614.19 mm link-length comparison could not be fully verified from the opened files."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The MJCF has five arm joints and two jaw slides coupled by an equality constraint and one gripper actuator. The maker calls NexArm six-axis, consistent with five arm axes plus the coupled gripper. GRI discloses a fixed pose and does not enable an animation mode."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The documented base, arm, wrist and gripper groups correspond to source bodies. GRI describes explode as visual separation rather than disassembly and discloses the omitted camera, wiring, leader arm and accessories."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2/hiwonder_nexarm (fetch failed)",
+   "https://api.github.com/repos/google-deepmind/mujoco_menagerie/contents/hiwonder_nexarm?ref=0b8773ab17a2472e819ac366cd9f73d4df352435",
+   "https://api.github.com/repos/google-deepmind/mujoco_menagerie/contents/hiwonder_nexarm/assets?ref=0b8773ab17a2472e819ac366cd9f73d4df352435",
+   "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/README.md",
+   "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/LICENSE",
+   "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/nexarm.xml",
+   "https://raw.githubusercontent.com/Hiwonder/NexArm/ff58207c0092644a5ffcf0223c53261ab9b46816/LICENSE",
+   "https://raw.githubusercontent.com/Hiwonder/NexArm/ff58207c0092644a5ffcf0223c53261ab9b46816/README.md",
+   "https://docs.hiwonder.com/projects/NexArm/en/esp32-version/docs/1_Getting_Started_NexArm.html",
+   "https://www.hiwonder.com/products/nexarm (HTTP 429)"
+  ],
+  "summary": "The model’s identity, source licence and disclosed static presentation are supported, although its dimensions cannot be fully compared with the listed specification from the available evidence."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The source README identifies the model as Hiwonder NexArm, links the listing’s exact product page, and says it is derived from Hiwonder’s NexArm files. The maker’s manual also identifies NexArm as a desktop robotic arm. No evidence of a different generation or size class was found.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The MJCF contains one arm and two coupled jaws; the README calls it a 5-DoF desktop arm with a parallel gripper and says the optional camera was dropped. This supports the standalone-arm label.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The source README says the model is released under its folder MIT licence and explicitly describes derivation and simplification of the meshes. The assets directory contains the referenced STL files and no separate licence notice. Hiwonder’s pinned repository has the same MIT licence.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The MIT licence permits use, modification, publication, distribution and sale, provided the copyright and permission notices are included. The supplied package licence excerpt matches the source licence.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The converted model’s 111 mm overall width agrees numerically with the listing’s 111 mm follower dimension, but its bent-pose 350 mm height and 318 mm depth are not directly comparable to the listed 614 mm dimension. The maker product page returned HTTP 429, and the claimed 614.19 mm link-length comparison could not be fully verified from the opened files.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The MJCF has five arm joints and two jaw slides coupled by an equality constraint and one gripper actuator. The maker calls NexArm six-axis, consistent with five arm axes plus the coupled gripper. GRI discloses a fixed pose and does not enable an animation mode.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The documented base, arm, wrist and gripper groups correspond to source bodies. GRI describes explode as visual separation rather than disassembly and discloses the omitted camera, wiring, leader arm and accessories.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2/hiwonder_nexarm (fetch failed)\",\n    \"https://api.github.com/repos/google-deepmind/mujoco_menagerie/contents/hiwonder_nexarm?ref=0b8773ab17a2472e819ac366cd9f73d4df352435\",\n    \"https://api.github.com/repos/google-deepmind/mujoco_menagerie/contents/hiwonder_nexarm/assets?ref=0b8773ab17a2472e819ac366cd9f73d4df352435\",\n    \"https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/README.md\",\n    \"https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/LICENSE\",\n    \"https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/nexarm.xml\",\n    \"https://raw.githubusercontent.com/Hiwonder/NexArm/ff58207c0092644a5ffcf0223c53261ab9b46816/LICENSE\",\n    \"https://raw.githubusercontent.com/Hiwonder/NexArm/ff58207c0092644a5ffcf0223c53261ab9b46816/README.md\",\n    \"https://docs.hiwonder.com/projects/NexArm/en/esp32-version/docs/1_Getting_Started_NexArm.html\",\n    \"https://www.hiwonder.com/products/nexarm (HTTP 429)\"\n  ],\n  \"summary\": \"The model’s identity, source licence and disclosed static presentation are supported, although its dimensions cannot be fully compared with the listed specification from the available evidence.\"\n}",
+ "sandbox": true,
+ "listing_sha": "b04f479e2916",
+ "evidence_basis": "55e9d30c2f42"
+}

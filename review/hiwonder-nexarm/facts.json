@@ -1,0 +1,373 @@
+{
+ "key": "hiwonder-nexarm",
+ "model_version": "5754cb3c6055",
+ "gri_listing": {
+  "slug": "hiwonder-nexarm",
+  "name": "NexArm",
+  "maker": "Hiwonder",
+  "maker_website": "https://www.hiwonder.com",
+  "family": null,
+  "category": "education",
+  "category_labels": {
+   "name_en": "Education & toy robots",
+   "name_zh": "教育与娱乐机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/hiwonder-nexarm",
+  "photo_source_page": "https://www.hiwonder.com/products/nexarm"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "VLA learning, imitation learning, waste sorting, visual object tracking, smart home assistant",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "camera",
+   "value_text": "K230 AI vision module",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "USB, Wi-Fi, Ethernet",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm-ros-sandbox"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "ESP32 + AT32 dual-chip, K230 module with 6 TOPS",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "leader arm 111 × 216 × 619 mm, follower arm 111 × 111 × 614 mm",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "edu_type",
+   "value_text": "open-source embodied AI robotic arm",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "material",
+   "value_text": "metal frame",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "programming",
+   "value_text": "Arduino IDE",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 2,
+   "unit": "mm",
+   "value_text": "±2 mm",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "software",
+   "value_text": "LeRobot, Arduino IDE, Windows / Linux / macOS",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "12 V DC, 5 A",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 1.3,
+   "unit": "kg",
+   "value_text": "1.3 kg (follower arm; leader arm 1.2 kg)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/nexarm"
+  }
+ ],
+ "asset": {
+  "variant_label": "NexArm – standalone arm with parallel gripper",
+  "options_shown": [],
+  "source_repository": "https://github.com/google-deepmind/mujoco_menagerie",
+  "commit": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "file_in_repository": "hiwonder_nexarm/scene.xml",
+  "format": "mjcf",
+  "source_folder_url": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2/hiwonder_nexarm",
+  "publisher_type": "lab",
+  "names_inside_file": {
+   "file": "scene.xml",
+   "name_attr": "nexarm scene",
+   "links": [
+    "base_link",
+    "link<n> x5",
+    "gripper_link",
+    "left_jaw_link",
+    "right_jaw_link"
+   ],
+   "joints": [
+    "7 joints in total, listed with repeated names grouped",
+    "joint<n> (hinge) x5",
+    "left_jaw_joint (slide)",
+    "right_jaw_joint (slide)"
+   ],
+   "expanded_from": "names read from the compiled MuJoCo model, which merges the included files: nexarm.xml"
+  },
+  "import_notes": [
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "motion: 7 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, left_jaw_joint, ...)"
+  ],
+  "claims_to_verify": [
+   "hiwonder_nexarm/README.md links the exact /products/nexarm page and describes conversion from Hiwonder/NexArm ff58207c0092644a5ffcf0223c53261ab9b46816. The folder LICENSE matches Hiwonder’s MIT file. The optional camera is omitted.",
+   "Compare the standalone base (111.35 mm square), not the larger ROS kit platform. Both maker URDF and MJCF at native scale: base to shoulder 110.449 mm, shoulder to elbow 228.021, elbow to wrist 144.986 in the arm plane, wrist to roll 49.833 and axial distance to fingertip 80.902. Sum 614.19 mm, a link-length check against the 614 mm follower dimension, not reach or the bounding box of the bent pose."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 Hiwonder\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 3
+   },
+   {
+    "part": "wrist",
+    "components": 2
+   },
+   {
+    "part": "gripper",
+    "components": 3
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The view shows the arm and gripper in a fixed pose. It uses a simplified research model based on Hiwonder’s files. The optional camera, wiring, separate leader arm and kit accessories are not shown."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/hiwonder-nexarm-81ac59d682a0368e42eec963dbd238ad09c8a399d472c97f63ec262bb3e97050.png",
+   "page": "https://www.hiwonder.com/products/nexarm",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.hiwonder.com/projects/NexArm/en/esp32-version/assets/image22.vwQWnowc.webp",
+   "page": "https://docs.hiwonder.com/projects/NexArm/en/esp32-version/docs/1_Getting_Started_NexArm.html",
+   "note": "NexArm ESP32 manual, product overview. The K230 and bracket are installed separately in section 1.2.3.2."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/NexArm_3840-1300.png?v=1788516411&width=3840",
+   "page": "https://www.hiwonder.com",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-upstream.jpg",
+   "kind": "upstream",
+   "image_url": "nexarm.png",
+   "page": "git:https://github.com/google-deepmind/mujoco_menagerie@0b8773ab17a2472e819ac366cd9f73d4df352435:hiwonder_nexarm/scene.xml",
+   "note": "render shipped with the source model by its authors (same engineering model, not a photo)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.35,
+  "overall_extent_m": [
+   0.111,
+   0.318
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 9,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "9 nodes in GLB, 9 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "754 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: the source files store linear colour values; converted to display (sRGB) values; motion: 7 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, left_jaw_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.35 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "772312 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "9 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.111 x 0.350 x 0.318 m vs manifest h 0.35"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "151086 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "9 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "9/9 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.36 m from centre (size 0.35 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "4.2 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 151086,
+   "verts": 73546,
+   "meshes": 9,
+   "bytes": 772312,
+   "size": [
+    0.11134924739599228,
+    0.3498072922229767,
+    0.31762662529945374
+   ],
+   "minY": -0.04522139582226534,
+   "gpuMB": 4.2
+  }
+ }
+}

@@ -3252,6 +3252,29 @@ for _ag, _file, _type, _axes in (
     ))
 
 
+CATALOG.append(dict(
+    gri='hiwonder-nexarm', cat='education', variant='NexArm – standalone arm with parallel gripper',
+    src='git:https://github.com/google-deepmind/mujoco_menagerie@0b8773ab17a2472e819ac366cd9f73d4df352435:hiwonder_nexarm/scene.xml',
+    author='Hiwonder / Google DeepMind', origin='lab',
+    opts=dict(motion=r'(?!)', yaw_deg=-90, colours_linear=True,
+              parts={r'^base_link$': 'base', r'^link[123]$': 'arm', r'^link[45]$': 'wrist',
+                     r'^(gripper|left_jaw|right_jaw)_link$': 'gripper'}),
+    ref_images=[dict(url='https://docs.hiwonder.com/projects/NexArm/en/esp32-version/assets/image22.vwQWnowc.webp',
+                     page='https://docs.hiwonder.com/projects/NexArm/en/esp32-version/docs/1_Getting_Started_NexArm.html',
+                     note='NexArm ESP32 manual, product overview. The K230 and bracket are installed separately in section 1.2.3.2.')],
+    claims=[
+        'hiwonder_nexarm/README.md links the exact /products/nexarm page and describes conversion from Hiwonder/NexArm '
+        'ff58207c0092644a5ffcf0223c53261ab9b46816. The folder LICENSE matches Hiwonder’s MIT file. The optional camera is omitted.',
+        'Compare the standalone base (111.35 mm square), not the larger ROS kit platform. Both maker URDF and '
+        'MJCF at native scale: base to shoulder 110.449 mm, shoulder to elbow 228.021, elbow to wrist 144.986 '
+        'in the arm plane, wrist to roll 49.833 and axial distance to fingertip 80.902. Sum 614.19 mm, '
+        'a link-length check against the 614 mm follower dimension, not reach or the bounding box of the bent pose.',
+    ],
+    limits=[dict(en='The view shows the arm and gripper in a fixed pose. It uses a simplified research model based on Hiwonder’s files. The optional camera, wiring, separate leader arm and kit accessories are not shown.',
+                 zh='本视图以固定姿势展示机械臂和夹爪，采用基于幻尔文件的简化研究模型。未展示选配相机、线缆、独立主臂及套件配件。')],
+))
+
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:
