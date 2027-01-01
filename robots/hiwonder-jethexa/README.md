@@ -1,7 +1,7 @@
 # Hiwonder JetHexa 3D model
 
 **Model shown:** JetHexa Advanced – Jetson Nano (ROS 1), G4 LiDAR and depth camera  
-Specs, photos and sources: [Hiwonder JetHexa on Global Robot Index](https://globalrobotindex.com/en/robots/hiwonder-jethexa).  
+Interactive 3D, specs and sources: [Hiwonder JetHexa on Global Robot Index](https://globalrobotindex.com/en/robots/hiwonder-jethexa#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/hiwonder-jethexa) · [all Hiwonder robots](https://globalrobotindex.com/en/companies/hiwonder) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -28,7 +28,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =hiwonder-jethexa`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/hiwonder-jethexa--4a0325c09255.glb) (version `4a0325c09255`), or rebuild it with `python -m gri_models.build =hiwonder-jethexa`.
 - Size: 0.233 m tall, 101414 triangles, 519 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/hiwonder-jethexa/`](../../review/hiwonder-jethexa/).
