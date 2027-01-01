@@ -1,7 +1,7 @@
 # PAL Robotics TIAGo Pro 3D model
 
 **Model shown:** TIAGo Pro – dual arms with PAL Pro grippers, omnidirectional base  
-Specs, photos and sources: [PAL Robotics TIAGo Pro on Global Robot Index](https://globalrobotindex.com/en/robots/pal-robotics-tiago-pro).  
+Interactive 3D, specs and sources: [PAL Robotics TIAGo Pro on Global Robot Index](https://globalrobotindex.com/en/robots/pal-robotics-tiago-pro#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/pal-robotics-tiago-pro) · [all PAL Robotics robots](https://globalrobotindex.com/en/companies/pal-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -43,7 +43,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =pal-robotics-tiago-pro`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/pal-robotics-tiago-pro--28381a3d5096.glb) (version `28381a3d5096`), or rebuild it with `python -m gri_models.build =pal-robotics-tiago-pro`.
 - Size: 1.39 m tall, 220000 triangles, 1210 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/pal-robotics-tiago-pro/`](../../review/pal-robotics-tiago-pro/).

@@ -5,6 +5,7 @@
   rd:<module>[:<file relative to repo>] robot_descriptions.py module (cloned to ~/.cache/robot_descriptions)
   git:<url>@<ref>:<path>               any public git repo (cloned to cache/git/)
   git:<url>@<commit>:<zip>!<urdf>      URDF package in a ZIP committed by the publisher
+  roszip:<https-url>@<sha256>!<urdf>   maker's package, saved as cache/downloads/<sha256>.zip
   simready:<owner>/<dataset>@<commit>:<package>/<root.usd>!<manifest-sha256>  pinned local HF dataset
   file:<path>                          local file (maker submissions, CAD exports, reconstructions)
 """
@@ -77,16 +78,16 @@ def _fmt(p: Path) -> str:
     return 'mesh'
 
 
+def _checked(name: str) -> str:
+    if not name or '\\' in name or ':' in name or any(p in ('', '.', '..') for p in name.split('/')):
+        raise ValueError(f'Invalid archive path: {name!r}')
+    return name
+
+
 def _archive_urdf(repo: Path, url: str, commit: str, sub: str) -> Resolved:
     """Keep the Git path and the selected package member distinct in the evidence."""
     archive, _, member = sub.partition('!')
-
-    def checked(name):
-        if not name or '\\' in name or ':' in name or any(p in ('', '.', '..') for p in name.split('/')):
-            raise ValueError(f'Invalid archive path: {name!r}')
-        return name
-
-    if not checked(archive).lower().endswith('.zip') or not checked(member).lower().endswith('.urdf'):
+    if not _checked(archive).lower().endswith('.zip') or not _checked(member).lower().endswith('.urdf'):
         raise ValueError('Expected a ZIP and an exact URDF member')
     path = repo / archive
     if path.is_symlink() or repo.resolve() not in path.resolve().parents:
@@ -95,6 +96,28 @@ def _archive_urdf(repo: Path, url: str, commit: str, sub: str) -> Resolved:
         raise ValueError('ZIP does not match the pinned Git blob')
     with path.open('rb') as f:
         digest = hashlib.file_digest(f, 'sha256').hexdigest()
+    url = url.removesuffix('.git')
+    return _unpack_urdf(path, digest, member, url, commit, f'{url}/blob/{commit}/{archive}', archive)
+
+
+def _downloaded_urdf(spec: str) -> Resolved:
+    """The URL credits the publisher. Never download or execute the contents during a build."""
+    match = re.fullmatch(r'(https://[a-zA-Z0-9.-]+/[\w./-]+\.zip)@([0-9a-f]{64})!(.+)', spec)
+    if not match:
+        raise ValueError('Expected an HTTPS ZIP, pinned SHA-256 and exact URDF member')
+    url, digest, member = match.groups()
+    if not _checked(member).lower().endswith('.urdf'):
+        raise ValueError('Expected a URDF package member')
+    path = CACHE / 'downloads' / f'{digest}.zip'
+    if path.is_symlink() or not path.is_file():
+        raise ValueError(f'Save {url} as {path} before building')
+    with path.open('rb') as f:
+        if hashlib.file_digest(f, 'sha256').hexdigest() != digest:
+            raise ValueError('Downloaded ROS ZIP does not match the pinned SHA-256')
+    return _unpack_urdf(path, digest, member, url, digest, url, url.rsplit('/', 1)[1])
+
+
+def _unpack_urdf(path: Path, digest: str, member: str, url: str, commit: str, page: str, archive: str) -> Resolved:
     root = CACHE / 'archives' / digest
     if not root.is_dir():
         root.parent.mkdir(parents=True, exist_ok=True)
@@ -104,7 +127,7 @@ def _archive_urdf(repo: Path, url: str, commit: str, sub: str) -> Resolved:
                 raise ValueError('URDF package exceeds extraction limits')
             seen = set()
             for item in files:
-                name = checked(item.filename.removesuffix('/')).casefold()
+                name = _checked(item.filename.removesuffix('/')).casefold()
                 if name in seen or (item.external_attr >> 16) & 0o170000 == 0o120000:
                     raise ValueError(f'Duplicate or symbolic link in URDF package: {item.filename}')
                 seen.add(name)
@@ -120,14 +143,15 @@ def _archive_urdf(repo: Path, url: str, commit: str, sub: str) -> Resolved:
     if not model.is_file() or root.resolve() not in model.resolve().parents:
         raise ValueError(f'Missing URDF in extracted package: {member}')
     lic = _license(model, root)
-    url = url.removesuffix('.git')
-    return Resolved(model, 'urdf', url, root, commit, f'{url}/blob/{commit}/{archive}', lic,
+    return Resolved(model, 'urdf', url, root, commit, page, lic,
                     lic.read_text() if lic else '', root, archive_path=archive,
                     archive_member=member, archive_sha256=digest)
 
 
 def resolve(src: str) -> Resolved:
     kind, _, rest = src.partition(':')
+    if kind == 'roszip':
+        return _downloaded_urdf(rest)
     if kind == 'simready':
         from .simready import resolve_dataset
         return resolve_dataset(rest)

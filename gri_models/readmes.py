@@ -94,10 +94,12 @@ def page(key: str, m: dict, name: str, live: str | None) -> str:
     L += ['', '## Original source (credit)', '', '| | |', '|---|---|']
     L.append(f'| Geometry by | {p.get("author") or "—"} |')
     L.append(f'| Published as | {ORIGIN.get(p.get("origin") or "", p.get("origin") or "—")} |')
-    if repo:
+    if repo and p.get('archive_sha256') == commit:
+        L.append(f'| Original download | [{file}]({repo}) (pinned by SHA-256) |')
+    elif repo:
         L.append(f'| Repository | [{_repo(repo)}]({repo.removesuffix(".git")}) at commit '
                  f'[`{commit[:12]}`]({_at(repo, commit)}) |')
-    if file:
+    if file and p.get('archive_sha256') != commit:
         L.append(f'| File | [`{file}`]({_at(repo, commit, file, "blob")}) ({FORMAT.get(p.get("format") or "", p.get("format") or "")}) |')
     if p.get('archive_member'):
         L.append(f'| Member | `{p["archive_member"]}` (archive SHA-256 `{p["archive_sha256"]}`) |')

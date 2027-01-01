@@ -1,6 +1,6 @@
 # Robot 3D models
 
-331 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+332 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -216,6 +216,7 @@
 | [Orbbec Gemini 335Lg](orbbec-gemini-335lg/) | Gemini 335Lg — static source exterior; geometry audit hold | [orbbec/OrbbecSDK_ROS2](https://github.com/orbbec/OrbbecSDK_ROS2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/orbbec-gemini-335lg) |
 | [Orbbec Gemini 336](orbbec-gemini-336/) | Gemini 336 — static source exterior; geometry audit hold | [orbbec/OrbbecSDK_ROS2](https://github.com/orbbec/OrbbecSDK_ROS2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/orbbec-gemini-336) |
 | [Orbbec Gemini 336L](orbbec-gemini-336l/) | Gemini 336L — static source exterior; geometry audit hold | [orbbec/OrbbecSDK_ROS2](https://github.com/orbbec/OrbbecSDK_ROS2) | Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/orbbec-gemini-336l) |
+| [PAL Robotics TIAGo Pro](pal-robotics-tiago-pro/) | TIAGo Pro – dual arms with PAL Pro grippers, omnidirectional base | [pal-robotics/tiago_pro_robot](https://github.com/pal-robotics/tiago_pro_robot) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/pal-robotics-tiago-pro#model3d) |
 | [PAL Robotics TIAGo](pal-robotics-tiago/) | TIAGo | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/pal-robotics-tiago#model3d) |
 | [PAL Robotics TIAGo OMNI Base](pal-robotics-tiago-omni-base/) | TIAGo OMNI Base — four mecanum wheels, two SICK TIM571 laser sensors | [pal-robotics/omni_base_robot](https://github.com/pal-robotics/omni_base_robot) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/pal-robotics-tiago-omni-base#model3d) |
 | [PAL Robotics TIAGo Pro Arm](pal-robotics-tiago-pro-arm/) | TIAGo Pro Arm, spherical wrist, without end effector (PAL model "pal_sea_arm", standalone version) | [pal-robotics/pal_sea_arm](https://github.com/pal-robotics/pal_sea_arm) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/pal-robotics-tiago-pro-arm#model3d) |

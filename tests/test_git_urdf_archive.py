@@ -4,6 +4,7 @@ Uses a real local git repository in a temporary cache so no network is touched.
 """
 from __future__ import annotations
 
+import hashlib
 import io
 import subprocess
 import zipfile
@@ -77,3 +78,23 @@ def test_zip_slip_member_rejected_and_no_file_written(tmp_path: Path, monkeypatc
 
     assert not (tmp_path / 'escape.txt').exists()
     assert list(tmp_path.rglob('escape.txt')) == []
+
+
+def test_maker_download_rechecks_bytes_even_after_extraction(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setattr(R, 'CACHE', tmp_path)
+    url = 'https://example.org/arm/ws.zip'
+    data = _zip_bytes({'src/robot/urdf/right.urdf': URDF, 'src/robot/meshes/part.STL': STL})
+    digest = hashlib.sha256(data).hexdigest()
+    path = tmp_path / 'downloads' / f'{digest}.zip'
+    path.parent.mkdir()
+    path.write_bytes(data)
+    src = f'roszip:{url}@{digest}!src/robot/urdf/right.urdf'
+    r = R.resolve(src)
+    assert r.page_url == url and r.archive_sha256 == digest
+    assert r.path.read_bytes() == URDF
+    assert (r.path.parent.parent / 'meshes/part.STL').read_bytes() == STL
+    with pytest.raises(ValueError):
+        R.resolve(src.replace('!src/', '!../src/'))
+    path.write_bytes(_zip_bytes({'src/robot/urdf/right.urdf': b'other variant'}))
+    with pytest.raises(ValueError, match='pinned SHA-256'):
+        R.resolve(src)
