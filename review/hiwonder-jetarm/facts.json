@@ -1,0 +1,400 @@
+{
+ "key": "hiwonder-jetarm",
+ "model_version": "0d5f13f9789c",
+ "gri_listing": {
+  "slug": "hiwonder-jetarm",
+  "name": "JetArm",
+  "maker": "Hiwonder",
+  "maker_website": "https://www.hiwonder.com",
+  "family": null,
+  "category": "education",
+  "category_labels": {
+   "name_en": "Education & toy robots",
+   "name_zh": "教育与娱乐机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/hiwonder-jetarm",
+  "photo_source_page": "https://www.hiwonder.com/products/jetarm"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "smart home assistant, waste sorting, item sorting",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "camera",
+   "value_text": "Gemini Plus depth camera",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "USB, Wi-Fi, Ethernet, CAN, Bluetooth",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "Jetson Nano, Jetson Orin Nano or Jetson Orin NX (depending on version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "339 × 165 × 532 mm",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "edu_type",
+   "value_text": "ROS1/ROS2 3D vision robot arm",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "material",
+   "value_text": "full-metal aluminum alloy frame, anodized surface",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 0.2,
+   "unit": "kg",
+   "value_text": "about 0.2 kg",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "programming",
+   "value_text": "Python, C, C++, JavaScript",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ROS1, ROS2, iOS / Android app",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "12 V 5 A DC adapter or 19 V 2.37 A adapter",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 2.4,
+   "unit": "kg",
+   "value_text": "about 2.4 kg (ultimate version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jetarm"
+  }
+ ],
+ "asset": {
+  "variant_label": "JetArm – Jetson Nano ROS 1, GEMINI camera and rear display",
+  "options_shown": [],
+  "source_repository": "https://github.com/Hiwonder/JetArm-ROS",
+  "commit": "6919badf82bca464c8fa5ae0994dadcf4a999993",
+  "file_in_repository": "src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/jetarm_6dof_robot.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/Hiwonder/JetArm-ROS/tree/6919badf82bc/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "jetarm_6dof_robot.urdf.xacro",
+   "name_attr": "jetarm_6dof",
+   "links": [
+    "world",
+    "base_link",
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "endpoint",
+    "gripper_servo_link",
+    "r_link",
+    "l_link",
+    "r_in_link",
+    "r_out_link",
+    "l_in_link",
+    "l_out_link"
+   ],
+   "joints": [
+    "base_joint (fixed)",
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "endpoint (fixed)",
+    "gripper_servo_joint (fixed)",
+    "r_joint (revolute)",
+    "l_joint (revolute)",
+    "r_in_joint (revolute)",
+    "r_out_joint (revolute)",
+    "l_in_joint (revolute)",
+    "l_out_joint (revolute)"
+   ],
+   "xacro_arguments_used": {
+    "camera_type": "GEMINI"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "colours: darkest neutral finishes lifted to display grey 0.28 for contrast",
+   "motion: 11 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, r_joint, ...)"
+  ],
+  "claims_to_verify": [
+   "The maker’s Jetson_nano_ros1 branch and description.launch select jetarm_6dof_robot.urdf.xacro. GEMINI is an explicit Xacro camera type, not the alternative USB_CAM. The mesh does not prove a Plus revision. The root MIT licence names Hiwonder; the package licence field is a TODO placeholder.",
+   "Both the pinned README Product Page link and the listing point to /products/jetarm, not /products/jetarm-pro. The product page explicitly lists Jetson Nano and ROS 1, six 35KG bus servos and optional seven-inch display. The 33 STL files in the Nano, Orin and Orin NX ROS 1 packages have identical Git blobs. The product Q&A gives an approximate lift of 200 g; the README says up to 450 g. Neither defines a test pose, and the product parameter table has no payload class. Do not use this exterior view as a load rating. See sources/jetarm-maker-page.json for the dated maker text and sources/jetarm-branches.json for the file mapping.",
+   "All 13 visual links retained, six drives including the claw, five gripper followers. The arm segment offsets are 129.418, 129.418 and 59.453 mm. The four suction cups set the unscaled fore-aft span at 322.52 mm, 16.48 mm shorter than the listed 339 mm. Cause unknown. Width and upright height are 165.46 and 532.73 mm versus 165 and 532. Neither the base nor any other component was rescaled. Doorway and installation clearance cannot be inferred. See sources/geometry.json for poses and vertex matching against the final GLB."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 Hiwonder\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 5
+   },
+   {
+    "part": "gripper",
+    "components": 7
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "JetArm in the Jetson Nano ROS 1 configuration, with the rear display. The five arm axes and claw drive are still. In the maker model the feet span 322.5 mm front to back, shorter than the listed 339 mm. Upright height is 532.7 mm; the arm is bent here. The camera housing is part of the forearm. Its GEMINI label does not confirm the Plus revision. Board details, side ports, screen graphics, wiring, camera vents and individual lenses are omitted. Hiwonder’s product Q&A says about 200 g of lift; its repository says up to 450 g. The conditions are unspecified. This static view cannot confirm payload or installation clearances."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/hiwonder-jetarm-98368415b6b81a4325697c46a714b0e26ec4ba39cc9e1165a434229624d0869c.png",
+   "page": "https://www.hiwonder.com/products/jetarm",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/JetArm_0695412e-1290-443a-bf82-7737a7257552.png?v=1782201912",
+   "page": "https://www.hiwonder.com/products/jetarm",
+   "note": "JetArm product page lead image: green links with four suction feet, camera and rear display."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://wiki.hiwonder.com/projects/JetArm/en/jetarm-orin-nano/assets/image34.DQa_Yl3c.webp",
+   "page": "https://wiki.hiwonder.com/projects/JetArm/en/jetarm-orin-nano/docs/7.ROS1_Robot_Arm_URDF_Modeling_Simulation.html",
+   "note": "JetArm ROS 1 simulation demonstrating joint settings; the display is not fitted in this example."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/JetArm_6e2d9d75-758e-409b-8524-2367526a7f86.png?v=1782122260&width=300",
+   "page": "https://www.hiwonder.com",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/JetArm_0695412e-1290-443a-bf82-7737a7257552.png?v=1782201912&width=1200",
+   "page": "https://www.hiwonder.com",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.35,
+  "overall_extent_m": [
+   0.446,
+   0.196
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 13,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "13 nodes in GLB, 13 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "433 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: darkest neutral finishes lifted to display grey 0.28 for contrast; motion: 11 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, r_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.35 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "443684 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "13 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.446 x 0.350 x 0.196 m vs manifest h 0.35"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "84179 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "13 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "13/13 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.42 m from centre (size 0.45 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "2.3 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 84179,
+   "verts": 41445,
+   "meshes": 13,
+   "bytes": 443684,
+   "size": [
+    0.4460229277610779,
+    0.3499094545841217,
+    0.19557353854179382
+   ],
+   "minY": -0.037591364343038405,
+   "gpuMB": 2.3
+  }
+ }
+}

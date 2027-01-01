@@ -1,0 +1,119 @@
+{
+ "checks": [
+  {
+   "id": "loads",
+   "ok": true,
+   "level": "block",
+   "detail": "443684 bytes"
+  },
+  {
+   "id": "nodes-present",
+   "ok": true,
+   "level": "block",
+   "detail": "13 meshes; missing none; orphan meshes 0"
+  },
+  {
+   "id": "unique-ids",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "finite-geometry",
+   "ok": true,
+   "level": "block",
+   "detail": ""
+  },
+  {
+   "id": "vertex-colours",
+   "ok": true,
+   "level": "block",
+   "detail": "0 meshes use their material colour (no COLOR_0)"
+  },
+  {
+   "id": "scale-matches-manifest",
+   "ok": true,
+   "level": "block",
+   "detail": "GLB 0.446 x 0.350 x 0.196 m vs manifest h 0.35"
+  },
+  {
+   "id": "grounded",
+   "ok": true,
+   "level": "block",
+   "detail": "lowest point y=0.0000 m"
+  },
+  {
+   "id": "centred",
+   "ok": true,
+   "level": "warn",
+   "detail": "centre x=0.000 z=0.000"
+  },
+  {
+   "id": "duplicate-geometry",
+   "ok": true,
+   "level": "warn",
+   "detail": "0 faces in meshes duplicated at the same place"
+  },
+  {
+   "id": "face-budget",
+   "ok": true,
+   "level": "block",
+   "detail": "84179 faces (budget 250000)"
+  },
+  {
+   "id": "draw-calls",
+   "ok": true,
+   "level": "block",
+   "detail": "13 meshes (budget 400)"
+  },
+  {
+   "id": "selectable",
+   "ok": true,
+   "level": "block",
+   "detail": "0 meshes outside any part; empty parts none"
+  },
+  {
+   "id": "rest-is-original",
+   "ok": true,
+   "level": "block",
+   "detail": "max deviation 0.00e+0"
+  },
+  {
+   "id": "explode-separates",
+   "ok": true,
+   "level": "block",
+   "detail": "13/13 meshes move > 1% of size"
+  },
+  {
+   "id": "explode-in-frame",
+   "ok": true,
+   "level": "block",
+   "detail": "farthest piece 0.42 m from centre (size 0.45 m)"
+  },
+  {
+   "id": "explode-reversible",
+   "ok": true,
+   "level": "block",
+   "detail": "return-to-rest deviation 0.00e+0"
+  },
+  {
+   "id": "mobile-memory",
+   "ok": true,
+   "level": "block",
+   "detail": "2.3 MB estimated GPU buffers"
+  }
+ ],
+ "stats": {
+  "faces": 84179,
+  "verts": 41445,
+  "meshes": 13,
+  "bytes": 443684,
+  "size": [
+   0.4460229277610779,
+   0.3499094545841217,
+   0.19557353854179382
+  ],
+  "minY": -0.037591364343038405,
+  "gpuMB": 2.3
+ }
+}

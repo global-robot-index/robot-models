@@ -1,0 +1,482 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "hiwonder-jetarm",
+ "robot": "hiwonder-jetarm",
+ "asset": false,
+ "options": [],
+ "category": "education",
+ "variant": "JetArm – Jetson Nano ROS 1, GEMINI camera and rear display",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 13,
+  "faces": 84179,
+  "bytes": 443684
+ },
+ "height_m": 0.35,
+ "size_m": [
+  0.446,
+  0.196,
+  0.35
+ ],
+ "faces": 84179,
+ "bytes": 443684,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0919,
+    0.0574,
+    0.0025
+   ],
+   "faces": 25578
+  },
+  {
+   "node": "n1",
+   "name": "link1",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.1175,
+    0.0341,
+    -0.0143
+   ],
+   "c": [
+    0.0256,
+    0.0915,
+    -0.0118
+   ],
+   "faces": 8110
+  },
+  {
+   "node": "n2",
+   "name": "link2",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.0876,
+    0.1114,
+    -0.0114
+   ],
+   "c": [
+    -0.0043,
+    0.1688,
+    -0.0089
+   ],
+   "faces": 14790
+  },
+  {
+   "node": "n3",
+   "name": "link3",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.1136,
+    0.2091,
+    -0.0144
+   ],
+   "c": [
+    0.0217,
+    0.2665,
+    -0.0119
+   ],
+   "faces": 16844
+  },
+  {
+   "node": "n4",
+   "name": "link4",
+   "part": "arm",
+   "parent": "n3",
+   "ex": [
+    0.1878,
+    0.2556,
+    -0.0233
+   ],
+   "c": [
+    0.0958,
+    0.313,
+    -0.0208
+   ],
+   "faces": 9618
+  },
+  {
+   "node": "n5",
+   "name": "link5",
+   "part": "arm",
+   "parent": "n4",
+   "ex": [
+    0.2231,
+    0.2203,
+    -0.027
+   ],
+   "c": [
+    0.1205,
+    0.2884,
+    -0.0234
+   ],
+   "faces": 1336
+  },
+  {
+   "node": "n6",
+   "name": "gripper_servo_link",
+   "part": "gripper",
+   "parent": "n5",
+   "ex": [
+    0.2538,
+    0.1809,
+    -0.025
+   ],
+   "c": [
+    0.1396,
+    0.2638,
+    -0.0221
+   ],
+   "faces": 4332
+  },
+  {
+   "node": "n7",
+   "name": "r_link",
+   "part": "gripper",
+   "parent": "n6",
+   "ex": [
+    0.2822,
+    0.2188,
+    -0.0089
+   ],
+   "c": [
+    0.1538,
+    0.2828,
+    -0.0141
+   ],
+   "faces": 378
+  },
+  {
+   "node": "n8",
+   "name": "l_link",
+   "part": "gripper",
+   "parent": "n6",
+   "ex": [
+    0.2725,
+    0.2138,
+    -0.0576
+   ],
+   "c": [
+    0.1506,
+    0.283,
+    -0.0412
+   ],
+   "faces": 418
+  },
+  {
+   "node": "n9",
+   "name": "r_in_link",
+   "part": "gripper",
+   "parent": "n6",
+   "ex": [
+    0.3019,
+    0.1872,
+    -0.0131
+   ],
+   "c": [
+    0.1779,
+    0.2688,
+    -0.0127
+   ],
+   "faces": 312
+  },
+  {
+   "node": "n10",
+   "name": "r_out_link",
+   "part": "gripper",
+   "parent": "n9",
+   "ex": [
+    0.3482,
+    0.1707,
+    -0.0039
+   ],
+   "c": [
+    0.2053,
+    0.2591,
+    -0.0072
+   ],
+   "faces": 1076
+  },
+  {
+   "node": "n11",
+   "name": "l_in_link",
+   "part": "gripper",
+   "parent": "n6",
+   "ex": [
+    0.2936,
+    0.1867,
+    -0.0547
+   ],
+   "c": [
+    0.1737,
+    0.2688,
+    -0.0475
+   ],
+   "faces": 312
+  },
+  {
+   "node": "n12",
+   "name": "l_out_link",
+   "part": "gripper",
+   "parent": "n11",
+   "ex": [
+    0.3363,
+    0.1703,
+    -0.0748
+   ],
+   "c": [
+    0.1988,
+    0.2591,
+    -0.0594
+   ],
+   "faces": 1075
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0919,
+    0.0574,
+    0.0025
+   ],
+   "fields": []
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5"
+   ],
+   "anchor": [
+    0.0217,
+    0.2665,
+    -0.0119
+   ],
+   "fields": []
+  },
+  {
+   "part": "gripper",
+   "nodes": [
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12"
+   ],
+   "anchor": [
+    0.1779,
+    0.2688,
+    -0.0127
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "Hiwonder JetArm – Jetson Nano ROS 1 / jetarm_6dof_robot",
+ "source_url": "https://github.com/Hiwonder/JetArm-ROS/tree/6919badf82bc/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/Hiwonder/JetArm-ROS",
+  "commit": "6919badf82bca464c8fa5ae0994dadcf4a999993",
+  "file": "src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/jetarm_6dof_robot.urdf.xacro",
+  "format": "xacro",
+  "author": "Hiwonder",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T14:24:31Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: darkest neutral finishes lifted to display grey 0.28 for contrast",
+   "motion: 11 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, r_joint, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "JetArm in the Jetson Nano ROS 1 configuration, with the rear display. The five arm axes and claw drive are still. In the maker model the feet span 322.5 mm front to back, shorter than the listed 339 mm. Upright height is 532.7 mm; the arm is bent here. The camera housing is part of the forearm. Its GEMINI label does not confirm the Plus revision. Board details, side ports, screen graphics, wiring, camera vents and individual lenses are omitted. Hiwonder’s product Q&A says about 200 g of lift; its repository says up to 450 g. The conditions are unspecified. This static view cannot confirm payload or installation clearances.",
+   "zh": "这是配后置屏幕的 JetArm（Jetson Nano ROS 1 版本），机械臂五轴和夹爪驱动均静态展示。厂商模型中吸盘前后跨度为 322.5 毫米，小于标称的 339 毫米。直立高度为 532.7 毫米，此处机械臂弯曲。相机外壳与前臂一体显示。模型标注 GEMINI，无法确认是否为 Plus 版。未显示电路板细节、侧面接口、屏幕内容、线缆、相机散热孔和独立镜头。厂商产品问答称约可举起 200 克，代码仓库称最高 450 克，均未说明测试条件。此静态视图无法确认负载或安装间隙。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Base",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Display",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Screen",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Servo",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Arm",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Gripper",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Depth camera",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Camera",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Lens",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Screws",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Cables",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Wiring",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Ports",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Circuit board",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Electronics",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  },
+  {
+   "part": "Fasteners",
+   "kind": "c",
+   "note": "Rear screen is part of the base; camera is part of link4. Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "13 nodes in GLB, 13 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "433 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: darkest neutral finishes lifted to display grey 0.28 for contrast; motion: 11 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, r_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.35 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

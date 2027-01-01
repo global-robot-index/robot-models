@@ -1,0 +1,168 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "0d5f13f9789c",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2e5b3410ffegD4Wgmdxcwhwi8",
+ "started": "2027-01-01T14:26:07Z",
+ "seconds": 42,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/jetarm-maker-page.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/jetarm-branches.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/geometry.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.hiwonder.com/products/jetarm",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.hiwonder.com/products/jetarm)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/jetarm_6dof_robot.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/JetArm-ROS/tree/6919badf82bc/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/jetarm_6dof_description.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/gripper.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/Hiwonder/JetArm-ROS/git/trees/6919badf82bca464c8fa5ae0994dadcf4a999993?recursive=1",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned maker repository identifies the product as Hiwonder JetArm and links to the listing’s product page; the source robot is named jetarm_6dof. The documented dimensions and exterior are consistent with this desktop arm. The repository’s 450 g payload statement differs from the product Q&A’s approximately 200 g, but neither specifies test conditions; this does not establish a different payload class."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The pinned Xacro defaults to GEMINI and includes the BASE_SCREEN mesh. The Nano ROS 1 provenance is recorded in sources/jetarm-branches.json; the model does not claim that its camera geometry establishes the Plus revision."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root MIT licence; the description references meshes within that repository. The description package’s licence field is a TODO placeholder, not a separate restrictive licence. The README describes educational and research purposes but does not explicitly exclude commercial use or meshes."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence expressly permits use, modification, publication, distribution and sale, subject to preservation of the copyright and permission notices. facts.json reports that this licence ships in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "sources/geometry.json reports an upright 322.5 × 165.5 × 532.7 mm versus the listed 339 × 165 × 532 mm; the differences are within the allowed tolerance. The shipped bent pose is 350 mm high, and the visitor limitation discloses the pose and shorter foot span."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source has five arm revolute joints plus one gripper drive; five gripper joints mimic the drive. The maker README states six servos. The shipped model has zero animated joints and explicitly says the arm axes and claw drive are still."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source description contains the arm, gripper, GEMINI-selected housing and screen mesh. The 13 component groups correspond to the reported visual links; explode is described as visual separation, not disassembly. The visitor limitations disclose omitted details and the static presentation."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "sources/geometry.json",
+   "sources/jetarm-branches.json",
+   "sources/jetarm-maker-page.json",
+   "refs/02-maker.jpg",
+   "https://github.com/Hiwonder/JetArm-ROS/tree/6919badf82bc/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf",
+   "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/LICENSE",
+   "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/README.md",
+   "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/jetarm_6dof_robot.urdf.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/jetarm_6dof_description.urdf.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/gripper.urdf.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/package.xml",
+   "https://api.github.com/repos/Hiwonder/JetArm-ROS/git/trees/6919badf82bca464c8fa5ae0994dadcf4a999993?recursive=1",
+   "https://www.hiwonder.com/products/jetarm (fetch returned HTTP 429; dated excerpts checked in sources/jetarm-maker-page.json)"
+  ],
+  "summary": "The maker-sourced JetArm model and disclosed static presentation are consistent with the listing and the repository’s MIT licence, with the payload discrepancy and dimensional limitation disclosed."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned maker repository identifies the product as Hiwonder JetArm and links to the listing’s product page; the source robot is named jetarm_6dof. The documented dimensions and exterior are consistent with this desktop arm. The repository’s 450 g payload statement differs from the product Q&A’s approximately 200 g, but neither specifies test conditions; this does not establish a different payload class.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The pinned Xacro defaults to GEMINI and includes the BASE_SCREEN mesh. The Nano ROS 1 provenance is recorded in sources/jetarm-branches.json; the model does not claim that its camera geometry establishes the Plus revision.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository has a root MIT licence; the description references meshes within that repository. The description package’s licence field is a TODO placeholder, not a separate restrictive licence. The README describes educational and research purposes but does not explicitly exclude commercial use or meshes.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned MIT licence expressly permits use, modification, publication, distribution and sale, subject to preservation of the copyright and permission notices. facts.json reports that this licence ships in the package.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"sources/geometry.json reports an upright 322.5 × 165.5 × 532.7 mm versus the listed 339 × 165 × 532 mm; the differences are within the allowed tolerance. The shipped bent pose is 350 mm high, and the visitor limitation discloses the pose and shorter foot span.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source has five arm revolute joints plus one gripper drive; five gripper joints mimic the drive. The maker README states six servos. The shipped model has zero animated joints and explicitly says the arm axes and claw drive are still.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source description contains the arm, gripper, GEMINI-selected housing and screen mesh. The 13 component groups correspond to the reported visual links; explode is described as visual separation, not disassembly. The visitor limitations disclose omitted details and the static presentation.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"sources/geometry.json\",\"sources/jetarm-branches.json\",\"sources/jetarm-maker-page.json\",\"refs/02-maker.jpg\",\"https://github.com/Hiwonder/JetArm-ROS/tree/6919badf82bc/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf\",\"https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/LICENSE\",\"https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/README.md\",\"https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/jetarm_6dof_robot.urdf.xacro\",\"https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/jetarm_6dof_description.urdf.xacro\",\"https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/gripper.urdf.xacro\",\"https://raw.githubusercontent.com/Hiwonder/JetArm-ROS/6919badf82bca464c8fa5ae0994dadcf4a999993/src/jetarm_6dof_simulate/jetarm_6dof_description/package.xml\",\"https://api.github.com/repos/Hiwonder/JetArm-ROS/git/trees/6919badf82bca464c8fa5ae0994dadcf4a999993?recursive=1\",\"https://www.hiwonder.com/products/jetarm (fetch returned HTTP 429; dated excerpts checked in sources/jetarm-maker-page.json)\"],\"summary\":\"The maker-sourced JetArm model and disclosed static presentation are consistent with the listing and the repository’s MIT licence, with the payload discrepancy and dimensional limitation disclosed.\"}",
+ "sandbox": true,
+ "listing_sha": "22b5097b1a40",
+ "evidence_basis": "fdb2ce842528"
+}

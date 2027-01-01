@@ -1,0 +1,37 @@
+[
+ {
+  "file": "refs/01-photo.jpg",
+  "kind": "photo",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/hiwonder-jetarm-98368415b6b81a4325697c46a714b0e26ec4ba39cc9e1165a434229624d0869c.png",
+  "page": "https://www.hiwonder.com/products/jetarm",
+  "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+ },
+ {
+  "file": "refs/02-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/JetArm_0695412e-1290-443a-bf82-7737a7257552.png?v=1782201912",
+  "page": "https://www.hiwonder.com/products/jetarm",
+  "note": "JetArm product page lead image: green links with four suction feet, camera and rear display."
+ },
+ {
+  "file": "refs/03-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://wiki.hiwonder.com/projects/JetArm/en/jetarm-orin-nano/assets/image34.DQa_Yl3c.webp",
+  "page": "https://wiki.hiwonder.com/projects/JetArm/en/jetarm-orin-nano/docs/7.ROS1_Robot_Arm_URDF_Modeling_Simulation.html",
+  "note": "JetArm ROS 1 simulation demonstrating joint settings; the display is not fitted in this example."
+ },
+ {
+  "file": "refs/04-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/JetArm_6e2d9d75-758e-409b-8524-2367526a7f86.png?v=1782122260&width=300",
+  "page": "https://www.hiwonder.com",
+  "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+ },
+ {
+  "file": "refs/05-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/JetArm_0695412e-1290-443a-bf82-7737a7257552.png?v=1782201912&width=1200",
+  "page": "https://www.hiwonder.com",
+  "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+ }
+]

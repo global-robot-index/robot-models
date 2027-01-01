@@ -4346,6 +4346,59 @@ CATALOG.append(dict(
            '滚子、光学件和紧固件已简化。')],
 ))
 
+CATALOG.append(dict(
+    gri='hiwonder-jetarm', cat='education', variant='JetArm – Jetson Nano ROS 1, GEMINI camera and rear display',
+    src='git:https://github.com/Hiwonder/JetArm-ROS@6919badf82bca464c8fa5ae0994dadcf4a999993:'
+        'src/jetarm_6dof_simulate/jetarm_6dof_description/urdf/jetarm_6dof_robot.urdf.xacro',
+    author='Hiwonder', origin='maker', source_label='Hiwonder JetArm – Jetson Nano ROS 1',
+    license='MIT', license_file='LICENSE',
+    opts=dict(motion=r'(?!)', cfg=dict(joint2=.43, joint3=-1.26, joint4=-1.09, r_joint=.74), yaw_deg=7,
+              xacro_args={'camera_type': 'GEMINI'}, neutral_floor=.28,
+              parts={r'base_link': 'base', r'^link[1-5]': 'arm', r'^gripper|^[rl]_': 'gripper'}),
+    ref_images=[
+        dict(page='https://www.hiwonder.com/products/jetarm',
+             url='https://cdn.shopify.com/s/files/1/0084/2799/5187/files/JetArm_0695412e-1290-443a-bf82-7737a7257552.png?v=1782201912',
+             note='JetArm product page lead image: green links with four suction feet, camera and rear display.'),
+        dict(page='https://wiki.hiwonder.com/projects/JetArm/en/jetarm-orin-nano/docs/1.Getting_Ready.html',
+             url='https://wiki.hiwonder.com/projects/JetArm/en/jetarm-orin-nano/assets/image33.nhpUsjAC.webp',
+             note='Hiwonder JetArm setup with the optional seven-inch display and four suction feet.'),
+        dict(page='https://wiki.hiwonder.com/projects/JetArm/en/jetarm-orin-nano/docs/7.ROS1_Robot_Arm_URDF_Modeling_Simulation.html',
+             url='https://wiki.hiwonder.com/projects/JetArm/en/jetarm-orin-nano/assets/image34.DQa_Yl3c.webp',
+             note='JetArm ROS 1 simulation demonstrating joint settings; the display is not fitted in this example.'),
+    ],
+    claims=[
+        'The maker’s Jetson_nano_ros1 branch and description.launch select jetarm_6dof_robot.urdf.xacro. '
+        'GEMINI is an explicit Xacro camera type, not the alternative USB_CAM. The mesh does not prove a Plus revision. '
+        'The root MIT licence names Hiwonder; the package licence field is a TODO placeholder.',
+        'Both the pinned README Product Page link and the listing point to /products/jetarm, not /products/jetarm-pro. '
+        'The product page explicitly lists Jetson Nano and ROS 1, six 35KG bus servos and optional seven-inch display. '
+        'The 33 STL files in the Nano, Orin and Orin NX ROS 1 packages have identical Git blobs. The product Q&A '
+        'gives an approximate lift of 200 g; the README says up to 450 g. Neither defines a test pose, '
+        'and the product parameter table has no payload class. Do not use this exterior view as a load rating. '
+        'See sources/jetarm-maker-page.json for the dated maker text and sources/jetarm-branches.json for the file mapping.',
+        'All 13 visual links retained, six drives including the claw, five gripper followers. The arm segment offsets '
+        'are 129.418, 129.418 and 59.453 mm. The four suction cups set the unscaled fore-aft span at 322.52 mm, '
+        '16.48 mm shorter than the listed 339 mm. Cause unknown. Width and upright height are 165.46 and 532.73 mm '
+        'versus 165 and 532. Neither the base nor any other component was rescaled. Doorway and installation clearance '
+        'cannot be inferred. See sources/geometry.json for poses and vertex matching against the final GLB.'],
+    photo_resolution=[dict(part=x, kind='c', note='Rear screen is part of the base; camera is part of link4. '
+                           'Source mesh omits exposed circuit boards, screen graphics, side ports, loose wires and optical details.')
+                      for x in ('Base', 'Display', 'Screen', 'Servo', 'Arm', 'Gripper', 'Depth camera', 'Camera',
+                                'Lens', 'Screws', 'Cables', 'Wiring', 'Ports', 'Circuit board', 'Electronics', 'Fasteners')],
+    limits=[dict(
+        en='JetArm in the Jetson Nano ROS 1 configuration, with the rear display. The five arm axes and claw drive are still. '
+           'In the maker model the feet span 322.5 mm front to back, shorter than the listed 339 mm. Upright height is '
+           '532.7 mm; the arm is bent here. The camera housing is part of the forearm. Its GEMINI label does not confirm '
+           'the Plus revision. Board details, side ports, screen graphics, wiring, camera vents and individual lenses are omitted. '
+           'Hiwonder’s product Q&A says about 200 g of lift; its repository says up to 450 g. The conditions are unspecified. '
+           'This static view cannot confirm payload or installation clearances.',
+        zh='这是配后置屏幕的 JetArm（Jetson Nano ROS 1 版本），机械臂五轴和夹爪驱动均静态展示。'
+           '厂商模型中吸盘前后跨度为 322.5 毫米，小于标称的 339 毫米。直立高度为 532.7 毫米，此处机械臂弯曲。'
+           '相机外壳与前臂一体显示。模型标注 GEMINI，无法确认是否为 Plus 版。未显示电路板细节、侧面接口、'
+           '屏幕内容、线缆、相机散热孔和独立镜头。厂商产品问答称约可举起 200 克，代码仓库称最高 450 克，'
+           '均未说明测试条件。此静态视图无法确认负载或安装间隙。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:
