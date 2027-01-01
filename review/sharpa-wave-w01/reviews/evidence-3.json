@@ -1,0 +1,212 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "ac4aad85875b",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fb83f43ffezo5ZdtGwuEVwPM",
+ "started": "2027-01-01T08:04:52Z",
+ "seconds": 54,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/sharpa-robotics/sharpa-urdf-usd-xml/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/right_sharpa_wave.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/sharpa-robotics",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/blob/8007f8aba499373bf6cae0e5c2d8fd10148cae36/LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.sharpa.com/pages/w01",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "~/.local/share/opencode/tool-output/tool_2d047e8a5001Y14wVwGuMdYaIM",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/sharpa-robotics/sharpa-urdf-usd-xml/8007f8aba499373bf6cae0e5c2d8fd10148cae36/LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/Mujoco/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/sharpa-robotics/sharpa-urdf-usd-xml/8007f8aba499373bf6cae0e5c2d8fd10148cae36/NOTICE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "preview-still.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/Mujoco",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "Sharpa’s pinned repository places the right-hand Wave model under wave_01; its XML names it right_sharpa_wave_high_res. Sharpa’s W01 page describes a human-scale, five-finger hand with 22 active DoF, consistent with the source and measured scale."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The XML contains a single right hand rooted at right_hand_C_MC, consistent with “right hand, standalone”; the rendered sheet shows no arm or mounting adapter."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository’s root LICENSE.txt declares Apache-2.0. The XML references visual OBJ files in its own Mujoco/meshes directory; the inspected source paths contain no separate mesh licence or exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 permits public display, modification and redistribution in source or converted form, subject to its notice and change-notice conditions. package-LICENSE.txt includes the repository copyright, NOTICE and full licence text."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured 204.5 mm length is close to Sharpa’s 208 mm specification. The shipped pose measures 177.3 × 58.7 mm overall versus nominal 90 × 50 mm; the sheet visibly shows a widely splayed thumb, but the claimed thumb-excluded measurements were not independently verified."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source XML has 22 named hand joints and corresponding position actuators, matching Sharpa’s 22 active DoF. The package reports zero animated joints and describes a fixed view; it does not claim that the physical hand has zero DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The rendered palm, thumb and finger groups and exploded link separation are consistent with the XML body structure. The limitations disclose the fixed view, simplified fingertips, finish and missing adapter; the explode note says it is not a disassembly procedure."
+   }
+  },
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The claimed thumb-excluded dimensional measurement and detailed palm-surface measurements could not be independently reproduced from the opened evidence.",
+    "where": "facts.json asset.claims_to_verify",
+    "fix_hint": "Provide a reproducible measurement report or annotated source-mesh measurements, including the measurement pose and axis definitions."
+   }
+  ],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "sheet.png",
+   "preview-still.png",
+   "refs/01-maker.jpg",
+   "https://www.sharpa.com/pages/w01",
+   "https://github.com/sharpa-robotics",
+   "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36",
+   "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity",
+   "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01",
+   "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity",
+   "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/Mujoco",
+   "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/Mujoco/meshes",
+   "https://raw.githubusercontent.com/sharpa-robotics/sharpa-urdf-usd-xml/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/right_sharpa_wave.xml",
+   "https://raw.githubusercontent.com/sharpa-robotics/sharpa-urdf-usd-xml/8007f8aba499373bf6cae0e5c2d8fd10148cae36/LICENSE.txt",
+   "https://raw.githubusercontent.com/sharpa-robotics/sharpa-urdf-usd-xml/8007f8aba499373bf6cae0e5c2d8fd10148cae36/NOTICE.txt"
+  ],
+  "summary": "The maker’s W01 source, licence and disclosed static presentation support publication, although the thumb-excluded dimensional comparison remains unverified."
+ },
+ "raw": "    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The XML contains a single right hand rooted at right_hand_C_MC, consistent with “right hand, standalone”; the rendered sheet shows no arm or mounting adapter.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository’s root LICENSE.txt declares Apache-2.0. The XML references visual OBJ files in its own Mujoco/meshes directory; the inspected source paths contain no separate mesh licence or exclusion.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"Apache-2.0 permits public display, modification and redistribution in source or converted form, subject to its notice and change-notice conditions. package-LICENSE.txt includes the repository copyright, NOTICE and full licence text.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The measured 204.5 mm length is close to Sharpa’s 208 mm specification. The shipped pose measures 177.3 × 58.7 mm overall versus nominal 90 × 50 mm; the sheet visibly shows a widely splayed thumb, but the claimed thumb-excluded measurements were not independently verified.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source XML has 22 named hand joints and corresponding position actuators, matching Sharpa’s 22 active DoF. The package reports zero animated joints and describes a fixed view; it does not claim that the physical hand has zero DoF.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The rendered palm, thumb and finger groups and exploded link separation are consistent with the XML body structure. The limitations disclose the fixed view, simplified fingertips, finish and missing adapter; the explode note says it is not a disassembly procedure.\"\n    }\n  },\n  \"defects\": [\n    {\n      \"severity\": \"minor\",\n      \"issue\": \"The claimed thumb-excluded dimensional measurement and detailed palm-surface measurements could not be independently reproduced from the opened evidence.\",\n      \"where\": \"facts.json asset.claims_to_verify\",\n      \"fix_hint\": \"Provide a reproducible measurement report or annotated source-mesh measurements, including the measurement pose and axis definitions.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"sheet.png\",\n    \"preview-still.png\",\n    \"refs/01-maker.jpg\",\n    \"https://www.sharpa.com/pages/w01\",\n    \"https://github.com/sharpa-robotics\",\n    \"https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36\",\n    \"https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity\",\n    \"https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01\",\n    \"https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity\",\n    \"https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/Mujoco\",\n    \"https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/Mujoco/meshes\",\n    \"https://raw.githubusercontent.com/sharpa-robotics/sharpa-urdf-usd-xml/8007f8aba499373bf6cae0e5c2d8fd10148cae36/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/right_sharpa_wave.xml\",\n    \"https://raw.githubusercontent.com/sharpa-robotics/sharpa-urdf-usd-xml/8007f8aba499373bf6cae0e5c2d8fd10148cae36/LICENSE.txt\",\n    \"https://raw.githubusercontent.com/sharpa-robotics/sharpa-urdf-usd-xml/8007f8aba499373bf6cae0e5c2d8fd10148cae36/NOTICE.txt\"\n  ],\n  \"summary\": \"The maker’s W01 source, licence and disclosed static presentation support publication, although the thumb-excluded dimensional comparison remains unverified.\"\n}",
+ "sandbox": true,
+ "listing_sha": "6f456ead706e",
+ "evidence_basis": "c73ec23948e9"
+}

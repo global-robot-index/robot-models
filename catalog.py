@@ -3391,6 +3391,48 @@ CATALOG.append(dict(
 ))
 
 
+CATALOG.append(dict(
+    gri='sharpa-wave-w01', cat='dexterous-hand', variant='Wave W01 – right hand, standalone',
+    src='git:https://github.com/sharpa-robotics/sharpa-urdf-usd-xml@8007f8aba499373bf6cae0e5c2d8fd10148cae36:'
+        'wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/right_sharpa_wave.xml',
+    author='Sharpa Group', origin='maker', license='Apache-2.0', license_file=['LICENSE.txt', 'NOTICE.txt'],
+    declared_license=dict(spdx='Apache-2.0', holder='2025 Sharpa Group', where=[
+        'https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/blob/8007f8aba499373bf6cae0e5c2d8fd10148cae36/LICENSE.txt: '
+        '"Copyright 2025 Sharpa Group" and "Licensed under the Apache License, Version 2.0".']),
+    opts=dict(motion=r'(?!)', yaw_deg=-90, colour=[.61, .63, .68, 1],
+              part_colours={r'_DP$': [.37, .38, .43, 1]},
+              parts={r'^right_hand_': 'palm', r'_thumb_': 'thumb', r'_(index|middle|ring|pinky)_': 'fingers'}),
+    ref_images=[dict(url='https://www.sharpa.com/cdn/shop/files/Codex_2026_8_17_17_57_19.jpg?v=1787034361&width=1200',
+                     page='https://www.sharpa.com/pages/w01', note='Wave W01 hardware specifications. The W01 product-title icon immediately precedes this image in the comparison table. Silver finish and recessed palm in a bent pose.'),
+                dict(url='https://www.sharpa.com/cdn/shop/files/preview_images/057a74e11ed94ede9a8d1323c5be8116.thumbnail.0000000000_2000x.jpg?v=1769418805',
+                     page='https://www.sharpa.com/pages/w01', note='Extended digits in the maker’s demonstration. The external wrist and arm are separate.')],
+    claims=[
+        'The manufacturer account https://github.com/sharpa-robotics links this hardware repository, sharpa.com '
+        'and support@sharpa.com. Source is the high-fidelity W01 MJCF and its own visual OBJ files, not D01, '
+        'W02 or any ROS package. The root Apache licence and NOTICE apply to this standalone directory.',
+        '22 hinge joints and 22 actuators; native zero pose within the individual limits. No motion exported. '
+        'Splayed thumb extends overall width to 177.27 mm; other four fingers and palm span 89.78 × 49.88 mm '
+        'vs nominal 90 × 50 mm. Visible length 204.50 vs nominal 208 mm. Separate elastomer hulls are collision '
+        'elements, not visual meshes. Simulation masses total 1.246 kg vs 1.3 kg product weight; no dynamics shown.',
+        'Measurement method: load right_sharpa_wave.xml at qpos0. Concatenate the world vertices of all '
+        'visual group 1 OBJ meshes except bodies named right_thumb_*. Max minus min in X/Y/Z in mm is '
+        '49.878/89.781/204.497. With the thumb, it is 58.666/177.267/204.497. No geometry is resized.',
+        'All five group 1 right_hand_C_MC palm meshes are present. At y=20 mm their visible X surface '
+        'falls from 19.95 mm at z=70 to 12.31 mm at z=40 beside the thumb, consistent with the W01 '
+        'hardware table. The flat insert image named sharpa-nav-product-fallback.png is shared across '
+        'the D01, W01, W02 and AE01 links in the site menu. It does not identify a W01 configuration.',
+    ],
+    photo_resolution=[
+        dict(part='Wrist', kind='c', note='The standalone MJCF stops at the rim. The external adapter in the demo is not in this file.'),
+        dict(part='Mounting', kind='c', note='Only the original palm rim is present; no projecting mounting adapter.'),
+        dict(part='Fingertip', kind='c', note='The elastomer outer pads are collision hulls, not visible meshes in this version.'),
+        dict(part='Palm', kind='c', note='The W01 source has a sculpted recess by the thumb, no separate flat palm cover. The W01 hardware table shows this contour.'),
+    ],
+    limits=[dict(en='Right hand with thumb spread beyond the nominal palm width. The palm curves inward near the thumb and has no flat cover. The wrist ends at the rim, without the mounting adapter or arm. The maker’s simulation shows simplified fingertips without separate outer rubber pads. A neutral grey finish replaces simulation colours. Markings and ports are approximate. This fixed view does not simulate touch or weight.',
+                 zh='仅展示右手，伸出的拇指超出标称掌宽。掌面靠近拇指处向内凹陷，没有平面盖板。腕部止于安装边缘，不含转接件和机械臂。原厂仿真模型的指尖经过简化，未单独显示外层橡胶指垫。采用中性灰代替仿真配色，标识和接口为近似效果。固定视图不模拟触觉或重量。')],
+))
+
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

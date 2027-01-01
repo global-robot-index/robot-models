@@ -1,0 +1,171 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "ac4aad85875b",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fb8a5b4ffe3aSVlCOhdxiRl0",
+ "started": "2027-01-01T08:04:26Z",
+ "seconds": 26,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The articulated five-digit hand, rounded thumb housing, finger hinges and palm outline match the Wave W01 references in refs/01-maker.jpg and refs/03-maker.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "Finger segment lengths, palm size and thumb proportions are plausible relative to refs/03-maker.jpg; the thumb pose differs."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "renders/perspective.png shows four fingers and one thumb, with no duplicated digits."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The hand's principal exterior links are present. The concave palm surface, simplified fingertips and wrist ending at the rim differ from the reference and are disclosed to visitors; the arm in refs/01-maker.jpg is outside the stated standalone-hand scope."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/front.png and renders/perspective.png the digits and thumb are positioned at their corresponding joints, with no obvious floating component or severe intersection."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded geometry are apparent in the assembled views inspected."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The neutral grey finish is appropriate for an engineering model and is disclosed."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "renders/parts.png identifies the fingers, palm and thumb in broadly sensible groups. The blue fingers group also includes a panel along the palm's outer edge, apparently linked to the outer finger."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates finger segments, palm and thumb into recognisable, spatially related pieces."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The assembled and exploded renders show articulated links and joint shapes, not conspicuous added motors, boards or gears."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Palm body and palm-side cover",
+    "same_shape": "no",
+    "note": "renders/perspective.png has a deeply concave palm-side surface without the flat central cover visible in refs/03-maker.jpg; the visitor limitation explicitly describes this difference."
+   },
+   {
+    "part": "Outer palm-side panel",
+    "same_shape": "yes",
+    "note": "A long outer-edge panel is visible in both renders/perspective.png and refs/03-maker.jpg, although simplified in the model."
+   },
+   {
+    "part": "Four fingers: proximal and middle segments",
+    "same_shape": "yes",
+    "note": "Segmented, tapered links and transverse hinge shapes correspond broadly to refs/03-maker.jpg; the reference bends one finger."
+   },
+   {
+    "part": "Fingertips",
+    "same_shape": "no",
+    "note": "The model has simplified rounded tips rather than separate outer rubber pads; this is disclosed in the visitor limitations. Compare renders/perspective.png with refs/03-maker.jpg."
+   },
+   {
+    "part": "Thumb and thumb base",
+    "same_shape": "yes",
+    "note": "The large rounded proximal housing, smaller distal segments and hinge are consistent with refs/01-maker.jpg and refs/03-maker.jpg; the spread differs."
+   },
+   {
+    "part": "Wrist rim and mounting adapter",
+    "same_shape": "no",
+    "note": "The model ends at the wrist rim; refs/01-maker.jpg shows an attached mounting connection. The absent adapter and arm are disclosed and the listing specifies a standalone hand."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The inspected reference images do not show connector or port geometry clearly enough for a shape comparison."
+   },
+   {
+    "part": "Head, torso, legs, feet and wheels",
+    "same_shape": "not_visible",
+    "note": "Not applicable to this standalone dexterous hand; the arm in refs/01-maker.jpg is a mounting context rather than part of the listed hand."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "Palm-side surface is concave and lacks the flat central cover shown in the maker reference; this is disclosed to visitors.",
+    "where": "renders/perspective.png; refs/03-maker.jpg",
+    "fix_hint": "Retain the explicit limitation or use a source with the physical palm cover if available."
+   },
+   {
+    "severity": "minor",
+    "issue": "Fingertip pads are simplified and the mounting adapter is absent; both differences are disclosed.",
+    "where": "renders/perspective.png, renders/front.png; refs/01-maker.jpg, refs/03-maker.jpg",
+    "fix_hint": "Retain the limitations describing simplified tips and the standalone wrist."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-maker.jpg",
+   "refs/03-maker.jpg"
+  ],
+  "summary": "The model recognisably depicts the W01 hand, with disclosed simplifications to the palm, fingertips and wrist."
+ },
+ "raw": "leteness\":{\"result\":\"pass\",\"note\":\"The hand's principal exterior links are present. The concave palm surface, simplified fingertips and wrist ending at the rim differ from the reference and are disclosed to visitors; the arm in refs/01-maker.jpg is outside the stated standalone-hand scope.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In renders/front.png and renders/perspective.png the digits and thumb are positioned at their corresponding joints, with no obvious floating component or severe intersection.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded geometry are apparent in the assembled views inspected.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The neutral grey finish is appropriate for an engineering model and is disclosed.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"renders/parts.png identifies the fingers, palm and thumb in broadly sensible groups. The blue fingers group also includes a panel along the palm's outer edge, apparently linked to the outer finger.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates finger segments, palm and thumb into recognisable, spatially related pieces.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The assembled and exploded renders show articulated links and joint shapes, not conspicuous added motors, boards or gears.\"}},\"parts_check\":[{\"part\":\"Palm body and palm-side cover\",\"same_shape\":\"no\",\"note\":\"renders/perspective.png has a deeply concave palm-side surface without the flat central cover visible in refs/03-maker.jpg; the visitor limitation explicitly describes this difference.\"},{\"part\":\"Outer palm-side panel\",\"same_shape\":\"yes\",\"note\":\"A long outer-edge panel is visible in both renders/perspective.png and refs/03-maker.jpg, although simplified in the model.\"},{\"part\":\"Four fingers: proximal and middle segments\",\"same_shape\":\"yes\",\"note\":\"Segmented, tapered links and transverse hinge shapes correspond broadly to refs/03-maker.jpg; the reference bends one finger.\"},{\"part\":\"Fingertips\",\"same_shape\":\"no\",\"note\":\"The model has simplified rounded tips rather than separate outer rubber pads; this is disclosed in the visitor limitations. Compare renders/perspective.png with refs/03-maker.jpg.\"},{\"part\":\"Thumb and thumb base\",\"same_shape\":\"yes\",\"note\":\"The large rounded proximal housing, smaller distal segments and hinge are consistent with refs/01-maker.jpg and refs/03-maker.jpg; the spread differs.\"},{\"part\":\"Wrist rim and mounting adapter\",\"same_shape\":\"no\",\"note\":\"The model ends at the wrist rim; refs/01-maker.jpg shows an attached mounting connection. The absent adapter and arm are disclosed and the listing specifies a standalone hand.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"The inspected reference images do not show connector or port geometry clearly enough for a shape comparison.\"},{\"part\":\"Head, torso, legs, feet and wheels\",\"same_shape\":\"not_visible\",\"note\":\"Not applicable to this standalone dexterous hand; the arm in refs/01-maker.jpg is a mounting context rather than part of the listed hand.\"}],\"defects\":[{\"severity\":\"minor\",\"issue\":\"Palm-side surface is concave and lacks the flat central cover shown in the maker reference; this is disclosed to visitors.\",\"where\":\"renders/perspective.png; refs/03-maker.jpg\",\"fix_hint\":\"Retain the explicit limitation or use a source with the physical palm cover if available.\"},{\"severity\":\"minor\",\"issue\":\"Fingertip pads are simplified and the mounting adapter is absent; both differences are disclosed.\",\"where\":\"renders/perspective.png, renders/front.png; refs/01-maker.jpg, refs/03-maker.jpg\",\"fix_hint\":\"Retain the limitations describing simplified tips and the standalone wrist.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"refs/01-maker.jpg\",\"refs/03-maker.jpg\"],\"summary\":\"The model recognisably depicts the W01 hand, with disclosed simplifications to the palm, fingertips and wrist.\"}",
+ "sandbox": true,
+ "listing_sha": "6f456ead706e",
+ "evidence_basis": "c73ec23948e9"
+}

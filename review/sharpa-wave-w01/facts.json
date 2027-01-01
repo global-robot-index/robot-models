@@ -1,0 +1,449 @@
+{
+ "key": "sharpa-wave-w01",
+ "model_version": "ac4aad85875b",
+ "gri_listing": {
+  "slug": "sharpa-wave-w01",
+  "name": "Sharpa Wave W01",
+  "maker": "Sharpa",
+  "maker_website": null,
+  "family": null,
+  "category": "dexterous-hand",
+  "category_labels": {
+   "name_en": "Dexterous hands & grippers",
+   "name_zh": "灵巧手与夹爪"
+  },
+  "page": "https://globalrobotindex.com/en/robots/sharpa-wave-w01",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "active_dof",
+   "value_num": 22,
+   "unit": "DoF",
+   "value_text": "22 DoF",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "applications",
+   "value_text": "service industry, manufacturing and assembly, research and development",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "1000BASE-T Ethernet",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "208 × 90 × 50 mm",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "drive",
+   "value_text": "22 proprietary actuation modules",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "finger_count",
+   "value_num": 5,
+   "unit": "fingers",
+   "value_text": "5 fingers",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "fingertip_force_n",
+   "value_num": 12,
+   "value_max": 20,
+   "unit": "N",
+   "value_text": "12 to 20 N (depending on version)",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "grip_force_n",
+   "value_num": 90,
+   "value_max": 150,
+   "unit": "N",
+   "value_text": "90 to 150 N (depending on version)",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "four-finger lateral swing ±20°",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 45,
+   "unit": "°C",
+   "value_text": "0 to 45 °C",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 24,
+   "value_max": 40,
+   "unit": "kg",
+   "value_text": "24 to 40 kg (depending on version)",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 1,
+   "unit": "mm",
+   "value_text": "±1 mm (fingertip position)",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "software",
+   "value_text": "Sharpa Pilot host software, Sharpa Wave SDK, ROS 2, MuJoCo, Isaac Sim",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "18–28 V",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "tactile_sensing",
+   "value_text": "Dynamic Tactile Array at fingertips, 6-dimensional force/torque (resolution depending on version)",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 1.3,
+   "unit": "kg",
+   "value_text": "1.3 kg",
+   "confirmed_twice_on": "https://www.sharpa.com/pages/w01"
+  }
+ ],
+ "asset": {
+  "variant_label": "Wave W01 – right hand, standalone",
+  "options_shown": [],
+  "source_repository": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml",
+  "commit": "8007f8aba499373bf6cae0e5c2d8fd10148cae36",
+  "file_in_repository": "wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/right_sharpa_wave.xml",
+  "format": "mjcf",
+  "source_folder_url": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "right_sharpa_wave.xml",
+   "name_attr": "right_sharpa_wave_high_res",
+   "links": [
+    "right_hand_C_MC",
+    "right_thumb_CMC_VL",
+    "right_thumb_MC",
+    "right_thumb_MCP_VL",
+    "right_thumb_PP",
+    "right_thumb_DP",
+    "right_index_MCP_VL",
+    "right_index_PP",
+    "right_index_MP",
+    "right_index_DP",
+    "right_middle_MCP_VL",
+    "right_middle_PP",
+    "right_middle_MP",
+    "right_middle_DP",
+    "right_ring_MCP_VL",
+    "right_ring_PP",
+    "right_ring_MP",
+    "right_ring_DP",
+    "right_pinky_MC",
+    "right_pinky_MCP_VL",
+    "right_pinky_PP",
+    "right_pinky_MP",
+    "right_pinky_DP"
+   ],
+   "joints": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    "right_thumb_CMC_FE",
+    "right_thumb_CMC_AA",
+    "right_thumb_MCP_FE",
+    "right_thumb_MCP_AA",
+    "right_thumb_IP",
+    "right_index_MCP_FE",
+    "right_index_MCP_AA",
+    "right_index_PIP",
+    "right_index_DIP",
+    "right_middle_MCP_FE",
+    "right_middle_MCP_AA",
+    "right_middle_PIP",
+    "right_middle_DIP",
+    "right_ring_MCP_FE",
+    "right_ring_MCP_AA",
+    "right_ring_PIP",
+    "right_ring_DIP",
+    "right_pinky_CMC",
+    "right_pinky_MCP_FE",
+    "right_pinky_MCP_AA",
+    "right_pinky_PIP",
+    "right_pinky_DIP"
+   ]
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.61, 0.63, 0.68, 1]",
+   "colours: one main colour per part as shown in the maker's photo for right_thumb_DP, right_index_DP, right_middle_DP, right_ring_DP, right_pinky_DP",
+   "motion: 22 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_thumb_CMC_FE, right_thumb_CMC_AA, right_thumb_MCP_FE, right_thumb_MCP_AA, right_thumb_IP, right_index_MCP_FE, ...)"
+  ],
+  "claims_to_verify": [
+   "The manufacturer account https://github.com/sharpa-robotics links this hardware repository, sharpa.com and support@sharpa.com. Source is the high-fidelity W01 MJCF and its own visual OBJ files, not D01, W02 or any ROS package. The root Apache licence and NOTICE apply to this standalone directory.",
+   "22 hinge joints and 22 actuators; native zero pose within the individual limits. No motion exported. Splayed thumb extends overall width to 177.27 mm; other four fingers and palm span 89.78 × 49.88 mm vs nominal 90 × 50 mm. Visible length 204.50 vs nominal 208 mm. Separate elastomer hulls are collision elements, not visual meshes. Simulation masses total 1.246 kg vs 1.3 kg product weight; no dynamics shown.",
+   "Measurement method: load right_sharpa_wave.xml at qpos0. Concatenate the world vertices of all visual group 1 OBJ meshes except bodies named right_thumb_*. Max minus min in X/Y/Z in mm is 49.878/89.781/204.497. With the thumb, it is 58.666/177.267/204.497. No geometry is resized.",
+   "All five group 1 right_hand_C_MC palm meshes are present. At y=20 mm their visible X surface falls from 19.95 mm at z=70 to 12.31 mm at z=40 beside the thumb, consistent with the W01 hardware table. The flat insert image named sharpa-nav-product-fallback.png is shared across the D01, W01, W02 and AE01 links in the site menu. It does not identify a W01 configuration."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright 2025 Sharpa Group"
+  },
+  "licence_file_excerpt": "== LICENSE.txt ==\n\nCopyright 2025 Sharpa Group\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n    http://www.apache.org/licenses/LICENSE-2.0\nUnless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\nSee the License for the specific language governing permissions and limitations under the License.\n\n\n[...]\n== NOTICE.txt ==\n\nPortions of this codebase include software, Mujoco, developed by Google-Deepmind (https://github.com/google-deepmind/mujoco):\nCopyright 2021 DeepMind Technologies Limited\nBox collision code (engine_collision_box.c) is Copyright 2016 Svetoslav Kolev.\nSource code is licensed under the Apache License, Version 2.0:\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at\n    http://www.apache.org/licenses/LICENSE-2.0\nUnless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.\n\n\n[...]\n== additional licence declaration ==\n\nApache-2.0, as declared by the repository owner in the sources quoted below.\n- https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/blob/8007f8aba499373bf6cae0e5c2d8fd10148cae36/LICENSE.txt: \"Copyright 2025 Sharpa Group\" and \"Licensed under the Apache License, Version 2.0\".\nCopyright notice: 2025 Sharpa Group\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "palm",
+    "components": 1
+   },
+   {
+    "part": "thumb",
+    "components": 5
+   },
+   {
+    "part": "fingers",
+    "components": 17
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Right hand with thumb spread beyond the nominal palm width. The palm curves inward near the thumb and has no flat cover. The wrist ends at the rim, without the mounting adapter or arm. The maker’s simulation shows simplified fingertips without separate outer rubber pads. A neutral grey finish replaces simulation colours. Markings and ports are approximate. This fixed view does not simulate touch or weight."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.sharpa.com/cdn/shop/files/Codex_2026_8_17_17_57_19.jpg?v=1787034361&width=1200",
+   "page": "https://www.sharpa.com/pages/w01",
+   "note": "Wave W01 hardware specifications. The W01 product-title icon immediately precedes this image in the comparison table. Silver finish and recessed palm in a bent pose."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.sharpa.com/cdn/shop/files/preview_images/057a74e11ed94ede9a8d1323c5be8116.thumbnail.0000000000_2000x.jpg?v=1769418805",
+   "page": "https://www.sharpa.com/pages/w01",
+   "note": "Extended digits in the maker’s demonstration. The external wrist and arm are separate."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.sharpa.com/cdn/shop/t/65/assets/sharpa-nav-product-fallback.png?v=178235694775404050771796353257",
+   "page": "https://www.sharpa.com/pages/w01",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.sharpa.com/cdn/shop/files/preview_images/9a835d3229104ab68b31c8cacdd70d52.thumbnail.0000000000_2000x.jpg?v=1783587738",
+   "page": "https://www.sharpa.com/pages/w01",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.204,
+  "overall_extent_m": [
+   0.177,
+   0.059
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 23,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "23 nodes in GLB, 23 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1131 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.61, 0.63, 0.68, 1]; colours: one main colour per part as shown in the maker's photo for right_thumb_DP, right_index_DP, right_middle_DP, right_ring_DP, right_pinky_DP; motion: 22 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_thumb_CMC_FE, right_thumb_CMC_AA, right_thumb_MCP_FE, right_thumb_MCP_AA, right_thumb_IP, right_index_MCP_FE, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.204 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1158268 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "23 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.177 x 0.204 x 0.059 m vs manifest h 0.204"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219777 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "23 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "23/23 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.22 m from centre (size 0.20 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.2 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219777,
+   "verts": 111566,
+   "meshes": 23,
+   "bytes": 1158268,
+   "size": [
+    0.17726655304431915,
+    0.20449696481227875,
+    0.05866621062159538
+   ],
+   "minY": -0.036017074803756634,
+   "gpuMB": 6.2
+  }
+ }
+}

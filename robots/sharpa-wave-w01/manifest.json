@@ -1,0 +1,614 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "sharpa-wave-w01",
+ "robot": "sharpa-wave-w01",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "Wave W01 – right hand, standalone",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 23,
+  "faces": 220000,
+  "bytes": 1158268
+ },
+ "height_m": 0.204,
+ "size_m": [
+  0.177,
+  0.059,
+  0.204
+ ],
+ "faces": 220000,
+ "bytes": 1158268,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "b1",
+   "name": "right_hand_C_MC",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0362,
+    0.0522,
+    -0.0067
+   ],
+   "faces": 10048
+  },
+  {
+   "node": "b2",
+   "name": "right_thumb_CMC_VL",
+   "part": "thumb",
+   "parent": "b1",
+   "ex": [
+    0.0251,
+    -0.0397,
+    0.017
+   ],
+   "c": [
+    -0.0167,
+    0.0214,
+    0.0065
+   ],
+   "faces": 39473
+  },
+  {
+   "node": "b3",
+   "name": "right_thumb_MC",
+   "part": "thumb",
+   "parent": "b2",
+   "ex": [
+    0.0697,
+    -0.0174,
+    0.0204
+   ],
+   "c": [
+    0.0129,
+    0.0362,
+    0.0087
+   ],
+   "faces": 61239
+  },
+  {
+   "node": "b4",
+   "name": "right_thumb_MCP_VL",
+   "part": "thumb",
+   "parent": "b3",
+   "ex": [
+    0.1006,
+    0.0218,
+    0.0228
+   ],
+   "c": [
+    0.0321,
+    0.0604,
+    0.0102
+   ],
+   "faces": 4066
+  },
+  {
+   "node": "b5",
+   "name": "right_thumb_PP",
+   "part": "thumb",
+   "parent": "b4",
+   "ex": [
+    0.1371,
+    0.056,
+    0.0219
+   ],
+   "c": [
+    0.0534,
+    0.0805,
+    0.0097
+   ],
+   "faces": 6918
+  },
+  {
+   "node": "b6",
+   "name": "right_thumb_DP",
+   "part": "thumb",
+   "parent": "b5",
+   "ex": [
+    0.1746,
+    0.089,
+    0.0201
+   ],
+   "c": [
+    0.0741,
+    0.0986,
+    0.0087
+   ],
+   "faces": 17082
+  },
+  {
+   "node": "b7",
+   "name": "right_index_MCP_VL",
+   "part": "fingers",
+   "parent": "b1",
+   "ex": [
+    0.0244,
+    0.0436,
+    0.0028
+   ],
+   "c": [
+    -0.012,
+    0.0953,
+    -0.0039
+   ],
+   "faces": 9898
+  },
+  {
+   "node": "b8",
+   "name": "right_index_PP",
+   "part": "fingers",
+   "parent": "b7",
+   "ex": [
+    0.0242,
+    0.0936,
+    0.0028
+   ],
+   "c": [
+    -0.0121,
+    0.1266,
+    -0.004
+   ],
+   "faces": 11950
+  },
+  {
+   "node": "b9",
+   "name": "right_index_MP",
+   "part": "fingers",
+   "parent": "b8",
+   "ex": [
+    0.0243,
+    0.1435,
+    0.0015
+   ],
+   "c": [
+    -0.012,
+    0.1604,
+    -0.0048
+   ],
+   "faces": 2112
+  },
+  {
+   "node": "b10",
+   "name": "right_index_DP",
+   "part": "fingers",
+   "parent": "b9",
+   "ex": [
+    0.0241,
+    0.1935,
+    -0.0014
+   ],
+   "c": [
+    -0.0122,
+    0.1862,
+    -0.0063
+   ],
+   "faces": 59048
+  },
+  {
+   "node": "b11",
+   "name": "right_middle_MCP_VL",
+   "part": "fingers",
+   "parent": "b1",
+   "ex": [
+    0.0042,
+    0.0498,
+    0.0019
+   ],
+   "c": [
+    -0.0323,
+    0.0983,
+    -0.005
+   ],
+   "faces": 9898
+  },
+  {
+   "node": "b12",
+   "name": "right_middle_PP",
+   "part": "fingers",
+   "parent": "b11",
+   "ex": [
+    0.004,
+    0.0998,
+    0.0019
+   ],
+   "c": [
+    -0.0324,
+    0.129,
+    -0.005
+   ],
+   "faces": 11950
+  },
+  {
+   "node": "b13",
+   "name": "right_middle_MP",
+   "part": "fingers",
+   "parent": "b12",
+   "ex": [
+    0.0042,
+    0.1498,
+    0.0006
+   ],
+   "c": [
+    -0.0323,
+    0.1627,
+    -0.0059
+   ],
+   "faces": 2112
+  },
+  {
+   "node": "b14",
+   "name": "right_middle_DP",
+   "part": "fingers",
+   "parent": "b13",
+   "ex": [
+    0.0042,
+    0.1997,
+    -0.0022
+   ],
+   "c": [
+    -0.0323,
+    0.1887,
+    -0.0073
+   ],
+   "faces": 59048
+  },
+  {
+   "node": "b15",
+   "name": "right_ring_MCP_VL",
+   "part": "fingers",
+   "parent": "b1",
+   "ex": [
+    -0.019,
+    0.0461,
+    0.0036
+   ],
+   "c": [
+    -0.0527,
+    0.0924,
+    -0.0036
+   ],
+   "faces": 9898
+  },
+  {
+   "node": "b16",
+   "name": "right_ring_PP",
+   "part": "fingers",
+   "parent": "b15",
+   "ex": [
+    -0.0192,
+    0.0961,
+    0.0038
+   ],
+   "c": [
+    -0.0528,
+    0.1244,
+    -0.0035
+   ],
+   "faces": 11950
+  },
+  {
+   "node": "b17",
+   "name": "right_ring_MP",
+   "part": "fingers",
+   "parent": "b16",
+   "ex": [
+    -0.019,
+    0.1461,
+    0.0026
+   ],
+   "c": [
+    -0.0527,
+    0.1581,
+    -0.0043
+   ],
+   "faces": 2112
+  },
+  {
+   "node": "b18",
+   "name": "right_ring_DP",
+   "part": "fingers",
+   "parent": "b17",
+   "ex": [
+    -0.0191,
+    0.196,
+    -0.0004
+   ],
+   "c": [
+    -0.0528,
+    0.1837,
+    -0.0058
+   ],
+   "faces": 59048
+  },
+  {
+   "node": "b19",
+   "name": "right_pinky_MC",
+   "part": "fingers",
+   "parent": "b1",
+   "ex": [
+    -0.0491,
+    0.0052,
+    0.0079
+   ],
+   "c": [
+    -0.0775,
+    0.0566,
+    -0.0001
+   ],
+   "faces": 2905
+  },
+  {
+   "node": "b20",
+   "name": "right_pinky_MCP_VL",
+   "part": "fingers",
+   "parent": "b19",
+   "ex": [
+    -0.0427,
+    0.0546,
+    0.0044
+   ],
+   "c": [
+    -0.0736,
+    0.0863,
+    -0.0022
+   ],
+   "faces": 9898
+  },
+  {
+   "node": "b21",
+   "name": "right_pinky_PP",
+   "part": "fingers",
+   "parent": "b20",
+   "ex": [
+    -0.0422,
+    0.1046,
+    0.0048
+   ],
+   "c": [
+    -0.0733,
+    0.1186,
+    -0.0019
+   ],
+   "faces": 11950
+  },
+  {
+   "node": "b22",
+   "name": "right_pinky_MP",
+   "part": "fingers",
+   "parent": "b21",
+   "ex": [
+    -0.042,
+    0.1546,
+    0.0036
+   ],
+   "c": [
+    -0.0732,
+    0.1524,
+    -0.0028
+   ],
+   "faces": 2112
+  },
+  {
+   "node": "b23",
+   "name": "right_pinky_DP",
+   "part": "fingers",
+   "parent": "b22",
+   "ex": [
+    -0.042,
+    0.2045,
+    0.0005
+   ],
+   "c": [
+    -0.0732,
+    0.1777,
+    -0.0043
+   ],
+   "faces": 59048
+  }
+ ],
+ "parts": [
+  {
+   "part": "palm",
+   "nodes": [
+    "b1"
+   ],
+   "anchor": [
+    -0.0362,
+    0.0522,
+    -0.0067
+   ],
+   "fields": [
+    "grip_force_n",
+    "payload_kg",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "thumb",
+   "nodes": [
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6"
+   ],
+   "anchor": [
+    0.0321,
+    0.0604,
+    0.0102
+   ],
+   "fields": [
+    "active_dof",
+    "fingertip_force_n"
+   ]
+  },
+  {
+   "part": "fingers",
+   "nodes": [
+    "b7",
+    "b8",
+    "b9",
+    "b10",
+    "b11",
+    "b12",
+    "b13",
+    "b14",
+    "b15",
+    "b16",
+    "b17",
+    "b18",
+    "b19",
+    "b20",
+    "b21",
+    "b22",
+    "b23"
+   ],
+   "anchor": [
+    -0.0528,
+    0.1244,
+    -0.0035
+   ],
+   "fields": [
+    "dof",
+    "fingertip_force_n",
+    "tactile_sensing"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "sharpa-robotics/sharpa-urdf-usd-xml / right_sharpa_wave_high_fidelity",
+ "source_url": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/8007f8aba499/wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity",
+ "license": "Apache-2.0: Copyright 2025 Sharpa Group",
+ "provenance": {
+  "repository": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml",
+  "commit": "8007f8aba499373bf6cae0e5c2d8fd10148cae36",
+  "file": "wave_01/sharpa_wave_high_fidelity/right_sharpa_wave_high_fidelity/right_sharpa_wave.xml",
+  "format": "mjcf",
+  "author": "Sharpa Group",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T08:04:04Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.61, 0.63, 0.68, 1]",
+   "colours: one main colour per part as shown in the maker's photo for right_thumb_DP, right_index_DP, right_middle_DP, right_ring_DP, right_pinky_DP",
+   "motion: 22 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_thumb_CMC_FE, right_thumb_CMC_AA, right_thumb_MCP_FE, right_thumb_MCP_AA, right_thumb_IP, right_index_MCP_FE, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Copyright 2025 Sharpa Group"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Right hand with thumb spread beyond the nominal palm width. The palm curves inward near the thumb and has no flat cover. The wrist ends at the rim, without the mounting adapter or arm. The maker’s simulation shows simplified fingertips without separate outer rubber pads. A neutral grey finish replaces simulation colours. Markings and ports are approximate. This fixed view does not simulate touch or weight.",
+   "zh": "仅展示右手，伸出的拇指超出标称掌宽。掌面靠近拇指处向内凹陷，没有平面盖板。腕部止于安装边缘，不含转接件和机械臂。原厂仿真模型的指尖经过简化，未单独显示外层橡胶指垫。采用中性灰代替仿真配色，标识和接口为近似效果。固定视图不模拟触觉或重量。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Wrist",
+   "kind": "c",
+   "note": "The standalone MJCF stops at the rim. The external adapter in the demo is not in this file."
+  },
+  {
+   "part": "Mounting",
+   "kind": "c",
+   "note": "Only the original palm rim is present; no projecting mounting adapter."
+  },
+  {
+   "part": "Fingertip",
+   "kind": "c",
+   "note": "The elastomer outer pads are collision hulls, not visible meshes in this version."
+  },
+  {
+   "part": "Palm",
+   "kind": "c",
+   "note": "The W01 source has a sculpted recess by the thumb, no separate flat palm cover. The W01 hardware table shows this contour."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "23 nodes in GLB, 23 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1131 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.61, 0.63, 0.68, 1]; colours: one main colour per part as shown in the maker's photo for right_thumb_DP, right_index_DP, right_middle_DP, right_ring_DP, right_pinky_DP; motion: 22 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_thumb_CMC_FE, right_thumb_CMC_AA, right_thumb_MCP_FE, right_thumb_MCP_AA, right_thumb_IP, right_index_MCP_FE, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.204 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

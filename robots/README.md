@@ -1,6 +1,6 @@
 # Robot 3D models
 
-318 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+319 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -226,6 +226,7 @@
 | [Rainbow Robotics RB30-1400](rainbow-robotics-rb30-1400/) | RB30-1400, U-Version (Rainbow model file "rb30_1400es_u") | [RainbowRobotics/rbpodo_ros2](https://github.com/RainbowRobotics/rbpodo_ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/rainbow-robotics-rb30-1400#model3d) |
 | [Rainbow Robotics RB5-850](rainbow-robotics-rb5-850/) | RB5-850, U-Version (Rainbow model file "rb5_850e_u") | [RainbowRobotics/rbpodo_ros2](https://github.com/RainbowRobotics/rbpodo_ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/rainbow-robotics-rb5-850#model3d) |
 | [Rainbow Robotics RB6-1700](rainbow-robotics-rb6-1700/) | RB6-1700, U-Version (Rainbow model file "rb6_1700e_u") | [RainbowRobotics/rbpodo_ros2](https://github.com/RainbowRobotics/rbpodo_ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/rainbow-robotics-rb6-1700#model3d) |
+| [RealMan Robotics ECO62](eco62/) | ECO62 Standard (ECO62-B) – six-axis arm | [RealManRobot/rm_models](https://github.com/RealManRobot/rm_models) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/eco62#model3d) |
 | [RealMan Robotics ECO63](eco63/) | ECO63 Standard — 6 axes, 3 kg payload, 900 mm reach; no 6F/6FB sensor | [RealManRobot/rm_robot](https://github.com/RealManRobot/rm_robot) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/eco63#model3d) |
 | [RealMan Robotics ECO65](eco65/) | ECO65 Standard — 6 axes, 5 kg payload, 610 mm reach; no 6F/6FB sensor | [RealManRobot/rm_robot](https://github.com/RealManRobot/rm_robot) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/eco65#model3d) |
 | [RealMan Robotics RM65 Standard](rm65/) | RM65 Standard — 6 axes, 5 kg payload, 610 mm reach; no 6F/6FB sensor | [RealManRobot/rm_robot](https://github.com/RealManRobot/rm_robot) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/rm65#model3d) |
