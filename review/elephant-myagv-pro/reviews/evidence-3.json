@@ -1,0 +1,167 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "9567701a7bf7",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2eba1d0affeOVxRJNT82436Mq",
+ "started": "2027-01-01T12:42:27Z",
+ "seconds": 36,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.elephantrobotics.com/docs/myAGV_Pro_en/6-SDKDevelopment/6.2-ApplicationBaseROS2/6.2.1-ROS2_Introduction.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.elephantrobotics.com/en/myagv-pro/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/measured.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/native-meshes.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/elephantrobotics/agv_pro_ros2/ac17d2253e6d734e5c4e3ea077e58310b5d83792/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/elephantrobotics/agv_pro_ros2/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description/urdf/agv_pro.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d/agv_pro_description/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "~/.local/share/opencode/tool-output/tool_2d1460884001PPxnh6aJDuzsAV",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.elephantrobotics.com/docs/myAGV_Pro_en/2-ProductFeature/2.3-StructuralDrawing.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/elephantrobotics/agv_pro_ros2/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description/meshes",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The maker’s myAGV Pro manual links the pinned repository as its ROS2 source; the URDF names the robot “AGV pro”. Its geometry and dimensions match the maker’s structural drawing and the listing’s 50 kg product class."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The URDF references four wheel meshes and a fixed laser mesh. The native-mesh projections show inclined Mecanum rollers and a round sensor; the maker offers Mecanum wheels and LiDAR options."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned description package declares BSD-3-Clause, and its mesh folder contains the six referenced STL files with no separate licence or exclusion shown. The repository root licence is BSD-3-Clause."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned BSD-3-Clause licence permits redistribution and modification, including commercial use, subject to preservation of its copyright notice, conditions and disclaimer and its non-endorsement condition. The supplied package licence excerpt matches it."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The source-frame measurement report gives approximately 530.68 × 359.80 mm and 244.24 mm to the rails, matching the maker drawing’s 530.7 × 359.8 × 244.2 mm and the listing’s rounded dimensions. The sensor raises total height to 258.14 mm; the larger shipped-pose horizontal bounds include presentation rotation."
+   },
+   "dof_vs_specs": {
+    "result": "uncertain",
+    "note": "The URDF has four continuous wheel joints and fixed sensor frames; the listing has no comparable published physical DoF count. The GRI model has no animated joints and is disclosed as static, without an articulation or zero-physical-DoF claim."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The six source visuals support the stated base, four wheels and sensor groups. The URDF camera and IMU links have no visual geometry; the visitor limitation says no separate camera module or arm is shown and explains the static simulation and simplified appearance."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "sources/measured.json",
+   "sources/native-meshes.png",
+   "refs/01-maker.jpg",
+   "https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d/agv_pro_description/urdf",
+   "https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description",
+   "https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description/meshes",
+   "https://raw.githubusercontent.com/elephantrobotics/agv_pro_ros2/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description/urdf/agv_pro.urdf",
+   "https://raw.githubusercontent.com/elephantrobotics/agv_pro_ros2/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description/package.xml",
+   "https://raw.githubusercontent.com/elephantrobotics/agv_pro_ros2/ac17d2253e6d734e5c4e3ea077e58310b5d83792/LICENSE",
+   "https://docs.elephantrobotics.com/docs/myAGV_Pro_en/6-SDKDevelopment/6.2-ApplicationBaseROS2/6.2.1-ROS2_Introduction.html",
+   "https://docs.elephantrobotics.com/docs/myAGV_Pro_en/2-ProductFeature/2.3-StructuralDrawing.html",
+   "https://www.elephantrobotics.com/en/myagv-pro/"
+  ],
+  "summary": "The model is supported as a BSD-licensed myAGV Pro Mecanum-wheel simulation; the static display is disclosed, although a published physical DoF count was not established."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The maker’s myAGV Pro manual links the pinned repository as its ROS2 source; the URDF names the robot “AGV pro”. Its geometry and dimensions match the maker’s structural drawing and the listing’s 50 kg product class.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The URDF references four wheel meshes and a fixed laser mesh. The native-mesh projections show inclined Mecanum rollers and a round sensor; the maker offers Mecanum wheels and LiDAR options.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned description package declares BSD-3-Clause, and its mesh folder contains the six referenced STL files with no separate licence or exclusion shown. The repository root licence is BSD-3-Clause.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned BSD-3-Clause licence permits redistribution and modification, including commercial use, subject to preservation of its copyright notice, conditions and disclaimer and its non-endorsement condition. The supplied package licence excerpt matches it.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The source-frame measurement report gives approximately 530.68 × 359.80 mm and 244.24 mm to the rails, matching the maker drawing’s 530.7 × 359.8 × 244.2 mm and the listing’s rounded dimensions. The sensor raises total height to 258.14 mm; the larger shipped-pose horizontal bounds include presentation rotation.\"},\"dof_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The URDF has four continuous wheel joints and fixed sensor frames; the listing has no comparable published physical DoF count. The GRI model has no animated joints and is disclosed as static, without an articulation or zero-physical-DoF claim.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The six source visuals support the stated base, four wheels and sensor groups. The URDF camera and IMU links have no visual geometry; the visitor limitation says no separate camera module or arm is shown and explains the static simulation and simplified appearance.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"sources/measured.json\",\"sources/native-meshes.png\",\"refs/01-maker.jpg\",\"https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d/agv_pro_description/urdf\",\"https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description\",\"https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description/meshes\",\"https://raw.githubusercontent.com/elephantrobotics/agv_pro_ros2/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description/urdf/agv_pro.urdf\",\"https://raw.githubusercontent.com/elephantrobotics/agv_pro_ros2/ac17d2253e6d734e5c4e3ea077e58310b5d83792/agv_pro_description/package.xml\",\"https://raw.githubusercontent.com/elephantrobotics/agv_pro_ros2/ac17d2253e6d734e5c4e3ea077e58310b5d83792/LICENSE\",\"https://docs.elephantrobotics.com/docs/myAGV_Pro_en/6-SDKDevelopment/6.2-ApplicationBaseROS2/6.2.1-ROS2_Introduction.html\",\"https://docs.elephantrobotics.com/docs/myAGV_Pro_en/2-ProductFeature/2.3-StructuralDrawing.html\",\"https://www.elephantrobotics.com/en/myagv-pro/\"],\"summary\":\"The model is supported as a BSD-licensed myAGV Pro Mecanum-wheel simulation; the static display is disclosed, although a published physical DoF count was not established.\"}",
+ "sandbox": true,
+ "listing_sha": "97fd880bec07",
+ "evidence_basis": "0daa99b4cdad"
+}

@@ -4171,6 +4171,48 @@ CATALOG.append(dict(
                     '标识、表面颜色、指垫、接口、指示灯与紧固件有所简化，未展示外接线缆。')],
 ))
 
+CATALOG.append(dict(
+    gri='elephant-myagv-pro', cat='amr', variant='myAGV Pro – Mecanum wheels and top LiDAR',
+    src='git:https://github.com/elephantrobotics/agv_pro_ros2@ac17d2253e6d734e5c4e3ea077e58310b5d83792:'
+        'agv_pro_description/urdf/agv_pro.urdf',
+    author='Elephant Robotics', origin='maker', source_label='Elephant Robotics agv_pro_description',
+    license='BSD-3-Clause', license_file='LICENSE',
+    opts=dict(expand_xacro=True, motion=r'(?!)', yaw_deg=-84, colour=[.54, .56, .59, 1],
+              part_colours={r'wheel|laser': [.29, .31, .33, 1]},
+              parts={r'base_link': 'base', r'wheel': 'wheel', r'laser': 'sensor'}),
+    ref_images=[
+        dict(page='https://docs.elephantrobotics.com/docs/myAGV_Pro_en/2-ProductFeature/2.3-StructuralDrawing.html',
+             url='https://docs.elephantrobotics.com/docs/myAGV_Pro_en/resources/2-ProductFeature/2.3/StructuralDrawing.png',
+             note='Structural drawing, including the small round unit above rail height; 530.7 × 359.8 × 244.2 to the rails.'),
+        dict(page='https://www.elephantrobotics.com/en/myagv-pro/',
+             url='https://static.elephantrobotics.com/wp-content/uploads/2025/07/%E9%BA%A6%E8%BD%AE%E6%A0%87%E5%87%86%E8%A7%86%E8%A7%89-%E5%AF%BC%E8%88%AA%E7%89%88-en.png',
+             note='Mecanum wheels, sensor and charging options; the example shows a different LiDAR and charging panel.'),
+    ],
+    claims=[
+        'Elephant Robotics links agv_pro_ros2 in its myAGV Pro manual, '
+        'https://docs.elephantrobotics.com/docs/myAGV_Pro_en/6-SDKDevelopment/6.2-ApplicationBaseROS2/6.2.1-ROS2_Introduction.html . '
+        'Only the agv_pro_description package supplies visuals. The empty namespace expands to unchanged vertices for all six STL files. '
+        'The URDF has four wheel joints, a fixed laser and empty IMU and camera frames.',
+        'Variant evidence: the four wheel_*_link.stl files have diagonally inclined rollers of opposite handedness, '
+        'and laser_link.stl is a round unit above the deck. The native STL files and their separate projections '
+        '(sources/native-meshes.png) accompany the evidence packet. sources/measured.json records their Git blob IDs '
+        'and the extents of the decoded GLB vertices matched back to each mesh in the original reference frame.',
+        'Native tire contact to rail: 244.24 mm, laser top: 258.14 mm. Overall 530.68 × 359.80 mm, '
+        'wheel centres 343.09 mm apart longitudinally, rails 400 mm long; compare manual 530.7 × 359.8, '
+        '343.1 and 400 mm. The 245 mm nominal height is to the rails. Simulation masses total 20.32 kg vs '
+        '40 kg product; no mass, motion or navigation data exported.'],
+    photo_resolution=[
+        dict(part=part, kind='c', note='Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; '
+             'lights, controls, connector contacts and roller finishes simplified.')
+        for part in ('Lighting', 'LED', 'Camera', 'LiDAR', 'Ports', 'Connector', 'Controls', 'Wheel', 'Charging', 'Buttons')],
+    limits=[dict(
+        en='Elephant Robotics’ static simulation with Mecanum wheels and a round LiDAR. The rails are about 244 mm high; '
+           'the sensor raises the total to 258 mm. Camera and charging options vary. No arm or separate camera module is shown. '
+           'Colours, lights, controls and ports are simplified. Simulation masses differ from the product.',
+        zh='小象机器人静态仿真模型，配麦克纳姆轮和圆形激光雷达。导轨高约 244 毫米，含雷达总高约 258 毫米。'
+           '相机与充电配置可选，图中不含机械臂或独立相机模块。配色、灯带、按键和接口已简化，仿真质量参数与实机不同。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

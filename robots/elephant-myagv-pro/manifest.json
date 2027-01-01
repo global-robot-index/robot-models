@@ -1,0 +1,327 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "elephant-myagv-pro",
+ "robot": "elephant-myagv-pro",
+ "asset": false,
+ "options": [],
+ "category": "amr",
+ "variant": "myAGV Pro – Mecanum wheels and top LiDAR",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 6,
+  "faces": 220000,
+  "bytes": 1141960
+ },
+ "height_m": 0.258,
+ "size_m": [
+  0.406,
+  0.551,
+  0.258
+ ],
+ "faces": 220000,
+ "bytes": 1141960,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0044,
+    0.1545,
+    0.075
+   ],
+   "faces": 89064
+  },
+  {
+   "node": "n1",
+   "name": "right_rear_wheel_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    -0.1479,
+    -0.065,
+    -0.1908
+   ],
+   "c": [
+    -0.1734,
+    0.0764,
+    -0.1544
+   ],
+   "faces": 49006
+  },
+  {
+   "node": "n2",
+   "name": "right_front_wheel_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    0.1096,
+    -0.0643,
+    -0.2153
+   ],
+   "c": [
+    0.1376,
+    0.0763,
+    -0.1867
+   ],
+   "faces": 47686
+  },
+  {
+   "node": "n3",
+   "name": "left_front_wheel_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    0.169,
+    -0.0785,
+    0.0791
+   ],
+   "c": [
+    0.1735,
+    0.076,
+    0.1541
+   ],
+   "faces": 49006
+  },
+  {
+   "node": "n4",
+   "name": "left_rear_wheel_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    -0.1419,
+    -0.0785,
+    0.1116
+   ],
+   "c": [
+    -0.1375,
+    0.076,
+    0.1866
+   ],
+   "faces": 47686
+  },
+  {
+   "node": "n5",
+   "name": "laser_link",
+   "part": "sensor",
+   "parent": "n0",
+   "ex": [
+    0.0139,
+    0.0795,
+    0.0985
+   ],
+   "c": [
+    0.0184,
+    0.234,
+    0.1735
+   ],
+   "faces": 18378
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    0.0044,
+    0.1545,
+    0.075
+   ],
+   "fields": []
+  },
+  {
+   "part": "wheel",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+   ],
+   "anchor": [
+    0.1376,
+    0.0763,
+    -0.1867
+   ],
+   "fields": []
+  },
+  {
+   "part": "sensor",
+   "nodes": [
+    "n5"
+   ],
+   "anchor": [
+    0.0184,
+    0.234,
+    0.1735
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "Elephant Robotics agv_pro_description / agv_pro",
+ "source_url": "https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d/agv_pro_description/urdf",
+ "license": "BSD-3-Clause: BSD 3-Clause License",
+ "provenance": {
+  "repository": "https://github.com/elephantrobotics/agv_pro_ros2",
+  "commit": "ac17d2253e6d734e5c4e3ea077e58310b5d83792",
+  "file": "agv_pro_description/urdf/agv_pro.urdf",
+  "format": "xacro",
+  "author": "Elephant Robotics",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T12:41:39Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.54, 0.56, 0.59, 1]",
+   "colours: one main colour per part as shown in the maker's photo for right_rear_wheel_link, right_front_wheel_link, left_front_wheel_link, left_rear_wheel_link, laser_link",
+   "motion: 4 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_rear_wheel_joint, right_front_wheel_joint, left_front_wheel_joint, left_rear_wheel_joint)"
+  ]
+ },
+ "license_info": {
+  "spdx": "BSD-3-Clause",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "BSD 3-Clause License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Elephant Robotics’ static simulation with Mecanum wheels and a round LiDAR. The rails are about 244 mm high; the sensor raises the total to 258 mm. Camera and charging options vary. No arm or separate camera module is shown. Colours, lights, controls and ports are simplified. Simulation masses differ from the product.",
+   "zh": "小象机器人静态仿真模型，配麦克纳姆轮和圆形激光雷达。导轨高约 244 毫米，含雷达总高约 258 毫米。相机与充电配置可选，图中不含机械臂或独立相机模块。配色、灯带、按键和接口已简化，仿真质量参数与实机不同。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Lighting",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  },
+  {
+   "part": "LED",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  },
+  {
+   "part": "Camera",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  },
+  {
+   "part": "LiDAR",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  },
+  {
+   "part": "Ports",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  },
+  {
+   "part": "Connector",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  },
+  {
+   "part": "Controls",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  },
+  {
+   "part": "Wheel",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  },
+  {
+   "part": "Charging",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  },
+  {
+   "part": "Buttons",
+   "kind": "c",
+   "note": "Maker ROS variant: round LiDAR, no arm or separate camera module or charging accessory; lights, controls, connector contacts and roller finishes simplified."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "6 nodes in GLB, 6 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1115 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.54, 0.56, 0.59, 1]; colours: one main colour per part as shown in the maker's photo for right_rear_wheel_link, right_front_wheel_link, left_front_wheel_link, left_rear_wheel_link, laser_link; motion: 4 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_rear_wheel_joint, right_front_wheel_joint, left_front_wheel_joint, left_rear_wheel_joint)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.258 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

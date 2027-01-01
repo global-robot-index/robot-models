@@ -1,0 +1,423 @@
+{
+ "key": "elephant-myagv-pro",
+ "model_version": "9567701a7bf7",
+ "gri_listing": {
+  "slug": "elephant-myagv-pro",
+  "name": "myAGV Pro",
+  "maker": "Elephant Robotics",
+  "maker_website": "https://www.elephantrobotics.com",
+  "family": null,
+  "category": "amr",
+  "category_labels": {
+   "name_en": "AMR / AGV / mobile robots",
+   "name_zh": "移动机器人 AMR/AGV"
+  },
+  "page": "https://globalrobotindex.com/en/robots/elephant-myagv-pro",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "logistics, education, innovation, research",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "battery",
+   "value_text": "24 V 20 Ah lithium iron phosphate",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "charge_time_h",
+   "value_num": 5,
+   "value_max": 6,
+   "unit": "h",
+   "value_text": "5 to 6 h",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "charging",
+   "value_text": "automatic return to charge (optional module), quick-release battery swap (automatic charging module optional)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "RS232, Ethernet, USB-C serial, USB 3.0, HDMI, 6 inputs, 6 outputs",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "530 × 360 × 245 mm",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "drive_type",
+   "value_text": "omnidirectional steering, Mecanum or omnidirectional wheels",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP22",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "max_slope",
+   "value_text": "10°",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "max_speed_ms",
+   "value_num": 1.5,
+   "unit": "m/s",
+   "value_text": "1.5 m/s (full load)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "navigation",
+   "value_text": "2D/3D SLAM (Gmapping, Cartographer, Rtabmap), NAV2",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": -10,
+   "value_max": 40,
+   "unit": "°C",
+   "value_text": "−10 to 40 °C",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 50,
+   "unit": "kg",
+   "value_text": "50 kg (maximum payload)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "runtime_h",
+   "value_num": 5,
+   "value_max": 6,
+   "unit": "h",
+   "value_text": "5 to 6 h (no load, 1 m/s)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "2D/3D LiDAR, 2D/3D cameras (optional)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "software",
+   "value_text": "Ubuntu 22.04, ROS2 Humble, Python API, RVIZ and Gazebo simulation",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "turning_radius_mm",
+   "value_num": 0,
+   "unit": "mm",
+   "value_text": "0 mm (in-place rotation)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 40,
+   "unit": "kg",
+   "value_text": "40 kg",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/en/myagv-pro/"
+  }
+ ],
+ "asset": {
+  "variant_label": "myAGV Pro – Mecanum wheels and top LiDAR",
+  "options_shown": [],
+  "source_repository": "https://github.com/elephantrobotics/agv_pro_ros2",
+  "commit": "ac17d2253e6d734e5c4e3ea077e58310b5d83792",
+  "file_in_repository": "agv_pro_description/urdf/agv_pro.urdf",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/elephantrobotics/agv_pro_ros2/tree/ac17d2253e6d/agv_pro_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "agv_pro.urdf",
+   "name_attr": "AGV pro",
+   "links": [
+    "base_footprint",
+    "base_link",
+    "right_rear_wheel_link",
+    "right_front_wheel_link",
+    "left_front_wheel_link",
+    "left_rear_wheel_link",
+    "laser_link",
+    "camera_link",
+    "imu_link"
+   ],
+   "joints": [
+    "base_joint (fixed)",
+    "right_rear_wheel_joint (continuous)",
+    "right_front_wheel_joint (continuous)",
+    "left_front_wheel_joint (continuous)",
+    "left_rear_wheel_joint (continuous)",
+    "lidar_joint (fixed)",
+    "camera_joint (fixed)",
+    "imu_joint (fixed)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.54, 0.56, 0.59, 1]",
+   "colours: one main colour per part as shown in the maker's photo for right_rear_wheel_link, right_front_wheel_link, left_front_wheel_link, left_rear_wheel_link, laser_link",
+   "motion: 4 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_rear_wheel_joint, right_front_wheel_joint, left_front_wheel_joint, left_rear_wheel_joint)"
+  ],
+  "claims_to_verify": [
+   "Elephant Robotics links agv_pro_ros2 in its myAGV Pro manual, https://docs.elephantrobotics.com/docs/myAGV_Pro_en/6-SDKDevelopment/6.2-ApplicationBaseROS2/6.2.1-ROS2_Introduction.html . Only the agv_pro_description package supplies visuals. The empty namespace expands to unchanged vertices for all six STL files. The URDF has four wheel joints, a fixed laser and empty IMU and camera frames.",
+   "Variant evidence: the four wheel_*_link.stl files have diagonally inclined rollers of opposite handedness, and laser_link.stl is a round unit above the deck. The native STL files and their separate projections (sources/native-meshes.png) accompany the evidence packet. sources/measured.json records their Git blob IDs and the extents of the decoded GLB vertices matched back to each mesh in the original reference frame.",
+   "Native tire contact to rail: 244.24 mm, laser top: 258.14 mm. Overall 530.68 × 359.80 mm, wheel centres 343.09 mm apart longitudinally, rails 400 mm long; compare manual 530.7 × 359.8, 343.1 and 400 mm. The 245 mm nominal height is to the rails. Simulation masses total 20.32 kg vs 40 kg product; no mass, motion or navigation data exported."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "BSD-3-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "BSD 3-Clause License"
+  },
+  "licence_file_excerpt": "BSD 3-Clause License\n\nCopyright (c) 2024, Elephant Robotics\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "wheel",
+    "components": 4
+   },
+   {
+    "part": "sensor",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Elephant Robotics’ static simulation with Mecanum wheels and a round LiDAR. The rails are about 244 mm high; the sensor raises the total to 258 mm. Camera and charging options vary. No arm or separate camera module is shown. Colours, lights, controls and ports are simplified. Simulation masses differ from the product."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.elephantrobotics.com/docs/myAGV_Pro_en/resources/2-ProductFeature/2.3/StructuralDrawing.png",
+   "page": "https://docs.elephantrobotics.com/docs/myAGV_Pro_en/2-ProductFeature/2.3-StructuralDrawing.html",
+   "note": "Structural drawing, including the small round unit above rail height; 530.7 × 359.8 × 244.2 to the rails."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://static.elephantrobotics.com/wp-content/uploads/2025/07/%E9%BA%A6%E8%BD%AE%E6%A0%87%E5%87%86%E8%A7%86%E8%A7%89-%E5%AF%BC%E8%88%AA%E7%89%88-en.png",
+   "page": "https://www.elephantrobotics.com/en/myagv-pro/",
+   "note": "Mecanum wheels, sensor and charging options; the example shows a different LiDAR and charging panel."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://static.elephantrobotics.com/wp-content/uploads/2026/09/02-myagv-pro-%E4%B8%93%E4%B8%9A%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA-1.png",
+   "page": "https://www.elephantrobotics.com/en/myagv-pro/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/7r5oRxGReTQ/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=7r5oRxGReTQ",
+   "note": "thumbnail of the video 'myAGV Pro | See How a 6-Axis Cobot and AGV Create an Intelligent Picking & Delivery Workfl' (Elephant Robotics, official channel); may show other robots, people or a mock-up"
+  }
+ ],
+ "measured": {
+  "height_m": 0.258,
+  "overall_extent_m": [
+   0.406,
+   0.551
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 6,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "6 nodes in GLB, 6 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1115 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.54, 0.56, 0.59, 1]; colours: one main colour per part as shown in the maker's photo for right_rear_wheel_link, right_front_wheel_link, left_front_wheel_link, left_rear_wheel_link, laser_link; motion: 4 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_rear_wheel_joint, right_front_wheel_joint, left_front_wheel_joint, left_rear_wheel_joint)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.258 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1141960 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "6 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.406 x 0.258 x 0.551 m vs manifest h 0.258"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=-0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219889 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "6 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "6/6 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.46 m from centre (size 0.55 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219889,
+   "verts": 109626,
+   "meshes": 6,
+   "bytes": 1141960,
+   "size": [
+    0.40555240213871,
+    0.25813766568899155,
+    0.5509170293807983
+   ],
+   "minY": -0.044899440419844346,
+   "gpuMB": 6.1
+  }
+ }
+}
