@@ -1,0 +1,462 @@
+{
+ "key": "new-york-university-ruka",
+ "model_version": "4805cd6ce9fa",
+ "gri_listing": {
+  "slug": "new-york-university-ruka",
+  "name": "RUKA",
+  "maker": "New York University",
+  "maker_website": null,
+  "family": null,
+  "category": "dexterous-hand",
+  "category_labels": {
+   "name_en": "Dexterous hands & grippers",
+   "name_zh": "灵巧手与夹爪"
+  },
+  "page": "https://globalrobotindex.com/en/robots/new-york-university-ruka",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "active_dof",
+   "value_num": 11,
+   "unit": "DoF",
+   "value_text": "11 DoF (11 actuators), according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2504.13165"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "USB-to-serial bridge, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2504.13165"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 15,
+   "unit": "DoF",
+   "value_text": "15 DoF, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2504.13165"
+  },
+  {
+   "field_key": "drive",
+   "value_text": "springs for extension, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2504.13165"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "DIP 120°, PIP 120°, finger MCP 140°, thumb IP120°, thumb MCP 90°, CMC 190°, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2504.13165"
+  },
+  {
+   "field_key": "material",
+   "value_text": "3D-printed PLA, TPU pads, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2504.13165"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 6,
+   "unit": "kg",
+   "value_text": "6 kg (strength test), according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2504.13165"
+  },
+  {
+   "field_key": "software",
+   "value_text": "open-source control code, MuJoCo model on GitHub, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2504.13165"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "12 V and 5 V dual-output power supply, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2504.13165"
+  }
+ ],
+ "asset": {
+  "variant_label": "RUKA – original five-finger hand",
+  "options_shown": [],
+  "source_repository": "https://github.com/ruka-hand/RUKA",
+  "commit": "fe4f60805e7415bbeda8e7d49ef6fc094d653c41",
+  "file_in_repository": "assets/xml/hand_assembly.xml",
+  "format": "mjcf",
+  "source_folder_url": "https://github.com/ruka-hand/RUKA/tree/fe4f60805e74/assets/xml",
+  "publisher_type": "lab",
+  "names_inside_file": {
+   "file": "hand_assembly.xml",
+   "name_attr": "Hand Assembly_URDF",
+   "links": [
+    "world_frame",
+    "Palm_Link",
+    "Index_MCP_Link",
+    "Index_DIP_Link",
+    "Index_PIP_Link",
+    "Middle_MCP_Link",
+    "Middle_DIP_Link",
+    "Middle_PIP_Link",
+    "Ring_MCP_Link",
+    "Ring_DIP_Link",
+    "Ring_PIP_Link",
+    "Pinky_MCP_Link",
+    "Pinky_DIP_Link",
+    "Pinky_PIP_Link",
+    "Thumb_MCP_Link",
+    "Thumb_DIP_Link",
+    "Thumb_PIP_Link"
+   ],
+   "joints": [
+    null,
+    "Palm_Joint",
+    "Index_MCP_Joint",
+    "Index_DIP_Joint",
+    "Index_PIP_Joint",
+    "Middle_MCP_Joint",
+    "Middle_DIP_Joint",
+    "Middle_PIP_Joint",
+    "Ring_MCP_Joint",
+    "Ring_DIP_Joint",
+    "Ring_PIP_Joint",
+    "Pinky_MCP_Joint",
+    "Pinky_DIP_Joint",
+    "Pinky_PIP_Joint",
+    "Thumb_CMC_Joint",
+    "Thumb_MCP_Joint",
+    "Thumb_IP_Joint"
+   ]
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.55, 0.57, 0.59, 1]",
+   "motion: 16 joints are excluded from animation by the package motion filter, which animates only the joints it matches (Palm_Joint, Index_MCP_Joint, Index_DIP_Joint, Index_PIP_Joint, Middle_MCP_Joint, Middle_DIP_Joint, ...)"
+  ],
+  "claims_to_verify": [
+   "The original NYU project at https://ruka-hand.github.io/ links ruka-hand/RUKA and paper 2504.13165. Source hand_assembly.xml uses 16 visual meshes: palm and three segments on each digit. The native open pose spans 180.3 × 81.7 × 217.4 mm including the spread thumb. Every finger segment has mesh vertices within 0.4 mm of its parent. No scale adjustment.",
+   "15 finger hinges (3 per digit). The simulation gives each a separate control. The actual 11 motors drive the three thumb axes and two groups per other finger because PIP and DIP are coupled (Fig. 3). Palm_Joint is an unactuated 0.01 mm simulation slide. It is not a wrist. File travel: MCP 2.44222 rad, both distal finger hinges 2.09, thumb 3.314/1.57/2.09, consistent with the paper’s 140°, 120°, 190°/90°/120°. No physical actuation or inertia inferred."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2025 ruka-hand\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "git_tree": "8f5b7eff0a1144f7d0c5ad8fe31b945890bfbd32",
+  "recursive_tree_entries": {
+   ".DS_Store": "100644 blob fbe7a9bbaf91f74fe79c106cb6270655af838934",
+   ".gitignore": "100644 blob 111a673edc2800abe28dd8f8f8b0a2310335ec01",
+   ".gitmodules": "100644 blob fdbd0131ceb71611e5a5b6bd71e8cac8da518c70",
+   "LICENSE": "100644 blob 02c4a041243f88b31aed3bc338d2e8f6f4189672",
+   "README.md": "100644 blob c81dca5cba28ba927fe5e3c3cbf90b03e752c98e",
+   "assets/.DS_Store": "100644 blob 5180c832c4dcb71d8a43576a0caf15e5118d247d",
+   "assets/architecture.png": "100644 blob e10173e2e3bb13cd86943c20f37a4ce26728784f",
+   "assets/calibration.gif": "100644 blob 15d3e8853e0a42b9a529aa13399a598de4a485e5",
+   "assets/human_eval.gif": "100644 blob 7882d47980b3dcd1e9208db439ea049f2dc60b3b",
+   "assets/robot_eval.gif": "100644 blob d77c89f801227c61d17b979b82cd1aa38a1bbb81",
+   "assets/ruka.gif": "100644 blob 9c5210fddd0751965e38f0e7d7cca4691de13139",
+   "assets/xml/.DS_Store": "100644 blob 32c2162fcf22151b6e7ecedcde3c2f60cacfe77f",
+   "assets/xml/hand_assembly.xml": "100644 blob 3fc827fb2941acc705e150bf5b23cc7c0c5e602a",
+   "assets/xml/hand_basic_scene.xml": "100644 blob 31ebb2a0300a1d0342c1657011446e166cb1fff0",
+   "assets/xml/hand_box_scene.xml": "100644 blob 48c2e08006ac11806b97c1094a46783bd548a3ef",
+   "assets/xml/meshes/Index_DIP.STL": "100644 blob 55df3642b804b8d3322baefe6e02e566e857b69d",
+   "assets/xml/meshes/Index_MCP.STL": "100644 blob 7695b39f85c2d0f87614733f83dcdb25e8af189e",
+   "assets/xml/meshes/Index_PIP.STL": "100644 blob 9677c909d95703c3b3e8d4974443390393142c7d",
+   "assets/xml/meshes/Middle_DIP.STL": "100644 blob ab8f1b857159448fc47d1a6a795e2c2d971f292c",
+   "assets/xml/meshes/Middle_MCP.STL": "100644 blob 1392433e0b4a83b4e56699cc71234b701b25f974",
+   "assets/xml/meshes/Middle_PIP.STL": "100644 blob 691bdfc5f4bbe9827f5ba56a258eeba634973c6a",
+   "assets/xml/meshes/Palm.STL": "100644 blob 84488225c3894619c45084dfceca619952ec2d4c",
+   "assets/xml/meshes/Pinky_DIP.STL": "100644 blob 353cd656589be25e75dde02a848bffbb6b1899f8",
+   "assets/xml/meshes/Pinky_MCP.STL": "100644 blob 958fbf454f2b03a78955ea1faaa5794e2b70add7",
+   "assets/xml/meshes/Pinky_PIP.STL": "100644 blob e884576389d8ab47dce3665b8d5f12ec5b126589",
+   "assets/xml/meshes/Ring_DIP.STL": "100644 blob e845bb91d84c0a8d5feb161101d99f768ee8a03f",
+   "assets/xml/meshes/Ring_MCP.STL": "100644 blob 5e5f3af077119d4b11f191c251d6a697341d9413",
+   "assets/xml/meshes/Ring_PIP.STL": "100644 blob bb1f5a04b13d9c7cd2ae2f9272cc4e056cd3b8b4",
+   "assets/xml/meshes/Thumb_DIP.STL": "100644 blob d07891c90b86397e5ab3a7b109f4e2cc074f7029",
+   "assets/xml/meshes/Thumb_MCP.STL": "100644 blob ffa1ea73971cb9b9c2e66fb389270c1121704368",
+   "assets/xml/meshes/Thumb_PIP.STL": "100644 blob 48400fbad821dce216c525613a99567f9045b3ea",
+   "assets/xml/meshes/dex_cube.obj": "100644 blob e42ebfc2125d4d865bd80e0bda3aaeccf43be573",
+   "assets/xml/meshes/leap_mount.obj": "100644 blob daf5c77c75426cf68c6aba976a43e69695f57400",
+   "assets/xml/reorientation_cube.xml": "100644 blob 0b308296225165e223699a135f320844517aa3bd",
+   "assets/xml/reorientation_cube_textures/dex_cube.png": "100644 blob 07cd177faad0c491d2b6f51a8cf86898f6ee1671",
+   "assets/xml/reorientation_cube_textures/fileback.png": "100644 blob 2ea8908e319172de37ad8af338e4cd0f9dbe490b",
+   "assets/xml/reorientation_cube_textures/filedown.png": "100644 blob 2eda67e1b12bc15088974eb168b89fa5a66ca356",
+   "assets/xml/reorientation_cube_textures/filefront.png": "100644 blob a5f054ef830a28251be2ea5c9599f2d4cb5d4782",
+   "assets/xml/reorientation_cube_textures/fileleft.png": "100644 blob 11b61fab6c3a56f943be8f0db329d29e5dd5b81e",
+   "assets/xml/reorientation_cube_textures/fileright.png": "100644 blob c07bba9a07701786324a23799032fde3eaf7bd81",
+   "assets/xml/reorientation_cube_textures/fileup.png": "100644 blob 5c4466396e3527a673218bed582f0eb8fd92a971",
+   "assets/xml/reorientation_cube_textures/grayback.png": "100644 blob 60433355fde5d8c265e6d4e436f7c82b1383b05b",
+   "assets/xml/reorientation_cube_textures/graydown.png": "100644 blob 7a7b8bc4a65932abe00c07dad8f33f8382bc9495",
+   "assets/xml/reorientation_cube_textures/grayfront.png": "100644 blob f80f4c6301a081150311f770a11d2da280fbbc94",
+   "assets/xml/reorientation_cube_textures/grayleft.png": "100644 blob 61497946767cb72ce2891395583869bd0ea829ed",
+   "assets/xml/reorientation_cube_textures/grayright.png": "100644 blob 597083af0e53ad0b5fb626adb0ef4384bf6518c4",
+   "assets/xml/reorientation_cube_textures/grayup.png": "100644 blob 2df953c3336c6bbaea7ce1562eddad38ca30bcff",
+   "calibrate_motors.py": "100644 blob cab3e8e40dff75f2390a944783f01ee5c4e4b768",
+   "collect_data.py": "100644 blob d162293d9616deb0d85084a3bc65118bd10621d4",
+   "configs/train_controller_left_index.yaml": "100644 blob 5e1fc74f9a5d36ce5f4de7292b110924802c61fd",
+   "configs/train_controller_right_thumb.yaml": "100644 blob 55eec4931e564805433af598ae626eec6b04b41e",
+   "download_data.sh": "100755 blob fd87a8207ca8bb1c0632a8347f44cf25be93d51c",
+   "environment.yml": "100644 blob 54a0c3a1ab4314dc2d56e8a7074370791708d672",
+   "examples/test_controllers.py": "100644 blob d176c2366ec2a16eb828a10499b835f323b8513b",
+   "requirements.txt": "100644 blob 8e7993c30e26d08356b10d572480f25c424c089c",
+   "ruka_hand/control/controller.py": "100644 blob cda354ab71e24b0570fdee704dc19cde5720ec41",
+   "ruka_hand/control/hand.py": "100644 blob a32fde5f97671f434fe218bdd88fc8021fa0b574",
+   "ruka_hand/control/operator.py": "100644 blob cae7b22ea476b9f02d6a6cdf66bf3451e7d684b3",
+   "ruka_hand/data_collection/recorder.py": "100644 blob d85bfb3f5ceaff62dfd923d6358ffffe6339ab1c",
+   "ruka_hand/data_collection/save_manus_data.py": "100644 blob 694cf3ad3e5dac3bb3a5365d587d41ffedf133d7",
+   "ruka_hand/data_collection/save_robot_data.py": "100644 blob 786fd33efadf7ef2b29f7ed7a577e0899952451e",
+   "ruka_hand/learning/dataloaders.py": "100644 blob 3cf2e2a1644e237354c97b2edfea792ed53a6d7a",
+   "ruka_hand/learning/dataset.py": "100644 blob a9607552f429fbac87b63a06c81343269abab2db",
+   "ruka_hand/learning/learner.py": "100644 blob b27767876c0ce518e515ae9fc13930357680e737",
+   "ruka_hand/learning/lstm_mlp_enc_dec.py": "100644 blob 3bc557f619eb07e5ba884b97cf97531e838a0f26",
+   "ruka_hand/learning/preprocessor.py": "100644 blob 1545ea6f14a33052afce4bdbb3588b7791082782",
+   "ruka_hand/teleoperation/manus_teleoperator.py": "100644 blob 9272a305931a6da8559bb362cd95e1c2044f1221",
+   "ruka_hand/teleoperation/oculus_teleoperator.py": "100644 blob b230206ace736f414b215710fd0955101c8a7aab",
+   "ruka_hand/utils/assets/controlTable.html": "100644 blob 09572e261d6053a7d1901a31d87c6fcbdbb52052",
+   "ruka_hand/utils/constants.py": "100644 blob d148a57cc7acbb40d50bbe6c317fc65cac4e5c5c",
+   "ruka_hand/utils/control_table/controlTable.html": "100644 blob 09572e261d6053a7d1901a31d87c6fcbdbb52052",
+   "ruka_hand/utils/control_table/control_table.py": "100644 blob 2425cb5b4a8df864d75b20258ce542e63e49edd8",
+   "ruka_hand/utils/control_table/extractControlTable.py": "100644 blob 2e803d1c6c27a01fc0771b7994041dffaf7a93af",
+   "ruka_hand/utils/data.py": "100644 blob e4a3f65c90d58da1811bcef788c151b5f1a68b5c",
+   "ruka_hand/utils/dynamixel_util.py": "100644 blob 061832ee6e2dc625085f7f11d6d46e850e04d7d2",
+   "ruka_hand/utils/extract_control_table.py": "100644 blob 19d8e18757d7c801f78c37e0efc381b8aed6059e",
+   "ruka_hand/utils/file_ops.py": "100644 blob fb1c11675bf4ee289a53ca0b16173b5b13a07e5b",
+   "ruka_hand/utils/initialize_learner.py": "100644 blob fb4f573aa0623ecc4cf284c3e905d9f63e96d18f",
+   "ruka_hand/utils/logger.py": "100644 blob a15cb6dfd632359ba98ada36088c2575d0342472",
+   "ruka_hand/utils/manus_streamer.py": "100644 blob ffdb73bb72d765e94c28f9e41cd1f47dfbd9bcb5",
+   "ruka_hand/utils/manus_visualizer.py": "100644 blob 94c664e844ae30a940c9d6de3cc9fdb995edfd30",
+   "ruka_hand/utils/models.py": "100644 blob f09095a51e38be78b09e62c355d60003c1558f05",
+   "ruka_hand/utils/timer.py": "100644 blob 3c00f529e558a6c2b31b03b7300d469888626a69",
+   "ruka_hand/utils/trajectory.py": "100644 blob ce4dc10c533c74faaa49456c4c69778de678017a",
+   "ruka_hand/utils/vectorops.py": "100644 blob 804cf0a8c9a2c5aea525c1d64f007553fee130fa",
+   "ruka_hand/utils/video_recorder.py": "100644 blob 6f15ac16181c13a5cf27a85536de18d1c506a48b",
+   "ruka_hand/utils/zmq.py": "100644 blob 5a548b64260395ffecc813654ca832490de4f358",
+   "scripts/calculate_dset_stats.py": "100644 blob 0fd5e5ea2e73d2896e14232afa288703d6935703",
+   "scripts/reset_motors.py": "100644 blob 678b44def3716f5511ab2c90830354b362b9f984",
+   "setup.py": "100644 blob b672dc7a1b0e67d9d96374993d67c3135e66bd83",
+   "submodules/Bidex_Manus_Teleop": "160000 commit 37473a4616c35b0e3b073d7729782d36e964a8d5",
+   "teleop.py": "100644 blob a1be10e3428c06566edc22e70cca18f9370bb687",
+   "train_controller.py": "100644 blob 513ef282026489dc40f32c349934b6d06878a39f"
+  }
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "palm",
+    "components": 1
+   },
+   {
+    "part": "fingers",
+    "components": 12
+   },
+   {
+    "part": "thumb",
+    "components": 3
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The original RUKA hand, shown open in grey. The physical hand uses 11 motors for 15 finger joints. The simulation controls these joints separately. It simplifies the finger pads and mounting details and leaves out tendons, springs, separate fasteners, the external motor housing and the arm. No motion or grasp strength is simulated here."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://arxiv.org/pdf/2504.13165#page=4",
+   "page": "https://arxiv.org/abs/2504.13165",
+   "note": "RUKA paper, Fig. 3: hand, joint layout and tendon routing."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://ruka-hand.github.io/static/images/strength_test.png",
+   "page": "https://ruka-hand.github.io/",
+   "note": "Physical RUKA in three strength tests, with pads, external drive and test equipment."
+  }
+ ],
+ "measured": {
+  "height_m": 0.223,
+  "overall_extent_m": [
+   0.167,
+   0.122
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 16,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "16 nodes in GLB, 16 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "295 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.55, 0.57, 0.59, 1]; motion: 16 joints are excluded from animation by the package motion filter, which animates only the joints it matches (Palm_Joint, Index_MCP_Joint, Index_DIP_Joint, Index_PIP_Joint, Middle_MCP_Joint, Middle_DIP_Joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.223 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "302280 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "16 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.167 x 0.223 x 0.122 m vs manifest h 0.223"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "54310 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "16 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "16/16 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.21 m from centre (size 0.22 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "1.5 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 54310,
+   "verts": 26939,
+   "meshes": 16,
+   "bytes": 302280,
+   "size": [
+    0.16736750304698944,
+    0.22318455576896667,
+    0.12209310382604599
+   ],
+   "minY": -0.014031246190446064,
+   "gpuMB": 1.5
+  }
+ }
+}

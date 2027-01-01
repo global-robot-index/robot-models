@@ -1,0 +1,120 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "65e24d885b11",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f843ae1ffeJryxXGyP2Ak6gW",
+ "started": "2027-01-01T09:01:41Z",
+ "seconds": 26,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.seedrobotics.com/rh8d-adult-robot-hand",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/urdf/rh8d_right.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/seedrobotics/RH8D_description/tree/2f3e3d3c8c9d/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://kb.seedrobotics.com/doku.php?id=start",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned repository describes the Seed Robotics RH8D, and rh8d_right.urdf names the robot rh8d. The maker identifies RH8D as its adult-size hand with 19 DoF and eight actuators; the repository describes the same joint and actuator class."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The right-hand URDF contains forearm, wrist and right-palm geometry and fingertip sensor meshes. The maker says fingertip tactile sensors are optional."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned package.xml identifies the geometry as derived from the MIT-licensed NICOL description and declares MIT; the repository LICENSE credits both Nicolas Frick and Seed Robotics. The supplied recursive tree lists no separate mesh licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence permits use, modification, publication, distribution and sale, subject to preserving its copyright and permission notices. The supplied package licence excerpt reproduces those notices."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The converted model measures approximately 340 × 154 × 97 mm including the forearm, but the supplied listing specs and opened maker product page do not provide comparable dimensions. The separately claimed native-pose measurements were not independently confirmed."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source contains 19 revolute joints with 11 mimic followers; its README describes eight actuator commands, consistent with the maker's 19 physical DoF and eight actuators. GRI reports zero animated joints and explicitly calls this a static view, without claiming animated articulation."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The URDF contains the displayed forearm, wrist, palm, finger and fingertip sensor geometry. GRI identifies sensors as optional, describes the links as simplified, disclaims internal drives and wiring, and says the static view does not reproduce tendon coupling or sensor operation."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/seedrobotics/RH8D_description/tree/2f3e3d3c8c9d/urdf",
+   "https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/README.md",
+   "https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/LICENSE",
+   "https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/package.xml",
+   "https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/urdf/rh8d_right.urdf",
+   "https://www.seedrobotics.com/rh8d-adult-robot-hand",
+   "https://kb.seedrobotics.com/doku.php?id=start"
+  ],
+  "summary": "The pinned asset matches the RH8D and carries a permissive MIT licence; its static presentation is disclosed, but dimensions could not be compared with a published specification."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned repository describes the Seed Robotics RH8D, and rh8d_right.urdf names the robot rh8d. The maker identifies RH8D as its adult-size hand with 19 DoF and eight actuators; the repository describes the same joint and actuator class.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The right-hand URDF contains forearm, wrist and right-palm geometry and fingertip sensor meshes. The maker says fingertip tactile sensors are optional.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned package.xml identifies the geometry as derived from the MIT-licensed NICOL description and declares MIT; the repository LICENSE credits both Nicolas Frick and Seed Robotics. The supplied recursive tree lists no separate mesh licence.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned MIT licence permits use, modification, publication, distribution and sale, subject to preserving its copyright and permission notices. The supplied package licence excerpt reproduces those notices.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The converted model measures approximately 340 × 154 × 97 mm including the forearm, but the supplied listing specs and opened maker product page do not provide comparable dimensions. The separately claimed native-pose measurements were not independently confirmed.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source contains 19 revolute joints with 11 mimic followers; its README describes eight actuator commands, consistent with the maker's 19 physical DoF and eight actuators. GRI reports zero animated joints and explicitly calls this a static view, without claiming animated articulation.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The URDF contains the displayed forearm, wrist, palm, finger and fingertip sensor geometry. GRI identifies sensors as optional, describes the links as simplified, disclaims internal drives and wiring, and says the static view does not reproduce tendon coupling or sensor operation.\"}},\"defects\":[],\"sources_checked\":[\"./facts.json\",\"https://github.com/seedrobotics/RH8D_description/tree/2f3e3d3c8c9d/urdf\",\"https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/README.md\",\"https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/LICENSE\",\"https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/package.xml\",\"https://raw.githubusercontent.com/seedrobotics/RH8D_description/2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0/urdf/rh8d_right.urdf\",\"https://www.seedrobotics.com/rh8d-adult-robot-hand\",\"https://kb.seedrobotics.com/doku.php?id=start\"],\"summary\":\"The pinned asset matches the RH8D and carries a permissive MIT licence; its static presentation is disclosed, but dimensions could not be compared with a published specification.\"}",
+ "sandbox": true,
+ "listing_sha": "a173de00222d",
+ "evidence_basis": "f98e3f6e980f"
+}

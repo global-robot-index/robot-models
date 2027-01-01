@@ -3660,6 +3660,89 @@ CATALOG.append(dict(
            '不可用于导航、净空或负载规划。')],
 ))
 
+CATALOG.append(dict(
+    gri='new-york-university-ruka', cat='dexterous-hand', variant='RUKA – original five-finger hand',
+    src='git:https://github.com/ruka-hand/RUKA@fe4f60805e7415bbeda8e7d49ef6fc094d653c41:assets/xml/hand_assembly.xml',
+    author='RUKA research team (NYU)', origin='lab', license='MIT', license_file='LICENSE',
+    review_source_tree=True,
+    opts=dict(upright=True, yaw_deg=210, motion=r'(?!)', colour=[.55, .57, .59, 1],
+              parts={r'^Palm': 'palm', r'^Thumb': 'thumb', r'^(Index|Middle|Ring|Pinky)': 'fingers'}),
+    ref_images=[
+        dict(page='https://arxiv.org/abs/2504.13165', pdf='https://arxiv.org/pdf/2504.13165',
+             pdf_page=3, pdf_full_page=True, note='RUKA paper, Fig. 3: hand, joint layout and tendon routing.'),
+        dict(url='https://ruka-hand.github.io/static/images/strength_test.png', page='https://ruka-hand.github.io/',
+             note='Physical RUKA in three strength tests, with pads, external drive and test equipment.')],
+    claims=[
+        'The original NYU project at https://ruka-hand.github.io/ links ruka-hand/RUKA and paper 2504.13165. '
+        'Source hand_assembly.xml uses 16 visual meshes: palm and three segments on each digit. '
+        'The native open pose spans 180.3 × 81.7 × 217.4 mm including the spread thumb. '
+        'Every finger segment has mesh vertices within 0.4 mm of its parent. No scale adjustment.',
+        '15 finger hinges (3 per digit). The simulation gives each a separate control. The actual 11 motors '
+        'drive the three thumb axes and two groups per other finger because PIP and DIP are coupled (Fig. 3). '
+        'Palm_Joint is an unactuated 0.01 mm simulation slide. It is not a wrist. '
+        'File travel: MCP 2.44222 rad, both distal finger hinges 2.09, thumb 3.314/1.57/2.09, '
+        'consistent with the paper’s 140°, 120°, 190°/90°/120°. No physical actuation or inertia inferred.',
+    ],
+    photo_resolution=[
+        dict(part='Tendon', kind='c', note='The simulation uses separate controls and has no rendered tendon routing or springs.'),
+        dict(part='Fingertip', kind='c', note='The hand file simplifies contact surfaces and omits separate coloured pads.'),
+        dict(part='Finger pads', kind='c', note='The physical pads have distinct coloured surfaces; the hand mesh represents them as integral grey contact areas.'),
+        dict(part='Wrist', kind='c', note='This file contains the hand only. The external actuator housing and arm are not included.'),
+        dict(part='External motor housing', kind='c', note='The external motor assembly belongs to the test rig and is not present in the hand file.'),
+    ],
+    limits=[dict(
+        en='The original RUKA hand, shown open in grey. The physical hand uses 11 motors for 15 finger joints. '
+           'The simulation controls these joints separately. It simplifies the finger pads and mounting details '
+           'and leaves out tendons, springs, separate fasteners, the external motor housing and the arm. '
+           'No motion or grasp strength is simulated here.',
+        zh='初代 RUKA 手，灰色张开展示。实物以 11 台电机驱动 15 个手指关节，仿真文件则分别控制这些关节。'
+           '文件简化了指垫与安装细节，未包含肌腱、弹簧、独立紧固件、外置电机箱和机械臂。此处不模拟运动或抓力。')],
+))
+
+CATALOG.append(dict(
+    gri='seed-robotics-rh8d', cat='dexterous-hand', variant='RH8D – right hand with wrist, forearm and optional fingertip sensors',
+    src='git:https://github.com/seedrobotics/RH8D_description@2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0:urdf/rh8d_right.urdf',
+    author='Seed Robotics and Nicolas Frick (NICOL)', origin='maker', license='MIT', license_file='LICENSE',
+    review_source_tree=True,
+    opts=dict(yaw_deg=35, motion=r'(?!)', colour=[.48, .50, .53, 1],
+              parts={r'^r_forearm': 'arm', r'^r_palm_axis': 'wrist', r'^r_palm': 'palm',
+                     r'^r_thumb': 'thumb', r'^r_(index|middle|ring|little)': 'fingers'}),
+    ref_images=[dict(
+        url='https://images.squarespace-cdn.com/content/v1/5db846da1bb60d0407fed0ac/1622569749748-CM8RJ7VQL408RQMRCGNI/RH8D_Mechanics.png',
+        page='https://www.seedrobotics.com/rh8d-adult-robot-hand',
+        note='RH8D illustrated mechanics: the three wrist axes, finger coupling and right-hand orientation.'),
+        dict(page='https://www.seedrobotics.com/rh8d-adult-robot-hand',
+             pdf='https://storage.seedrobotics.com/marketing_materials/2021brochures/SeedRobotics2021_RH8DAdultSizeDexterousRobotHand_web.pdf',
+             pdf_page=2, pdf_full_page=True, note='RH8D brochure, palm and actuator layout.')],
+    claims=[
+        'https://kb.seedrobotics.com/doku.php?id=start links the seedrobotics GitHub account. '
+        'The RH8D_description ROS package maintained at seedrobotics.com identifies Nicolas Frick’s '
+        'MIT-licensed NICOL description as the geometry source. Both the repository LICENSE (Seed Robotics '
+        'and Nicolas Frick) and package.xml say MIT. Only those public simulation assets are used. '
+        'No customer-only manufacturing CAD is used.',
+        '19 revolute joints: three at the wrist, four on the thumb and three on each finger. '
+        '11 mimic followers leave eight independently controlled axes: three wrist, two thumb, '
+        'index, middle and combined ring/little. The RH8D mechanics diagram corroborates the coupling.',
+        'Native neutral pose 147.76 × 99.66 × 340.31 mm including the forearm and outstretched thumb. '
+        'Simulation inertias sum to 1.259 kg, including repeated masses for different phalanges. '
+        'This is not the rated 620 g and is not exported.',
+    ],
+    photo_resolution=[
+        dict(part='Fingertip', kind='c', note='The simulator has simplified tips; pad colours and sensor details vary from the photo.'),
+        dict(part='Sensor', kind='c', note='Sensor meshes at the fingertips depict optional equipment in the ROS model, not standard equipment or sensing behaviour.'),
+        dict(part='Joint', kind='c', note='Small joint details and exposed fasteners are simplified in the simulation.'),
+        dict(part='Forearm', kind='c', note='The standalone simulation file simplifies fasteners and connectors on the forearm.'),
+        dict(part='Wiring', kind='c', note='Internal actuation and cable routing are not represented in the surface meshes.'),
+    ],
+    limits=[dict(
+        en='Right hand with wrist and forearm, shown in grey from Seed Robotics’ ROS simulation. '
+           'The fingertip sensors shown are optional. Their housings, pads, joints, fasteners and connectors are simplified. Internal drives and '
+           'wiring are not shown. The simulation mass differs from the specified 620 g. This static view '
+           'does not reproduce mass, tendon coupling or sensor operation.',
+        zh='采用 Seed Robotics 的 ROS 仿真文件，灰色静态展示右手、手腕和前臂。所示指尖传感器为选配件。传感器外壳、指垫、关节、紧固件及接口有所简化，'
+           '未显示内部驱动机构和线缆。仿真质量与标称的 620 克不同。此处不模拟质量、腱传动耦合或传感器功能。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

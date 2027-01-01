@@ -1,0 +1,492 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "new-york-university-ruka",
+ "robot": "new-york-university-ruka",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "RUKA – original five-finger hand",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 16,
+  "faces": 54310,
+  "bytes": 302280
+ },
+ "height_m": 0.223,
+ "size_m": [
+  0.167,
+  0.122,
+  0.223
+ ],
+ "faces": 54310,
+ "bytes": 302280,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "b2",
+   "name": "Palm_Link",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0227,
+    0.0727,
+    0.0051
+   ],
+   "faces": 27076
+  },
+  {
+   "node": "b3",
+   "name": "Index_MCP_Link",
+   "part": "fingers",
+   "parent": "b2",
+   "ex": [
+    0.0148,
+    0.0762,
+    -0.0149
+   ],
+   "c": [
+    -0.008,
+    0.1489,
+    -0.0099
+   ],
+   "faces": 894
+  },
+  {
+   "node": "b4",
+   "name": "Index_DIP_Link",
+   "part": "fingers",
+   "parent": "b3",
+   "ex": [
+    0.0086,
+    0.1253,
+    -0.0226
+   ],
+   "c": [
+    -0.0115,
+    0.1774,
+    -0.0143
+   ],
+   "faces": 936
+  },
+  {
+   "node": "b5",
+   "name": "Index_PIP_Link",
+   "part": "fingers",
+   "parent": "b4",
+   "ex": [
+    0.0021,
+    0.1742,
+    -0.0303
+   ],
+   "c": [
+    -0.0159,
+    0.2105,
+    -0.0195
+   ],
+   "faces": 2810
+  },
+  {
+   "node": "b6",
+   "name": "Middle_MCP_Link",
+   "part": "fingers",
+   "parent": "b2",
+   "ex": [
+    -0.0027,
+    0.0752,
+    0.0018
+   ],
+   "c": [
+    -0.0254,
+    0.1479,
+    0.0068
+   ],
+   "faces": 894
+  },
+  {
+   "node": "b7",
+   "name": "Middle_DIP_Link",
+   "part": "fingers",
+   "parent": "b6",
+   "ex": [
+    -0.0122,
+    0.1242,
+    -0.0006
+   ],
+   "c": [
+    -0.0307,
+    0.1755,
+    0.0055
+   ],
+   "faces": 936
+  },
+  {
+   "node": "b8",
+   "name": "Middle_PIP_Link",
+   "part": "fingers",
+   "parent": "b7",
+   "ex": [
+    -0.0217,
+    0.1733,
+    -0.003
+   ],
+   "c": [
+    -0.0368,
+    0.2066,
+    0.004
+   ],
+   "faces": 2810
+  },
+  {
+   "node": "b9",
+   "name": "Ring_MCP_Link",
+   "part": "fingers",
+   "parent": "b2",
+   "ex": [
+    -0.022,
+    0.0712,
+    0.0184
+   ],
+   "c": [
+    -0.0447,
+    0.1439,
+    0.0235
+   ],
+   "faces": 894
+  },
+  {
+   "node": "b10",
+   "name": "Ring_DIP_Link",
+   "part": "fingers",
+   "parent": "b9",
+   "ex": [
+    -0.0344,
+    0.1196,
+    0.0207
+   ],
+   "c": [
+    -0.0517,
+    0.1711,
+    0.0248
+   ],
+   "faces": 936
+  },
+  {
+   "node": "b11",
+   "name": "Ring_PIP_Link",
+   "part": "fingers",
+   "parent": "b10",
+   "ex": [
+    -0.0481,
+    0.1677,
+    0.0215
+   ],
+   "c": [
+    -0.0606,
+    0.2024,
+    0.0252
+   ],
+   "faces": 2810
+  },
+  {
+   "node": "b12",
+   "name": "Pinky_MCP_Link",
+   "part": "fingers",
+   "parent": "b2",
+   "ex": [
+    -0.0341,
+    0.0618,
+    0.0382
+   ],
+   "c": [
+    -0.0568,
+    0.1345,
+    0.0432
+   ],
+   "faces": 928
+  },
+  {
+   "node": "b13",
+   "name": "Pinky_DIP_Link",
+   "part": "fingers",
+   "parent": "b12",
+   "ex": [
+    -0.0458,
+    0.1097,
+    0.0467
+   ],
+   "c": [
+    -0.0628,
+    0.159,
+    0.0476
+   ],
+   "faces": 944
+  },
+  {
+   "node": "b14",
+   "name": "Pinky_PIP_Link",
+   "part": "fingers",
+   "parent": "b13",
+   "ex": [
+    -0.0586,
+    0.1574,
+    0.0539
+   ],
+   "c": [
+    -0.07,
+    0.1861,
+    0.0517
+   ],
+   "faces": 2870
+  },
+  {
+   "node": "b15",
+   "name": "Thumb_MCP_Link",
+   "part": "thumb",
+   "parent": "b2",
+   "ex": [
+    0.0469,
+    0.0052,
+    -0.0166
+   ],
+   "c": [
+    0.0235,
+    0.0778,
+    -0.0113
+   ],
+   "faces": 3298
+  },
+  {
+   "node": "b16",
+   "name": "Thumb_DIP_Link",
+   "part": "thumb",
+   "parent": "b15",
+   "ex": [
+    0.0852,
+    0.013,
+    -0.0478
+   ],
+   "c": [
+    0.0416,
+    0.0815,
+    -0.0261
+   ],
+   "faces": 2440
+  },
+  {
+   "node": "b17",
+   "name": "Thumb_PIP_Link",
+   "part": "thumb",
+   "parent": "b16",
+   "ex": [
+    0.1251,
+    0.0163,
+    -0.0776
+   ],
+   "c": [
+    0.0713,
+    0.0839,
+    -0.0483
+   ],
+   "faces": 2834
+  }
+ ],
+ "parts": [
+  {
+   "part": "palm",
+   "nodes": [
+    "b2"
+   ],
+   "anchor": [
+    -0.0227,
+    0.0727,
+    0.0051
+   ],
+   "fields": [
+    "grip_force_n",
+    "payload_kg",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "fingers",
+   "nodes": [
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9",
+    "b10",
+    "b11",
+    "b12",
+    "b13",
+    "b14"
+   ],
+   "anchor": [
+    -0.0307,
+    0.1755,
+    0.0055
+   ],
+   "fields": [
+    "dof",
+    "fingertip_force_n",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "thumb",
+   "nodes": [
+    "b15",
+    "b16",
+    "b17"
+   ],
+   "anchor": [
+    0.0416,
+    0.0815,
+    -0.0261
+   ],
+   "fields": [
+    "active_dof",
+    "fingertip_force_n"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "ruka-hand/RUKA / hand_assembly",
+ "source_url": "https://github.com/ruka-hand/RUKA/tree/fe4f60805e74/assets/xml",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/ruka-hand/RUKA",
+  "commit": "fe4f60805e7415bbeda8e7d49ef6fc094d653c41",
+  "file": "assets/xml/hand_assembly.xml",
+  "format": "mjcf",
+  "author": "RUKA research team (NYU)",
+  "origin": "lab",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T09:00:51Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.55, 0.57, 0.59, 1]",
+   "motion: 16 joints are excluded from animation by the package motion filter, which animates only the joints it matches (Palm_Joint, Index_MCP_Joint, Index_DIP_Joint, Index_PIP_Joint, Middle_MCP_Joint, Middle_DIP_Joint, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "The original RUKA hand, shown open in grey. The physical hand uses 11 motors for 15 finger joints. The simulation controls these joints separately. It simplifies the finger pads and mounting details and leaves out tendons, springs, separate fasteners, the external motor housing and the arm. No motion or grasp strength is simulated here.",
+   "zh": "初代 RUKA 手，灰色张开展示。实物以 11 台电机驱动 15 个手指关节，仿真文件则分别控制这些关节。文件简化了指垫与安装细节，未包含肌腱、弹簧、独立紧固件、外置电机箱和机械臂。此处不模拟运动或抓力。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Tendon",
+   "kind": "c",
+   "note": "The simulation uses separate controls and has no rendered tendon routing or springs."
+  },
+  {
+   "part": "Fingertip",
+   "kind": "c",
+   "note": "The hand file simplifies contact surfaces and omits separate coloured pads."
+  },
+  {
+   "part": "Finger pads",
+   "kind": "c",
+   "note": "The physical pads have distinct coloured surfaces; the hand mesh represents them as integral grey contact areas."
+  },
+  {
+   "part": "Wrist",
+   "kind": "c",
+   "note": "This file contains the hand only. The external actuator housing and arm are not included."
+  },
+  {
+   "part": "External motor housing",
+   "kind": "c",
+   "note": "The external motor assembly belongs to the test rig and is not present in the hand file."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "16 nodes in GLB, 16 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "295 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.55, 0.57, 0.59, 1]; motion: 16 joints are excluded from animation by the package motion filter, which animates only the joints it matches (Palm_Joint, Index_MCP_Joint, Index_DIP_Joint, Index_PIP_Joint, Middle_MCP_Joint, Middle_DIP_Joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.223 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "4805cd6ce9fa",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f84628fffea6JxfXSsOPfAHh",
+ "started": "2027-01-01T09:01:31Z",
+ "seconds": 31,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://arxiv.org/html/2504.13165",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://ruka-hand.github.io/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/ruka-hand/RUKA/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/ruka-hand/RUKA/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/assets/xml/hand_assembly.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/ruka-hand/RUKA/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/ruka-hand/RUKA/tree/fe4f60805e74/assets/xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/ruka-hand/RUKA/tree/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/assets/xml/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "preview-still.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The NYU RUKA project page links the source repository and describes a human-sized, five-finger hand. The repository identifies its MuJoCo XML files as RUKA simulation files, and the hand assembly contains the corresponding palm and five digits."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source assembly contains a palm and three mesh segments for each of five digits, consistent with 'RUKA – original five-finger hand'; no optional equipment is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root MIT licence. The XML references meshes in its own meshes directory, where no separate licence is listed; the supplied recursive tree shows no mesh exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notices. facts.json states that the source licence ships in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The shipped model measures approximately 223 × 167 × 122 mm. The paper describes a human-sized hand but gives no directly comparable numerical listing dimension. The claimed native mesh bounds and vertex clearances could not be independently verified from the opened sources."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The XML has 15 digit hinges with separate simulation actuators plus a tiny unactuated palm slide. The paper specifies 15 physical DoF and 11 actuators, with each non-thumb finger's PIP and DIP driven together. The static viewer is disclosed as simulating no motion."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The XML's 16 hand meshes match the stated palm, finger and thumb groups. The visitor limitation discloses omitted hardware and the difference between simulation controls and physical motors; the enabled modes do not claim articulation."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "preview-still.png",
+   "refs/01-maker.jpg",
+   "refs/02-maker.jpg",
+   "https://github.com/ruka-hand/RUKA/tree/fe4f60805e74/assets/xml",
+   "https://github.com/ruka-hand/RUKA/tree/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/assets/xml/meshes",
+   "https://raw.githubusercontent.com/ruka-hand/RUKA/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/assets/xml/hand_assembly.xml",
+   "https://raw.githubusercontent.com/ruka-hand/RUKA/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/LICENSE",
+   "https://raw.githubusercontent.com/ruka-hand/RUKA/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/README.md",
+   "https://ruka-hand.github.io/",
+   "https://arxiv.org/html/2504.13165"
+  ],
+  "summary": "The asset and licence match NYU's RUKA hand, with static presentation appropriately disclosed; dimensions remain unverified against a comparable published specification."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The NYU RUKA project page links the source repository and describes a human-sized, five-finger hand. The repository identifies its MuJoCo XML files as RUKA simulation files, and the hand assembly contains the corresponding palm and five digits.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The source assembly contains a palm and three mesh segments for each of five digits, consistent with 'RUKA – original five-finger hand'; no optional equipment is claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository has a root MIT licence. The XML references meshes in its own meshes directory, where no separate licence is listed; the supplied recursive tree shows no mesh exclusion.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned MIT licence permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notices. facts.json states that the source licence ships in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The shipped model measures approximately 223 × 167 × 122 mm. The paper describes a human-sized hand but gives no directly comparable numerical listing dimension. The claimed native mesh bounds and vertex clearances could not be independently verified from the opened sources.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The XML has 15 digit hinges with separate simulation actuators plus a tiny unactuated palm slide. The paper specifies 15 physical DoF and 11 actuators, with each non-thumb finger's PIP and DIP driven together. The static viewer is disclosed as simulating no motion.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The XML's 16 hand meshes match the stated palm, finger and thumb groups. The visitor limitation discloses omitted hardware and the difference between simulation controls and physical motors; the enabled modes do not claim articulation.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"preview-still.png\",\n    \"refs/01-maker.jpg\",\n    \"refs/02-maker.jpg\",\n    \"https://github.com/ruka-hand/RUKA/tree/fe4f60805e74/assets/xml\",\n    \"https://github.com/ruka-hand/RUKA/tree/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/assets/xml/meshes\",\n    \"https://raw.githubusercontent.com/ruka-hand/RUKA/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/assets/xml/hand_assembly.xml\",\n    \"https://raw.githubusercontent.com/ruka-hand/RUKA/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/LICENSE\",\n    \"https://raw.githubusercontent.com/ruka-hand/RUKA/fe4f60805e7415bbeda8e7d49ef6fc094d653c41/README.md\",\n    \"https://ruka-hand.github.io/\",\n    \"https://arxiv.org/html/2504.13165\"\n  ],\n  \"summary\": \"The asset and licence match NYU's RUKA hand, with static presentation appropriately disclosed; dimensions remain unverified against a comparable published specification.\"\n}",
+ "sandbox": true,
+ "listing_sha": "567878511960",
+ "evidence_basis": "99f19cba73d2"
+}

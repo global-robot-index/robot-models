@@ -1,0 +1,661 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "seed-robotics-rh8d",
+ "robot": "seed-robotics-rh8d",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "RH8D – right hand with wrist, forearm and optional fingertip sensors",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 24,
+  "faces": 220000,
+  "bytes": 1021632
+ },
+ "height_m": 0.34,
+ "size_m": [
+  0.154,
+  0.097,
+  0.34
+ ],
+ "faces": 220000,
+ "bytes": 1021632,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "r_forearm",
+   "part": "arm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0285,
+    0.0988,
+    -0.0026
+   ],
+   "faces": 15604
+  },
+  {
+   "node": "n1",
+   "name": "r_palm_axis",
+   "part": "wrist",
+   "parent": "n0",
+   "ex": [
+    0.0012,
+    0.0798,
+    0.0013
+   ],
+   "c": [
+    -0.0274,
+    0.1786,
+    -0.0013
+   ],
+   "faces": 968
+  },
+  {
+   "node": "n2",
+   "name": "r_palm",
+   "part": "palm",
+   "parent": "n1",
+   "ex": [
+    0.0015,
+    0.1384,
+    0.0003
+   ],
+   "c": [
+    -0.027,
+    0.2372,
+    -0.0023
+   ],
+   "faces": 60554
+  },
+  {
+   "node": "n3",
+   "name": "r_thumb_base",
+   "part": "thumb",
+   "parent": "n2",
+   "ex": [
+    0.0421,
+    0.1113,
+    -0.0107
+   ],
+   "c": [
+    0.0124,
+    0.2108,
+    -0.0129
+   ],
+   "faces": 316
+  },
+  {
+   "node": "n4",
+   "name": "r_thumb_proximal",
+   "part": "thumb",
+   "parent": "n3",
+   "ex": [
+    0.0581,
+    0.1568,
+    0.0024
+   ],
+   "c": [
+    0.0238,
+    0.2141,
+    -0.0116
+   ],
+   "faces": 980
+  },
+  {
+   "node": "n5",
+   "name": "r_thumb_medial",
+   "part": "thumb",
+   "parent": "n4",
+   "ex": [
+    0.1068,
+    0.1677,
+    0.0063
+   ],
+   "c": [
+    0.0448,
+    0.2188,
+    -0.0099
+   ],
+   "faces": 980
+  },
+  {
+   "node": "n6",
+   "name": "r_thumb_distal",
+   "part": "thumb",
+   "parent": "n5",
+   "ex": [
+    0.1541,
+    0.1835,
+    0.0092
+   ],
+   "c": [
+    0.0668,
+    0.2262,
+    -0.0086
+   ],
+   "faces": 35480
+  },
+  {
+   "node": "n7",
+   "name": "r_thumb_fingertip",
+   "part": "thumb",
+   "parent": "n6",
+   "ex": [
+    0.1923,
+    0.2144,
+    0.0185
+   ],
+   "c": [
+    0.068,
+    0.2325,
+    -0.0059
+   ],
+   "faces": 3634
+  },
+  {
+   "node": "n8",
+   "name": "r_index_proximal",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    0.0364,
+    0.1781,
+    -0.0139
+   ],
+   "c": [
+    0.0078,
+    0.2769,
+    -0.0165
+   ],
+   "faces": 866
+  },
+  {
+   "node": "n9",
+   "name": "r_index_medial",
+   "part": "fingers",
+   "parent": "n8",
+   "ex": [
+    0.0457,
+    0.2268,
+    -0.0077
+   ],
+   "c": [
+    0.0127,
+    0.3021,
+    -0.0133
+   ],
+   "faces": 866
+  },
+  {
+   "node": "n10",
+   "name": "r_index_distal",
+   "part": "fingers",
+   "parent": "n9",
+   "ex": [
+    0.0539,
+    0.2755,
+    0.0002
+   ],
+   "c": [
+    0.0172,
+    0.3288,
+    -0.009
+   ],
+   "faces": 35480
+  },
+  {
+   "node": "n11",
+   "name": "r_index_fingertip",
+   "part": "fingers",
+   "parent": "n10",
+   "ex": [
+    0.0703,
+    0.3171,
+    0.0225
+   ],
+   "c": [
+    0.0211,
+    0.3307,
+    -0.0035
+   ],
+   "faces": 3634
+  },
+  {
+   "node": "n12",
+   "name": "r_middle_proximal",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    0.0156,
+    0.1863,
+    -0.0021
+   ],
+   "c": [
+    -0.0149,
+    0.2785,
+    -0.0043
+   ],
+   "faces": 866
+  },
+  {
+   "node": "n13",
+   "name": "r_middle_medial",
+   "part": "fingers",
+   "parent": "n12",
+   "ex": [
+    0.0225,
+    0.2352,
+    0.006
+   ],
+   "c": [
+    -0.0113,
+    0.3038,
+    -0.0001
+   ],
+   "faces": 866
+  },
+  {
+   "node": "n14",
+   "name": "r_middle_distal",
+   "part": "fingers",
+   "parent": "n13",
+   "ex": [
+    0.0284,
+    0.2838,
+    0.0159
+   ],
+   "c": [
+    -0.0081,
+    0.3304,
+    0.0053
+   ],
+   "faces": 35480
+  },
+  {
+   "node": "n15",
+   "name": "r_middle_fingertip",
+   "part": "fingers",
+   "parent": "n14",
+   "ex": [
+    0.0444,
+    0.3252,
+    0.039
+   ],
+   "c": [
+    -0.0038,
+    0.3323,
+    0.0104
+   ],
+   "faces": 3634
+  },
+  {
+   "node": "n16",
+   "name": "r_ring_proximal",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    -0.009,
+    0.185,
+    0.0149
+   ],
+   "c": [
+    -0.0361,
+    0.2775,
+    0.0103
+   ],
+   "faces": 866
+  },
+  {
+   "node": "n17",
+   "name": "r_ring_medial",
+   "part": "fingers",
+   "parent": "n16",
+   "ex": [
+    -0.0056,
+    0.2339,
+    0.0251
+   ],
+   "c": [
+    -0.0343,
+    0.3028,
+    0.0156
+   ],
+   "faces": 866
+  },
+  {
+   "node": "n18",
+   "name": "r_ring_distal",
+   "part": "fingers",
+   "parent": "n17",
+   "ex": [
+    -0.0029,
+    0.2823,
+    0.0371
+   ],
+   "c": [
+    -0.0329,
+    0.3293,
+    0.0222
+   ],
+   "faces": 35480
+  },
+  {
+   "node": "n19",
+   "name": "r_ring_fingertip",
+   "part": "fingers",
+   "parent": "n18",
+   "ex": [
+    0.0114,
+    0.3238,
+    0.0611
+   ],
+   "c": [
+    -0.0283,
+    0.3313,
+    0.027
+   ],
+   "faces": 3634
+  },
+  {
+   "node": "n20",
+   "name": "r_little_proximal",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    -0.0272,
+    0.1699,
+    0.0291
+   ],
+   "c": [
+    -0.0558,
+    0.2687,
+    0.0266
+   ],
+   "faces": 866
+  },
+  {
+   "node": "n21",
+   "name": "r_little_medial",
+   "part": "fingers",
+   "parent": "n20",
+   "ex": [
+    -0.0271,
+    0.2183,
+    0.0415
+   ],
+   "c": [
+    -0.0557,
+    0.2938,
+    0.0329
+   ],
+   "faces": 866
+  },
+  {
+   "node": "n22",
+   "name": "r_little_distal",
+   "part": "fingers",
+   "parent": "n21",
+   "ex": [
+    -0.0274,
+    0.2663,
+    0.0557
+   ],
+   "c": [
+    -0.0559,
+    0.32,
+    0.0407
+   ],
+   "faces": 35480
+  },
+  {
+   "node": "n23",
+   "name": "r_little_fingertip",
+   "part": "fingers",
+   "parent": "n22",
+   "ex": [
+    -0.0144,
+    0.3079,
+    0.0801
+   ],
+   "c": [
+    -0.051,
+    0.3223,
+    0.0452
+   ],
+   "faces": 3634
+  }
+ ],
+ "parts": [
+  {
+   "part": "arm",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0285,
+    0.0988,
+    -0.0026
+   ],
+   "fields": []
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n1"
+   ],
+   "anchor": [
+    -0.0274,
+    0.1786,
+    -0.0013
+   ],
+   "fields": [
+    "drive",
+    "weight_kg"
+   ]
+  },
+  {
+   "part": "palm",
+   "nodes": [
+    "n2"
+   ],
+   "anchor": [
+    -0.027,
+    0.2372,
+    -0.0023
+   ],
+   "fields": [
+    "grip_force_n",
+    "payload_kg",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "thumb",
+   "nodes": [
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7"
+   ],
+   "anchor": [
+    0.0448,
+    0.2188,
+    -0.0099
+   ],
+   "fields": [
+    "active_dof",
+    "fingertip_force_n"
+   ]
+  },
+  {
+   "part": "fingers",
+   "nodes": [
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15",
+    "n16",
+    "n17",
+    "n18",
+    "n19",
+    "n20",
+    "n21",
+    "n22",
+    "n23"
+   ],
+   "anchor": [
+    -0.0343,
+    0.3028,
+    0.0156
+   ],
+   "fields": [
+    "dof",
+    "fingertip_force_n",
+    "tactile_sensing"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "seedrobotics/RH8D_description / rh8d_right",
+ "source_url": "https://github.com/seedrobotics/RH8D_description/tree/2f3e3d3c8c9d/urdf",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/seedrobotics/RH8D_description",
+  "commit": "2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0",
+  "file": "urdf/rh8d_right.urdf",
+  "format": "urdf",
+  "author": "Seed Robotics and Nicolas Frick (NICOL)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T09:00:57Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.48, 0.5, 0.53, 1]",
+   "motion: 19 joints are excluded from animation by the package motion filter, which animates only the joints it matches (r_wrist_rotation_joint, r_wrist_adduction_joint, r_wrist_flexion_joint, r_thumb_abduction_joint, r_thumb_proximal_joint, r_thumb_medial_joint, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Right hand with wrist and forearm, shown in grey from Seed Robotics’ ROS simulation. The fingertip sensors shown are optional. Their housings, pads, joints, fasteners and connectors are simplified. Internal drives and wiring are not shown. The simulation mass differs from the specified 620 g. This static view does not reproduce mass, tendon coupling or sensor operation.",
+   "zh": "采用 Seed Robotics 的 ROS 仿真文件，灰色静态展示右手、手腕和前臂。所示指尖传感器为选配件。传感器外壳、指垫、关节、紧固件及接口有所简化，未显示内部驱动机构和线缆。仿真质量与标称的 620 克不同。此处不模拟质量、腱传动耦合或传感器功能。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Fingertip",
+   "kind": "c",
+   "note": "The simulator has simplified tips; pad colours and sensor details vary from the photo."
+  },
+  {
+   "part": "Sensor",
+   "kind": "c",
+   "note": "Sensor meshes at the fingertips depict optional equipment in the ROS model, not standard equipment or sensing behaviour."
+  },
+  {
+   "part": "Joint",
+   "kind": "c",
+   "note": "Small joint details and exposed fasteners are simplified in the simulation."
+  },
+  {
+   "part": "Forearm",
+   "kind": "c",
+   "note": "The standalone simulation file simplifies fasteners and connectors on the forearm."
+  },
+  {
+   "part": "Wiring",
+   "kind": "c",
+   "note": "Internal actuation and cable routing are not represented in the surface meshes."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "24 nodes in GLB, 24 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "997 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.48, 0.5, 0.53, 1]; motion: 19 joints are excluded from animation by the package motion filter, which animates only the joints it matches (r_wrist_rotation_joint, r_wrist_adduction_joint, r_wrist_flexion_joint, r_thumb_abduction_joint, r_thumb_proximal_joint, r_thumb_medial_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.34 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

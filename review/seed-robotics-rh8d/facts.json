@@ -1,0 +1,490 @@
+{
+ "key": "seed-robotics-rh8d",
+ "model_version": "65e24d885b11",
+ "gri_listing": {
+  "slug": "seed-robotics-rh8d",
+  "name": "RH8D",
+  "maker": "Seed Robotics",
+  "maker_website": null,
+  "family": null,
+  "category": "dexterous-hand",
+  "category_labels": {
+   "name_en": "Dexterous hands & grippers",
+   "name_zh": "灵巧手与夹爪"
+  },
+  "page": "https://globalrobotindex.com/en/robots/seed-robotics-rh8d",
+  "photo_source_page": "https://www.seedrobotics.com/ordering"
+ },
+ "gri_specs": [
+  {
+   "field_key": "active_dof",
+   "value_num": 8,
+   "unit": "DoF",
+   "value_text": "8 DoF (8 smart actuators, including wrist)",
+   "confirmed_twice_on": "https://www.seedrobotics.com/rh8d-adult-robot-hand"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "UART over RS485, TTL, USB, Bluetooth (optional)",
+   "confirmed_twice_on": "https://www.seedrobotics.com/rh8d-adult-robot-hand"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 19,
+   "unit": "DoF",
+   "value_text": "19 DoF (including thumb and wrist)",
+   "confirmed_twice_on": "https://www.seedrobotics.com/rh8d-adult-robot-hand"
+  },
+  {
+   "field_key": "drive",
+   "value_text": "tendon, underactuated",
+   "confirmed_twice_on": "https://www.seedrobotics.com/rh8d-adult-robot-hand"
+  },
+  {
+   "field_key": "finger_count",
+   "value_num": 5,
+   "unit": "fingers",
+   "value_text": "5 fingers",
+   "confirmed_twice_on": "http://kb.seedrobotics.com/doku.php?id=rh8d:dynamixelidsandcommsettings"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "wrist rotation about 180° (90° left and right)",
+   "confirmed_twice_on": "http://kb.seedrobotics.com/doku.php?id=rh8d:unpacking_mechanical_assembly"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 1,
+   "unit": "kg",
+   "value_text": "1 kg (3D space; vertical pull 2.50 kg)",
+   "confirmed_twice_on": "https://www.seedrobotics.com/rh8d-adult-robot-hand"
+  },
+  {
+   "field_key": "software",
+   "value_text": "open source ROS package, Python (PyPot), URDF models, Dynamixel Protocol 1.0 and 2.0",
+   "confirmed_twice_on": "https://www.seedrobotics.com/rh8d-adult-robot-hand"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "9 V to 24 V",
+   "confirmed_twice_on": "https://www.seedrobotics.com/rh8d-adult-robot-hand"
+  },
+  {
+   "field_key": "tactile_sensing",
+   "value_text": "optional FTS-3 (3-axis) or FTS-1 (1-axis) pressure sensors (optional)",
+   "confirmed_twice_on": "https://www.seedrobotics.com/rh8d-adult-robot-hand"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 0.62,
+   "unit": "kg",
+   "value_text": "0.62 kg (all actuators included)",
+   "confirmed_twice_on": "https://www.seedrobotics.com/rh8d-adult-robot-hand"
+  }
+ ],
+ "asset": {
+  "variant_label": "RH8D – right hand with wrist, forearm and optional fingertip sensors",
+  "options_shown": [],
+  "source_repository": "https://github.com/seedrobotics/RH8D_description",
+  "commit": "2f3e3d3c8c9d5a2d313ea39f0bcf763e92bdd7c0",
+  "file_in_repository": "urdf/rh8d_right.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/seedrobotics/RH8D_description/tree/2f3e3d3c8c9d/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "rh8d_right.urdf",
+   "name_attr": "rh8d",
+   "links": [
+    "base_link",
+    "r_forearm",
+    "r_palm_axis",
+    "r_palm",
+    "r_tool0",
+    "r_palm_ir",
+    "r_thumb_base",
+    "r_thumb_proximal",
+    "r_thumb_medial",
+    "r_thumb_distal",
+    "r_thumb_fingertip",
+    "r_index_proximal",
+    "r_index_medial",
+    "r_index_distal",
+    "r_index_fingertip",
+    "r_middle_proximal",
+    "r_middle_medial",
+    "r_middle_distal",
+    "r_middle_fingertip",
+    "r_ring_proximal",
+    "r_ring_medial",
+    "r_ring_distal",
+    "r_ring_fingertip",
+    "r_little_proximal",
+    "r_little_medial",
+    "r_little_distal",
+    "r_little_fingertip"
+   ],
+   "joints": [
+    "r_wrist_rotation_joint (revolute)",
+    "r_wrist_adduction_joint (revolute)",
+    "r_wrist_flexion_joint (revolute)",
+    "r_tool0_joint (fixed)",
+    "r_palm_ir_joint (fixed)",
+    "r_thumb_abduction_joint (revolute)",
+    "r_thumb_proximal_joint (revolute)",
+    "r_thumb_medial_joint (revolute)",
+    "r_thumb_distal_joint (revolute)",
+    "r_thumb_fingertip_joint (fixed)",
+    "r_index_proximal_joint (revolute)",
+    "r_index_medial_joint (revolute)",
+    "r_index_distal_joint (revolute)",
+    "r_index_fingertip_joint (fixed)",
+    "r_middle_proximal_joint (revolute)",
+    "r_middle_medial_joint (revolute)",
+    "r_middle_distal_joint (revolute)",
+    "r_middle_fingertip_joint (fixed)",
+    "r_ring_proximal_joint (revolute)",
+    "r_ring_medial_joint (revolute)",
+    "r_ring_distal_joint (revolute)",
+    "r_ring_fingertip_joint (fixed)",
+    "r_little_proximal_joint (revolute)",
+    "r_little_medial_joint (revolute)",
+    "r_little_distal_joint (revolute)",
+    "r_little_fingertip_joint (fixed)"
+   ]
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.48, 0.5, 0.53, 1]",
+   "motion: 19 joints are excluded from animation by the package motion filter, which animates only the joints it matches (r_wrist_rotation_joint, r_wrist_adduction_joint, r_wrist_flexion_joint, r_thumb_abduction_joint, r_thumb_proximal_joint, r_thumb_medial_joint, ...)"
+  ],
+  "claims_to_verify": [
+   "https://kb.seedrobotics.com/doku.php?id=start links the seedrobotics GitHub account. The RH8D_description ROS package maintained at seedrobotics.com identifies Nicolas Frick’s MIT-licensed NICOL description as the geometry source. Both the repository LICENSE (Seed Robotics and Nicolas Frick) and package.xml say MIT. Only those public simulation assets are used. No customer-only manufacturing CAD is used.",
+   "19 revolute joints: three at the wrist, four on the thumb and three on each finger. 11 mimic followers leave eight independently controlled axes: three wrist, two thumb, index, middle and combined ring/little. The RH8D mechanics diagram corroborates the coupling.",
+   "Native neutral pose 147.76 × 99.66 × 340.31 mm including the forearm and outstretched thumb. Simulation inertias sum to 1.259 kg, including repeated masses for different phalanges. This is not the rated 620 g and is not exported."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2020-2024 Nicolas Frick (original NICOL robot description)\nCopyright (c) 2026 Seed Robotics\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "git_tree": "aa590696568434f4c508ca7730491c5dc2794891",
+  "recursive_tree_entries": {
+   ".gitignore": "100644 blob 48b69d440c64d4eb1b2d48aa18457fd3aca86c89",
+   "CMakeLists.txt": "100644 blob 6d94a2478a0aa90292f2c6ca40e30f3d32da082e",
+   "LICENSE": "100644 blob 6aa7d6c146bc940bbf387a94cbf0a4d5b00d6fd8",
+   "README.md": "100644 blob 33993181d575ec36792ae555fa88a80d37dcacbd",
+   "config/gz_bridge_left.yaml": "100644 blob bfb49299809387b79264161c07ce1db8e8c44706",
+   "config/gz_bridge_right.yaml": "100644 blob 44854598f94391f770104c710e8405714c986c81",
+   "config/rh8d_controllers_left.yaml": "100644 blob cbb13be767c58855384756526cb1712dc2220dc4",
+   "config/rh8d_controllers_left_independent.yaml": "100644 blob 1ddc6af9c4e4115413f6535fc36e01c70741699c",
+   "config/rh8d_controllers_right.yaml": "100644 blob 182bd5af1d35496756a5f851321d1656ad91fef0",
+   "config/rh8d_controllers_right_independent.yaml": "100644 blob c1871cfd53b7fdcf22cee1f2848c5f7a9186c961",
+   "launch/display.launch.py": "100644 blob d41ace03e3026f88445f465848ebe4db3e068a86",
+   "launch/gazebo.launch.py": "100644 blob 9bd546b82a237c6018ae3f0e523d7b852d9f2604",
+   "meshes/flat_tip_refac.stl": "100644 blob 070f28f9f27f69c9914f0797ccc759e052640cfd",
+   "meshes/forearm.stl": "100644 blob 133281bfd66b02d2df6e33ca70fd356bb03d1b73",
+   "meshes/forearm_collision.stl": "100644 blob 5c798af2c3472b79d4d6fa52fae50557ab638662",
+   "meshes/forearm_refac.stl": "100644 blob 30facd05c7596f37e6fd69d2d7561bc655b00d38",
+   "meshes/high_res/left_palm_refac.stl": "100644 blob 0a8690b31704da368191837bb4312b09d876f2cf",
+   "meshes/high_res/optoforce_sensor_refac.stl": "100644 blob 018925f47b0c5b12b59a370753d7185f93b580c9",
+   "meshes/high_res/optoforce_tip_refac.stl": "100644 blob 5414a125c391963f60433e071296c6491be727d2",
+   "meshes/high_res/right_palm_refac.stl": "100644 blob 7421644032460049b5f12611436775c1fbe173ba",
+   "meshes/high_res/sensor_refac.stl": "100644 blob a99cae1007c8bbb1515246542fc1ee008122947f",
+   "meshes/high_res/tip_refac.stl": "100644 blob bf05c5fc455db156f0159a6ef9866284fae3c010",
+   "meshes/left_palm_collision.stl": "100644 blob 74ec9a4f0fbdb253a7752e7e2400d5820ac26a91",
+   "meshes/left_palm_refac.stl": "100644 blob 0ee1accf365e02ed0079b7944a52e3f7f35ed765",
+   "meshes/optoforce_sensor_refac.stl": "100644 blob 2044bcb8dbbd3176bd8652a593a06c3e098c9b02",
+   "meshes/optoforce_tip_refac.stl": "100644 blob b4a7b9e269ed3e49946867b724d49d01af2a1315",
+   "meshes/palm_axis_refac.stl": "100644 blob d1b59cd1ab01f75ba21b4ce0f05c78d3185a0636",
+   "meshes/phalanx_refac.stl": "100644 blob f8e30641d3743e29f2e6924fba18f21284c316f0",
+   "meshes/right_palm_collision.stl": "100644 blob 32975fc84966ebff685dc6d257973900deae6e5b",
+   "meshes/right_palm_refac.stl": "100644 blob d8e67076ea146b0e86a0f4db1216a8c0a03ce853",
+   "meshes/sensor_refac.stl": "100644 blob 7377ff99439676b3b0c84edcb0606ec87bd8a796",
+   "meshes/thumb_base_refac.stl": "100644 blob ab54a2f705f5ff4dd424aebacad3ce9824b9979f",
+   "meshes/thumb_phalanx_col.stl": "100644 blob a2b9fa060f890607806dcc8c3cd86bedc8cb8131",
+   "meshes/thumb_phalanx_refac.stl": "100644 blob e6f05d6581f91cb180b2d030bdf0b41bca8e55a6",
+   "meshes/tip_refac.stl": "100644 blob 5fda580b80557a5d8bfd0ebd84f23df0938274f0",
+   "meshes/tip_refac_cmplt.stl": "100644 blob 03a6bb30bfde57d09ad4d1badb401e16a158834a",
+   "package.xml": "100644 blob 1b9d5d328abe68c7d4b81bbf92dad022a450d185",
+   "rviz/rh8d.rviz": "100644 blob 91aa81a31c365de363f0976107b705018de3e8c1",
+   "scripts/joint_gui_to_trajectory.py": "100755 blob 47bb64a6ab27012d849bb3d651e0da5f9da758ae",
+   "scripts/palm_ir_adapter.py": "100755 blob 368f532d4f7b31bc0cdc963f59ce7263dec66504",
+   "scripts/rh8d_coupling_node.py": "100755 blob f13ae5ed20e53e3b0c4fb78c5d368b78c9c00e80",
+   "test/validate_urdf.sh": "100755 blob cd5e48df889fa74139b9822fc3354410f180db7d",
+   "urdf/rh8d.gazebo.xacro": "100644 blob 4b8baa8e0502565e2d00ee1f25c4ca9ad223a37a",
+   "urdf/rh8d.ros2_control.xacro": "100644 blob fdd50f56b42f45598bb7d0a1f612787b184ff4bb",
+   "urdf/rh8d.urdf.xacro": "100644 blob 408418a6d62ab5e8aad37669eaf8ac211ffcedcf",
+   "urdf/rh8d_finger.xacro": "100644 blob 415199aa7ec2d599a6f5b99c8d2069e70c5bc89b",
+   "urdf/rh8d_left.urdf": "100644 blob e9afb33975bcda3dcfb0cad453da0db2f9fd5482",
+   "urdf/rh8d_macro.xacro": "100644 blob cf8bb83ce4e9864e61ccaa64741c755b5febea74",
+   "urdf/rh8d_materials.xacro": "100644 blob 0dc406efe015025220aa7d0c8804c884b4903af7",
+   "urdf/rh8d_right.urdf": "100644 blob 77e403878e07592b4f4f44600a16f6fbf1e2300d",
+   "worlds/rh8d_world.sdf": "100644 blob 6a292737cd2e76af6c1d3d577fc25adc91306778"
+  }
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "arm",
+    "components": 1
+   },
+   {
+    "part": "wrist",
+    "components": 1
+   },
+   {
+    "part": "palm",
+    "components": 1
+   },
+   {
+    "part": "thumb",
+    "components": 5
+   },
+   {
+    "part": "fingers",
+    "components": 16
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Right hand with wrist and forearm, shown in grey from Seed Robotics’ ROS simulation. The fingertip sensors shown are optional. Their housings, pads, joints, fasteners and connectors are simplified. Internal drives and wiring are not shown. The simulation mass differs from the specified 620 g. This static view does not reproduce mass, tendon coupling or sensor operation."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/seed-robotics-rh8d-9f43651e556460e8c64dd2eb133896068586a03fdd7a38775bd04f598181546e.png",
+   "page": "https://www.seedrobotics.com/ordering",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5db846da1bb60d0407fed0ac/1622569749748-CM8RJ7VQL408RQMRCGNI/RH8D_Mechanics.png",
+   "page": "https://www.seedrobotics.com/rh8d-adult-robot-hand",
+   "note": "RH8D illustrated mechanics: the three wrist axes, finger coupling and right-hand orientation."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://storage.seedrobotics.com/marketing_materials/2021brochures/SeedRobotics2021_RH8DAdultSizeDexterousRobotHand_web.pdf#page=3",
+   "page": "https://www.seedrobotics.com/rh8d-adult-robot-hand",
+   "note": "RH8D brochure, palm and actuator layout."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5db846da1bb60d0407fed0ac/1572448327005-BQP6SUKUJKR3VOYEV1QV/rh8d.png",
+   "page": "https://www.seedrobotics.com/ordering",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5db846da1bb60d0407fed0ac/1572448327005-BQP6SUKUJKR3VOYEV1QV/rh8d.png?format=2500w",
+   "page": "https://www.seedrobotics.com/ordering",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/06-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/seed-robotics-rh8d/a5d06e2482356908c1d5d637fe79089c48d15fe1f8e81c0cfcdd77c8919bc6cf.webp",
+   "page": "https://www.seedrobotics.com/rh8d-adult-robot-hand",
+   "note": "photo from GRI's media library (Seed Robotics); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 0.34,
+  "overall_extent_m": [
+   0.154,
+   0.097
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 24,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "24 nodes in GLB, 24 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "997 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.48, 0.5, 0.53, 1]; motion: 19 joints are excluded from animation by the package motion filter, which animates only the joints it matches (r_wrist_rotation_joint, r_wrist_adduction_joint, r_wrist_flexion_joint, r_thumb_abduction_joint, r_thumb_proximal_joint, r_thumb_medial_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.34 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1021632 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "24 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.154 x 0.340 x 0.097 m vs manifest h 0.34"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219446 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "24 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "24/24 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.33 m from centre (size 0.34 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "5.7 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219446,
+   "verts": 95679,
+   "meshes": 24,
+   "bytes": 1021632,
+   "size": [
+    0.1541711986064911,
+    0.3403104245662689,
+    0.09696714207530022
+   ],
+   "minY": -0.02658647194466781,
+   "gpuMB": 5.7
+  }
+ }
+}
