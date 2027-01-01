@@ -1,0 +1,37 @@
+[
+ {
+  "file": "refs/01-photo.jpg",
+  "kind": "photo",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/robotera-xhand1.png?v=1795965062",
+  "page": "https://www.robotera.com/en/#/product/XHAND",
+  "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+ },
+ {
+  "file": "refs/02-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://roboterax.github.io/xhand1/documents/images/product-manual-en/ZyzDbHmW6o29STxjppLct7jZnvg.png",
+  "page": "https://roboterax.github.io/xhand1/pages/product-manual-en.html",
+  "note": "XHAND1 maker drawing: 206.38 mm including wrist, 93.81 mm across palm, 47 mm deep. \u00d850 mm mounting base."
+ },
+ {
+  "file": "refs/03-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://roboterax.github.io/xhand1/downloads/XHAND1_datasheet_en.pdf#page=2",
+  "page": "https://roboterax.github.io/xhand1/downloads.html",
+  "note": "XHAND1 palm, back, wrist and fingertips in different poses. The maker separately lists the MIT URDF as MH2.25."
+ },
+ {
+  "file": "refs/04-video.jpg",
+  "kind": "video",
+  "image_url": "https://i.ytimg.com/vi/QGKkCDWHMVs/maxresdefault.jpg",
+  "page": "https://www.youtube.com/watch?v=QGKkCDWHMVs",
+  "note": "thumbnail of the video 'XHAND 1 Pro-U | Featured in NVIDIA\u2019s GR00T 2 DexUMI Demonstration' (ROBOTERA, official channel); may show other robots, people or a mock-up"
+ },
+ {
+  "file": "refs/05-video.jpg",
+  "kind": "video",
+  "image_url": "https://i.ytimg.com/vi/lvkAYDTsHOw/maxresdefault.jpg",
+  "page": "https://www.youtube.com/watch?v=lvkAYDTsHOw",
+  "note": "thumbnail of the video 'ROBOTERA XHAND 1 Pro | AI-Native Dexterous Hand with 21 Active DoF & Full-Hand Tactile Sen' (ROBOTERA, official channel); may show other robots, people or a mock-up"
+ }
+]

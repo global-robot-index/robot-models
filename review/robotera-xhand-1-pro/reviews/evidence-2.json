@@ -1,0 +1,143 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "6a8c6785b798",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fcbb512ffe1LvTueu1neMZ4S",
+ "started": "2027-01-01T07:43:37Z",
+ "seconds": 32,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.cloud.robotera.com/en/manuals/XHAND-1-Pro/v1.0/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://roboterax.github.io/xhand1pro/downloads.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://roboterax.github.io/xhand1pro/pages/flange-drawings-en.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/roboterax/xhand1pro/blob/ab3c785889c0d9a33c9360c7290b325fe3a3e28e/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/roboterax/xhand1pro/blob/ab3c785889c0d9a33c9360c7290b325fe3a3e28e/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/roboterax/xhand1pro/blob/ab3c785889c0d9a33c9360c7290b325fe3a3e28e/downloads/XHAND1Pro_URDF.zip",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "preview-still.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/roboterax/xhand1pro/tree/ab3c785889c0d9a33c9360c7290b325fe3a3e28e",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned repository identifies the asset as RobotEra XHAND1 Pro, and its 21-DoF, 210 × 102 × 44 mm product specifications match the listing. The rendered hand also resembles the supplied maker reference."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The maker's downloads page labels the archive URDF V1.1 and says it contains left and right hands. facts.json identifies the selected member and robot as xhand_right."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository README explicitly states that the URDF models, STL meshes and accompanying ROS package files are MIT-licensed. GitHub could not display the ZIP contents, so individual sidecar notices were not independently inspected."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The MIT text recorded as the package licence in facts.json permits use, modification, publication, distribution and sale, subject to preservation of the copyright and permission notices. The repository README identifies the licence as MIT."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The 226 mm measured height is within 8% of the maker's 210 mm length. The 156 × 129 mm overall spread-pose extents cannot be directly compared with the nominal 102 × 44 mm dimensions. The claimed separate palm and interface measurements could not be independently verified from the available files."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The maker describes 21 active DoF and its downloads page describes 21 revolute joints. The view has zero animated joints but is disclosed as a fixed, open pose; no articulation is advertised in the enabled modes."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The displayed palm, thumb and finger groups are consistent with the external hand shown in sheet.png. Explode is described as visual separation rather than disassembly, and the limitations disclose the fixed pose and simplified features."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "sheet.png",
+   "preview-still.png",
+   "refs/02-maker.jpg",
+   "https://github.com/roboterax/xhand1pro/blob/ab3c785889c0d9a33c9360c7290b325fe3a3e28e/downloads/XHAND1Pro_URDF.zip",
+   "https://github.com/roboterax/xhand1pro/tree/ab3c785889c0d9a33c9360c7290b325fe3a3e28e",
+   "https://github.com/roboterax/xhand1pro/blob/ab3c785889c0d9a33c9360c7290b325fe3a3e28e/LICENSE",
+   "https://roboterax.github.io/xhand1pro/downloads.html",
+   "https://roboterax.github.io/xhand1pro/pages/flange-drawings-en.html",
+   "https://docs.cloud.robotera.com/en/manuals/XHAND-1-Pro/v1.0/"
+  ],
+  "summary": "The model and MIT-licensed source match the XHAND1 Pro listing, with the spread-pose width and depth comparison remaining uncertain."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository identifies the asset as RobotEra XHAND1 Pro, and its 21-DoF, 210 × 102 × 44 mm product specifications match the listing. The rendered hand also resembles the supplied maker reference.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker's downloads page labels the archive URDF V1.1 and says it contains left and right hands. facts.json identifies the selected member and robot as xhand_right.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository README explicitly states that the URDF models, STL meshes and accompanying ROS package files are MIT-licensed. GitHub could not display the ZIP contents, so individual sidecar notices were not independently inspected.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The MIT text recorded as the package licence in facts.json permits use, modification, publication, distribution and sale, subject to preservation of the copyright and permission notices. The repository README identifies the licence as MIT.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The 226 mm measured height is within 8% of the maker's 210 mm length. The 156 × 129 mm overall spread-pose extents cannot be directly compared with the nominal 102 × 44 mm dimensions. The claimed separate palm and interface measurements could not be independently verified from the available files.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker describes 21 active DoF and its downloads page describes 21 revolute joints. The view has zero animated joints but is disclosed as a fixed, open pose; no articulation is advertised in the enabled modes.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The displayed palm, thumb and finger groups are consistent with the external hand shown in sheet.png. Explode is described as visual separation rather than disassembly, and the limitations disclose the fixed pose and simplified features.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"sheet.png\",\n    \"preview-still.png\",\n    \"refs/02-maker.jpg\",\n    \"https://github.com/roboterax/xhand1pro/blob/ab3c785889c0d9a33c9360c7290b325fe3a3e28e/downloads/XHAND1Pro_URDF.zip\",\n    \"https://github.com/roboterax/xhand1pro/tree/ab3c785889c0d9a33c9360c7290b325fe3a3e28e\",\n    \"https://github.com/roboterax/xhand1pro/blob/ab3c785889c0d9a33c9360c7290b325fe3a3e28e/LICENSE\",\n    \"https://roboterax.github.io/xhand1pro/downloads.html\",\n    \"https://roboterax.github.io/xhand1pro/pages/flange-drawings-en.html\",\n    \"https://docs.cloud.robotera.com/en/manuals/XHAND-1-Pro/v1.0/\"\n  ],\n  \"summary\": \"The model and MIT-licensed source match the XHAND1 Pro listing, with the spread-pose width and depth comparison remaining uncertain.\"\n}",
+ "sandbox": true,
+ "listing_sha": "bd683ab518a2",
+ "evidence_basis": "03f97b606cd4"
+}

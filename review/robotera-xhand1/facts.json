@@ -1,0 +1,485 @@
+{
+ "key": "robotera-xhand1",
+ "model_version": "6c8a58c7bdb4",
+ "gri_listing": {
+  "slug": "robotera-xhand1",
+  "name": "XHAND1",
+  "maker": "Robotera",
+  "maker_website": "https://www.robotera.com",
+  "family": null,
+  "category": "dexterous-hand",
+  "category_labels": {
+   "name_en": "Dexterous hands & grippers",
+   "name_zh": "灵巧手与夹爪"
+  },
+  "page": "https://globalrobotindex.com/en/robots/robotera-xhand1",
+  "photo_source_page": "https://www.robotera.com/en/#/product/XHAND"
+ },
+ "gri_specs": [
+  {
+   "field_key": "active_dof",
+   "value_num": 12,
+   "unit": "DoF",
+   "value_text": "12 DoF (thumb 3, index 3, other fingers 2 each)",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "applications",
+   "value_text": "fine manipulation, carrying heavy objects, teleoperation, reinforcement learning",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "RS-485 (USB), EtherCAT, CAN FD (with matching cable and firmware)",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "190.36 × 94 × 47 mm (L × W × T) (maker's datasheet prints 191 mm length)",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 12,
+   "unit": "DoF",
+   "value_text": "12 DoF (12 active, 0 passive)",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/downloads/XHAND1_datasheet_en.pdf"
+  },
+  {
+   "field_key": "drive",
+   "value_text": "fully direct drive, backdrivable",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "finger_count",
+   "value_num": 5,
+   "unit": "fingers",
+   "value_text": "5 fingers",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "fingertip_force_n",
+   "value_num": 15,
+   "unit": "N",
+   "value_text": "15 N",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "grip_force_n",
+   "value_num": 80,
+   "unit": "N",
+   "value_text": "up to 80 N (whole hand)",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "thumb joint 0: 0 to 105°, thumb joint 1: -40 to 90°, index finger swing: -10 to 10°, joints 10 and 11: 0 to 110°",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": -20,
+   "value_max": 60,
+   "unit": "°C"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 25,
+   "unit": "kg",
+   "value_text": "25 kg (palm up; 8 kg gripping an upright bottle)",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 120,
+   "unit": "W",
+   "value_text": "up to 120 W (maximum at 24 V; quiescent 7 W)",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.2,
+   "unit": "mm",
+   "value_text": "±0.2 mm (fingertip)",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "software",
+   "value_text": "SDK, URDF, simulation files",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "24–72 V",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "tactile_sensing",
+   "value_text": "over 100 points per finger, three-axis force and temperature (optional)",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 1.1,
+   "unit": "kg",
+   "value_text": "1.1 kg",
+   "confirmed_twice_on": "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  }
+ ],
+ "asset": {
+  "variant_label": "XHAND1 – left hand (MH2.25)",
+  "options_shown": [],
+  "source_repository": "https://github.com/roboterax/xhand1",
+  "commit": "bbe9d1a9c5d291b6f37230707119ab635d08e7d4",
+  "file_in_repository": "downloads/XHAND1_URDF_MH2.25_20261118_MIT.zip",
+  "format": "urdf",
+  "archive_member": "xhand_left/urdf/xhand_left.urdf",
+  "archive_sha256": "3f80f364aa63aae723d20a7ab5ad8c8b8e5bea54887e24ffa28ca80c293c1117",
+  "source_folder_url": "https://github.com/roboterax/xhand1/blob/bbe9d1a9c5d291b6f37230707119ab635d08e7d4/downloads/XHAND1_URDF_MH2.25_20261118_MIT.zip",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "xhand_left.urdf",
+   "name_attr": "xhand_left",
+   "links": [
+    "left_hand_link",
+    "left_hand_ee_link",
+    "left_hand_back_link",
+    "left_hand_thumb_bend_link",
+    "left_hand_thumb_rota_link1",
+    "left_hand_thumb_rotaback_link1",
+    "left_hand_thumb_rota_link2",
+    "left_hand_thumb_rotaback_link2",
+    "left_hand_thumb_rota_tip",
+    "left_hand_thumb_sensor_link",
+    "left_hand_index_bend_link",
+    "left_hand_index_rota_link1",
+    "left_hand_index_rotaback_link1",
+    "left_hand_index_rota_link2",
+    "left_hand_index_rotaback_link2",
+    "left_hand_index_rota_tip",
+    "left_hand_index_sensor_link",
+    "left_hand_mid_link1",
+    "left_hand_midback_link1",
+    "left_hand_mid_link2",
+    "left_hand_midback_link2",
+    "left_hand_mid_tip",
+    "left_hand_mid_sensor_link",
+    "left_hand_ring_link1",
+    "left_hand_ringback_link1",
+    "left_hand_ring_link2",
+    "left_hand_ringback_link2",
+    "left_hand_ring_tip",
+    "left_hand_ring_sensor_link",
+    "left_hand_pinky_link1",
+    "left_hand_pinkyback_link1",
+    "left_hand_pinky_link2",
+    "left_hand_pinkyback_link2",
+    "left_hand_pinky_tip",
+    "left_hand_pinky_sensor_link"
+   ],
+   "joints": [
+    "left_hand_ee_joint (fixed)",
+    "left_hand_back_joint (fixed)",
+    "left_hand_thumb_bend_joint (revolute)",
+    "left_hand_thumb_rota_joint1 (revolute)",
+    "left_hand_thumb_rotaback_joint1 (fixed)",
+    "left_hand_thumb_rota_joint2 (revolute)",
+    "left_hand_thumb_rotaback_joint2 (fixed)",
+    "left_hand_thumb_rota_joint3 (fixed)",
+    "left_hand_thumb_sensor_joint (fixed)",
+    "left_hand_index_bend_joint (revolute)",
+    "left_hand_index_joint1 (revolute)",
+    "left_hand_index_rotaback_joint1 (fixed)",
+    "left_hand_index_joint2 (revolute)",
+    "left_hand_index_rotaback_joint2 (fixed)",
+    "left_hand_index_rota_joint3 (fixed)",
+    "left_hand_index_sensor_joint (fixed)",
+    "left_hand_mid_joint1 (revolute)",
+    "left_hand_midback_joint1 (fixed)",
+    "left_hand_mid_joint2 (revolute)",
+    "left_hand_midback_joint2 (fixed)",
+    "left_hand_mid_joint3 (fixed)",
+    "left_hand_mid_sensor_joint (fixed)",
+    "left_hand_ring_joint1 (revolute)",
+    "left_hand_ringback_joint1 (fixed)",
+    "left_hand_ring_joint2 (revolute)",
+    "left_hand_ringback_joint2 (fixed)",
+    "left_hand_ring_joint3 (fixed)",
+    "left_hand_ring_sensor_joint (fixed)",
+    "left_hand_pinky_joint1 (revolute)",
+    "left_hand_pinkyback_joint1 (fixed)",
+    "left_hand_pinky_joint2 (revolute)",
+    "left_hand_pinkyback_joint2 (fixed)",
+    "left_hand_pinky_joint3 (fixed)",
+    "left_hand_pinky_sensor_joint (fixed)"
+   ]
+  },
+  "import_notes": [
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "colours: one main colour per part as shown in the maker's photo for left_hand_thumb_sensor_link, left_hand_index_sensor_link, left_hand_mid_sensor_link, left_hand_ring_sensor_link, left_hand_pinky_sensor_link",
+   "motion: 12 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_hand_thumb_bend_joint, left_hand_thumb_rota_joint1, left_hand_thumb_rota_joint2, left_hand_index_bend_joint, left_hand_index_joint1, left_hand_index_joint2, ...)"
+  ],
+  "claims_to_verify": [
+   "https://roboterax.github.io/xhand1/downloads.html#urdf--simulation names this specific archive and grants MIT for both ROS 1 packages and their STL files. The SDK is separate. This is XHAND1, not Lite or Pro.",
+   "Left hand: 12 revolute joints (thumb and index 3 each, other fingers 2 each). The thumb is posed within URDF limits at 0.14, 0.96 and 0.65 rad; other actuators are at zero.",
+   "Unscaled physical meshes: middle finger to mounting plane 206.46 mm vs drawing 206.38; tactile surface to 16 mm palm datum 190.32 vs nominal hand length 190.36 (datasheet rounds to 191). Palm width and thickness 93.87 and 47.05, base diameter 50 mm. Thumb spread and fixed coordinate markers are not palm dimensions.",
+   "An axial projection of the original left_hand_link.STL (21,888 faces) shows the mounting ring and six round features, with an open slot instead of the rectangular electrical connector in the drawing. No separate connector mesh is supplied."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 Beijing Xingdongjiyuan Co. Ltd.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "palm",
+    "components": 3
+   },
+   {
+    "part": "thumb",
+    "components": 7
+   },
+   {
+    "part": "fingers",
+    "components": 25
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "RobotEra’s left hand is shown in a fixed pose with the thumb extended. The wrist mount is included, but the maker’s model leaves the rectangular electrical connector out and simplifies the mounting face. Small cylinders at the fingertips are reference markers. The dark fingertip pads, screws and finish are simplified."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/robotera-xhand1.png?v=1795965062",
+   "page": "https://www.robotera.com/en/#/product/XHAND",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://roboterax.github.io/xhand1/documents/images/product-manual-en/ZyzDbHmW6o29STxjppLct7jZnvg.png",
+   "page": "https://roboterax.github.io/xhand1/pages/product-manual-en.html",
+   "note": "XHAND1 maker drawing: 206.38 mm including wrist, 93.81 mm across palm, 47 mm deep. Ø50 mm mounting base."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://roboterax.github.io/xhand1/downloads/XHAND1_datasheet_en.pdf#page=2",
+   "page": "https://roboterax.github.io/xhand1/downloads.html",
+   "note": "XHAND1 palm, back, wrist and fingertips in different poses. The maker separately lists the MIT URDF as MH2.25."
+  },
+  {
+   "file": "refs/04-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/QGKkCDWHMVs/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=QGKkCDWHMVs",
+   "note": "thumbnail of the video 'XHAND 1 Pro-U | Featured in NVIDIA’s GR00T 2 DexUMI Demonstration' (ROBOTERA, official channel); may show other robots, people or a mock-up"
+  },
+  {
+   "file": "refs/05-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/lvkAYDTsHOw/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=lvkAYDTsHOw",
+   "note": "thumbnail of the video 'ROBOTERA XHAND 1 Pro | AI-Native Dexterous Hand with 21 Active DoF & Full-Hand Tactile Sen' (ROBOTERA, official channel); may show other robots, people or a mock-up"
+  }
+ ],
+ "measured": {
+  "height_m": 0.208,
+  "overall_extent_m": [
+   0.145,
+   0.088
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 35,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "35 nodes in GLB, 35 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "890 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: the source files store linear colour values; converted to display (sRGB) values; colours: one main colour per part as shown in the maker's photo for left_hand_thumb_sensor_link, left_hand_index_sensor_link, left_hand_mid_sensor_link, left_hand_ring_sensor_link, left_hand_pinky_sensor_link; motion: 12 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_hand_thumb_bend_joint, left_hand_thumb_rota_joint1, left_hand_thumb_rota_joint2, left_hand_index_bend_joint, left_hand_index_joint1, left_hand_index_joint2, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.208 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "911628 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "35 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.145 x 0.208 x 0.088 m vs manifest h 0.208"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "175892 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "35 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "35/35 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.23 m from centre (size 0.21 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "4.9 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 175892,
+   "verts": 87840,
+   "meshes": 35,
+   "bytes": 911628,
+   "size": [
+    0.145145982503891,
+    0.20774172246456146,
+    0.08828425407409668
+   ],
+   "minY": -0.03449518392133281,
+   "gpuMB": 4.9
+  }
+ }
+}

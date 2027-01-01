@@ -1,0 +1,142 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "6c8a58c7bdb4",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fcfbf7cffeF56dGawkNRDE5D",
+ "started": "2027-01-01T07:39:12Z",
+ "seconds": 29,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "glob",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://roboterax.github.io/xhand1/downloads.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://roboterax.github.io/xhand1/pages/product-manual-en.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "glob",
+   "target": "**/*",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/roboterax/xhand1/blob/bbe9d1a9c5d291b6f37230707119ab635d08e7d4/downloads/XHAND1_URDF_MH2.25_20261118_MIT.zip",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/roboterax/xhand1/blob/bbe9d1a9c5d291b6f37230707119ab635d08e7d4/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://github.com/roboterax/xhand1/blob/bbe9d1a9c5d291b6f37230707119ab635d08e7d4/LICENSE)"
+  },
+  {
+   "tool": "read",
+   "target": "view.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/underside.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/roboterax/xhand1/tree/bbe9d1a9c5d291b6f37230707119ab635d08e7d4",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned repository identifies its model as RobotEra XHAND1, a 12-active-DoF hand, and lists specifications for MH2.25. The source archive is the maker’s XHAND1 MH2.25 URDF; facts.json identifies its member as xhand_left.urdf."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The maker’s downloads page identifies the archive as MH2.25 with left and right URDFs; facts.json identifies the selected member and robot as xhand_left. No options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository README explicitly says the URDF models, STL meshes and ROS package files are distributed under MIT. The maker’s downloads page applies MIT to this specific archive, including its STL meshes."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The MIT text reproduced in facts.json permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notices. The repository identifies the applicable LICENSE as being inside the URDF package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured overall height is 208 mm, close to the maker drawing’s 206.38 mm including the wrist. The 145 × 88 mm overall extents include the posed thumb and markers and are not comparable to the specified 94 × 47 mm palm dimensions. The more precise component measurements in the production claim could not be independently verified."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The joint list in facts.json contains 12 revolute joints, distributed 3, 3, 2, 2 and 2 across the fingers, matching the maker’s 12 active DoF. view.json has no animated joints, and the stated visitor limitation discloses a fixed pose; no articulation mode is enabled."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The listed groups correspond to the source link categories, and explode mode is described as visual separation, not disassembly. The visitor limitation discloses the fixed pose, simplified finish and mounting face, missing connector and fingertip markers. The detailed source-mesh and pose claims could not be independently verified from the available files."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "view.json",
+   "refs/02-maker.jpg",
+   "renders/underside.png",
+   "renders/perspective.png",
+   "https://github.com/roboterax/xhand1/blob/bbe9d1a9c5d291b6f37230707119ab635d08e7d4/downloads/XHAND1_URDF_MH2.25_20261118_MIT.zip",
+   "https://github.com/roboterax/xhand1/tree/bbe9d1a9c5d291b6f37230707119ab635d08e7d4",
+   "https://roboterax.github.io/xhand1/downloads.html",
+   "https://roboterax.github.io/xhand1/pages/product-manual-en.html"
+  ],
+  "summary": "The maker identifies the selected XHAND1 archive and its meshes as MIT-licensed, and the available identity, dimensions and joint evidence supports the disclosed static model."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned repository identifies its model as RobotEra XHAND1, a 12-active-DoF hand, and lists specifications for MH2.25. The source archive is the maker’s XHAND1 MH2.25 URDF; facts.json identifies its member as xhand_left.urdf.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The maker’s downloads page identifies the archive as MH2.25 with left and right URDFs; facts.json identifies the selected member and robot as xhand_left. No options are claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository README explicitly says the URDF models, STL meshes and ROS package files are distributed under MIT. The maker’s downloads page applies MIT to this specific archive, including its STL meshes.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The MIT text reproduced in facts.json permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notices. The repository identifies the applicable LICENSE as being inside the URDF package.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The measured overall height is 208 mm, close to the maker drawing’s 206.38 mm including the wrist. The 145 × 88 mm overall extents include the posed thumb and markers and are not comparable to the specified 94 × 47 mm palm dimensions. The more precise component measurements in the production claim could not be independently verified.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The joint list in facts.json contains 12 revolute joints, distributed 3, 3, 2, 2 and 2 across the fingers, matching the maker’s 12 active DoF. view.json has no animated joints, and the stated visitor limitation discloses a fixed pose; no articulation mode is enabled.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The listed groups correspond to the source link categories, and explode mode is described as visual separation, not disassembly. The visitor limitation discloses the fixed pose, simplified finish and mounting face, missing connector and fingertip markers. The detailed source-mesh and pose claims could not be independently verified from the available files.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"view.json\",\"refs/02-maker.jpg\",\"renders/underside.png\",\"renders/perspective.png\",\"https://github.com/roboterax/xhand1/blob/bbe9d1a9c5d291b6f37230707119ab635d08e7d4/downloads/XHAND1_URDF_MH2.25_20261118_MIT.zip\",\"https://github.com/roboterax/xhand1/tree/bbe9d1a9c5d291b6f37230707119ab635d08e7d4\",\"https://roboterax.github.io/xhand1/downloads.html\",\"https://roboterax.github.io/xhand1/pages/product-manual-en.html\"],\"summary\":\"The maker identifies the selected XHAND1 archive and its meshes as MIT-licensed, and the available identity, dimensions and joint evidence supports the disclosed static model.\"}",
+ "sandbox": true,
+ "listing_sha": "a2a6efeff248",
+ "evidence_basis": "7311428b9d71"
+}

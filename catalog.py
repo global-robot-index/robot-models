@@ -3275,6 +3275,80 @@ CATALOG.append(dict(
 ))
 
 
+CATALOG.append(dict(
+    gri='robotera-xhand1', cat='dexterous-hand', variant='XHAND1 – left hand (MH2.25)',
+    src='git:https://github.com/roboterax/xhand1@bbe9d1a9c5d291b6f37230707119ab635d08e7d4:'
+        'downloads/XHAND1_URDF_MH2.25_20261118_MIT.zip!xhand_left/urdf/xhand_left.urdf',
+    author='RobotEra / Beijing Xingdongjiyuan Co. Ltd.', origin='maker',
+    opts=dict(motion=r'(?!)', yaw_deg=-90, colours_linear=True,
+              cfg={'left_hand_thumb_bend_joint': .14, 'left_hand_thumb_rota_joint1': .96,
+                   'left_hand_thumb_rota_joint2': .65},
+              part_colours={r'_sensor_link$': [.23, .23, .25, 1]},
+              parts={r'_thumb_': 'thumb', r'_(index|mid|pinky|ring)': 'fingers',
+                     r'^left_hand_(link|ee_link|back_link)$': 'palm'}),
+    ref_images=[
+        dict(url='https://roboterax.github.io/xhand1/documents/images/product-manual-en/ZyzDbHmW6o29STxjppLct7jZnvg.png',
+             page='https://roboterax.github.io/xhand1/pages/product-manual-en.html',
+             note='XHAND1 maker drawing: 206.38 mm including wrist, 93.81 mm across palm, 47 mm deep. Ø50 mm mounting base.'),
+        dict(pdf='https://roboterax.github.io/xhand1/downloads/XHAND1_datasheet_en.pdf', pdf_page=1, pdf_full_page=True,
+             page='https://roboterax.github.io/xhand1/downloads.html',
+             note='XHAND1 palm, back, wrist and fingertips in different poses. The maker separately lists the MIT URDF as MH2.25.'),
+    ],
+    claims=[
+        'https://roboterax.github.io/xhand1/downloads.html#urdf--simulation names this specific archive and '
+        'grants MIT for both ROS 1 packages and their STL files. The SDK is separate. This is XHAND1, not Lite or Pro.',
+        'Left hand: 12 revolute joints (thumb and index 3 each, other fingers 2 each). The thumb is posed within '
+        'URDF limits at 0.14, 0.96 and 0.65 rad; other actuators are at zero.',
+        'Unscaled physical meshes: middle finger to mounting plane 206.46 mm vs drawing 206.38; tactile surface '
+        'to 16 mm palm datum 190.32 vs nominal hand length 190.36 (datasheet rounds to 191). Palm width and '
+        'thickness 93.87 and 47.05, base diameter 50 mm. Thumb spread and fixed coordinate markers are not palm dimensions.',
+        'An axial projection of the original left_hand_link.STL (21,888 faces) shows the mounting ring and six '
+        'round features, with an open slot instead of the rectangular electrical connector in the drawing. '
+        'No separate connector mesh is supplied.',
+    ],
+    photo_resolution=[dict(part='electrical connector and mounting face', kind='c',
+                           note='The original wrist mesh leaves the rectangular connector slot empty. The six round '
+                                'features are recessed. The connector omission and mounting face are disclosed.')],
+    limits=[dict(en='RobotEra’s left hand is shown in a fixed pose with the thumb extended. The wrist mount is included, but the maker’s model leaves the rectangular electrical connector out and simplifies the mounting face. Small cylinders at the fingertips are reference markers. The dark fingertip pads, screws and finish are simplified.',
+                 zh='展示星动纪元左手的固定姿态，拇指伸出。原厂模型含腕部安装座，但未包含矩形电气连接器，安装端面也经过简化。指尖处的小圆柱是参考标记。深色指垫、螺钉及表面细节经过简化。')],
+))
+
+
+CATALOG.append(dict(
+    gri='robotera-xhand-1-pro', cat='dexterous-hand', variant='XHAND1 Pro – right hand (URDF V1.1)',
+    src='git:https://github.com/roboterax/xhand1pro@ab3c785889c0d9a33c9360c7290b325fe3a3e28e:'
+        'downloads/XHAND1Pro_URDF.zip!xhand_right/urdf/xhand_right.urdf',
+    author='RobotEra / Beijing Xingdongjiyuan Co. Ltd.', origin='maker',
+    opts=dict(motion=r'(?!)', yaw_deg=145, colours_linear=True,
+              parts={r'_thumb_': 'thumb', r'_(index|mid|pinky|ring)': 'fingers',
+                     r'^right_hand_(link|ee_|light_|dorsum_|palm_|ltspalm_|plam_)': 'palm'}),
+    ref_images=[
+        dict(pdf='https://roboterax.github.io/xhand1pro/downloads/XHAND1Pro_datasheet_en.pdf',
+             page='https://roboterax.github.io/xhand1pro/downloads.html', pdf_page=1, pdf_full_page=True,
+             note='XHAND1 Pro maker datasheet: palm and back, joint layout, dimensions and active DoF. '
+                  'The cutaway illustration is explicitly not a reference for the internal structure.'),
+        dict(pdf='https://roboterax.github.io/xhand1pro/downloads/XHAND1Pro_datasheet_en.pdf',
+             page='https://roboterax.github.io/xhand1pro/downloads.html', pdf_page=0, pdf_full_page=True,
+             note='RobotEra XHAND1 Pro cover: compare the casing and pads; the pose differs.'),
+    ],
+    claims=[
+        'The manufacturer labels the archive V1.1 on https://roboterax.github.io/xhand1pro/downloads.html. '
+        'The root and both ROS packages have MIT texts, and all 150 STL sidecars say MIT. '
+        'Right-hand URDF, 21 revolute joints (4 per digit plus palm folding), all at native zero within limits. '
+        'This is the original Pro, not Pro-U or XHAND1.',
+        'As explained at https://roboterax.github.io/xhand1pro/pages/flange-drawings-en.html the wrist interface '
+        'is shared with XHAND1. Length with mount 225.99 mm; subtracting the 16 mm interface gives 209.99 mm. '
+        'Palm spans 101.88 mm excluding thumb. The upper palm is about 44 mm thick (44.26 at Z=80 mm); '
+        'the wrist and lower palm are thicker. Nominal 210 × 102 × 44 is not the box of this spread pose.',
+        'URDF mass values are simulation parameters (several values repeat across all five different digits). '
+        'They sum to 1.263 kg, not the 0.884 kg product spec. Only native visual geometry is used; no masses, '
+        'dynamics, joint motion or sensor readings are published in this view.',
+    ],
+    limits=[dict(en='RobotEra’s right hand is shown in a fixed, open pose. The wrist mount, lower palm and extended thumb project beyond the nominal hand dimensions. Small marks in the source model indicate reference frames. The ports, pads and finish are simplified. The view does not simulate weight or touch.',
+                 zh='展示星动纪元右手张开的固定姿态。腕部安装座、手掌下部及伸出的拇指超出标称手部尺寸。原厂模型中的小标记表示参考坐标系。接口、触垫及表面处理经过简化。此视图不模拟重量或触觉。')],
+))
+
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

@@ -98,6 +98,8 @@ def page(key: str, m: dict, name: str, live: str | None) -> str:
                  f'[`{commit[:12]}`]({_at(repo, commit)}) |')
     if file:
         L.append(f'| File | [`{file}`]({_at(repo, commit, file, "blob")}) ({FORMAT.get(p.get("format") or "", p.get("format") or "")}) |')
+    if p.get('archive_member'):
+        L.append(f'| Member | `{p["archive_member"]}` (archive SHA-256 `{p["archive_sha256"]}`) |')
     for x in p.get('packages') or []:
         L.append(f'| Also uses | `{x["name"]}` from [{_repo(x["repository"])}]({_at(x["repository"], x["commit"], x.get("path") or "")}) '
                  f'at `{x["commit"][:12]}` ({x.get("license") or "licence in LICENSE"}) |')

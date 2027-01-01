@@ -1,0 +1,184 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "6c8a58c7bdb4",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fd027abffeykK3ee30nzEivE",
+ "started": "2027-01-01T07:38:46Z",
+ "seconds": 26,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/underside.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The four articulated fingers, side-mounted thumb, rounded palm and circular wrist mount match the XHAND1 in refs/01-photo.jpg and refs/02-maker.jpg. The attached video thumbnails depict Pro variants and are not used to establish this model's identity."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "Finger lengths, palm size and wrist proportions are plausible against refs/01-photo.jpg and the drawing in refs/02-maker.jpg; the thumb is in a different pose."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "renders/perspective.png shows four fingers and one thumb, matching the reference hand."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The major exterior hand components are present. The rectangular wrist electrical connector and mounting-face details shown in refs/02-maker.jpg are omitted or simplified, as disclosed to visitors."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/front.png and renders/perspective.png the fingers, thumb, palm covers and wrist mount appear connected in plausible positions."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views; some surfaces are visibly faceted."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The dark and light shells retain the reference's general contrast, with simplified finishes appropriate to the engineering model."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, blue marks the fingers, green the thumb, and orange the palm and wrist assembly."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates the finger links, thumb and palm into recognisable groups without an unrelated distant piece."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded view shows link shells and joint pieces; no obvious added motors, boards or gears are visible."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Wrist mount / base",
+    "same_shape": "yes",
+    "note": "The short round flange and side holes resemble refs/01-photo.jpg and refs/02-maker.jpg; its mounting face is simplified."
+   },
+   {
+    "part": "Palm and covers",
+    "same_shape": "yes",
+    "note": "Rounded palm enclosure with contrasting rear cover broadly matches the reference, though the finish and small details are simplified."
+   },
+   {
+    "part": "Index finger segments",
+    "same_shape": "yes",
+    "note": "Rounded tip, articulated joints and elongated link broadly match the reference."
+   },
+   {
+    "part": "Middle finger segments",
+    "same_shape": "yes",
+    "note": "Rounded tip, articulated joints and elongated link broadly match the reference."
+   },
+   {
+    "part": "Ring finger segments",
+    "same_shape": "yes",
+    "note": "Rounded tip, articulated joints and elongated link broadly match the reference."
+   },
+   {
+    "part": "Little finger segments",
+    "same_shape": "yes",
+    "note": "Rounded tip, articulated joints and elongated link broadly match the reference."
+   },
+   {
+    "part": "Thumb and covers",
+    "same_shape": "yes",
+    "note": "The segmented thumb with rounded tip and curved outer cover is consistent with the reference; its pose differs."
+   },
+   {
+    "part": "Wrist electrical connector and mounting face",
+    "same_shape": "no",
+    "note": "The rectangular connector shown in the underside drawing in refs/02-maker.jpg is absent in renders/underside.png, and the mounting face is simplified; these differences are disclosed."
+   },
+   {
+    "part": "Head, torso, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "Not applicable to this standalone dexterous hand."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The rectangular electrical connector is absent and the wrist mounting face is simplified relative to the maker drawing; the visitor limitations explicitly disclose both.",
+    "where": "renders/underside.png; refs/02-maker.jpg",
+    "fix_hint": "Retain the disclosure or use a more detailed authorised source model if available."
+   },
+   {
+    "severity": "minor",
+    "issue": "Fingertip pads, screws and surface finish are simplified relative to the product photo; the visitor limitations disclose this.",
+    "where": "renders/perspective.png; refs/01-photo.jpg",
+    "fix_hint": "Retain the disclosure or improve detail if an authorised higher-fidelity model becomes available."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/underside.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg",
+   "refs/02-maker.jpg"
+  ],
+  "summary": "The model visually matches the XHAND1 hand, with disclosed minor simplifications to the wrist connector and exterior details."
+ },
+ "raw": "ons are plausible against refs/01-photo.jpg and the drawing in refs/02-maker.jpg; the thumb is in a different pose.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"renders/perspective.png shows four fingers and one thumb, matching the reference hand.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The major exterior hand components are present. The rectangular wrist electrical connector and mounting-face details shown in refs/02-maker.jpg are omitted or simplified, as disclosed to visitors.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In renders/front.png and renders/perspective.png the fingers, thumb, palm covers and wrist mount appear connected in plausible positions.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views; some surfaces are visibly faceted.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The dark and light shells retain the reference's general contrast, with simplified finishes appropriate to the engineering model.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, blue marks the fingers, green the thumb, and orange the palm and wrist assembly.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates the finger links, thumb and palm into recognisable groups without an unrelated distant piece.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The exploded view shows link shells and joint pieces; no obvious added motors, boards or gears are visible.\"}},\"parts_check\":[{\"part\":\"Wrist mount / base\",\"same_shape\":\"yes\",\"note\":\"The short round flange and side holes resemble refs/01-photo.jpg and refs/02-maker.jpg; its mounting face is simplified.\"},{\"part\":\"Palm and covers\",\"same_shape\":\"yes\",\"note\":\"Rounded palm enclosure with contrasting rear cover broadly matches the reference, though the finish and small details are simplified.\"},{\"part\":\"Index finger segments\",\"same_shape\":\"yes\",\"note\":\"Rounded tip, articulated joints and elongated link broadly match the reference.\"},{\"part\":\"Middle finger segments\",\"same_shape\":\"yes\",\"note\":\"Rounded tip, articulated joints and elongated link broadly match the reference.\"},{\"part\":\"Ring finger segments\",\"same_shape\":\"yes\",\"note\":\"Rounded tip, articulated joints and elongated link broadly match the reference.\"},{\"part\":\"Little finger segments\",\"same_shape\":\"yes\",\"note\":\"Rounded tip, articulated joints and elongated link broadly match the reference.\"},{\"part\":\"Thumb and covers\",\"same_shape\":\"yes\",\"note\":\"The segmented thumb with rounded tip and curved outer cover is consistent with the reference; its pose differs.\"},{\"part\":\"Wrist electrical connector and mounting face\",\"same_shape\":\"no\",\"note\":\"The rectangular connector shown in the underside drawing in refs/02-maker.jpg is absent in renders/underside.png, and the mounting face is simplified; these differences are disclosed.\"},{\"part\":\"Head, torso, legs and wheels\",\"same_shape\":\"not_visible\",\"note\":\"Not applicable to this standalone dexterous hand.\"}],\"defects\":[{\"severity\":\"minor\",\"issue\":\"The rectangular electrical connector is absent and the wrist mounting face is simplified relative to the maker drawing; the visitor limitations explicitly disclose both.\",\"where\":\"renders/underside.png; refs/02-maker.jpg\",\"fix_hint\":\"Retain the disclosure or use a more detailed authorised source model if available.\"},{\"severity\":\"minor\",\"issue\":\"Fingertip pads, screws and surface finish are simplified relative to the product photo; the visitor limitations disclose this.\",\"where\":\"renders/perspective.png; refs/01-photo.jpg\",\"fix_hint\":\"Retain the disclosure or improve detail if an authorised higher-fidelity model becomes available.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/underside.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\",\"refs/02-maker.jpg\"],\"summary\":\"The model visually matches the XHAND1 hand, with disclosed minor simplifications to the wrist connector and exterior details.\"}",
+ "sandbox": true,
+ "listing_sha": "a2a6efeff248",
+ "evidence_basis": "7311428b9d71"
+}

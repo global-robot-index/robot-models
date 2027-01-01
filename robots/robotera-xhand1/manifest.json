@@ -1,0 +1,817 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "robotera-xhand1",
+ "robot": "robotera-xhand1",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "XHAND1 – left hand (MH2.25)",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 35,
+  "faces": 175892,
+  "bytes": 911628
+ },
+ "height_m": 0.208,
+ "size_m": [
+  0.145,
+  0.088,
+  0.208
+ ],
+ "faces": 175892,
+ "bytes": 911628,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "left_hand_link",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0275,
+    0.0622,
+    -0.012
+   ],
+   "faces": 21888
+  },
+  {
+   "node": "n1",
+   "name": "left_hand_ee_link",
+   "part": "palm",
+   "parent": "n0",
+   "ex": [
+    0.0,
+    0.065,
+    0.0
+   ],
+   "c": [
+    0.0224,
+    0.065,
+    -0.0191
+   ],
+   "faces": 128
+  },
+  {
+   "node": "n2",
+   "name": "left_hand_back_link",
+   "part": "palm",
+   "parent": "n0",
+   "ex": [
+    0.0,
+    0.065,
+    0.0
+   ],
+   "c": [
+    0.0239,
+    0.0575,
+    -0.0299
+   ],
+   "faces": 7368
+  },
+  {
+   "node": "n3",
+   "name": "left_hand_thumb_bend_link",
+   "part": "thumb",
+   "parent": "n0",
+   "ex": [
+    -0.0416,
+    -0.0306,
+    0.0056
+   ],
+   "c": [
+    -0.0141,
+    0.0317,
+    -0.0064
+   ],
+   "faces": 5608
+  },
+  {
+   "node": "n4",
+   "name": "left_hand_thumb_rota_link1",
+   "part": "thumb",
+   "parent": "n3",
+   "ex": [
+    -0.079,
+    -0.0066,
+    0.0285
+   ],
+   "c": [
+    -0.0413,
+    0.0491,
+    0.0103
+   ],
+   "faces": 11678
+  },
+  {
+   "node": "n5",
+   "name": "left_hand_thumb_rotaback_link1",
+   "part": "thumb",
+   "parent": "n4",
+   "ex": [
+    -0.1081,
+    0.0371,
+    0.0457
+   ],
+   "c": [
+    -0.047,
+    0.0455,
+    0.0099
+   ],
+   "faces": 4120
+  },
+  {
+   "node": "n6",
+   "name": "left_hand_thumb_rota_link2",
+   "part": "thumb",
+   "parent": "n4",
+   "ex": [
+    -0.1008,
+    0.0372,
+    0.0389
+   ],
+   "c": [
+    -0.0564,
+    0.0793,
+    0.0175
+   ],
+   "faces": 3878
+  },
+  {
+   "node": "n7",
+   "name": "left_hand_thumb_rotaback_link2",
+   "part": "thumb",
+   "parent": "n6",
+   "ex": [
+    -0.1147,
+    0.0792,
+    0.0621
+   ],
+   "c": [
+    -0.063,
+    0.0994,
+    0.0286
+   ],
+   "faces": 6538
+  },
+  {
+   "node": "n8",
+   "name": "left_hand_thumb_rota_tip",
+   "part": "thumb",
+   "parent": "n6",
+   "ex": [
+    -0.0963,
+    0.0841,
+    0.0555
+   ],
+   "c": [
+    -0.0524,
+    0.1209,
+    0.0322
+   ],
+   "faces": 128
+  },
+  {
+   "node": "n9",
+   "name": "left_hand_thumb_sensor_link",
+   "part": "thumb",
+   "parent": "n6",
+   "ex": [
+    -0.0896,
+    0.0826,
+    0.0564
+   ],
+   "c": [
+    -0.0496,
+    0.1069,
+    0.0281
+   ],
+   "faces": 2194
+  },
+  {
+   "node": "n10",
+   "name": "left_hand_index_bend_link",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    -0.0333,
+    0.0372,
+    -0.0028
+   ],
+   "c": [
+    -0.0041,
+    0.0974,
+    -0.0146
+   ],
+   "faces": 5212
+  },
+  {
+   "node": "n11",
+   "name": "left_hand_index_rota_link1",
+   "part": "fingers",
+   "parent": "n10",
+   "ex": [
+    -0.0352,
+    0.087,
+    0.0008
+   ],
+   "c": [
+    -0.0054,
+    0.1326,
+    -0.0121
+   ],
+   "faces": 7730
+  },
+  {
+   "node": "n12",
+   "name": "left_hand_index_rotaback_link1",
+   "part": "fingers",
+   "parent": "n11",
+   "ex": [
+    -0.0352,
+    0.1428,
+    0.0008
+   ],
+   "c": [
+    -0.0041,
+    0.1383,
+    -0.0248
+   ],
+   "faces": 7056
+  },
+  {
+   "node": "n13",
+   "name": "left_hand_index_rota_link2",
+   "part": "fingers",
+   "parent": "n11",
+   "ex": [
+    -0.0351,
+    0.137,
+    0.0009
+   ],
+   "c": [
+    -0.0053,
+    0.1687,
+    -0.012
+   ],
+   "faces": 4112
+  },
+  {
+   "node": "n14",
+   "name": "left_hand_index_rotaback_link2",
+   "part": "fingers",
+   "parent": "n13",
+   "ex": [
+    -0.0319,
+    0.1836,
+    -0.017
+   ],
+   "c": [
+    -0.0038,
+    0.1901,
+    -0.0202
+   ],
+   "faces": 5332
+  },
+  {
+   "node": "n15",
+   "name": "left_hand_index_rota_tip",
+   "part": "fingers",
+   "parent": "n13",
+   "ex": [
+    -0.0335,
+    0.187,
+    0.0001
+   ],
+   "c": [
+    -0.0041,
+    0.2058,
+    -0.0126
+   ],
+   "faces": 128
+  },
+  {
+   "node": "n16",
+   "name": "left_hand_index_sensor_link",
+   "part": "fingers",
+   "parent": "n13",
+   "ex": [
+    -0.0329,
+    0.1865,
+    0.0074
+   ],
+   "c": [
+    -0.0041,
+    0.1952,
+    -0.0085
+   ],
+   "faces": 2430
+  },
+  {
+   "node": "n17",
+   "name": "left_hand_mid_link1",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    -0.0104,
+    0.0709,
+    -0.0001
+   ],
+   "c": [
+    0.0171,
+    0.1331,
+    -0.0121
+   ],
+   "faces": 7730
+  },
+  {
+   "node": "n18",
+   "name": "left_hand_midback_link1",
+   "part": "fingers",
+   "parent": "n17",
+   "ex": [
+    -0.0104,
+    0.1267,
+    -0.0001
+   ],
+   "c": [
+    0.0184,
+    0.1388,
+    -0.0248
+   ],
+   "faces": 7056
+  },
+  {
+   "node": "n19",
+   "name": "left_hand_mid_link2",
+   "part": "fingers",
+   "parent": "n17",
+   "ex": [
+    -0.0103,
+    0.1209,
+    0.0
+   ],
+   "c": [
+    0.0172,
+    0.1692,
+    -0.012
+   ],
+   "faces": 4112
+  },
+  {
+   "node": "n20",
+   "name": "left_hand_midback_link2",
+   "part": "fingers",
+   "parent": "n19",
+   "ex": [
+    -0.0071,
+    0.1675,
+    -0.0179
+   ],
+   "c": [
+    0.0187,
+    0.1906,
+    -0.0202
+   ],
+   "faces": 5332
+  },
+  {
+   "node": "n21",
+   "name": "left_hand_mid_tip",
+   "part": "fingers",
+   "parent": "n19",
+   "ex": [
+    -0.0087,
+    0.1709,
+    -0.0008
+   ],
+   "c": [
+    0.0184,
+    0.2063,
+    -0.0126
+   ],
+   "faces": 128
+  },
+  {
+   "node": "n22",
+   "name": "left_hand_mid_sensor_link",
+   "part": "fingers",
+   "parent": "n19",
+   "ex": [
+    -0.0081,
+    0.1705,
+    0.0065
+   ],
+   "c": [
+    0.0184,
+    0.1957,
+    -0.0085
+   ],
+   "faces": 2430
+  },
+  {
+   "node": "n23",
+   "name": "left_hand_ring_link1",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    0.0096,
+    0.0679,
+    -0.0001
+   ],
+   "c": [
+    0.0371,
+    0.1301,
+    -0.0121
+   ],
+   "faces": 7730
+  },
+  {
+   "node": "n24",
+   "name": "left_hand_ringback_link1",
+   "part": "fingers",
+   "parent": "n23",
+   "ex": [
+    0.0096,
+    0.1237,
+    -0.0001
+   ],
+   "c": [
+    0.0384,
+    0.1358,
+    -0.0248
+   ],
+   "faces": 7056
+  },
+  {
+   "node": "n25",
+   "name": "left_hand_ring_link2",
+   "part": "fingers",
+   "parent": "n23",
+   "ex": [
+    0.0097,
+    0.1179,
+    0.0
+   ],
+   "c": [
+    0.0372,
+    0.1662,
+    -0.012
+   ],
+   "faces": 4112
+  },
+  {
+   "node": "n26",
+   "name": "left_hand_ringback_link2",
+   "part": "fingers",
+   "parent": "n25",
+   "ex": [
+    0.0129,
+    0.1645,
+    -0.0179
+   ],
+   "c": [
+    0.0387,
+    0.1876,
+    -0.0202
+   ],
+   "faces": 5332
+  },
+  {
+   "node": "n27",
+   "name": "left_hand_ring_tip",
+   "part": "fingers",
+   "parent": "n25",
+   "ex": [
+    0.0113,
+    0.1679,
+    -0.0008
+   ],
+   "c": [
+    0.0384,
+    0.2033,
+    -0.0126
+   ],
+   "faces": 128
+  },
+  {
+   "node": "n28",
+   "name": "left_hand_ring_sensor_link",
+   "part": "fingers",
+   "parent": "n25",
+   "ex": [
+    0.0119,
+    0.1675,
+    0.0065
+   ],
+   "c": [
+    0.0384,
+    0.1926,
+    -0.0085
+   ],
+   "faces": 2430
+  },
+  {
+   "node": "n29",
+   "name": "left_hand_pinky_link1",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    0.0296,
+    0.0649,
+    -0.0001
+   ],
+   "c": [
+    0.0571,
+    0.1271,
+    -0.0121
+   ],
+   "faces": 7730
+  },
+  {
+   "node": "n30",
+   "name": "left_hand_pinkyback_link1",
+   "part": "fingers",
+   "parent": "n29",
+   "ex": [
+    0.0296,
+    0.1207,
+    -0.0001
+   ],
+   "c": [
+    0.0584,
+    0.1328,
+    -0.0248
+   ],
+   "faces": 7056
+  },
+  {
+   "node": "n31",
+   "name": "left_hand_pinky_link2",
+   "part": "fingers",
+   "parent": "n29",
+   "ex": [
+    0.0297,
+    0.1149,
+    0.0
+   ],
+   "c": [
+    0.0572,
+    0.1632,
+    -0.012
+   ],
+   "faces": 4112
+  },
+  {
+   "node": "n32",
+   "name": "left_hand_pinkyback_link2",
+   "part": "fingers",
+   "parent": "n31",
+   "ex": [
+    0.0329,
+    0.1615,
+    -0.0179
+   ],
+   "c": [
+    0.0587,
+    0.1846,
+    -0.0202
+   ],
+   "faces": 5332
+  },
+  {
+   "node": "n33",
+   "name": "left_hand_pinky_tip",
+   "part": "fingers",
+   "parent": "n31",
+   "ex": [
+    0.0313,
+    0.1649,
+    -0.0008
+   ],
+   "c": [
+    0.0584,
+    0.2003,
+    -0.0126
+   ],
+   "faces": 128
+  },
+  {
+   "node": "n34",
+   "name": "left_hand_pinky_sensor_link",
+   "part": "fingers",
+   "parent": "n31",
+   "ex": [
+    0.0319,
+    0.1645,
+    0.0065
+   ],
+   "c": [
+    0.0584,
+    0.1896,
+    -0.0085
+   ],
+   "faces": 2430
+  }
+ ],
+ "parts": [
+  {
+   "part": "palm",
+   "nodes": [
+    "n0",
+    "n1",
+    "n2"
+   ],
+   "anchor": [
+    0.0224,
+    0.065,
+    -0.0191
+   ],
+   "fields": [
+    "grip_force_n",
+    "payload_kg",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "thumb",
+   "nodes": [
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9"
+   ],
+   "anchor": [
+    -0.0564,
+    0.0793,
+    0.0175
+   ],
+   "fields": [
+    "active_dof",
+    "fingertip_force_n"
+   ]
+  },
+  {
+   "part": "fingers",
+   "nodes": [
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15",
+    "n16",
+    "n17",
+    "n18",
+    "n19",
+    "n20",
+    "n21",
+    "n22",
+    "n23",
+    "n24",
+    "n25",
+    "n26",
+    "n27",
+    "n28",
+    "n29",
+    "n30",
+    "n31",
+    "n32",
+    "n33",
+    "n34"
+   ],
+   "anchor": [
+    0.0172,
+    0.1692,
+    -0.012
+   ],
+   "fields": [
+    "dof",
+    "fingertip_force_n",
+    "tactile_sensing"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "roboterax/xhand1 / xhand_left",
+ "source_url": "https://github.com/roboterax/xhand1/blob/bbe9d1a9c5d291b6f37230707119ab635d08e7d4/downloads/XHAND1_URDF_MH2.25_20261118_MIT.zip",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/roboterax/xhand1",
+  "commit": "bbe9d1a9c5d291b6f37230707119ab635d08e7d4",
+  "file": "downloads/XHAND1_URDF_MH2.25_20261118_MIT.zip",
+  "archive_member": "xhand_left/urdf/xhand_left.urdf",
+  "archive_sha256": "3f80f364aa63aae723d20a7ab5ad8c8b8e5bea54887e24ffa28ca80c293c1117",
+  "format": "urdf",
+  "author": "RobotEra / Beijing Xingdongjiyuan Co. Ltd.",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T07:38:27Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "colours: one main colour per part as shown in the maker's photo for left_hand_thumb_sensor_link, left_hand_index_sensor_link, left_hand_mid_sensor_link, left_hand_ring_sensor_link, left_hand_pinky_sensor_link",
+   "motion: 12 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_hand_thumb_bend_joint, left_hand_thumb_rota_joint1, left_hand_thumb_rota_joint2, left_hand_index_bend_joint, left_hand_index_joint1, left_hand_index_joint2, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "RobotEra’s left hand is shown in a fixed pose with the thumb extended. The wrist mount is included, but the maker’s model leaves the rectangular electrical connector out and simplifies the mounting face. Small cylinders at the fingertips are reference markers. The dark fingertip pads, screws and finish are simplified.",
+   "zh": "展示星动纪元左手的固定姿态，拇指伸出。原厂模型含腕部安装座，但未包含矩形电气连接器，安装端面也经过简化。指尖处的小圆柱是参考标记。深色指垫、螺钉及表面细节经过简化。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "electrical connector and mounting face",
+   "kind": "c",
+   "note": "The original wrist mesh leaves the rectangular connector slot empty. The six round features are recessed. The connector omission and mounting face are disclosed."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "35 nodes in GLB, 35 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "890 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: the source files store linear colour values; converted to display (sRGB) values; colours: one main colour per part as shown in the maker's photo for left_hand_thumb_sensor_link, left_hand_index_sensor_link, left_hand_mid_sensor_link, left_hand_ring_sensor_link, left_hand_pinky_sensor_link; motion: 12 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_hand_thumb_bend_joint, left_hand_thumb_rota_joint1, left_hand_thumb_rota_joint2, left_hand_index_bend_joint, left_hand_index_joint1, left_hand_index_joint2, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.208 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

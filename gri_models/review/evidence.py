@@ -380,6 +380,7 @@ def build(entry: dict) -> Path:
         'asset': {'variant_label': m.get('variant'), 'options_shown': m.get('options', []),
                   'source_repository': m['provenance']['repository'], 'commit': m['provenance']['commit'],
                   'file_in_repository': m['provenance']['file'], 'format': m['provenance']['format'],
+                  **{k: m['provenance'][k] for k in ('archive_member', 'archive_sha256') if k in m['provenance']},
                   'source_folder_url': m['source_url'], 'publisher_type': m['provenance']['origin'],
                   'names_inside_file': model_names(entry), 'import_notes': m['provenance'].get('import_notes', []),
                   **other_repositories(m), **claims(entry), **assembly_facts(entry, out)},

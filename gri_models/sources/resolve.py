@@ -4,14 +4,18 @@
                                        cache/menagerie, or $GRI_MENAGERIE, or ../menagerie when present)
   rd:<module>[:<file relative to repo>] robot_descriptions.py module (cloned to ~/.cache/robot_descriptions)
   git:<url>@<ref>:<path>               any public git repo (cloned to cache/git/)
+  git:<url>@<commit>:<zip>!<urdf>      URDF package in a ZIP committed by the publisher
   file:<path>                          local file (maker submissions, CAD exports, reconstructions)
 """
 from __future__ import annotations
 
+import hashlib
 import importlib
 import os
 import re
 import subprocess
+import tempfile
+import zipfile
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -39,6 +43,9 @@ class Resolved:
     mesh_dir: Path | None = None
     xacro_args: dict | None = None      # defaults published with the source (robot_descriptions XACRO_ARGS)
     packages: dict | None = None        # extra ROS package name -> folder for $(find) / package://
+    archive_path: str | None = None
+    archive_member: str | None = None
+    archive_sha256: str | None = None
 
 
 def _git(args, cwd):
@@ -67,6 +74,55 @@ def _fmt(p: Path) -> str:
     if s in ('.step', '.stp', '.zip'):
         return 'step'
     return 'mesh'
+
+
+def _archive_urdf(repo: Path, url: str, commit: str, sub: str) -> Resolved:
+    """Keep the Git path and the selected package member distinct in the evidence."""
+    archive, _, member = sub.partition('!')
+
+    def checked(name):
+        if not name or '\\' in name or ':' in name or any(p in ('', '.', '..') for p in name.split('/')):
+            raise ValueError(f'Invalid archive path: {name!r}')
+        return name
+
+    if not checked(archive).lower().endswith('.zip') or not checked(member).lower().endswith('.urdf'):
+        raise ValueError('Expected a ZIP and an exact URDF member')
+    path = repo / archive
+    if path.is_symlink() or repo.resolve() not in path.resolve().parents:
+        raise ValueError('ZIP must be a regular file in the repository')
+    if _git(['hash-object', '--no-filters', '--', archive], repo) != _git(['rev-parse', f'{commit}:{archive}'], repo):
+        raise ValueError('ZIP does not match the pinned Git blob')
+    with path.open('rb') as f:
+        digest = hashlib.file_digest(f, 'sha256').hexdigest()
+    root = CACHE / 'archives' / digest
+    if not root.is_dir():
+        root.parent.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(path) as z, tempfile.TemporaryDirectory(dir=root.parent) as tmp:
+            files = z.infolist()
+            if len(files) > 10000 or sum(x.file_size for x in files) > 512 * 1024**2:
+                raise ValueError('URDF package exceeds extraction limits')
+            seen = set()
+            for item in files:
+                name = checked(item.filename.removesuffix('/')).casefold()
+                if name in seen or (item.external_attr >> 16) & 0o170000 == 0o120000:
+                    raise ValueError(f'Duplicate or symbolic link in URDF package: {item.filename}')
+                seen.add(name)
+            if member not in z.namelist():
+                raise ValueError(f'No URDF member {member}')
+            z.extractall(tmp)
+            try:
+                Path(tmp).rename(root)
+            except OSError:
+                if not root.is_dir():  # another resolver may have finished first
+                    raise
+    model = root / member
+    if not model.is_file() or root.resolve() not in model.resolve().parents:
+        raise ValueError(f'Missing URDF in extracted package: {member}')
+    lic = _license(model, root)
+    url = url.removesuffix('.git')
+    return Resolved(model, 'urdf', url, root, commit, f'{url}/blob/{commit}/{archive}', lic,
+                    lic.read_text() if lic else '', root, archive_path=archive,
+                    archive_member=member, archive_sha256=digest)
 
 
 def resolve(src: str) -> Resolved:
@@ -112,6 +168,10 @@ def resolve(src: str) -> Resolved:
         commit = _git(['rev-parse', 'HEAD'], d)
         if re.fullmatch(r'[0-9a-f]{40}', ref) and commit != ref:
             raise RuntimeError(f'Expected {ref} in {d}, found {commit}')
+        if '.zip!' in sub.lower():
+            if not re.fullmatch(r'[0-9a-f]{40}', ref):
+                raise ValueError('Archived URDF sources require a full Git commit')
+            return _archive_urdf(d, url, commit, sub)
         return Resolved(p, _fmt(p), url.removesuffix('.git'), d, commit,
                         f"{url.removesuffix('.git')}/tree/{commit[:12]}/{Path(sub).parent}", lic,
                         lic.read_text(errors='ignore') if lic else '', d)
