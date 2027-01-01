@@ -323,6 +323,61 @@ def _lugged_actuator(m, spec, verts, text):
                   f"case {case:g}, {axial:.2f} from {d['length_from']}, overall {z.max():.2f} mm; maker nominal {text}")
 
 
+def _servo_flange(m, spec, verts, text):
+    """Check a square motor flange and length from its face, not the cable envelope.
+
+    The keyed shaft faces +Z. The selected no-brake or brake length must match
+    the live text; a different length from the same family is not a fallback.
+    """
+    import numpy as np
+    sha = (m.get('access') or {}).get('sha256')
+    if (not sha or sha != spec.get('sha256') or not spec.get('how') or not text
+            or text != spec.get('text') or spec.get('spec') != 'dimensions_mm'):
+        return False, 'need matching STEP, drawing and live flange dimensions'
+    number = r'(\d+(?:\.\d+)?)'
+    match = re.fullmatch(rf'{number} × {number} mm flange, body length {number} or {number} mm '
+                         r'\((?:without / with brake|depending on version)\)', text)
+    d = spec['servo_flange']
+    if not match or type(d.get('brake')) is not bool:
+        return False, 'need flange and both length options and explicit brake selection'
+    w, h, short, long = map(float, match.groups())
+    length = long if d['brake'] else short
+    dims = [d.get(k) for k in ('shaft_length_mm', 'shaft_diameter_mm', 'pilot_mm',
+                               'bolt_circle_mm', 'hole_mm')]
+    if (not all(isinstance(x, (int, float)) and np.isfinite(x) and x > 0 for x in dims)
+            or not (0 < short < long and 0 < w == h)):
+        return False, 'invalid flange drawing'
+    shaft, diameter, pilot, pitch, hole = dims
+    v = np.asarray(verts, dtype=float) * 1000
+    if v.ndim != 2 or v.shape[1] != 3 or not v.size or not np.isfinite(v).all():
+        return False, 'missing flange surface'
+    depth = v[:, 2].max() - v[:, 2]
+    face = np.abs(depth - shaft) < .025
+    xy = v[:, :2]
+    if not face.any() or np.max(np.abs(np.ptp(xy[face], axis=0) - w)) > .1:
+        return False, 'missing square flange at shaft datum'
+    if abs(depth.max() - shaft - length) > .2:
+        return False, 'body length does not match the selected brake option'
+    xy = xy - (xy[face].min(0) + xy[face].max(0)) / 2
+
+    def ring(points, size):
+        radii = np.linalg.norm(points, axis=1)
+        x, y = points[np.abs(radii - size / 2) < .06].T
+        return np.histogram(np.arctan2(y, x), bins=16, range=(-np.pi, np.pi))[0].all()
+
+    # 3 mm register, before the mounting plane. The key projects beyond the
+    # circular shaft, so its box alone cannot establish the shaft diameter.
+    if (not ring(xy[(depth > .5) & (depth < shaft - 3.3)], diameter)
+            or not ring(xy[(depth > shaft - 3.1) & (depth < shaft - 1)], pilot)):
+        return False, 'shaft or mounting pilot does not match drawing'
+    for corner in ((1, 1), (1, -1), (-1, 1), (-1, -1)):
+        local = xy[face] - np.array(corner) * pitch / np.sqrt(8)
+        if np.linalg.norm(local, axis=1).min() < hole / 2 - .06 or not ring(local, hole):
+            return False, 'incomplete four-hole mounting pattern'
+    return True, (f'{w:g} × {h:g} mm flange, body {depth.max()-shaft:.2f} mm, shaft '
+                  f'Ø{diameter:g} × {shaft:g}, pilot Ø{pilot:g}, four Ø{hole:g} on Ø{pitch:g} mm')
+
+
 def _servo_housing(m, spec, verts, points, text) -> tuple[bool, str]:
     """Measure a servo's six case planes and check the projecting shaft and mounting ears separately.
 
@@ -402,6 +457,8 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
         if now is not None and now != spec['text']:
             return False, f"catalog size '{spec['text']}' differs from the live {spec['spec']} '{now}'"
     if spec.get('measure') == 'box':
+        if 'servo_flange' in spec:
+            return _servo_flange(m, spec, verts, now if spec.get('text') else None)
         if 'servo_housing' in spec:
             return _servo_housing(m, spec, verts, points, now if spec.get('text') else None)
         if 'lugged_actuator' in spec:

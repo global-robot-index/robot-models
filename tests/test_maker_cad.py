@@ -39,6 +39,35 @@ def test_size_within_three_percent():
     assert not ok and '9.1' in why
 
 
+def test_square_servo_needs_selected_length_and_all_four_mounts():
+    import numpy as np
+    text = '60 × 60 mm flange, body length 88 or 127.5 mm (without / with brake)'
+    m = {'slug': 'servo', 'access': {'sha256': 'motor'}}
+    drawing = dict(brake=False, shaft_length_mm=30, shaft_diameter_mm=14, pilot_mm=50,
+                   bolt_circle_mm=70, hole_mm=5.5)
+    spec = dict(servo_flange=drawing, spec='dimensions_mm', measure='box', text=text,
+                how='manufacturer no-brake drawing', sha256='motor')
+
+    def circle(radius, z):
+        angles = np.arange(64) * np.pi / 32
+        return np.column_stack([radius*np.cos(angles), radius*np.sin(angles), np.full(64, z)])
+
+    corners = np.array([[1, 1, 0], [1, -1, 0], [-1, 1, 0], [-1, -1, 0]])
+    holes = [circle(2.75, 0) + c * 35 / np.sqrt(2) for c in corners]
+    def check(mounts, rear=88, live=text):
+        pts = np.vstack([corners * 30, *mounts, circle(25, 2), circle(7, 14),
+                         circle(6, 30), [55, 42, -rear]])  # outlet projects past flange
+        return mc.size_check(m, spec, live_text=lambda *args: live, verts=pts / 1000)[0]
+
+    assert check(holes)
+    assert not check(holes[:3])
+    assert not check(holes, rear=127.5)
+    assert not check(holes, live=None)
+    assert not check(holes, live=text.replace('88', '106'))
+    drawing['brake'] = True
+    assert check(holes, rear=127.5)
+
+
 def test_servo_size_checks_housing_separately_from_ears_and_output_shaft():
     import numpy as np
     import trimesh
