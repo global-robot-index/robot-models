@@ -49,6 +49,7 @@ class RobotIR:
     up: str = 'z'          # 'z' (ROS, MuJoCo) or 'y' (glTF)
     source_format: str = ''
     notes: list[str] = field(default_factory=list)
+    workspace: dict | None = None  # STEP: ruler from a separate, omitted swept volume
 
     def body(self, key: str) -> Body:
         return next(b for b in self.bodies if b.key == key)

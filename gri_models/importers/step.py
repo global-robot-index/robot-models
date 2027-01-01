@@ -180,6 +180,7 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
     """STEP (or a ZIP holding one) -> RobotIR with one body per named solid, outside only.
 
     drop     [{'match': regex, 'why': text}] removes parts by name; each rule must match something.
+             Set workspace=True on one rule to measure a full swept solid before removal.
     keep     regex: parts that are never removed by the automatic rules (a name like 'pin' that is real hardware).
     colours  {regex: rgba} for parts the maker photos show with a clear colour; default_colour for the rest.
     join_shell_colour  opt in to joining split caps and walls with identical vertices, in this RGBA.
@@ -238,11 +239,21 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
             remove(k, 'working envelope / keep-out volume (by name)')
         elif FASTENER.search(names[k]):
             remove(k, 'fastener or pin (by name)')
+    workspace = None
     for r in drop or []:
         rx = re.compile(r['match'], re.I)
         hit = [k for k in parts if rx.search(names[k])]
         if not hit:
             raise ValueError(f"drop: nothing matches {r['match']!r}")
+        if r.get('workspace'):
+            if workspace is not None or len(hit) != 1 or up not in ('y', 'z') or unit_scale != 1:
+                raise ValueError('expected one full STEP workspace at native scale, Y or Z up')
+            # In the original assembly frame: four independently measured radii
+            # and the farthest point. A bounding box alone would also fit a cube.
+            plane = [0, 2] if up == 'y' else [0, 1]
+            xy = parts[hit[0]].vertices[:, plane] * 1000
+            workspace = dict(name=names[hit[0]], radii_mm=[
+                *(-xy.min(axis=0)), *xy.max(axis=0), np.linalg.norm(xy, axis=1).max()])
         for k in hit:
             remove(k, r['why'])
     if len(parts) > 3:  # an oversized body (an envelope drawn as a solid) next to hardware a third its size
@@ -261,6 +272,9 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
         notes.append(f'removed {len(ns)} part(s), {why}: ' + ', '.join(sorted(set(ns))[:8]) + (' ...' if len(set(ns)) > 8 else ''))
     if not parts:
         raise ValueError('every part was removed')
+    if workspace is not None:
+        extent = np.ptp(np.concatenate([m.vertices for m in parts.values()]), axis=0)
+        workspace['hardware_mm'] = extent[[0, 2, 1] if up == 'y' else [0, 1, 2]] * 1000
     notes.append(f'kept {len(parts)} of {total} parts')
 
     cx = [(re.compile(rx, re.I), np.asarray(c, float)) for rx, c in (colours or {}).items()]
@@ -278,4 +292,4 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
             seen[b.name] = seen.get(b.name, 0) + 1
             if seen[b.name] > 1:
                 b.name = f'{b.name} #{seen[b.name]}'
-    return RobotIR(bodies=bodies, joints=[], up=up, source_format='step', notes=notes)
+    return RobotIR(bodies=bodies, joints=[], up=up, source_format='step', notes=notes, workspace=workspace)

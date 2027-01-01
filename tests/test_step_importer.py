@@ -51,6 +51,32 @@ def test_unit_scale(monkeypatch, tmp_path):
     assert np.ptp(v[:, 2]) == pytest.approx(1.1 * 0.001, rel=1e-3)
 
 
+@pytest.mark.parametrize('up', ['y', 'z'])
+def test_joint_limited_workspace(monkeypatch, tmp_path, up):
+    from gri_models.maker_cad import size_check
+    from gri_models.processing.normalize import normalize
+    volume = trimesh.creation.cylinder(radius=1.5, height=2, sections=128)
+    if up == 'y':
+        volume.apply_transform(trimesh.transformations.rotation_matrix(np.pi / 2, [1, 0, 0]))
+    rule = {'match': '^Sweep$', 'why': 'operating diagram', 'workspace': True}
+    spec = {'spec': 'reach_mm', 'figure_mm': 1500, 'measure': 'cad_workspace',
+            'sha256': 'test', 'how': 'Full wrist locus in drawing'}
+
+    def check(solid, scale=1, sha='test', live=1500):
+        ir = load(monkeypatch, tmp_path, {**ROBOT, 'Sweep': solid}, drop=[rule], keep='.', up=up)
+        assert all(b.name != 'Sweep' for b in ir.bodies)
+        w, h, d = normalize(ir, scale=scale)['size']
+        m = {'slug': 'arm', 'size_m': [w, d, h], 'access': {'sha256': sha}}
+        return size_check(m, spec, live=lambda *_: live, workspace=ir.workspace)[0]
+
+    assert check(volume)
+    assert not check(volume, live=None)
+    assert not check(volume, sha='another-file')
+    assert not check(volume, scale=.95)
+    assert not check(volume.copy().apply_translation([.012, 0, 0]))
+    assert not check(box((3, 3, 3)))  # four extremes match, radial distance does not
+
+
 def test_level_tilted_assembly(monkeypatch, tmp_path):
     sc = trimesh.Scene()
     tilt = trimesh.transformations.rotation_matrix(np.deg2rad(11), [1, 0, 0])

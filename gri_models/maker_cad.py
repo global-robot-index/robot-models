@@ -264,7 +264,8 @@ def _round_mount(verts, end: str, box) -> tuple[bool, str]:
                 f"(limit {TOLERANCE * 100:g} % or 1 mm)")
 
 
-def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None, live_text=db_text, points=None) -> tuple[bool, str]:
+def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None, live_text=db_text, points=None,
+               workspace=None) -> tuple[bool, str]:
     """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
     if not spec:
         return False, 'no maker figure to compare with (size_check missing): not publishable'
@@ -339,12 +340,17 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
                     break
         return ok, f"{detail} ({spec.get('spec', 'catalog')}{'; ' + note if note else ''})"
     fig = float(spec['figure_mm'])
+    now = None
     if spec.get('spec') and spec.get('text') is None:
         now = live(slug, spec['spec'])
         if now is not None:
             now *= {'cm': 10, 'm': 1000}.get(str(spec['spec']).rsplit('_', 1)[-1], 1)
         if now is not None and abs(now - fig) > 1e-6 * max(fig, 1):
             return False, f"catalog figure {fig:g} mm differs from the live database {spec['spec']} = {now:g}"
+    if spec.get('measure') == 'cad_workspace':
+        if spec.get('spec') != 'reach_mm' or now is None:
+            return False, 'workspace needs a live reach in mm'
+        return _workspace_check(m, spec, fig, workspace)
     if spec.get('measure') == 'cad_axes':
         return _cad_axes_check(m, spec, fig)
     if spec.get('measure') == 'arm_sum':
@@ -359,6 +365,27 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
             return True, f"{why}; whole file: {got:.1f} mm ({spec.get('spec', 'catalog')})"
     return off <= tol, (f"model {got:.1f} mm ({spec.get('measure', 'max')}{'; ' + spec['how'] if spec.get('how') else ''}) "
                         f"vs maker figure {fig:g}{f' to {top:g}' if top != fig else ''} mm ({spec.get('spec', 'catalog')}): {off * 100:.1f} % (limit {tol * 100:g} %)")
+
+
+def _workspace_check(m: dict, spec: dict, fig: float, workspace: dict | None) -> tuple[bool, str]:
+    """Joint-limited reach: use the maker's full swept solid, not a straight link sum.
+
+    Require the same source, the drawing, both diameters and the outer arc,
+    and verify that the retained hardware still has its native dimensions.
+    """
+    import numpy as np
+    sha = (m.get('access') or {}).get('sha256')
+    if not workspace or not sha or sha != spec.get('sha256') or not spec.get('how'):
+        return False, 'missing STEP workspace, drawing evidence or matching file hash'
+    radii = np.asarray(workspace['radii_mm'])
+    built = np.asarray(m['size_m']) * 1000
+    if not (np.isfinite(fig) and fig > 0 and radii.shape == (5,) and np.isfinite(radii).all()):
+        return False, 'invalid workspace measurements'
+    if not (np.allclose(built, workspace['hardware_mm'], rtol=0, atol=.501) and .6 <= built.max() / fig <= 2.2):
+        return False, 'assembled hardware dimensions differ from the original STEP or expected arm scale'
+    ok = bool(np.all(np.abs(radii - fig) <= .001 * fig))
+    return ok, (f"STEP {workspace['name']} radii {radii.min():.2f}–{radii.max():.2f} mm vs maker reach "
+                f"{fig:g} mm (limit 0.1 %); retained hardware {built.tolist()} mm. {spec['how']}")
 
 
 def _cad_axes_check(m: dict, spec: dict, fig: float) -> tuple[bool, str]:

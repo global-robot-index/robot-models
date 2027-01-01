@@ -413,7 +413,7 @@ def build(entry: dict, render: bool = True) -> dict:
         'limitations': list(entry.get('limits', [])),
         'photo_resolution': list(entry.get('photo_resolution', [])),
     }
-    vopts = {**opts, '_verts': np.concatenate([v for v, _, _ in meshes.values()])} if mc else opts
+    vopts = {**opts, '_verts': np.concatenate([v for v, _, _ in meshes.values()]), '_workspace': ir.workspace} if mc else opts
     if mc and (opts.get('size_check') or {}).get('core'):
         import trimesh
         whole = trimesh.util.concatenate([trimesh.Trimesh(v, f, process=False) for v, f, _ in meshes.values()])
