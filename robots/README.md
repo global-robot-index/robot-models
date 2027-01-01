@@ -1,6 +1,6 @@
 # Robot 3D models
 
-332 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+333 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -149,6 +149,7 @@
 | [Hello Robot Stretch 4](hello-robot-stretch-4/) | Stretch 4 with the SG4 gripper (Hello Robot model SE4, batch "francis") | [hello-robot/stretch4_urdf](https://github.com/hello-robot/stretch4_urdf) | BSD-3-Clause-Clear | [3D view](https://globalrobotindex.com/en/robots/hello-robot-stretch-4#model3d) |
 | [Hesai XT32](hesai-xt32/) | XT32 — static exterior; hardware revision unmarked in source | [clearpathrobotics/clearpath_common](https://github.com/clearpathrobotics/clearpath_common) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/hesai-xt32#model3d) |
 | [Hiwonder NexArm](hiwonder-nexarm/) | NexArm – standalone arm with parallel gripper | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | MIT | [3D view](https://globalrobotindex.com/en/robots/hiwonder-nexarm#model3d) |
+| [Hiwonder ROSOrin Pro](hiwonder-rosorin-pro/) | ROSOrin Pro – Mecanum base with arm and parallel gripper | [Hiwonder/ROSOrin-Pro](https://github.com/Hiwonder/ROSOrin-Pro) | MIT | [3D view](https://globalrobotindex.com/en/robots/hiwonder-rosorin-pro#model3d) |
 | [Intel RealSense D405](intel-realsense-d405/) | RealSense D405 — exterior camera model, no articulation | [realsenseai/realsense-ros](https://github.com/realsenseai/realsense-ros) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/intel-realsense-d405#model3d) |
 | [Intel RealSense D415](intel-realsense-d415/) | RealSense D415 — exterior camera model, no articulation | [realsenseai/realsense-ros](https://github.com/realsenseai/realsense-ros) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/intel-realsense-d415#model3d) |
 | [Intel RealSense D435](intel-realsense-d435/) | RealSense D435 — exterior camera model, no articulation | [realsenseai/realsense-ros](https://github.com/realsenseai/realsense-ros) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/intel-realsense-d435#model3d) |

@@ -429,6 +429,29 @@ def build(entry: dict) -> Path:
             raise ValueError('only include trees of public GitHub packages')
         res = resolve(entry['src'])
         facts['licence'].update(pinned_tree(res.repo_dir, m['provenance']['commit']))
+    if entry['src'].startswith('roszip:'):
+        # A web reader cannot inspect a binary ZIP. Give it the publisher's actual
+        # package manifest and joint description, not just our licence summary.
+        from ..sources.resolve import resolve
+        from zipfile import ZipFile
+        res = resolve(entry['src'])
+        if res.archive_sha256 != m['provenance']['archive_sha256']:
+            raise ValueError('ROS archive changed since the reviewed build')
+        package = res.path.parent.parent / 'package.xml'
+        with ZipFile(ROOT / 'cache' / 'downloads' / f'{res.archive_sha256}.zip') as archive:
+            originals = {}
+            for path in (package, res.path):
+                name = path.relative_to(res.repo_dir).as_posix()
+                raw = archive.read(name)
+                if path.read_bytes() != raw:
+                    raise ValueError(f'Unpacked file differs from the original: {name}')
+                target = 'original-' + path.name + '.txt'
+                (out / target).write_bytes(raw)
+                originals[target] = name
+            facts['licence']['ros_package'] = {
+                'original_text_files': originals,
+                'archive_members': sorted(n for n in archive.namelist() if not n.endswith('/')),
+            }
     if (m.get('license_info') or {}).get('spdx') == 'GPL-3.0' and m.get('corresponding_source'):
         facts['corresponding_source'] = source_packet(m, out)
     if m.get('access'):

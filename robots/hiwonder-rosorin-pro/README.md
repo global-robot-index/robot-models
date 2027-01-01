@@ -1,7 +1,7 @@
 # Hiwonder ROSOrin Pro 3D model
 
 **Model shown:** ROSOrin Pro – Mecanum base with arm and parallel gripper  
-Specs, photos and sources: [Hiwonder ROSOrin Pro on Global Robot Index](https://globalrobotindex.com/en/robots/hiwonder-rosorin-pro).  
+Interactive 3D, specs and sources: [Hiwonder ROSOrin Pro on Global Robot Index](https://globalrobotindex.com/en/robots/hiwonder-rosorin-pro#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/hiwonder-rosorin-pro) · [all Hiwonder robots](https://globalrobotindex.com/en/companies/hiwonder) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -31,7 +31,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =hiwonder-rosorin-pro`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/hiwonder-rosorin-pro--1b6a784905d7.glb) (version `1b6a784905d7`), or rebuild it with `python -m gri_models.build =hiwonder-rosorin-pro`.
 - Size: 0.545 m tall, 209666 triangles, 1067 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/hiwonder-rosorin-pro/`](../../review/hiwonder-rosorin-pro/).
