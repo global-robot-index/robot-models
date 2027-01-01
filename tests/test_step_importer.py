@@ -51,6 +51,27 @@ def test_unit_scale(monkeypatch, tmp_path):
     assert np.ptp(v[:, 2]) == pytest.approx(1.1 * 0.001, rel=1e-3)
 
 
+def test_level_tilted_assembly(monkeypatch, tmp_path):
+    sc = trimesh.Scene()
+    tilt = trimesh.transformations.rotation_matrix(np.deg2rad(11), [1, 0, 0])
+    for name, m in ROBOT.items():
+        # Keep placement in the scene graph, separate from local mesh geometry.
+        world = tilt @ trimesh.transformations.translation_matrix(m.centroid)
+        sc.add_geometry(m.copy().apply_translation(-m.centroid), node_name=name, transform=world)
+    glb = tmp_path / 'tilted.glb'
+    glb.write_bytes(trimesh.exchange.gltf.export_glb(sc))
+    monkeypatch.setattr(step, 'tessellate', lambda *args: glb)
+    f = tmp_path / 'tilted.step'
+    f.write_text('x')
+    ir = step.load(f, rotate_x_deg=-11)
+    assert len(ir.bodies) == len(ROBOT)
+    for body in ir.bodies:
+        assert np.allclose(body.pieces[0].v, ROBOT[body.name].vertices, atol=1e-7)
+        assert np.allclose(body.origin, ROBOT[body.name].centroid)
+    with pytest.raises(ValueError, match='finite'):
+        step.load(f, rotate_x_deg=np.nan)
+
+
 def test_material_split_solid_keeps_every_triangle(monkeypatch, tmp_path):
     cube = box((1, 1, 1))
     caps = np.abs(cube.face_normals[:, 2]) == 1

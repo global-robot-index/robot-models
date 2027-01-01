@@ -175,18 +175,25 @@ def _join_split_shells(parts, names, cols, rgba, notes):
 def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str | None = None,
          drop: list[dict] | None = None, keep: str | None = None, hide_enclosed: bool = True,
          tol: tuple[float, float] = (0.2, 0.5), colours: dict | None = None, default_colour=None,
-         envelope_ratio: float = 3.0, join_shell_colour: list[float] | None = None) -> RobotIR:
+         envelope_ratio: float = 3.0, join_shell_colour: list[float] | None = None,
+         rotate_x_deg: float = 0.0) -> RobotIR:
     """STEP (or a ZIP holding one) -> RobotIR with one body per named solid, outside only.
 
     drop     [{'match': regex, 'why': text}] removes parts by name; each rule must match something.
     keep     regex: parts that are never removed by the automatic rules (a name like 'pin' that is real hardware).
     colours  {regex: rgba} for parts the maker photos show with a clear colour; default_colour for the rest.
     join_shell_colour  opt in to joining split caps and walls with identical vertices, in this RGBA.
+    rotate_x_deg  level a tilted mounting plane, about the source X axis before up-axis conversion.
     """
+    if not np.isfinite(rotate_x_deg):
+        raise ValueError('STEP X rotation must be finite')
     step = extract(path, member)
     glb = tessellate(step, *tol)
     sc = trimesh.load(str(glb), force='scene')
     notes: list[str] = [f'source: STEP {step.name}, tessellated with Open CASCADE (linear tolerance {tol[0]:g} mm-scale units, angular {tol[1]:g} rad)']
+    if rotate_x_deg:
+        rotation = trimesh.transformations.rotation_matrix(np.deg2rad(rotate_x_deg), [1, 0, 0])
+        notes.append(f'levelled the assembly by rotating {rotate_x_deg} degrees about source X')
     parts: dict[str, trimesh.Trimesh] = {}
     names: dict[str, str] = {}
     cols: dict[str, np.ndarray | None] = {}
@@ -196,6 +203,9 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
         gm = sc.geometry[gname]
         if not len(getattr(gm, 'faces', [])):
             continue
+        # Apply in assembly coordinates, so off-origin parts and their placements turn together.
+        if rotate_x_deg:
+            T = rotation @ T
         pts = trimesh.transform_points(np.asarray(gm.vertices, float), T) * unit_scale
         faces, bad = drop_stray(np.asarray(gm.faces, np.int64), pts)
         stray += bad
