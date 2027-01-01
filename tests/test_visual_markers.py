@@ -52,6 +52,26 @@ def test_data_submodule_resolves_nested_xacro_and_package_mesh(tmp_path, monkeyp
         build.load_ir(res, dict(xacro_mount='vendor_description/../bad'))
 
 
+def test_urdf_template_expands_only_on_request_and_review_uses_built_names(tmp_path, monkeypatch):
+    from gri_models.review import evidence
+
+    monkeypatch.setattr(build, 'ROOT', tmp_path)
+    monkeypatch.setattr(evidence, 'ROOT', tmp_path)
+    path = tmp_path / 'agv.urdf'
+    path.write_text('<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="agv">'
+                    '<xacro:arg name="namespace" default=""/>'
+                    '<xacro:property name="namespace" value="$(arg namespace)"/>'
+                    '<link name="${namespace}chassis">' + BOX + '</link></robot>')
+    src = 'file:' + str(path)
+    res = build.resolve(src)
+    assert build.load_ir(res, {}).bodies[0].name == '${namespace}chassis'
+    opts = dict(expand_xacro=True, xacro_args={'namespace': 'demo_'}, _slug='example')
+    assert build.load_ir(res, opts).bodies[0].name == 'demo_chassis'
+    names = evidence.model_names(dict(src=src, opts=opts, gri='example'))
+    assert names['links'] == ['demo_chassis']
+    assert names['xacro_arguments_used'] == {'namespace': 'demo_'}
+
+
 def test_omission_retains_graph_pose_and_source(source):
     original = source.read_bytes()
     ordinary = urdf.load(source, cfg={'drive': 0.5})

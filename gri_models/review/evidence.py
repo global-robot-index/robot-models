@@ -278,11 +278,12 @@ def pinned_tree(repo: Path, commit: str) -> dict:
 
 def model_names(entry: dict) -> dict:
     """Names written inside the source file (robot / model name, link and joint names)."""
-    from ..sources.resolve import resolve
+    from ..sources.resolve import input_format, resolve
     try:
         res = resolve(entry['src'])
+        fmt = input_format(res, entry.get('opts') or {})
         p = res.path
-        if res.fmt == 'usd':
+        if fmt == 'usd':
             from ..importers import simready
             ir = simready.load(p)
             base, = [b for b in ir.bodies if not b.parent]
@@ -294,9 +295,9 @@ def model_names(entry: dict) -> dict:
                     'base_contact_xy_mm': np.ptp(contact[:, :2], axis=0).round(3).tolist(),
                     'base_measurement': f'{base.name}: XY span of vertices within 0.3 mm of lowest Z, native USD pose',
                     'package_manifest_sha256': entry['src'].rsplit('!', 1)[1]}
-        if res.fmt == 'step' or p.suffix.lower() in ('.step', '.stp', '.zip'):
+        if fmt == 'step' or p.suffix.lower() in ('.step', '.stp', '.zip'):
             return step_names(p, ((entry.get('opts') or {}).get('step') or {}).get('member'))
-        if res.fmt == 'xacro':
+        if fmt == 'xacro':
             c = ROOT / 'cache' / 'xacro' / f"{entry.get('asset') or entry['gri']}.urdf"
             p = c if c.exists() else p
         from ..importers.urdf import parse_robot_xml
@@ -327,7 +328,7 @@ def model_names(entry: dict) -> dict:
             out['expanded_from'] = ('names read from the compiled MuJoCo model, which merges the included files: '
                                     + ', '.join(e.get('file') for e in root.findall('.//include')))
         args = {**(res.xacro_args or {}), **((entry.get('opts') or {}).get('xacro_args') or {})}
-        if res.fmt == 'xacro':
+        if fmt == 'xacro':
             out['xacro_arguments_used'] = args
             out['expanded_from'] = 'names read from the URDF produced by expanding the xacro with these arguments'
         return out

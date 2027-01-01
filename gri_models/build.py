@@ -21,7 +21,7 @@ from . import __version__
 from .importers import mesh as mesh_imp, mjcf, step as step_imp, urdf
 from .policy import FIDELITY, MAKER_CAD, detect_spdx, license_status, modes
 from .processing import explode, export, normalize, segmentation, validate
-from .sources.resolve import resolve, spdx_of
+from .sources.resolve import input_format, resolve, spdx_of
 
 ROOT = Path(__file__).resolve().parents[1]
 ROBOTS = ROOT / 'robots'
@@ -122,17 +122,18 @@ def _renames(res, opts):
 
 def load_ir(res, opts):
     cfg = opts.get('cfg')
-    if res.fmt == 'usd':
+    fmt = input_format(res, opts)
+    if fmt == 'usd':
         from .importers import simready
         return simready.load(res.path)
-    if res.fmt == 'mjcf':
+    if fmt == 'mjcf':
         return mjcf.load(res.path, keyframe=opts.get('keyframe', 0), cfg=cfg)
-    if res.fmt == 'urdf':
+    if fmt == 'urdf':
         if cfg == 'ros2_control':
             cfg = initial_pose(res.path)
         return urdf.load(res.path, mesh_dir=res.mesh_dir, cfg=cfg, mesh_colours=bool(opts.get('mesh_colours')), renames=_renames(res, opts),
                          omit_visual_markers=opts.get('omit_visual_markers'))
-    if res.fmt == 'xacro':
+    if fmt == 'xacro':
         from .importers import xacro
         if 'xacro_mount' in opts:
             # Some manufacturers distribute just the ROS package's data submodule.
@@ -185,7 +186,7 @@ def load_ir(res, opts):
         for k, r in extra.items():
             ir.notes.append(f'xacro package {k} taken from {r.repo_url} at {r.commit[:12]}')
         return ir
-    if res.fmt == 'step':
+    if fmt == 'step':
         return step_imp.load(res.path, up=opts.get('up', 'z'), unit_scale=opts.get('unit_scale', 1.0), **(opts.get('step') or {}))
     return mesh_imp.load(res.path, up=opts.get('up', 'y'), unit_scale=opts.get('unit_scale', 1.0))
 
@@ -444,7 +445,7 @@ def build(entry: dict, render: bool = True) -> dict:
         'provenance': {'repository': entry['source_page'] if mc else res.repo_url, 'commit': (res.commit or sha[:12]) if mc else res.commit,
                        'file': res.archive_path or (str(res.path.relative_to(res.repo_dir)) if res.repo_dir in res.path.parents else res.path.name),
                        **({'archive_member': res.archive_member, 'archive_sha256': res.archive_sha256} if res.archive_path else {}),
-                       'format': res.fmt, 'author': entry.get('author', ''), 'origin': 'maker-cad' if mc else entry.get('origin', 'lab'),
+                        'format': input_format(res, opts), 'author': entry.get('author', ''), 'origin': 'maker-cad' if mc else entry.get('origin', 'lab'),
                        'converted': {'tool': f'gri-models {__version__}', 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())},
                        'ai': {'used': False}, 'import_notes': ir.notes[:20],
                        # other repositories whose files (meshes) this model uses, with their licences

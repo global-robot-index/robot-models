@@ -1,6 +1,6 @@
 # Robot 3D models
 
-338 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+339 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [AGIBOT X2 Ultra](agibot-x2-ultra-omnipicker/) | X2 Ultra (New Version) with OmniPicker grippers (AgiBot model file X2-Ultra_omnipicker) | [AgibotTech/agibot_x2_urdf](https://github.com/AgibotTech/agibot_x2_urdf) | MulanPSL-2.0 | [configurator](https://globalrobotindex.com/en/robots/agibot-x2-ultra#configure) |
 | [Agile Robots Diana 7](agile-robots-diana-7/) | Diana 7 — bare seven-axis arm, no tool or control box | [AgileRobots-APAC/diana_description](https://github.com/AgileRobots-APAC/diana_description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/agile-robots-diana-7#model3d) |
 | [AgileX Robotics NERO](agilex-robotics-nero/) | NERO seven-axis arm with AgileX parallel gripper | [agilexrobotics/agx_arm_urdf](https://github.com/agilexrobotics/agx_arm_urdf) | MIT | [3D view](https://globalrobotindex.com/en/robots/agilex-robotics-nero#model3d) |
+| [AgileX Robotics PiPER X](agilex-robotics-piper-x/) | PiPER X with spherical wrist and AgileX parallel gripper | [agilexrobotics/agx_arm_urdf](https://github.com/agilexrobotics/agx_arm_urdf) | MIT | [3D view](https://globalrobotindex.com/en/robots/agilex-robotics-piper-x#model3d) |
 | [ANYbotics ANYmal](anybotics-anymal/) | ANYmal C | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/anybotics-anymal#model3d) |
 | [Apptronik Apollo](apptronik-apollo/) | Apollo | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/apptronik-apollo#model3d) |
 | [Astribot S1](astribot-s1/) | Astribot S1 (Astribot model file s1.xml, release v2.1.2) | [Astribot-Dev/astribot_descriptions](https://github.com/Astribot-Dev/astribot_descriptions) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/astribot-s1#model3d) |

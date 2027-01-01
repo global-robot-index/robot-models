@@ -50,6 +50,13 @@ class Resolved:
     archive_sha256: str | None = None
 
 
+def input_format(res: Resolved, opts: dict) -> str:
+    """Some ROS packages put a Xacro template in a file ending in .urdf."""
+    if res.fmt == 'urdf' and opts.get('expand_xacro') is True:
+        return 'xacro'
+    return res.fmt
+
+
 def _git(args, cwd):
     return subprocess.run(['git', *args], cwd=cwd, capture_output=True, text=True, check=True).stdout.strip()
 

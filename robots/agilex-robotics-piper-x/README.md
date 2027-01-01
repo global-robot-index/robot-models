@@ -1,7 +1,7 @@
 # AgileX Robotics PiPER X 3D model
 
 **Model shown:** PiPER X with spherical wrist and AgileX parallel gripper  
-Specs, photos and sources: [AgileX Robotics PiPER X on Global Robot Index](https://globalrobotindex.com/en/robots/agilex-robotics-piper-x).  
+Interactive 3D, specs and sources: [AgileX Robotics PiPER X on Global Robot Index](https://globalrobotindex.com/en/robots/agilex-robotics-piper-x#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/agilex-robotics-piper-x) · [all AgileX Robotics robots](https://globalrobotindex.com/en/companies/agilex-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -30,7 +30,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =agilex-robotics-piper-x`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/agilex-robotics-piper-x--3dc0dfd04211.glb) (version `3dc0dfd04211`), or rebuild it with `python -m gri_models.build =agilex-robotics-piper-x`.
 - Size: 0.566 m tall, 220000 triangles, 1155 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/agilex-robotics-piper-x/`](../../review/agilex-robotics-piper-x/).
