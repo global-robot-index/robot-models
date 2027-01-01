@@ -68,6 +68,20 @@ def test_one_hop_requires_even_single_character_variants(monkeypatch, suffix):
     assert maker_pages({'name_en': f'PiPER {suffix}', 'image_source_url': page}) == [url, page]
 
 
+def test_exact_product_page_can_contain_another_robot_in_the_series(monkeypatch, tmp_path):
+    page = 'https://maker.example/products/piper-x'
+    explicit = page + '/dimension.jpg'
+    exact = 'https://maker.example/gallery/PiPER_X-front.jpg'
+    fetch(monkeypatch, image_bytes(2))
+    monkeypatch.setattr(refs, 'maker_pages', lambda *a: [page])
+    monkeypatch.setattr(refs, 'page_images', lambda *a: [
+        (3, 'https://maker.example/scout_PiPER.jpg?v=piper-x'),
+        (2, 'https://maker.example/PiPER-XL.png'), (2, exact)])
+    entry = {'ref_images': [{'url': explicit, 'page': page}]}
+    result = refs.collect(entry, {'name_en': 'PiPER X'}, tmp_path)
+    assert [r['image_url'] for r in result] == [explicit, exact]
+
+
 def test_reach_digits_in_media_ids_are_not_model_references(monkeypatch):
     page = 'https://maker.example/products'
     fetch(monkeypatch, b'<img src="/20261231/1798700363_607708.JPG">'

@@ -440,6 +440,10 @@ def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dic
     # A generic product index may start with a completely different model. Its
     # first unlabelled image is only a fallback when we lack a maker reference.
     have_maker = any(r['kind'] == 'maker' for r in refs)
+    # Even an exact product page often contains galleries for other variants.
+    # If we have attributed references, a family-only filename is not enough
+    # to add another shot of a model with a single-character suffix (PiPER X).
+    variant = re.fullmatch(r'([a-z0-9]{2,})[\s_-]+([a-z0-9])', name.strip(), re.I)
     got = 0
     home = ((robot.get('companies') or {}).get('website') or '').lower()
     # images that also appear on the home page are site-wide banners (e.g. a quadruped og:image on an arm page)
@@ -452,6 +456,11 @@ def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dic
                 continue
             if have_maker and score <= 0:
                 continue
+            if have_maker and variant:
+                family, suffix = variant.groups()
+                path = urllib.parse.unquote(urllib.parse.urlsplit(u).path)
+                if not re.search(rf'(?<![a-z0-9]){family}[\s_-]*{suffix}(?![a-z0-9])', path, re.I):
+                    continue
             if (page == home or u in banners) and not _names_model(u, toks):
                 continue  # site-wide banners need a model match in the address
             seen.add(u)
