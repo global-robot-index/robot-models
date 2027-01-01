@@ -18,7 +18,7 @@ def packages(repo_dir: Path) -> dict[str, Path]:
 
 
 def expand(path: Path, repo_dir: Path, args: dict | None = None, out: Path | None = None,
-           extra: dict | None = None) -> Path:
+           extra: dict | None = None, *, omit_material_include: str | None = None) -> Path:
     pkgs = {**packages(repo_dir), **{k: Path(v) for k, v in (extra or {}).items()}}
 
     def find(pkg):
@@ -41,7 +41,23 @@ def expand(path: Path, repo_dir: Path, args: dict | None = None, out: Path | Non
 
     xacro.safe_eval = legacy_extra_include
     try:
-        doc = xacro.process_file(str(path), mappings={k: str(v) for k, v in (args or {}).items()})
+        mappings = {k: str(v) for k, v in (args or {}).items()}
+        if omit_material_include:
+            # Some robots import a separately licensed colour palette. Omit that one
+            # top-level include before expansion, without opening it or changing the checkout.
+            if not re.fullmatch(r'\$\(find \w+\)/urdf/materials\.urdf\.xacro', omit_material_include):
+                raise ValueError('expected a package material palette')
+            xacro.init_stacks(str(path))
+            doc = xacro.parse(None, str(path))
+            root = doc.documentElement
+            matches = [node for node in root.childNodes
+                       if node.nodeName == 'xacro:include' and node.getAttribute('filename') == omit_material_include]
+            if len(matches) != 1:
+                raise ValueError('expected exactly one matching top-level material palette include')
+            root.removeChild(matches[0])
+            xacro.process_doc(doc, mappings=mappings)
+        else:
+            doc = xacro.process_file(str(path), mappings=mappings)
     finally:
         xacro.safe_eval = safe_eval
     out = out or Path(path).with_suffix('').with_suffix('.gri.urdf')

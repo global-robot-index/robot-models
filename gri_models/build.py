@@ -140,7 +140,9 @@ def load_ir(res, opts):
         # packages the xacro needs from other repositories, each pinned as a git: source of the package folder
         extra = {k: resolve(v) for k, v in (opts.get('packages') or {}).items()}
         found = {**(res.packages or {}), **{k: str(r.path) for k, r in extra.items()}}
-        path = xacro.expand(res.path, res.repo_dir, args, out, found)
+        palette = opts.get('omit_material_include')
+        kwargs = {'omit_material_include': palette} if palette else {}
+        path = xacro.expand(res.path, res.repo_dir, args, out, found, **kwargs)
         pkgs = {**xacro.packages(res.repo_dir), **{k: Path(v) for k, v in found.items()}}
         if cfg != 'ros2_control':
             ir = urdf.load(path, mesh_dir=res.mesh_dir, cfg=cfg, mesh_colours=bool(opts.get('mesh_colours')), renames=_renames(res, opts), packages=pkgs,
@@ -151,6 +153,8 @@ def load_ir(res, opts):
                            omit_visual_markers=opts.get('omit_visual_markers'), tool_root=opts.get('tool_root'))
             ir.notes.append('pose: initial joint positions from the ros2_control block of the source files ' + ', '.join(f'{k}={v:g}' for k, v in cfg.items() if v))
         text = Path(path).read_text(errors='ignore')
+        if palette:
+            ir.notes.append(f'colour palette omitted before Xacro expansion: {palette}; display colours supplied separately')
         # A macro can also contribute a visual primitive with no filename left after expansion.
         macros = set(opts.get('include_macro_notices', ()))
         if not macros.issubset(extra):

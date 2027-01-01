@@ -133,3 +133,17 @@ def test_macro_supplied_visual_keeps_attribution_after_expansion(source, tmp_pat
     assert build.load_ir(res, opts).packages_used == [('camera', dep)]
     with pytest.raises(ValueError, match='unknown Xacro package'):
         build.load_ir(res, {**opts, 'include_macro_notices': ['sensor']})
+
+
+def test_unused_palette_can_be_excluded_without_opening_it(tmp_path):
+    palette = '$(find palette)/urdf/materials.urdf.xacro'
+    src = tmp_path / 'arm.xacro'
+    (tmp_path / 'link.xacro').write_text('<robot><link name="arm"/></robot>')
+    src.write_text(f'<robot xmlns:xacro="http://ros.org/wiki/xacro"><xacro:include filename="{palette}"/>'
+                   '<xacro:include filename="link.xacro"/></robot>')
+    out = xacro.expand(src, tmp_path, omit_material_include=palette)
+    assert '<link name="arm"' in out.read_text() and palette in src.read_text()
+    with pytest.raises(ValueError, match='exactly one'):
+        xacro.expand(src, tmp_path, omit_material_include=palette.replace('palette', 'other'))
+    with pytest.raises(ValueError, match='material palette'):
+        xacro.expand(src, tmp_path, omit_material_include='link.xacro')
