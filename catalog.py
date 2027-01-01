@@ -4399,6 +4399,64 @@ CATALOG.append(dict(
            '均未说明测试条件。此静态视图无法确认负载或安装间隙。')],
 ))
 
+CATALOG.append(dict(
+    gri='hiwonder-rospider', cat='education', variant='ROSpider with arm, parallel gripper and depth camera',
+    src='git:https://github.com/Hiwonder/ROSpider@0df62456a4b9d780077ccf8d1a7fb6b177e92e7b:'
+        'src/simulations/rospider_description/urdf/rospider.xacro',
+    author='Hiwonder', origin='maker', source_label='Hiwonder ROSpider – Jetson Nano ROS 2',
+    license='MIT', license_file='LICENSE',
+    opts=dict(motion=r'(?!)', cfg=dict(joint2=.43, joint3=-1.26, joint4=-1.09, r_joint=.27), yaw_deg=5,
+              repeated_components=dict(csv='rospider_description.csv',
+                                       sha256='76484b1119460373a39949112641426ff8e4db9f7af96f2f1807632c36c6d21f',
+                                       pairs=[('tibla_'+s, 'end_'+s) for s in ('LF', 'LM', 'LR', 'RF', 'RM', 'RR')]),
+              component_colour=dict(body='base_link', faces=374,
+                                    bounds_m=[[.117227, -.018825, .123635], [.119227, .018831, .144808]],
+                                    rgba=[.14, .16, .17, 1],
+                                    why='Dark insert behind the front OLED window, as in the maker photo. No graphics added.'),
+              colour=[.64, .67, .72, 1], part_colours={r'^gripper|^[rl]_': [.35, .38, .42, 1]},
+              parts={r'^(coxa|femur|tibla)_': 'leg', r'base_link|^imu|^lidar': 'body',
+                     r'^link[1-5]': 'arm', r'camera|depth_cam': 'sensor', r'^gripper|^[rl]_': 'gripper'}),
+    ref_images=[
+        dict(page='https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/1_ROSpider_User_Manual.html',
+             url='https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/assets/image198.DRhHBNZp.webp',
+             note='ROSpider installation guide, arm, gripper and depth camera fitted. The guide covers several controller choices.'),
+        dict(page='https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/1_ROSpider_User_Manual.html',
+             url='https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/assets/image196.Rd524oox.webp',
+             note='Depth camera fixed to the forearm bracket.'),
+    ],
+    claims=[
+        'Hiwonder Jetson_Nano_ROS2 branch, display.launch.py selects rospider.xacro. MIT in the root, '
+        'TODO placeholder in the package file. The 18 body joints are three per leg; the arm adds five and '
+        'one gripper drive with five followers. All are static. No overall dimension or sensor part number inferred.',
+        'The SW Components column of the pinned export identifies the same single native tibla component on each '
+        'tibla and fixed end frame. Every corresponding triangle corner agrees within 0.003 mm in world coordinates. '
+        'Render each original tibla once, retain the fixed frames. See sources/rospider_description.csv and '
+        'sources/geometry.json for the six pairs, ground contacts and vertex checks on all 35 visual links.',
+        'The front display is not a separate link. The original base_link.STL has a 374-triangle insert, '
+        '37.66 × 21.17 × 2 mm, behind the window in the 1196-triangle front plate. The mounting holes align. '
+        'Only its finish is darkened. See sources/front-panel.png for the two original shells. The physical OLED '
+        'is documented in Hiwonder ROSpider, Motion Control Course §2.10. No screen text or imagery added.',
+        'The upper rear housing is integrated in base_link.STL. The maker name lidar_link on a front block '
+        'does not establish a sensor model or placement. The viewer groups it with the body. See original '
+        'base_link.STL, lidar_link.STL and imu_link.STL under sources; the exposed processor boards are absent.'],
+    photo_resolution=[dict(part='Front display', kind='c',
+                           note='The original OLED insert is present behind the bezel, but has no display content. '
+                                'The unlit screen is disclosed; no text or graphics are added.')] + [
+                      dict(part=x, kind='c', note='Factory mesh omits the exposed computer stack, side ports and wiring. '
+                           'The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details.')
+                      for x in ('Legs', 'Feet', 'Arm', 'Gripper', 'Camera', 'Depth camera', 'Optics', 'Body',
+                                'LiDAR', 'Scanner', 'Servos', 'Screws', 'Board stack', 'Exposed circuit boards',
+                                'Electronics', 'Ports', 'Connectors', 'Wiring', 'Cables', 'Fasteners')],
+    limits=[dict(
+        en='ROSpider with the arm and depth camera. The 18 leg joints, five arm axes and one gripper drive are shown still. '
+           'Each lower leg appears once even though the source repeats it at the foot frame. The rear scanner housing is '
+           'part of the body. The front display is shown blank. The exposed computer boards, side ports and wiring are missing. The camera, servos and fasteners '
+           'are simplified. Grey shades distinguish parts; the exact sensor versions cannot be identified from this view.',
+        zh='这是带机械臂和深度相机的 ROSpider。六条腿共 18 个关节，另有机械臂五轴和夹爪一个驱动，均静态展示。'
+           '源文件在足端坐标系中重复引用小腿，此处每条小腿只显示一次。后部雷达外壳与机身一体显示。'
+           '前部显示屏为空白。未显示外露的主控板、侧面接口和线缆。相机、舵机和紧固件已简化。灰度用于区分部件，无法据此判定传感器具体版本。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

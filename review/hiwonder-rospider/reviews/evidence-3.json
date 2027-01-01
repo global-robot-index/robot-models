@@ -1,0 +1,215 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "050f58e62d36",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2e583c9bfferkpKUn3rVchGZ4",
+ "started": "2027-01-01T14:29:22Z",
+ "seconds": 50,
+ "tools_used": [
+  "read",
+  "glob",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "read",
+  "grep",
+  "read",
+  "read",
+  "webfetch",
+  "grep",
+  "read",
+  "read",
+  "read",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "glob",
+   "target": "**/*",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.hiwonder.com/products/rospider",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.hiwonder.com/products/rospider)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/ROSpider/blob/0df62456a4b9d780077ccf8d1a7fb6b177e92e7b/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/ROSpider/tree/0df62456a4b9/src/simulations/rospider_description/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/gripper.urdf.xacro.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/geometry.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/display.launch.py.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/front-panel.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ROSpider/0df62456a4b9d780077ccf8d1a7fb6b177e92e7b/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/rospider.xacro.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "grep",
+   "target": "sources/complete-git-tree.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/package.xml.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/1_ROSpider_User_Manual.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "grep",
+   "target": "sources/rospider_description.csv",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "view.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/README.md.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/body-projections.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/2_Motion_Control_Course.html#_2-10-oled-display",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The maker’s ROSpider repository describes the same ROS2 hexapod platform; the pinned rospider.xacro names the robot rospider, and Hiwonder’s manual describes ROSpider kits with the same arm and depth-camera configuration."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source xacro includes arm, gripper and depth-camera descriptions, and the rendered model visibly contains them. The label does not claim a particular kit or sensor version."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root MIT licence; the supplied repository tree shows no separate licence under the description package. Its package.xml has a TODO licence placeholder, not an explicit mesh exclusion. The README mentions educational and research purposes but does not expressly exclude commercial use."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence expressly permits use, modification, publication, distribution and sale, conditional on preserving the copyright and permission notice. facts.json states that this licence ships with the GRI package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured posed model is approximately 0.423 m high and 0.436 × 0.425 m overall; the supplied listing has no comparable height, reach or footprint specification. The product page returned HTTP 429."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source has three revolute joints per leg, five arm joints and one gripper drive with five mimic followers, consistent with the listing’s 18 body DoF and six including the gripper for the arm. The viewer has no animated joints and the stated visitor limitation discloses that the joints are shown still."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source descriptions and renders support the visible arm, gripper, camera and leg groups. The CSV identifies the repeated lower-leg source components, and the visitor note discloses the static pose, simplifications, missing boards and wiring, and blank display. The front-panel source image shows an insert and matching window; its precise dimensions were not independently established."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "https://github.com/Hiwonder/ROSpider/tree/0df62456a4b9/src/simulations/rospider_description/urdf",
+   "https://github.com/Hiwonder/ROSpider/blob/0df62456a4b9d780077ccf8d1a7fb6b177e92e7b/LICENSE",
+   "https://raw.githubusercontent.com/Hiwonder/ROSpider/0df62456a4b9d780077ccf8d1a7fb6b177e92e7b/LICENSE",
+   "https://www.hiwonder.com/products/rospider (HTTP 429)",
+   "https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/1_ROSpider_User_Manual.html",
+   "https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/2_Motion_Control_Course.html#_2-10-oled-display",
+   "sources/README.md.txt",
+   "sources/rospider.xacro.txt",
+   "sources/gripper.urdf.xacro.txt",
+   "sources/display.launch.py.txt",
+   "sources/package.xml.txt",
+   "sources/complete-git-tree.txt",
+   "sources/rospider_description.csv",
+   "sources/geometry.json",
+   "sources/front-panel.png",
+   "sources/body-projections.png",
+   "sheet.png",
+   "view.json"
+  ],
+  "summary": "The model matches Hiwonder’s ROSpider and has a permissive source licence, with its static presentation disclosed; dimensions remain unverified against a comparable published specification."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The maker’s ROSpider repository describes the same ROS2 hexapod platform; the pinned rospider.xacro names the robot rospider, and Hiwonder’s manual describes ROSpider kits with the same arm and depth-camera configuration.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The source xacro includes arm, gripper and depth-camera descriptions, and the rendered model visibly contains them. The label does not claim a particular kit or sensor version.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository has a root MIT licence; the supplied repository tree shows no separate licence under the description package. Its package.xml has a TODO licence placeholder, not an explicit mesh exclusion. The README mentions educational and research purposes but does not expressly exclude commercial use.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned MIT licence expressly permits use, modification, publication, distribution and sale, conditional on preserving the copyright and permission notice. facts.json states that this licence ships with the GRI package.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The measured posed model is approximately 0.423 m high and 0.436 × 0.425 m overall; the supplied listing has no comparable height, reach or footprint specification. The product page returned HTTP 429.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source has three revolute joints per leg, five arm joints and one gripper drive with five mimic followers, consistent with the listing’s 18 body DoF and six including the gripper for the arm. The viewer has no animated joints and the stated visitor limitation discloses that the joints are shown still.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source descriptions and renders support the visible arm, gripper, camera and leg groups. The CSV identifies the repeated lower-leg source components, and the visitor note discloses the static pose, simplifications, missing boards and wiring, and blank display. The front-panel source image shows an insert and matching window; its precise dimensions were not independently established.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"https://github.com/Hiwonder/ROSpider/tree/0df62456a4b9/src/simulations/rospider_description/urdf\",\"https://github.com/Hiwonder/ROSpider/blob/0df62456a4b9d780077ccf8d1a7fb6b177e92e7b/LICENSE\",\"https://raw.githubusercontent.com/Hiwonder/ROSpider/0df62456a4b9d780077ccf8d1a7fb6b177e92e7b/LICENSE\",\"https://www.hiwonder.com/products/rospider (HTTP 429)\",\"https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/1_ROSpider_User_Manual.html\",\"https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/2_Motion_Control_Course.html#_2-10-oled-display\",\"sources/README.md.txt\",\"sources/rospider.xacro.txt\",\"sources/gripper.urdf.xacro.txt\",\"sources/display.launch.py.txt\",\"sources/package.xml.txt\",\"sources/complete-git-tree.txt\",\"sources/rospider_description.csv\",\"sources/geometry.json\",\"sources/front-panel.png\",\"sources/body-projections.png\",\"sheet.png\",\"view.json\"],\"summary\":\"The model matches Hiwonder’s ROSpider and has a permissive source licence, with its static presentation disclosed; dimensions remain unverified against a comparable published specification.\"}",
+ "sandbox": true,
+ "listing_sha": "746425e91a25",
+ "evidence_basis": "dbc2082cdd7e"
+}

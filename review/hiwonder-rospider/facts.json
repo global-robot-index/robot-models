@@ -1,0 +1,489 @@
+{
+ "key": "hiwonder-rospider",
+ "model_version": "050f58e62d36",
+ "gri_listing": {
+  "slug": "hiwonder-rospider",
+  "name": "ROSpider",
+  "maker": "Hiwonder",
+  "maker_website": "https://www.hiwonder.com",
+  "family": null,
+  "category": "education",
+  "category_labels": {
+   "name_en": "Education & toy robots",
+   "name_zh": "教育与娱乐机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/hiwonder-rospider",
+  "photo_source_page": "https://www.hiwonder.com/products/rospider"
+ },
+ "gri_specs": [
+  {
+   "field_key": "battery",
+   "value_text": "11.1V 6000mAh 3C lithium battery",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "camera",
+   "value_text": "Aurora930 Pro depth camera",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Wi-Fi, Ethernet",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "Jetson Nano, RPi 5, Orin Nano or Orin NX (depending on version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 18,
+   "unit": "DoF",
+   "value_text": "18 DoF (body; robot arm 6DOF incl. gripper)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "edu_type",
+   "value_text": "ROS2 hexapod robot",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "material",
+   "value_text": "anodized aluminum alloy",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "programming",
+   "value_text": "Python, C, C++",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "runtime_h",
+   "value_num": 1,
+   "unit": "h",
+   "value_text": "60 min",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "STL-19P D500 LiDAR, Aurora930 Pro depth camera, encoders, IMU",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "software",
+   "value_text": "Ubuntu 22.04.5 LTS, ROS2 Humble, Python, C, C++, iOS/Android app, Windows PC software",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 3.2,
+   "unit": "kg",
+   "value_text": "3.2 kg (Ultimate Kit)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/rospider"
+  }
+ ],
+ "asset": {
+  "variant_label": "ROSpider with arm, parallel gripper and depth camera",
+  "options_shown": [],
+  "source_repository": "https://github.com/Hiwonder/ROSpider",
+  "commit": "0df62456a4b9d780077ccf8d1a7fb6b177e92e7b",
+  "file_in_repository": "src/simulations/rospider_description/urdf/rospider.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/Hiwonder/ROSpider/tree/0df62456a4b9/src/simulations/rospider_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "rospider.xacro",
+   "name_attr": "rospider",
+   "links": [
+    "base_footprint",
+    "base_link",
+    "leg_center_LF",
+    "coxa_LF",
+    "femur_LF",
+    "tibla_LF",
+    "end_LF",
+    "leg_center_LM",
+    "coxa_LM",
+    "femur_LM",
+    "tibla_LM",
+    "end_LM",
+    "leg_center_LR",
+    "coxa_LR",
+    "femur_LR",
+    "tibla_LR",
+    "end_LR",
+    "leg_center_RF",
+    "coxa_RF",
+    "femur_RF",
+    "tibla_RF",
+    "end_RF",
+    "leg_center_RM",
+    "coxa_RM",
+    "femur_RM",
+    "tibla_RM",
+    "end_RM",
+    "leg_center_RR",
+    "coxa_RR",
+    "femur_RR",
+    "tibla_RR",
+    "end_RR",
+    "lidar_link",
+    "lidar_frame",
+    "imu_link",
+    "camera_connect_link",
+    "depth_cam_link",
+    "depth_cam_frame",
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "gripper_link",
+    "end_effector_link",
+    "r_link",
+    "l_link",
+    "l_in_link",
+    "l_out_link",
+    "r_in_link",
+    "r_out_link"
+   ],
+   "joints": [
+    "base_joint (fixed)",
+    "leg_center_LF_joint (fixed)",
+    "coxa_LF_joint (revolute)",
+    "femur_LF_joint (revolute)",
+    "tibla_LF_joint (revolute)",
+    "end_LF_joint (fixed)",
+    "leg_center_LM_joint (fixed)",
+    "coxa_LM_joint (revolute)",
+    "femur_LM_joint (revolute)",
+    "tibla_LM_joint (revolute)",
+    "end_LM_joint (fixed)",
+    "leg_center_LR_joint (fixed)",
+    "coxa_LR_joint (revolute)",
+    "femur_LR_joint (revolute)",
+    "tibla_LR_joint (revolute)",
+    "end_LR_joint (fixed)",
+    "leg_center_RF_joint (fixed)",
+    "coxa_RF_joint (revolute)",
+    "femur_RF_joint (revolute)",
+    "tibla_RF_joint (revolute)",
+    "end_RF_joint (fixed)",
+    "leg_center_RM_joint (fixed)",
+    "coxa_RM_joint (revolute)",
+    "femur_RM_joint (revolute)",
+    "tibla_RM_joint (revolute)",
+    "end_RM_joint (fixed)",
+    "leg_center_RR_joint (fixed)",
+    "coxa_RR_joint (revolute)",
+    "femur_RR_joint (revolute)",
+    "tibla_RR_joint (revolute)",
+    "end_RR_joint (fixed)",
+    "lidar_link_joint (fixed)",
+    "lidar_frame_joint (fixed)",
+    "imu_joint (fixed)",
+    "camera_connect_joint (fixed)",
+    "depth_cam_joint (fixed)",
+    "depth_cam_joint_sim (fixed)",
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "gripper_joint (fixed)",
+    "end_effector_joint (fixed)",
+    "r_joint (revolute)",
+    "l_joint (revolute)",
+    "l_in_joint (revolute)",
+    "l_out_joint (revolute)",
+    "r_in_joint (revolute)",
+    "r_out_joint (revolute)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "tibla_LF and fixed frame end_LF both reference rospider.stp-1/tibla_LF.stp-1 in rospider_description.csv; rendered once on tibla_LF (23146 triangles, max corner difference 1.400 µm).",
+   "tibla_LM and fixed frame end_LM both reference rospider.stp-1/tibla_LM.stp-1 in rospider_description.csv; rendered once on tibla_LM (23436 triangles, max corner difference 0.262 µm).",
+   "tibla_LR and fixed frame end_LR both reference rospider.stp-1/tibla_LR.stp-1 in rospider_description.csv; rendered once on tibla_LR (23182 triangles, max corner difference 0.254 µm).",
+   "tibla_RF and fixed frame end_RF both reference rospider.stp-1/tibla_RF.stp-1 in rospider_description.csv; rendered once on tibla_RF (23058 triangles, max corner difference 2.795 µm).",
+   "tibla_RM and fixed frame end_RM both reference rospider.stp-1/tibla_RM.stp-1 in rospider_description.csv; rendered once on tibla_RM (23284 triangles, max corner difference 1.923 µm).",
+   "tibla_RR and fixed frame end_RR both reference rospider.stp-1/tibla_RR.stp-1 in rospider_description.csv; rendered once on tibla_RR (23098 triangles, max corner difference 2.761 µm).",
+   "colours: source colours replaced by one neutral finish [0.64, 0.67, 0.72, 1]",
+   "colours: one main colour per part as shown in the maker's photo for gripper_link, r_link, l_link, l_in_link, l_out_link, r_in_link, r_out_link",
+   "colours: base_link, 374 original faces; Dark insert behind the front OLED window, as in the maker photo. No graphics added.",
+   "motion: 29 joints are excluded from animation by the package motion filter, which animates only the joints it matches (coxa_LF_joint, femur_LF_joint, tibla_LF_joint, coxa_LM_joint, femur_LM_joint, tibla_LM_joint, ...)"
+  ],
+  "claims_to_verify": [
+   "Hiwonder Jetson_Nano_ROS2 branch, display.launch.py selects rospider.xacro. MIT in the root, TODO placeholder in the package file. The 18 body joints are three per leg; the arm adds five and one gripper drive with five followers. All are static. No overall dimension or sensor part number inferred.",
+   "The SW Components column of the pinned export identifies the same single native tibla component on each tibla and fixed end frame. Every corresponding triangle corner agrees within 0.003 mm in world coordinates. Render each original tibla once, retain the fixed frames. See sources/rospider_description.csv and sources/geometry.json for the six pairs, ground contacts and vertex checks on all 35 visual links.",
+   "The front display is not a separate link. The original base_link.STL has a 374-triangle insert, 37.66 × 21.17 × 2 mm, behind the window in the 1196-triangle front plate. The mounting holes align. Only its finish is darkened. See sources/front-panel.png for the two original shells. The physical OLED is documented in Hiwonder ROSpider, Motion Control Course §2.10. No screen text or imagery added.",
+   "The upper rear housing is integrated in base_link.STL. The maker name lidar_link on a front block does not establish a sensor model or placement. The viewer groups it with the body. See original base_link.STL, lidar_link.STL and imu_link.STL under sources; the exposed processor boards are absent."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 Hiwonder\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "body",
+    "components": 3
+   },
+   {
+    "part": "leg",
+    "components": 18
+   },
+   {
+    "part": "sensor",
+    "components": 2
+   },
+   {
+    "part": "arm",
+    "components": 5
+   },
+   {
+    "part": "gripper",
+    "components": 7
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "ROSpider with the arm and depth camera. The 18 leg joints, five arm axes and one gripper drive are shown still. Each lower leg appears once even though the source repeats it at the foot frame. The rear scanner housing is part of the body. The front display is shown blank. The exposed computer boards, side ports and wiring are missing. The camera, servos and fasteners are simplified. Grey shades distinguish parts; the exact sensor versions cannot be identified from this view."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/hiwonder-rospider-b01a3859eacdbc00dca3476c7d81674e34801393a2d7ae784d61ca6175f5120c.png",
+   "page": "https://www.hiwonder.com/products/rospider",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/assets/image198.DRhHBNZp.webp",
+   "page": "https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/1_ROSpider_User_Manual.html",
+   "note": "ROSpider installation guide, arm, gripper and depth camera fitted. The guide covers several controller choices."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/assets/image196.Rd524oox.webp",
+   "page": "https://wiki.hiwonder.com/projects/ROSpider/en/jetson-orin-nano-version/docs/1_ROSpider_User_Manual.html",
+   "note": "Depth camera fixed to the forearm bracket."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/ROSpider_deffd4a1-075b-4e77-b6c2-5ccfca5ff896.png?v=1782122101&width=300",
+   "page": "https://www.hiwonder.com",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/ROSpider_517e97e7-e5d4-44a9-839d-51945f9c5cb6.png?v=1782203061&width=1200",
+   "page": "https://www.hiwonder.com",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.423,
+  "overall_extent_m": [
+   0.436,
+   0.425
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 35,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "35 nodes in GLB, 35 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1107 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "tibla_LF and fixed frame end_LF both reference rospider.stp-1/tibla_LF.stp-1 in rospider_description.csv; rendered once on tibla_LF (23146 triangles, max corner difference 1.400 µm).; tibla_LM and fixed frame end_LM both reference rospider.stp-1/tibla_LM.stp-1 in rospider_description.csv; rendered once on tibla_LM (23436 triangles, max corner difference 0.262 µm).; tibla_LR and fixed frame end_LR both reference rospider.stp-1/tibla_LR.stp-1 in rospider_description.csv; rendered once on tibla_LR (23182 triangles, max corner difference 0.254 µm)."
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.423 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1134508 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "35 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.435 x 0.423 x 0.425 m vs manifest h 0.423"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "220137 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "35 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "35/35 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.45 m from centre (size 0.44 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 220137,
+   "verts": 104415,
+   "meshes": 35,
+   "bytes": 1134508,
+   "size": [
+    0.4354371726512909,
+    0.42273280353583687,
+    0.42467042803764343
+   ],
+   "minY": -0.05288627376176698,
+   "gpuMB": 6
+  }
+ }
+}

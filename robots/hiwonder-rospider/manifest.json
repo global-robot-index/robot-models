@@ -1,0 +1,933 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "hiwonder-rospider",
+ "robot": "hiwonder-rospider",
+ "asset": false,
+ "options": [],
+ "category": "education",
+ "variant": "ROSpider with arm, parallel gripper and depth camera",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 35,
+  "faces": 220000,
+  "bytes": 1134508
+ },
+ "height_m": 0.423,
+ "size_m": [
+  0.436,
+  0.425,
+  0.423
+ ],
+ "faces": 220000,
+ "bytes": 1134508,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "body",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0158,
+    0.1638,
+    -0.0016
+   ],
+   "faces": 180021
+  },
+  {
+   "node": "n1",
+   "name": "coxa_LF",
+   "part": "leg",
+   "parent": "n0",
+   "ex": [
+    0.0849,
+    -0.0098,
+    -0.0788
+   ],
+   "c": [
+    0.1007,
+    0.154,
+    -0.0803
+   ],
+   "faces": 14556
+  },
+  {
+   "node": "n2",
+   "name": "femur_LF",
+   "part": "leg",
+   "parent": "n1",
+   "ex": [
+    0.1241,
+    -0.0149,
+    -0.1243
+   ],
+   "c": [
+    0.1398,
+    0.1489,
+    -0.1258
+   ],
+   "faces": 48332
+  },
+  {
+   "node": "n3",
+   "name": "tibla_LF",
+   "part": "leg",
+   "parent": "n2",
+   "ex": [
+    0.1433,
+    -0.0682,
+    -0.1482
+   ],
+   "c": [
+    0.159,
+    0.0956,
+    -0.1498
+   ],
+   "faces": 23146
+  },
+  {
+   "node": "n4",
+   "name": "coxa_LM",
+   "part": "leg",
+   "parent": "n0",
+   "ex": [
+    -0.0305,
+    -0.0099,
+    -0.0994
+   ],
+   "c": [
+    -0.0147,
+    0.1539,
+    -0.1009
+   ],
+   "faces": 15138
+  },
+  {
+   "node": "n5",
+   "name": "femur_LM",
+   "part": "leg",
+   "parent": "n4",
+   "ex": [
+    -0.035,
+    -0.0149,
+    -0.1596
+   ],
+   "c": [
+    -0.0193,
+    0.1489,
+    -0.1612
+   ],
+   "faces": 50220
+  },
+  {
+   "node": "n6",
+   "name": "tibla_LM",
+   "part": "leg",
+   "parent": "n5",
+   "ex": [
+    -0.0384,
+    -0.0682,
+    -0.1898
+   ],
+   "c": [
+    -0.0226,
+    0.0956,
+    -0.1914
+   ],
+   "faces": 23436
+  },
+  {
+   "node": "n7",
+   "name": "coxa_LR",
+   "part": "leg",
+   "parent": "n0",
+   "ex": [
+    -0.1404,
+    -0.0099,
+    -0.0588
+   ],
+   "c": [
+    -0.1246,
+    0.1539,
+    -0.0603
+   ],
+   "faces": 14596
+  },
+  {
+   "node": "n8",
+   "name": "femur_LR",
+   "part": "leg",
+   "parent": "n7",
+   "ex": [
+    -0.1867,
+    -0.0149,
+    -0.0969
+   ],
+   "c": [
+    -0.171,
+    0.1489,
+    -0.0984
+   ],
+   "faces": 48478
+  },
+  {
+   "node": "n9",
+   "name": "tibla_LR",
+   "part": "leg",
+   "parent": "n8",
+   "ex": [
+    -0.2106,
+    -0.0683,
+    -0.116
+   ],
+   "c": [
+    -0.1949,
+    0.0955,
+    -0.1176
+   ],
+   "faces": 23182
+  },
+  {
+   "node": "n10",
+   "name": "coxa_RF",
+   "part": "leg",
+   "parent": "n0",
+   "ex": [
+    0.0971,
+    -0.0095,
+    0.0619
+   ],
+   "c": [
+    0.1129,
+    0.1543,
+    0.0604
+   ],
+   "faces": 14430
+  },
+  {
+   "node": "n11",
+   "name": "femur_RF",
+   "part": "leg",
+   "parent": "n10",
+   "ex": [
+    0.1436,
+    -0.0148,
+    0.1
+   ],
+   "c": [
+    0.1594,
+    0.149,
+    0.0985
+   ],
+   "faces": 47876
+  },
+  {
+   "node": "n12",
+   "name": "tibla_RF",
+   "part": "leg",
+   "parent": "n11",
+   "ex": [
+    0.1667,
+    -0.0683,
+    0.1202
+   ],
+   "c": [
+    0.1825,
+    0.0954,
+    0.1186
+   ],
+   "faces": 23058
+  },
+  {
+   "node": "n13",
+   "name": "coxa_RM",
+   "part": "leg",
+   "parent": "n0",
+   "ex": [
+    -0.0129,
+    -0.0095,
+    0.1022
+   ],
+   "c": [
+    0.0029,
+    0.1543,
+    0.1006
+   ],
+   "faces": 14922
+  },
+  {
+   "node": "n14",
+   "name": "femur_RM",
+   "part": "leg",
+   "parent": "n13",
+   "ex": [
+    -0.0069,
+    -0.0147,
+    0.1623
+   ],
+   "c": [
+    0.0089,
+    0.149,
+    0.1607
+   ],
+   "faces": 49620
+  },
+  {
+   "node": "n15",
+   "name": "tibla_RM",
+   "part": "leg",
+   "parent": "n14",
+   "ex": [
+    -0.005,
+    -0.0683,
+    0.1928
+   ],
+   "c": [
+    0.0108,
+    0.0955,
+    0.1912
+   ],
+   "faces": 23284
+  },
+  {
+   "node": "n16",
+   "name": "coxa_RR",
+   "part": "leg",
+   "parent": "n0",
+   "ex": [
+    -0.128,
+    -0.0095,
+    0.0813
+   ],
+   "c": [
+    -0.1122,
+    0.1543,
+    0.0798
+   ],
+   "faces": 14446
+  },
+  {
+   "node": "n17",
+   "name": "femur_RR",
+   "part": "leg",
+   "parent": "n16",
+   "ex": [
+    -0.1672,
+    -0.0148,
+    0.127
+   ],
+   "c": [
+    -0.1514,
+    0.149,
+    0.1254
+   ],
+   "faces": 47930
+  },
+  {
+   "node": "n18",
+   "name": "tibla_RR",
+   "part": "leg",
+   "parent": "n17",
+   "ex": [
+    -0.1873,
+    -0.0683,
+    0.1501
+   ],
+   "c": [
+    -0.1716,
+    0.0955,
+    0.1485
+   ],
+   "faces": 23098
+  },
+  {
+   "node": "n19",
+   "name": "lidar_link",
+   "part": "body",
+   "parent": "n0",
+   "ex": [
+    0.0694,
+    0.0158,
+    0.0001
+   ],
+   "c": [
+    0.0852,
+    0.1796,
+    -0.0015
+   ],
+   "faces": 16144
+  },
+  {
+   "node": "n20",
+   "name": "imu_link",
+   "part": "body",
+   "parent": "n0",
+   "ex": [
+    0.0143,
+    -0.0213,
+    -0.0429
+   ],
+   "c": [
+    0.0035,
+    0.1509,
+    0.0034
+   ],
+   "faces": 280
+  },
+  {
+   "node": "n21",
+   "name": "camera_connect_link",
+   "part": "sensor",
+   "parent": "n26",
+   "ex": [
+    0.1263,
+    0.2478,
+    -0.0124
+   ],
+   "c": [
+    0.1277,
+    0.4032,
+    -0.0131
+   ],
+   "faces": 772
+  },
+  {
+   "node": "n22",
+   "name": "depth_cam_link",
+   "part": "sensor",
+   "parent": "n21",
+   "ex": [
+    0.1734,
+    0.2314,
+    -0.0165
+   ],
+   "c": [
+    0.1424,
+    0.4082,
+    -0.0192
+   ],
+   "faces": 26360
+  },
+  {
+   "node": "n23",
+   "name": "link1",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.0321,
+    0.0827,
+    -0.0019
+   ],
+   "c": [
+    0.0479,
+    0.2465,
+    -0.0035
+   ],
+   "faces": 21412
+  },
+  {
+   "node": "n24",
+   "name": "link2",
+   "part": "arm",
+   "parent": "n23",
+   "ex": [
+    0.0077,
+    0.1517,
+    -0.0013
+   ],
+   "c": [
+    0.0235,
+    0.3154,
+    -0.0029
+   ],
+   "faces": 32284
+  },
+  {
+   "node": "n25",
+   "name": "link3",
+   "part": "arm",
+   "parent": "n24",
+   "ex": [
+    0.0407,
+    0.2086,
+    -0.006
+   ],
+   "c": [
+    0.0565,
+    0.3724,
+    -0.0075
+   ],
+   "faces": 33866
+  },
+  {
+   "node": "n26",
+   "name": "link4",
+   "part": "arm",
+   "parent": "n25",
+   "ex": [
+    0.0901,
+    0.2133,
+    -0.012
+   ],
+   "c": [
+    0.0996,
+    0.3765,
+    -0.0128
+   ],
+   "faces": 29104
+  },
+  {
+   "node": "n27",
+   "name": "link5",
+   "part": "arm",
+   "parent": "n26",
+   "ex": [
+    0.1391,
+    0.205,
+    -0.0177
+   ],
+   "c": [
+    0.1213,
+    0.3728,
+    -0.0153
+   ],
+   "faces": 1620
+  },
+  {
+   "node": "n28",
+   "name": "gripper_link",
+   "part": "gripper",
+   "parent": "n27",
+   "ex": [
+    0.1766,
+    0.1756,
+    -0.033
+   ],
+   "c": [
+    0.1496,
+    0.3506,
+    -0.0269
+   ],
+   "faces": 28472
+  },
+  {
+   "node": "n29",
+   "name": "r_link",
+   "part": "gripper",
+   "parent": "n28",
+   "ex": [
+    0.199,
+    0.2014,
+    0.0035
+   ],
+   "c": [
+    0.1618,
+    0.3646,
+    -0.0071
+   ],
+   "faces": 768
+  },
+  {
+   "node": "n30",
+   "name": "l_link",
+   "part": "gripper",
+   "parent": "n28",
+   "ex": [
+    0.2206,
+    0.1692,
+    -0.0558
+   ],
+   "c": [
+    0.1599,
+    0.3645,
+    -0.0312
+   ],
+   "faces": 924
+  },
+  {
+   "node": "n31",
+   "name": "l_in_link",
+   "part": "gripper",
+   "parent": "n28",
+   "ex": [
+    0.2244,
+    0.1861,
+    -0.0429
+   ],
+   "c": [
+    0.179,
+    0.3571,
+    -0.033
+   ],
+   "faces": 712
+  },
+  {
+   "node": "n32",
+   "name": "l_out_link",
+   "part": "gripper",
+   "parent": "n31",
+   "ex": [
+    0.2565,
+    0.168,
+    -0.0767
+   ],
+   "c": [
+    0.1968,
+    0.347,
+    -0.0518
+   ],
+   "faces": 4760
+  },
+  {
+   "node": "n33",
+   "name": "r_in_link",
+   "part": "gripper",
+   "parent": "n28",
+   "ex": [
+    0.2188,
+    0.1842,
+    -0.0077
+   ],
+   "c": [
+    0.1811,
+    0.357,
+    -0.0079
+   ],
+   "faces": 708
+  },
+  {
+   "node": "n34",
+   "name": "r_out_link",
+   "part": "gripper",
+   "parent": "n33",
+   "ex": [
+    0.2564,
+    0.1663,
+    0.0201
+   ],
+   "c": [
+    0.202,
+    0.3471,
+    0.0075
+   ],
+   "faces": 5266
+  }
+ ],
+ "parts": [
+  {
+   "part": "body",
+   "nodes": [
+    "n0",
+    "n19",
+    "n20"
+   ],
+   "anchor": [
+    0.0158,
+    0.1638,
+    -0.0016
+   ],
+   "fields": []
+  },
+  {
+   "part": "leg",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15",
+    "n16",
+    "n17",
+    "n18"
+   ],
+   "anchor": [
+    0.0029,
+    0.1543,
+    0.1006
+   ],
+   "fields": []
+  },
+  {
+   "part": "sensor",
+   "nodes": [
+    "n21",
+    "n22"
+   ],
+   "anchor": [
+    0.1277,
+    0.4032,
+    -0.0131
+   ],
+   "fields": []
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n23",
+    "n24",
+    "n25",
+    "n26",
+    "n27"
+   ],
+   "anchor": [
+    0.0565,
+    0.3724,
+    -0.0075
+   ],
+   "fields": []
+  },
+  {
+   "part": "gripper",
+   "nodes": [
+    "n28",
+    "n29",
+    "n30",
+    "n31",
+    "n32",
+    "n33",
+    "n34"
+   ],
+   "anchor": [
+    0.179,
+    0.3571,
+    -0.033
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "Hiwonder ROSpider – Jetson Nano ROS 2 / rospider",
+ "source_url": "https://github.com/Hiwonder/ROSpider/tree/0df62456a4b9/src/simulations/rospider_description/urdf",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/Hiwonder/ROSpider",
+  "commit": "0df62456a4b9d780077ccf8d1a7fb6b177e92e7b",
+  "file": "src/simulations/rospider_description/urdf/rospider.xacro",
+  "format": "xacro",
+  "author": "Hiwonder",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T14:27:28Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "tibla_LF and fixed frame end_LF both reference rospider.stp-1/tibla_LF.stp-1 in rospider_description.csv; rendered once on tibla_LF (23146 triangles, max corner difference 1.400 µm).",
+   "tibla_LM and fixed frame end_LM both reference rospider.stp-1/tibla_LM.stp-1 in rospider_description.csv; rendered once on tibla_LM (23436 triangles, max corner difference 0.262 µm).",
+   "tibla_LR and fixed frame end_LR both reference rospider.stp-1/tibla_LR.stp-1 in rospider_description.csv; rendered once on tibla_LR (23182 triangles, max corner difference 0.254 µm).",
+   "tibla_RF and fixed frame end_RF both reference rospider.stp-1/tibla_RF.stp-1 in rospider_description.csv; rendered once on tibla_RF (23058 triangles, max corner difference 2.795 µm).",
+   "tibla_RM and fixed frame end_RM both reference rospider.stp-1/tibla_RM.stp-1 in rospider_description.csv; rendered once on tibla_RM (23284 triangles, max corner difference 1.923 µm).",
+   "tibla_RR and fixed frame end_RR both reference rospider.stp-1/tibla_RR.stp-1 in rospider_description.csv; rendered once on tibla_RR (23098 triangles, max corner difference 2.761 µm).",
+   "colours: source colours replaced by one neutral finish [0.64, 0.67, 0.72, 1]",
+   "colours: one main colour per part as shown in the maker's photo for gripper_link, r_link, l_link, l_in_link, l_out_link, r_in_link, r_out_link",
+   "colours: base_link, 374 original faces; Dark insert behind the front OLED window, as in the maker photo. No graphics added.",
+   "motion: 29 joints are excluded from animation by the package motion filter, which animates only the joints it matches (coxa_LF_joint, femur_LF_joint, tibla_LF_joint, coxa_LM_joint, femur_LM_joint, tibla_LM_joint, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "ROSpider with the arm and depth camera. The 18 leg joints, five arm axes and one gripper drive are shown still. Each lower leg appears once even though the source repeats it at the foot frame. The rear scanner housing is part of the body. The front display is shown blank. The exposed computer boards, side ports and wiring are missing. The camera, servos and fasteners are simplified. Grey shades distinguish parts; the exact sensor versions cannot be identified from this view.",
+   "zh": "这是带机械臂和深度相机的 ROSpider。六条腿共 18 个关节，另有机械臂五轴和夹爪一个驱动，均静态展示。源文件在足端坐标系中重复引用小腿，此处每条小腿只显示一次。后部雷达外壳与机身一体显示。前部显示屏为空白。未显示外露的主控板、侧面接口和线缆。相机、舵机和紧固件已简化。灰度用于区分部件，无法据此判定传感器具体版本。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Front display",
+   "kind": "c",
+   "note": "The original OLED insert is present behind the bezel, but has no display content. The unlit screen is disclosed; no text or graphics are added."
+  },
+  {
+   "part": "Legs",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Feet",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Arm",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Gripper",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Camera",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Depth camera",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Optics",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Body",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "LiDAR",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Scanner",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Servos",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Screws",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Board stack",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Exposed circuit boards",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Electronics",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Ports",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Connectors",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Wiring",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Cables",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  },
+  {
+   "part": "Fasteners",
+   "kind": "c",
+   "note": "Factory mesh omits the exposed computer stack, side ports and wiring. The upper housing belongs to the body, not a standalone sensor. Simplified surface and camera details."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "35 nodes in GLB, 35 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1107 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "tibla_LF and fixed frame end_LF both reference rospider.stp-1/tibla_LF.stp-1 in rospider_description.csv; rendered once on tibla_LF (23146 triangles, max corner difference 1.400 µm).; tibla_LM and fixed frame end_LM both reference rospider.stp-1/tibla_LM.stp-1 in rospider_description.csv; rendered once on tibla_LM (23436 triangles, max corner difference 0.262 µm).; tibla_LR and fixed frame end_LR both reference rospider.stp-1/tibla_LR.stp-1 in rospider_description.csv; rendered once on tibla_LR (23182 triangles, max corner difference 0.254 µm)."
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.423 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}
