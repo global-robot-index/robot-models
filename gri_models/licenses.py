@@ -21,6 +21,12 @@ CHANGES = ('Changes: modified by Global Robot Index - converted to glTF (GLB), m
            'links grouped (and in a few models split, or tiny construction shapes removed) for the 3D viewer.')
 
 
+def lists_model(text: str, key: str) -> bool:
+    """Only an exact model on a generated attribution line counts, never a sibling or a URL."""
+    return any(key in line.removeprefix('Used for: ').split(', ')
+               for line in text.splitlines() if line.startswith('Used for: '))
+
+
 def render_section(source, url, slugs, text):
     """Lines of one licence section; the file is these lines joined by newlines."""
     return [BAR, f'{source}  ({url})', 'Used for: ' + ', '.join(slugs), CHANGES, BAR,

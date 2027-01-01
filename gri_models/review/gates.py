@@ -17,6 +17,7 @@ import json
 from pathlib import Path
 
 from . import reviewers
+from ..licenses import lists_model
 from ..policy import MAKER_CAD
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -203,7 +204,7 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     badg = failed(PERF_CHECKS, vchk) + ([] if m['bytes'] <= 2_500_000 else [f"size {m['bytes']} bytes"])
     G['G'] = _g(not badg, '; '.join(badg) or f"{m['bytes'] // 1024} KB, {vc.get('stats', {}).get('faces')} faces", det)
     # H transparency
-    notice = photo or mc or (LICENCE_FILE.exists() and key in LICENCE_FILE.read_text())
+    notice = photo or mc or (LICENCE_FILE.exists() and lists_model(LICENCE_FILE.read_text(), key))
     h_ok = all([m.get('source'), m.get('source_url'), m.get('license'), m['provenance'].get('commit'), m['fidelity'].get('label')]) and notice
     h_ok = h_ok and not source_problem
     if photo:

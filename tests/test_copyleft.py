@@ -152,7 +152,7 @@ def test_gates_require_explicit_source_coverage_review(bundle, monkeypatch):
         'corresponding_source': {'metadata': m['corresponding_source'], 'inspection': 'ready'}}))
     (review / 'viewer-check.json').write_text('{"checks":[]}')
     notice = root / 'notice'
-    notice.write_text('robot')
+    notice.write_text('Used for: robot\n')
     monkeypatch.setattr(gates, 'ROOT', root)
     monkeypatch.setattr(gates, 'LICENCE_FILE', notice)
     monkeypatch.setattr(gates, 'basis_of', lambda key: None)
@@ -194,7 +194,7 @@ def test_replaced_source_cannot_reuse_stale_packet_completeness_pass(bundle, mon
     (review / 'facts.json').write_text(json.dumps(facts))
     (review / 'viewer-check.json').write_text('{"checks":[]}')
     notice = root / 'notice'
-    notice.write_text('robot')
+    notice.write_text('Used for: robot\n')
     monkeypatch.setattr(gates, 'LICENCE_FILE', notice)
     record = {'protocol': reviewers.PROTOCOL, 'version': old_version,
               'evidence_basis': evidence.evidence_basis(facts), 'model': 'independent',

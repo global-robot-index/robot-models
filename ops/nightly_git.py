@@ -118,8 +118,8 @@ def safe_push(wt: Path, retries: int = 3, pause: int = 5) -> None:
 # --- licence notice ---------------------------------------------------------------------------
 
 def lists(text: str, key: str) -> bool:
-    """The key appears as a whole token (gate H only does a substring test, so 'a-b' would match 'a-b-2')."""
-    return re.search(rf'(?<![\w.-]){re.escape(key)}(?![\w-])', text) is not None
+    from gri_models.licenses import lists_model
+    return lists_model(text, key)
 
 
 def notice_edit(old: str, section: tuple[str, str, str], key: str) -> tuple[str, str]:

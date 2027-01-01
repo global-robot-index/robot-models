@@ -208,6 +208,15 @@ def test_missing_licence_notice_blocks_transparency(pkg, tmp_path):
     assert G0['H']['pass'] is True and G['H']['pass'] is False and stage == 'corrections_required'
 
 
+def test_sibling_and_repository_name_do_not_credit_the_original_model(pkg, tmp_path):
+    pkg()
+    path = tmp_path / 'notice.txt'
+    path.write_text(f'maker/{KEY} (https://github.com/maker/{KEY})\nUsed for: {KEY}-v2\n')
+    assert gates.evaluate(KEY, V)[0]['H']['pass'] is False
+    path.write_text(f'Used for: {KEY}-v2, {KEY}, another-robot\n')
+    assert gates.evaluate(KEY, V)[0]['H']['pass'] is True
+
+
 def test_oversized_model_fails_performance(pkg):
     m = copy.deepcopy(MANIFEST)
     m['bytes'] = 3_000_000

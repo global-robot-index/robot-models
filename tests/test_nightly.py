@@ -103,7 +103,7 @@ def run_with(table, live_has, monkeypatch, home):
     r.gates = SimpleNamespace(evaluate=evaluator(table))
     r.state = SimpleNamespace(version=lambda k: 'v1', get=lambda k: {'stage': 'published', 'version': 'v1'})
     r.rr = SimpleNamespace(healthy=lambda s: None, SITE='https://example.invalid')
-    r.live_notice = lambda: ' '.join(live_has)
+    r.live_notice = lambda: 'Used for: ' + ', '.join(live_has)
     r.py = lambda *a, **k: calls.append(a) or (0, ''.join(f'{x}: smoke ok\n' for x in live_has))
     monkeypatch.setattr(nightly, 'ROOT', home)  # no manifests: only ready/other categories are used here
     return r, calls
@@ -165,7 +165,7 @@ def test_notice_edit_same_header_other_text_gets_own_section():
 
 
 def test_lists_is_token_exact():
-    assert ng.lists('Used for: foo-bar-2', 'foo-bar') is False  # gate H's substring test would accept this
+    assert ng.lists('Used for: foo-bar-2', 'foo-bar') is False
     assert ng.lists('Used for: foo-bar, x', 'foo-bar')
 
 
