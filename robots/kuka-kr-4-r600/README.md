@@ -1,7 +1,7 @@
 # KUKA KR 4 R600 3D model
 
 **Model shown:** KR 4 R600  
-Specs, photos and sources: [KUKA KR 4 R600 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-4-r600).  
+Interactive 3D, specs and sources: [KUKA KR 4 R600 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-4-r600#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-kr-4-r600) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -30,7 +30,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =kuka-kr-4-r600`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/kuka-kr-4-r600--c5a1287b57fb.glb) (version `c5a1287b57fb`), or rebuild it with `python -m gri_models.build =kuka-kr-4-r600`.
 - Size: 0.698 m tall, 46921 triangles, 256 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/kuka-kr-4-r600/`](../../review/kuka-kr-4-r600/).

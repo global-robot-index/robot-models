@@ -1,7 +1,7 @@
 # KUKA KR 13 R900-3 3D model
 
 **Model shown:** KR 13 R900-3  
-Specs, photos and sources: [KUKA KR 13 R900-3 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-13-r900-3).  
+Interactive 3D, specs and sources: [KUKA KR 13 R900-3 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-13-r900-3#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-kr-13-r900-3) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -30,7 +30,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =kuka-kr-13-r900-3`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/kuka-kr-13-r900-3--77a88acce4f3.glb) (version `77a88acce4f3`), or rebuild it with `python -m gri_models.build =kuka-kr-13-r900-3`.
 - Size: 0.965 m tall, 71177 triangles, 377 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/kuka-kr-13-r900-3/`](../../review/kuka-kr-13-r900-3/).
