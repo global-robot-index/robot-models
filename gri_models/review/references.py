@@ -206,7 +206,11 @@ def upstream_renders(entry: dict) -> list[Path]:
         return []
     if entry.get('refs'):  # renders the authors keep elsewhere in the repository (catalog 'refs')
         return [res.repo_dir / r for r in entry['refs'] if res.repo_dir and (res.repo_dir / r).exists()]
-    pics = sorted(p for p in res.path.parent.glob('*.png') if p.stat().st_size > 20_000)
+    # ROS exporters put e.g. joint1.png beside joint1.dae. These are texture
+    # atlases, not renders of the assembly. Explicit author references win above.
+    meshes = {p.stem.casefold() for p in res.path.parent.iterdir() if p.suffix.lower() in ('.dae', '.obj')}
+    pics = sorted(p for p in res.path.parent.glob('*.png')
+                  if p.stem.casefold() not in meshes and p.stat().st_size > 20_000)
     same = [p for p in pics if p.stem.lower() in res.path.stem.lower() or res.path.stem.lower() in p.stem.lower()]
     return (same or pics)[:1]
 

@@ -1,6 +1,6 @@
 # Robot 3D models
 
-335 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+336 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@
 | [Denso Robotics COBOTTA](denso-robotics-cobotta/) | COBOTTA (DENSO model files "cobotta") | [DENSORobot/denso_robot_ros2](https://github.com/DENSORobot/denso_robot_ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/denso-robotics-cobotta#model3d) |
 | [Denso Robotics HSR Series](denso-robotics-hsr-series/) | HSR065A1-N32, 650 mm reach (DENSO model files "hsr065a1_n32") | [DENSORobot/denso_robot_ros2](https://github.com/DENSORobot/denso_robot_ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/denso-robotics-hsr-series#model3d) |
 | [Denso Robotics VSA Series](denso-robotics-vsa-series/) | VSA Series representative: VS060A3-AV6-NNN-NNN A (VS-060), 605 mm arm length | [DENSORobot/denso_robot_ros2](https://github.com/DENSORobot/denso_robot_ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/denso-robotics-vsa-series#model3d) |
+| [DexForce W1-Pro](dexforce-w1-pro/) | W1 Pro – mobile base and bare wrists, v030 simulation | [DexForceAI/embodichain_data/resolve/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip](https://huggingface.co/datasets/DexForceAI/embodichain_data/resolve/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/dexforce-w1-pro#model3d) |
 | [Dexmate Vega 1 U](dexmate-vega-1-u/) | Vega 1 U – stand, wrist sensors and F5D6 hands | [dexmate-ai/dexmate-urdf](https://github.com/dexmate-ai/dexmate-urdf) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/dexmate-vega-1-u#model3d) |
 | [DexRobot DexHand021 Mass Production](dexrobot-dexhand021-mass-production/) | DexHand021 Mass Production (left; static exterior, articulation disabled) | [DexRobot/dexrobot_urdf](https://github.com/DexRobot/dexrobot_urdf) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/dexrobot-dexhand021-mass-production#model3d) |
 | [DJI RoboMaster EP Core](dji-robomaster-ep-core/) | RoboMaster EP Core — community 2021 description, default exterior configuration | [jeguzzi/robomaster_ros](https://github.com/jeguzzi/robomaster_ros) | MIT | [robot page](https://globalrobotindex.com/en/robots/dji-robomaster-ep-core) |

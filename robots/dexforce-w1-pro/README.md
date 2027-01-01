@@ -1,7 +1,7 @@
 # DexForce W1-Pro 3D model
 
 **Model shown:** W1 Pro – mobile base and bare wrists, v030 simulation  
-Specs, photos and sources: [DexForce W1-Pro on Global Robot Index](https://globalrobotindex.com/en/robots/dexforce-w1-pro).  
+Interactive 3D, specs and sources: [DexForce W1-Pro on Global Robot Index](https://globalrobotindex.com/en/robots/dexforce-w1-pro#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/dexforce-w1-pro) · [all DexForce robots](https://globalrobotindex.com/en/companies/dexforce-technology) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -29,7 +29,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =dexforce-w1-pro`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/dexforce-w1-pro--e46c5366ee4a.glb) (version `e46c5366ee4a`), or rebuild it with `python -m gri_models.build =dexforce-w1-pro`.
 - Size: 1.636 m tall, 220000 triangles, 1097 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/dexforce-w1-pro/`](../../review/dexforce-w1-pro/).
