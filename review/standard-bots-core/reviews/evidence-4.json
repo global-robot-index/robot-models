@@ -1,0 +1,152 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "8e00ae3bfd73",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fade740ffefsFdLXauPNJznc",
+ "started": "2027-01-01T08:16:10Z",
+ "seconds": 38,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://standardbots.com/products/core",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-core/raw/456dc1397e969780ec5a40c6c21f3c764d9e3906/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/standardbots",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-core/resolve/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/com.nvidia.simready.packaging.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://creativecommons.org/licenses/by/4.0/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/core",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-core/resolve/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/.metadata/com.nvidia.simready.packaging.bom.json",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned README identifies the root USD as the Standard Bots Core arm. The verified Standard Bots organization publishes the repository, and the maker’s Core page specifies the listed 18 kg payload and 1.3 m reach."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source is identified as Core; facts.json describes six revolute joints and seven links. The label names a six-axis arm and shows no options."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned README and package metadata both declare CC-BY-4.0. The pinned bill of materials lists the seven visual link meshes; no separate mesh restriction is identified in the evidence checked."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "CC BY 4.0 permits commercial sharing and adaptation with attribution and an indication of changes. The supplied licence excerpt identifies the creator, source, licence and conversion."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The maker specifies a 1.3 m reach and footprint under 200 mm. The shipped pose’s 1.515 m height is not directly comparable to reach, and whole-model width and depth are not the base footprint. The claimed base-contact and joint-axis measurements could not be independently confirmed from an opened source file."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The maker describes Core as six-axis; facts.json reports six source revolute joints. The displayed model has zero animated joints, but animation is not enabled and the visitor limitation says it is a static view."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The seven reported components and base, arm and wrist groups are consistent with the seven visual links listed in the pinned bill of materials. The explode note describes link separation, and the limitations disclose omitted equipment and simplified details."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "./refs/02-maker.jpg",
+   "./refs/03-maker.jpg",
+   "https://huggingface.co/standardbots",
+   "https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906",
+   "https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core",
+   "https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/core",
+   "https://huggingface.co/datasets/standardbots/simready-core/raw/456dc1397e969780ec5a40c6c21f3c764d9e3906/README.md",
+   "https://huggingface.co/datasets/standardbots/simready-core/resolve/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/com.nvidia.simready.packaging.json",
+   "https://huggingface.co/datasets/standardbots/simready-core/resolve/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/.metadata/com.nvidia.simready.packaging.bom.json",
+   "https://standardbots.com/products/core",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "summary": "The maker-published Core asset and licence meet the identity and use gates, with the static presentation disclosed; a directly comparable dimensional check remains uncertain."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned README identifies the root USD as the Standard Bots Core arm. The verified Standard Bots organization publishes the repository, and the maker’s Core page specifies the listed 18 kg payload and 1.3 m reach.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The source is identified as Core; facts.json describes six revolute joints and seven links. The label names a six-axis arm and shows no options.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned README and package metadata both declare CC-BY-4.0. The pinned bill of materials lists the seven visual link meshes; no separate mesh restriction is identified in the evidence checked.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"CC BY 4.0 permits commercial sharing and adaptation with attribution and an indication of changes. The supplied licence excerpt identifies the creator, source, licence and conversion.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The maker specifies a 1.3 m reach and footprint under 200 mm. The shipped pose’s 1.515 m height is not directly comparable to reach, and whole-model width and depth are not the base footprint. The claimed base-contact and joint-axis measurements could not be independently confirmed from an opened source file.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker describes Core as six-axis; facts.json reports six source revolute joints. The displayed model has zero animated joints, but animation is not enabled and the visitor limitation says it is a static view.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The seven reported components and base, arm and wrist groups are consistent with the seven visual links listed in the pinned bill of materials. The explode note describes link separation, and the limitations disclose omitted equipment and simplified details.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"./refs/02-maker.jpg\",\n    \"./refs/03-maker.jpg\",\n    \"https://huggingface.co/standardbots\",\n    \"https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906\",\n    \"https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core\",\n    \"https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/core\",\n    \"https://huggingface.co/datasets/standardbots/simready-core/raw/456dc1397e969780ec5a40c6c21f3c764d9e3906/README.md\",\n    \"https://huggingface.co/datasets/standardbots/simready-core/resolve/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/com.nvidia.simready.packaging.json\",\n    \"https://huggingface.co/datasets/standardbots/simready-core/resolve/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/.metadata/com.nvidia.simready.packaging.bom.json\",\n    \"https://standardbots.com/products/core\",\n    \"https://creativecommons.org/licenses/by/4.0/\"\n  ],\n  \"summary\": \"The maker-published Core asset and licence meet the identity and use gates, with the static presentation disclosed; a directly comparable dimensional check remains uncertain.\"\n}",
+ "sandbox": true,
+ "listing_sha": "6dc23925d730",
+ "evidence_basis": "25af5fc626be"
+}

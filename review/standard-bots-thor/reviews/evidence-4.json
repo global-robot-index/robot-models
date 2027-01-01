@@ -1,0 +1,157 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "d4011a9754df",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fad5466ffesNseg5UIGlNnaC",
+ "started": "2027-01-01T08:16:48Z",
+ "seconds": 43,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://standardbots.com/products/thor",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-thor/raw/36e597c735e486bc77af93ec7e48e3be5541cd2a/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/standardbots",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-thor/raw/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/com.nvidia.simready.packaging.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://creativecommons.org/licenses/by/4.0/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-thor/raw/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/.metadata/com.nvidia.simready.packaging.bom.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/thor",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/thor/meshes/visual",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned repository README identifies the root USD as the Standard Bots Thor robot arm, and the verified Standard Bots organisation publishes the dataset. The maker identifies Thor as its large arm with 30 kg payload and 2 m reach, matching the listing."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source is labelled Thor; facts.json reports six revolute joints and no options shown. The label describes the arm rather than claiming tooling."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned README declares CC-BY-4.0 for the dataset and the SimReady package manifest declares the same licence. Its bill of materials includes the root USD and seven visual link meshes; the checked mesh directory shows no separate restrictive licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "CC BY 4.0 permits commercial sharing and adaptation with attribution, a licence link and an indication of changes. The package licence excerpt identifies the source, licence and conversion."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The maker specifies a 2 m reach and Ø296 mm footprint. The measured 2.264 m upright height and whole-model extents are not directly comparable. The claimed base-contact and joint-axis measurements in facts.json could not be independently confirmed from the opened source files; the 2000 mm axis difference alone is not a demonstrated maximum reach."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "facts.json records six source revolute joints against the listing's six axes. The converted model has zero animated joints, but the visitor limitation explicitly says 'Static view' and the enabled modes do not claim articulation."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The seven reported link components correspond to the base, arm and wrist groups. The explode note describes visual link separation, not internal disassembly; the limitations disclose the static view, omitted tooling and simplified details."
+   }
+  },
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The claimed 296 mm base-contact measurement and 2000 mm joint-axis calculation could not be independently verified from the opened primary files; the overall model extents do not establish footprint or reach.",
+    "where": "facts.json asset.claims_to_verify and measured",
+    "fix_hint": "Provide reproducible measurements from the pinned USD geometry, including base contact and a reach calculation comparable to the maker's specification."
+   },
+   {
+    "severity": "minor",
+    "issue": "The claim that all source files were checked could not be independently confirmed. The opened bill of materials lists file hashes, but listing hashes alone does not establish that each file was verified.",
+    "where": "facts.json asset.claims_to_verify",
+    "fix_hint": "Provide a file-by-file hash verification report against the pinned bill of materials, or remove the claim."
+   }
+  ],
+  "sources_checked": [
+   "./facts.json",
+   "https://huggingface.co/standardbots",
+   "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a",
+   "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor",
+   "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/thor",
+   "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/thor/meshes/visual",
+   "https://huggingface.co/datasets/standardbots/simready-thor/raw/36e597c735e486bc77af93ec7e48e3be5541cd2a/README.md",
+   "https://huggingface.co/datasets/standardbots/simready-thor/raw/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/com.nvidia.simready.packaging.json",
+   "https://huggingface.co/datasets/standardbots/simready-thor/raw/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/.metadata/com.nvidia.simready.packaging.bom.json",
+   "https://standardbots.com/products/thor",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "summary": "The maker-published Thor asset and CC BY licence pass the identity and licence gates, while the comparable geometry measurements and complete file-hash verification remain unconfirmed."
+ },
+ "raw": "lishes the dataset. The maker identifies Thor as its large arm with 30 kg payload and 2 m reach, matching the listing.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The source is labelled Thor; facts.json reports six revolute joints and no options shown. The label describes the arm rather than claiming tooling.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned README declares CC-BY-4.0 for the dataset and the SimReady package manifest declares the same licence. Its bill of materials includes the root USD and seven visual link meshes; the checked mesh directory shows no separate restrictive licence.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"CC BY 4.0 permits commercial sharing and adaptation with attribution, a licence link and an indication of changes. The package licence excerpt identifies the source, licence and conversion.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The maker specifies a 2 m reach and Ø296 mm footprint. The measured 2.264 m upright height and whole-model extents are not directly comparable. The claimed base-contact and joint-axis measurements in facts.json could not be independently confirmed from the opened source files; the 2000 mm axis difference alone is not a demonstrated maximum reach.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"facts.json records six source revolute joints against the listing's six axes. The converted model has zero animated joints, but the visitor limitation explicitly says 'Static view' and the enabled modes do not claim articulation.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The seven reported link components correspond to the base, arm and wrist groups. The explode note describes visual link separation, not internal disassembly; the limitations disclose the static view, omitted tooling and simplified details.\"}},\"defects\":[{\"severity\":\"minor\",\"issue\":\"The claimed 296 mm base-contact measurement and 2000 mm joint-axis calculation could not be independently verified from the opened primary files; the overall model extents do not establish footprint or reach.\",\"where\":\"facts.json asset.claims_to_verify and measured\",\"fix_hint\":\"Provide reproducible measurements from the pinned USD geometry, including base contact and a reach calculation comparable to the maker's specification.\"},{\"severity\":\"minor\",\"issue\":\"The claim that all source files were checked could not be independently confirmed. The opened bill of materials lists file hashes, but listing hashes alone does not establish that each file was verified.\",\"where\":\"facts.json asset.claims_to_verify\",\"fix_hint\":\"Provide a file-by-file hash verification report against the pinned bill of materials, or remove the claim.\"}],\"sources_checked\":[\"./facts.json\",\"https://huggingface.co/standardbots\",\"https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a\",\"https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor\",\"https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/thor\",\"https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/thor/meshes/visual\",\"https://huggingface.co/datasets/standardbots/simready-thor/raw/36e597c735e486bc77af93ec7e48e3be5541cd2a/README.md\",\"https://huggingface.co/datasets/standardbots/simready-thor/raw/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/com.nvidia.simready.packaging.json\",\"https://huggingface.co/datasets/standardbots/simready-thor/raw/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/.metadata/com.nvidia.simready.packaging.bom.json\",\"https://standardbots.com/products/thor\",\"https://creativecommons.org/licenses/by/4.0/\"],\"summary\":\"The maker-published Thor asset and CC BY licence pass the identity and licence gates, while the comparable geometry measurements and complete file-hash verification remain unconfirmed.\"}",
+ "sandbox": true,
+ "listing_sha": "bb3775f9a5c6",
+ "evidence_basis": "ae75efca668b"
+}

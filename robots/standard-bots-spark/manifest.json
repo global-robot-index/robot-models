@@ -1,0 +1,321 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "standard-bots-spark",
+ "robot": "standard-bots-spark",
+ "asset": false,
+ "options": [],
+ "category": "industrial-arm",
+ "variant": "Spark – six-axis arm",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 7,
+  "faces": 220000,
+  "bytes": 1157084
+ },
+ "height_m": 1.113,
+ "size_m": [
+  0.411,
+  0.324,
+  1.113
+ ],
+ "faces": 220000,
+ "bytes": 1157084,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0168,
+    0.0224,
+    0.0145
+   ],
+   "faces": 64216
+  },
+  {
+   "node": "n1",
+   "name": "shoulder_link",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.0285,
+    0.107,
+    -0.0199
+   ],
+   "c": [
+    0.0117,
+    0.1294,
+    -0.0053
+   ],
+   "faces": 89512
+  },
+  {
+   "node": "n2",
+   "name": "upper_arm_link",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.1522,
+    0.2848,
+    -0.1064
+   ],
+   "c": [
+    0.1353,
+    0.3071,
+    -0.0919
+   ],
+   "faces": 197961
+  },
+  {
+   "node": "n3",
+   "name": "forearm_link",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.0931,
+    0.5241,
+    -0.065
+   ],
+   "c": [
+    0.025,
+    0.7539,
+    -0.0146
+   ],
+   "faces": 158091
+  },
+  {
+   "node": "n4",
+   "name": "wrist_1_link",
+   "part": "wrist",
+   "parent": "n3",
+   "ex": [
+    -0.0002,
+    0.6995,
+    0.0004
+   ],
+   "c": [
+    -0.0683,
+    0.9292,
+    0.0508
+   ],
+   "faces": 59144
+  },
+  {
+   "node": "n5",
+   "name": "wrist_2_link",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    -0.0015,
+    0.8208,
+    0.0011
+   ],
+   "c": [
+    -0.0695,
+    1.0505,
+    0.0515
+   ],
+   "faces": 59144
+  },
+  {
+   "node": "n6",
+   "name": "wrist_3_link",
+   "part": "wrist",
+   "parent": "n5",
+   "ex": [
+    -0.0993,
+    0.8371,
+    0.0682
+   ],
+   "c": [
+    -0.1674,
+    1.0669,
+    0.1186
+   ],
+   "faces": 65407
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0168,
+    0.0224,
+    0.0145
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3"
+   ],
+   "anchor": [
+    0.1353,
+    0.3071,
+    -0.0919
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n4",
+    "n5",
+    "n6"
+   ],
+   "anchor": [
+    -0.0695,
+    1.0505,
+    0.0515
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "Standard Bots SimReady / spark",
+ "source_url": "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark",
+ "license": "CC-BY-4.0: CC-BY-4.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.",
+ "provenance": {
+  "repository": "https://huggingface.co/datasets/standardbots/simready-spark",
+  "commit": "a64078b146c8d34f3edbd401fe9fbd8547f15778",
+  "file": "standardbots_spark/spark/standardbots_spark.usd",
+  "format": "usd",
+  "author": "Standard Bots",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T08:12:57Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "OpenUSD default pose: 7 links, 6 revolute joints. Native transforms, visible triangles and material diffuse colours only; no collision guides, textures or simulation.",
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "colours: darkest neutral finishes lifted to display grey 0.29 for contrast",
+   "motion: 6 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint0, joint1, joint2, joint3, joint4, joint5)"
+  ]
+ },
+ "license_info": {
+  "spdx": "CC-BY-4.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "CC-BY-4.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file."
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "The arm is upright in the maker’s simulation file and folded in the product photo. Static view without tooling, external cables or controller. Dark finishes are lightened. Wrist connectors, ports, flange fasteners, lights and markings are simplified.",
+   "zh": "机械臂采用原厂仿真文件中的直立姿态，产品照片中则为弯曲姿态。固定视图不含工具、外接电缆或控制柜。深色表面已调亮，腕部接头、端口、法兰紧固件、指示灯及标识经过简化。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Connector",
+   "kind": "c",
+   "note": "The native wrist preview and visual meshes have simplified socket fittings."
+  },
+  {
+   "part": "Port",
+   "kind": "c",
+   "note": "Fine pin and thread detail is not in the maker’s simulation geometry."
+  },
+  {
+   "part": "Flange",
+   "kind": "c",
+   "note": "Tool flange fasteners and illumination are simplified in the static view."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1129 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "CC-BY-4.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "OpenUSD default pose: 7 links, 6 revolute joints. Native transforms, visible triangles and material diffuse colours only; no collision guides, textures or simulation.; colours: the source files store linear colour values; converted to display (sRGB) values; colours: darkest neutral finishes lifted to display grey 0.29 for contrast"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.113 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

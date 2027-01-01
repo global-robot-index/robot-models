@@ -3433,6 +3433,72 @@ CATALOG.append(dict(
 ))
 
 
+def _standard_bots(name, commit, sha, photo, diameter, dimensions):
+    """Each product has its own maker-published, separately licensed SimReady package."""
+    dataset = f'standardbots/simready-{name}'
+    folder = f'standardbots_{name}'
+    source = f'https://huggingface.co/datasets/{dataset}'
+    return dict(
+        gri=f'standard-bots-{name}', cat='industrial-arm', variant=f'{name.title()} – six-axis arm',
+        src=f'simready:{dataset}@{commit}:{folder}/{name}/{folder}.usd!{sha}',
+        origin='maker', author='Standard Bots', source_label='Standard Bots SimReady',
+        license='CC-BY-4.0',
+        declared_license=dict(spdx='CC-BY-4.0', where=[
+            f'Standard Bots {name.title()} (SimReady), by Standard Bots: {source}/tree/{commit}.',
+            f'{source}/blob/{commit}/README.md: "license: cc-by-4.0".',
+            f'{source}/blob/{commit}/{folder}/com.nvidia.simready.packaging.json: "license": "cc-by-4.0".',
+            'https://creativecommons.org/licenses/by/4.0/ — Global Robot Index converted the visible USD '
+            'meshes to a simplified GLB with a static pose and part groups. Materials are approximate.',
+        ]),
+        opts=dict(motion=r'(?!)', colours_linear=True, neutral_floor=.29, yaw_deg=-55 if name == 'core' else 35,
+                  parts={r'^base_link$': 'base', r'^wrist_': 'wrist', r'^(shoulder|upper_arm|forearm)_': 'arm'}),
+        ref_images=[dict(
+            url=f'https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/{photo}_standard-bots_products_{name}-specs.avif',
+            page=f'https://standardbots.com/products/{name}',
+            note=f'Standard Bots {name.title()} product specifications image, folded pose.'),
+            dict(url=f'{source}/resolve/{commit}/{folder}/{name}/preview/{name}_wrist_detail.png',
+                 page=f'{source}/tree/{commit}/{folder}/{name}/preview',
+                 note='Wrist close-up from this exact release of the maker’s own USD package.')],
+        claims=[
+            f'The verified Standard Bots organisation https://huggingface.co/standardbots publishes this '
+            f'{name.title()} package. The pinned manifest authenticates its bill of materials. All files checked.',
+            f'Six revolute joints. Default USD pose, all seven visible links. Native stage metres, Z up. '
+            f'The base contact is {diameter} mm in diameter (within 0.02 mm) at the lowest plane. {dimensions}',
+        ],
+        photo_resolution=[
+            dict(part='Connector', kind='c', note='The native wrist preview and visual meshes have simplified socket fittings.'),
+            dict(part='Port', kind='c', note='Fine pin and thread detail is not in the maker’s simulation geometry.'),
+            dict(part='Flange', kind='c', note='Tool flange fasteners and illumination are simplified in the static view.'),
+        ] + ([dict(part='Base', kind='c', note='The simulation base has a smooth flared foot without the recesses in the product photo.')] if name == 'core' else []),
+        limits=[dict(
+            en='The arm is upright in the maker’s simulation file and folded in the product photo. '
+               'Static view without tooling, external cables or controller. Dark finishes are lightened. '
+               'Wrist connectors, ports, flange fasteners, lights and markings are simplified.'
+               + (' The base omits the mounting recesses.' if name == 'core' else ''),
+            zh='机械臂采用原厂仿真文件中的直立姿态，产品照片中则为弯曲姿态。'
+               '固定视图不含工具、外接电缆或控制柜。深色表面已调亮，腕部接头、端口、法兰紧固件、指示灯及标识经过简化。'
+               + ('底座未显示安装凹槽。' if name == 'core' else ''))],
+    )
+
+
+CATALOG.extend([
+    _standard_bots('core', '456dc1397e969780ec5a40c6c21f3c764d9e3906',
+                   'fd1cc5801b7c67c7f98f7c69ac3e7b0149974cd6d16535de1a260f195b09d506',
+                   '6ad0b567440668f84e7258bd', 200,
+                   'Shoulder to second wrist joint along Z: 1461.9 − 172 = 1289.9 mm versus nominal 1.3 m.'),
+    _standard_bots('thor', '36e597c735e486bc77af93ec7e48e3be5541cd2a',
+                   'bdc6b9d6e9f87fe8207e94eb60e444a059ce69d1f5cb3c3f45370f5576985e38',
+                   '6ad0b56f0262bdde5d71484f', 296,
+                   'Shoulder to second wrist joint along Z: 2194.5 − 194.5 = 2000 mm.'),
+    _standard_bots('spark', 'a64078b146c8d34f3edbd401fe9fbd8547f15778',
+                   '21bc96f41ccf4b7d6a9612de3b680ad53590fdc36e7e0c647660a2f0d45e29b1',
+                   '6ad0b55e078b5dc65b686368', 150,
+                   'Shoulder to second wrist joint along Z: 1062.5 − 113.25 = 949.25 mm. The current product '
+                   'page gives 950 mm; the preliminary April 2026 PDF said 0.9 m. Check the mounting diameter '
+                   'against the confirmed 150 mm specification, not an assumed reach.'),
+])
+
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

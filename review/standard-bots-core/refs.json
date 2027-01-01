@@ -1,0 +1,53 @@
+[
+ {
+  "file": "refs/01-photo.jpg",
+  "kind": "photo",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/standard-bots-core-1a1497afe9b2ec1e5f061d4968656dfe3a20f044cf7dfb0d467777108c4df552.png",
+  "page": "https://standardbots.com/products/core",
+  "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+ },
+ {
+  "file": "refs/02-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b567440668f84e7258bd_standard-bots_products_core-specs.avif",
+  "page": "https://standardbots.com/products/core",
+  "note": "Standard Bots Core product specifications image, folded pose."
+ },
+ {
+  "file": "refs/03-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://huggingface.co/datasets/standardbots/simready-core/resolve/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/core/preview/core_wrist_detail.png",
+  "page": "https://huggingface.co/datasets/standardbots/simready-core/tree/456dc1397e969780ec5a40c6c21f3c764d9e3906/standardbots_core/core/preview",
+  "note": "Wrist close-up from this exact release of the maker\u2019s own USD package.",
+  "cache_fallback": true,
+  "cache_fallback_reason": "RemoteDisconnected: Remote end closed connection without response"
+ },
+ {
+  "file": "refs/04-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://cdn.prod.website-files.com/6a79f27a2db19b673bdd1000/6ad0e6e5a3e6b99a212d73f6_6ad0e6bfb3f30813a9d9b42f_standard-bots_products_core-thumbnail.avif",
+  "page": "https://standardbots.com/products/core",
+  "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+ },
+ {
+  "file": "refs/05-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ace844f91f45c407e1e3927_standard-bots_products_core-hero-1.avif",
+  "page": "https://standardbots.com/products/core",
+  "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+ },
+ {
+  "file": "refs/06-media.jpg",
+  "kind": "media",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/standard-bots-core/be3e579088fc954458dba18e65fe24a5923a4801db910211096b3c37fcb35358.webp",
+  "page": "https://standardbots.com/products/core",
+  "note": "photo from GRI's media library (Standard Bots); may show another variant"
+ },
+ {
+  "file": "refs/07-media.jpg",
+  "kind": "media",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/standard-bots-core/cb560421001b51be5cc9194b02b64b8995d1701d161305dd1e0dee3e0323af0f.webp",
+  "page": "https://standardbots.com/products/core",
+  "note": "photo from GRI's media library (Standard Bots); may show another variant"
+ }
+]

@@ -1,0 +1,467 @@
+{
+ "key": "standard-bots-spark",
+ "model_version": "411698d0ff15",
+ "gri_listing": {
+  "slug": "standard-bots-spark",
+  "name": "Spark",
+  "maker": "Standard Bots",
+  "maker_website": "http://www.standardbots.com/",
+  "family": null,
+  "category": "industrial-arm",
+  "category_labels": {
+   "name_en": "Industrial robot arms",
+   "name_zh": "工业机械臂"
+  },
+  "page": "https://globalrobotindex.com/en/robots/standard-bots-spark",
+  "photo_source_page": "https://standardbots.com/products/spark"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "machining, assembly, education, inspection, finishing",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "6-axis collaborative arm",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "24 V I/O, TCP/IP, Modbus TCP, EtherNet/IP",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0bb8718197e05d972b68b_New%20Spark%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "footprint",
+   "value_text": "Ø 150 mm",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP69K arm, IP44 control box (preliminary specs)",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0bb8718197e05d972b68b_New%20Spark%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "shoulder 1 & 2 ±360°, elbow ±360°, wrist 1, 2 & 3 ±360°",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0bb8718197e05d972b68b_New%20Spark%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "material",
+   "value_text": "anodized aluminum, rubber",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0bb8718197e05d972b68b_New%20Spark%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "floor (ceiling/wall mount enabled in software update)",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0bb8718197e05d972b68b_New%20Spark%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "noise_db",
+   "value_num": 58,
+   "unit": "dB",
+   "value_text": "up to 58 dB (typical, depends on program)",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0bb8718197e05d972b68b_New%20Spark%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0.0,
+   "value_max": 50.0,
+   "unit": "°C"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 7.0,
+   "unit": "kg"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 200,
+   "unit": "W",
+   "value_text": "200 W (typical operation; peak 1500 W)",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 950.0,
+   "unit": "mm"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.025,
+   "unit": "mm",
+   "value_text": "±0.025 mm",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "90–264 V AC, 47–63 Hz",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0bb8718197e05d972b68b_New%20Spark%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 21,
+   "unit": "kg",
+   "value_text": "21 kg (including cable)",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0bb8718197e05d972b68b_New%20Spark%20Specs%20202604.pdf"
+  }
+ ],
+ "asset": {
+  "variant_label": "Spark – six-axis arm",
+  "options_shown": [],
+  "source_repository": "https://huggingface.co/datasets/standardbots/simready-spark",
+  "commit": "a64078b146c8d34f3edbd401fe9fbd8547f15778",
+  "file_in_repository": "standardbots_spark/spark/standardbots_spark.usd",
+  "format": "usd",
+  "source_folder_url": "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "standardbots_spark.usd",
+   "name_attr": "standardbots_spark",
+   "links": [
+    "base_link",
+    "shoulder_link",
+    "upper_arm_link",
+    "forearm_link",
+    "wrist_1_link",
+    "wrist_2_link",
+    "wrist_3_link"
+   ],
+   "joints": [
+    "joint0 (revolute): base_link to shoulder_link",
+    "joint1 (revolute): shoulder_link to upper_arm_link",
+    "joint2 (revolute): upper_arm_link to forearm_link",
+    "joint3 (revolute): forearm_link to wrist_1_link",
+    "joint4 (revolute): wrist_1_link to wrist_2_link",
+    "joint5 (revolute): wrist_2_link to wrist_3_link"
+   ],
+   "axes_mm": {
+    "joint0": [
+     0.0,
+     0.0,
+     113.25
+    ],
+    "joint1": [
+     156.9,
+     0.0,
+     113.25
+    ],
+    "joint2": [
+     30.9,
+     0.0,
+     590.25
+    ],
+    "joint3": [
+     -91.85,
+     0.0,
+     939.75
+    ],
+    "joint4": [
+     -91.85,
+     0.0,
+     1062.5
+    ],
+    "joint5": [
+     -226.15,
+     0.0,
+     1062.5
+    ]
+   },
+   "base_contact_xy_mm": [
+    150.0,
+    149.995
+   ],
+   "base_measurement": "base_link: XY span of vertices within 0.3 mm of lowest Z, native USD pose",
+   "package_manifest_sha256": "21bc96f41ccf4b7d6a9612de3b680ad53590fdc36e7e0c647660a2f0d45e29b1"
+  },
+  "import_notes": [
+   "OpenUSD default pose: 7 links, 6 revolute joints. Native transforms, visible triangles and material diffuse colours only; no collision guides, textures or simulation.",
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "colours: darkest neutral finishes lifted to display grey 0.29 for contrast",
+   "motion: 6 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint0, joint1, joint2, joint3, joint4, joint5)"
+  ],
+  "claims_to_verify": [
+   "The verified Standard Bots organisation https://huggingface.co/standardbots publishes this Spark package. The pinned manifest authenticates its bill of materials. All files checked.",
+   "Six revolute joints. Default USD pose, all seven visible links. Native stage metres, Z up. The base contact is 150 mm in diameter (within 0.02 mm) at the lowest plane. Shoulder to second wrist joint along Z: 1062.5 − 113.25 = 949.25 mm. The current product page gives 950 mm; the preliminary April 2026 PDF said 0.9 m. Check the mounting diameter against the confirmed 150 mm specification, not an assumed reach."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "CC-BY-4.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "CC-BY-4.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file."
+  },
+  "licence_file_excerpt": "CC-BY-4.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.\n- Standard Bots Spark (SimReady), by Standard Bots: https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778.\n- https://huggingface.co/datasets/standardbots/simready-spark/blob/a64078b146c8d34f3edbd401fe9fbd8547f15778/README.md: \"license: cc-by-4.0\".\n- https://huggingface.co/datasets/standardbots/simready-spark/blob/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/com.nvidia.simready.packaging.json: \"license\": \"cc-by-4.0\".\n- https://creativecommons.org/licenses/by/4.0/ — Global Robot Index converted the visible USD meshes to a simplified GLB with a static pose and part groups. Materials are approximate.\nCopyright notice: none is given in the repository.\n\nAttribution 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") is not a law firm and\ndoes not provide legal services or legal advice. Distribution of\nCreative Commons public licenses does not create a lawyer-client or\nother relationship. Creative Commons makes its licenses and related\ninformation available on an \"as-is\" basis. Creative Commons gives no\nwarranties regarding its licenses, any material licensed under their\nterms and conditions, or any related information. Creative Commons\ndisclaims all liability for damages resulting from their use to the\nfullest extent possible.\n\nUsing Creative Commons Public Licenses\n\nCreative Commons public licenses provide a standard set of terms and\nconditions that creators and other rights holders may use to share\noriginal works of authorship and other material subject to copyright\nand certain other rights specified in the public license below. The\nfollowing considerations are for informational purposes only, are not\nexhaustive, and do not form part of our licenses.\n\n     Considerations for licensors: Our public licenses are\n     intended for use by those authorized to give the public\n     permission to use material in ways otherwise restricted by\n     copyright and certain other rights. Our licenses are\n     irrevocable. Licensors should read and understand the terms\n     and conditions of the license they choose before applying it.\n     Licensors should also secure all rights necessary before\n     applying our licenses so that the public can reuse the\n     material as expected. Licensors should clearl"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 3
+   },
+   {
+    "part": "wrist",
+    "components": 3
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The arm is upright in the maker’s simulation file and folded in the product photo. Static view without tooling, external cables or controller. Dark finishes are lightened. Wrist connectors, ports, flange fasteners, lights and markings are simplified."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/standard-bots-spark-9899504ac1f57cd0e460aa37989b2915a6ae54a81f383680568c25b4dd8586bc.png",
+   "page": "https://standardbots.com/products/spark",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b55e078b5dc65b686368_standard-bots_products_spark-specs.avif",
+   "page": "https://standardbots.com/products/spark",
+   "note": "Standard Bots Spark product specifications image, folded pose."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://huggingface.co/datasets/standardbots/simready-spark/resolve/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/spark/preview/spark_wrist_detail.png",
+   "page": "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/spark/preview",
+   "note": "Wrist close-up from this exact release of the maker’s own USD package.",
+   "cache_fallback": true,
+   "cache_fallback_reason": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.prod.website-files.com/6a79f27a2db19b673bdd1000/6ad0e6e5a3e6b99a212d73f1_6ad0e6bfa64c2454f72fc5ff_standard-bots_products_spark-thumbnail.avif",
+   "page": "http://www.standardbots.com/products/spark",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ace84503aff9823a8130ff7_standard-bots_products_spark-hero-1.avif",
+   "page": "http://www.standardbots.com/products/spark",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/06-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/standard-bots-spark/024d6621cadfbe48fd78fc7a624d076e661517e1e1f88401848cf235ffaebc89.webp",
+   "page": "https://standardbots.com/robots",
+   "note": "photo from GRI's media library (Standard Bots); may show another variant"
+  },
+  {
+   "file": "refs/07-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/standard-bots-spark/b157deae96a8efb933fb03b1e71aca0b82de93534357ce66c0d31732e4a2bea6.webp",
+   "page": "https://standardbots.com/products/spark",
+   "note": "photo from GRI's media library (Standard Bots); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 1.113,
+  "overall_extent_m": [
+   0.411,
+   0.324
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 7,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1129 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "CC-BY-4.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "OpenUSD default pose: 7 links, 6 revolute joints. Native transforms, visible triangles and material diffuse colours only; no collision guides, textures or simulation.; colours: the source files store linear colour values; converted to display (sRGB) values; colours: darkest neutral finishes lifted to display grey 0.29 for contrast"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.113 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1157084 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.411 x 1.113 x 0.324 m vs manifest h 1.113"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219825 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 1.09 m from centre (size 1.11 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.3 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219825,
+   "verts": 115024,
+   "meshes": 7,
+   "bytes": 1157084,
+   "size": [
+    0.4111843407154083,
+    1.1133252382278442,
+    0.3242490738630295
+   ],
+   "minY": -0.0805545424056968,
+   "gpuMB": 6.3
+  }
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "411698d0ff15",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2faf7adbffekXcxcdz1aMpnuf",
+ "started": "2027-01-01T08:14:27Z",
+ "seconds": 46,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://creativecommons.org/licenses/by/4.0/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://standardbots.com/products/spark",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-spark/blob/a64078b146c8d34f3edbd401fe9fbd8547f15778/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/standardbots",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-spark/blob/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/com.nvidia.simready.packaging.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://standardbots.com/robots",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/spark",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/.metadata",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-spark/resolve/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/.metadata/com.nvidia.simready.packaging.bom.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/spark/meshes",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned README identifies the asset as the Standard Bots Spark robot arm, and the verified Standard Bots organisation publishes it. The maker describes Spark as a 7 kg-payload, 950 mm-reach arm; the supplied renders and maker image are consistent with the same product."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label 'Spark – six-axis arm' matches the maker's six-axis description and the six revolute joints recorded in facts.json. No optional equipment is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned README and package manifest both declare CC-BY-4.0. The bill of materials lists the seven visual link USDs within that package; no separate mesh restriction is identified in the checked package records."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "CC BY 4.0 permits commercial sharing and adaptation with attribution, a licence link and an indication of changes. The package licence excerpt supplies credit, links and a conversion notice."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The maker specifies a Ø150 mm footprint and 950 mm reach. The reported 1.113 m model height and whole-pose extents are not directly comparable; the more specific base-contact and joint-axis measurements in the production claim could not be independently verified from the available source files. A vertical joint separation is not itself a demonstrated maximum reach."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source joint data in facts.json records six revolute joints, consistent with the maker's six-axis specification. The displayed model has no animated joints, but is disclosed as a static view and does not advertise articulation."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The shown base, arm and wrist groups correspond to the seven source links. The explode view separates exterior links and is explicitly not a disassembly procedure; the limitations disclose omitted equipment and simplified details."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "sheet.png",
+   "refs/02-maker.jpg",
+   "https://huggingface.co/standardbots",
+   "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778",
+   "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark",
+   "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/spark",
+   "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/spark/meshes",
+   "https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/.metadata",
+   "https://huggingface.co/datasets/standardbots/simready-spark/blob/a64078b146c8d34f3edbd401fe9fbd8547f15778/README.md",
+   "https://huggingface.co/datasets/standardbots/simready-spark/blob/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/com.nvidia.simready.packaging.json",
+   "https://huggingface.co/datasets/standardbots/simready-spark/resolve/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/.metadata/com.nvidia.simready.packaging.bom.json",
+   "https://standardbots.com/products/spark",
+   "https://standardbots.com/robots",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "summary": "The asset and licence pass the identity and licence gates, and the static presentation is appropriately disclosed; precise dimensional correspondence remains unverified."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned README identifies the asset as the Standard Bots Spark robot arm, and the verified Standard Bots organisation publishes it. The maker describes Spark as a 7 kg-payload, 950 mm-reach arm; the supplied renders and maker image are consistent with the same product.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The label 'Spark – six-axis arm' matches the maker's six-axis description and the six revolute joints recorded in facts.json. No optional equipment is claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned README and package manifest both declare CC-BY-4.0. The bill of materials lists the seven visual link USDs within that package; no separate mesh restriction is identified in the checked package records.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"CC BY 4.0 permits commercial sharing and adaptation with attribution, a licence link and an indication of changes. The package licence excerpt supplies credit, links and a conversion notice.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The maker specifies a Ø150 mm footprint and 950 mm reach. The reported 1.113 m model height and whole-pose extents are not directly comparable; the more specific base-contact and joint-axis measurements in the production claim could not be independently verified from the available source files. A vertical joint separation is not itself a demonstrated maximum reach.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source joint data in facts.json records six revolute joints, consistent with the maker's six-axis specification. The displayed model has no animated joints, but is disclosed as a static view and does not advertise articulation.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The shown base, arm and wrist groups correspond to the seven source links. The explode view separates exterior links and is explicitly not a disassembly procedure; the limitations disclose omitted equipment and simplified details.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"sheet.png\",\"refs/02-maker.jpg\",\"https://huggingface.co/standardbots\",\"https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778\",\"https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark\",\"https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/spark\",\"https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/spark/meshes\",\"https://huggingface.co/datasets/standardbots/simready-spark/tree/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/.metadata\",\"https://huggingface.co/datasets/standardbots/simready-spark/blob/a64078b146c8d34f3edbd401fe9fbd8547f15778/README.md\",\"https://huggingface.co/datasets/standardbots/simready-spark/blob/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/com.nvidia.simready.packaging.json\",\"https://huggingface.co/datasets/standardbots/simready-spark/resolve/a64078b146c8d34f3edbd401fe9fbd8547f15778/standardbots_spark/.metadata/com.nvidia.simready.packaging.bom.json\",\"https://standardbots.com/products/spark\",\"https://standardbots.com/robots\",\"https://creativecommons.org/licenses/by/4.0/\"],\"summary\":\"The asset and licence pass the identity and licence gates, and the static presentation is appropriately disclosed; precise dimensional correspondence remains unverified.\"}",
+ "sandbox": true,
+ "listing_sha": "5659e5bc9a5e",
+ "evidence_basis": "2e5c69170165"
+}

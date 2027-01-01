@@ -1,0 +1,489 @@
+{
+ "key": "standard-bots-thor",
+ "model_version": "d4011a9754df",
+ "gri_listing": {
+  "slug": "standard-bots-thor",
+  "name": "Thor",
+  "maker": "Standard Bots",
+  "maker_website": "http://www.standardbots.com/",
+  "family": null,
+  "category": "industrial-arm",
+  "category_labels": {
+   "name_en": "Industrial robot arms",
+   "name_zh": "工业机械臂"
+  },
+  "page": "https://globalrobotindex.com/en/robots/standard-bots-thor",
+  "photo_source_page": "https://standardbots.com/products/thor"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "palletizing, machining, welding, finishing, assembly",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "6-axis collaborative arm",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "24 V I/O, TCP/IP, Modbus TCP, EtherNet/IP",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b7d901069695bb0263e1_New%20Thor%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "footprint",
+   "value_text": "Ø 296 mm",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP69K arm, IP44 control box (IP design)",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b7d901069695bb0263e1_New%20Thor%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "shoulder 1 & 2 ±360°, elbow ±360°, wrist 1, 2 & 3 ±360°",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b7d901069695bb0263e1_New%20Thor%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "elbow ±198°/s, wrist 1",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b7d901069695bb0263e1_New%20Thor%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "material",
+   "value_text": "anodized aluminum, rubber",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b7d901069695bb0263e1_New%20Thor%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "max_tcp_speed_ms",
+   "value_num": 4.0,
+   "unit": "m/s"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "floor (ceiling/wall mount enabled in software update)",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b7d901069695bb0263e1_New%20Thor%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "noise_db",
+   "value_num": 58,
+   "unit": "dB",
+   "value_text": "up to 58 dB (typical, depends on program)",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b7d901069695bb0263e1_New%20Thor%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0.0,
+   "value_max": 50.0,
+   "unit": "°C"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 30,
+   "unit": "kg",
+   "value_text": "30 kg",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 200,
+   "unit": "W",
+   "value_text": "200 W (typical operation; peak 4000 W)",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 2000,
+   "unit": "mm",
+   "value_text": "2000 mm",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.025,
+   "unit": "mm",
+   "value_text": "±0.025 mm",
+   "confirmed_twice_on": "https://standardbots.com/robots"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "collision detection, machine vision",
+   "confirmed_twice_on": "https://standardbots.com/guides/best-box-palletizing-robots"
+  },
+  {
+   "field_key": "software",
+   "value_text": "no-code software, demonstration learning",
+   "confirmed_twice_on": "https://standardbots.com/guides/best-box-palletizing-robots"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "90–264 V AC, 47–63 Hz",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b7d901069695bb0263e1_New%20Thor%20Specs%20202604.pdf"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 79,
+   "unit": "kg",
+   "value_text": "79 kg (including cable)",
+   "confirmed_twice_on": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b7d901069695bb0263e1_New%20Thor%20Specs%20202604.pdf"
+  }
+ ],
+ "asset": {
+  "variant_label": "Thor – six-axis arm",
+  "options_shown": [],
+  "source_repository": "https://huggingface.co/datasets/standardbots/simready-thor",
+  "commit": "36e597c735e486bc77af93ec7e48e3be5541cd2a",
+  "file_in_repository": "standardbots_thor/thor/standardbots_thor.usd",
+  "format": "usd",
+  "source_folder_url": "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "standardbots_thor.usd",
+   "name_attr": "standardbots_thor",
+   "links": [
+    "base_link",
+    "shoulder_link",
+    "upper_arm_link",
+    "forearm_link",
+    "wrist_1_link",
+    "wrist_2_link",
+    "wrist_3_link"
+   ],
+   "joints": [
+    "joint0 (revolute): base_link to shoulder_link",
+    "joint1 (revolute): shoulder_link to upper_arm_link",
+    "joint2 (revolute): upper_arm_link to forearm_link",
+    "joint3 (revolute): forearm_link to wrist_1_link",
+    "joint4 (revolute): wrist_1_link to wrist_2_link",
+    "joint5 (revolute): wrist_2_link to wrist_3_link"
+   ],
+   "axes_mm": {
+    "joint0": [
+     0.0,
+     0.0,
+     194.5
+    ],
+    "joint1": [
+     255.0,
+     0.0,
+     194.5
+    ],
+    "joint2": [
+     57.25,
+     0.0,
+     1219.5
+    ],
+    "joint3": [
+     -100.75,
+     0.0,
+     2036.5
+    ],
+    "joint4": [
+     -100.75,
+     0.0,
+     2194.5
+    ],
+    "joint5": [
+     -249.449,
+     0.0,
+     2194.5
+    ]
+   },
+   "base_contact_xy_mm": [
+    296.007,
+    296.0
+   ],
+   "base_measurement": "base_link: XY span of vertices within 0.3 mm of lowest Z, native USD pose",
+   "package_manifest_sha256": "bdc6b9d6e9f87fe8207e94eb60e444a059ce69d1f5cb3c3f45370f5576985e38"
+  },
+  "import_notes": [
+   "OpenUSD default pose: 7 links, 6 revolute joints. Native transforms, visible triangles and material diffuse colours only; no collision guides, textures or simulation.",
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "colours: darkest neutral finishes lifted to display grey 0.29 for contrast",
+   "motion: 6 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint0, joint1, joint2, joint3, joint4, joint5)"
+  ],
+  "claims_to_verify": [
+   "The verified Standard Bots organisation https://huggingface.co/standardbots publishes this Thor package. The pinned manifest authenticates its bill of materials. All files checked.",
+   "Six revolute joints. Default USD pose, all seven visible links. Native stage metres, Z up. The base contact is 296 mm in diameter (within 0.02 mm) at the lowest plane. Shoulder to second wrist joint along Z: 2194.5 − 194.5 = 2000 mm."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "CC-BY-4.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "CC-BY-4.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file."
+  },
+  "licence_file_excerpt": "CC-BY-4.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.\n- Standard Bots Thor (SimReady), by Standard Bots: https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a.\n- https://huggingface.co/datasets/standardbots/simready-thor/blob/36e597c735e486bc77af93ec7e48e3be5541cd2a/README.md: \"license: cc-by-4.0\".\n- https://huggingface.co/datasets/standardbots/simready-thor/blob/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/com.nvidia.simready.packaging.json: \"license\": \"cc-by-4.0\".\n- https://creativecommons.org/licenses/by/4.0/ — Global Robot Index converted the visible USD meshes to a simplified GLB with a static pose and part groups. Materials are approximate.\nCopyright notice: none is given in the repository.\n\nAttribution 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") is not a law firm and\ndoes not provide legal services or legal advice. Distribution of\nCreative Commons public licenses does not create a lawyer-client or\nother relationship. Creative Commons makes its licenses and related\ninformation available on an \"as-is\" basis. Creative Commons gives no\nwarranties regarding its licenses, any material licensed under their\nterms and conditions, or any related information. Creative Commons\ndisclaims all liability for damages resulting from their use to the\nfullest extent possible.\n\nUsing Creative Commons Public Licenses\n\nCreative Commons public licenses provide a standard set of terms and\nconditions that creators and other rights holders may use to share\noriginal works of authorship and other material subject to copyright\nand certain other rights specified in the public license below. The\nfollowing considerations are for informational purposes only, are not\nexhaustive, and do not form part of our licenses.\n\n     Considerations for licensors: Our public licenses are\n     intended for use by those authorized to give the public\n     permission to use material in ways otherwise restricted by\n     copyright and certain other rights. Our licenses are\n     irrevocable. Licensors should read and understand the terms\n     and conditions of the license they choose before applying it.\n     Licensors should also secure all rights necessary before\n     applying our licenses so that the public can reuse the\n     material as expected. Licensors should clearly mar"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 3
+   },
+   {
+    "part": "wrist",
+    "components": 3
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The arm is upright in the maker’s simulation file and folded in the product photo. Static view without tooling, external cables or controller. Dark finishes are lightened. Wrist connectors, ports, flange fasteners, lights and markings are simplified."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/standard-bots-thor-04f0dec75c4138db429c63d7a2e5460a75b931b4954190db2032d0dcc7403032.png",
+   "page": "https://standardbots.com/products/thor",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ad0b56f0262bdde5d71484f_standard-bots_products_thor-specs.avif",
+   "page": "https://standardbots.com/products/thor",
+   "note": "Standard Bots Thor product specifications image, folded pose."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://huggingface.co/datasets/standardbots/simready-thor/resolve/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/thor/preview/thor_wrist_detail.png",
+   "page": "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor/thor/preview",
+   "note": "Wrist close-up from this exact release of the maker’s own USD package."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.prod.website-files.com/6a79f27a2db19b673bdd1000/6ad0e6e5a3e6b99a212d73f9_6ad0e6bfa3e6b99a212d6864_standard-bots_products_thor-thumbnail.avif",
+   "page": "https://standardbots.com/products/thor",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.prod.website-files.com/6a79c2eee1f5842051c44586/6ace84511e2560aea2b7efc4_standard-bots_products_thor-hero-1.avif",
+   "page": "https://standardbots.com/products/thor",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/06-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/standard-bots-thor/2fc16da9b03df8e3d2067b9772d1b90893a80391cac3cb7baf82f8bbcbc14bd7.webp",
+   "page": "https://standardbots.com/products/thor",
+   "note": "photo from GRI's media library (Standard Bots); may show another variant"
+  },
+  {
+   "file": "refs/07-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/standard-bots-thor/c55e7e9c8344b431e1acadb7be59eab6d5bbf5eb5afecb0261925c8b5ae666f1.webp",
+   "page": "https://standardbots.com/products/thor",
+   "note": "photo from GRI's media library (Standard Bots); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 2.264,
+  "overall_extent_m": [
+   0.579,
+   0.467
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 7,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1253 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "CC-BY-4.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "OpenUSD default pose: 7 links, 6 revolute joints. Native transforms, visible triangles and material diffuse colours only; no collision guides, textures or simulation.; colours: the source files store linear colour values; converted to display (sRGB) values; colours: darkest neutral finishes lifted to display grey 0.29 for contrast"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "2.264 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1283100 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.579 x 2.264 x 0.467 m vs manifest h 2.264"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219790 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 2.29 m from centre (size 2.26 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.9 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219790,
+   "verts": 131825,
+   "meshes": 7,
+   "bytes": 1283100,
+   "size": [
+    0.5789769291877747,
+    2.2644872665392044,
+    0.4669194519519806
+   ],
+   "minY": -0.2381051158938303,
+   "gpuMB": 6.9
+  }
+ }
+}

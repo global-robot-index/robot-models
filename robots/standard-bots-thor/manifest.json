@@ -1,0 +1,321 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "standard-bots-thor",
+ "robot": "standard-bots-thor",
+ "asset": false,
+ "options": [],
+ "category": "industrial-arm",
+ "variant": "Thor – six-axis arm",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 7,
+  "faces": 220000,
+  "bytes": 1283100
+ },
+ "height_m": 2.264,
+ "size_m": [
+  0.579,
+  0.467,
+  2.264
+ ],
+ "faces": 220000,
+ "bytes": 1283100,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0667,
+    0.0363,
+    0.0573
+   ],
+   "faces": 77243
+  },
+  {
+   "node": "n1",
+   "name": "shoulder_link",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.0424,
+    0.2067,
+    -0.0297
+   ],
+   "c": [
+    -0.0244,
+    0.243,
+    0.0277
+   ],
+   "faces": 54077
+  },
+  {
+   "node": "n2",
+   "name": "upper_arm_link",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.1468,
+    0.4217,
+    -0.1029
+   ],
+   "c": [
+    0.1804,
+    0.6644,
+    -0.1159
+   ],
+   "faces": 140364
+  },
+  {
+   "node": "n3",
+   "name": "forearm_link",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.0984,
+    0.6646,
+    -0.0692
+   ],
+   "c": [
+    -0.0068,
+    1.6027,
+    0.0142
+   ],
+   "faces": 102425
+  },
+  {
+   "node": "n4",
+   "name": "wrist_1_link",
+   "part": "wrist",
+   "parent": "n3",
+   "ex": [
+    0.0316,
+    0.9009,
+    -0.0221
+   ],
+   "c": [
+    -0.1258,
+    2.0242,
+    0.0982
+   ],
+   "faces": 97583
+  },
+  {
+   "node": "n5",
+   "name": "wrist_2_link",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    0.0283,
+    1.0549,
+    -0.0199
+   ],
+   "c": [
+    -0.1292,
+    2.1782,
+    0.1004
+   ],
+   "faces": 97425
+  },
+  {
+   "node": "n6",
+   "name": "wrist_3_link",
+   "part": "wrist",
+   "parent": "n5",
+   "ex": [
+    -0.0823,
+    1.0778,
+    0.064
+   ],
+   "c": [
+    -0.2397,
+    2.2012,
+    0.1843
+   ],
+   "faces": 43335
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0667,
+    0.0363,
+    0.0573
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3"
+   ],
+   "anchor": [
+    0.1804,
+    0.6644,
+    -0.1159
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n4",
+    "n5",
+    "n6"
+   ],
+   "anchor": [
+    -0.1292,
+    2.1782,
+    0.1004
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "Standard Bots SimReady / thor",
+ "source_url": "https://huggingface.co/datasets/standardbots/simready-thor/tree/36e597c735e486bc77af93ec7e48e3be5541cd2a/standardbots_thor",
+ "license": "CC-BY-4.0: CC-BY-4.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.",
+ "provenance": {
+  "repository": "https://huggingface.co/datasets/standardbots/simready-thor",
+  "commit": "36e597c735e486bc77af93ec7e48e3be5541cd2a",
+  "file": "standardbots_thor/thor/standardbots_thor.usd",
+  "format": "usd",
+  "author": "Standard Bots",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T08:11:51Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "OpenUSD default pose: 7 links, 6 revolute joints. Native transforms, visible triangles and material diffuse colours only; no collision guides, textures or simulation.",
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "colours: darkest neutral finishes lifted to display grey 0.29 for contrast",
+   "motion: 6 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint0, joint1, joint2, joint3, joint4, joint5)"
+  ]
+ },
+ "license_info": {
+  "spdx": "CC-BY-4.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "CC-BY-4.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file."
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "The arm is upright in the maker’s simulation file and folded in the product photo. Static view without tooling, external cables or controller. Dark finishes are lightened. Wrist connectors, ports, flange fasteners, lights and markings are simplified.",
+   "zh": "机械臂采用原厂仿真文件中的直立姿态，产品照片中则为弯曲姿态。固定视图不含工具、外接电缆或控制柜。深色表面已调亮，腕部接头、端口、法兰紧固件、指示灯及标识经过简化。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Connector",
+   "kind": "c",
+   "note": "The native wrist preview and visual meshes have simplified socket fittings."
+  },
+  {
+   "part": "Port",
+   "kind": "c",
+   "note": "Fine pin and thread detail is not in the maker’s simulation geometry."
+  },
+  {
+   "part": "Flange",
+   "kind": "c",
+   "note": "Tool flange fasteners and illumination are simplified in the static view."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1253 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "CC-BY-4.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "OpenUSD default pose: 7 links, 6 revolute joints. Native transforms, visible triangles and material diffuse colours only; no collision guides, textures or simulation.; colours: the source files store linear colour values; converted to display (sRGB) values; colours: darkest neutral finishes lifted to display grey 0.29 for contrast"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "2.264 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}
