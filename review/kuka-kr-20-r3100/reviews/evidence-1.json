@@ -1,0 +1,136 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "2601a82c9d4f",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fecdd0cffe7IBLybSJ4Bvn2R",
+ "started": "2027-01-01T07:07:24Z",
+ "seconds": 35,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/urdf/kr20_r3100.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://my.kuka.com/s/product/kr-20-r3100/01t1i000001VWttAAG?language=en_US",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_iontec_support/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/urdf/kr20_r3100_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/meshes",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned source names the robot kr20_r3100 and uses meshes in kr20_r3100; the repository README identifies it as an Iontec model and explains that names encode payload, reach and any product version. This matches the KR 20 R3100 listing. The linked product page returned a CSS error."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label KR 20 R3100 matches the source robot and mesh names; no options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The Iontec package declares Apache-2.0 in package.xml and includes the referenced model meshes. No separate mesh restriction was found in the opened package and mesh-directory evidence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivatives and distribution; section 4 requires licence and applicable notice preservation and change notices. facts.json identifies the shipped LICENSE as the repository licence copy."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The reported 2.254 m distance is from joint 2 in the shipped pose, not maximum reach from the manufacturer’s reference point; it cannot be directly compared with the listing’s 3.101 m reach. No comparable height or base-footprint specification is supplied, and the manufacturer page did not load."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints, matching the six-axis listing. facts.json reports six moving joints and an enabled joints mode; its checks report valid, reversible joint motion, though the displayed animation was not independently inspected."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source macro contains a base and six visually meshed links, consistent with seven components grouped as base, arm, wrist and flange. No optional equipment or internal hardware is claimed; the explode note explicitly describes visual link separation."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_iontec_support/urdf",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/meshes",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/urdf/kr20_r3100.urdf.xacro",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/urdf/kr20_r3100_macro.xacro",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/package.xml",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "https://my.kuka.com/s/product/kr-20-r3100/01t1i000001VWttAAG?language=en_US"
+  ],
+  "summary": "The source identity and Apache licence support publication, while the supplied measurements do not establish a comparable maximum reach or footprint."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned source names the robot kr20_r3100 and uses meshes in kr20_r3100; the repository README identifies it as an Iontec model and explains that names encode payload, reach and any product version. This matches the KR 20 R3100 listing. The linked product page returned a CSS error.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The label KR 20 R3100 matches the source robot and mesh names; no options are claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The Iontec package declares Apache-2.0 in package.xml and includes the referenced model meshes. No separate mesh restriction was found in the opened package and mesh-directory evidence.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"Apache-2.0 section 2 permits public display, derivatives and distribution; section 4 requires licence and applicable notice preservation and change notices. facts.json identifies the shipped LICENSE as the repository licence copy.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The reported 2.254 m distance is from joint 2 in the shipped pose, not maximum reach from the manufacturer’s reference point; it cannot be directly compared with the listing’s 3.101 m reach. No comparable height or base-footprint specification is supplied, and the manufacturer page did not load.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source macro defines six revolute joints, matching the six-axis listing. facts.json reports six moving joints and an enabled joints mode; its checks report valid, reversible joint motion, though the displayed animation was not independently inspected.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source macro contains a base and six visually meshed links, consistent with seven components grouped as base, arm, wrist and flange. No optional equipment or internal hardware is claimed; the explode note explicitly describes visual link separation.\"}},\"defects\":[],\"sources_checked\":[\"./facts.json\",\"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_iontec_support/urdf\",\"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support\",\"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/meshes\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/urdf/kr20_r3100.urdf.xacro\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/urdf/kr20_r3100_macro.xacro\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_iontec_support/package.xml\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE\",\"https://my.kuka.com/s/product/kr-20-r3100/01t1i000001VWttAAG?language=en_US\"],\"summary\":\"The source identity and Apache licence support publication, while the supplied measurements do not establish a comparable maximum reach or footprint.\"}",
+ "sandbox": true,
+ "listing_sha": "aa2a4e78c450",
+ "evidence_basis": "a973b63b4181"
+}

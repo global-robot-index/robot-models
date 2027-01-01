@@ -1,0 +1,174 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "b1a79fdd9708",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fef5a2affeNEr8ANRvpb3dzA",
+ "started": "2027-01-01T07:04:41Z",
+ "seconds": 24,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/04-media.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/05-media.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/right.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The tapered upright link, circular joints, horizontal forearm and wrist housing match the product images in refs/01-photo.jpg and refs/05-media.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The upright link and horizontal forearm have plausible relative lengths and profiles compared with refs/05-media.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated arm is shown, with no duplicated limbs."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The base, arm links, joint housings, wrist and tool flange are present. No gripper is shown in the product references."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In the assembled front, right and perspective views, the main links and flange meet at their joints without an obvious floating component or severe intersection."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The orange-red arm and dark base and motor housings are consistent with the reference colour scheme, allowing for rendering and lighting."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, base, arm, wrist and flange colours correspond sensibly to those components."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognisable links near their assembled positions."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded view shows link and joint surfaces; no apparent added internal motors, boards or gears are exposed."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting foot",
+    "same_shape": "yes",
+    "note": "The flared pedestal and adjacent rectangular connection housing correspond to refs/01-photo.jpg and refs/04-media.jpg."
+   },
+   {
+    "part": "Body and shoulder assembly",
+    "same_shape": "yes",
+    "note": "The rotating pedestal and lower joint housing are consistent with the reference."
+   },
+   {
+    "part": "Upper arm / upright link",
+    "same_shape": "yes",
+    "note": "The long tapered link and circular joint ends match the visible profile in refs/05-media.jpg."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The long horizontal link and widened distal housing match the reference profile."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The distal wrist housing and circular flange are present; fine flange-face details are difficult to compare in the dark assembled render."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "yes",
+    "note": "A base-side connection housing is present, as in refs/04-media.jpg; individual connector details are not clearly comparable from the inspected assembled views."
+   },
+   {
+    "part": "Covers and external cabling",
+    "same_shape": "yes",
+    "note": "The main joint and forearm cover shapes correspond. Black external cable loops are more prominent in renders/right.png than in the product photos; the photos do not establish whether these are a configuration difference."
+   },
+   {
+    "part": "Head, legs, wheels and gripper",
+    "same_shape": "not_visible",
+    "note": "These are not shown on this industrial-arm robot in the product references."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/right.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg",
+   "refs/04-media.jpg",
+   "refs/05-media.jpg"
+  ],
+  "summary": "The model matches the visible KUKA arm family and its main components, with no publication-blocking visual defect identified."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The tapered upright link, circular joints, horizontal forearm and wrist housing match the product images in refs/01-photo.jpg and refs/05-media.jpg.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The upright link and horizontal forearm have plausible relative lengths and profiles compared with refs/05-media.jpg.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated arm is shown, with no duplicated limbs.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The base, arm links, joint housings, wrist and tool flange are present. No gripper is shown in the product references.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In the assembled front, right and perspective views, the main links and flange meet at their joints without an obvious floating component or severe intersection.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are apparent in the inspected assembled views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The orange-red arm and dark base and motor housings are consistent with the reference colour scheme, allowing for rendering and lighting.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, base, arm, wrist and flange colours correspond sensibly to those components.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates recognisable links near their assembled positions.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The exploded view shows link and joint surfaces; no apparent added internal motors, boards or gears are exposed.\"}},\"parts_check\":[{\"part\":\"Base and mounting foot\",\"same_shape\":\"yes\",\"note\":\"The flared pedestal and adjacent rectangular connection housing correspond to refs/01-photo.jpg and refs/04-media.jpg.\"},{\"part\":\"Body and shoulder assembly\",\"same_shape\":\"yes\",\"note\":\"The rotating pedestal and lower joint housing are consistent with the reference.\"},{\"part\":\"Upper arm / upright link\",\"same_shape\":\"yes\",\"note\":\"The long tapered link and circular joint ends match the visible profile in refs/05-media.jpg.\"},{\"part\":\"Forearm\",\"same_shape\":\"yes\",\"note\":\"The long horizontal link and widened distal housing match the reference profile.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"The distal wrist housing and circular flange are present; fine flange-face details are difficult to compare in the dark assembled render.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"yes\",\"note\":\"A base-side connection housing is present, as in refs/04-media.jpg; individual connector details are not clearly comparable from the inspected assembled views.\"},{\"part\":\"Covers and external cabling\",\"same_shape\":\"yes\",\"note\":\"The main joint and forearm cover shapes correspond. Black external cable loops are more prominent in renders/right.png than in the product photos; the photos do not establish whether these are a configuration difference.\"},{\"part\":\"Head, legs, wheels and gripper\",\"same_shape\":\"not_visible\",\"note\":\"These are not shown on this industrial-arm robot in the product references.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/right.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\",\"refs/04-media.jpg\",\"refs/05-media.jpg\"],\"summary\":\"The model matches the visible KUKA arm family and its main components, with no publication-blocking visual defect identified.\"}",
+ "sandbox": true,
+ "listing_sha": "e4328111c7e7",
+ "evidence_basis": "b146bf2d2266"
+}

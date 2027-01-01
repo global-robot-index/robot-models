@@ -1,0 +1,158 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "2601a82c9d4f",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fed2a1cffee305oz5noSdPVP",
+ "started": "2027-01-01T07:07:04Z",
+ "seconds": 19,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/05-media.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The curved upright link, large shoulder housing, tapered forearm and compact wrist in renders/perspective.png match the family shown in refs/01-photo.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative lengths and sizes of the upright link, forearm, shoulder and wrist are consistent with the product photo, allowing for pose and perspective."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated arm is present, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible base, shoulder, arm links, wrist, flange, covers and external cabling are represented. The reference does not show a gripper as part of the arm."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The links and flange meet at their expected joints in renders/front.png and renders/perspective.png; no obvious floating or badly intersecting components are visible."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "Orange arm surfaces and dark base and cabling are consistent with the reference; flat shading is acceptable."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, the base, arm, wrist and flange colors correspond sensibly to the named groups."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates the base, links, wrist and flange into recognizable, related pieces."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The renders show exterior links and joint surfaces without apparent added internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting feet",
+    "same_shape": "yes",
+    "note": "Flared dark mounting base and feet are consistent with refs/01-photo.jpg; the model includes visible base-side connection hardware."
+   },
+   {
+    "part": "Rotating base and shoulder housing",
+    "same_shape": "yes",
+    "note": "Circular orange turntable and large round shoulder housing correspond to the reference."
+   },
+   {
+    "part": "Upright arm segment",
+    "same_shape": "yes",
+    "note": "Long curved, tapered link and its shoulder connection match the reference's overall shape."
+   },
+   {
+    "part": "Forearm segment",
+    "same_shape": "yes",
+    "note": "Long tapered forearm and its broad elbow housing correspond to the reference."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "Compact articulated wrist and end flange are present and have the same general form as the photo."
+   },
+   {
+    "part": "Connectors, ports and cabling",
+    "same_shape": "yes",
+    "note": "The elbow hose and lower connection hardware are represented; fine port details are not fully resolved in the reference views."
+   },
+   {
+    "part": "Covers",
+    "same_shape": "yes",
+    "note": "The major shoulder, elbow and arm exterior covers follow the reference shapes, with simplified surface detail."
+   },
+   {
+    "part": "Head, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "These are not visible in the product reference and are not expected on this fixed industrial arm."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg",
+   "refs/05-media.jpg"
+  ],
+  "summary": "The model visually matches the referenced KUKA arm family, with no major defect apparent in the inspected views."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The curved upright link, large shoulder housing, tapered forearm and compact wrist in renders/perspective.png match the family shown in refs/01-photo.jpg.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative lengths and sizes of the upright link, forearm, shoulder and wrist are consistent with the product photo, allowing for pose and perspective.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated arm is present, with no duplicated limb.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The visible base, shoulder, arm links, wrist, flange, covers and external cabling are represented. The reference does not show a gripper as part of the arm.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The links and flange meet at their expected joints in renders/front.png and renders/perspective.png; no obvious floating or badly intersecting components are visible.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are apparent in the assembled views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"Orange arm surfaces and dark base and cabling are consistent with the reference; flat shading is acceptable.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png, the base, arm, wrist and flange colors correspond sensibly to the named groups.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates the base, links, wrist and flange into recognizable, related pieces.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The renders show exterior links and joint surfaces without apparent added internal hardware.\"}},\"parts_check\":[{\"part\":\"Base and mounting feet\",\"same_shape\":\"yes\",\"note\":\"Flared dark mounting base and feet are consistent with refs/01-photo.jpg; the model includes visible base-side connection hardware.\"},{\"part\":\"Rotating base and shoulder housing\",\"same_shape\":\"yes\",\"note\":\"Circular orange turntable and large round shoulder housing correspond to the reference.\"},{\"part\":\"Upright arm segment\",\"same_shape\":\"yes\",\"note\":\"Long curved, tapered link and its shoulder connection match the reference's overall shape.\"},{\"part\":\"Forearm segment\",\"same_shape\":\"yes\",\"note\":\"Long tapered forearm and its broad elbow housing correspond to the reference.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"Compact articulated wrist and end flange are present and have the same general form as the photo.\"},{\"part\":\"Connectors, ports and cabling\",\"same_shape\":\"yes\",\"note\":\"The elbow hose and lower connection hardware are represented; fine port details are not fully resolved in the reference views.\"},{\"part\":\"Covers\",\"same_shape\":\"yes\",\"note\":\"The major shoulder, elbow and arm exterior covers follow the reference shapes, with simplified surface detail.\"},{\"part\":\"Head, legs and wheels\",\"same_shape\":\"not_visible\",\"note\":\"These are not visible in the product reference and are not expected on this fixed industrial arm.\"}],\"defects\":[],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\",\"refs/05-media.jpg\"],\"summary\":\"The model visually matches the referenced KUKA arm family, with no major defect apparent in the inspected views.\"}",
+ "sandbox": true,
+ "listing_sha": "aa2a4e78c450",
+ "evidence_basis": "a973b63b4181"
+}

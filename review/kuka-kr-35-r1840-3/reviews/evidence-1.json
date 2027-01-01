@@ -1,0 +1,151 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "b1a79fdd9708",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2feef9b0ffeKAlnrQ3VD3V1m4",
+ "started": "2027-01-01T07:05:06Z",
+ "seconds": 51,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_cybertech_support/urdf/kr35_r1840_3.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_cybertech_support/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://my.kuka.com/s/product/kr-35-r18403/01tc100000DEqdgAAD?language=en_US",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_cybertech_support/urdf",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_cybertech_support/urdf)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_cybertech_support",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_cybertech_support)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_cybertech_support/urdf/kr35_r1840_3_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/kuka-ros/kuka_robot_descriptions/contents/kuka_cybertech_support/meshes?ref=5ddbc41ce8726fd680bcc19562d78bcabfbdf96d",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/kuka-ros/kuka_robot_descriptions/contents/kuka_cybertech_support?ref=5ddbc41ce8726fd680bcc19562d78bcabfbdf96d",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/kuka-ros/kuka_robot_descriptions/git/trees/dba463e0b550fcb7d5b01864495530d8cb793f80?recursive=1",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned xacro names the robot kr35_r1840_3, matching the listing including the -3 generation. The repository README explains that its robot names encode payload, reach and version, and identifies this model as a Cybertech robot."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The KR 35 R1840-3 label matches the source xacro and its kr35_r1840_3 visual mesh paths; no optional equipment is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The Cybertech package declares Apache-2.0 in package.xml. Its README describes the package as containing URDF and mesh files, and the model mesh directory contains no separate licence or exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form, including commercial use. Section 4 requires licence and applicable notice preservation and notices of changes; facts.json states that the repository licence ships with the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The 1.443 m measurement is from joint 2 in the shipped pose, whereas the listing's 1.840 m figure is maximum reach; they are not directly comparable. No comparable height or base-footprint specification was supplied, and the KUKA product page returned a CSS error."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints, matching the listing's six axes. facts.json reports six moving joints and an enabled joints mode; the reported viewer checks show valid and reversible joint motion."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source describes a base and six visual links with a flange frame, consistent with the seven reported components and the base, arm, wrist and flange group labels. The explode note describes visual link separation rather than internal disassembly; no optional equipment is claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_cybertech_support/urdf (fetch failed)",
+   "https://my.kuka.com/s/product/kr-35-r18403/01tc100000DEqdgAAD?language=en_US (CSS error)",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_cybertech_support/urdf/kr35_r1840_3.urdf.xacro",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_cybertech_support/urdf/kr35_r1840_3_macro.xacro",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_cybertech_support/package.xml",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "https://api.github.com/repos/kuka-ros/kuka_robot_descriptions/contents/kuka_cybertech_support?ref=5ddbc41ce8726fd680bcc19562d78bcabfbdf96d",
+   "https://api.github.com/repos/kuka-ros/kuka_robot_descriptions/contents/kuka_cybertech_support/meshes?ref=5ddbc41ce8726fd680bcc19562d78bcabfbdf96d",
+   "https://api.github.com/repos/kuka-ros/kuka_robot_descriptions/git/trees/dba463e0b550fcb7d5b01864495530d8cb793f80?recursive=1"
+  ],
+  "summary": "The source identifies the listed robot and permits the proposed use, but dimensional consistency remains uncertain because the available measurement is not directly comparable to maximum reach."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned xacro names the robot kr35_r1840_3, matching the listing including the -3 generation. The repository README explains that its robot names encode payload, reach and version, and identifies this model as a Cybertech robot.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The KR 35 R1840-3 label matches the source xacro and its kr35_r1840_3 visual mesh paths; no optional equipment is claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The Cybertech package declares Apache-2.0 in package.xml. Its README describes the package as containing URDF and mesh files, and the model mesh directory contains no separate licence or exclusion.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form, including commercial use. Section 4 requires licence and applicable notice preservation and notices of changes; facts.json states that the repository licence ships with the package.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The 1.443 m measurement is from joint 2 in the shipped pose, whereas the listing's 1.840 m figure is maximum reach; they are not directly comparable. No comparable height or base-footprint specification was supplied, and the KUKA product page returned a CSS error.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source macro defines six revolute joints, matching the listing's six axes. facts.json reports six moving joints and an enabled joints mode; the reported viewer checks show valid and reversible joint motion.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source describes a base and six visual links with a flange frame, consistent with the seven reported components and the base, arm, wrist and flange group labels. The explode note describes visual link separation rather than internal disassembly; no optional equipment is claimed.\"}},\"defects\":[],\"sources_checked\":[\"./facts.json\",\"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_cybertech_support/urdf (fetch failed)\",\"https://my.kuka.com/s/product/kr-35-r18403/01tc100000DEqdgAAD?language=en_US (CSS error)\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_cybertech_support/urdf/kr35_r1840_3.urdf.xacro\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_cybertech_support/urdf/kr35_r1840_3_macro.xacro\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_cybertech_support/package.xml\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE\",\"https://api.github.com/repos/kuka-ros/kuka_robot_descriptions/contents/kuka_cybertech_support?ref=5ddbc41ce8726fd680bcc19562d78bcabfbdf96d\",\"https://api.github.com/repos/kuka-ros/kuka_robot_descriptions/contents/kuka_cybertech_support/meshes?ref=5ddbc41ce8726fd680bcc19562d78bcabfbdf96d\",\"https://api.github.com/repos/kuka-ros/kuka_robot_descriptions/git/trees/dba463e0b550fcb7d5b01864495530d8cb793f80?recursive=1\"],\"summary\":\"The source identifies the listed robot and permits the proposed use, but dimensional consistency remains uncertain because the available measurement is not directly comparable to maximum reach.\"}",
+ "sandbox": true,
+ "listing_sha": "e4328111c7e7",
+ "evidence_basis": "b146bf2d2266"
+}

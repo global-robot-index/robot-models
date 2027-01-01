@@ -2815,7 +2815,9 @@ CATALOG += [
     # confirm the type (30 Nov 2026); KUKA's KR CYBERTECH brochure has a photo of the -2 generation it belongs to.
     *[dict(gri=f'kuka-{g}', cat=c, src=KUKA + f, variant=v, author='KUKA (kuka_robot_descriptions)', origin='maker',
            opts=dict(cfg='ros2_control', colours_linear=True), **KUKA_REFS.get(g, {}))
-      for g, c, f, v in (('kr-8-r2100-2-arc-hw', 'industrial-arm', 'kuka_cybertech_support/urdf/kr8_r2100_2_arc_hw.urdf.xacro', 'KR 8 R2100-2 arc HW'),
+      for g, c, f, v in (('kr-20-r3100', 'industrial-arm', 'kuka_iontec_support/urdf/kr20_r3100.urdf.xacro', 'KR 20 R3100'),
+                         ('kr-35-r1840-3', 'industrial-arm', 'kuka_cybertech_support/urdf/kr35_r1840_3.urdf.xacro', 'KR 35 R1840-3'),
+                         ('kr-8-r2100-2-arc-hw', 'industrial-arm', 'kuka_cybertech_support/urdf/kr8_r2100_2_arc_hw.urdf.xacro', 'KR 8 R2100-2 arc HW'),
                          ('kr-16-r2010-2', 'industrial-arm', 'kuka_cybertech_support/urdf/kr16_r2010_2.urdf.xacro', 'KR 16 R2010-2'),
                          ('kr-340-r3400-2', 'industrial-arm', 'kuka_fortec_support/urdf/kr340_r3400_2.urdf.xacro', 'KR 340 R3400-2'),
                          ('lbr-iisy-3-r760', 'cobot', 'kuka_lbr_iisy_support/urdf/lbr_iisy3_r760.urdf.xacro', 'LBR iisy 3 R760'),
