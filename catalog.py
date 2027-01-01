@@ -4137,6 +4137,40 @@ CATALOG.append(dict(
                     '标识、表面处理、指垫、指示灯、接口与紧固件有所简化，未展示外接线缆。')],
 ))
 
+CATALOG.append(dict(
+    gri='agilex-robotics-piper-x', cat='cobot', variant='PiPER X with spherical wrist and AgileX parallel gripper',
+    src='git:https://github.com/agilexrobotics/agx_arm_urdf@680fa925cd00db7e2628563d2edc5540963045de:'
+        'piper_x/urdf/piper_x_with_gripper_description.xacro',
+    author='AgileX Robotics (MIT copyright: aalicecc)', origin='maker', source_label='AgileX Robotics / agx_arm_urdf – PiPER X',
+    license_file='LICENSE', review_source_tree=True,
+    opts=dict(xacro_mount='agx_arm_description/agx_arm_urdf', mesh_colours=True, neutral_floor=.27, motion=r'(?!)',
+              cfg={'joint2': .88, 'joint3': -1.25, 'joint4': .84, 'joint5': .12, 'gripper': .018}, yaw_deg=-75,
+              parts={'^base_link$': 'base', '^link1$': 'shoulder', '^link[23]$': 'arm',
+                     '^link[456]$|flange': 'wrist', '^gripper': 'gripper'}),
+    ref_images=[
+        dict(page='https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist',
+             url='https://www.agilex.ai/raw/images/page-manage_6979dfa6866efa631c991cff_1769652274694-111021929.jpg',
+             note='AgileX PiPER X on a mobile platform in a different pose, with the spherical wrist. The platform is not part of the arm.'),
+        dict(page='https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist',
+             url='https://www.agilex.ai/raw/images/page-manage_6979dfa6866efa631c991cff_1769596174618-862183754.jpg',
+             note='AgileX PiPER X dimension drawing: shoulder axis 123 mm high, upper arm 285.03 mm, reach 669.59 mm to the end fitting, without the accessory.')],
+    claims=[
+        'The AgileX product page identifies the official GitHub organization. Its repository README_EN.md distinguishes piper_x from piper, piper_h and piper_l, '
+        'and specifies the ROS submodule layout. MIT on the model repository with no separate mesh licence or NOTICE. '
+        'Only piper_x and the accessory agx_gripper provide visual geometry. The listing photo shows the same type of gripper.',
+        'Six revolute axes plus one accessory with two mimic slides; the gripper drive frame has no visual by design. Shoulder centre 123 mm above base, '
+        'J2–J3 285.03 mm. Native J3–J4 273.64, J4–J5 74.66 and J5–J6 35 mm. The diagram uses a different split of the wrist. '
+        'The lengths sum to 668.33 mm before the end fitting vs 669 nominal; the drawing labels 669.59 mm. No rescaling. '
+        'See sources/geometry.json for the four 70 mm mounting pitches, remeasured on the decoded GLB, and a rigid fit of each original link to its final posed vertices. '
+        'The simulation and specification table differ on joint stops and mass. These data are not used to demonstrate motion or loads.'],
+    photo_resolution=[dict(part=p, kind='c', note='Small labels, connectors, screw heads, lights, finger pads and surface colours are simplified as disclosed.')
+                      for p in ('Markings', 'Logo', 'Lighting', 'Ports', 'Connector', 'Cables', 'Fasteners', 'Gripper pads')],
+    limits=[dict(en='Six-axis PiPER X with a spherical wrist and the optional AgileX parallel gripper. The 669 mm nominal reach excludes the gripper. '
+                    'This fixed pose does not show travel limits or load capacity. Markings, surface colours, finger pads, ports, lights and fasteners are simplified. External cables are omitted.',
+                 zh='六轴 PiPER X 采用球形腕部，配选装的松灵平行夹爪。标称臂展 669 毫米不含夹爪。固定姿态不表示关节限位或负载能力。'
+                    '标识、表面颜色、指垫、接口、指示灯与紧固件有所简化，未展示外接线缆。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

@@ -1,0 +1,631 @@
+{
+ "key": "agilex-robotics-piper-x",
+ "model_version": "3dc0dfd04211",
+ "gri_listing": {
+  "slug": "agilex-robotics-piper-x",
+  "name": "PiPER X",
+  "maker": "AgileX Robotics",
+  "maker_website": "https://global.agilex.ai/",
+  "family": null,
+  "category": "cobot",
+  "category_labels": {
+   "name_en": "Collaborative robots (cobots)",
+   "name_zh": "协作机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/agilex-robotics-piper-x",
+  "photo_source_page": "https://www.agilex.ai/products/limo-cobot"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "embodied cognition, imitation learning, motion planning research",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "CAN bus (USB-to-CAN module included)",
+   "confirmed_twice_on": "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/PIPER_X_USER_MANUAL.pdf?v=1791861496"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "footprint",
+   "value_text": "mounting pattern 70 × 70 mm, 4 × M5",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP22 (unless custom-ordered with another rating)",
+   "confirmed_twice_on": "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/PIPER_X_USER_MANUAL.pdf?v=1791861496"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "J1 -154°/154°, J2 0°/195°, J3 -175°/0°, J4 -90°/90°, J5 -90°/90°, J6 -165°/165° (page text gives J6 ±170°)",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "J1 180°/s, J2 195°/s, J3 180°/s, J4 225°/s, J5 225°/s, J6 225°/s",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "material",
+   "value_text": "aluminium alloy frame, plastic shell",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "tabletop (mounting module optional; other orientations need a setting in the software)",
+   "confirmed_twice_on": "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/PIPER_X_USER_MANUAL.pdf?v=1791861496"
+  },
+  {
+   "field_key": "noise_db",
+   "value_num": 60,
+   "unit": "dB",
+   "value_text": "up to 60 dB",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": -20,
+   "value_max": 50,
+   "unit": "°C",
+   "value_text": "−20 to 50 °C (humidity 25-85%, non-condensing)",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 1.5,
+   "unit": "kg",
+   "value_text": "1.5 kg",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 40,
+   "unit": "W",
+   "value_text": "up to 40 W (average; peak ≤120 W)",
+   "confirmed_twice_on": "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/PIPER_X_USER_MANUAL.pdf?v=1791861496"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 669,
+   "unit": "mm",
+   "value_text": "669 mm",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.1,
+   "unit": "mm",
+   "value_text": "±0.1 mm",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "software emergency stop, collision level setting (levels 1 to 8) (no obstacle sensors on the arm; the arm may fall when power is cut)",
+   "confirmed_twice_on": "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/PIPER_X_USER_MANUAL.pdf?v=1791861496"
+  },
+  {
+   "field_key": "software",
+   "value_text": "Python/C++ SDK, ROS/ROS2, drag teaching",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "24 V DC",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 4.5,
+   "unit": "kg",
+   "value_text": "4.5 kg",
+   "confirmed_twice_on": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  }
+ ],
+ "asset": {
+  "variant_label": "PiPER X with spherical wrist and AgileX parallel gripper",
+  "options_shown": [],
+  "source_repository": "https://github.com/agilexrobotics/agx_arm_urdf",
+  "commit": "680fa925cd00db7e2628563d2edc5540963045de",
+  "file_in_repository": "piper_x/urdf/piper_x_with_gripper_description.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/680fa925cd00/piper_x/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "piper_x_with_gripper_description.xacro",
+   "name_attr": "piper_x",
+   "links": [
+    "world",
+    "base_link",
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "link6",
+    "flange_link",
+    "gripper_base",
+    "gripper_link",
+    "gripper_link1",
+    "gripper_link2"
+   ],
+   "joints": [
+    "world_to_base_link (fixed)",
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "joint6 (revolute)",
+    "flange_joint (fixed)",
+    "gripper_base_joint (fixed)",
+    "gripper (prismatic)",
+    "gripper_joint1 (prismatic)",
+    "gripper_joint2 (prismatic)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "ROS data repository mounted at agx_arm_description/agx_arm_urdf",
+   "colours: darkest neutral finishes lifted to display grey 0.27 for contrast",
+   "motion: 9 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, joint6, ...)"
+  ],
+  "claims_to_verify": [
+   "The AgileX product page identifies the official GitHub organization. Its repository README_EN.md distinguishes piper_x from piper, piper_h and piper_l, and specifies the ROS submodule layout. MIT on the model repository with no separate mesh licence or NOTICE. Only piper_x and the accessory agx_gripper provide visual geometry. The listing photo shows the same type of gripper.",
+   "Six revolute axes plus one accessory with two mimic slides; the gripper drive frame has no visual by design. Shoulder centre 123 mm above base, J2–J3 285.03 mm. Native J3–J4 273.64, J4–J5 74.66 and J5–J6 35 mm. The diagram uses a different split of the wrist. The lengths sum to 668.33 mm before the end fitting vs 669 nominal; the drawing labels 669.59 mm. No rescaling. See sources/geometry.json for the four 70 mm mounting pitches, remeasured on the decoded GLB, and a rigid fit of each original link to its final posed vertices. The simulation and specification table differ on joint stops and mass. These data are not used to demonstrate motion or loads."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 aalicecc\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "git_tree": "19ad397142037eb3597aae90280a3329545dc546",
+  "recursive_tree_entries": {
+   ".gitignore": "100644 blob 1d74e21965c4f858f5f818a270e64e1bfad7d843",
+   "LICENSE": "100644 blob 601f56ad41b103897cd4227a2d1ea0594b389d08",
+   "README.md": "100644 blob bfbd683ce7f87606758fa6379f593f8bcc5abcd9",
+   "README_EN.md": "100644 blob 53a2dc15439df274de54c163df8e201f893db123",
+   "agx_gripper/meshes/dae/gripper_base.dae": "100644 blob 1255f5dda5808389ded65cc815781b3e925f3301",
+   "agx_gripper/meshes/dae/gripper_link1.dae": "100644 blob 82943889c3ed6b402b369ca3e766a2f62ab72726",
+   "agx_gripper/meshes/dae/gripper_link2.dae": "100644 blob d6e9d6c024a4bd829341f0b31fdf70013acede85",
+   "agx_gripper/meshes/gripper_base.stl": "100644 blob 5764a3b3fbc2fa9270bad183fa295cc86b46bacd",
+   "agx_gripper/meshes/gripper_link1.stl": "100755 blob a30d8f2e44a81db32a1f7a0e06eb87416b5cb60a",
+   "agx_gripper/meshes/gripper_link2.stl": "100755 blob be37a66e4cfce7c4254ce817f4fb2c51f44a5701",
+   "agx_gripper/urdf/agx_gripper_description.urdf": "100644 blob 5492a3b5b84efb33ec9d957436a80cd9133884e9",
+   "nero/meshes/base_link.stl": "100755 blob 8f3878e272a38899fdf65076c21e8c3845095a23",
+   "nero/meshes/dae/base_link.dae": "100755 blob 68a7bbb1c2a9ce5fe7e6628c2d8e82fd654c4748",
+   "nero/meshes/dae/flange.dae": "100644 blob a3f83a99fb58b6447f559df586484b6ec21f03a6",
+   "nero/meshes/dae/link1.dae": "100755 blob 1ad33982064db9118a08abbd25c63fe3a9cd8dc8",
+   "nero/meshes/dae/link2.dae": "100755 blob 963d81fb0a9329be4cd65f480ee2907d353809ce",
+   "nero/meshes/dae/link3.dae": "100755 blob bb06aca64595375f86a6a4c108551871b6d2eedc",
+   "nero/meshes/dae/link4.dae": "100755 blob 9a1e8ba79a65d789cdacc49246b9f5923f82453c",
+   "nero/meshes/dae/link5.dae": "100755 blob c680989f29f06e848193d60159ecd79fce3c3994",
+   "nero/meshes/dae/link6.dae": "100755 blob 9ac0f3237b35b49f57e33a60b85e60415d3ea26d",
+   "nero/meshes/dae/link7.dae": "100755 blob 8349ec51e5d3d33302c301eeb06b6b27aef2c0a9",
+   "nero/meshes/flange.stl": "100644 blob 1dacd030680d4284d0364e3390bc7812cfdb9c3d",
+   "nero/meshes/link1.stl": "100755 blob 7d65489cef546febdb37c49a4b71b50c0bee157b",
+   "nero/meshes/link2.stl": "100755 blob c638a50756f1da362fb2fb312ffc9bf2cbfb1f5c",
+   "nero/meshes/link3.stl": "100755 blob 01a7f4bb3e027a57ece2e64323d9f95d78f5a8c3",
+   "nero/meshes/link4.stl": "100755 blob 9890cff29d0a3629b11466d342e601a717f8351c",
+   "nero/meshes/link5.stl": "100755 blob cabebb58a4978215907d453b46bbfac7e8576d3f",
+   "nero/meshes/link6.stl": "100755 blob 628ade837ba3f5348bcbfa43ba421857a6da04a2",
+   "nero/meshes/link7.stl": "100755 blob af89b87b30c48ae419ae9aa4254568c7996ba69b",
+   "nero/urdf/nero_description.urdf": "100644 blob a33e000867f6df757fd68d1a67bda5c14879510b",
+   "nero/urdf/nero_with_flange_description.xacro": "100644 blob efa3cf87becd718d9383a0ed5ce14a14e1e70a4c",
+   "nero/urdf/nero_with_gripper_description.xacro": "100644 blob 7a9b0aa67cd1b4dd16cc4fe1a7f2187a5168c813",
+   "nero/urdf/nero_with_left_revo2_description.xacro": "100644 blob 4223602798e01e7caabdb7d34b487cd0818e4682",
+   "nero/urdf/nero_with_right_revo2_description.xacro": "100644 blob d349524b6f8675d1eb72507fddd0f257904dc64f",
+   "piper/meshes/base_link.stl": "100755 blob e8994c1c2afa33c6b3081b6cc19ae65d5e129820",
+   "piper/meshes/dae/base_link.dae": "100644 blob 9fee41bab864ddcc41b227a3217b90366a81495c",
+   "piper/meshes/dae/flange.dae": "100644 blob 35e653154c23b36f65d98986ba6771fe687d2aaf",
+   "piper/meshes/dae/link1.dae": "100644 blob 27d63782651c4cdc37629c0538858539d6f36c02",
+   "piper/meshes/dae/link2.dae": "100644 blob c1f8bf6a029c0315dc4efc2f9d192ed203a9889c",
+   "piper/meshes/dae/link3.dae": "100644 blob bf9c18e725ec2633833b449e34aa30191a56f3c0",
+   "piper/meshes/dae/link4.dae": "100644 blob 9e3b07575e4969ceb7171acacee90019eb1ca295",
+   "piper/meshes/dae/link5.dae": "100644 blob 2b8f00e566e1de403fb8e31bf27feaffbdda0ee4",
+   "piper/meshes/dae/link6.dae": "100644 blob e1b50469670ee139bd2c20b717cad1199c636b4d",
+   "piper/meshes/flange.stl": "100644 blob 1c85baa54cb19c0a2d2c214c56368f721855bf28",
+   "piper/meshes/link1.stl": "100755 blob ae7c69e8c8ea7544e6754c5fdf4dbb70b36bc64d",
+   "piper/meshes/link2.stl": "100755 blob 6ba4adce1db17ce6254975bc3bc3d6184563fb99",
+   "piper/meshes/link3.stl": "100755 blob 481f682b9c3dbc4aff4202cafd33db0887d42c68",
+   "piper/meshes/link4.stl": "100755 blob 6076bb9e7a05cff1473d06d1f66a514de3971f46",
+   "piper/meshes/link5.stl": "100755 blob ab9f523252b7a6d61fb7cb7731d587af98201ecf",
+   "piper/meshes/link6.stl": "100755 blob b879dc1ed61aa4503ccd50561d52cb22b13237fd",
+   "piper/urdf/piper_description.urdf": "100755 blob 1d33454c232b44dfd8f46343c5d4ad416648908e",
+   "piper/urdf/piper_with_gripper_description.xacro": "100755 blob 50e89b6e74e1597001fd906b33e27a928195ee65",
+   "piper/urdf/piper_with_left_revo2_description.xacro": "100755 blob 18d44ee730dca2a401254c05d567bd861b36e423",
+   "piper/urdf/piper_with_right_revo2_description.xacro": "100755 blob fbb067df4ace604337131e24cb0308dd49b282ed",
+   "piper_h/meshes/base_link.stl": "100644 blob 2fe83fff5878f49c12f245a1677892928e968344",
+   "piper_h/meshes/dae/base_link.dae": "100644 blob 050c076965f1772be3c05b93192f83cf5ae2bdaa",
+   "piper_h/meshes/dae/flange.dae": "100644 blob 35e653154c23b36f65d98986ba6771fe687d2aaf",
+   "piper_h/meshes/dae/link1.dae": "100644 blob 76e6d5337b39774003416e037b71f596a4c23850",
+   "piper_h/meshes/dae/link2.dae": "100644 blob 3b02c35cc844a19b69c5e886153fb46a53b967e3",
+   "piper_h/meshes/dae/link3.dae": "100644 blob 030d57a6b650aad336469070c0e077f2de7a6a92",
+   "piper_h/meshes/dae/link4.dae": "100644 blob fb678041e6a2218473d6801ee0f4300a52e7b0cb",
+   "piper_h/meshes/dae/link5.dae": "100644 blob c32d21e26d8ff55d93be81f95bfa736870bc684c",
+   "piper_h/meshes/dae/link6.dae": "100644 blob 0c28f6ed6777384ef6ce75a5cea1a8609d78c50a",
+   "piper_h/meshes/flange.stl": "100644 blob 1c85baa54cb19c0a2d2c214c56368f721855bf28",
+   "piper_h/meshes/link1.stl": "100644 blob a20b033a132b178e8d622d28021faaf37810e257",
+   "piper_h/meshes/link2.stl": "100644 blob f49613aadb198da9b298f42cb5c6c4e7ab9542b7",
+   "piper_h/meshes/link3.stl": "100644 blob 9433200e65e45cfde3115cbc723ce01bd390b8f4",
+   "piper_h/meshes/link4.stl": "100644 blob f89cffbf80f8159b62e85e16ae7f27d26e4326bf",
+   "piper_h/meshes/link5.stl": "100644 blob e902b3355b635c6c4ffb96528b3266c5d65d7f90",
+   "piper_h/meshes/link6.stl": "100644 blob 118bd0f211f072cec7cf9957f0bc6086b3e8081f",
+   "piper_h/urdf/piper_h_description.urdf": "100755 blob da81c0c4e9738253a24f0f4a5f565193c51c1c5e",
+   "piper_h/urdf/piper_h_with_gripper_description.xacro": "100755 blob 274730182cfcc389e471ecfc2af27a0aff069a81",
+   "piper_h/urdf/piper_h_with_left_revo2_description.xacro": "100755 blob 3cb7b9197321a91739013b5e44f73d8666ae2143",
+   "piper_h/urdf/piper_h_with_right_revo2_description.xacro": "100755 blob fc27a978521f6a5f793a70fe45871cfbe87afb86",
+   "piper_l/meshes/base_link.stl": "100644 blob b02ddf2fafb732abc7efeea1364019db443faa14",
+   "piper_l/meshes/dae/base_link.dae": "100644 blob f3b458d8d1e8cc6675d51a58ae26807681c9023a",
+   "piper_l/meshes/dae/flange.dae": "100644 blob 35e653154c23b36f65d98986ba6771fe687d2aaf",
+   "piper_l/meshes/dae/link1.dae": "100644 blob 6f6bd54db6a54495cae853a570a94a1fc283c6cf",
+   "piper_l/meshes/dae/link2.dae": "100644 blob 43962eb498573f4b6c6001e9615a944b93234c8f",
+   "piper_l/meshes/dae/link3.dae": "100644 blob 53e0be873416f7325f6b4f4ee13fb096b66f5365",
+   "piper_l/meshes/dae/link4.dae": "100644 blob 769f5d3fff88b142c24c3c51d774d3c2200ee4fe",
+   "piper_l/meshes/dae/link5.dae": "100644 blob d40787db7646aecde6debb8f8972aca8ef840f0b",
+   "piper_l/meshes/dae/link6.dae": "100644 blob 0c28f6ed6777384ef6ce75a5cea1a8609d78c50a",
+   "piper_l/meshes/flange.stl": "100644 blob 1c85baa54cb19c0a2d2c214c56368f721855bf28",
+   "piper_l/meshes/link1.stl": "100644 blob bcd3be6c46dab793a9d7a7a2453720de05079033",
+   "piper_l/meshes/link2.stl": "100644 blob aed1c44edd4a719732777c8b7686afb3a9713709",
+   "piper_l/meshes/link3.stl": "100644 blob 414ed9a82fb0647c3f912ef930be9047648b478f",
+   "piper_l/meshes/link4.stl": "100644 blob de5977394be08359ca7abd788c599d326b599744",
+   "piper_l/meshes/link5.stl": "100644 blob b7efb5964a1967dc72bcebe6a0a6ab17625444cd",
+   "piper_l/meshes/link6.stl": "100644 blob c14f8ab306074790fef51fe9f4350812e976771b",
+   "piper_l/urdf/piper_l_description.urdf": "100755 blob f1a7041f5881d90e09b08e092460d0e4ec2b35e1",
+   "piper_l/urdf/piper_l_with_gripper_description.xacro": "100755 blob 23fb39672f37ea5a229ffe530ccafdca3e0b4400",
+   "piper_l/urdf/piper_l_with_left_revo2_description.xacro": "100755 blob 20346c5b8d6c705c8a74ff113cf625c7b4eeaa1a",
+   "piper_l/urdf/piper_l_with_right_revo2_description.xacro": "100755 blob 220c3a503f30e6c34a1f781911f8f2fd6354c06e",
+   "piper_x/meshes/base_link.stl": "100755 blob 109d81217ef7d7c4ba93cd0c95276741b2833e4d",
+   "piper_x/meshes/dae/base_link.dae": "100644 blob 72b08a430f5dc980d782ef3a9637e2c10266801a",
+   "piper_x/meshes/dae/flange.dae": "100644 blob 35e653154c23b36f65d98986ba6771fe687d2aaf",
+   "piper_x/meshes/dae/link1.dae": "100644 blob bb98e06edc28ee851ec6e15b137ef5b933419a6a",
+   "piper_x/meshes/dae/link2.dae": "100644 blob 871b3467cf1382a0c7091127d2ac1673bd9f375d",
+   "piper_x/meshes/dae/link3.dae": "100644 blob 32a6c77854ce9163fbcd0a45324e1be1fcb5cddf",
+   "piper_x/meshes/dae/link4.dae": "100644 blob cf28c28c42e05c9bf8ef43005c104468cb815a23",
+   "piper_x/meshes/dae/link5.dae": "100644 blob a08faf108523316c2640f3038b05890aaf41381e",
+   "piper_x/meshes/dae/link6.dae": "100644 blob 1f1f273b8e14f805ec57c0f4a63c07acd1c1c669",
+   "piper_x/meshes/flange.stl": "100644 blob 1c85baa54cb19c0a2d2c214c56368f721855bf28",
+   "piper_x/meshes/link1.stl": "100755 blob 9dc6c35d7692535513a9e335e7a97b8dd4ea5394",
+   "piper_x/meshes/link2.stl": "100755 blob e144ff231a0d2e50531380bee4ce128459fd47f1",
+   "piper_x/meshes/link3.stl": "100755 blob 9adfc0d014615375a3385ba4f9d5a788394f8581",
+   "piper_x/meshes/link4.stl": "100755 blob 45dd2ca0b0540309c4aba9e719e78b62630e4944",
+   "piper_x/meshes/link5.stl": "100755 blob 01f886ec638235cd052ca8e31e98661371a90dd3",
+   "piper_x/meshes/link6.stl": "100755 blob 2d90110b6724539419fd0ec2f06e5b52e8c0b31e",
+   "piper_x/urdf/piper_x_description.urdf": "100755 blob 64e15871803ccf11bf67f5755d6076ea75b2b771",
+   "piper_x/urdf/piper_x_with_gripper_description.xacro": "100755 blob 3179d0bb9a5051a3ca4bcc4f3b24c5b89a771058",
+   "piper_x/urdf/piper_x_with_left_revo2_description.xacro": "100755 blob a70cfe6654c6d95be9b77de16192bae924c2634e",
+   "piper_x/urdf/piper_x_with_right_revo2_description.xacro": "100755 blob 8b5b194630c22f8d7618546fa0fedecec1f2c956",
+   "revo2/meshes/revo2_left_hand/left_base_link.STL": "100644 blob 30ca1227f2523287369c9390ac2e93dd5fc918bb",
+   "revo2/meshes/revo2_left_hand/left_base_visual_link.STL": "100644 blob a6a8dfbdb460dd9692a11880dbe8795eb3a225b6",
+   "revo2/meshes/revo2_left_hand/left_index_distal_link.STL": "100644 blob a66e1c4ac6ba3c9b81fc6d776c3537220a8a50d3",
+   "revo2/meshes/revo2_left_hand/left_index_proximal_link.STL": "100644 blob 2ef94bf9c9bb15a47876f7a634e105d5adaee21a",
+   "revo2/meshes/revo2_left_hand/left_index_tip_link.STL": "100644 blob f8720d689b3b2a0d2de030ab8d420e10877fa046",
+   "revo2/meshes/revo2_left_hand/left_index_touch_link.STL": "100644 blob 0e00750db44cb481fa4dabee3721fcc0c769f3e9",
+   "revo2/meshes/revo2_left_hand/left_middle_distal_link.STL": "100644 blob 80ce8924f444a99ebe3d08e1b8df7151aa1a3374",
+   "revo2/meshes/revo2_left_hand/left_middle_proximal_link.STL": "100644 blob 59b09b982abdb137b1cd642a6eb3c68a027a97b7",
+   "revo2/meshes/revo2_left_hand/left_middle_tip_link.STL": "100644 blob e624cb3461f641189b6d055205ce9f02dad548a8",
+   "revo2/meshes/revo2_left_hand/left_middle_touch_link.STL": "100644 blob c582ada32dfc30d9ad628673b496a9b8eb4e82d8",
+   "revo2/meshes/revo2_left_hand/left_pinky_distal_link.STL": "100644 blob 08a1c7ee2de7014f270e2f976c8d476dfda02928",
+   "revo2/meshes/revo2_left_hand/left_pinky_proximal_link.STL": "100644 blob 33ff5b7bf825161f9e0976beeff0da660e4539e4",
+   "revo2/meshes/revo2_left_hand/left_pinky_tip_link.STL": "100644 blob 1620243adb73527e9ec299467192826295a59171",
+   "revo2/meshes/revo2_left_hand/left_pinky_touch_link.STL": "100644 blob 2e8d60336bff22b2d4eb5a29c37b304c8da735ea",
+   "revo2/meshes/revo2_left_hand/left_ring_distal_link.STL": "100644 blob 7b5be4d1852db884e60e09b9b5e55edba3e75552",
+   "revo2/meshes/revo2_left_hand/left_ring_proximal_link.STL": "100644 blob 26189dc0ddb8fe84263502e52925fe81180ba809",
+   "revo2/meshes/revo2_left_hand/left_ring_tip_link.STL": "100644 blob a15a561647ffdad97cec7bbe01042c7a73eb9872",
+   "revo2/meshes/revo2_left_hand/left_ring_touch_link.STL": "100644 blob fdd46e55c6f89ca7f8c2322dca6f6c1ef9a39e09",
+   "revo2/meshes/revo2_left_hand/left_thumb_distal_link.STL": "100644 blob 7bd2bf9bf4b36b968f104e5868e43dc00442c9f6",
+   "revo2/meshes/revo2_left_hand/left_thumb_metacarpal_link.STL": "100644 blob 4797f18b0f54d328de0dc0308bccea0dd5f42b63",
+   "revo2/meshes/revo2_left_hand/left_thumb_proximal_link.STL": "100644 blob de88b8860babea9ce54acd5ad83c13c0224b826f",
+   "revo2/meshes/revo2_left_hand/left_thumb_proximal_visual_link.STL": "100644 blob 65c9f39a56b5d29d4c4ba5bc8553b4ac87289f40",
+   "revo2/meshes/revo2_left_hand/left_thumb_tip_link.STL": "100644 blob 07f075755e9303537b773ac1ed427a11e1df8c47",
+   "revo2/meshes/revo2_left_hand/left_thumb_touch_link.STL": "100644 blob 5603e84a87785465ccc61f940f218f671b627281",
+   "revo2/meshes/revo2_right_hand/right_base_link.STL": "100644 blob 991af9692c0d51531149e821466966220f0a0931",
+   "revo2/meshes/revo2_right_hand/right_base_visual_link.STL": "100644 blob 64711b5f934630afe584fe2a0edab68d34544a0a",
+   "revo2/meshes/revo2_right_hand/right_index_distal_link.STL": "100644 blob e32e4fb57a4e53590255e3e0c485be9c523458f2",
+   "revo2/meshes/revo2_right_hand/right_index_proximal_link.STL": "100644 blob 81d4896c890b4622f18f91bb7186be2d5c979bcb",
+   "revo2/meshes/revo2_right_hand/right_index_tip.STL": "100644 blob b0008f80b9bb0e93866c93c329cd0243763e8965",
+   "revo2/meshes/revo2_right_hand/right_index_touch_link.STL": "100644 blob b72e1aa85642a26988961fbaf82bf15ee5f6ee01",
+   "revo2/meshes/revo2_right_hand/right_middle_distal_link.STL": "100644 blob 9f432d77a28ee49ef7442afb201553e41d77c120",
+   "revo2/meshes/revo2_right_hand/right_middle_proximal_link.STL": "100644 blob b13e2fc4884241dbe4459f1b9816dd0894b9551c",
+   "revo2/meshes/revo2_right_hand/right_middle_tip.STL": "100644 blob 80adde3e5f1c68ebb4c1e2fa6b5c65d780c820ad",
+   "revo2/meshes/revo2_right_hand/right_middle_touch_link.STL": "100644 blob f03dd73eac13aca756a6160789c9a653790aaeff",
+   "revo2/meshes/revo2_right_hand/right_pinky_distal_link.STL": "100644 blob bd00b6b72de3c9a18f9d2eb1411ae8421dc7bea9",
+   "revo2/meshes/revo2_right_hand/right_pinky_proximal_link.STL": "100644 blob b9eea28dcc1fe8a6f21f50fa732db9b56afeabc8",
+   "revo2/meshes/revo2_right_hand/right_pinky_tip.STL": "100644 blob 05f82c381adde777d05aaf4f97485edef4af161b",
+   "revo2/meshes/revo2_right_hand/right_pinky_touch_link.STL": "100644 blob 278045d853e7670b0c3fec417db257c5c75ae80d",
+   "revo2/meshes/revo2_right_hand/right_ring_distal_link.STL": "100644 blob 3f2bed0de3ff43a2a2676f5aeceb8a4eaadd6dd9",
+   "revo2/meshes/revo2_right_hand/right_ring_proximal_link.STL": "100644 blob 050c4037f2b4e1a4a00bbe8eacab04d7ae905a13",
+   "revo2/meshes/revo2_right_hand/right_ring_tip.STL": "100644 blob 40724b6cac4021efc03b95091943f5f05c2047ca",
+   "revo2/meshes/revo2_right_hand/right_ring_touch_link.STL": "100644 blob 82094bb9e50dee71436cac373fd43076aed33055",
+   "revo2/meshes/revo2_right_hand/right_thumb_distal_link.STL": "100644 blob 825670a057bb9ed53c5945080d30a34db3e4d187",
+   "revo2/meshes/revo2_right_hand/right_thumb_metacarpal_link.STL": "100644 blob 1904b51b818f642612da226b7616a09b194cec17",
+   "revo2/meshes/revo2_right_hand/right_thumb_proximal_link.STL": "100644 blob ee416a362d57c820fa66ab31bbf273ffa205017a",
+   "revo2/meshes/revo2_right_hand/right_thumb_proximal_visual_link.STL": "100644 blob 6bbe99ee25922bc8050d75998b6209ef5c0d11a8",
+   "revo2/meshes/revo2_right_hand/right_thumb_tip.STL": "100644 blob f5bd5cc2d94f6c9009d5432b9ec3ab0250af077d",
+   "revo2/meshes/revo2_right_hand/right_thumb_touch_link.STL": "100644 blob 151545246301a360b3ff0050a191e3460acab69d",
+   "revo2/urdf/revo2_left_hand.urdf": "100644 blob 708f6fff0aa14e6dc42ac161680ce45130a66676",
+   "revo2/urdf/revo2_right_hand.urdf": "100644 blob ec1efa6d08fb7a84d2538c26108169f17ad9ddc4"
+  }
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "shoulder",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 2
+   },
+   {
+    "part": "wrist",
+    "components": 4
+   },
+   {
+    "part": "gripper",
+    "components": 3
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Six-axis PiPER X with a spherical wrist and the optional AgileX parallel gripper. The 669 mm nominal reach excludes the gripper. This fixed pose does not show travel limits or load capacity. Markings, surface colours, finger pads, ports, lights and fasteners are simplified. External cables are omitted."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/agilex-robotics-piper-x-188e7b33c11000ccb0db25e1d414e992df5db6bc0954fd9e7408c8d95e797e30.png",
+   "page": "https://www.agilex.ai/products/limo-cobot",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.agilex.ai/raw/images/page-manage_6979dfa6866efa631c991cff_1769652274694-111021929.jpg",
+   "page": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist",
+   "note": "AgileX PiPER X on a mobile platform in a different pose, with the spherical wrist. The platform is not part of the arm."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.agilex.ai/raw/images/page-manage_6979dfa6866efa631c991cff_1769596174618-862183754.jpg",
+   "page": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist",
+   "note": "AgileX PiPER X dimension drawing: shoulder axis 123 mm high, upper arm 285.03 mm, reach 669.59 mm to the end fitting, without the accessory."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://global.agilex.ai/cdn/shop/files/PiPER_X-banner.png?v=1790739264&width=1920",
+   "page": "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://global.agilex.ai/cdn/shop/files/PiPER_X-banner.png?v=1790739264&width=5760",
+   "page": "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/06-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/agilex-robotics-piper-x/879d1aea021f2b6e68b534d61649fd911e9c9b7bf62b9adb927c3ff6914a3564.webp",
+   "page": "https://www.agilex.ai/products/limo-cobot",
+   "note": "photo from GRI's media library (AgileX Robotics); may show another variant"
+  },
+  {
+   "file": "refs/07-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/agilex-robotics-piper-x/fe1d726dafdfdf2a6e8d18eb31e57adb9eb74a6f196ed52f6ce14d75aebf6903.webp",
+   "page": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist",
+   "note": "photo from GRI's media library (AgileX Robotics); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 0.566,
+  "overall_extent_m": [
+   0.227,
+   0.508
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 11,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "11 nodes in GLB, 11 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1154 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "ROS data repository mounted at agx_arm_description/agx_arm_urdf; colours: darkest neutral finishes lifted to display grey 0.27 for contrast; motion: 9 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, joint6, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.566 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1182448 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "11 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.227 x 0.566 x 0.508 m vs manifest h 0.566"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219945 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "11 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "11/11 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.52 m from centre (size 0.57 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.3 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219945,
+   "verts": 114232,
+   "meshes": 11,
+   "bytes": 1182448,
+   "size": [
+    0.22678785026073456,
+    0.5659925937652588,
+    0.5080860257148743
+   ],
+   "minY": -0.031604097046195365,
+   "gpuMB": 6.3
+  }
+ }
+}

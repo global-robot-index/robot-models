@@ -1,0 +1,439 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "agilex-robotics-piper-x",
+ "robot": "agilex-robotics-piper-x",
+ "asset": false,
+ "options": [],
+ "category": "cobot",
+ "variant": "PiPER X with spherical wrist and AgileX parallel gripper",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 11,
+  "faces": 220000,
+  "bytes": 1182448
+ },
+ "height_m": 0.566,
+ "size_m": [
+  0.227,
+  0.508,
+  0.566
+ ],
+ "faces": 220000,
+ "bytes": 1182448,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0264,
+    0.0468,
+    -0.0819
+   ],
+   "faces": 12118
+  },
+  {
+   "node": "n1",
+   "name": "link1",
+   "part": "shoulder",
+   "parent": "n0",
+   "ex": [
+    0.0023,
+    0.0674,
+    0.016
+   ],
+   "c": [
+    -0.0241,
+    0.1142,
+    -0.0658
+   ],
+   "faces": 26640
+  },
+  {
+   "node": "n2",
+   "name": "link2",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    -0.015,
+    0.1875,
+    -0.0613
+   ],
+   "c": [
+    -0.0414,
+    0.2344,
+    -0.1431
+   ],
+   "faces": 81797
+  },
+  {
+   "node": "n3",
+   "name": "link3",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.0115,
+    0.4171,
+    0.0341
+   ],
+   "c": [
+    -0.0139,
+    0.4732,
+    -0.0439
+   ],
+   "faces": 51112
+  },
+  {
+   "node": "n4",
+   "name": "link4",
+   "part": "wrist",
+   "parent": "n3",
+   "ex": [
+    0.0325,
+    0.4661,
+    0.1562
+   ],
+   "c": [
+    0.0071,
+    0.5221,
+    0.0782
+   ],
+   "faces": 23264
+  },
+  {
+   "node": "n5",
+   "name": "link5",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    0.0455,
+    0.4192,
+    0.1746
+   ],
+   "c": [
+    0.0201,
+    0.4753,
+    0.0966
+   ],
+   "faces": 22782
+  },
+  {
+   "node": "n6",
+   "name": "link6",
+   "part": "wrist",
+   "parent": "n5",
+   "ex": [
+    0.0516,
+    0.4007,
+    0.2207
+   ],
+   "c": [
+    0.0225,
+    0.4661,
+    0.1133
+   ],
+   "faces": 3240
+  },
+  {
+   "node": "n7",
+   "name": "flange_link",
+   "part": "wrist",
+   "parent": "n6",
+   "ex": [
+    0.0516,
+    0.4007,
+    0.2207
+   ],
+   "c": [
+    0.0244,
+    0.4629,
+    0.1213
+   ],
+   "faces": 4090
+  },
+  {
+   "node": "n8",
+   "name": "gripper_base",
+   "part": "gripper",
+   "parent": "n7",
+   "ex": [
+    0.0569,
+    0.3832,
+    0.2672
+   ],
+   "c": [
+    0.029,
+    0.4479,
+    0.1613
+   ],
+   "faces": 36756
+  },
+  {
+   "node": "n9",
+   "name": "gripper_link1",
+   "part": "gripper",
+   "parent": "n8",
+   "ex": [
+    0.0364,
+    0.3667,
+    0.3097
+   ],
+   "c": [
+    0.0106,
+    0.4332,
+    0.1993
+   ],
+   "faces": 2086
+  },
+  {
+   "node": "n10",
+   "name": "gripper_link2",
+   "part": "gripper",
+   "parent": "n8",
+   "ex": [
+    0.0876,
+    0.3656,
+    0.3026
+   ],
+   "c": [
+    0.0564,
+    0.4322,
+    0.1928
+   ],
+   "faces": 2086
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0264,
+    0.0468,
+    -0.0819
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "shoulder",
+   "nodes": [
+    "n1"
+   ],
+   "anchor": [
+    -0.0241,
+    0.1142,
+    -0.0658
+   ],
+   "fields": []
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n2",
+    "n3"
+   ],
+   "anchor": [
+    -0.0414,
+    0.2344,
+    -0.1431
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n4",
+    "n5",
+    "n6",
+    "n7"
+   ],
+   "anchor": [
+    0.0201,
+    0.4753,
+    0.0966
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  },
+  {
+   "part": "gripper",
+   "nodes": [
+    "n8",
+    "n9",
+    "n10"
+   ],
+   "anchor": [
+    0.029,
+    0.4479,
+    0.1613
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "AgileX Robotics / agx_arm_urdf – PiPER X / piper_x_with_gripper_description",
+ "source_url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/680fa925cd00/piper_x/urdf",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/agilexrobotics/agx_arm_urdf",
+  "commit": "680fa925cd00db7e2628563d2edc5540963045de",
+  "file": "piper_x/urdf/piper_x_with_gripper_description.xacro",
+  "format": "xacro",
+  "author": "AgileX Robotics (MIT copyright: aalicecc)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T12:22:13Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "ROS data repository mounted at agx_arm_description/agx_arm_urdf",
+   "colours: darkest neutral finishes lifted to display grey 0.27 for contrast",
+   "motion: 9 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, joint6, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Six-axis PiPER X with a spherical wrist and the optional AgileX parallel gripper. The 669 mm nominal reach excludes the gripper. This fixed pose does not show travel limits or load capacity. Markings, surface colours, finger pads, ports, lights and fasteners are simplified. External cables are omitted.",
+   "zh": "六轴 PiPER X 采用球形腕部，配选装的松灵平行夹爪。标称臂展 669 毫米不含夹爪。固定姿态不表示关节限位或负载能力。标识、表面颜色、指垫、接口、指示灯与紧固件有所简化，未展示外接线缆。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Markings",
+   "kind": "c",
+   "note": "Small labels, connectors, screw heads, lights, finger pads and surface colours are simplified as disclosed."
+  },
+  {
+   "part": "Logo",
+   "kind": "c",
+   "note": "Small labels, connectors, screw heads, lights, finger pads and surface colours are simplified as disclosed."
+  },
+  {
+   "part": "Lighting",
+   "kind": "c",
+   "note": "Small labels, connectors, screw heads, lights, finger pads and surface colours are simplified as disclosed."
+  },
+  {
+   "part": "Ports",
+   "kind": "c",
+   "note": "Small labels, connectors, screw heads, lights, finger pads and surface colours are simplified as disclosed."
+  },
+  {
+   "part": "Connector",
+   "kind": "c",
+   "note": "Small labels, connectors, screw heads, lights, finger pads and surface colours are simplified as disclosed."
+  },
+  {
+   "part": "Cables",
+   "kind": "c",
+   "note": "Small labels, connectors, screw heads, lights, finger pads and surface colours are simplified as disclosed."
+  },
+  {
+   "part": "Fasteners",
+   "kind": "c",
+   "note": "Small labels, connectors, screw heads, lights, finger pads and surface colours are simplified as disclosed."
+  },
+  {
+   "part": "Gripper pads",
+   "kind": "c",
+   "note": "Small labels, connectors, screw heads, lights, finger pads and surface colours are simplified as disclosed."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "11 nodes in GLB, 11 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1154 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "ROS data repository mounted at agx_arm_description/agx_arm_urdf; colours: darkest neutral finishes lifted to display grey 0.27 for contrast; motion: 9 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, joint6, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.566 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

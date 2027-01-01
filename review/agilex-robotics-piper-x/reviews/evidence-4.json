@@ -1,0 +1,136 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "3dc0dfd04211",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2ecbd736ffe6BNtvizntHC0sE",
+ "started": "2027-01-01T12:23:06Z",
+ "seconds": 28,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/geometry.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/piper_x/urdf/piper_x_with_gripper_description.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/piper_x/urdf/piper_x_description.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/agilexrobotics/agx_arm_urdf/tree/680fa925cd00/piper_x/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/README_EN.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned Xacro names the robot piper_x and includes the PiPER X URDF. The repository distinguishes Piper X from Piper, H and L; AgileX identifies PiPER X as a six-axis spherical-wrist arm with 669 mm reach and 1.5 kg payload."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The Xacro combines piper_x with the AGX gripper base and two finger meshes, consistent with the spherical-wrist arm and parallel-gripper label."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned README says the repository contains URDF/Xacro files and 3D mesh resources and releases the project under MIT. The supplied recursive inventory identifies no separate mesh licence or NOTICE for the used files."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notice. The supplied package licence excerpt matches that licence."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "sources/geometry.json reports four 70 mm mounting pitches and a 668.33 mm native chain excluding the gripper, consistent with the maker's 70 × 70 mm mounting pattern and nominal 669 mm reach. The maker drawing labels 669.59 mm; the shipped pose's bounding box is not a direct reach measurement."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source URDF has six revolute arm joints, matching the maker's six physical axes. The gripper Xacro adds one drive and two mimic slides. The model has no animated joints, but its enabled modes omit animation and its visitor limitation explicitly calls it a fixed pose."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source contains the arm links, flange and three visual gripper pieces represented by the listed component groups. The explode note describes visual separation rather than disassembly, and the limitations disclose the fixed pose and simplified exterior."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "sources/geometry.json",
+   "refs/03-maker.jpg",
+   "refs/01-photo.jpg",
+   "https://github.com/agilexrobotics/agx_arm_urdf/tree/680fa925cd00/piper_x/urdf",
+   "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/piper_x/urdf/piper_x_with_gripper_description.xacro",
+   "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/piper_x/urdf/piper_x_description.urdf",
+   "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/LICENSE",
+   "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/README_EN.md",
+   "https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+  ],
+  "summary": "The pinned maker model and its MIT licence support publication as a static PiPER X with the depicted parallel gripper."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned Xacro names the robot piper_x and includes the PiPER X URDF. The repository distinguishes Piper X from Piper, H and L; AgileX identifies PiPER X as a six-axis spherical-wrist arm with 669 mm reach and 1.5 kg payload.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The Xacro combines piper_x with the AGX gripper base and two finger meshes, consistent with the spherical-wrist arm and parallel-gripper label.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned README says the repository contains URDF/Xacro files and 3D mesh resources and releases the project under MIT. The supplied recursive inventory identifies no separate mesh licence or NOTICE for the used files.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned MIT licence permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notice. The supplied package licence excerpt matches that licence.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"sources/geometry.json reports four 70 mm mounting pitches and a 668.33 mm native chain excluding the gripper, consistent with the maker's 70 × 70 mm mounting pattern and nominal 669 mm reach. The maker drawing labels 669.59 mm; the shipped pose's bounding box is not a direct reach measurement.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source URDF has six revolute arm joints, matching the maker's six physical axes. The gripper Xacro adds one drive and two mimic slides. The model has no animated joints, but its enabled modes omit animation and its visitor limitation explicitly calls it a fixed pose.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source contains the arm links, flange and three visual gripper pieces represented by the listed component groups. The explode note describes visual separation rather than disassembly, and the limitations disclose the fixed pose and simplified exterior.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"sources/geometry.json\",\"refs/03-maker.jpg\",\"refs/01-photo.jpg\",\"https://github.com/agilexrobotics/agx_arm_urdf/tree/680fa925cd00/piper_x/urdf\",\"https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/piper_x/urdf/piper_x_with_gripper_description.xacro\",\"https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/piper_x/urdf/piper_x_description.urdf\",\"https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/LICENSE\",\"https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00db7e2628563d2edc5540963045de/README_EN.md\",\"https://www.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist\"],\"summary\":\"The pinned maker model and its MIT licence support publication as a static PiPER X with the depicted parallel gripper.\"}",
+ "sandbox": true,
+ "listing_sha": "a13111fcae00",
+ "evidence_basis": "b7999bcbf3e9"
+}
