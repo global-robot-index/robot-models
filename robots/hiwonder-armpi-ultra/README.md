@@ -1,7 +1,7 @@
 # Hiwonder ArmPi Ultra 3D model
 
 **Model shown:** ArmPi Ultra – arm with depth camera and gripper  
-Specs, photos and sources: [Hiwonder ArmPi Ultra on Global Robot Index](https://globalrobotindex.com/en/robots/hiwonder-armpi-ultra).  
+Interactive 3D, specs and sources: [Hiwonder ArmPi Ultra on Global Robot Index](https://globalrobotindex.com/en/robots/hiwonder-armpi-ultra#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/hiwonder-armpi-ultra) · [all Hiwonder robots](https://globalrobotindex.com/en/companies/hiwonder) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -30,7 +30,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =hiwonder-armpi-ultra`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/hiwonder-armpi-ultra--ffff2686ec88.glb) (version `ffff2686ec88`), or rebuild it with `python -m gri_models.build =hiwonder-armpi-ultra`.
 - Size: 0.291 m tall, 220000 triangles, 1112 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/hiwonder-armpi-ultra/`](../../review/hiwonder-armpi-ultra/).

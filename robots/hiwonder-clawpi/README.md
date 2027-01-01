@@ -1,7 +1,7 @@
 # Hiwonder ClawPi 3D model
 
 **Model shown:** ClawPi – Mecanum chassis with LiDAR and front claw  
-Specs, photos and sources: [Hiwonder ClawPi on Global Robot Index](https://globalrobotindex.com/en/robots/hiwonder-clawpi).  
+Interactive 3D, specs and sources: [Hiwonder ClawPi on Global Robot Index](https://globalrobotindex.com/en/robots/hiwonder-clawpi#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/hiwonder-clawpi) · [all Hiwonder robots](https://globalrobotindex.com/en/companies/hiwonder) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -29,7 +29,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =hiwonder-clawpi`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/hiwonder-clawpi--912f37b69ccd.glb) (version `912f37b69ccd`), or rebuild it with `python -m gri_models.build =hiwonder-clawpi`.
 - Size: 0.17 m tall, 194404 triangles, 1019 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/hiwonder-clawpi/`](../../review/hiwonder-clawpi/).
