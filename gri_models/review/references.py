@@ -442,8 +442,9 @@ def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dic
     have_maker = any(r['kind'] == 'maker' for r in refs)
     # Even an exact product page often contains galleries for other variants.
     # If we have attributed references, a family-only filename is not enough
-    # to add another shot of a model with a single-character suffix (PiPER X).
-    variant = re.fullmatch(r'([a-z0-9]{2,})[\s_-]+([a-z0-9])', name.strip(), re.I)
+    # to identify a two-part model such as PiPER X or myAGV Pro. Nor is a
+    # matching suffix on an unrelated robot in the same navigation menu.
+    variant = re.fullmatch(r'([a-z0-9]{2,})[\s_-]+([a-z0-9]+)', name.strip(), re.I)
     got = 0
     home = ((robot.get('companies') or {}).get('website') or '').lower()
     # images that also appear on the home page are site-wide banners (e.g. a quadruped og:image on an arm page)
