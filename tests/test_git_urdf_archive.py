@@ -98,3 +98,28 @@ def test_maker_download_rechecks_bytes_even_after_extraction(tmp_path: Path, mon
     path.write_bytes(_zip_bytes({'src/robot/urdf/right.urdf': b'other variant'}))
     with pytest.raises(ValueError, match='pinned SHA-256'):
         R.resolve(src)
+
+
+def test_bare_urdf_card_retains_exceptions_and_requires_exact_pin(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    from gri_models.review import evidence
+
+    monkeypatch.setattr(evidence, 'ROOT', tmp_path)
+    data = b'---\nlicense: apache-2.0\n---\nExceptions: some resources have their own terms.\n'
+    sha = hashlib.sha256(data).hexdigest()
+    path = tmp_path / 'cache' / 'downloads' / f'{sha}.txt'
+    path.parent.mkdir(parents=True)
+    path.write_bytes(data)
+    repo = 'https://huggingface.co/datasets/maker/project'
+    pin = 'a' * 40
+    r = SimpleNamespace(repo_url=f'{repo}/resolve/{pin}/v3/robot.zip')
+    name, url = evidence.dataset_card(r, sha, 'Apache-2.0', tmp_path)
+    assert url == f'{repo}/raw/{pin}/README.md' and (tmp_path / name).read_bytes() == data
+    with pytest.raises(ValueError, match='declaration'):
+        evidence.dataset_card(r, sha, 'MIT', tmp_path)
+    path.write_bytes(data.split(b'Exceptions:')[0])
+    with pytest.raises(ValueError, match='differs'):
+        evidence.dataset_card(r, sha, 'Apache-2.0', tmp_path)
+    r.repo_url = f'{repo}/resolve/main/v3/robot.zip'
+    with pytest.raises(ValueError, match='pinned dataset'):
+        evidence.dataset_card(r, sha, 'Apache-2.0', tmp_path)

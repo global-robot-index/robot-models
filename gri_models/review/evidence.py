@@ -382,6 +382,29 @@ def measured(V, m: dict, pieces=None) -> dict:
     return out
 
 
+def dataset_card(res, digest: str, spdx: str, out: Path) -> tuple[str, str]:
+    """A bare URDF distribution can carry its licence in the pinned dataset card."""
+    match = re.fullmatch(r'(https://huggingface\.co/datasets/[\w.-]+/[\w.-]+)/resolve/([0-9a-f]{40})/.+\.zip',
+                         res.repo_url)
+    if not match or not re.fullmatch(r'[0-9a-f]{64}', digest):
+        raise ValueError('Expected a pinned dataset and a dataset card SHA-256')
+    url = f'{match[1]}/raw/{match[2]}/README.md'
+    card = ROOT / 'cache' / 'downloads' / f'{digest}.txt'
+    if not card.is_file() or card.is_symlink():
+        raise ValueError(f'Save {url} as {card} before preparing evidence')
+    data = card.read_bytes()
+    if hashlib.sha256(data).hexdigest() != digest:
+        raise ValueError('Dataset card differs from the reviewed pin')
+    # Require a single, unambiguous licence and also supply the full body, which
+    # can contain per-resource exceptions requiring independent review.
+    header = data.decode('utf-8').splitlines()[:3]
+    if not spdx or header != ['---', 'license: ' + spdx.lower(), '---']:
+        raise ValueError('Dataset licence declaration does not match the package')
+    target = 'original-dataset-card.txt'
+    (out / target).write_bytes(data)
+    return target, url
+
+
 def build(entry: dict) -> Path:
     key = entry.get('asset') or entry['gri']
     d = ROOT / 'robots' / key
@@ -440,7 +463,15 @@ def build(entry: dict) -> Path:
         package = res.path.parent.parent / 'package.xml'
         with ZipFile(ROOT / 'cache' / 'downloads' / f'{res.archive_sha256}.zip') as archive:
             originals = {}
-            for path in (package, res.path):
+            sources = [res.path]
+            if entry.get('dataset_card_sha256'):
+                if any(PurePosixPath(n).name.casefold() == 'package.xml' for n in archive.namelist()):
+                    raise ValueError('A dataset card cannot replace a ROS package manifest')
+                name, url = dataset_card(res, entry['dataset_card_sha256'], m['license_info']['spdx'], out)
+                originals[name] = url
+            else:
+                sources.append(package)
+            for path in sources:
                 name = path.relative_to(res.repo_dir).as_posix()
                 raw = archive.read(name)
                 if path.read_bytes() != raw:
@@ -448,6 +479,12 @@ def build(entry: dict) -> Path:
                 target = 'original-' + path.name + '.txt'
                 (out / target).write_bytes(raw)
                 originals[target] = name
+            for info in archive.infolist():
+                if not info.is_dir():
+                    path = res.repo_dir / info.filename
+                    if (res.repo_dir.resolve() not in path.resolve().parents or path.is_symlink()
+                            or path.read_bytes() != archive.read(info)):
+                        raise ValueError(f'Unpacked file differs from the original: {info.filename}')
             facts['licence']['ros_package'] = {
                 'original_text_files': originals,
                 'archive_members': sorted(n for n in archive.namelist() if not n.endswith('/')),
