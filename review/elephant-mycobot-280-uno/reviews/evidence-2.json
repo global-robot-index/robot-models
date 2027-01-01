@@ -1,0 +1,159 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "0447a1e10e05",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f2a1009ffeRRQUudPV9nghAh",
+ "started": "2027-01-01T10:40:10Z",
+ "seconds": 70,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/1-ProductInformation/2.ProductParameter/2-ProductParameters.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/6.developmentGuide/ROS/12.2-ROS2/12.2.4-rivzIntroductionAndUse/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/8.SupportingResources/8.2-ProductDrawings/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/elephantrobotics/mycobot_ros2/tree/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/elephantrobotics/mycobot_ros2/tree/03e6f94e522c/mycobot_description/urdf/mycobot_280_arduino",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description/urdf/mycobot_280_arduino/mycobot_280_arduino.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_280/mycobot_280_arduino/launch/test.launch.py",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description/package.xml",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "Elephant Robotics’ UNO R4 manual directs users to launch mycobot_280_arduino test.launch.py; the pinned launcher selects this exact URDF despite its internal name, firefighter. The maker specifies 280 mm reach and 250 g payload for the UNO R4."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The maker’s UNO R4 manual associates the Arduino ROS 2 model with this product, and its illustrated simulation includes a mounting plate. The URDF has no gripper; the label and empty options list are consistent."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The referenced URDF and its DAE meshes are within mycobot_description, whose pinned package.xml declares BSD and whose package LICENSE contains BSD-2-Clause terms. The source folder shows no separate mesh licence or exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned package licence permits redistribution and use with or without modification, subject to retaining its copyright, conditions and disclaimer. The matching notice is reported as shipped in the GRI package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The URDF’s 110.4, 96 and 73.18 mm arm-plane offsets match the maker’s working-space drawing and total 279.58 mm against its 280 mm working radius. The 462 mm measured upright height includes the base and plate and is not directly comparable to working radius."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The URDF has six revolute joints and one fixed joint; the maker specifies six physical DoF. GRI has zero animated joints, but enables no animation mode and describes the view as static without claiming the hardware has zero DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The URDF contains eight visual links, consistent with the eight reported components and exterior part groups. The explode note describes visual link separation, not internal disassembly; the limitations disclose the static model and omitted accessories."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "refs/02-maker.jpg",
+   "refs/03-maker.jpg",
+   "https://github.com/elephantrobotics/mycobot_ros2/tree/03e6f94e522c/mycobot_description/urdf/mycobot_280_arduino",
+   "https://github.com/elephantrobotics/mycobot_ros2/tree/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description",
+   "https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description/urdf/mycobot_280_arduino/mycobot_280_arduino.urdf",
+   "https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description/LICENSE",
+   "https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description/package.xml",
+   "https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_280/mycobot_280_arduino/launch/test.launch.py",
+   "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/6.developmentGuide/ROS/12.2-ROS2/12.2.4-rivzIntroductionAndUse/",
+   "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/8.SupportingResources/8.2-ProductDrawings/",
+   "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/1-ProductInformation/2.ProductParameter/2-ProductParameters.html"
+  ],
+  "summary": "The maker’s documentation links the pinned Arduino ROS model to the UNO R4, and the source, licence, dimensions and disclosed static presentation support publication."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"Elephant Robotics’ UNO R4 manual directs users to launch mycobot_280_arduino test.launch.py; the pinned launcher selects this exact URDF despite its internal name, firefighter. The maker specifies 280 mm reach and 250 g payload for the UNO R4.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker’s UNO R4 manual associates the Arduino ROS 2 model with this product, and its illustrated simulation includes a mounting plate. The URDF has no gripper; the label and empty options list are consistent.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The referenced URDF and its DAE meshes are within mycobot_description, whose pinned package.xml declares BSD and whose package LICENSE contains BSD-2-Clause terms. The source folder shows no separate mesh licence or exclusion.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned package licence permits redistribution and use with or without modification, subject to retaining its copyright, conditions and disclaimer. The matching notice is reported as shipped in the GRI package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The URDF’s 110.4, 96 and 73.18 mm arm-plane offsets match the maker’s working-space drawing and total 279.58 mm against its 280 mm working radius. The 462 mm measured upright height includes the base and plate and is not directly comparable to working radius.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The URDF has six revolute joints and one fixed joint; the maker specifies six physical DoF. GRI has zero animated joints, but enables no animation mode and describes the view as static without claiming the hardware has zero DoF.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The URDF contains eight visual links, consistent with the eight reported components and exterior part groups. The explode note describes visual link separation, not internal disassembly; the limitations disclose the static model and omitted accessories.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"refs/02-maker.jpg\",\n    \"refs/03-maker.jpg\",\n    \"https://github.com/elephantrobotics/mycobot_ros2/tree/03e6f94e522c/mycobot_description/urdf/mycobot_280_arduino\",\n    \"https://github.com/elephantrobotics/mycobot_ros2/tree/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description\",\n    \"https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description/urdf/mycobot_280_arduino/mycobot_280_arduino.urdf\",\n    \"https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description/LICENSE\",\n    \"https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_description/package.xml\",\n    \"https://raw.githubusercontent.com/elephantrobotics/mycobot_ros2/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_280/mycobot_280_arduino/launch/test.launch.py\",\n    \"https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/6.developmentGuide/ROS/12.2-ROS2/12.2.4-rivzIntroductionAndUse/\",\n    \"https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/8.SupportingResources/8.2-ProductDrawings/\",\n    \"https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/1-ProductInformation/2.ProductParameter/2-ProductParameters.html\"\n  ],\n  \"summary\": \"The maker’s documentation links the pinned Arduino ROS model to the UNO R4, and the source, licence, dimensions and disclosed static presentation support publication.\"\n}",
+ "sandbox": true,
+ "listing_sha": "e3a29e0c2e70",
+ "evidence_basis": "2e686cd018c6"
+}

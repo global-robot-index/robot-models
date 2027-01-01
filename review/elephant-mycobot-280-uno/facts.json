@@ -1,0 +1,392 @@
+{
+ "key": "elephant-mycobot-280-uno",
+ "model_version": "0447a1e10e05",
+ "gri_listing": {
+  "slug": "elephant-mycobot-280-uno",
+  "name": "myCobot 280 UNO",
+  "maker": "Elephant Robotics",
+  "maker_website": "https://www.elephantrobotics.com",
+  "family": null,
+  "category": "cobot",
+  "category_labels": {
+   "name_en": "Collaborative robots (cobots)",
+   "name_zh": "协作机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/elephant-mycobot-280-uno",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "AI and robotics teaching, programming practice, project development",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-q-cn/"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "USB, Wi-Fi, Bluetooth (UNO Q version)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-q-cn/"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "Qualcomm Dragonwing QRB2210 + STM32U585, 4 GB RAM, 32 GB eMMC (UNO Q version)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-q-cn/"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "Arduino UNO R4 WiFi or compatible Arduino board (UNO R4 version)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-r4-cn/"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-q-cn/"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "J1 to J5 ±165°, J6 ±179°",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-r4-specifications-cn/"
+  },
+  {
+   "field_key": "material",
+   "value_text": "metal housing",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-r4-specifications-cn/"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 0.25,
+   "unit": "kg",
+   "value_text": "0.25 kg (UNO Q version)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-q-cn/"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 280,
+   "unit": "mm",
+   "value_text": "280 mm (UNO Q version)",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-q-cn/"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.5,
+   "unit": "mm",
+   "value_text": "±0.5 mm",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-r4-specifications-cn/"
+  },
+  {
+   "field_key": "software",
+   "value_text": "Arduino, Python, ROS, myBlockly, myStudio",
+   "confirmed_twice_on": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "12 V DC, 5 A",
+   "confirmed_twice_on": "https://www.elephantrobotics.com/mycobot-280-uno-r4-specifications-cn/"
+  }
+ ],
+ "asset": {
+  "variant_label": "myCobot 280 UNO R4 – Arduino ROS 2 model on its mounting plate",
+  "options_shown": [],
+  "source_repository": "https://github.com/elephantrobotics/mycobot_ros2",
+  "commit": "03e6f94e522c84ee8a07e8c08c0860b976169717",
+  "file_in_repository": "mycobot_description/urdf/mycobot_280_arduino/mycobot_280_arduino.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/elephantrobotics/mycobot_ros2/tree/03e6f94e522c/mycobot_description/urdf/mycobot_280_arduino",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "mycobot_280_arduino.urdf",
+   "name_attr": "firefighter",
+   "links": [
+    "g_base",
+    "joint1",
+    "joint2",
+    "joint3",
+    "joint4",
+    "joint5",
+    "joint6",
+    "joint6_flange"
+   ],
+   "joints": [
+    "g_base_to_joint1 (fixed)",
+    "joint2_to_joint1 (revolute)",
+    "joint3_to_joint2 (revolute)",
+    "joint4_to_joint3 (revolute)",
+    "joint5_to_joint4 (revolute)",
+    "joint6_to_joint5 (revolute)",
+    "joint6output_to_joint6 (revolute)"
+   ]
+  },
+  "import_notes": [
+   "COLLADA units: G_base.dae, 0.001 metres per file unit",
+   "COLLADA units: joint1.dae, 0.001 metres per file unit",
+   "colours: source colours replaced by one neutral finish [0.77, 0.8, 0.82, 1]",
+   "motion: 6 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint2_to_joint1, joint3_to_joint2, joint4_to_joint3, joint5_to_joint4, joint6_to_joint5, joint6output_to_joint6)"
+  ],
+  "claims_to_verify": [
+   "For the UNO R4 the maker explicitly instructs ros2 launch mycobot_280_arduino test.launch.py in its RViz chapter. https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/6.developmentGuide/ROS/12.2-ROS2/12.2.4-rivzIntroductionAndUse/ . The pinned launcher names this exact URDF, despite its internal robot name \"firefighter\": https://github.com/elephantrobotics/mycobot_ros2/blob/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_280/mycobot_280_arduino/launch/test.launch.py .",
+   "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/8.SupportingResources/8.2-ProductDrawings/ also explicitly calls its Arduino-labelled drawing myCobot 280 UNO R4. Only the BSD-2-Clause ROS package supplies geometry.",
+   "Six revolute joints. At zero pose the three arm-plane offsets between J2 and J5 are 110.4, 96 and 73.18 mm (279.58 mm vs 280 mm working radius); transverse offset 64.621 mm. Plate 110 × 150 × 32 mm. The published envelope is not the height of the upright assembly. Joint limits are not displayed."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "BSD-2-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "BSD 2-Clause License"
+  },
+  "licence_file_excerpt": "BSD 2-Clause License\n\nCopyright (c) 2020, Elephant Robotics\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 2
+   },
+   {
+    "part": "shoulder",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 2
+   },
+   {
+    "part": "wrist",
+    "components": 3
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "UNO R4 on the mounting plate from Elephant Robotics’ Arduino simulation, not the UNO Q. The controller cover is closed, the panel and wrist display are blank, and small fittings are simplified. External cables and separate accessories are not shown. The static view does not represent joint limits or the working envelope."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/resource/1-ProductInformation/2.ProductParameter/280arduino.png",
+   "page": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/1-ProductInformation/2.ProductParameter/2-ProductParameters.html",
+   "note": "UNO R4 manual, §2: physical arm on the plate. Boards beside the arm are examples, not parts of the assembly."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/resource/1-ProductInformation/2.ProductParameter/worksize.png",
+   "page": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/1-ProductInformation/2.ProductParameter/2-ProductParameters.html",
+   "note": "UNO R4 arm-plane drawing: r=280 mm; compare the joint centres without the support plate."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/resource/3-FunctionsAndApplications/6.developmentGuide/ROS/12.2-ROS2/rviz2/280ar.png",
+   "page": "https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/6.developmentGuide/ROS/12.2-ROS2/12.2.4-rivzIntroductionAndUse/",
+   "note": "UNO R4 manual, ROS 2 RViz: the result of ros2 launch mycobot_280_arduino test.launch.py."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://static.elephantrobotics.com/wp-content/uploads/2022/08/pi-280.png",
+   "page": "https://www.elephantrobotics.com/mycobot-280-uno-cn/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://static.elephantrobotics.com/wp-content/uploads/2022/08/m5-280.png",
+   "page": "https://www.elephantrobotics.com/mycobot-280-uno-cn/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.462,
+  "overall_extent_m": [
+   0.16,
+   0.115
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 8,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "8 nodes in GLB, 8 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "958 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-2-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "COLLADA units: G_base.dae, 0.001 metres per file unit; COLLADA units: joint1.dae, 0.001 metres per file unit; colours: source colours replaced by one neutral finish [0.77, 0.8, 0.82, 1]"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.462 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "981316 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "8 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.160 x 0.462 x 0.115 m vs manifest h 0.462"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "188745 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "8 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "8/8 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.50 m from centre (size 0.46 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "5.3 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 188745,
+   "verts": 96319,
+   "meshes": 8,
+   "bytes": 981316,
+   "size": [
+    0.16027605533599854,
+    0.4623398184776306,
+    0.11530402302742004
+   ],
+   "minY": -0.08012826767193162,
+   "gpuMB": 5.3
+  }
+ }
+}

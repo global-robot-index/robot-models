@@ -4063,6 +4063,46 @@ CATALOG.append(dict(
            '外壳宽 550 毫米，含防撞条约 559 毫米。头部镜头、前置传感器、接口、通风孔、紧固件、标识和表面材质均有简化，姿态固定。')],
 ))
 
+CATALOG.append(dict(
+    gri='elephant-mycobot-280-uno', cat='education', variant='myCobot 280 UNO R4 – Arduino ROS 2 model on its mounting plate',
+    src='git:https://github.com/elephantrobotics/mycobot_ros2@03e6f94e522c84ee8a07e8c08c0860b976169717:'
+        'mycobot_description/urdf/mycobot_280_arduino/mycobot_280_arduino.urdf',
+    author='Elephant Robotics', origin='maker', source_label='Elephant Robotics mycobot_ros2 / mycobot_description',
+    license_file='mycobot_description/LICENSE',
+    opts=dict(motion=r'(?!)', yaw_deg=90, colour=[.77, .80, .82, 1],
+              parts={r'^g_base$': 'base', r'^joint1$': 'base', r'^joint2$': 'shoulder',
+                     r'^joint[34]$': 'arm', r'^joint[56]': 'wrist'}),
+    ref_images=[
+        dict(page='https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/1-ProductInformation/2.ProductParameter/2-ProductParameters.html',
+             url='https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/resource/1-ProductInformation/2.ProductParameter/280arduino.png',
+             note='UNO R4 manual, §2: physical arm on the plate. Boards beside the arm are examples, not parts of the assembly.'),
+        dict(page='https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/1-ProductInformation/2.ProductParameter/2-ProductParameters.html',
+             url='https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/resource/1-ProductInformation/2.ProductParameter/worksize.png',
+             note='UNO R4 arm-plane drawing: r=280 mm; compare the joint centres without the support plate.'),
+        dict(page='https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/6.developmentGuide/ROS/12.2-ROS2/12.2.4-rivzIntroductionAndUse/',
+             url='https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/resource/3-FunctionsAndApplications/6.developmentGuide/ROS/12.2-ROS2/rviz2/280ar.png',
+             note='UNO R4 manual, ROS 2 RViz: the result of ros2 launch mycobot_280_arduino test.launch.py.')],
+    claims=[
+        'For the UNO R4 the maker explicitly instructs ros2 launch mycobot_280_arduino test.launch.py in its RViz chapter. '
+        'https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/6.developmentGuide/ROS/12.2-ROS2/12.2.4-rivzIntroductionAndUse/ . '
+        'The pinned launcher names this exact URDF, despite its internal robot name "firefighter": '
+        'https://github.com/elephantrobotics/mycobot_ros2/blob/03e6f94e522c84ee8a07e8c08c0860b976169717/mycobot_280/mycobot_280_arduino/launch/test.launch.py .',
+        'https://docs.elephantrobotics.com/docs/mycobot_280UNO-R4-cn/3-FunctionsAndApplications/8.SupportingResources/8.2-ProductDrawings/ '
+        'also explicitly calls its Arduino-labelled drawing myCobot 280 UNO R4. Only the BSD-2-Clause ROS package supplies geometry.',
+        'Six revolute joints. At zero pose the three arm-plane offsets between J2 and J5 are 110.4, 96 and 73.18 mm '
+        '(279.58 mm vs 280 mm working radius); transverse offset 64.621 mm. Plate 110 × 150 × 32 mm. '
+        'The published envelope is not the height of the upright assembly. Joint limits are not displayed.'],
+    photo_resolution=[
+        dict(part=part, kind='c', note='The simulation shows a closed controller cover with simplified ports and a plain wrist display end, without external wiring.')
+        for part in ('Base', 'Controller', 'Cover', 'Connectors', 'Ports', 'Board', 'Wiring', 'Cable', 'Wrist', 'Display', 'Fasteners', 'Markings')],
+    limits=[dict(
+        en='UNO R4 on the mounting plate from Elephant Robotics’ Arduino simulation, not the UNO Q. '
+           'The controller cover is closed, the panel and wrist display are blank, and small fittings are simplified. External cables and separate accessories are not shown. '
+           'The static view does not represent joint limits or the working envelope.',
+        zh='这是小象机器人 Arduino 仿真文件中的 UNO R4 及安装板，并非 UNO Q。控制盒盖合上，面板和腕部显示屏留白，小型紧固件简化，未展示外接线缆，'
+           '未展示另配附件。固定姿态不代表关节限位或工作范围。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:
