@@ -1,0 +1,587 @@
+{
+ "key": "dexforce-w1-pro",
+ "model_version": "e46c5366ee4a",
+ "gri_listing": {
+  "slug": "dexforce-w1-pro",
+  "name": "W1-Pro",
+  "maker": "DexForce Technology",
+  "maker_website": "https://www.dexforce.com/en",
+  "family": null,
+  "category": "humanoid",
+  "category_labels": {
+   "name_en": "Humanoid robots",
+   "name_zh": "人形机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/dexforce-w1-pro",
+  "photo_source_page": "https://www.dexforce.com/en/solutions/retail"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "commercial services, smart manufacturing, research and education, data collection and training",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "battery",
+   "value_text": "lithium iron phosphate, 48 V, 37 Ah",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "battery_capacity_mah",
+   "value_num": 37000,
+   "unit": "mAh",
+   "value_text": "37,000 mAh",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "charge_time_h",
+   "value_num": 1,
+   "unit": "h",
+   "value_text": "up to 1 h (30% to 100%)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "charger_rating",
+   "value_text": "40 A rated charging current",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "dual NVIDIA NX Orin, ≥300 TOPS",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "682 × 550 × 1636 mm (L × W × H, standing)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "dof_arm",
+   "value_num": 7,
+   "unit": "DoF",
+   "value_text": "7 DoF",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "dof_hand",
+   "value_num": 6,
+   "unit": "DoF",
+   "value_text": "6 DoF (active)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "dof_total",
+   "value_num": 34,
+   "unit": "DoF",
+   "value_text": "34 DoF (including dexterous hands)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "gripper",
+   "value_text": "dexterous hand, two-finger gripper, electric suction cup (optional)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "height_cm",
+   "value_num": 163.6,
+   "unit": "cm",
+   "value_text": "163.6 cm (standing)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "locomotion",
+   "value_text": "wheeled base, differential drive, optional omnidirectional drive",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "max_step_cm",
+   "value_num": 1,
+   "unit": "cm",
+   "value_text": "1 cm (obstacle height)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "navigation",
+   "value_text": "laser SLAM",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 10,
+   "unit": "kg",
+   "value_text": "10 kg (maximum, per arm)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.03,
+   "unit": "mm",
+   "value_text": "±0.03 mm (arm)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "runtime_h",
+   "value_num": 8,
+   "unit": "h",
+   "value_text": "at least 8 h (operating in place)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "active obstacle avoidance, anti-collision strips, collision switch, emergency stop",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "sensing_suite",
+   "value_text": "binocular head camera, 2 LiDARs, 2 chassis RGB-D cameras, optional wrist RGB-D cameras",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ROS 2 development interface, Python API, task orchestration, automatic hand-eye calibration, OTA updates",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "walking_speed_ms",
+   "value_num": 0.75,
+   "unit": "m/s",
+   "value_text": "0.75 m/s (recommended working speed, wheeled base)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 120,
+   "unit": "kg",
+   "value_text": "120 kg (varies slightly between versions)",
+   "confirmed_twice_on": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf"
+  }
+ ],
+ "asset": {
+  "variant_label": "W1 Pro – mobile base and bare wrists, v030 simulation",
+  "options_shown": [],
+  "source_repository": "https://huggingface.co/datasets/DexForceAI/embodichain_data/resolve/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip",
+  "commit": "5ee5109781efde2c1b57e9d5a544f4eec4dcfd2f591832bd4cb4edf873a51286",
+  "file_in_repository": "w1.zip",
+  "format": "urdf",
+  "archive_member": "w1/robot.urdf",
+  "archive_sha256": "5ee5109781efde2c1b57e9d5a544f4eec4dcfd2f591832bd4cb4edf873a51286",
+  "source_folder_url": "https://huggingface.co/datasets/DexForceAI/embodichain_data/resolve/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "robot.urdf",
+   "name_attr": "robot__v030__[Arms-anthropomorphic]",
+   "links": [
+    "base_link",
+    "chassis_base_link",
+    "torso_base",
+    "ankle_pitch_link",
+    "knee_pitch_link",
+    "buttock",
+    "waist_yaw_link",
+    "upper_body_base",
+    "head_base",
+    "head_yaw_j1_link",
+    "head_pitch_j2_link",
+    "eyes",
+    "left_arm_base",
+    "shoulder_pitch_l_j1_link",
+    "shoulder_roll_l_j2_link",
+    "elbow_pitch_l_j3_link",
+    "elbow_yaw_l_j4_link",
+    "wrist_pitch_l_j5_link",
+    "wrist_yaw_l_j6_link",
+    "wrist_roll_l_j7_link",
+    "left_ee",
+    "right_arm_base",
+    "shoulder_pitch_r_j1_link",
+    "shoulder_roll_r_j2_link",
+    "elbow_pitch_r_j3_link",
+    "elbow_yaw_r_j4_link",
+    "wrist_pitch_r_j5_link",
+    "wrist_yaw_r_j6_link",
+    "wrist_roll_r_j7_link",
+    "right_ee"
+   ],
+   "joints": [
+    "ANKLE (revolute)",
+    "KNEE (revolute)",
+    "BUTTOCK (revolute)",
+    "WAIST (revolute)",
+    "UPPER_BODY_BASE (fixed)",
+    "NECK1 (revolute)",
+    "NECK2 (revolute)",
+    "EYES (fixed)",
+    "LEFT_J1 (revolute)",
+    "LEFT_J2 (revolute)",
+    "LEFT_J3 (revolute)",
+    "LEFT_J4 (revolute)",
+    "LEFT_J5 (revolute)",
+    "LEFT_J6 (revolute)",
+    "LEFT_J7 (revolute)",
+    "LEFT_EE (fixed)",
+    "RIGHT_J1 (revolute)",
+    "RIGHT_J2 (revolute)",
+    "RIGHT_J3 (revolute)",
+    "RIGHT_J4 (revolute)",
+    "RIGHT_J5 (revolute)",
+    "RIGHT_J6 (revolute)",
+    "RIGHT_J7 (revolute)",
+    "RIGHT_EE (fixed)",
+    "BASE_LINK_TO_CHASSIS_CONNECTOR (fixed)",
+    "TORSO_TO_RIGHT_ARM_CONNECTOR (fixed)",
+    "CHASSIS_TO_TORSO_CONNECTOR (fixed)",
+    "TORSO_TO_LEFT_ARM_CONNECTOR (fixed)",
+    "TORSO_TO_HEAD_CONNECTOR (fixed)"
+   ]
+  },
+  "import_notes": [
+   "colours: darkest neutral finishes lifted to display grey 0.23 for contrast",
+   "motion: 20 joints are excluded from animation by the package motion filter, which animates only the joints it matches (ANKLE, KNEE, BUTTOCK, WAIST, NECK1, NECK2, ...)"
+  ],
+  "claims_to_verify": [
+   "The v030 README and manifest in the dataset still list an earlier ZIP checksum. The exact current SHA-256 is published in https://raw.githubusercontent.com/DexForce/EmbodiChain/7ae55b9d63338d3ec687f2ae5947bdf00b0c6b9f/docs/source/_static/robots/dexforcew1_render.json with the v030 reference image and material changes. Compare the ZIP with the pinned dataset LFS entry. The body is 20 axes, not a model of the detachable hands or separate wheel drives.",
+   "W1 handbook pp7–9: only Pro has the wheeled chassis. At zero in the URDF the two lower links measure 340 mm each, hip to shoulders 385, shoulder spacing 402, arm projections 260 and 302; visual tip span 1662.8 mm. Height 1635.72, chassis 682.64 long and yellow cover 550 wide, bumper width 558.94 mm. Wheels and castors are integral to chassis_base_link. The 34 DoF figure includes two drives and two optional six-axis hands. No joint motion or payload simulation is offered."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache-2.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file."
+  },
+  "licence_file_excerpt": "Apache-2.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.\n- DexForceAI/embodichain_data: \"license: apache-2.0\" at https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/README.md . Only the maker’s own dexforce_w1/v030/w1.zip bare body is used. No tools or third-party datasets.\nCopyright notice: none is given in the repository.\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a wh",
+  "ros_package": {
+   "original_text_files": {
+    "original-dataset-card.txt": "https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/README.md",
+    "original-robot.urdf.txt": "w1/robot.urdf"
+   },
+   "archive_members": [
+    "w1/chassis.urdf",
+    "w1/collision/chassis/base_link.obj",
+    "w1/collision/head/head_pitch_j2_link.obj",
+    "w1/collision/head/head_yaw_j1_link.obj",
+    "w1/collision/left_arm/elbow_pitch_l_j3_link.obj",
+    "w1/collision/left_arm/elbow_yaw_l_j4_link.obj",
+    "w1/collision/left_arm/shoulder_pitch_l_j1_link.obj",
+    "w1/collision/left_arm/shoulder_roll_l_j2_link.obj",
+    "w1/collision/left_arm/wrist_pitch_l_j5_link.obj",
+    "w1/collision/left_arm/wrist_roll_l_j7_link.obj",
+    "w1/collision/left_arm/wrist_yaw_l_j6_link.obj",
+    "w1/collision/right_arm/elbow_pitch_r_j3_link.obj",
+    "w1/collision/right_arm/elbow_yaw_r_j4_link.obj",
+    "w1/collision/right_arm/shoulder_pitch_r_j1_link.obj",
+    "w1/collision/right_arm/shoulder_roll_r_j2_link.obj",
+    "w1/collision/right_arm/wrist_pitch_r_j5_link.obj",
+    "w1/collision/right_arm/wrist_roll_r_j7_link.obj",
+    "w1/collision/right_arm/wrist_yaw_r_j6_link.obj",
+    "w1/collision/torso/ankle_pitch_link.obj",
+    "w1/collision/torso/buttock_pitch_link.obj",
+    "w1/collision/torso/knee_pitch_link.obj",
+    "w1/collision/torso/waist_yaw_link.obj",
+    "w1/head.urdf",
+    "w1/left_arm.urdf",
+    "w1/right_arm.urdf",
+    "w1/robot.urdf",
+    "w1/robot_with_ee.urdf",
+    "w1/torso.urdf",
+    "w1/visual_recoloured/chassis/base_link.glb",
+    "w1/visual_recoloured/head/head_pitch_j2_link.glb",
+    "w1/visual_recoloured/head/head_yaw_j1_link.glb",
+    "w1/visual_recoloured/left_arm/elbow_pitch_l_j3_link.glb",
+    "w1/visual_recoloured/left_arm/elbow_yaw_l_j4_link.glb",
+    "w1/visual_recoloured/left_arm/shoulder_pitch_l_j1_link.glb",
+    "w1/visual_recoloured/left_arm/shoulder_roll_l_j2_link.glb",
+    "w1/visual_recoloured/left_arm/wrist_pitch_l_j5_link.glb",
+    "w1/visual_recoloured/left_arm/wrist_roll_l_j7_link.glb",
+    "w1/visual_recoloured/left_arm/wrist_yaw_l_j6_link.glb",
+    "w1/visual_recoloured/right_arm/elbow_pitch_r_j3_link.glb",
+    "w1/visual_recoloured/right_arm/elbow_yaw_r_j4_link.glb",
+    "w1/visual_recoloured/right_arm/shoulder_pitch_r_j1_link.glb",
+    "w1/visual_recoloured/right_arm/shoulder_roll_r_j2_link.glb",
+    "w1/visual_recoloured/right_arm/wrist_pitch_r_j5_link.glb",
+    "w1/visual_recoloured/right_arm/wrist_roll_r_j7_link.glb",
+    "w1/visual_recoloured/right_arm/wrist_yaw_r_j6_link.glb",
+    "w1/visual_recoloured/torso/ankle_pitch_link.glb",
+    "w1/visual_recoloured/torso/buttock_pitch_link.glb",
+    "w1/visual_recoloured/torso/knee_pitch_link.glb",
+    "w1/visual_recoloured/torso/waist_yaw_link.glb"
+   ]
+  }
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "torso",
+    "components": 4
+   },
+   {
+    "part": "head",
+    "components": 2
+   },
+   {
+    "part": "arm",
+    "components": 8
+   },
+   {
+    "part": "wrist",
+    "components": 6
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "DexForce’s v030 mobile body ends at the wrist mounts. The hands in the photo are optional. The file has 20 body joints. The 34-axis specification also counts two drive wheels and two six-axis hands. Wheels are fixed to the base here. Its bumper spans 559 mm around a 550 mm cover. The head lenses, front sensor, ports, vents, fasteners, markings and finishes are simplified. Static pose."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/dexforce-w1-pro-e14333b3d03a95efdff94cbcc2d55c9b21de5f38b7b2ae5e49bb2e93e436a3b0.png",
+   "page": "https://www.dexforce.com/en/solutions/retail",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://raw.githubusercontent.com/DexForce/EmbodiChain/7ae55b9d63338d3ec687f2ae5947bdf00b0c6b9f/docs/source/_static/robots/dexforcew1_v030.jpg",
+   "page": "https://github.com/DexForce/EmbodiChain/tree/7ae55b9d63338d3ec687f2ae5947bdf00b0c6b9f/docs/source/_static/robots",
+   "note": "Maker’s v030 bare body, mobile base and exposed wrist interfaces."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf#page=7",
+   "page": "https://www.dexforce.com/en/solutions/retail",
+   "note": "W1 handbook p7: Pro on wheels above, stationary Core below. Optional hands shown."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.dexforce.com/images/solutions/cultural-tourism/matrix-robot-w1-core.webp",
+   "page": "https://www.dexforce.com/en/solutions/retail",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.dexforce.com/images/solutions/cultural-tourism/matrix-robot-w1-pro.webp",
+   "page": "https://www.dexforce.com/en/solutions/retail",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/06-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/dexforce-w1-pro/da6a8c10350a1fd1346a97fbbb86e3a0f33d86702002b6359ce0856550e500f0.webp",
+   "page": "https://dexforce.com/products/W1",
+   "note": "photo from GRI's media library (DexForce Technology); may show another variant"
+  },
+  {
+   "file": "refs/07-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/dexforce-w1-pro/3dd9ba8331f08ea50f2065294eb311c935e50929550ea7b5811b19c035a14a74.webp",
+   "page": "https://www.dexforce.com/en/solutions/retail",
+   "note": "photo from GRI's media library (DexForce Technology); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 1.636,
+  "overall_extent_m": [
+   0.713,
+   0.683
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 21,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "21 nodes in GLB, 21 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1097 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: darkest neutral finishes lifted to display grey 0.23 for contrast; motion: 20 joints are excluded from animation by the package motion filter, which animates only the joints it matches (ANKLE, KNEE, BUTTOCK, WAIST, NECK1, NECK2, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.636 m (need 0.03 < height < 4.0)"
+   },
+   {
+    "id": "height-vs-spec",
+    "ok": true,
+    "level": "warn",
+    "detail": "model 1.636 m vs GRI spec 1.636 m"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1123460 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "21 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.713 x 1.636 x 0.683 m vs manifest h 1.636"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219281 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "21 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "21/21 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 1.76 m from centre (size 1.64 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.3 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219281,
+   "verts": 113410,
+   "meshes": 21,
+   "bytes": 1123460,
+   "size": [
+    0.7133874297142029,
+    1.6357241868972778,
+    0.6826210021972656
+   ],
+   "minY": -0.33488256812570755,
+   "gpuMB": 6.3
+  }
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "e46c5366ee4a",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f32d490ffevZqEJSslzrcbRG",
+ "started": "2027-01-01T10:30:36Z",
+ "seconds": 43,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "original-dataset-card.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "original-robot.urdf.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/DexForce/EmbodiChain/7ae55b9d63338d3ec687f2ae5947bdf00b0c6b9f/docs/source/_static/robots/dexforcew1_render.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.dexforce.com/en/solutions/retail",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/DexForceAI/embodichain_data/resolve/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip",
+   "ok": false,
+   "note": "Unsupported fetched file content type: application/zip"
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "preview-still.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.dexforce.com/en/products/W1",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/DexForceAI/embodichain_data/tree/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/manifest.json",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "DexForce’s pinned v030 README identifies the asset as a W1 bare body. The model’s mobile chassis and proportions match the Pro depiction in refs/03-maker.jpg; the maker distinguishes the mobile Pro from the stationary Core. The pinned LFS hash matches the hash in DexForce’s v030 render metadata."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source README describes the v030 standard body with detachable tools excluded. The URDF ends at fixed left and right end-effector frames, and the preview shows bare wrists and a mobile base."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned dataset card declares Apache-2.0 and lists resource-specific exceptions for other assets, not dexforce_w1/v030. The supplied archive inventory contains no separate licence notice, and the URDF references meshes within that archive."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 permits commercial display, conversion and redistribution subject to its notice and other conditions. facts.json reports that the package LICENSE includes the declaration and licence text; no complete package licence file was supplied for independent inspection."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured height of 1.636 m matches the maker’s 1636 mm standing specification. The measured whole-model extent includes the arms and cannot independently establish the base footprint; the separately claimed detailed chassis and reach measurements were not independently verified."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The URDF has 20 revolute body joints, including seven per arm. The maker specifies 34 total DoF including two six-axis hands and two differential chassis DoF; the source omits hands and separate wheel joints. The viewer is disclosed as a static pose, with no animation mode enabled."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source contains the displayed body link groups but no detachable hands. The visitor limitation discloses bare wrist mounts, fixed wheels, simplified details and static presentation; the explode note describes visual link separation rather than internal disassembly."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "original-dataset-card.txt",
+   "original-robot.urdf.txt",
+   "refs/03-maker.jpg",
+   "refs/02-maker.jpg",
+   "preview-still.png",
+   "https://huggingface.co/datasets/DexForceAI/embodichain_data/resolve/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip (fetch attempted; binary unsupported)",
+   "https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/README.md",
+   "https://huggingface.co/datasets/DexForceAI/embodichain_data/tree/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030",
+   "https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip",
+   "https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/README.md",
+   "https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/manifest.json",
+   "https://raw.githubusercontent.com/DexForce/EmbodiChain/7ae55b9d63338d3ec687f2ae5947bdf00b0c6b9f/docs/source/_static/robots/dexforcew1_render.json",
+   "https://www.dexforce.com/en/solutions/retail",
+   "https://www.dexforce.com/en/products/W1"
+  ],
+  "summary": "The evidence supports publication of this disclosed static W1 Pro bare-body model, with detailed footprint and reach measurements not independently verified."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"DexForce’s pinned v030 README identifies the asset as a W1 bare body. The model’s mobile chassis and proportions match the Pro depiction in refs/03-maker.jpg; the maker distinguishes the mobile Pro from the stationary Core. The pinned LFS hash matches the hash in DexForce’s v030 render metadata.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The source README describes the v030 standard body with detachable tools excluded. The URDF ends at fixed left and right end-effector frames, and the preview shows bare wrists and a mobile base.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned dataset card declares Apache-2.0 and lists resource-specific exceptions for other assets, not dexforce_w1/v030. The supplied archive inventory contains no separate licence notice, and the URDF references meshes within that archive.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"Apache-2.0 permits commercial display, conversion and redistribution subject to its notice and other conditions. facts.json reports that the package LICENSE includes the declaration and licence text; no complete package licence file was supplied for independent inspection.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The measured height of 1.636 m matches the maker’s 1636 mm standing specification. The measured whole-model extent includes the arms and cannot independently establish the base footprint; the separately claimed detailed chassis and reach measurements were not independently verified.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The URDF has 20 revolute body joints, including seven per arm. The maker specifies 34 total DoF including two six-axis hands and two differential chassis DoF; the source omits hands and separate wheel joints. The viewer is disclosed as a static pose, with no animation mode enabled.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source contains the displayed body link groups but no detachable hands. The visitor limitation discloses bare wrist mounts, fixed wheels, simplified details and static presentation; the explode note describes visual link separation rather than internal disassembly.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"original-dataset-card.txt\",\"original-robot.urdf.txt\",\"refs/03-maker.jpg\",\"refs/02-maker.jpg\",\"preview-still.png\",\"https://huggingface.co/datasets/DexForceAI/embodichain_data/resolve/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip (fetch attempted; binary unsupported)\",\"https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/README.md\",\"https://huggingface.co/datasets/DexForceAI/embodichain_data/tree/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030\",\"https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip\",\"https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/README.md\",\"https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/manifest.json\",\"https://raw.githubusercontent.com/DexForce/EmbodiChain/7ae55b9d63338d3ec687f2ae5947bdf00b0c6b9f/docs/source/_static/robots/dexforcew1_render.json\",\"https://www.dexforce.com/en/solutions/retail\",\"https://www.dexforce.com/en/products/W1\"],\"summary\":\"The evidence supports publication of this disclosed static W1 Pro bare-body model, with detailed footprint and reach measurements not independently verified.\"}",
+ "sandbox": true,
+ "listing_sha": "1aa250c6a2c0",
+ "evidence_basis": "75fca659551b"
+}

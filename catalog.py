@@ -4010,6 +4010,59 @@ CATALOG.append(dict(
            '一侧夹爪与前臂一体，不含桌夹和外接布线。电子元件、端口和紧固件有所简化。姿态固定，颜色为示意。')],
 ))
 
+CATALOG.append(dict(
+    gri='dexforce-w1-pro', cat='humanoid', variant='W1 Pro – mobile base and bare wrists, v030 simulation',
+    src='roszip:https://huggingface.co/datasets/DexForceAI/embodichain_data/resolve/'
+        '8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip@'
+        '5ee5109781efde2c1b57e9d5a544f4eec4dcfd2f591832bd4cb4edf873a51286!w1/robot.urdf',
+    author='DexForce Technology Co., Ltd.', origin='maker', source_label='DexForce W1 v030, EmbodiChain',
+    dataset_card_sha256='89d16513d1d2fb3886ac9b37df2772772844383f3ff4f5769c672669fabc2eb3',
+    declared_license=dict(spdx='Apache-2.0', where=[
+        'DexForceAI/embodichain_data: "license: apache-2.0" at '
+        'https://huggingface.co/datasets/DexForceAI/embodichain_data/raw/8b36610f881853d498b299ad18f50922c2a10f53/README.md . '
+        'Only the maker’s own dexforce_w1/v030/w1.zip bare body is used. No tools or third-party datasets.']),
+    opts=dict(motion=r'(?!)', yaw_deg=-90, neutral_floor=.23,
+              cfg={'LEFT_J2': -1.34, 'RIGHT_J2': 1.34, 'LEFT_J4': -.72, 'RIGHT_J4': .72},
+              parts={r'^chassis': 'base', r'^(ankle|knee|buttock|waist)': 'torso',
+                     r'^head': 'head', r'^(shoulder|elbow)': 'arm', r'^wrist': 'wrist'}),
+    ref_images=[
+        dict(page='https://github.com/DexForce/EmbodiChain/tree/7ae55b9d63338d3ec687f2ae5947bdf00b0c6b9f/docs/source/_static/robots',
+             url='https://raw.githubusercontent.com/DexForce/EmbodiChain/7ae55b9d63338d3ec687f2ae5947bdf00b0c6b9f/docs/source/_static/robots/dexforcew1_v030.jpg',
+             note='Maker’s v030 bare body, mobile base and exposed wrist interfaces.'),
+        dict(page='https://www.dexforce.com/en/solutions/retail',
+             pdf='https://static.dexforce.com/download-center/1789901585101-67947882-007a-4f7e-b6a1-399824beb01e.pdf',
+             pdf_page=6, pdf_full_page=True, note='W1 handbook p7: Pro on wheels above, stationary Core below. Optional hands shown.')],
+    claims=[
+        'The v030 README and manifest in the dataset still list an earlier ZIP checksum. The exact current '
+        'SHA-256 is published in https://raw.githubusercontent.com/DexForce/EmbodiChain/7ae55b9d63338d3ec687f2ae5947bdf00b0c6b9f/docs/source/_static/robots/dexforcew1_render.json '
+        'with the v030 reference image and material changes. Compare the ZIP with the pinned dataset LFS entry. '
+        'The body is 20 axes, not a model of the detachable hands or separate wheel drives.',
+        'W1 handbook pp7–9: only Pro has the wheeled chassis. At zero in the URDF the two lower links measure '
+        '340 mm each, hip to shoulders 385, shoulder spacing 402, arm projections 260 and 302; visual tip span '
+        '1662.8 mm. Height 1635.72, chassis 682.64 long and yellow cover 550 wide, bumper width 558.94 mm. '
+        'Wheels and castors are integral to chassis_base_link. The 34 DoF figure includes two drives and two '
+        'optional six-axis hands. No joint motion or payload simulation is offered.'],
+    photo_resolution=[
+        dict(part='Hands', kind='c', note='The bare-body release stops at the wrist flanges. Hands are detachable accessories in the handbook.'),
+        dict(part='Wrist flanges', kind='c', note='The maker’s bare-arm file ends in two dark tool mounts without fitted grippers.'),
+        dict(part='Wheels', kind='c', note='Wheel and castor geometry is integral to the fixed chassis in this simulation model.'),
+        dict(part='Connectors', kind='c', note='The connector internals are absent from the maker’s bare body.'),
+        dict(part='Ports', kind='c', note='The base-front sensor recess is a simple dark opening.'),
+        dict(part='Sensors', kind='c', note='The recessed front sensor and its mounting hardware have simplified surfaces.'),
+        dict(part='Head', kind='c', note='The source keeps the side discs and screen but omits the distinct paired front lenses seen in the photo.'),
+        dict(part='Vents', kind='c', note='The source retains the chest housing but simplifies the grille.'),
+        dict(part='Exterior covers', kind='c', note='The simulation covers keep the housing outlines without a full grille pattern or all markings and fasteners.'),
+        dict(part='Lenses', kind='c', note='The head optics are simplified shapes behind the dark fascia.')],
+    limits=[dict(
+        en='DexForce’s v030 mobile body ends at the wrist mounts. The hands in the photo are optional. '
+           'The file has 20 body joints. The 34-axis specification also counts two drive wheels and two six-axis hands. '
+           'Wheels are fixed to the base here. Its bumper spans 559 mm around a 550 mm cover. '
+           'The head lenses, front sensor, ports, vents, fasteners, markings and finishes are simplified. Static pose.',
+        zh='跨维 v030 移动机身模型展示至腕部安装面，照片中的灵巧手为选配件。文件含 20 个机身关节，'
+           '整机 34 自由度还计入两个驱动轮及两只六自由度灵巧手。此处车轮与底盘为一体，'
+           '外壳宽 550 毫米，含防撞条约 559 毫米。头部镜头、前置传感器、接口、通风孔、紧固件、标识和表面材质均有简化，姿态固定。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

@@ -1,0 +1,639 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "dexforce-w1-pro",
+ "robot": "dexforce-w1-pro",
+ "asset": false,
+ "options": [],
+ "category": "humanoid",
+ "variant": "W1 Pro – mobile base and bare wrists, v030 simulation",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 21,
+  "faces": 220000,
+  "bytes": 1123460
+ },
+ "height_m": 1.636,
+ "size_m": [
+  0.713,
+  0.683,
+  1.636
+ ],
+ "faces": 220000,
+ "bytes": 1123460,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "chassis_base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0007,
+    0.1129,
+    -0.0192
+   ],
+   "faces": 68325
+  },
+  {
+   "node": "n1",
+   "name": "ankle_pitch_link",
+   "part": "torso",
+   "parent": "n0",
+   "ex": [
+    0.0014,
+    0.2497,
+    0.0116
+   ],
+   "c": [
+    0.0016,
+    0.5261,
+    -0.0001
+   ],
+   "faces": 6502
+  },
+  {
+   "node": "n2",
+   "name": "knee_pitch_link",
+   "part": "torso",
+   "parent": "n1",
+   "ex": [
+    0.0001,
+    0.4997,
+    0.0118
+   ],
+   "c": [
+    -0.0003,
+    0.9045,
+    0.0003
+   ],
+   "faces": 5210
+  },
+  {
+   "node": "n3",
+   "name": "buttock",
+   "part": "torso",
+   "parent": "n2",
+   "ex": [
+    -0.0002,
+    0.6159,
+    0.0118
+   ],
+   "c": [
+    -0.0006,
+    1.0207,
+    0.0003
+   ],
+   "faces": 1582
+  },
+  {
+   "node": "n4",
+   "name": "waist_yaw_link",
+   "part": "torso",
+   "parent": "n3",
+   "ex": [
+    0.0018,
+    0.8655,
+    -0.0018
+   ],
+   "c": [
+    0.0018,
+    1.3194,
+    -0.016
+   ],
+   "faces": 89370
+  },
+  {
+   "node": "n5",
+   "name": "head_yaw_j1_link",
+   "part": "head",
+   "parent": "n4",
+   "ex": [
+    -0.0001,
+    1.0291,
+    0.0139
+   ],
+   "c": [
+    -0.0002,
+    1.483,
+    -0.0003
+   ],
+   "faces": 4794
+  },
+  {
+   "node": "n6",
+   "name": "head_pitch_j2_link",
+   "part": "head",
+   "parent": "n5",
+   "ex": [
+    -0.0,
+    1.101,
+    0.0445
+   ],
+   "c": [
+    -0.0001,
+    1.5549,
+    0.0303
+   ],
+   "faces": 111898
+  },
+  {
+   "node": "n7",
+   "name": "shoulder_pitch_l_j1_link",
+   "part": "arm",
+   "parent": "n4",
+   "ex": [
+    0.1821,
+    0.8984,
+    0.0181
+   ],
+   "c": [
+    0.1821,
+    1.3523,
+    0.0039
+   ],
+   "faces": 4368
+  },
+  {
+   "node": "n8",
+   "name": "shoulder_roll_l_j2_link",
+   "part": "arm",
+   "parent": "n7",
+   "ex": [
+    0.2161,
+    0.8779,
+    0.0486
+   ],
+   "c": [
+    0.2058,
+    1.3379,
+    0.0252
+   ],
+   "faces": 24892
+  },
+  {
+   "node": "n9",
+   "name": "elbow_pitch_l_j3_link",
+   "part": "arm",
+   "parent": "n8",
+   "ex": [
+    0.2619,
+    0.662,
+    0.0273
+   ],
+   "c": [
+    0.2516,
+    1.122,
+    0.0039
+   ],
+   "faces": 36636
+  },
+  {
+   "node": "n10",
+   "name": "elbow_yaw_l_j4_link",
+   "part": "arm",
+   "parent": "n9",
+   "ex": [
+    0.279,
+    0.6042,
+    0.0595
+   ],
+   "c": [
+    0.2688,
+    1.0642,
+    0.0362
+   ],
+   "faces": 4208
+  },
+  {
+   "node": "n11",
+   "name": "wrist_pitch_l_j5_link",
+   "part": "wrist",
+   "parent": "n10",
+   "ex": [
+    0.3072,
+    0.4844,
+    0.1577
+   ],
+   "c": [
+    0.2969,
+    0.9444,
+    0.1343
+   ],
+   "faces": 1794
+  },
+  {
+   "node": "n12",
+   "name": "wrist_yaw_l_j6_link",
+   "part": "wrist",
+   "parent": "n11",
+   "ex": [
+    0.3197,
+    0.438,
+    0.2296
+   ],
+   "c": [
+    0.3095,
+    0.898,
+    0.2062
+   ],
+   "faces": 29056
+  },
+  {
+   "node": "n13",
+   "name": "wrist_roll_l_j7_link",
+   "part": "wrist",
+   "parent": "n12",
+   "ex": [
+    0.331,
+    0.3833,
+    0.2528
+   ],
+   "c": [
+    0.3208,
+    0.8433,
+    0.2294
+   ],
+   "faces": 53102
+  },
+  {
+   "node": "n14",
+   "name": "shoulder_pitch_r_j1_link",
+   "part": "arm",
+   "parent": "n4",
+   "ex": [
+    -0.1824,
+    0.8985,
+    0.0183
+   ],
+   "c": [
+    -0.1825,
+    1.3524,
+    0.0041
+   ],
+   "faces": 4378
+  },
+  {
+   "node": "n15",
+   "name": "shoulder_roll_r_j2_link",
+   "part": "arm",
+   "parent": "n14",
+   "ex": [
+    -0.2131,
+    0.8787,
+    0.0525
+   ],
+   "c": [
+    -0.2045,
+    1.3381,
+    0.0287
+   ],
+   "faces": 23966
+  },
+  {
+   "node": "n16",
+   "name": "elbow_pitch_r_j3_link",
+   "part": "arm",
+   "parent": "n15",
+   "ex": [
+    -0.2604,
+    0.6624,
+    0.0279
+   ],
+   "c": [
+    -0.2518,
+    1.1219,
+    0.0041
+   ],
+   "faces": 36624
+  },
+  {
+   "node": "n17",
+   "name": "elbow_yaw_r_j4_link",
+   "part": "arm",
+   "parent": "n16",
+   "ex": [
+    -0.2774,
+    0.6042,
+    0.0605
+   ],
+   "c": [
+    -0.2689,
+    1.0637,
+    0.0367
+   ],
+   "faces": 4208
+  },
+  {
+   "node": "n18",
+   "name": "wrist_pitch_r_j5_link",
+   "part": "wrist",
+   "parent": "n17",
+   "ex": [
+    -0.3054,
+    0.485,
+    0.1581
+   ],
+   "c": [
+    -0.2968,
+    0.9444,
+    0.1343
+   ],
+   "faces": 1794
+  },
+  {
+   "node": "n19",
+   "name": "wrist_yaw_r_j6_link",
+   "part": "wrist",
+   "parent": "n18",
+   "ex": [
+    -0.3184,
+    0.4383,
+    0.2313
+   ],
+   "c": [
+    -0.3098,
+    0.8977,
+    0.2075
+   ],
+   "faces": 28338
+  },
+  {
+   "node": "n20",
+   "name": "wrist_roll_r_j7_link",
+   "part": "wrist",
+   "parent": "n19",
+   "ex": [
+    -0.3293,
+    0.3836,
+    0.2531
+   ],
+   "c": [
+    -0.3208,
+    0.843,
+    0.2292
+   ],
+   "faces": 53136
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0007,
+    0.1129,
+    -0.0192
+   ],
+   "fields": [
+    "locomotion",
+    "runtime_h"
+   ]
+  },
+  {
+   "part": "torso",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+   ],
+   "anchor": [
+    -0.0003,
+    0.9045,
+    0.0003
+   ],
+   "fields": [
+    "runtime_h",
+    "battery_swappable",
+    "compute"
+   ]
+  },
+  {
+   "part": "head",
+   "nodes": [
+    "n5",
+    "n6"
+   ],
+   "anchor": [
+    -0.0001,
+    1.5549,
+    0.0303
+   ],
+   "fields": [
+    "compute"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n14",
+    "n15",
+    "n16",
+    "n17"
+   ],
+   "anchor": [
+    0.1821,
+    1.3523,
+    0.0039
+   ],
+   "fields": [
+    "payload_kg",
+    "peak_joint_torque_nm",
+    "dof_total"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n11",
+    "n12",
+    "n13",
+    "n18",
+    "n19",
+    "n20"
+   ],
+   "anchor": [
+    -0.2968,
+    0.9444,
+    0.1343
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "DexForce W1 v030, EmbodiChain / w1",
+ "source_url": "https://huggingface.co/datasets/DexForceAI/embodichain_data/resolve/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip",
+ "license": "Apache-2.0: Apache-2.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.",
+ "provenance": {
+  "repository": "https://huggingface.co/datasets/DexForceAI/embodichain_data/resolve/8b36610f881853d498b299ad18f50922c2a10f53/dexforce_w1/v030/w1.zip",
+  "commit": "5ee5109781efde2c1b57e9d5a544f4eec4dcfd2f591832bd4cb4edf873a51286",
+  "file": "w1.zip",
+  "archive_member": "w1/robot.urdf",
+  "archive_sha256": "5ee5109781efde2c1b57e9d5a544f4eec4dcfd2f591832bd4cb4edf873a51286",
+  "format": "urdf",
+  "author": "DexForce Technology Co., Ltd.",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T10:29:13Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: darkest neutral finishes lifted to display grey 0.23 for contrast",
+   "motion: 20 joints are excluded from animation by the package motion filter, which animates only the joints it matches (ANKLE, KNEE, BUTTOCK, WAIST, NECK1, NECK2, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache-2.0, as declared by the repository owner in the sources quoted below; the repository has no separate licence file."
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "DexForce’s v030 mobile body ends at the wrist mounts. The hands in the photo are optional. The file has 20 body joints. The 34-axis specification also counts two drive wheels and two six-axis hands. Wheels are fixed to the base here. Its bumper spans 559 mm around a 550 mm cover. The head lenses, front sensor, ports, vents, fasteners, markings and finishes are simplified. Static pose.",
+   "zh": "跨维 v030 移动机身模型展示至腕部安装面，照片中的灵巧手为选配件。文件含 20 个机身关节，整机 34 自由度还计入两个驱动轮及两只六自由度灵巧手。此处车轮与底盘为一体，外壳宽 550 毫米，含防撞条约 559 毫米。头部镜头、前置传感器、接口、通风孔、紧固件、标识和表面材质均有简化，姿态固定。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Hands",
+   "kind": "c",
+   "note": "The bare-body release stops at the wrist flanges. Hands are detachable accessories in the handbook."
+  },
+  {
+   "part": "Wrist flanges",
+   "kind": "c",
+   "note": "The maker’s bare-arm file ends in two dark tool mounts without fitted grippers."
+  },
+  {
+   "part": "Wheels",
+   "kind": "c",
+   "note": "Wheel and castor geometry is integral to the fixed chassis in this simulation model."
+  },
+  {
+   "part": "Connectors",
+   "kind": "c",
+   "note": "The connector internals are absent from the maker’s bare body."
+  },
+  {
+   "part": "Ports",
+   "kind": "c",
+   "note": "The base-front sensor recess is a simple dark opening."
+  },
+  {
+   "part": "Sensors",
+   "kind": "c",
+   "note": "The recessed front sensor and its mounting hardware have simplified surfaces."
+  },
+  {
+   "part": "Head",
+   "kind": "c",
+   "note": "The source keeps the side discs and screen but omits the distinct paired front lenses seen in the photo."
+  },
+  {
+   "part": "Vents",
+   "kind": "c",
+   "note": "The source retains the chest housing but simplifies the grille."
+  },
+  {
+   "part": "Exterior covers",
+   "kind": "c",
+   "note": "The simulation covers keep the housing outlines without a full grille pattern or all markings and fasteners."
+  },
+  {
+   "part": "Lenses",
+   "kind": "c",
+   "note": "The head optics are simplified shapes behind the dark fascia."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "21 nodes in GLB, 21 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1097 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: darkest neutral finishes lifted to display grey 0.23 for contrast; motion: 20 joints are excluded from animation by the package motion filter, which animates only the joints it matches (ANKLE, KNEE, BUTTOCK, WAIST, NECK1, NECK2, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.636 m (need 0.03 < height < 4.0)"
+   },
+   {
+    "id": "height-vs-spec",
+    "ok": true,
+    "level": "warn",
+    "detail": "model 1.636 m vs GRI spec 1.636 m"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}
