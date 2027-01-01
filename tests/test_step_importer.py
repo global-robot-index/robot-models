@@ -87,6 +87,39 @@ def test_joint_limited_workspace(monkeypatch, tmp_path, up):
         check(shifted)
 
 
+def test_ceiling_scara_uses_the_mount_but_checks_entire_machine(monkeypatch, tmp_path):
+    from gri_models.maker_cad import size_check
+
+    # Reach 300 mm; the motor above the mounting face makes the assembly 750 mm tall.
+    parts = {'Mount': box((.16, .15, .05), (0, 0, -.025)),
+             'Motor': box((.11, .10, .25), (0, 0, .125)),
+             'Housing': box((.38, .10, .2), (.14, 0, -.32)),
+             'Spindle': box((.03, .03, .26), (.30, 0, -.37)),
+             'Sweep': trimesh.creation.cylinder(radius=.3, height=.12, sections=128)}
+    rule = dict(match='^Sweep$', why='travel', workspace=True,
+                ceiling_scara=dict(mount='Mount', forearm='Housing', spindle='Spindle'))
+    ir = load(monkeypatch, tmp_path, parts, drop=[rule], keep='.', up='z')
+    spec = dict(measure='ceiling_scara', spec='reach_mm', figure_mm=300, dims_mm=[150, 150],
+                plan_mm=[410, 150], housing_mm=200, projection_mm=80, stroke_mm=120,
+                sha256='test', how='side and mounting drawings')
+
+    def check(height=.75, mounting='ceiling', **changes):
+        model = dict(slug='arm', size_m=[.15, .41, height], access={'sha256': 'test'})
+        return size_check(model, spec | changes, workspace=ir.workspace,
+                          live=lambda _, field: {'reach_mm': 300, 'dof': 4}[field],
+                          live_text=lambda _, field: {'arm_type': 'SCARA', 'mounting': mounting}[field])[0]
+
+    assert check()
+    assert not check(height=.5)  # Dropping the upper drive must still fail.
+    assert not check(mounting='floor')
+    assert not check(stroke_mm=115)
+    assert not check(projection_mm=81)
+    assert not check(housing_mm=199)
+    assert not check(plan_mm=[405, 150])
+    assert not check(dims_mm=[150, 151])
+    assert not check(measure='cad_workspace')  # Standard standing-arm guard still applies.
+
+
 def test_level_tilted_assembly(monkeypatch, tmp_path):
     sc = trimesh.Scene()
     tilt = trimesh.transformations.rotation_matrix(np.deg2rad(11), [1, 0, 0])

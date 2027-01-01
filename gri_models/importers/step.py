@@ -172,6 +172,34 @@ def _join_split_shells(parts, names, cols, rgba, notes):
         raise ValueError('no complementary STEP surfaces forming one closed solid')
 
 
+def _ceiling_scara(parts, names, nodes, up):
+    """Dimensions from the mounting face down, not from the tips of the cables above it."""
+    vertical = 'xyz'.index(up)
+
+    def body(role):
+        key, = [k for k in parts if names[k] == nodes[role]]
+        return parts[key]
+
+    def face(mesh, sign):
+        # Select the largest horizontal face by its *total* area, not triangle count.
+        mask = mesh.face_normals[:, vertical] * sign > .99999
+        planes, indices = np.unique((mesh.triangles_center[mask, vertical] * 1000).round(3),
+                                    return_inverse=True)
+        if not len(planes):
+            raise ValueError('no horizontal datum on the SCARA part')
+        return planes[np.bincount(indices, weights=mesh.area_faces[mask]).argmax()]
+
+    mount, forearm, spindle = body('mount'), body('forearm'), body('spindle')
+    ceiling = face(mount, 1)
+    underside = face(forearm, -1)
+    tip = spindle.bounds[0, vertical] * 1000
+    lowest = min(p.bounds[0, vertical] for p in parts.values()) * 1000
+    if len({nodes['mount'], nodes['forearm'], nodes['spindle']}) != 3 or abs(lowest - tip) > .01:
+        raise ValueError('expected distinct parts and the spindle at the bottom of the assembly')
+    return dict(drop_mm=ceiling - tip, housing_mm=forearm.bounds[1, vertical] * 1000 - underside,
+                projection_mm=underside - tip)
+
+
 def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str | None = None,
          drop: list[dict] | None = None, keep: str | None = None, hide_enclosed: bool = True,
          tol: tuple[float, float] = (0.2, 0.5), colours: dict | None = None, default_colour=None,
@@ -182,6 +210,7 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
     drop     [{'match': regex, 'why': text}] removes parts by name; each rule must match something.
              Set workspace=True on one rule to measure a full swept solid before removal.
              workspace_origin_mm is the independently measured axis in the native horizontal plane.
+             ceiling_scara names the mount, forearm and spindle for a vertical stroke drawing.
     keep     regex: parts that are never removed by the automatic rules (a name like 'pin' that is real hardware).
     colours  {regex: rgba} for parts the maker photos show with a clear colour; default_colour for the rest.
     join_shell_colour  opt in to joining split caps and walls with identical vertices, in this RGBA.
@@ -240,7 +269,7 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
             remove(k, 'working envelope / keep-out volume (by name)')
         elif FASTENER.search(names[k]):
             remove(k, 'fastener or pin (by name)')
-    workspace = None
+    workspace = scara = None
     for r in drop or []:
         rx = re.compile(r['match'], re.I)
         hit = [k for k in parts if rx.search(names[k])]
@@ -260,6 +289,9 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
             xy = parts[hit[0]].vertices[:, plane] * 1000 - origin
             workspace = dict(name=names[hit[0]], radii_mm=[
                 *(-xy.min(axis=0)), *xy.max(axis=0), np.linalg.norm(xy, axis=1).max()])
+            scara = r.get('ceiling_scara')
+            if scara:
+                workspace['stroke_mm'] = np.ptp(parts[hit[0]].vertices[:, 'xyz'.index(up)]) * 1000
         for k in hit:
             remove(k, r['why'])
     if len(parts) > 3:  # an oversized body (an envelope drawn as a solid) next to hardware a third its size
@@ -281,6 +313,8 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
     if workspace is not None:
         extent = np.ptp(np.concatenate([m.vertices for m in parts.values()]), axis=0)
         workspace['hardware_mm'] = extent[[0, 2, 1] if up == 'y' else [0, 1, 2]] * 1000
+        if scara:
+            workspace.update(_ceiling_scara(parts, names, scara, up))
     notes.append(f'kept {len(parts)} of {total} parts')
 
     cx = [(re.compile(rx, re.I), np.asarray(c, float)) for rx, c in (colours or {}).items()]

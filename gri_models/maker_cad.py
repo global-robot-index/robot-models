@@ -347,9 +347,13 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
             now *= {'cm': 10, 'm': 1000}.get(str(spec['spec']).rsplit('_', 1)[-1], 1)
         if now is not None and abs(now - fig) > 1e-6 * max(fig, 1):
             return False, f"catalog figure {fig:g} mm differs from the live database {spec['spec']} = {now:g}"
-    if spec.get('measure') == 'cad_workspace':
+    if spec.get('measure') in ('cad_workspace', 'ceiling_scara'):
         if spec.get('spec') != 'reach_mm' or now is None:
             return False, 'workspace needs a live reach in mm'
+        if spec['measure'] == 'ceiling_scara' and (
+                live_text(slug, 'mounting') != 'ceiling' or live_text(slug, 'arm_type') != 'SCARA'
+                or live(slug, 'dof') != 4):
+            return False, 'expected a verified four-axis ceiling-mounted SCARA'
         return _workspace_check(m, spec, fig, workspace)
     if spec.get('measure') == 'cad_axes':
         return _cad_axes_check(m, spec, fig)
@@ -381,7 +385,31 @@ def _workspace_check(m: dict, spec: dict, fig: float, workspace: dict | None) ->
     built = np.asarray(m['size_m']) * 1000
     if not (np.isfinite(fig) and fig > 0 and radii.shape == (5,) and np.isfinite(radii).all()):
         return False, 'invalid workspace measurements'
-    if not (np.allclose(built, workspace['hardware_mm'], rtol=0, atol=.501) and .6 <= built.max() / fig <= 2.2):
+    hardware = np.asarray(workspace['hardware_mm'])
+    span = built.max()
+    if spec['measure'] == 'ceiling_scara':
+        # Reach is horizontal. The upper drive and flexible cable ends sit ABOVE
+        # the ceiling. Check the installed arm below that plane, but also compare
+        # every dimension of the complete build, cables included, with the STEP.
+        dims = ('stroke_mm', 'housing_mm', 'projection_mm')
+        actual = np.array([workspace.get(k, np.nan) for k in dims])
+        drawing = np.array([spec.get(k, np.nan) for k in dims])
+        plan = np.asarray(spec.get('plan_mm', []))
+        links = np.asarray(spec.get('dims_mm', []))
+        if not (links.shape == (2,) and (links > 0).all() and abs(links.sum() - fig) <= .001 * fig
+                and plan.shape == (2,) and (plan > 0).all()
+                and np.allclose(np.sort(hardware[:2]), np.sort(plan), rtol=0, atol=.501)
+                and np.isfinite(drawing).all() and (drawing > 0).all()
+                and np.all(np.abs(actual - drawing) <= .001 * drawing)):
+            return False, 'SCARA links, plan, stroke, lower housing or spindle projection differ from the drawing'
+        drop = workspace.get('drop_mm', np.nan)
+        if not actual[1] + actual[2] < drop < hardware[2]:
+            return False, 'SCARA mounting plane does not separate the arm and the top drive'
+        span = max(*hardware[:2], drop)
+        # A quarter-turn of the complete assembly swaps width and depth.
+        hardware = np.r_[np.sort(hardware[:2]), hardware[2]]
+        built = np.r_[np.sort(built[:2]), built[2]]
+    if not (np.allclose(built, hardware, rtol=0, atol=.501) and .6 <= span / fig <= 2.2):
         return False, 'assembled hardware dimensions differ from the original STEP or expected arm scale'
     ok = bool(np.all(np.abs(radii - fig) <= .001 * fig))
     return ok, (f"STEP {workspace['name']} radii {radii.min():.2f}–{radii.max():.2f} mm vs maker reach "
