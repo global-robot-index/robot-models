@@ -1,0 +1,198 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "4a0325c09255",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2eb40b85ffeNSZsU4fEPyLbBH",
+ "started": "2027-01-01T12:49:05Z",
+ "seconds": 70,
+ "tools_used": [
+  "read",
+  "glob",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "glob",
+   "target": "**/*",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_description/urdf/jethexa.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_controller/jethexa_controller/src/jethexa_controller/build_in_pose.py",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.hiwonder.com/products/jethexa",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.hiwonder.com/products/jethexa)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.hiwonder.com/products/jethexa-2027",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.hiwonder.com/products/jethexa-2027)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/docs/1_Basic_Lesson.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/JetHexa/tree/a5f6dea5f4d0/jethexa_description/urdf",
+   "ok": false,
+   "note": "Request timed out"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/JetHexa/blob/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/LICENSE",
+   "ok": false,
+   "note": "Request timed out"
+  },
+  {
+   "tool": "read",
+   "target": "sources/geometry.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/complete-git-tree.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/README.md.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_description/urdf/jethexa_description.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_description/package.xml",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned Xacro names the robot jethexa; the maker’s Jetson Nano ROS 1 manual describes JetHexa as a hexapod based on ROS and Jetson Nano. The listing explicitly includes that configuration."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source description references g4.stl and dabai.stl. The maker’s kit image identifies the Advanced kit as including LiDAR and a depth camera; refs/02-maker.jpg identifies the G4 configuration."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root MIT licence, and its description Xacro references meshes within jethexa_description. The supplied repository inventory shows no separate licence in that description directory; package.xml says TODO rather than imposing a different licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence expressly permits use, modification, publication, distribution and sale, subject to retaining its copyright and permission notices. The supplied facts state that the source licence is shipped in the package. The README mentions educational and research availability but does not expressly prohibit commercial use."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The reported native stance bounds are approximately 368 × 424 × 233 mm, but the listing’s 430 × 400 × 226 mm figures are attributed to the 2027 kit rather than this Nano configuration. The maker’s product pages returned HTTP 429, so a comparable specification for this kit was not verified."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source defines three revolute joints for each of six legs; the repository README describes 18 leg DoF. Two additional head frames in the Xacro have no visual geometry and the sensors are body-fixed. The viewer’s static exterior and 18 physical leg joints are disclosed."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source contains the body, six three-link legs, LiDAR and depth-camera visuals reflected in the component groups. The disclosed static exterior, simplified details and visual-only explode note do not claim a disassembly or undocumented internals. The pinned pose targets agree with the foot positions reported in sources/geometry.json."
+   }
+  },
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "A directly comparable manufacturer dimension specification for the represented Jetson Nano Advanced configuration could not be verified.",
+    "where": "Listing dimensions and model limitations",
+    "fix_hint": "Obtain and cite a dimension specification for this configuration and its stated pose; continue distinguishing the 2027 dimensions."
+   }
+  ],
+  "sources_checked": [
+   "facts.json",
+   "sources/README.md.txt",
+   "sources/complete-git-tree.txt",
+   "sources/geometry.json",
+   "sheet.png",
+   "refs/03-maker.jpg",
+   "https://github.com/Hiwonder/JetHexa/tree/a5f6dea5f4d0/jethexa_description/urdf (timed out)",
+   "https://github.com/Hiwonder/JetHexa/blob/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/LICENSE (timed out)",
+   "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/LICENSE",
+   "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_description/urdf/jethexa.urdf.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_description/urdf/jethexa_description.urdf.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_description/package.xml",
+   "https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_controller/jethexa_controller/src/jethexa_controller/build_in_pose.py",
+   "https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/docs/1_Basic_Lesson.html",
+   "https://www.hiwonder.com/products/jethexa (HTTP 429)",
+   "https://www.hiwonder.com/products/jethexa-2027 (HTTP 429)"
+  ],
+  "summary": "The asset matches the disclosed JetHexa Nano Advanced configuration and its MIT-licensed source, although a directly comparable maker dimension specification remains unverified."
+ },
+ "raw": "g4.stl and dabai.stl. The maker’s kit image identifies the Advanced kit as including LiDAR and a depth camera; refs/02-maker.jpg identifies the G4 configuration.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository has a root MIT licence, and its description Xacro references meshes within jethexa_description. The supplied repository inventory shows no separate licence in that description directory; package.xml says TODO rather than imposing a different licence.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned MIT licence expressly permits use, modification, publication, distribution and sale, subject to retaining its copyright and permission notices. The supplied facts state that the source licence is shipped in the package. The README mentions educational and research availability but does not expressly prohibit commercial use.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The reported native stance bounds are approximately 368 × 424 × 233 mm, but the listing’s 430 × 400 × 226 mm figures are attributed to the 2027 kit rather than this Nano configuration. The maker’s product pages returned HTTP 429, so a comparable specification for this kit was not verified.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source defines three revolute joints for each of six legs; the repository README describes 18 leg DoF. Two additional head frames in the Xacro have no visual geometry and the sensors are body-fixed. The viewer’s static exterior and 18 physical leg joints are disclosed.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The source contains the body, six three-link legs, LiDAR and depth-camera visuals reflected in the component groups. The disclosed static exterior, simplified details and visual-only explode note do not claim a disassembly or undocumented internals. The pinned pose targets agree with the foot positions reported in sources/geometry.json.\"\n    }\n  },\n  \"defects\": [\n    {\n      \"severity\": \"minor\",\n      \"issue\": \"A directly comparable manufacturer dimension specification for the represented Jetson Nano Advanced configuration could not be verified.\",\n      \"where\": \"Listing dimensions and model limitations\",\n      \"fix_hint\": \"Obtain and cite a dimension specification for this configuration and its stated pose; continue distinguishing the 2027 dimensions.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"sources/README.md.txt\",\n    \"sources/complete-git-tree.txt\",\n    \"sources/geometry.json\",\n    \"sheet.png\",\n    \"refs/03-maker.jpg\",\n    \"https://github.com/Hiwonder/JetHexa/tree/a5f6dea5f4d0/jethexa_description/urdf (timed out)\",\n    \"https://github.com/Hiwonder/JetHexa/blob/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/LICENSE (timed out)\",\n    \"https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/LICENSE\",\n    \"https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_description/urdf/jethexa.urdf.xacro\",\n    \"https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_description/urdf/jethexa_description.urdf.xacro\",\n    \"https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_description/package.xml\",\n    \"https://raw.githubusercontent.com/Hiwonder/JetHexa/a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0/jethexa_controller/jethexa_controller/src/jethexa_controller/build_in_pose.py\",\n    \"https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/docs/1_Basic_Lesson.html\",\n    \"https://www.hiwonder.com/products/jethexa (HTTP 429)\",\n    \"https://www.hiwonder.com/products/jethexa-2027 (HTTP 429)\"\n  ],\n  \"summary\": \"The asset matches the disclosed JetHexa Nano Advanced configuration and its MIT-licensed source, although a directly comparable maker dimension specification remains unverified.\"\n}",
+ "sandbox": true,
+ "listing_sha": "0a0aca422e76",
+ "evidence_basis": "88e2eb9b080f"
+}

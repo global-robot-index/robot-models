@@ -4213,6 +4213,65 @@ CATALOG.append(dict(
            '相机与充电配置可选，图中不含机械臂或独立相机模块。配色、灯带、按键和接口已简化，仿真质量参数与实机不同。')],
 ))
 
+CATALOG.append(dict(
+    gri='hiwonder-jethexa', cat='education', variant='JetHexa Advanced – Jetson Nano (ROS 1), G4 LiDAR and depth camera',
+    src='git:https://github.com/Hiwonder/JetHexa@a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0:'
+        'jethexa_description/urdf/jethexa.urdf.xacro',
+    author='Hiwonder', origin='maker', source_label='Hiwonder JetHexa – jetson_nano',
+    license='MIT', license_file='LICENSE',
+    # Solve the six foot frame positions of DEFAULT_POSE_M for the maker's
+    # actual joint centres (the two middle hips differ by a few microns).
+    opts=dict(motion=r'(?!)', yaw_deg=-62,
+              cfg={f'{joint}_joint_{side}': q for side, angles in {
+                  'RR': (.171201423, .370428712, -.414642063),
+                  'RM': (0.0, .371446208, -.432914166),
+                  'RF': (-.171201423, .370428712, -.414642063),
+                  'LR': (-.171201423, .370428712, -.414642063),
+                  'LM': (0.0, .371444427, -.432872126),
+                  'LF': (.171201423, .370428712, -.414642063),
+              }.items() for joint, q in zip(('coxa', 'femur', 'tibia'), angles)},
+              parts={r'body_link': 'body', r'coxa|femur|tibia': 'leg', r'camera|lidar': 'sensor'}),
+    ref_images=[
+        dict(page='https://www.hiwonder.com/products/jethexa',
+             url='https://www.hiwonder.com/cdn/shop/files/JetHexa_G4_dfb14f27-48cd-4e09-a216-df29582935a2.jpg?v=1704765851',
+             note='JetHexa Advanced with EAI G4 LiDAR. The handheld controller, power supply and other separate kit items are not attached.'),
+        dict(page='https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/docs/1_Basic_Lesson.html',
+             url='https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/assets/image2.CH-mdKNV.webp',
+             note='Jetson Nano ROS 1 manual: the Advanced Kit below has a depth camera and LiDAR; the Standard Kit above does not.'),
+        dict(page='https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/docs/1_Basic_Lesson.html',
+             url='https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/assets/image2.DN6GAVeX.webp',
+             note='Physical Advanced Kit: head, antenna pair, servos and legs at rest. The manual contrasts two orientations.'),
+    ],
+    claims=[
+        'The maker README identifies Jetson Nano and links the JetHexa product. The JetsonNanoRos1 manual shows the two kits. '
+        'Only jethexa_description assets are rendered. The root MIT licence names Hiwonder; the package.xml licence field is a TODO '
+        'placeholder. The separate third_party drivers are not used. The Advanced assembly references g4.stl and dabai.stl.',
+        'In jethexa_controller/jethexa_controller/src/jethexa_controller/build_in_pose.py, DEFAULT_POSE_M gives foot positions '
+        'in mm relative to the body: (±163.6, ±150.805, −95) and (0, ±193.535, −95). These are six specific targets, '
+        'not the other example posture from the motion lessons. Check the original build_in_pose.py, the Xacro and measured '
+        'joint frames in sources/. Segment offsets 45.05032, 77.03, 123 mm, three controlled joints per leg. '
+        'Two unused pan/tilt frames have no geometry. The depth camera and laser are fixed to the body. '
+        'The six targets define the pose independently of the gallery. The native, unrotated exterior in this stance '
+        'measures 368.39 × 424.12 × 232.54 mm. The GLB is yawed for display; see the per-link final mesh checks '
+        'and the unrotated extents in sources/geometry.json. Neither box is a manufacturer size specification.',
+        'The GRI entry includes Jetson Nano with ROS Melodic. Its 430 × 400 × 226 mm and newer camera specifications '
+        'come from the 2027 Orin series, not measurements of this configuration. No scaling to that box.'],
+    photo_resolution=[dict(part=part, kind='c', note='Original Hiwonder simulation: simplified sensor covers and optics, '
+                           'electronics, display, leg and joint details. No loose cables, decals or external kit accessories.')
+                      for part in ('Camera', 'LiDAR', 'Lens', 'Servo', 'Wiring', 'Cables', 'Display', 'Labels', 'Ports',
+                                   'Legs', 'Fasteners', 'Depth camera', 'Side connector', 'Electronics')],
+    limits=[dict(
+        en='Static exterior of the Jetson Nano ROS 1 Advanced kit with G4 LiDAR and a depth camera. '
+           'The real robot has 18 leg joints (three per leg); the viewer holds them in the maker’s middle stance. '
+           'The listed 430 × 400 × 226 mm and COIN-D6 or RPLIDAR C1 options refer to the 2027 kit. '
+           'Leg spread and height vary with stance. Sensor covers, servos and fasteners are simplified. '
+           'Individual camera lenses, the side connector bank, wiring, display content and loose accessories are omitted.',
+        zh='这是 Jetson Nano ROS 1 高级版的静态外观，配 G4 激光雷达和深度相机。'
+           '实机六条腿共 18 个关节（每腿 3 个），模型固定在厂家设定的中位站姿，不演示关节运动。'
+           '参数表中的 430 × 400 × 226 毫米和 COIN-D6 或 RPLIDAR C1 选项对应 2027 款。'
+           '展开范围和高度随站姿变化。传感器外壳、舵机和紧固件已简化，未显示独立镜头、侧面接口组、线缆、屏幕内容和独立配件。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

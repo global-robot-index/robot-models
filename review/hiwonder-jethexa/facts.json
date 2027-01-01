@@ -1,0 +1,459 @@
+{
+ "key": "hiwonder-jethexa",
+ "model_version": "4a0325c09255",
+ "gri_listing": {
+  "slug": "hiwonder-jethexa",
+  "name": "JetHexa",
+  "maker": "Hiwonder",
+  "maker_website": "https://www.hiwonder.com",
+  "family": null,
+  "category": "education",
+  "category_labels": {
+   "name_en": "Education & toy robots",
+   "name_zh": "教育与娱乐机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/hiwonder-jethexa",
+  "photo_source_page": "https://www.hiwonder.com/products/jethexa"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "SLAM mapping and navigation, autonomous patrol, line following",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa"
+  },
+  {
+   "field_key": "battery",
+   "value_text": "11.1 V 3500 mAh 5C LiPo",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa"
+  },
+  {
+   "field_key": "camera",
+   "value_text": "Aurora930 Pro depth camera",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa-2027"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "USB, WiFi, Ethernet (depending on version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "Jetson Nano (ROS Melodic version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "430 × 400 × 226 mm",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa-2027"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 18,
+   "unit": "DoF",
+   "value_text": "18 DoF",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa-2027"
+  },
+  {
+   "field_key": "edu_type",
+   "value_text": "ROS hexapod robot kit",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa"
+  },
+  {
+   "field_key": "material",
+   "value_text": "all-metal aluminum alloy frame, anodized finish",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa-2027"
+  },
+  {
+   "field_key": "programming",
+   "value_text": "Python, C, C++ (depending on version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa"
+  },
+  {
+   "field_key": "runtime_h",
+   "value_num": 1,
+   "unit": "h",
+   "value_text": "60 min",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "depth camera, COIN-D6 LiDAR or RPLIDAR C1 (depending on version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa-2027"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ROS Melodic or ROS2 Humble, iOS / Android app, PC software (depending on version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 2.49,
+   "value_max": 2.71,
+   "unit": "kg",
+   "value_text": "2.49 to 2.71 kg (depending on version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/jethexa-2027"
+  }
+ ],
+ "asset": {
+  "variant_label": "JetHexa Advanced – Jetson Nano (ROS 1), G4 LiDAR and depth camera",
+  "options_shown": [],
+  "source_repository": "https://github.com/Hiwonder/JetHexa",
+  "commit": "a5f6dea5f4d06ef2b0fabeef4f53c41a273b83c0",
+  "file_in_repository": "jethexa_description/urdf/jethexa.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/Hiwonder/JetHexa/tree/a5f6dea5f4d0/jethexa_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "jethexa.urdf.xacro",
+   "name_attr": "jethexa",
+   "links": [
+    "base_link",
+    "body_link",
+    "lidar_visual_link",
+    "depth_camera_link",
+    "head_pan_link",
+    "head_tilt_link",
+    "leg_center_RR",
+    "coxa_RR",
+    "femur_RR",
+    "tibia_RR",
+    "end_RR",
+    "leg_center_RM",
+    "coxa_RM",
+    "femur_RM",
+    "tibia_RM",
+    "end_RM",
+    "leg_center_RF",
+    "coxa_RF",
+    "femur_RF",
+    "tibia_RF",
+    "end_RF",
+    "leg_center_LR",
+    "coxa_LR",
+    "femur_LR",
+    "tibia_LR",
+    "end_LR",
+    "leg_center_LM",
+    "coxa_LM",
+    "femur_LM",
+    "tibia_LM",
+    "end_LM",
+    "leg_center_LF",
+    "coxa_LF",
+    "femur_LF",
+    "tibia_LF",
+    "end_LF"
+   ],
+   "joints": [
+    "base_joint (fixed)",
+    "lidar_joint (fixed)",
+    "depth_camera_joint (fixed)",
+    "head_pan_joint (revolute)",
+    "head_tilt_joint (revolute)",
+    "leg_center_joint_RR (fixed)",
+    "coxa_joint_RR (revolute)",
+    "femur_joint_RR (revolute)",
+    "tibia_joint_RR (revolute)",
+    "end_jointRR (fixed)",
+    "leg_center_joint_RM (fixed)",
+    "coxa_joint_RM (revolute)",
+    "femur_joint_RM (revolute)",
+    "tibia_joint_RM (revolute)",
+    "end_jointRM (fixed)",
+    "leg_center_joint_RF (fixed)",
+    "coxa_joint_RF (revolute)",
+    "femur_joint_RF (revolute)",
+    "tibia_joint_RF (revolute)",
+    "end_jointRF (fixed)",
+    "leg_center_joint_LR (fixed)",
+    "coxa_joint_LR (revolute)",
+    "femur_joint_LR (revolute)",
+    "tibia_joint_LR (revolute)",
+    "end_jointLR (fixed)",
+    "leg_center_joint_LM (fixed)",
+    "coxa_joint_LM (revolute)",
+    "femur_joint_LM (revolute)",
+    "tibia_joint_LM (revolute)",
+    "end_jointLM (fixed)",
+    "leg_center_joint_LF (fixed)",
+    "coxa_joint_LF (revolute)",
+    "femur_joint_LF (revolute)",
+    "tibia_joint_LF (revolute)",
+    "end_jointLF (fixed)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "motion: 20 joints are excluded from animation by the package motion filter, which animates only the joints it matches (head_pan_joint, head_tilt_joint, coxa_joint_RR, femur_joint_RR, tibia_joint_RR, coxa_joint_RM, ...)"
+  ],
+  "claims_to_verify": [
+   "The maker README identifies Jetson Nano and links the JetHexa product. The JetsonNanoRos1 manual shows the two kits. Only jethexa_description assets are rendered. The root MIT licence names Hiwonder; the package.xml licence field is a TODO placeholder. The separate third_party drivers are not used. The Advanced assembly references g4.stl and dabai.stl.",
+   "In jethexa_controller/jethexa_controller/src/jethexa_controller/build_in_pose.py, DEFAULT_POSE_M gives foot positions in mm relative to the body: (±163.6, ±150.805, −95) and (0, ±193.535, −95). These are six specific targets, not the other example posture from the motion lessons. Check the original build_in_pose.py, the Xacro and measured joint frames in sources/. Segment offsets 45.05032, 77.03, 123 mm, three controlled joints per leg. Two unused pan/tilt frames have no geometry. The depth camera and laser are fixed to the body. The six targets define the pose independently of the gallery. The native, unrotated exterior in this stance measures 368.39 × 424.12 × 232.54 mm. The GLB is yawed for display; see the per-link final mesh checks and the unrotated extents in sources/geometry.json. Neither box is a manufacturer size specification.",
+   "The GRI entry includes Jetson Nano with ROS Melodic. Its 430 × 400 × 226 mm and newer camera specifications come from the 2027 Orin series, not measurements of this configuration. No scaling to that box."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 Hiwonder\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "body",
+    "components": 1
+   },
+   {
+    "part": "sensor",
+    "components": 2
+   },
+   {
+    "part": "leg",
+    "components": 18
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Static exterior of the Jetson Nano ROS 1 Advanced kit with G4 LiDAR and a depth camera. The real robot has 18 leg joints (three per leg); the viewer holds them in the maker’s middle stance. The listed 430 × 400 × 226 mm and COIN-D6 or RPLIDAR C1 options refer to the 2027 kit. Leg spread and height vary with stance. Sensor covers, servos and fasteners are simplified. Individual camera lenses, the side connector bank, wiring, display content and loose accessories are omitted."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/hiwonder-jethexa-3efb50ad22ce56aa4719b7910248e9fc38ff71340e8ee4fa5761e6894fea18ad.png",
+   "page": "https://www.hiwonder.com/products/jethexa",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.hiwonder.com/cdn/shop/files/JetHexa_G4_dfb14f27-48cd-4e09-a216-df29582935a2.jpg?v=1704765851",
+   "page": "https://www.hiwonder.com/products/jethexa",
+   "note": "JetHexa Advanced with EAI G4 LiDAR. The handheld controller, power supply and other separate kit items are not attached."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/assets/image2.CH-mdKNV.webp",
+   "page": "https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/docs/1_Basic_Lesson.html",
+   "note": "Jetson Nano ROS 1 manual: the Advanced Kit below has a depth camera and LiDAR; the Standard Kit above does not."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/assets/image2.DN6GAVeX.webp",
+   "page": "https://docs.hiwonder.com/projects/JetHexa/en/JetsonNanoRos1/docs/1_Basic_Lesson.html",
+   "note": "Physical Advanced Kit: head, antenna pair, servos and legs at rest. The manual contrasts two orientations."
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/1_2f4071e4-ebeb-4dc5-a066-75e0ce75a0f2.jpg?v=1789435504",
+   "page": "https://www.hiwonder.com/products/jethexa-2027",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/06-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/6_5bd2d28f-1fac-4638-860d-145194c03790.jpg?v=1789435504",
+   "page": "https://www.hiwonder.com/products/jethexa-2027",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.233,
+  "overall_extent_m": [
+   0.456,
+   0.47
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 21,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "21 nodes in GLB, 21 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "518 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "motion: 20 joints are excluded from animation by the package motion filter, which animates only the joints it matches (head_pan_joint, head_tilt_joint, coxa_joint_RR, femur_joint_RR, tibia_joint_RR, coxa_joint_RM, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.233 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "531324 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "21 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.456 x 0.233 x 0.470 m vs manifest h 0.233"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "101414 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "21 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "21/21 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.42 m from centre (size 0.47 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "2.7 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 101414,
+   "verts": 45968,
+   "meshes": 21,
+   "bytes": 531324,
+   "size": [
+    0.45550018548965454,
+    0.2325359731912613,
+    0.4697158932685852
+   ],
+   "minY": -0.010365009235854799,
+   "gpuMB": 2.7
+  }
+ }
+}

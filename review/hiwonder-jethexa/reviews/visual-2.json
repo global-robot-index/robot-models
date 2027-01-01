@@ -1,0 +1,178 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "4a0325c09255",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2eb46876ffeDm5FNoXhwte6KI",
+ "started": "2027-01-01T12:48:41Z",
+ "seconds": 23,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "./renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "./renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "./refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "./renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The six-legged chassis, green leg covers, black upper links, cylindrical LiDAR and front depth camera match the Advanced robot in refs/01-photo.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "Body, sensors and three-part legs have plausible relative proportions compared with refs/01-photo.jpg; stance differs."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "Six legs are visible in the assembled perspective and parts views."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "Major exterior assemblies are present. Camera lenses and the side connector bank are omitted, as disclosed to visitors."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In front.png and perspective.png, the legs and sensor housings appear attached in plausible positions."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe repeated holes, spikes or shredded surfaces are apparent in the inspected views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The green, black and silver exterior is consistent with the reference, allowing for simplified shading."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In parts.png, body is blue, legs orange and the two main sensors green; these labels fit the visible components."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "In exploded-perspective.png, sensor and leg pieces separate around the central chassis and remain recognisable."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "No obvious added internal hardware or decorative machinery appears in the inspected renders."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Body and chassis",
+    "same_shape": "yes",
+    "note": "Layered chassis and sloping front panel broadly match refs/01-photo.jpg."
+   },
+   {
+    "part": "Hip links",
+    "same_shape": "yes",
+    "note": "Green pivoting brackets connect the legs to the chassis in both the perspective render and photo."
+   },
+   {
+    "part": "Upper leg links",
+    "same_shape": "yes",
+    "note": "Black angled links and open bracket shapes broadly match the photo, with simplified servo details."
+   },
+   {
+    "part": "Lower legs and covers",
+    "same_shape": "yes",
+    "note": "Long green slotted covers have the same general shape and chevron detail as the photo."
+   },
+   {
+    "part": "Feet",
+    "same_shape": "yes",
+    "note": "Small rounded ends are present beneath the leg covers, though their detail and colouring are simplified."
+   },
+   {
+    "part": "LiDAR housing",
+    "same_shape": "yes",
+    "note": "A two-tier cylindrical sensor sits on top as in the Advanced reference; surface detail is simplified."
+   },
+   {
+    "part": "Depth camera and lenses",
+    "same_shape": "no",
+    "note": "The elongated housing matches, but its face is blank in perspective.png whereas refs/01-photo.jpg shows individual lenses; this omission is disclosed."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "no",
+    "note": "The visible side connector bank in refs/01-photo.jpg is absent from perspective.png; the omission is disclosed."
+   },
+   {
+    "part": "Antennae",
+    "same_shape": "yes",
+    "note": "Two upright antennae appear on the body in both perspective.png and the reference."
+   },
+   {
+    "part": "Arms and grippers",
+    "same_shape": "not_visible",
+    "note": "No separate arms or grippers are shown on the reference robot."
+   },
+   {
+    "part": "Wheels or tracks",
+    "same_shape": "not_visible",
+    "note": "The reference shows a walking robot without wheels or tracks."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The camera face lacks the individual lenses visible in the reference.",
+    "where": "renders/perspective.png; refs/01-photo.jpg",
+    "fix_hint": "Retain the existing disclosure or add the lens details if a more detailed source becomes available."
+   },
+   {
+    "severity": "minor",
+    "issue": "The side connector bank visible on the real robot is omitted.",
+    "where": "renders/perspective.png; refs/01-photo.jpg",
+    "fix_hint": "Retain the existing disclosure or add the connector bank if a more detailed source becomes available."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model recognisably depicts the JetHexa Advanced, with the observed camera and connector omissions disclosed to visitors."
+ },
+ "raw": "dict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The six-legged chassis, green leg covers, black upper links, cylindrical LiDAR and front depth camera match the Advanced robot in refs/01-photo.jpg.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"Body, sensors and three-part legs have plausible relative proportions compared with refs/01-photo.jpg; stance differs.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"Six legs are visible in the assembled perspective and parts views.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"Major exterior assemblies are present. Camera lenses and the side connector bank are omitted, as disclosed to visitors.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In front.png and perspective.png, the legs and sensor housings appear attached in plausible positions.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe repeated holes, spikes or shredded surfaces are apparent in the inspected views.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The green, black and silver exterior is consistent with the reference, allowing for simplified shading.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In parts.png, body is blue, legs orange and the two main sensors green; these labels fit the visible components.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"In exploded-perspective.png, sensor and leg pieces separate around the central chassis and remain recognisable.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"No obvious added internal hardware or decorative machinery appears in the inspected renders.\"}},\"parts_check\":[{\"part\":\"Body and chassis\",\"same_shape\":\"yes\",\"note\":\"Layered chassis and sloping front panel broadly match refs/01-photo.jpg.\"},{\"part\":\"Hip links\",\"same_shape\":\"yes\",\"note\":\"Green pivoting brackets connect the legs to the chassis in both the perspective render and photo.\"},{\"part\":\"Upper leg links\",\"same_shape\":\"yes\",\"note\":\"Black angled links and open bracket shapes broadly match the photo, with simplified servo details.\"},{\"part\":\"Lower legs and covers\",\"same_shape\":\"yes\",\"note\":\"Long green slotted covers have the same general shape and chevron detail as the photo.\"},{\"part\":\"Feet\",\"same_shape\":\"yes\",\"note\":\"Small rounded ends are present beneath the leg covers, though their detail and colouring are simplified.\"},{\"part\":\"LiDAR housing\",\"same_shape\":\"yes\",\"note\":\"A two-tier cylindrical sensor sits on top as in the Advanced reference; surface detail is simplified.\"},{\"part\":\"Depth camera and lenses\",\"same_shape\":\"no\",\"note\":\"The elongated housing matches, but its face is blank in perspective.png whereas refs/01-photo.jpg shows individual lenses; this omission is disclosed.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"no\",\"note\":\"The visible side connector bank in refs/01-photo.jpg is absent from perspective.png; the omission is disclosed.\"},{\"part\":\"Antennae\",\"same_shape\":\"yes\",\"note\":\"Two upright antennae appear on the body in both perspective.png and the reference.\"},{\"part\":\"Arms and grippers\",\"same_shape\":\"not_visible\",\"note\":\"No separate arms or grippers are shown on the reference robot.\"},{\"part\":\"Wheels or tracks\",\"same_shape\":\"not_visible\",\"note\":\"The reference shows a walking robot without wheels or tracks.\"}],\"defects\":[{\"severity\":\"minor\",\"issue\":\"The camera face lacks the individual lenses visible in the reference.\",\"where\":\"renders/perspective.png; refs/01-photo.jpg\",\"fix_hint\":\"Retain the existing disclosure or add the lens details if a more detailed source becomes available.\"},{\"severity\":\"minor\",\"issue\":\"The side connector bank visible on the real robot is omitted.\",\"where\":\"renders/perspective.png; refs/01-photo.jpg\",\"fix_hint\":\"Retain the existing disclosure or add the connector bank if a more detailed source becomes available.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\"],\"summary\":\"The model recognisably depicts the JetHexa Advanced, with the observed camera and connector omissions disclosed to visitors.\"}",
+ "sandbox": true,
+ "listing_sha": "0a0aca422e76",
+ "evidence_basis": "88e2eb9b080f"
+}
