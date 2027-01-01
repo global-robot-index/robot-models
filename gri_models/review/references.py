@@ -35,7 +35,7 @@ from PIL import Image
 from ..sources.gri_db import rest
 
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) GRI-review/1'
-SKIP = re.compile(r'logo|icon|login-menu|favicon|sprite|avatar|flag|qrcode|qr-code|wechat|weixin|badge|placeholder|pixel|/collect|fmt=gif|\.svg|\.gif', re.I)
+SKIP = re.compile(r'logo|icon|login-menu|navigation[-_]bar|favicon|sprite|avatar|flag|qrcode|qr-code|wechat|weixin|badge|placeholder|pixel|/collect|fmt=gif|\.svg|\.gif', re.I)
 MAX_SIDE = 1000
 MAX_PDF_BYTES = 50 * 1024 * 1024
 MAX_PDF_PAGES = 2000

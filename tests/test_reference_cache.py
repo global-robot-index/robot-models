@@ -53,6 +53,12 @@ def test_explicit_reference_excludes_unlabelled_product_index_fallback(monkeypat
     assert [r['image_url'] for r in result] == [URL, matched]
 
 
+def test_family_navigation_does_not_identify_a_variant(monkeypatch):
+    page = 'https://maker.example/products/piper'
+    fetch(monkeypatch, b'<img src="/piper_navigation_bar.jpg?width=1200"><img src="/piper-x.jpg">')
+    assert refs.page_images(page, refs.tokens('PiPER X')) == [(2, 'https://maker.example/piper-x.jpg')]
+
+
 def test_reach_digits_in_media_ids_are_not_model_references(monkeypatch):
     page = 'https://maker.example/products'
     fetch(monkeypatch, b'<img src="/20261231/1798700363_607708.JPG">'
