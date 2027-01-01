@@ -10,7 +10,9 @@ import json
 import re
 import shutil
 import sys
+import tempfile
 import time
+from dataclasses import replace
 from pathlib import Path
 
 import numpy as np
@@ -132,6 +134,21 @@ def load_ir(res, opts):
                          omit_visual_markers=opts.get('omit_visual_markers'))
     if res.fmt == 'xacro':
         from .importers import xacro
+        if 'xacro_mount' in opts:
+            # Some manufacturers distribute just the ROS package's data submodule.
+            # Reproduce that layout for both nested $(find) and package:// references.
+            opts = opts.copy()
+            mount = opts.pop('xacro_mount')
+            if not re.fullmatch(r'[a-zA-Z]\w*/[a-zA-Z][\w-]*', mount):
+                raise ValueError('expected Xacro mount package/subdirectory')
+            pkg, folder = mount.split('/')
+            if pkg in (res.packages or {}) or pkg in (opts.get('packages') or {}) or pkg in xacro.packages(res.repo_dir):
+                raise ValueError(f'duplicate Xacro package: {pkg}')
+            with tempfile.TemporaryDirectory(prefix='gri-ros-') as tmp:
+                (Path(tmp) / folder).symlink_to(res.repo_dir.resolve(), target_is_directory=True)
+                ir = load_ir(replace(res, packages={**(res.packages or {}), pkg: tmp}), opts)
+            ir.notes.append(f'ROS data repository mounted at {mount}')
+            return ir
         args = {**(res.xacro_args or {}), **(opts.get('xacro_args') or {})}
         # '{repo}' in an argument stands for the local clone (some xacros want absolute package paths)
         args = {k: v.replace('{repo}', str(res.repo_dir)) if isinstance(v, str) else v for k, v in args.items()}

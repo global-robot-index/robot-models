@@ -6,6 +6,7 @@ import pytest
 
 from gri_models import build
 from gri_models.importers import urdf, xacro
+from gri_models.sources.resolve import Resolved
 
 
 SPHERE = '<visual><geometry><sphere radius="0.002"/></geometry></visual>'
@@ -26,6 +27,29 @@ def source(tmp_path):
         '<joint name="descendant" type="fixed"><parent link="marker"/><child link="child"/>'
         '<origin xyz="1 0 0"/></joint></robot>')
     return path
+
+
+def test_data_submodule_resolves_nested_xacro_and_package_mesh(tmp_path, monkeypatch):
+    import trimesh
+
+    monkeypatch.setattr(build, 'ROOT', tmp_path / 'build')
+    repo = tmp_path / 'robot-files'
+    repo.mkdir()
+    trimesh.creation.box([.3, .2, .1]).export(repo / 'part.stl')
+    src = repo / 'main.xacro'
+    src.write_text('<robot xmlns:xacro="http://ros.org/wiki/xacro" name="test">'
+                   '<xacro:include filename="$(find vendor_description)/data/link.xacro"/></robot>')
+    (repo / 'link.xacro').write_text(
+        '<robot><link name="base"><visual><geometry>'
+        '<mesh filename="package://vendor_description/data/part.stl"/>'
+        '</geometry></visual></link></robot>')
+    res = Resolved(src, 'xacro', '', repo, '', '', None, '')
+    cfg = dict(xacro_mount='vendor_description/data')
+    model = build.load_ir(res, cfg)
+    assert len(model.bodies) == 1 and len(model.bodies[0].pieces) == 1
+    assert res.packages is None and cfg['xacro_mount'] == 'vendor_description/data'
+    with pytest.raises(ValueError, match='mount'):
+        build.load_ir(res, dict(xacro_mount='vendor_description/../bad'))
 
 
 def test_omission_retains_graph_pose_and_source(source):
