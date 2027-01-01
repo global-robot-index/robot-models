@@ -144,3 +144,25 @@ def test_download_limit_bounds_read_and_closes_response(monkeypatch):
     with pytest.raises(ValueError, match='download limit'):
         refs._get(URL, max_bytes=10)
     assert response.closed
+
+
+def test_linked_drawing_uses_only_the_verified_product_origin(monkeypatch, tmp_path):
+    page = 'https://maker.example/servo?lang=en'
+    image = 'https://cdn.example/servo.pdf'
+    requests = []
+
+    def respond(request, timeout):
+        requests.append((request.full_url, request.get_header('Referer')))
+        if request.full_url == page:
+            return io.BytesIO(f'<div data-text2="{image}"></div>'.encode())
+        return io.BytesIO(vector_pdf())
+
+    monkeypatch.setattr(refs._OPENER, 'open', respond)
+    config = entry(True)
+    config['ref_images'][0].update(page=page, pdf=image, linked_pdf=True)
+    record, = refs.collect(config, {}, tmp_path)
+    assert requests == [(page, None), (image, 'https://maker.example/')]
+    assert record['page'] == page and record['image_url'] == image + '#page=1'
+    with pytest.raises(ValueError, match='not linked'):
+        refs.pdf_image(image[:-1], full_page=True, linked_from=page)
+    assert requests[2:] == [(page, None)]

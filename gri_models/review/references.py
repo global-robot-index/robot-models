@@ -45,8 +45,19 @@ MAX_PDF_PAGE_POINTS = 14400
 _OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 
 
-def _get(url: str, timeout: int = 20, max_bytes: int | None = None) -> bytes:
+def _get(url: str, timeout: int = 20, max_bytes: int | None = None, *, linked_from: str = '') -> bytes:
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'en,zh;q=0.8'})
+    if linked_from:
+        # Some makers serve technical drawings only when following the product
+        # page's download button. Verify the link and send just its public origin.
+        page = urllib.parse.urlsplit(linked_from)
+        if (page.scheme != 'https' or not page.hostname or page.username is not None
+                or not url.startswith('https://')):
+            raise ValueError('expected a public HTTPS drawing and source page')
+        doc = _get(linked_from, max_bytes=4_000_000).decode('utf-8', 'replace')
+        if url not in re.findall(r'''["'](https://[^"']+)["']''', html.unescape(doc)):
+            raise ValueError('drawing is not linked by its source page')
+        req.add_unredirected_header('Referer', f'https://{page.netloc}/')
     with _OPENER.open(req, timeout=timeout) as response:
         data = response.read(max_bytes + 1) if max_bytes is not None else response.read()
     if max_bytes is not None and len(data) > max_bytes:
@@ -92,7 +103,7 @@ def _reference_ok(im: Image.Image | None, full_page: bool = False) -> bool:
 
 
 def pdf_image(url: str, page: int = 0, index: int = 0, *,
-              full_page: bool = False) -> tuple[Image.Image | None, str]:
+              full_page: bool = False, linked_from: str = '') -> tuple[Image.Image | None, str]:
     """Extract an embedded image by default, or explicitly rasterize the complete page.
 
     Page/image indices are zero-based; provenance fragments are one-based. Full-page
@@ -100,7 +111,7 @@ def pdf_image(url: str, page: int = 0, index: int = 0, *,
     """
     if type(page) is not int or page < 0:
         raise ValueError('PDF page must be a nonnegative zero-based integer')
-    data = _get(url, 120, max_bytes=MAX_PDF_BYTES)
+    data = _get(url, 120, max_bytes=MAX_PDF_BYTES, **({'linked_from': linked_from} if linked_from else {}))
     if len(data) > MAX_PDF_BYTES:
         raise ValueError('PDF exceeds download limit')
     src = _pdf_url(url, page, index, full_page)
@@ -396,7 +407,8 @@ def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dic
         try:
             if x.get('pdf'):
                 im, src = pdf_image(x['pdf'], x.get('pdf_page', 0), x.get('pdf_image', 0),
-                                    full_page=x.get('pdf_full_page') is True)
+                                    full_page=x.get('pdf_full_page') is True,
+                                    linked_from=page if x.get('linked_pdf') is True else '')
             else:
                 im, src = _image(_get(x['url'], 60)), x['url']
             if _reference_ok(im, bool(x.get('pdf')) and x.get('pdf_full_page') is True):
