@@ -3349,6 +3349,48 @@ CATALOG.append(dict(
 ))
 
 
+CATALOG.append(dict(
+    gri='eco62', cat='industrial-arm', variant='ECO62 Standard (ECO62-B) – six-axis arm',
+    src='git:https://github.com/RealManRobot/rm_models@cff49bb40f5ed0728505c03bff0e521a0dc21acd:'
+        'ECO62/robot_model/ECO62-B_robot_model.STEP',
+    author='RealMan Robotics', origin='maker', license='Apache-2.0', license_file='LICENSE',
+    declared_license=dict(spdx='Apache-2.0', holder='2024 realman-robotics', where=[
+        'https://github.com/RealManRobot/rm_models/blob/cff49bb40f5ed0728505c03bff0e521a0dc21acd/LICENSE: '
+        '"Copyright 2024 realman-robotics" and "Licensed under the Apache License, Version 2.0".']),
+    opts=dict(up='y', step=dict(keep=r'^NAUO', tol=(.05, .2)),
+              colour=[.84, .85, .87, 1],
+              part_colours={r'^NAUO(5|8|10)$': [.93, .38, .16, 1], r'^NAUO(6|12|14)$': [.23, .24, .26, 1]},
+              parts={r'^NAUO(3|16)$': 'base', r'^NAUO([4-9]|10)$': 'arm', r'^NAUO1[1-5]$': 'wrist'}),
+    ref_pages=['https://develop.realman-robotics.com/en/robot/download/model/',
+               'https://develop.realman-robotics.com/en/robot/robotParameter/ECO62OntologyParameters/'],
+    ref_images=[
+        dict(url='https://www.realman-robotics.cn/prop/products-images/机械臂/ECO系列/ECO62/ECO62-标准版/20240918-结构渲染.bip.599.png',
+             page='https://www.realman-robotics.cn/cn/products/eco62.html',
+             note='ECO62 standard version. Product sheet: 514.5 mm high and 425 mm reach.'),
+        dict(pdf='https://raw.githubusercontent.com/RealManRobot/rm_models/cff49bb40f5ed0728505c03bff0e521a0dc21acd/'
+                 'ECO62/dimension/ECO62_Full_Arm_Dimension_Specification.pdf', pdf_page=0, pdf_full_page=True,
+             page='https://github.com/RealManRobot/rm_models/tree/cff49bb40f5ed0728505c03bff0e521a0dc21acd/ECO62',
+             note='ECO62 full-arm drawing V1.0.0 with connector panel, antenna and axis dimensions.'),
+    ],
+    claims=[
+        'The maker download page links this ECO62 folder. Its only STEP is ECO62-B; the maker D-H table '
+        'explicitly identifies B as the standard end effector. This STEP is separate from the ROS package.',
+        'All 14 STEP solids retained at native scale. 513.90 mm tall vs 514.5 in the product table. '
+        'Standard six-axis D-H offsets and drawing: 70 + 148 + 136 + 71 = 425 mm work radius; '
+        'the drawing splits the middle two dimensions into 148.1 and 135.9. The last flange is transverse.',
+        'The part fields are lookup keys, not fitted equipment. ECO62 has no force_sensing specification '
+        'in the database or on either language page. No force sensor or simulated sensing is claimed.',
+    ],
+    photo_resolution=[
+        dict(part='Connector', kind='c', note='The original NAUO16 panel lacks detailed socket inserts.'),
+        dict(part='Antenna', kind='c', note='The antenna is integral to the single-colour control panel solid NAUO16.'),
+        dict(part='Covers', kind='c', note='The original NAUO8 and 10 cover solids have plain faces without the small fastener heads in the product image.'),
+    ],
+    limits=[dict(en='Fixed upright pose from RealMan’s ECO62-B drawing package. The orange covers omit the small fasteners. The connectors and antenna are simplified and shown in one colour. Cover and end cap colours are approximate.',
+                 zh='采用睿尔曼 ECO62-B 工程文件中的固定直立姿态。橙色盖板未显示小紧固件，接口和天线简化为单色。盖板和端盖的颜色为近似值。')],
+))
+
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

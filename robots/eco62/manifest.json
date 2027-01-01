@@ -1,0 +1,447 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "eco62",
+ "robot": "eco62",
+ "asset": false,
+ "options": [],
+ "category": "industrial-arm",
+ "variant": "ECO62 Standard (ECO62-B) – six-axis arm",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 14,
+  "faces": 220000,
+  "bytes": 1098008
+ },
+ "height_m": 0.514,
+ "size_m": [
+  0.162,
+  0.149,
+  0.514
+ ],
+ "faces": 220000,
+ "bytes": 1098008,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "NAUO16",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0643,
+    0.0415,
+    -0.0069
+   ],
+   "faces": 41940
+  },
+  {
+   "node": "n1",
+   "name": "NAUO15",
+   "part": "wrist",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0453,
+    0.4901,
+    -0.0154
+   ],
+   "faces": 12496
+  },
+  {
+   "node": "n2",
+   "name": "NAUO14",
+   "part": "wrist",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0486,
+    0.4943,
+    0.0548
+   ],
+   "faces": 7097
+  },
+  {
+   "node": "n3",
+   "name": "NAUO13",
+   "part": "wrist",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0494,
+    0.4703,
+    0.0401
+   ],
+   "faces": 28475
+  },
+  {
+   "node": "n4",
+   "name": "NAUO12",
+   "part": "wrist",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0486,
+    0.4192,
+    0.0497
+   ],
+   "faces": 28194
+  },
+  {
+   "node": "n5",
+   "name": "NAUO11",
+   "part": "wrist",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0488,
+    0.4221,
+    0.0347
+   ],
+   "faces": 47956
+  },
+  {
+   "node": "n6",
+   "name": "NAUO10",
+   "part": "arm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0484,
+    0.3579,
+    -0.0389
+   ],
+   "faces": 8686
+  },
+  {
+   "node": "n7",
+   "name": "NAUO9",
+   "part": "arm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0476,
+    0.3413,
+    -0.021
+   ],
+   "faces": 32794
+  },
+  {
+   "node": "n8",
+   "name": "NAUO8",
+   "part": "arm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0497,
+    0.214,
+    0.0579
+   ],
+   "faces": 8850
+  },
+  {
+   "node": "n9",
+   "name": "NAUO7",
+   "part": "arm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0499,
+    0.2268,
+    0.0221
+   ],
+   "faces": 46392
+  },
+  {
+   "node": "n10",
+   "name": "NAUO6",
+   "part": "arm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0354,
+    0.138,
+    -0.0334
+   ],
+   "faces": 33819
+  },
+  {
+   "node": "n11",
+   "name": "NAUO5",
+   "part": "arm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0091,
+    0.151,
+    -0.0214
+   ],
+   "faces": 36405
+  },
+  {
+   "node": "n12",
+   "name": "NAUO4",
+   "part": "arm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0142,
+    0.1334,
+    -0.0227
+   ],
+   "faces": 69504
+  },
+  {
+   "node": "n13",
+   "name": "NAUO3",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0211,
+    0.0366,
+    -0.0194
+   ],
+   "faces": 19818
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0",
+    "n13"
+   ],
+   "anchor": [
+    0.0211,
+    0.0366,
+    -0.0194
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5"
+   ],
+   "anchor": [
+    -0.0494,
+    0.4703,
+    0.0401
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12"
+   ],
+   "anchor": [
+    -0.0499,
+    0.2268,
+    0.0221
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "RealManRobot/rm_models / robot_model",
+ "source_url": "https://github.com/RealManRobot/rm_models/tree/cff49bb40f5e/ECO62/robot_model",
+ "license": "Apache-2.0: Copyright 2024 realman-robotics",
+ "provenance": {
+  "repository": "https://github.com/RealManRobot/rm_models",
+  "commit": "cff49bb40f5ed0728505c03bff0e521a0dc21acd",
+  "file": "ECO62/robot_model/ECO62-B_robot_model.STEP",
+  "format": "step",
+  "author": "RealMan Robotics",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T07:57:48Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "source: STEP ECO62-B_robot_model.STEP, tessellated with Open CASCADE (linear tolerance 0.05 mm-scale units, angular 0.2 rad)",
+   "kept 14 of 14 parts",
+   "colours: source colours replaced by one neutral finish [0.84, 0.85, 0.87, 1]",
+   "colours: one main colour per part as shown in the maker's photo for NAUO14, NAUO12, NAUO10, NAUO8, NAUO6, NAUO5"
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Copyright 2024 realman-robotics"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Fixed upright pose from RealMan’s ECO62-B drawing package. The orange covers omit the small fasteners. The connectors and antenna are simplified and shown in one colour. Cover and end cap colours are approximate.",
+   "zh": "采用睿尔曼 ECO62-B 工程文件中的固定直立姿态。橙色盖板未显示小紧固件，接口和天线简化为单色。盖板和端盖的颜色为近似值。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Connector",
+   "kind": "c",
+   "note": "The original NAUO16 panel lacks detailed socket inserts."
+  },
+  {
+   "part": "Antenna",
+   "kind": "c",
+   "note": "The antenna is integral to the single-colour control panel solid NAUO16."
+  },
+  {
+   "part": "Covers",
+   "kind": "c",
+   "note": "The original NAUO8 and 10 cover solids have plain faces without the small fastener heads in the product image."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "14 nodes in GLB, 14 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1072 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "source: STEP ECO62-B_robot_model.STEP, tessellated with Open CASCADE (linear tolerance 0.05 mm-scale units, angular 0.2 rad); kept 14 of 14 parts; colours: source colours replaced by one neutral finish [0.84, 0.85, 0.87, 1]"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.514 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

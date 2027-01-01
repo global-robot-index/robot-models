@@ -1,0 +1,44 @@
+[
+ {
+  "file": "refs/01-photo.jpg",
+  "kind": "photo",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/eco62-fb8caa7902ea9c990a52c60b5006ea181d35dbe45fbcdaa4c4afccd87f4dc7e2.png",
+  "page": "https://www.realman-robotics.cn/cn/products/eco62.html",
+  "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+ },
+ {
+  "file": "refs/02-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://raw.githubusercontent.com/RealManRobot/rm_models/cff49bb40f5ed0728505c03bff0e521a0dc21acd/ECO62/dimension/ECO62_Full_Arm_Dimension_Specification.pdf#page=1",
+  "page": "https://github.com/RealManRobot/rm_models/tree/cff49bb40f5ed0728505c03bff0e521a0dc21acd/ECO62",
+  "note": "ECO62 full-arm drawing V1.0.0 with connector panel, antenna and axis dimensions."
+ },
+ {
+  "file": "refs/03-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://develop.realman-robotics.com/realman/docs/images/multimedia/en/robot/robotParameter/ECO62OntologyParameters/image1.png",
+  "page": "https://develop.realman-robotics.com/en/robot/robotParameter/ECO62OntologyParameters/",
+  "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+ },
+ {
+  "file": "refs/04-maker.jpg",
+  "kind": "maker",
+  "image_url": "https://develop.realman-robotics.com/realman/docs/images/multimedia/en/robot/robotParameter/ECO62OntologyParameters/image2.png",
+  "page": "https://develop.realman-robotics.com/en/robot/robotParameter/ECO62OntologyParameters/",
+  "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+ },
+ {
+  "file": "refs/05-media.jpg",
+  "kind": "media",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/eco62/2aad44cb0dfdc38c9e4910c1505b68298e2cec2962c9462262c464e42cccbdc4.webp",
+  "page": "https://www.realman-robotics.cn/cn/products/eco62.html",
+  "note": "photo from GRI's media library (RealMan Robotics); may show another variant"
+ },
+ {
+  "file": "refs/06-media.jpg",
+  "kind": "media",
+  "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/eco62/f310c9460108d4e4536651d7f95c7685aee7290cbc0cacbff69596dee3b91455.webp",
+  "page": "https://www.realman-robotics.cn/cn/products/eco62.html",
+  "note": "photo from GRI's media library (RealMan Robotics); may show another variant"
+ }
+]

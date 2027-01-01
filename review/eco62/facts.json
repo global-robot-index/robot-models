@@ -1,0 +1,442 @@
+{
+ "key": "eco62",
+ "model_version": "3abaf79b2c73",
+ "gri_listing": {
+  "slug": "eco62",
+  "name": "ECO62",
+  "maker": "RealMan Robotics",
+  "maker_website": "https://www.realman-robotics.cn/",
+  "family": null,
+  "category": "industrial-arm",
+  "category_labels": {
+   "name_en": "Industrial robot arms",
+   "name_zh": "工业机械臂"
+  },
+  "page": "https://globalrobotindex.com/en/robots/eco62",
+  "photo_source_page": "https://www.realman-robotics.cn/cn/products/eco62.html"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "research and inspection instruments, mobile robots, commercial service equipment",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "embedded six-axis manipulation module",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Ethernet, USB, RS485 (tool end: 2 DI/DO, 1 RS485)",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "integrated in the base",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "overall height 514.5 mm",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "J1 ±178°, J2 −169° to +104°, J3 −151° to +133°, J4 ±172°, J5 ±172°, J6 ±360°",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "joint_speeds",
+   "value_text": "J1–J3 225°/s, J4–J6 180°/s",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "material",
+   "value_text": "aluminum alloy + ABS",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 50,
+   "unit": "°C",
+   "value_text": "0 to 50 °C",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 2,
+   "unit": "kg",
+   "value_text": "2 kg",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "power_w",
+   "value_num": 100,
+   "unit": "W",
+   "value_text": "up to 100 W (typical; maximum ≤180 W)",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 425,
+   "unit": "mm",
+   "value_text": "425 mm",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.1,
+   "unit": "mm",
+   "value_text": "±0.1 mm",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "J1–J3 hard brakes, J4–J6 soft brakes",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "software",
+   "value_text": "drag teaching, teach pendant, API, JSON, SDK, ROS 2",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "DC 20–30 V, rated DC 24 V",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 3.6,
+   "unit": "kg",
+   "value_text": "3.6 kg",
+   "confirmed_twice_on": "https://www.realman-robotics.cn/cn/products/eco62.html"
+  }
+ ],
+ "asset": {
+  "variant_label": "ECO62 Standard (ECO62-B) – six-axis arm",
+  "options_shown": [],
+  "source_repository": "https://github.com/RealManRobot/rm_models",
+  "commit": "cff49bb40f5ed0728505c03bff0e521a0dc21acd",
+  "file_in_repository": "ECO62/robot_model/ECO62-B_robot_model.STEP",
+  "format": "step",
+  "source_folder_url": "https://github.com/RealManRobot/rm_models/tree/cff49bb40f5e/ECO62/robot_model",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "ECO62-B_robot_model.STEP",
+   "format": "STEP",
+   "archive": null,
+   "header": "ISO-10303-21; HEADER; FILE_DESCRIPTION (( 'STEP AP214' ), '1' ); FILE_NAME ('ECO62对外机械臂模型.STEP', '2026-03-18T02:06:00', ( '' ), ( '' ), 'SwSTEP 2.0', 'SolidWorks 2024', '' ); FILE_SCHEMA (( 'AUTOMOTIVE_DESIGN' )); ",
+   "product_names": [
+    "ECO62-2-01_关节1装饰盖.STEP.STEP",
+    "ECO62-5.STEP.STEP",
+    "ECO62对外机械臂模型",
+    "ECO62-3.STEP.STEP",
+    "ECO62-2.STEP.STEP",
+    "ECO62对外机械臂模型.STEP.STEP",
+    "ECO62-4-2_关节4装饰盖1.STEP.STEP",
+    "ECO62-3-2_关节3装饰盖.STEP.STEP",
+    "ECO62-1.STEP.STEP",
+    "控制器面板.STEP.STEP",
+    "ECO62装饰盖6.STEP.STEP",
+    "ECO62-2-02_关节2装饰盖.STEP.STEP",
+    "ECO62-5-2_关节5装饰盖.STEP.STEP",
+    "ECO62末端.STEP.STEP",
+    "ECO62-4.STEP.STEP",
+    "ECO62对外机械臂模型.STEP",
+    "ECO62-6.STEP.STEP"
+   ],
+   "product_count": 17,
+   "restriction_wording_in_file": "none found (every text string in the file was searched for confidential, proprietary, non-commercial, internal-use and all-rights-reserved wording, English and Chinese)"
+  },
+  "import_notes": [
+   "source: STEP ECO62-B_robot_model.STEP, tessellated with Open CASCADE (linear tolerance 0.05 mm-scale units, angular 0.2 rad)",
+   "kept 14 of 14 parts",
+   "colours: source colours replaced by one neutral finish [0.84, 0.85, 0.87, 1]",
+   "colours: one main colour per part as shown in the maker's photo for NAUO14, NAUO12, NAUO10, NAUO8, NAUO6, NAUO5"
+  ],
+  "claims_to_verify": [
+   "The maker download page links this ECO62 folder. Its only STEP is ECO62-B; the maker D-H table explicitly identifies B as the standard end effector. This STEP is separate from the ROS package.",
+   "All 14 STEP solids retained at native scale. 513.90 mm tall vs 514.5 in the product table. Standard six-axis D-H offsets and drawing: 70 + 148 + 136 + 71 = 425 mm work radius; the drawing splits the middle two dimensions into 148.1 and 135.9. The last flange is transverse.",
+   "The part fields are lookup keys, not fitted equipment. ECO62 has no force_sensing specification in the database or on either language page. No force sensor or simulated sensing is claimed."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright 2024 realman-robotics"
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nCopyright 2024 realman-robotics\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software\ndistributed under the License is distributed on an \"AS IS\" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\nSee the License for the specific language governing permissions and\nlimitations under the License.\n\n\n[...]\n== additional licence declaration ==\n\nApache-2.0, as declared by the repository owner in the sources quoted below.\n- https://github.com/RealManRobot/rm_models/blob/cff49bb40f5ed0728505c03bff0e521a0dc21acd/LICENSE: \"Copyright 2024 realman-robotics\" and \"Licensed under the Apache License, Version 2.0\".\nCopyright notice: 2024 realman-robotics\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall no",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 2
+   },
+   {
+    "part": "wrist",
+    "components": 5
+   },
+   {
+    "part": "arm",
+    "components": 7
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Fixed upright pose from RealMan’s ECO62-B drawing package. The orange covers omit the small fasteners. The connectors and antenna are simplified and shown in one colour. Cover and end cap colours are approximate."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/eco62-fb8caa7902ea9c990a52c60b5006ea181d35dbe45fbcdaa4c4afccd87f4dc7e2.png",
+   "page": "https://www.realman-robotics.cn/cn/products/eco62.html",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://raw.githubusercontent.com/RealManRobot/rm_models/cff49bb40f5ed0728505c03bff0e521a0dc21acd/ECO62/dimension/ECO62_Full_Arm_Dimension_Specification.pdf#page=1",
+   "page": "https://github.com/RealManRobot/rm_models/tree/cff49bb40f5ed0728505c03bff0e521a0dc21acd/ECO62",
+   "note": "ECO62 full-arm drawing V1.0.0 with connector panel, antenna and axis dimensions."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://develop.realman-robotics.com/realman/docs/images/multimedia/en/robot/robotParameter/ECO62OntologyParameters/image1.png",
+   "page": "https://develop.realman-robotics.com/en/robot/robotParameter/ECO62OntologyParameters/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://develop.realman-robotics.com/realman/docs/images/multimedia/en/robot/robotParameter/ECO62OntologyParameters/image2.png",
+   "page": "https://develop.realman-robotics.com/en/robot/robotParameter/ECO62OntologyParameters/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/eco62/2aad44cb0dfdc38c9e4910c1505b68298e2cec2962c9462262c464e42cccbdc4.webp",
+   "page": "https://www.realman-robotics.cn/cn/products/eco62.html",
+   "note": "photo from GRI's media library (RealMan Robotics); may show another variant"
+  },
+  {
+   "file": "refs/06-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/eco62/f310c9460108d4e4536651d7f95c7685aee7290cbc0cacbff69596dee3b91455.webp",
+   "page": "https://www.realman-robotics.cn/cn/products/eco62.html",
+   "note": "photo from GRI's media library (RealMan Robotics); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 0.514,
+  "overall_extent_m": [
+   0.162,
+   0.149
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 14,
+  "joint_types": [],
+  "base_footprint_m": [
+   0.115,
+   0.11
+  ],
+  "base_footprint_note": "width x depth of the labelled base component(s) only (NAUO16, NAUO3)"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "14 nodes in GLB, 14 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1072 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "source: STEP ECO62-B_robot_model.STEP, tessellated with Open CASCADE (linear tolerance 0.05 mm-scale units, angular 0.2 rad); kept 14 of 14 parts; colours: source colours replaced by one neutral finish [0.84, 0.85, 0.87, 1]"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.514 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1098008 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "14 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.162 x 0.514 x 0.149 m vs manifest h 0.514"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "220059 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "14 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "14/14 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.63 m from centre (size 0.51 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.2 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 220059,
+   "verts": 110080,
+   "meshes": 14,
+   "bytes": 1098008,
+   "size": [
+    0.16186852753162384,
+    0.5139034986495972,
+    0.14882871508598328
+   ],
+   "minY": -0.1797766530108054,
+   "gpuMB": 6.2
+  }
+ }
+}

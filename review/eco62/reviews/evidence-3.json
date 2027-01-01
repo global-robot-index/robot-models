@@ -1,0 +1,163 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "3abaf79b2c73",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fbe072fffeDkrIXdLaF89XVV",
+ "started": "2027-01-01T07:58:34Z",
+ "seconds": 44,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "grep",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.realman-robotics.cn/cn/products/eco62.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://develop.realman-robotics.com/en/robot/robotParameter/ECO62OntologyParameters/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RealManRobot/rm_models/blob/cff49bb40f5ed0728505c03bff0e521a0dc21acd/LICENSE",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/RealManRobot/rm_models/blob/cff49bb40f5ed0728505c03bff0e521a0dc21acd/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RealManRobot/rm_models/tree/cff49bb40f5e/ECO62/robot_model",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/RealManRobot/rm_models/tree/cff49bb40f5e/ECO62/robot_model)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/RealManRobot/rm_models/tree/cff49bb40f5ed0728505c03bff0e521a0dc21acd/ECO62",
+   "ok": false,
+   "note": "Transport error (GET https://github.com/RealManRobot/rm_models/tree/cff49bb40f5ed0728505c03bff0e521a0dc21acd/ECO62)"
+  },
+  {
+   "tool": "grep",
+   "target": "~/.local/share/opencode/tool-output/tool_2d042167c001w5zau4NEbOabJC",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/RealManRobot/rm_models/cff49bb40f5ed0728505c03bff0e521a0dc21acd/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/RealManRobot/rm_models/contents/ECO62/robot_model?ref=cff49bb40f5ed0728505c03bff0e521a0dc21acd",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/RealManRobot/rm_models/contents?ref=cff49bb40f5ed0728505c03bff0e521a0dc21acd",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "~/.local/share/opencode/tool-output/tool_2d042167c001w5zau4NEbOabJC",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/RealManRobot/rm_models/cff49bb40f5ed0728505c03bff0e521a0dc21acd/readme.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/RealManRobot/rm_models/contents/ECO62?ref=cff49bb40f5ed0728505c03bff0e521a0dc21acd",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned maker repository identifies the source as ECO62-B; the STEP names in facts.json identify ECO62. RealMan documents ECO62-B as a six-DoF, 2 kg arm with 425 mm working radius, matching the listing."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source folder contains ECO62-B_robot_model.STEP, and RealMan's ECO62-B D-H table identifies B as the standard end effector. No options are listed as shown."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository's root LICENSE declares Apache 2.0, and its README expressly describes its STEP 3D models. The ECO62 and robot_model folder listings show no separate licence; facts.json reports no restrictive wording in the STEP."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache 2.0 permits public display, derivative works and redistribution, subject to its conditions. package-LICENSE.txt contains the source copyright notice and full licence text; modified files must also carry prominent change notices."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured 513.9 mm height matches RealMan's 514.5 mm specification. The reported base extent of 115 × 110 mm is consistent with the documented 110 mm diameter. The fixed-pose measurement does not independently establish the 425 mm working radius."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "RealMan documents six physical DoF and six D-H joints. The STEP-based display has zero animated joints, but its limitations disclose a fixed upright pose and no animation mode is enabled; this does not claim zero physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The listed base, arm and wrist groups total the 14 retained components; no optional equipment or internal hardware is claimed. The explode note describes visual separation, and the fixed pose and simplified exterior details are disclosed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "https://api.github.com/repos/RealManRobot/rm_models/contents/ECO62/robot_model?ref=cff49bb40f5ed0728505c03bff0e521a0dc21acd",
+   "https://api.github.com/repos/RealManRobot/rm_models/contents/ECO62?ref=cff49bb40f5ed0728505c03bff0e521a0dc21acd",
+   "https://api.github.com/repos/RealManRobot/rm_models/contents?ref=cff49bb40f5ed0728505c03bff0e521a0dc21acd",
+   "https://raw.githubusercontent.com/RealManRobot/rm_models/cff49bb40f5ed0728505c03bff0e521a0dc21acd/LICENSE",
+   "https://raw.githubusercontent.com/RealManRobot/rm_models/cff49bb40f5ed0728505c03bff0e521a0dc21acd/readme.md",
+   "https://www.realman-robotics.cn/cn/products/eco62.html",
+   "https://develop.realman-robotics.com/en/robot/robotParameter/ECO62OntologyParameters/"
+  ],
+  "summary": "The maker's ECO62-B source and published specifications support the listing, and the repository's Apache licence permits the intended use with its conditions."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned maker repository identifies the source as ECO62-B; the STEP names in facts.json identify ECO62. RealMan documents ECO62-B as a six-DoF, 2 kg arm with 425 mm working radius, matching the listing.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The source folder contains ECO62-B_robot_model.STEP, and RealMan's ECO62-B D-H table identifies B as the standard end effector. No options are listed as shown.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository's root LICENSE declares Apache 2.0, and its README expressly describes its STEP 3D models. The ECO62 and robot_model folder listings show no separate licence; facts.json reports no restrictive wording in the STEP.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"Apache 2.0 permits public display, derivative works and redistribution, subject to its conditions. package-LICENSE.txt contains the source copyright notice and full licence text; modified files must also carry prominent change notices.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The measured 513.9 mm height matches RealMan's 514.5 mm specification. The reported base extent of 115 × 110 mm is consistent with the documented 110 mm diameter. The fixed-pose measurement does not independently establish the 425 mm working radius.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"RealMan documents six physical DoF and six D-H joints. The STEP-based display has zero animated joints, but its limitations disclose a fixed upright pose and no animation mode is enabled; this does not claim zero physical DoF.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The listed base, arm and wrist groups total the 14 retained components; no optional equipment or internal hardware is claimed. The explode note describes visual separation, and the fixed pose and simplified exterior details are disclosed.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"package-LICENSE.txt\",\"https://api.github.com/repos/RealManRobot/rm_models/contents/ECO62/robot_model?ref=cff49bb40f5ed0728505c03bff0e521a0dc21acd\",\"https://api.github.com/repos/RealManRobot/rm_models/contents/ECO62?ref=cff49bb40f5ed0728505c03bff0e521a0dc21acd\",\"https://api.github.com/repos/RealManRobot/rm_models/contents?ref=cff49bb40f5ed0728505c03bff0e521a0dc21acd\",\"https://raw.githubusercontent.com/RealManRobot/rm_models/cff49bb40f5ed0728505c03bff0e521a0dc21acd/LICENSE\",\"https://raw.githubusercontent.com/RealManRobot/rm_models/cff49bb40f5ed0728505c03bff0e521a0dc21acd/readme.md\",\"https://www.realman-robotics.cn/cn/products/eco62.html\",\"https://develop.realman-robotics.com/en/robot/robotParameter/ECO62OntologyParameters/\"],\"summary\":\"The maker's ECO62-B source and published specifications support the listing, and the repository's Apache licence permits the intended use with its conditions.\"}",
+ "sandbox": true,
+ "listing_sha": "9c36f40c29f2",
+ "evidence_basis": "6391a849f341"
+}
