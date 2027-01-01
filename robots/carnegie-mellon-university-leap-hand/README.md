@@ -1,7 +1,7 @@
 # Carnegie Mellon University LEAP Hand 3D model
 
 **Model shown:** LEAP Hand – original four-digit design  
-Specs, photos and sources: [Carnegie Mellon University LEAP Hand on Global Robot Index](https://globalrobotindex.com/en/robots/carnegie-mellon-university-leap-hand).  
+Interactive 3D, specs and sources: [Carnegie Mellon University LEAP Hand on Global Robot Index](https://globalrobotindex.com/en/robots/carnegie-mellon-university-leap-hand#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/carnegie-mellon-university-leap-hand) · [all Carnegie Mellon University robots](https://globalrobotindex.com/en/companies/carnegie-mellon-university) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -29,7 +29,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =carnegie-mellon-university-leap-hand`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/carnegie-mellon-university-leap-hand--fe7457956dce.glb) (version `fe7457956dce`), or rebuild it with `python -m gri_models.build =carnegie-mellon-university-leap-hand`.
 - Size: 0.247 m tall, 220000 triangles, 1147 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/carnegie-mellon-university-leap-hand/`](../../review/carnegie-mellon-university-leap-hand/).

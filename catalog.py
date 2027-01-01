@@ -3578,6 +3578,49 @@ CATALOG.append(dict(
 ))
 
 
+CATALOG.append(dict(
+    gri='new-york-university-ruka-v2', cat='dexterous-hand', variant='RUKA-v2 – hand with parallel wrist',
+    src='git:https://github.com/ruka-hand-v2/RUKA-v2@f19818821c90f985be30ce3ea7b35e5c5db6b7ce:assets/robot.urdf',
+    author='RUKA-v2 research team', origin='lab', license='MIT', license_file='LICENSE',
+    opts=dict(motion=r'(?!)', yaw_deg=5, colour=[.53, .55, .58, 1],
+              cfg=dict(base_pitch=-.0511063, base_yaw=.132284, wrist_yaw=.092773),
+              parts={r'^(base_new|inner|outer)$': 'wrist', r'^backhand$': 'palm',
+                     r'^thumb': 'thumb', r'^(knu|mcp|pip|finger|pinky)': 'fingers'}),
+    ref_images=[
+        dict(url='https://ruka-hand-v2.github.io/static/images/hardware_overview.jpeg', page='https://ruka-hand-v2.github.io/',
+             note='RUKA-v2 project, hand and wrist overview. The central hand faces the palm side.'),
+        dict(url='https://ruka-hand-v2.github.io/static/images/wrist.jpeg', page='https://ruka-hand-v2.github.io/',
+             note='Parallel yokes, rotational axes and their shared centre. The palm is removed in this illustration.')],
+    claims=[
+        'The NYU project page links this MIT repository and https://arxiv.org/abs/2603.26660. '
+        'Source is assets/robot.urdf in RUKA-v2, not the archived assets_v1. The five fixed tip frames are empty.',
+        '18 finger coordinates: 4 index + 3 middle + 4 ring + 4 little + 3 thumb, including independent '
+        'index, ring and little finger splay. The hardware figure in the paper says 18 as does this file. '
+        'The project web caption says 16, and a policy input described in the paper uses 16 values. '
+        'Paper §2.2 and Fig. 3: two independent wrist motions. The URDF breaks the closed mechanism into '
+        'base_new → outer → backhand and base_new → inner. base_yaw ends on the second yoke, not another '
+        'serial palm joint. The three URDF wrist axis lines intersect at (−2.383, −32.986, 42.423) mm '
+        'within 0.001 mm. With both yokes level, base_yaw and wrist_yaw are antiparallel. Native base 125 × 106 mm.',
+        'The URDF limits differ from Table 2, e.g. 110° vs 120° at the proximal interphalangeal joints and '
+        '138° vs 170° at the thumb base. All coordinates in this static view are within file limits. No motion exported.',
+    ],
+    photo_resolution=[
+        dict(part='Wrist', kind='c', note='The research URDF simplifies the mechanism and omits the external drive hardware.'),
+        dict(part='Tendon', kind='c', note='No separate tendon or cable routing is modeled in the visual links.'),
+    ],
+    limits=[dict(
+        en='The paper’s hardware diagram and this file give 18 finger and thumb joints, while the project '
+           'page says 16. The two wrist yokes share a pivot and provide two additional movements. '
+           'The file simplifies the wrist hardware and pads and omits tendons, separate fasteners, '
+           'external drives, electronics and the arm. Grey display finish. Several simulation joint limits '
+           'are narrower than the travel reported in the paper, including at the thumb base. Motion is not shown.',
+        zh='论文硬件图和此文件显示手指（含拇指）有 18 个关节，项目网页标注为 16 个。'
+           '两个腕部框架共用转动中心，另提供两个运动自由度。原始文件简化了腕部零件和指垫，'
+           '未显示肌腱、独立紧固件、外置驱动器、电子设备及机械臂。采用灰色展示。仿真文件中拇指根部等'
+           '关节的行程小于论文报告的活动范围，不展示运动。')],
+))
+
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

@@ -1,6 +1,6 @@
 # Robot 3D models
 
-323 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+325 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@
 | [Booster Robotics K1](booster-k1/) | K1 (22 DoF) | [BoosterRobotics/booster_assets](https://github.com/BoosterRobotics/booster_assets) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/booster-k1#model3d) |
 | [Booster Robotics T1](booster-t1/) | T1 | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/booster-t1#model3d) |
 | [Boston Dynamics Spot](boston-dynamics-spot/) | Spot (no arm) | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/boston-dynamics-spot#model3d) |
+| [Carnegie Mellon University LEAP Hand](carnegie-mellon-university-leap-hand/) | LEAP Hand – original four-digit design | [leap-hand/LEAP_Hand_Sim](https://github.com/leap-hand/LEAP_Hand_Sim) | MIT | [3D view](https://globalrobotindex.com/en/robots/carnegie-mellon-university-leap-hand#model3d) |
 | [Clearpath Robotics Dingo](clearpath-robotics-dingo/) | Dingo-O (DO100) — standard bare four-mecanum-wheel platform | [global-robot-index/robot-models](https://github.com/global-robot-index/robot-models) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/clearpath-robotics-dingo#model3d) |
 | [Clearpath Robotics Husky A300](clearpath-robotics-husky-a300/) | Husky A300 — standard outdoor wheels, both bumpers and top plate | [global-robot-index/robot-models](https://github.com/global-robot-index/robot-models) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/clearpath-robotics-husky-a300#model3d) |
 | [Clearpath Robotics Warthog UGV](clearpath-robotics-warthog-ugv/) | Warthog W200 — standard yellow four-wheel platform | [global-robot-index/robot-models](https://github.com/global-robot-index/robot-models) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/clearpath-robotics-warthog-ugv#model3d) |
@@ -49,6 +50,7 @@
 | [Denso Robotics COBOTTA](denso-robotics-cobotta/) | COBOTTA (DENSO model files "cobotta") | [DENSORobot/denso_robot_ros2](https://github.com/DENSORobot/denso_robot_ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/denso-robotics-cobotta#model3d) |
 | [Denso Robotics HSR Series](denso-robotics-hsr-series/) | HSR065A1-N32, 650 mm reach (DENSO model files "hsr065a1_n32") | [DENSORobot/denso_robot_ros2](https://github.com/DENSORobot/denso_robot_ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/denso-robotics-hsr-series#model3d) |
 | [Denso Robotics VSA Series](denso-robotics-vsa-series/) | VSA Series representative: VS060A3-AV6-NNN-NNN A (VS-060), 605 mm arm length | [DENSORobot/denso_robot_ros2](https://github.com/DENSORobot/denso_robot_ros2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/denso-robotics-vsa-series#model3d) |
+| [Dexmate Vega 1 U](dexmate-vega-1-u/) | Vega 1 U – stand, wrist sensors and F5D6 hands | [dexmate-ai/dexmate-urdf](https://github.com/dexmate-ai/dexmate-urdf) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/dexmate-vega-1-u#model3d) |
 | [DexRobot DexHand021 Mass Production](dexrobot-dexhand021-mass-production/) | DexHand021 Mass Production (left; static exterior, articulation disabled) | [DexRobot/dexrobot_urdf](https://github.com/DexRobot/dexrobot_urdf) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/dexrobot-dexhand021-mass-production#model3d) |
 | [DJI RoboMaster EP Core](dji-robomaster-ep-core/) | RoboMaster EP Core — community 2021 description, default exterior configuration | [jeguzzi/robomaster_ros](https://github.com/jeguzzi/robomaster_ros) | MIT | [robot page](https://globalrobotindex.com/en/robots/dji-robomaster-ep-core) |
 | [DJI RoboMaster S1](dji-robomaster-s1/) | RoboMaster S1 — community 2021 description, default exterior configuration | [jeguzzi/robomaster_ros](https://github.com/jeguzzi/robomaster_ros) | MIT | [robot page](https://globalrobotindex.com/en/robots/dji-robomaster-s1) |

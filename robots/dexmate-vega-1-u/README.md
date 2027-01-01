@@ -1,7 +1,7 @@
 # Dexmate Vega 1 U 3D model
 
 **Model shown:** Vega 1 U – stand, wrist sensors and F5D6 hands  
-Specs, photos and sources: [Dexmate Vega 1 U on Global Robot Index](https://globalrobotindex.com/en/robots/dexmate-vega-1-u).  
+Interactive 3D, specs and sources: [Dexmate Vega 1 U on Global Robot Index](https://globalrobotindex.com/en/robots/dexmate-vega-1-u#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/dexmate-vega-1-u) · [all Dexmate robots](https://globalrobotindex.com/en/companies/dexmate) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -29,7 +29,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =dexmate-vega-1-u`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/dexmate-vega-1-u--e1f6060c98f2.glb) (version `e1f6060c98f2`), or rebuild it with `python -m gri_models.build =dexmate-vega-1-u`.
 - Size: 1.509 m tall, 220000 triangles, 1138 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/dexmate-vega-1-u/`](../../review/dexmate-vega-1-u/).

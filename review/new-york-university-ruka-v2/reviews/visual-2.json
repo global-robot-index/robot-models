@@ -1,0 +1,183 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "c9a9b3110a15",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f98c247ffeAGO3w4lZrfqzs3",
+ "started": "2027-01-01T08:39:16Z",
+ "seconds": 24,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/04-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/right.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The four articulated fingers, side-mounted thumb, rounded palm cover and parallel-wrist frame match the RUKA-v2 references; compare renders/right.png with refs/04-maker.jpg and refs/02-maker.jpg."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "Finger-to-palm and wrist-frame proportions are plausible against refs/04-maker.jpg and refs/02-maker.jpg; poses differ."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "renders/right.png shows four fingers and one thumb, as in refs/04-maker.jpg."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The principal hand and wrist structures are present. Tendons, separate fasteners and some wrist hardware visible in the references are omitted or simplified, as disclosed to visitors."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/front.png and renders/perspective.png the digits, palm and wrist appear connected in sensible positions."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe repeated holes, spikes or shredded surfaces are apparent in the assembled views examined."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The model uses a disclosed flat-grey display finish, appropriate for this engineering description."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "renders/parts.png identifies the fingers, palm, thumb and wrist with sensible colour groups."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates digit links and wrist pieces along recognisable relationships."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "No added motors, circuit boards, gears or decorative internals are apparent in the renders examined."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Wrist mounting base and frame",
+    "same_shape": "yes",
+    "note": "The polygonal plate, upright supports and rectangular upper frame are recognisable in renders/perspective.png and refs/02-maker.jpg; hardware is simplified."
+   },
+   {
+    "part": "Wrist joint",
+    "same_shape": "no",
+    "note": "renders/perspective.png simplifies the pivot hardware and omits separate fasteners visible in refs/02-maker.jpg; the visitor limitation discloses this simplification."
+   },
+   {
+    "part": "Palm body and cover",
+    "same_shape": "yes",
+    "note": "The broad rounded cover and thumb-side opening in renders/right.png match the general shape in refs/04-maker.jpg."
+   },
+   {
+    "part": "Four finger proximal links",
+    "same_shape": "yes",
+    "note": "The rectangular link sections and exposed joints are recognisable in renders/right.png and refs/04-maker.jpg."
+   },
+   {
+    "part": "Four finger middle links",
+    "same_shape": "yes",
+    "note": "The short articulated sections correspond in overall shape to those in refs/04-maker.jpg."
+   },
+   {
+    "part": "Four fingertips",
+    "same_shape": "yes",
+    "note": "Rounded fingertip shapes correspond to the reference; pad details are simplified as disclosed."
+   },
+   {
+    "part": "Thumb and thumb base",
+    "same_shape": "yes",
+    "note": "The side-mounted base and segmented rounded thumb are recognisable in renders/right.png and refs/04-maker.jpg; the thumb pose differs."
+   },
+   {
+    "part": "Tendons and separate fasteners",
+    "same_shape": "no",
+    "note": "The visible blue tendons and separate fasteners in refs/04-maker.jpg are omitted from the render; this is disclosed."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The references examined do not clearly show enough connector or port detail for a shape comparison."
+   },
+   {
+    "part": "Arm, torso, head, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "These are not shown as part of the hand-with-parallel-wrist product in the references examined."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "Wrist hardware and pads are simplified, and tendons and separate fasteners visible in the reference are omitted; these limitations are disclosed to visitors.",
+    "where": "renders/perspective.png and renders/right.png versus refs/02-maker.jpg and refs/04-maker.jpg",
+    "fix_hint": "Retain the existing disclosure; add hardware only if a suitable source model becomes available."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/right.png",
+   "renders/exploded-perspective.png",
+   "refs/02-maker.jpg",
+   "refs/04-maker.jpg"
+  ],
+  "summary": "The model is recognisable as the referenced RUKA-v2 hand with parallel wrist, with disclosed engineering-model simplifications."
+ },
+ "raw": "ng with refs/04-maker.jpg and refs/02-maker.jpg.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"Finger-to-palm and wrist-frame proportions are plausible against refs/04-maker.jpg and refs/02-maker.jpg; poses differ.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"renders/right.png shows four fingers and one thumb, as in refs/04-maker.jpg.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The principal hand and wrist structures are present. Tendons, separate fasteners and some wrist hardware visible in the references are omitted or simplified, as disclosed to visitors.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In renders/front.png and renders/perspective.png the digits, palm and wrist appear connected in sensible positions.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe repeated holes, spikes or shredded surfaces are apparent in the assembled views examined.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The model uses a disclosed flat-grey display finish, appropriate for this engineering description.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"renders/parts.png identifies the fingers, palm, thumb and wrist with sensible colour groups.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates digit links and wrist pieces along recognisable relationships.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"No added motors, circuit boards, gears or decorative internals are apparent in the renders examined.\"}},\"parts_check\":[{\"part\":\"Wrist mounting base and frame\",\"same_shape\":\"yes\",\"note\":\"The polygonal plate, upright supports and rectangular upper frame are recognisable in renders/perspective.png and refs/02-maker.jpg; hardware is simplified.\"},{\"part\":\"Wrist joint\",\"same_shape\":\"no\",\"note\":\"renders/perspective.png simplifies the pivot hardware and omits separate fasteners visible in refs/02-maker.jpg; the visitor limitation discloses this simplification.\"},{\"part\":\"Palm body and cover\",\"same_shape\":\"yes\",\"note\":\"The broad rounded cover and thumb-side opening in renders/right.png match the general shape in refs/04-maker.jpg.\"},{\"part\":\"Four finger proximal links\",\"same_shape\":\"yes\",\"note\":\"The rectangular link sections and exposed joints are recognisable in renders/right.png and refs/04-maker.jpg.\"},{\"part\":\"Four finger middle links\",\"same_shape\":\"yes\",\"note\":\"The short articulated sections correspond in overall shape to those in refs/04-maker.jpg.\"},{\"part\":\"Four fingertips\",\"same_shape\":\"yes\",\"note\":\"Rounded fingertip shapes correspond to the reference; pad details are simplified as disclosed.\"},{\"part\":\"Thumb and thumb base\",\"same_shape\":\"yes\",\"note\":\"The side-mounted base and segmented rounded thumb are recognisable in renders/right.png and refs/04-maker.jpg; the thumb pose differs.\"},{\"part\":\"Tendons and separate fasteners\",\"same_shape\":\"no\",\"note\":\"The visible blue tendons and separate fasteners in refs/04-maker.jpg are omitted from the render; this is disclosed.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"The references examined do not clearly show enough connector or port detail for a shape comparison.\"},{\"part\":\"Arm, torso, head, legs and wheels\",\"same_shape\":\"not_visible\",\"note\":\"These are not shown as part of the hand-with-parallel-wrist product in the references examined.\"}],\"defects\":[{\"severity\":\"minor\",\"issue\":\"Wrist hardware and pads are simplified, and tendons and separate fasteners visible in the reference are omitted; these limitations are disclosed to visitors.\",\"where\":\"renders/perspective.png and renders/right.png versus refs/02-maker.jpg and refs/04-maker.jpg\",\"fix_hint\":\"Retain the existing disclosure; add hardware only if a suitable source model becomes available.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/right.png\",\"renders/exploded-perspective.png\",\"refs/02-maker.jpg\",\"refs/04-maker.jpg\"],\"summary\":\"The model is recognisable as the referenced RUKA-v2 hand with parallel wrist, with disclosed engineering-model simplifications.\"}",
+ "sandbox": true,
+ "listing_sha": "3cbc79e7e747",
+ "evidence_basis": "a050c7021174"
+}

@@ -1,0 +1,397 @@
+{
+ "key": "new-york-university-ruka-v2",
+ "model_version": "c9a9b3110a15",
+ "gri_listing": {
+  "slug": "new-york-university-ruka-v2",
+  "name": "RUKA-v2",
+  "maker": "New York University",
+  "maker_website": null,
+  "family": null,
+  "category": "dexterous-hand",
+  "category_labels": {
+   "name_en": "Dexterous hands & grippers",
+   "name_zh": "灵巧手与夹爪"
+  },
+  "page": "https://globalrobotindex.com/en/robots/new-york-university-ruka-v2",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "dexterous manipulation research, robot learning, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2603.26660"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 18,
+   "unit": "DoF",
+   "value_text": "18 DoF (fingers and thumb; plus 2-DoF wrist), according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2603.26660"
+  },
+  {
+   "field_key": "drive",
+   "value_text": "parallel-linkage wrist, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2603.26660"
+  },
+  {
+   "field_key": "encoder",
+   "value_text": "attachable magnetic encoder per joint, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2603.26660"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "DIP 120°, PIP 120°, finger MCP 140°, thumb IP120°, thumb MCP 90°, CMC 170°, wrist flexion/extension 45°/30°, wrist radial/ulnar 35°/35°, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2603.26660"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 1.215,
+   "unit": "kg",
+   "value_text": "1.215 kg (static, wrist with palm up, held 20 s), according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2603.26660"
+  },
+  {
+   "field_key": "software",
+   "value_text": "open-source hardware and software, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2603.26660"
+  },
+  {
+   "field_key": "tactile_sensing",
+   "value_text": "optional tactile sensors on e-flesh fingertips, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/html/2603.26660"
+  }
+ ],
+ "asset": {
+  "variant_label": "RUKA-v2 – hand with parallel wrist",
+  "options_shown": [],
+  "source_repository": "https://github.com/ruka-hand-v2/RUKA-v2",
+  "commit": "f19818821c90f985be30ce3ea7b35e5c5db6b7ce",
+  "file_in_repository": "assets/robot.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/ruka-hand-v2/RUKA-v2/tree/f19818821c90/assets",
+  "publisher_type": "lab",
+  "names_inside_file": {
+   "file": "robot.urdf",
+   "name_attr": "folderv2",
+   "links": [
+    "base_new",
+    "outer",
+    "backhand",
+    "knuclke_index_ext",
+    "mcp",
+    "pip",
+    "finger___joint_3",
+    "mcp_2",
+    "pip_2",
+    "finger___joint_3_2",
+    "knuckle_ring_ext",
+    "mcp_3",
+    "pip_3",
+    "finger___joint_3_3",
+    "knuckle_ring_ext_2",
+    "mcp_4",
+    "pinky___joint_2",
+    "pinky___joint_3",
+    "thumb___joint_1",
+    "thumb___joint_2",
+    "thumb___joint_3",
+    "inner",
+    "index_actual_tip",
+    "middle_actual_tip",
+    "ring_actual_tip",
+    "pinky_actual_tip",
+    "thumb_actual_tip"
+   ],
+   "joints": [
+    "index_dip (revolute)",
+    "index_pip (revolute)",
+    "index_mcp (revolute)",
+    "index_splay (revolute)",
+    "mid_dip (revolute)",
+    "mid_pip (revolute)",
+    "mid_mcp (revolute)",
+    "ring_dip (revolute)",
+    "ring_pip (revolute)",
+    "ring_mcp (revolute)",
+    "ring_splay (revolute)",
+    "pinky_dip (revolute)",
+    "pinky_pip (revolute)",
+    "pinky_mcp (revolute)",
+    "pinky_splay (revolute)",
+    "thumb_ip (revolute)",
+    "thumb_mcp (revolute)",
+    "thumb_cmc (revolute)",
+    "wrist_yaw (revolute)",
+    "base_pitch (revolute)",
+    "base_yaw (revolute)",
+    "index_actual_tip_joint (fixed)",
+    "middle_actual_tip_joint (fixed)",
+    "ring_actual_tip_joint (fixed)",
+    "pinky_actual_tip_joint (fixed)",
+    "thumb_actual_tip_joint (fixed)"
+   ]
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.53, 0.55, 0.58, 1]",
+   "motion: 21 joints are excluded from animation by the package motion filter, which animates only the joints it matches (index_dip, index_pip, index_mcp, index_splay, mid_dip, mid_pip, ...)"
+  ],
+  "claims_to_verify": [
+   "The NYU project page links this MIT repository and https://arxiv.org/abs/2603.26660. Source is assets/robot.urdf in RUKA-v2, not the archived assets_v1. The five fixed tip frames are empty.",
+   "18 finger coordinates: 4 index + 3 middle + 4 ring + 4 little + 3 thumb, including independent index, ring and little finger splay. The hardware figure in the paper says 18 as does this file. The project web caption says 16, and a policy input described in the paper uses 16 values. Paper §2.2 and Fig. 3: two independent wrist motions. The URDF breaks the closed mechanism into base_new → outer → backhand and base_new → inner. base_yaw ends on the second yoke, not another serial palm joint. The three URDF wrist axis lines intersect at (−2.383, −32.986, 42.423) mm within 0.001 mm. With both yokes level, base_yaw and wrist_yaw are antiparallel. Native base 125 × 106 mm.",
+   "The URDF limits differ from Table 2, e.g. 110° vs 120° at the proximal interphalangeal joints and 138° vs 170° at the thumb base. All coordinates in this static view are within file limits. No motion exported."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 ruka-hand-v2\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "wrist",
+    "components": 3
+   },
+   {
+    "part": "palm",
+    "components": 1
+   },
+   {
+    "part": "fingers",
+    "components": 15
+   },
+   {
+    "part": "thumb",
+    "components": 3
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The paper’s hardware diagram and this file give 18 finger and thumb joints, while the project page says 16. The two wrist yokes share a pivot and provide two additional movements. The file simplifies the wrist hardware and pads and omits tendons, separate fasteners, external drives, electronics and the arm. Grey display finish. Several simulation joint limits are narrower than the travel reported in the paper, including at the thumb base. Motion is not shown."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://ruka-hand-v2.github.io/static/images/hardware_overview.jpeg",
+   "page": "https://ruka-hand-v2.github.io/",
+   "note": "RUKA-v2 project, hand and wrist overview. The central hand faces the palm side."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://ruka-hand-v2.github.io/static/images/wrist.jpeg",
+   "page": "https://ruka-hand-v2.github.io/",
+   "note": "Parallel yokes, rotational axes and their shared centre. The palm is removed in this illustration."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://arxiv.org/html/2603.26660v3/figures/ruka_v1.png",
+   "page": "https://arxiv.org/html/2603.26660",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://arxiv.org/html/2603.26660v3/figures/ruka_v2.png",
+   "page": "https://arxiv.org/html/2603.26660",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.234,
+  "overall_extent_m": [
+   0.148,
+   0.132
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 22,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "22 nodes in GLB, 22 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1135 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.53, 0.55, 0.58, 1]; motion: 21 joints are excluded from animation by the package motion filter, which animates only the joints it matches (index_dip, index_pip, index_mcp, index_splay, mid_dip, mid_pip, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.234 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1163124 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "22 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.148 x 0.234 x 0.132 m vs manifest h 0.234"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=-0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "220034 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "22 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "22/22 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.24 m from centre (size 0.23 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 220034,
+   "verts": 109454,
+   "meshes": 22,
+   "bytes": 1163124,
+   "size": [
+    0.14789330959320068,
+    0.23394709825515747,
+    0.13197901099920273
+   ],
+   "minY": -0.03093682912478493,
+   "gpuMB": 6.1
+  }
+ }
+}

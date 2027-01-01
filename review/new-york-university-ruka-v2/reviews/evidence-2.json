@@ -1,0 +1,120 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "c9a9b3110a15",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f9864c8ffe2XktGz40e7hTXt",
+ "started": "2027-01-01T08:39:40Z",
+ "seconds": 28,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://arxiv.org/html/2603.26660",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/ruka-hand-v2/RUKA-v2/f19818821c90f985be30ce3ea7b35e5c5db6b7ce/assets/robot.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://ruka-hand-v2.github.io/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/ruka-hand-v2/RUKA-v2/tree/f19818821c90/assets",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/ruka-hand-v2/RUKA-v2/blob/f19818821c90/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/ruka-hand-v2/RUKA-v2/tree/f19818821c90",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/ruka-hand-v2/RUKA-v2/f19818821c90f985be30ce3ea7b35e5c5db6b7ce/LICENSE",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The NYU project page identifies RUKA-v2 and links the source repository. The pinned assets/robot.urdf describes a hand with finger splay and wrist links, consistent with the v2 design rather than the earlier Ruka described in the paper."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source contains the hand and wrist yoke links; the project describes RUKA-v2 as having a parallel wrist. No additional options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root MIT licence, and the URDF references meshes in its assets folder. The opened folder lists no separate mesh licence or exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence permits modification, publication, distribution and sale, subject to preserving its copyright and permission notices. facts.json states that the source licence copy ships in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The converted model measures 234 mm high in its shipped pose, but no comparable numerical height, reach or footprint specification is provided. The paper describes the hand size only as human."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The URDF lists 18 finger and thumb revolute coordinates plus three wrist joint entries; the paper describes 18 finger and thumb DoF and a two-DoF parallel wrist. The paper also explains optional DIP/PIP coupling. The project page instead says 16 finger and thumb DoF, a discrepancy disclosed to visitors. The static view discloses that motion is not shown."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The listed wrist, palm, finger and thumb groups correspond to source links. The limitations disclose simplified wrist hardware, omitted drives and other hardware, the grey finish and the lack of animation; the explode note does not claim a physical disassembly."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/ruka-hand-v2/RUKA-v2/tree/f19818821c90/assets",
+   "https://github.com/ruka-hand-v2/RUKA-v2/tree/f19818821c90",
+   "https://github.com/ruka-hand-v2/RUKA-v2/blob/f19818821c90/LICENSE",
+   "https://raw.githubusercontent.com/ruka-hand-v2/RUKA-v2/f19818821c90f985be30ce3ea7b35e5c5db6b7ce/LICENSE",
+   "https://raw.githubusercontent.com/ruka-hand-v2/RUKA-v2/f19818821c90f985be30ce3ea7b35e5c5db6b7ce/assets/robot.urdf",
+   "https://ruka-hand-v2.github.io/",
+   "https://arxiv.org/html/2603.26660"
+  ],
+  "summary": "The source and licence support publication, with the dimensional comparison unresolved and the source’s DoF discrepancy disclosed."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The NYU project page identifies RUKA-v2 and links the source repository. The pinned assets/robot.urdf describes a hand with finger splay and wrist links, consistent with the v2 design rather than the earlier Ruka described in the paper.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The source contains the hand and wrist yoke links; the project describes RUKA-v2 as having a parallel wrist. No additional options are claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository has a root MIT licence, and the URDF references meshes in its assets folder. The opened folder lists no separate mesh licence or exclusion.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned MIT licence permits modification, publication, distribution and sale, subject to preserving its copyright and permission notices. facts.json states that the source licence copy ships in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The converted model measures 234 mm high in its shipped pose, but no comparable numerical height, reach or footprint specification is provided. The paper describes the hand size only as human.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The URDF lists 18 finger and thumb revolute coordinates plus three wrist joint entries; the paper describes 18 finger and thumb DoF and a two-DoF parallel wrist. The paper also explains optional DIP/PIP coupling. The project page instead says 16 finger and thumb DoF, a discrepancy disclosed to visitors. The static view discloses that motion is not shown.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The listed wrist, palm, finger and thumb groups correspond to source links. The limitations disclose simplified wrist hardware, omitted drives and other hardware, the grey finish and the lack of animation; the explode note does not claim a physical disassembly.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"https://github.com/ruka-hand-v2/RUKA-v2/tree/f19818821c90/assets\",\n    \"https://github.com/ruka-hand-v2/RUKA-v2/tree/f19818821c90\",\n    \"https://github.com/ruka-hand-v2/RUKA-v2/blob/f19818821c90/LICENSE\",\n    \"https://raw.githubusercontent.com/ruka-hand-v2/RUKA-v2/f19818821c90f985be30ce3ea7b35e5c5db6b7ce/LICENSE\",\n    \"https://raw.githubusercontent.com/ruka-hand-v2/RUKA-v2/f19818821c90f985be30ce3ea7b35e5c5db6b7ce/assets/robot.urdf\",\n    \"https://ruka-hand-v2.github.io/\",\n    \"https://arxiv.org/html/2603.26660\"\n  ],\n  \"summary\": \"The source and licence support publication, with the dimensional comparison unresolved and the source’s DoF discrepancy disclosed.\"\n}",
+ "sandbox": true,
+ "listing_sha": "3cbc79e7e747",
+ "evidence_basis": "a050c7021174"
+}

@@ -1,0 +1,599 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "new-york-university-ruka-v2",
+ "robot": "new-york-university-ruka-v2",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "RUKA-v2 – hand with parallel wrist",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 22,
+  "faces": 220000,
+  "bytes": 1163124
+ },
+ "height_m": 0.234,
+ "size_m": [
+  0.148,
+  0.132,
+  0.234
+ ],
+ "faces": 220000,
+ "bytes": 1163124,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_new",
+   "part": "wrist",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0076,
+    0.0171,
+    0.012
+   ],
+   "faces": 45208
+  },
+  {
+   "node": "n1",
+   "name": "outer",
+   "part": "wrist",
+   "parent": "n0",
+   "ex": [
+    0.019,
+    0.0431,
+    0.0167
+   ],
+   "c": [
+    0.0049,
+    0.0454,
+    0.023
+   ],
+   "faces": 2348
+  },
+  {
+   "node": "n2",
+   "name": "backhand",
+   "part": "palm",
+   "parent": "n1",
+   "ex": [
+    0.0131,
+    0.0921,
+    -0.0175
+   ],
+   "c": [
+    -0.0011,
+    0.0944,
+    -0.0112
+   ],
+   "faces": 193642
+  },
+  {
+   "node": "n3",
+   "name": "knuclke_index_ext",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    0.0334,
+    0.1316,
+    -0.0458
+   ],
+   "c": [
+    0.0192,
+    0.1339,
+    -0.0395
+   ],
+   "faces": 19826
+  },
+  {
+   "node": "n4",
+   "name": "mcp",
+   "part": "fingers",
+   "parent": "n3",
+   "ex": [
+    0.0363,
+    0.1805,
+    -0.056
+   ],
+   "c": [
+    0.0209,
+    0.1612,
+    -0.0452
+   ],
+   "faces": 3914
+  },
+  {
+   "node": "n5",
+   "name": "pip",
+   "part": "fingers",
+   "parent": "n4",
+   "ex": [
+    0.0398,
+    0.2298,
+    -0.0634
+   ],
+   "c": [
+    0.0229,
+    0.1897,
+    -0.0495
+   ],
+   "faces": 3556
+  },
+  {
+   "node": "n6",
+   "name": "finger___joint_3",
+   "part": "fingers",
+   "parent": "n5",
+   "ex": [
+    0.043,
+    0.279,
+    -0.072
+   ],
+   "c": [
+    0.0247,
+    0.2177,
+    -0.0544
+   ],
+   "faces": 10254
+  },
+  {
+   "node": "n7",
+   "name": "mcp_2",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    0.0146,
+    0.1594,
+    -0.0502
+   ],
+   "c": [
+    0.0004,
+    0.1617,
+    -0.0439
+   ],
+   "faces": 3914
+  },
+  {
+   "node": "n8",
+   "name": "pip_2",
+   "part": "fingers",
+   "parent": "n7",
+   "ex": [
+    0.016,
+    0.2094,
+    -0.0504
+   ],
+   "c": [
+    0.0012,
+    0.1905,
+    -0.044
+   ],
+   "faces": 3556
+  },
+  {
+   "node": "n9",
+   "name": "finger___joint_3_2",
+   "part": "fingers",
+   "parent": "n8",
+   "ex": [
+    0.0177,
+    0.2592,
+    -0.0466
+   ],
+   "c": [
+    0.0022,
+    0.2189,
+    -0.0418
+   ],
+   "faces": 10254
+  },
+  {
+   "node": "n10",
+   "name": "knuckle_ring_ext",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    -0.005,
+    0.1319,
+    -0.0421
+   ],
+   "c": [
+    -0.0191,
+    0.1342,
+    -0.0358
+   ],
+   "faces": 19826
+  },
+  {
+   "node": "n11",
+   "name": "mcp_3",
+   "part": "fingers",
+   "parent": "n10",
+   "ex": [
+    -0.0098,
+    0.1801,
+    -0.0548
+   ],
+   "c": [
+    -0.0218,
+    0.1611,
+    -0.0429
+   ],
+   "faces": 3914
+  },
+  {
+   "node": "n12",
+   "name": "pip_3",
+   "part": "fingers",
+   "parent": "n11",
+   "ex": [
+    -0.0149,
+    0.2283,
+    -0.0669
+   ],
+   "c": [
+    -0.0247,
+    0.189,
+    -0.0499
+   ],
+   "faces": 3556
+  },
+  {
+   "node": "n13",
+   "name": "finger___joint_3_3",
+   "part": "fingers",
+   "parent": "n12",
+   "ex": [
+    -0.0202,
+    0.2762,
+    -0.0802
+   ],
+   "c": [
+    -0.0278,
+    0.2163,
+    -0.0574
+   ],
+   "faces": 10254
+  },
+  {
+   "node": "n14",
+   "name": "knuckle_ring_ext_2",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    -0.026,
+    0.1303,
+    -0.0342
+   ],
+   "c": [
+    -0.0402,
+    0.1326,
+    -0.0279
+   ],
+   "faces": 19826
+  },
+  {
+   "node": "n15",
+   "name": "mcp_4",
+   "part": "fingers",
+   "parent": "n14",
+   "ex": [
+    -0.0317,
+    0.1785,
+    -0.0464
+   ],
+   "c": [
+    -0.0433,
+    0.1595,
+    -0.0347
+   ],
+   "faces": 3914
+  },
+  {
+   "node": "n16",
+   "name": "pinky___joint_2",
+   "part": "fingers",
+   "parent": "n15",
+   "ex": [
+    -0.0374,
+    0.2267,
+    -0.0582
+   ],
+   "c": [
+    -0.0465,
+    0.1859,
+    -0.0412
+   ],
+   "faces": 3562
+  },
+  {
+   "node": "n17",
+   "name": "pinky___joint_3",
+   "part": "fingers",
+   "parent": "n16",
+   "ex": [
+    -0.0437,
+    0.2746,
+    -0.0711
+   ],
+   "c": [
+    -0.0496,
+    0.2096,
+    -0.0476
+   ],
+   "faces": 9952
+  },
+  {
+   "node": "n18",
+   "name": "thumb___joint_1",
+   "part": "thumb",
+   "parent": "n2",
+   "ex": [
+    0.0552,
+    0.1092,
+    0.0035
+   ],
+   "c": [
+    0.041,
+    0.1115,
+    0.0098
+   ],
+   "faces": 20062
+  },
+  {
+   "node": "n19",
+   "name": "thumb___joint_2",
+   "part": "thumb",
+   "parent": "n18",
+   "ex": [
+    0.0852,
+    0.1206,
+    0.0418
+   ],
+   "c": [
+    0.0524,
+    0.1243,
+    0.0172
+   ],
+   "faces": 15810
+  },
+  {
+   "node": "n20",
+   "name": "thumb___joint_3",
+   "part": "thumb",
+   "parent": "n19",
+   "ex": [
+    0.1022,
+    0.1673,
+    0.0356
+   ],
+   "c": [
+    0.0651,
+    0.1593,
+    0.0126
+   ],
+   "faces": 10168
+  },
+  {
+   "node": "n21",
+   "name": "inner",
+   "part": "wrist",
+   "parent": "n0",
+   "ex": [
+    -0.0066,
+    0.0429,
+    -0.0249
+   ],
+   "c": [
+    -0.012,
+    0.0454,
+    -0.0044
+   ],
+   "faces": 2636
+  }
+ ],
+ "parts": [
+  {
+   "part": "wrist",
+   "nodes": [
+    "n0",
+    "n1",
+    "n21"
+   ],
+   "anchor": [
+    0.0049,
+    0.0454,
+    0.023
+   ],
+   "fields": [
+    "drive",
+    "weight_kg"
+   ]
+  },
+  {
+   "part": "palm",
+   "nodes": [
+    "n2"
+   ],
+   "anchor": [
+    -0.0011,
+    0.0944,
+    -0.0112
+   ],
+   "fields": [
+    "grip_force_n",
+    "payload_kg",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "fingers",
+   "nodes": [
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15",
+    "n16",
+    "n17"
+   ],
+   "anchor": [
+    -0.0247,
+    0.189,
+    -0.0499
+   ],
+   "fields": [
+    "dof",
+    "fingertip_force_n",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "thumb",
+   "nodes": [
+    "n18",
+    "n19",
+    "n20"
+   ],
+   "anchor": [
+    0.0524,
+    0.1243,
+    0.0172
+   ],
+   "fields": [
+    "active_dof",
+    "fingertip_force_n"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "ruka-hand-v2/RUKA-v2 / assets",
+ "source_url": "https://github.com/ruka-hand-v2/RUKA-v2/tree/f19818821c90/assets",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/ruka-hand-v2/RUKA-v2",
+  "commit": "f19818821c90f985be30ce3ea7b35e5c5db6b7ce",
+  "file": "assets/robot.urdf",
+  "format": "urdf",
+  "author": "RUKA-v2 research team",
+  "origin": "lab",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T08:38:58Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.53, 0.55, 0.58, 1]",
+   "motion: 21 joints are excluded from animation by the package motion filter, which animates only the joints it matches (index_dip, index_pip, index_mcp, index_splay, mid_dip, mid_pip, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "The paper’s hardware diagram and this file give 18 finger and thumb joints, while the project page says 16. The two wrist yokes share a pivot and provide two additional movements. The file simplifies the wrist hardware and pads and omits tendons, separate fasteners, external drives, electronics and the arm. Grey display finish. Several simulation joint limits are narrower than the travel reported in the paper, including at the thumb base. Motion is not shown.",
+   "zh": "论文硬件图和此文件显示手指（含拇指）有 18 个关节，项目网页标注为 16 个。两个腕部框架共用转动中心，另提供两个运动自由度。原始文件简化了腕部零件和指垫，未显示肌腱、独立紧固件、外置驱动器、电子设备及机械臂。采用灰色展示。仿真文件中拇指根部等关节的行程小于论文报告的活动范围，不展示运动。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Wrist",
+   "kind": "c",
+   "note": "The research URDF simplifies the mechanism and omits the external drive hardware."
+  },
+  {
+   "part": "Tendon",
+   "kind": "c",
+   "note": "No separate tendon or cable routing is modeled in the visual links."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "22 nodes in GLB, 22 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1135 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.53, 0.55, 0.58, 1]; motion: 21 joints are excluded from animation by the package motion filter, which animates only the joints it matches (index_dip, index_pip, index_mcp, index_splay, mid_dip, mid_pip, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.234 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}
