@@ -1,0 +1,514 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "hiwonder-rosorin-pro",
+ "robot": "hiwonder-rosorin-pro",
+ "asset": false,
+ "options": [],
+ "category": "education",
+ "variant": "ROSOrin Pro – Mecanum base with arm and parallel gripper",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 16,
+  "faces": 209666,
+  "bytes": 1092340
+ },
+ "height_m": 0.545,
+ "size_m": [
+  0.212,
+  0.284,
+  0.545
+ ],
+ "faces": 209666,
+ "bytes": 1092340,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0005,
+    0.0614,
+    0.0098
+   ],
+   "faces": 155863
+  },
+  {
+   "node": "n1",
+   "name": "lidar_frame",
+   "part": "sensor",
+   "parent": "n0",
+   "ex": [
+    -0.0,
+    0.0439,
+    0.0388
+   ],
+   "c": [
+    0.0004,
+    0.1053,
+    0.0486
+   ],
+   "faces": 2822
+  },
+  {
+   "node": "n2",
+   "name": "camera_link0",
+   "part": "sensor",
+   "parent": "n7",
+   "ex": [
+    -0.001,
+    0.3743,
+    -0.003
+   ],
+   "c": [
+    -0.0004,
+    0.432,
+    0.015
+   ],
+   "faces": 218
+  },
+  {
+   "node": "n3",
+   "name": "camera_link",
+   "part": "sensor",
+   "parent": "n2",
+   "ex": [
+    -0.0034,
+    0.423,
+    -0.0142
+   ],
+   "c": [
+    0.0,
+    0.4418,
+    0.0052
+   ],
+   "faces": 6212
+  },
+  {
+   "node": "n4",
+   "name": "link1",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    -0.0005,
+    0.1403,
+    0.0377
+   ],
+   "c": [
+    0.0,
+    0.2016,
+    0.0475
+   ],
+   "faces": 7827
+  },
+  {
+   "node": "n5",
+   "name": "link2",
+   "part": "arm",
+   "parent": "n4",
+   "ex": [
+    -0.0003,
+    0.2129,
+    0.0378
+   ],
+   "c": [
+    0.0002,
+    0.2743,
+    0.0476
+   ],
+   "faces": 9074
+  },
+  {
+   "node": "n6",
+   "name": "link3",
+   "part": "arm",
+   "parent": "n5",
+   "ex": [
+    -0.0003,
+    0.298,
+    0.0375
+   ],
+   "c": [
+    0.0002,
+    0.3594,
+    0.0473
+   ],
+   "faces": 9093
+  },
+  {
+   "node": "n7",
+   "name": "link4",
+   "part": "arm",
+   "parent": "n6",
+   "ex": [
+    -0.0002,
+    0.354,
+    0.0427
+   ],
+   "c": [
+    0.0003,
+    0.4154,
+    0.0525
+   ],
+   "faces": 6008
+  },
+  {
+   "node": "n8",
+   "name": "link5",
+   "part": "arm",
+   "parent": "n7",
+   "ex": [
+    -0.0006,
+    0.4019,
+    0.0283
+   ],
+   "c": [
+    0.0001,
+    0.4375,
+    0.0458
+   ],
+   "faces": 631
+  },
+  {
+   "node": "n9",
+   "name": "gripper_link",
+   "part": "gripper",
+   "parent": "n8",
+   "ex": [
+    -0.0063,
+    0.447,
+    0.049
+   ],
+   "c": [
+    -0.0028,
+    0.4606,
+    0.0564
+   ],
+   "faces": 5768
+  },
+  {
+   "node": "n10",
+   "name": "l_link",
+   "part": "gripper",
+   "parent": "n9",
+   "ex": [
+    0.0241,
+    0.4654,
+    0.0138
+   ],
+   "c": [
+    0.0117,
+    0.4693,
+    0.0397
+   ],
+   "faces": 1208
+  },
+  {
+   "node": "n11",
+   "name": "r_link",
+   "part": "gripper",
+   "parent": "n9",
+   "ex": [
+    -0.027,
+    0.4686,
+    0.0088
+   ],
+   "c": [
+    -0.0114,
+    0.4696,
+    0.0396
+   ],
+   "faces": 1320
+  },
+  {
+   "node": "n12",
+   "name": "l_in_link",
+   "part": "gripper",
+   "parent": "n9",
+   "ex": [
+    0.0126,
+    0.4907,
+    0.0336
+   ],
+   "c": [
+    0.0123,
+    0.4954,
+    0.0442
+   ],
+   "faces": 871
+  },
+  {
+   "node": "n13",
+   "name": "l_out_link",
+   "part": "gripper",
+   "parent": "n12",
+   "ex": [
+    0.0392,
+    0.533,
+    0.0335
+   ],
+   "c": [
+    0.0253,
+    0.516,
+    0.0441
+   ],
+   "faces": 937
+  },
+  {
+   "node": "n14",
+   "name": "r_in_link",
+   "part": "gripper",
+   "parent": "n9",
+   "ex": [
+    -0.0203,
+    0.4923,
+    0.033
+   ],
+   "c": [
+    -0.0137,
+    0.4958,
+    0.044
+   ],
+   "faces": 876
+  },
+  {
+   "node": "n15",
+   "name": "r_out_link",
+   "part": "gripper",
+   "parent": "n14",
+   "ex": [
+    -0.0471,
+    0.5346,
+    0.0333
+   ],
+   "c": [
+    -0.0265,
+    0.516,
+    0.0441
+   ],
+   "faces": 938
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    0.0005,
+    0.0614,
+    0.0098
+   ],
+   "fields": []
+  },
+  {
+   "part": "sensor",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3"
+   ],
+   "anchor": [
+    -0.0004,
+    0.432,
+    0.015
+   ],
+   "fields": []
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8"
+   ],
+   "anchor": [
+    0.0002,
+    0.3594,
+    0.0473
+   ],
+   "fields": []
+  },
+  {
+   "part": "gripper",
+   "nodes": [
+    "n9",
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15"
+   ],
+   "anchor": [
+    0.0123,
+    0.4954,
+    0.0442
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "Hiwonder/ROSOrin-Pro / pro",
+ "source_url": "https://github.com/Hiwonder/ROSOrin-Pro/tree/c155130387f1/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/Hiwonder/ROSOrin-Pro",
+  "commit": "c155130387f187982d606b6debc2a03d39451b76",
+  "file": "ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/rosorinpro.xacro",
+  "format": "xacro",
+  "author": "Hiwonder",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T09:44:23Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "Xacro environment properties fixed for this variant: {'MACHINE_TYPE': 'ROSOrin_Mecanum_Pro', 'LIDAR_TYPE': 'SCLIDAR'}",
+   "colours: source colours replaced by one neutral finish [0.68, 0.72, 0.76, 1]",
+   "colours: one main colour per part as shown in the maker's photo for lidar_frame, camera_link, gripper_link, l_link, r_link, l_in_link, l_out_link, r_in_link, r_out_link",
+   "motion: 11 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, l_joint, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "The Mecanum Pro with the arm upright, rather than folded as in the photo. The four wheels and display are part of one chassis mesh. The scanner housing is generic. The arm pedestal, depth camera, gripper, screen, ports, connectors, fasteners and surfaces are simplified, with no wiring or markings. The colours are illustrative. This static view does not identify the installed electronics or simulate driving, grasping or sensing.",
+   "zh": "麦克纳姆轮 Pro 版，机械臂竖直伸展，照片中则为弯曲姿态。四个车轮和显示屏与底盘为一体模型。雷达外壳为通用示意。机械臂基座、深度相机、夹爪、屏幕、端口、连接器、紧固件和表面有所简化，不含布线和标识。配色为示意。此静态视图不能用于判断电子元件型号，也不模拟行驶、抓取或感知。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Arm",
+   "kind": "c",
+   "note": "The unbent zero pose is taller than the folded pose in the photograph."
+  },
+  {
+   "part": "Gripper",
+   "kind": "c",
+   "note": "Hiwonder models the two-finger linkage with simplified pads and fasteners."
+  },
+  {
+   "part": "Scanner housing and arm pedestal",
+   "kind": "c",
+   "note": "The shared simulation housing and support posts simplify the exposed assembly beneath the arm."
+  },
+  {
+   "part": "Lidar",
+   "kind": "c",
+   "note": "The manufacturer uses one generic scanner mesh for multiple choices."
+  },
+  {
+   "part": "Depth camera",
+   "kind": "c",
+   "note": "The camera case is simplified, with no functional optical detail."
+  },
+  {
+   "part": "Wheels",
+   "kind": "c",
+   "note": "The roller wheels are integrated in the chassis mesh and do not turn."
+  },
+  {
+   "part": "Display",
+   "kind": "c",
+   "note": "The screen, chassis markings and small fittings are simplified."
+  },
+  {
+   "part": "Connectors and ports",
+   "kind": "c",
+   "note": "Small connectors, port details and fasteners are simplified on Hiwonder’s original meshes."
+  },
+  {
+   "part": "Wiring",
+   "kind": "c",
+   "note": "The simulation meshes omit external wiring."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "16 nodes in GLB, 16 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1066 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "Xacro environment properties fixed for this variant: {'MACHINE_TYPE': 'ROSOrin_Mecanum_Pro', 'LIDAR_TYPE': 'SCLIDAR'}; colours: source colours replaced by one neutral finish [0.68, 0.72, 0.76, 1]; colours: one main colour per part as shown in the maker's photo for lidar_frame, camera_link, gripper_link, l_link, r_link, l_in_link, l_out_link, r_in_link, r_out_link"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.545 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

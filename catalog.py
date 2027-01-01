@@ -3890,6 +3890,47 @@ CATALOG.append(dict(
            '升降波纹罩、夹爪安装座、接口、滚轮和紧固件有所简化。仿真惯性参数与产品重量不同。此图不表示工作范围、净空、负载或感知性能。')],
 ))
 
+CATALOG.append(dict(
+    gri='hiwonder-rosorin-pro', cat='education', variant='ROSOrin Pro – Mecanum base with arm and parallel gripper',
+    src='git:https://github.com/Hiwonder/ROSOrin-Pro@c155130387f187982d606b6debc2a03d39451b76:ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/rosorinpro.xacro',
+    author='Hiwonder', origin='maker', license='MIT', license_file='LICENSE',
+    opts=dict(xacro_env_properties=dict(MACHINE_TYPE='ROSOrin_Mecanum_Pro', LIDAR_TYPE='SCLIDAR'),
+              motion=r'(?!)', yaw_deg=-90, colour=[.68, .72, .76, 1],
+              part_colours={r'^(lidar_frame|camera_link)$': [.34, .37, .40, 1],
+                            r'^(?:gripper|[lr](_in|_out)?)_link$': [.37, .40, .43, 1]},
+              parts={r'^(?:camera|lidar)': 'sensor', r'^base_link$': 'base', r'^link[1-5]$': 'arm',
+                     r'^(?:gripper|[lr](_in|_out)?)_link$': 'gripper'}),
+    claims=[
+        'Hiwonder ROSOrin-Pro, orin-nano branch, ROS2 pro/rosorinpro.xacro. The two top-level environment properties '
+        'select the Mecanum Pro base and SCLIDAR; expanded links and joints compared equal to the native Xacro expansion. '
+        'The lidar mesh is common to the scanner choices. The same visual assets appear on the orin-nx branch. '
+        'The single base_link mesh contains the wheels, roller assemblies, chassis and display. The review packet includes '
+        'native-base.stl and native-base.png (unmodified base and side/top projections), native-geometry.xml and '
+        'converted-input.xml (links and joints with paths normalized), and source-check.txt with all 16 original '
+        'mesh Git hashes, part groups and native versus final triangle counts. No new geometry is added.',
+        'Zero pose: 284.257 × 211.947 × 544.648 mm, versus the Ultimate Kit specification of 284 × 212 × 544 mm. '
+        'Six independent servo positions: joint1–joint5 plus r_joint in the gripper, five further joints mimic r_joint. '
+        'The depth camera attaches to link4 via camera_link0. No chassis motion or electronics are inferred.'],
+    photo_resolution=[
+        dict(part='Arm', kind='c', note='The unbent zero pose is taller than the folded pose in the photograph.'),
+        dict(part='Gripper', kind='c', note='Hiwonder models the two-finger linkage with simplified pads and fasteners.'),
+        dict(part='Scanner housing and arm pedestal', kind='c', note='The shared simulation housing and support posts simplify the exposed assembly beneath the arm.'),
+        dict(part='Lidar', kind='c', note='The manufacturer uses one generic scanner mesh for multiple choices.'),
+        dict(part='Depth camera', kind='c', note='The camera case is simplified, with no functional optical detail.'),
+        dict(part='Wheels', kind='c', note='The roller wheels are integrated in the chassis mesh and do not turn.'),
+        dict(part='Display', kind='c', note='The screen, chassis markings and small fittings are simplified.'),
+        dict(part='Connectors and ports', kind='c', note='Small connectors, port details and fasteners are simplified on Hiwonder’s original meshes.'),
+        dict(part='Wiring', kind='c', note='The simulation meshes omit external wiring.')],
+    limits=[dict(
+        en='The Mecanum Pro with the arm upright, rather than folded as in the photo. The four wheels and display '
+           'are part of one chassis mesh. The scanner housing is generic. The arm pedestal, depth camera, gripper, screen, '
+           'ports, connectors, fasteners and surfaces are simplified, with no wiring or markings. The colours are illustrative. '
+           'This static view does not identify the installed electronics or simulate driving, grasping or sensing.',
+        zh='麦克纳姆轮 Pro 版，机械臂竖直伸展，照片中则为弯曲姿态。四个车轮和显示屏与底盘为一体模型。'
+           '雷达外壳为通用示意。机械臂基座、深度相机、夹爪、屏幕、端口、连接器、紧固件和表面有所简化，不含布线和标识。配色为示意。'
+           '此静态视图不能用于判断电子元件型号，也不模拟行驶、抓取或感知。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

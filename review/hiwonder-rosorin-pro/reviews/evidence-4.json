@@ -1,0 +1,197 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "1b6a784905d7",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f5c4efdffeLRgrmKsv9Tf0jI",
+ "started": "2027-01-01T09:45:18Z",
+ "seconds": 47,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "grep",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/rosorinpro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.hiwonder.com/products/rosorin-pro",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.hiwonder.com/products/rosorin-pro)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/ROSOrin-Pro/blob/c155130387f187982d606b6debc2a03d39451b76/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/ROSOrin-Pro/tree/c155130387f1/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "source-check.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "native-base.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/gripper.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/car_mecanum.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/Hiwonder/ROSOrin-Pro/git/trees/c155130387f187982d606b6debc2a03d39451b76?recursive=1",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "view.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "grep",
+   "target": "~/.local/share/opencode/tool-output/tool_2d0a3f3f1001dd4Phq9jP1BDY7",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/depth_camera.urdf.xacro",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned Hiwonder repository calls the product ROSOrin Pro and links the listing’s product page; rosorinpro.xacro names the robot rosorinpro and includes the mobile base, arm, gripper and sensors. The rendered model and supplied maker image are consistent with that product."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source includes car_mecanum.urdf.xacro, arm and gripper files; sheet.png shows a four-Mecanum-wheel base and parallel gripper. No additional options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root MIT LICENSE, and the source references meshes within that repository. No separate restrictive mesh licence was identified; the description package’s licence field is an unfilled TODO, not a contrary licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notices. The licence text in facts.json matches the source. The README mentions educational and research purposes but does not state an exclusive-use restriction."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured 284 × 212 × 545 mm approximately matches the listing’s 284 × 212 × 544 mm Ultimate Kit specification. The maker product page could not be independently fetched because it returned HTTP 429."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source describes five arm joints and one independent gripper joint, with five gripper joints mimicking it, consistent with the listing’s six servos. view.json has no animated joints; facts.json discloses a static view and does not claim simulated grasping or driving."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source and review images support the labelled base, sensors, arm and gripper. The limitations disclose simplified geometry, generic scanner housing, illustrative colours and the single chassis mesh; the explode note does not claim a disassembly procedure. Some production claims, including cross-branch mesh equality and exact conversion equivalence, were not independently verified."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "source-check.txt",
+   "native-base.png",
+   "sheet.png",
+   "view.json",
+   "https://github.com/Hiwonder/ROSOrin-Pro/tree/c155130387f1/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro",
+   "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/README.md",
+   "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/LICENSE",
+   "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/package.xml",
+   "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/rosorinpro.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/car_mecanum.urdf.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/gripper.urdf.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/depth_camera.urdf.xacro",
+   "https://api.github.com/repos/Hiwonder/ROSOrin-Pro/git/trees/c155130387f187982d606b6debc2a03d39451b76?recursive=1",
+   "https://www.hiwonder.com/products/rosorin-pro (fetch returned HTTP 429)"
+  ],
+  "summary": "The evidence supports the ROSOrin Pro identity, labelled static variant and MIT-licensed use, although the maker product page was unavailable and some conversion claims could not be independently verified."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned Hiwonder repository calls the product ROSOrin Pro and links the listing’s product page; rosorinpro.xacro names the robot rosorinpro and includes the mobile base, arm, gripper and sensors. The rendered model and supplied maker image are consistent with that product.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The source includes car_mecanum.urdf.xacro, arm and gripper files; sheet.png shows a four-Mecanum-wheel base and parallel gripper. No additional options are claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository has a root MIT LICENSE, and the source references meshes within that repository. No separate restrictive mesh licence was identified; the description package’s licence field is an unfilled TODO, not a contrary licence.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned MIT licence permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notices. The licence text in facts.json matches the source. The README mentions educational and research purposes but does not state an exclusive-use restriction.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The measured 284 × 212 × 545 mm approximately matches the listing’s 284 × 212 × 544 mm Ultimate Kit specification. The maker product page could not be independently fetched because it returned HTTP 429.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source describes five arm joints and one independent gripper joint, with five gripper joints mimicking it, consistent with the listing’s six servos. view.json has no animated joints; facts.json discloses a static view and does not claim simulated grasping or driving.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source and review images support the labelled base, sensors, arm and gripper. The limitations disclose simplified geometry, generic scanner housing, illustrative colours and the single chassis mesh; the explode note does not claim a disassembly procedure. Some production claims, including cross-branch mesh equality and exact conversion equivalence, were not independently verified.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"source-check.txt\",\"native-base.png\",\"sheet.png\",\"view.json\",\"https://github.com/Hiwonder/ROSOrin-Pro/tree/c155130387f1/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro\",\"https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/README.md\",\"https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/LICENSE\",\"https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/package.xml\",\"https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/rosorinpro.xacro\",\"https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/car_mecanum.urdf.xacro\",\"https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/gripper.urdf.xacro\",\"https://raw.githubusercontent.com/Hiwonder/ROSOrin-Pro/c155130387f187982d606b6debc2a03d39451b76/ROS2/src_ros2/src/simulations/rosorin_description/urdf/pro/depth_camera.urdf.xacro\",\"https://api.github.com/repos/Hiwonder/ROSOrin-Pro/git/trees/c155130387f187982d606b6debc2a03d39451b76?recursive=1\",\"https://www.hiwonder.com/products/rosorin-pro (fetch returned HTTP 429)\"],\"summary\":\"The evidence supports the ROSOrin Pro identity, labelled static variant and MIT-licensed use, although the maker product page was unavailable and some conversion claims could not be independently verified.\"}",
+ "sandbox": true,
+ "listing_sha": "34f5f4950748",
+ "evidence_basis": "4110d6c7ea86"
+}
