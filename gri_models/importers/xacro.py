@@ -18,7 +18,8 @@ def packages(repo_dir: Path) -> dict[str, Path]:
 
 
 def expand(path: Path, repo_dir: Path, args: dict | None = None, out: Path | None = None,
-           extra: dict | None = None, *, omit_material_include: str | None = None) -> Path:
+           extra: dict | None = None, *, omit_material_include: str | None = None,
+           env_properties: dict[str, str] | None = None) -> Path:
     pkgs = {**packages(repo_dir), **{k: Path(v) for k, v in (extra or {}).items()}}
 
     def find(pkg):
@@ -42,19 +43,31 @@ def expand(path: Path, repo_dir: Path, args: dict | None = None, out: Path | Non
     xacro.safe_eval = legacy_extra_include
     try:
         mappings = {k: str(v) for k, v in (args or {}).items()}
+        if omit_material_include or env_properties:
+            xacro.init_stacks(str(path))
+            doc = xacro.parse(None, str(path))
+            root = doc.documentElement
+            # Freeze a manufacturer's top-level variant selectors. Do not export
+            # process-wide variables or change the resolver for nested includes.
+            for key, value in (env_properties or {}).items():
+                if not re.fullmatch(r'[A-Z_][A-Z_0-9]*', key) or not re.fullmatch(r'[A-Za-z0-9_-]+', value):
+                    raise ValueError('expected a literal Xacro environment selector')
+                properties = [node for node in root.childNodes if node.nodeName == 'xacro:property'
+                              and node.getAttribute('value') == f'$(env {key})']
+                if len(properties) != 1:
+                    raise ValueError(f'expected exactly one Xacro environment property for {key}')
+                properties[0].setAttribute('value', value)
         if omit_material_include:
             # Some robots import a separately licensed colour palette. Omit that one
             # top-level include before expansion, without opening it or changing the checkout.
             if not re.fullmatch(r'\$\(find \w+\)/urdf/materials\.urdf\.xacro', omit_material_include):
                 raise ValueError('expected a package material palette')
-            xacro.init_stacks(str(path))
-            doc = xacro.parse(None, str(path))
-            root = doc.documentElement
             matches = [node for node in root.childNodes
                        if node.nodeName == 'xacro:include' and node.getAttribute('filename') == omit_material_include]
             if len(matches) != 1:
                 raise ValueError('expected exactly one matching top-level material palette include')
             root.removeChild(matches[0])
+        if omit_material_include or env_properties:
             xacro.process_doc(doc, mappings=mappings)
         else:
             doc = xacro.process_file(str(path), mappings=mappings)

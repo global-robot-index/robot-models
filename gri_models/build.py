@@ -142,6 +142,8 @@ def load_ir(res, opts):
         found = {**(res.packages or {}), **{k: str(r.path) for k, r in extra.items()}}
         palette = opts.get('omit_material_include')
         kwargs = {'omit_material_include': palette} if palette else {}
+        if opts.get('xacro_env_properties'):
+            kwargs['env_properties'] = opts['xacro_env_properties']
         path = xacro.expand(res.path, res.repo_dir, args, out, found, **kwargs)
         pkgs = {**xacro.packages(res.repo_dir), **{k: Path(v) for k, v in found.items()}}
         if cfg != 'ros2_control':
@@ -155,6 +157,8 @@ def load_ir(res, opts):
         text = Path(path).read_text(errors='ignore')
         if palette:
             ir.notes.append(f'colour palette omitted before Xacro expansion: {palette}; display colours supplied separately')
+        if opts.get('xacro_env_properties'):
+            ir.notes.append(f"Xacro environment properties fixed for this variant: {opts['xacro_env_properties']}")
         # A macro can also contribute a visual primitive with no filename left after expansion.
         macros = set(opts.get('include_macro_notices', ()))
         if not macros.issubset(extra):

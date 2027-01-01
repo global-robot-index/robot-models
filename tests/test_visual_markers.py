@@ -147,3 +147,17 @@ def test_unused_palette_can_be_excluded_without_opening_it(tmp_path):
         xacro.expand(src, tmp_path, omit_material_include=palette.replace('palette', 'other'))
     with pytest.raises(ValueError, match='material palette'):
         xacro.expand(src, tmp_path, omit_material_include='link.xacro')
+
+
+def test_variant_selectors_are_local_to_one_expansion(tmp_path, monkeypatch):
+    monkeypatch.setenv('LIDAR_TYPE', 'other')
+    src = tmp_path / 'robot.xacro'
+    src.write_text('<robot xmlns:xacro="http://ros.org/wiki/xacro">'
+                   '<xacro:property name="type_id" value="$(env LIDAR_TYPE)"/>'
+                   '<link name="${type_id}"/></robot>')
+    assert 'name="SCLIDAR"' in xacro.expand(src, tmp_path, env_properties={'LIDAR_TYPE': 'SCLIDAR'}).read_text()
+    assert 'name="other"' in xacro.expand(src, tmp_path).read_text()
+    with pytest.raises(ValueError, match='exactly one'):
+        xacro.expand(src, tmp_path, env_properties={'LIDAR': 'SCLIDAR'})
+    with pytest.raises(ValueError, match='literal'):
+        xacro.expand(src, tmp_path, env_properties={'LIDAR_TYPE': '$(env OTHER)'})
