@@ -1,6 +1,6 @@
 # Robot 3D models
 
-316 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+318 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -232,6 +232,8 @@
 | [RealMan Robotics RM75 Standard](rm75/) | RM75 Standard — 7 axes, 5 kg payload, 610 mm reach; no 6F/6FB sensor | [RealManRobot/rm_robot](https://github.com/RealManRobot/rm_robot) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/rm75#model3d) |
 | [RealMan Robotics RML63 Standard](rml63/) | RML63 Standard — 6 axes, 3 kg payload, 900 mm reach; no 6F/6FB sensor | [RealManRobot/rm_robot](https://github.com/RealManRobot/rm_robot) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/rml63#model3d) |
 | [Robotera STAR1](robotera-star1/) | STAR1 with XHAND1 hands, upright pose (RobotEra model file "l3_with_hand_fixedpin_xml") | [roboterax/models](https://github.com/roboterax/models) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/robotera-star1#model3d) |
+| [ROBOTERA XHAND 1 PRO](robotera-xhand-1-pro/) | XHAND1 Pro – right hand (URDF V1.1) | [roboterax/xhand1pro](https://github.com/roboterax/xhand1pro) | MIT | [3D view](https://globalrobotindex.com/en/robots/robotera-xhand-1-pro#model3d) |
+| [Robotera XHAND1](robotera-xhand1/) | XHAND1 – left hand (MH2.25) | [roboterax/xhand1](https://github.com/roboterax/xhand1) | MIT | [3D view](https://globalrobotindex.com/en/robots/robotera-xhand1#model3d) |
 | [Robotiq Hand-E](robotiq-hand-e/) | Hand-E, 50 mm stroke (Robotiq model file "robotiq_hand_e_gripper") | [robotiq/robotiq-ros](https://github.com/robotiq/robotiq-ros) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/robotiq-hand-e#model3d) |
 | [Robotis HX5-D20-MLT](robotis-hx5-d20-mlt/) | HX5-D20-MLT (left, XM335, tactile fingertips; maker geometry hx5_d20_rev2) | [ROBOTIS-GIT/robotis_hand](https://github.com/ROBOTIS-GIT/robotis_hand) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/robotis-hx5-d20-mlt#model3d) |
 | [Robotis HX5-D20-MRT](robotis-hx5-d20-mrt/) | HX5-D20-MRT (right, XM335, tactile fingertips; maker geometry hx5_d20_rev2) | [ROBOTIS-GIT/robotis_hand](https://github.com/ROBOTIS-GIT/robotis_hand) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/robotis-hx5-d20-mrt#model3d) |

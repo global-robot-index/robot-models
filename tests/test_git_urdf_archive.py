@@ -1,0 +1,79 @@
+"""Offline tests for resolving URDF packages inside ZIPs committed to Git.
+
+Uses a real local git repository in a temporary cache so no network is touched.
+"""
+from __future__ import annotations
+
+import io
+import subprocess
+import zipfile
+from pathlib import Path
+
+import pytest
+
+from gri_models.sources import resolve as R
+
+URL = 'https://github.com/example/robots'
+REPO_DIR = 'https-github-com-example-robots'
+URDF = b'<robot name="right"><link name="base"/></robot>\n'
+STL = b'STL-CONTENT'
+LICENSE = 'MIT License\n\nCopyright (c) 2026 Example Robots\n'
+
+
+def _zip_bytes(members: dict[str, bytes]) -> bytes:
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, 'w', zipfile.ZIP_DEFLATED) as z:
+        for name, data in members.items():
+            z.writestr(name, data)
+    return buf.getvalue()
+
+
+def _git(repo: Path, *args: str) -> str:
+    return subprocess.run(
+        ['git', *args], cwd=repo, check=True, capture_output=True, text=True
+    ).stdout.strip()
+
+
+def _fake_repo(cache: Path, zip_bytes: bytes) -> str:
+    """Commit the ZIP into a throwaway local clone at the expected cache path."""
+    repo = cache / 'git' / REPO_DIR
+    (repo / 'downloads').mkdir(parents=True)
+    (repo / 'downloads' / 'Robot.zip').write_bytes(zip_bytes)
+    _git(repo, 'init', '-q')
+    _git(repo, 'add', 'downloads')
+    _git(repo, '-c', 'user.name=Test', '-c', 'user.email=test@example.org',
+         'commit', '-q', '-m', 'test')
+    return _git(repo, 'rev-parse', 'HEAD')
+
+
+def test_zip_urdf_resolves_with_provenance(tmp_path: Path, monkeypatch) -> None:
+    sha = _fake_repo(tmp_path, _zip_bytes({
+        'robot/urdf/right.urdf': URDF,
+        'robot/meshes/part.STL': STL,
+        'robot/LICENSE': LICENSE.encode(),
+    }))
+    monkeypatch.setattr(R, 'CACHE', tmp_path)
+
+    r = R.resolve(f'git:{URL}@{sha}:downloads/Robot.zip!robot/urdf/right.urdf')
+
+    assert r.path.read_bytes() == URDF
+    assert (r.path.parent / '../meshes/part.STL').resolve().read_bytes() == STL
+    assert r.fmt == 'urdf'
+    assert r.commit == sha
+    assert r.license_text == LICENSE
+    assert r.archive_path == 'downloads/Robot.zip'
+    assert r.archive_member == 'robot/urdf/right.urdf'
+
+
+def test_zip_slip_member_rejected_and_no_file_written(tmp_path: Path, monkeypatch) -> None:
+    sha = _fake_repo(tmp_path, _zip_bytes({
+        'robot/urdf/right.urdf': URDF,
+        '../escape.txt': b'escaped',
+    }))
+    monkeypatch.setattr(R, 'CACHE', tmp_path)
+
+    with pytest.raises(ValueError):
+        R.resolve(f'git:{URL}@{sha}:downloads/Robot.zip!robot/urdf/right.urdf')
+
+    assert not (tmp_path / 'escape.txt').exists()
+    assert list(tmp_path.rglob('escape.txt')) == []

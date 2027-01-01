@@ -1,7 +1,7 @@
 # Robotera XHAND1 3D model
 
 **Model shown:** XHAND1 – left hand (MH2.25)  
-Specs, photos and sources: [Robotera XHAND1 on Global Robot Index](https://globalrobotindex.com/en/robots/robotera-xhand1).  
+Interactive 3D, specs and sources: [Robotera XHAND1 on Global Robot Index](https://globalrobotindex.com/en/robots/robotera-xhand1#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/robotera-xhand1) · [all Robotera robots](https://globalrobotindex.com/en/companies/robotera) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -31,7 +31,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =robotera-xhand1`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/robotera-xhand1--6c8a58c7bdb4.glb) (version `6c8a58c7bdb4`), or rebuild it with `python -m gri_models.build =robotera-xhand1`.
 - Size: 0.208 m tall, 175892 triangles, 890 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/robotera-xhand1/`](../../review/robotera-xhand1/).

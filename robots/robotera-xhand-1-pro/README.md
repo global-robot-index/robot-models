@@ -1,7 +1,7 @@
 # ROBOTERA XHAND 1 PRO 3D model
 
 **Model shown:** XHAND1 Pro – right hand (URDF V1.1)  
-Specs, photos and sources: [ROBOTERA XHAND 1 PRO on Global Robot Index](https://globalrobotindex.com/en/robots/robotera-xhand-1-pro).  
+Interactive 3D, specs and sources: [ROBOTERA XHAND 1 PRO on Global Robot Index](https://globalrobotindex.com/en/robots/robotera-xhand-1-pro#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/robotera-xhand-1-pro) · [all Robotera robots](https://globalrobotindex.com/en/companies/robotera) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -30,7 +30,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =robotera-xhand-1-pro`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/robotera-xhand-1-pro--6a8c6785b798.glb) (version `6a8c6785b798`), or rebuild it with `python -m gri_models.build =robotera-xhand-1-pro`.
 - Size: 0.226 m tall, 220000 triangles, 1147 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/robotera-xhand-1-pro/`](../../review/robotera-xhand-1-pro/).
