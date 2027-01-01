@@ -1,7 +1,7 @@
 # Standard Bots Thor 3D model
 
 **Model shown:** Thor – six-axis arm  
-Specs, photos and sources: [Standard Bots Thor on Global Robot Index](https://globalrobotindex.com/en/robots/standard-bots-thor).  
+Interactive 3D, specs and sources: [Standard Bots Thor on Global Robot Index](https://globalrobotindex.com/en/robots/standard-bots-thor#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/standard-bots-thor) · [all Standard Bots robots](https://globalrobotindex.com/en/companies/standard-bots) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -31,7 +31,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =standard-bots-thor`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/standard-bots-thor--d4011a9754df.glb) (version `d4011a9754df`), or rebuild it with `python -m gri_models.build =standard-bots-thor`.
 - Size: 2.264 m tall, 220000 triangles, 1253 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/standard-bots-thor/`](../../review/standard-bots-thor/).
