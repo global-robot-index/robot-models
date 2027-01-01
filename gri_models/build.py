@@ -151,8 +151,12 @@ def load_ir(res, opts):
                            omit_visual_markers=opts.get('omit_visual_markers'), tool_root=opts.get('tool_root'))
             ir.notes.append('pose: initial joint positions from the ros2_control block of the source files ' + ', '.join(f'{k}={v:g}' for k, v in cfg.items() if v))
         text = Path(path).read_text(errors='ignore')
-        # packages whose files the expanded model really uses (meshes): their licences ship with the package
-        ir.packages_used = [(k, r) for k, r in extra.items() if f'package://{k}/' in text or str(r.path) in text]
+        # A macro can also contribute a visual primitive with no filename left after expansion.
+        macros = set(opts.get('include_macro_notices', ()))
+        if not macros.issubset(extra):
+            raise ValueError(f'unknown Xacro package for attribution: {sorted(macros - extra.keys())}')
+        ir.packages_used = [(k, r) for k, r in extra.items()
+                            if k in macros or f'package://{k}/' in text or str(r.path) in text]
         for k, r in extra.items():
             ir.notes.append(f'xacro package {k} taken from {r.repo_url} at {r.commit[:12]}')
         return ir

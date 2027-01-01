@@ -119,3 +119,17 @@ def test_load_ir_plumbing(source, tmp_path, monkeypatch, fmt, cfg):
     ir = build.load_ir(res, {'cfg': cfg, 'omit_visual_markers': [RULE]})
     assert ir.bodies[1].pieces == []
     assert len(ir.joints) == 2
+
+
+def test_macro_supplied_visual_keeps_attribution_after_expansion(source, tmp_path, monkeypatch):
+    res = SimpleNamespace(path=source, fmt='xacro', mesh_dir=None, repo_dir=tmp_path,
+                          xacro_args={}, packages={})
+    dep = SimpleNamespace(path=tmp_path / 'camera', repo_url='https://example.com/camera', commit='a' * 40)
+    monkeypatch.setattr(build, 'ROOT', tmp_path)
+    monkeypatch.setattr(build, 'resolve', lambda spec: dep)
+    monkeypatch.setattr(xacro, 'expand', lambda *args: source)
+    monkeypatch.setattr(xacro, 'packages', lambda *args: {})
+    opts = {'packages': {'camera': 'camera-source'}, 'include_macro_notices': ['camera']}
+    assert build.load_ir(res, opts).packages_used == [('camera', dep)]
+    with pytest.raises(ValueError, match='unknown Xacro package'):
+        build.load_ir(res, {**opts, 'include_macro_notices': ['sensor']})
