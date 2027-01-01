@@ -1,6 +1,6 @@
 # Robot 3D models
 
-343 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+344 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -155,6 +155,7 @@
 | [Hesai XT32](hesai-xt32/) | XT32 — static exterior; hardware revision unmarked in source | [clearpathrobotics/clearpath_common](https://github.com/clearpathrobotics/clearpath_common) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/hesai-xt32#model3d) |
 | [Hiwonder ArmPi Ultra](hiwonder-armpi-ultra/) | ArmPi Ultra – arm with depth camera and gripper | [Hiwonder/ArmPi-Ultra](https://github.com/Hiwonder/ArmPi-Ultra) | MIT | [3D view](https://globalrobotindex.com/en/robots/hiwonder-armpi-ultra#model3d) |
 | [Hiwonder ClawPi](hiwonder-clawpi/) | ClawPi – Mecanum chassis with LiDAR and front claw | [Hiwonder/ClawPi](https://github.com/Hiwonder/ClawPi) | MIT | [3D view](https://globalrobotindex.com/en/robots/hiwonder-clawpi#model3d) |
+| [Hiwonder JetArm](hiwonder-jetarm/) | JetArm – Jetson Nano ROS 1, GEMINI camera and rear display | [Hiwonder/JetArm-ROS](https://github.com/Hiwonder/JetArm-ROS) | MIT | [3D view](https://globalrobotindex.com/en/robots/hiwonder-jetarm#model3d) |
 | [Hiwonder JetHexa](hiwonder-jethexa/) | JetHexa Advanced – Jetson Nano (ROS 1), G4 LiDAR and depth camera | [Hiwonder/JetHexa](https://github.com/Hiwonder/JetHexa) | MIT | [3D view](https://globalrobotindex.com/en/robots/hiwonder-jethexa#model3d) |
 | [Hiwonder NexArm](hiwonder-nexarm/) | NexArm – standalone arm with parallel gripper | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | MIT | [3D view](https://globalrobotindex.com/en/robots/hiwonder-nexarm#model3d) |
 | [Hiwonder ROSOrin Pro](hiwonder-rosorin-pro/) | ROSOrin Pro – Mecanum base with arm and parallel gripper | [Hiwonder/ROSOrin-Pro](https://github.com/Hiwonder/ROSOrin-Pro) | MIT | [3D view](https://globalrobotindex.com/en/robots/hiwonder-rosorin-pro#model3d) |
