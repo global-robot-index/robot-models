@@ -1,0 +1,173 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "c5a1287b57fb",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fe7be1dffe3ps0sIakVNtAaI",
+ "started": "2027-01-01T07:13:00Z",
+ "seconds": 22,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/05-media.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/closeup-wrist.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The cylindrical base, forked shoulder, elongated upper-arm cover and compact wrist match the KR 4 family shown in refs/01-photo.jpg and refs/05-media.jpg; the pose differs."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative base, arm-link and wrist proportions are plausible against refs/01-photo.jpg and refs/05-media.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated arm is visible, with no duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The base, arm shells, wrist and tool flange are present. The wrist-side opening and connectors are omitted, as disclosed to visitors."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/front.png and renders/perspective.png the major links and flange appear joined in the expected order."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "The shells are faceted, but the inspected assembled and exploded views do not show severe broken geometry."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "White arm shells, orange marking and dark grey base and flange are consistent with the references; flat finishes are acceptable."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "renders/parts.png assigns base, arm, wrist and flange labels to the corresponding regions."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognizable links along the assembly without sending pieces to unrelated locations."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The inspected renders show link shells and simple joint faces, not added motors, boards or gears."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting feet",
+    "same_shape": "yes",
+    "note": "The cylindrical base and mounting foot broadly match refs/01-photo.jpg, with simplified surface detail."
+   },
+   {
+    "part": "Shoulder/body",
+    "same_shape": "yes",
+    "note": "The rounded paired shoulder housings and open fork match the general form in refs/05-media.jpg."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "The upright link and elongated side cover match the reference shape, allowing for pose and faceting."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The tapered link from the elbow toward the wrist is consistent with refs/01-photo.jpg."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The compact covered wrist and circular flange have the same general form; flange detail is simplified."
+   },
+   {
+    "part": "Wrist connectors and ports",
+    "same_shape": "no",
+    "note": "refs/05-media.jpg shows openings and connectors beneath the wrist cover that are not shown in renders/closeup-wrist.png; this omission is disclosed."
+   },
+   {
+    "part": "Covers",
+    "same_shape": "yes",
+    "note": "The prominent elongated arm and wrist covers are recognizable, although small fasteners and openings are simplified."
+   },
+   {
+    "part": "Head, gripper, wheels or tracks",
+    "same_shape": "not_visible",
+    "note": "None are shown as part of the robot in the inspected references; the pictured end is a tool flange."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The wrist-side opening and connectors visible in the reference are omitted; the visitor limitation explicitly discloses this.",
+    "where": "renders/closeup-wrist.png; refs/05-media.jpg",
+    "fix_hint": "Retain the disclosure or add the missing details if a more detailed source model becomes available."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "renders/closeup-wrist.png",
+   "refs/01-photo.jpg",
+   "refs/05-media.jpg"
+  ],
+  "summary": "The model visually matches the robot family and its major parts, with a disclosed minor omission of wrist connector detail."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The cylindrical base, forked shoulder, elongated upper-arm cover and compact wrist match the KR 4 family shown in refs/01-photo.jpg and refs/05-media.jpg; the pose differs.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative base, arm-link and wrist proportions are plausible against refs/01-photo.jpg and refs/05-media.jpg.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated arm is visible, with no duplicated limb.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The base, arm shells, wrist and tool flange are present. The wrist-side opening and connectors are omitted, as disclosed to visitors.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In renders/front.png and renders/perspective.png the major links and flange appear joined in the expected order.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"The shells are faceted, but the inspected assembled and exploded views do not show severe broken geometry.\"},\"materials\":{\"result\":\"pass\",\"note\":\"White arm shells, orange marking and dark grey base and flange are consistent with the references; flat finishes are acceptable.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"renders/parts.png assigns base, arm, wrist and flange labels to the corresponding regions.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates recognizable links along the assembly without sending pieces to unrelated locations.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The inspected renders show link shells and simple joint faces, not added motors, boards or gears.\"}},\"parts_check\":[{\"part\":\"Base and mounting feet\",\"same_shape\":\"yes\",\"note\":\"The cylindrical base and mounting foot broadly match refs/01-photo.jpg, with simplified surface detail.\"},{\"part\":\"Shoulder/body\",\"same_shape\":\"yes\",\"note\":\"The rounded paired shoulder housings and open fork match the general form in refs/05-media.jpg.\"},{\"part\":\"Upper arm\",\"same_shape\":\"yes\",\"note\":\"The upright link and elongated side cover match the reference shape, allowing for pose and faceting.\"},{\"part\":\"Forearm\",\"same_shape\":\"yes\",\"note\":\"The tapered link from the elbow toward the wrist is consistent with refs/01-photo.jpg.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"The compact covered wrist and circular flange have the same general form; flange detail is simplified.\"},{\"part\":\"Wrist connectors and ports\",\"same_shape\":\"no\",\"note\":\"refs/05-media.jpg shows openings and connectors beneath the wrist cover that are not shown in renders/closeup-wrist.png; this omission is disclosed.\"},{\"part\":\"Covers\",\"same_shape\":\"yes\",\"note\":\"The prominent elongated arm and wrist covers are recognizable, although small fasteners and openings are simplified.\"},{\"part\":\"Head, gripper, wheels or tracks\",\"same_shape\":\"not_visible\",\"note\":\"None are shown as part of the robot in the inspected references; the pictured end is a tool flange.\"}],\"defects\":[{\"severity\":\"minor\",\"issue\":\"The wrist-side opening and connectors visible in the reference are omitted; the visitor limitation explicitly discloses this.\",\"where\":\"renders/closeup-wrist.png; refs/05-media.jpg\",\"fix_hint\":\"Retain the disclosure or add the missing details if a more detailed source model becomes available.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"renders/closeup-wrist.png\",\"refs/01-photo.jpg\",\"refs/05-media.jpg\"],\"summary\":\"The model visually matches the robot family and its major parts, with a disclosed minor omission of wrist connector detail.\"}",
+ "sandbox": true,
+ "listing_sha": "0e084c4635ab",
+ "evidence_basis": "4346204a3125"
+}

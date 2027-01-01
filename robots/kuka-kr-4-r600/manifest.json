@@ -1,0 +1,483 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "kuka-kr-4-r600",
+ "robot": "kuka-kr-4-r600",
+ "asset": false,
+ "options": [],
+ "category": "industrial-arm",
+ "variant": "KR 4 R600",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 7,
+  "faces": 46921,
+  "bytes": 262016
+ },
+ "height_m": 0.698,
+ "size_m": [
+  0.653,
+  0.228,
+  0.698
+ ],
+ "faces": 46921,
+ "bytes": 262016,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts",
+  "joints"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.1766,
+    0.0789,
+    0.0108
+   ],
+   "faces": 8722
+  },
+  {
+   "node": "n1",
+   "name": "link_1",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.1097,
+    0.1648,
+    -0.057
+   ],
+   "c": [
+    -0.067,
+    0.2437,
+    -0.0463
+   ],
+   "faces": 5530
+  },
+  {
+   "node": "n2",
+   "name": "link_2",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.0785,
+    0.4123,
+    -0.0413
+   ],
+   "c": [
+    -0.0983,
+    0.4928,
+    -0.0304
+   ],
+   "faces": 11273
+  },
+  {
+   "node": "n3",
+   "name": "link_3",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.2141,
+    0.5661,
+    -0.0376
+   ],
+   "c": [
+    0.0373,
+    0.6466,
+    -0.0267
+   ],
+   "faces": 6581
+  },
+  {
+   "node": "n4",
+   "name": "link_4",
+   "part": "wrist",
+   "parent": "n3",
+   "ex": [
+    0.3904,
+    0.5581,
+    -0.0467
+   ],
+   "c": [
+    0.2136,
+    0.6386,
+    -0.0358
+   ],
+   "faces": 7061
+  },
+  {
+   "node": "n5",
+   "name": "link_5",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    0.4422,
+    0.5641,
+    -0.0164
+   ],
+   "c": [
+    0.2654,
+    0.6445,
+    -0.0055
+   ],
+   "faces": 4682
+  },
+  {
+   "node": "n6",
+   "name": "link_6",
+   "part": "flange",
+   "parent": "n5",
+   "ex": [
+    0.4967,
+    0.5661,
+    -0.0112
+   ],
+   "c": [
+    0.3198,
+    0.6466,
+    -0.0003
+   ],
+   "faces": 3072
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.1766,
+    0.0789,
+    0.0108
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3"
+   ],
+   "anchor": [
+    -0.0983,
+    0.4928,
+    -0.0304
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n4",
+    "n5"
+   ],
+   "anchor": [
+    0.2654,
+    0.6445,
+    -0.0055
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  },
+  {
+   "part": "flange",
+   "nodes": [
+    "n6"
+   ],
+   "anchor": [
+    0.3198,
+    0.6466,
+    -0.0003
+   ],
+   "fields": [
+    "payload_kg",
+    "reach_mm"
+   ]
+  }
+ ],
+ "joints": [
+  {
+   "name": "joint_1",
+   "type": "revolute",
+   "origin": [
+    -0.0584,
+    0.156,
+    -0.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "limit": [
+    -2.9671,
+    2.9671
+   ],
+   "depth": 2,
+   "child": "n1",
+   "moves": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_2",
+   "type": "revolute",
+   "origin": [
+    -0.0584,
+    0.3366,
+    -0.0636
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   "limit": [
+    -3.4034,
+    0.6981
+   ],
+   "depth": 3,
+   "child": "n2",
+   "moves": [
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_3",
+   "type": "revolute",
+   "origin": [
+    -0.0584,
+    0.6266,
+    -0.059
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   "limit": [
+    -2.0071,
+    2.618
+   ],
+   "depth": 4,
+   "child": "n3",
+   "moves": [
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_4",
+   "type": "revolute",
+   "origin": [
+    0.111,
+    0.6466,
+    -0.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    -0.0
+   ],
+   "limit": [
+    -3.2289,
+    3.2289
+   ],
+   "depth": 5,
+   "child": "n4",
+   "moves": [
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_5",
+   "type": "revolute",
+   "origin": [
+    0.2516,
+    0.6466,
+    -0.045
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   "limit": [
+    -2.0944,
+    2.0944
+   ],
+   "depth": 6,
+   "child": "n5",
+   "moves": [
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_6",
+   "type": "revolute",
+   "origin": [
+    0.2981,
+    0.6466,
+    -0.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    -0.0
+   ],
+   "limit": [
+    -6.1087,
+    6.1087
+   ],
+   "depth": 7,
+   "child": "n6",
+   "moves": [
+    "n6"
+   ]
+  }
+ ],
+ "source": "kuka-ros/kuka_robot_descriptions / kr4_r600",
+ "source_url": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf",
+ "license": "Apache-2.0: Apache License",
+ "provenance": {
+  "repository": "https://github.com/kuka-ros/kuka_robot_descriptions",
+  "commit": "5ddbc41ce8726fd680bcc19562d78bcabfbdf96d",
+  "file": "kuka_agilus_support/urdf/kr4_r600.urdf.xacro",
+  "format": "xacro",
+  "author": "KUKA (kuka_robot_descriptions)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T07:12:08Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "pose: initial joint positions from the ros2_control block of the source files joint_2=-1.5708, joint_3=1.5708",
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "colours: one main colour per part as shown in the maker's photo for base_link, link_6"
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "The base and tool flange use flat grey finishes. Small fasteners, connector details and markings are simplified.",
+   "zh": "底座和工具法兰采用灰色显示。小型紧固件、接口细节及标识经过简化。"
+  },
+  {
+   "en": "The side opening and connectors under the wrist cover visible in some photos are not shown in this model.",
+   "zh": "本模型未展示部分照片中可见的腕部侧孔及外罩下方的接口。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "connectors",
+   "kind": "c",
+   "note": "The KR 4 R600 visual meshes simplify the wrist ports. The omission is disclosed."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "255 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "pose: initial joint positions from the ros2_control block of the source files joint_2=-1.5708, joint_3=1.5708; colours: the source files store linear colour values; converted to display (sRGB) values; colours: one main colour per part as shown in the maker's photo for base_link, link_6"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.698 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

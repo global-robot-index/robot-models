@@ -1,0 +1,157 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "831ded9ee8e5",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fe627afffeXkFRNSlikg44W5",
+ "started": "2027-01-01T07:14:44Z",
+ "seconds": 22,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The cylindrical base, forked lower shoulder, long rising arm and compact branded wrist in renders/perspective.png match the robot in refs/01-photo.jpg. The supplied software-page images do not establish the identity of this arm."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative lengths and shapes of the rising arm and wrist are plausible against refs/01-photo.jpg, allowing for the different pose."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated industrial arm is present, with no visible duplicated limb."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible base, shoulder, arm shells, wrist and tool flange are present in renders/front.png and renders/perspective.png."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The components appear connected at their joints in the assembled front and perspective views."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "The inspected assembled views show faceted shells but no clear severe holes, spikes or shredded surfaces."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The light arm and dark grey base and flange are consistent with the reference; flat finishes are acceptable for this fidelity level."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png the base, arm, wrist and flange colours correspond sensibly to their labelled regions."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates recognizable base, shoulder and arm links along the assembly without sending a piece to an unrelated location."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The inspected renders show link shells and joint faces, not visibly added motors, gears or electronics."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting foot",
+    "same_shape": "yes",
+    "note": "The cylindrical pedestal and bottom mounting plate match the visible form in refs/01-photo.jpg; the rear side is obscured in the reference."
+   },
+   {
+    "part": "Lower shoulder and body",
+    "same_shape": "yes",
+    "note": "The rounded fork around the horizontal shoulder joint matches the reference in overall shape."
+   },
+   {
+    "part": "Rising upper arm",
+    "same_shape": "yes",
+    "note": "The long tapered link and forked opening near the upper joint match the reference, despite the pose difference."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The narrowing link from the upper joint to the wrist has the same general profile as the reference."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The compact wrist housing and circular end flange match in overall shape; the flange face is simplified."
+   },
+   {
+    "part": "Joint and wrist covers",
+    "same_shape": "yes",
+    "note": "The elongated upper-joint cover and branded wrist cover have corresponding shapes in the reference; small fasteners are simplified."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The reference does not show the base rear or connector details clearly enough to compare their shapes."
+   },
+   {
+    "part": "Head, gripper, legs and wheels",
+    "same_shape": "not_visible",
+    "note": "These are not visible as parts of the reference industrial arm; a gripper is not shown attached."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "Flange-face and small fastener details are simplified compared with the reference photo; the visitor-facing limitations disclose simplified fasteners and a flat grey flange.",
+    "where": "renders/front.png and refs/01-photo.jpg",
+    "fix_hint": "Retain the disclosure; add finer detail only if supported by the source model."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-photo.jpg"
+  ],
+  "summary": "The model matches the identifiable reference robot in its main geometry, with disclosed simplification of small details."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The cylindrical base, forked lower shoulder, long rising arm and compact branded wrist in renders/perspective.png match the robot in refs/01-photo.jpg. The supplied software-page images do not establish the identity of this arm.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"The relative lengths and shapes of the rising arm and wrist are plausible against refs/01-photo.jpg, allowing for the different pose.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"One articulated industrial arm is present, with no visible duplicated limb.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The visible base, shoulder, arm shells, wrist and tool flange are present in renders/front.png and renders/perspective.png.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"The components appear connected at their joints in the assembled front and perspective views.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"The inspected assembled views show faceted shells but no clear severe holes, spikes or shredded surfaces.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The light arm and dark grey base and flange are consistent with the reference; flat finishes are acceptable for this fidelity level.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"In renders/parts.png the base, arm, wrist and flange colours correspond sensibly to their labelled regions.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates recognizable base, shoulder and arm links along the assembly without sending a piece to an unrelated location.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The inspected renders show link shells and joint faces, not visibly added motors, gears or electronics.\"}},\"parts_check\":[{\"part\":\"Base and mounting foot\",\"same_shape\":\"yes\",\"note\":\"The cylindrical pedestal and bottom mounting plate match the visible form in refs/01-photo.jpg; the rear side is obscured in the reference.\"},{\"part\":\"Lower shoulder and body\",\"same_shape\":\"yes\",\"note\":\"The rounded fork around the horizontal shoulder joint matches the reference in overall shape.\"},{\"part\":\"Rising upper arm\",\"same_shape\":\"yes\",\"note\":\"The long tapered link and forked opening near the upper joint match the reference, despite the pose difference.\"},{\"part\":\"Forearm\",\"same_shape\":\"yes\",\"note\":\"The narrowing link from the upper joint to the wrist has the same general profile as the reference.\"},{\"part\":\"Wrist and tool flange\",\"same_shape\":\"yes\",\"note\":\"The compact wrist housing and circular end flange match in overall shape; the flange face is simplified.\"},{\"part\":\"Joint and wrist covers\",\"same_shape\":\"yes\",\"note\":\"The elongated upper-joint cover and branded wrist cover have corresponding shapes in the reference; small fasteners are simplified.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"The reference does not show the base rear or connector details clearly enough to compare their shapes.\"},{\"part\":\"Head, gripper, legs and wheels\",\"same_shape\":\"not_visible\",\"note\":\"These are not visible as parts of the reference industrial arm; a gripper is not shown attached.\"}],\"defects\":[{\"severity\":\"minor\",\"issue\":\"Flange-face and small fastener details are simplified compared with the reference photo; the visitor-facing limitations disclose simplified fasteners and a flat grey flange.\",\"where\":\"renders/front.png and refs/01-photo.jpg\",\"fix_hint\":\"Retain the disclosure; add finer detail only if supported by the source model.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"refs/01-photo.jpg\"],\"summary\":\"The model matches the identifiable reference robot in its main geometry, with disclosed simplification of small details.\"}",
+ "sandbox": true,
+ "listing_sha": "eb7ebdfbf6b7",
+ "evidence_basis": "61d6a1aef44f"
+}

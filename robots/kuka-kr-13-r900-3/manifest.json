@@ -1,0 +1,473 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "kuka-kr-13-r900-3",
+ "robot": "kuka-kr-13-r900-3",
+ "asset": false,
+ "options": [],
+ "category": "industrial-arm",
+ "variant": "KR 13 R900-3",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 7,
+  "faces": 71177,
+  "bytes": 385984
+ },
+ "height_m": 0.965,
+ "size_m": [
+  0.773,
+  0.322,
+  0.965
+ ],
+ "faces": 71177,
+ "bytes": 385984,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts",
+  "joints"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.2281,
+    0.073,
+    0.0009
+   ],
+   "faces": 13932
+  },
+  {
+   "node": "n1",
+   "name": "link_1",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.0914,
+    0.2227,
+    -0.0673
+   ],
+   "c": [
+    -0.1322,
+    0.3067,
+    -0.0697
+   ],
+   "faces": 7809
+  },
+  {
+   "node": "n2",
+   "name": "link_2",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.0924,
+    0.4707,
+    -0.0357
+   ],
+   "c": [
+    -0.1305,
+    0.7172,
+    -0.0173
+   ],
+   "faces": 5638
+  },
+  {
+   "node": "n3",
+   "name": "link_3",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.1388,
+    0.6374,
+    -0.0436
+   ],
+   "c": [
+    -0.0842,
+    0.8838,
+    -0.0253
+   ],
+   "faces": 15647
+  },
+  {
+   "node": "n4",
+   "name": "link_4",
+   "part": "arm",
+   "parent": "n3",
+   "ex": [
+    0.3884,
+    0.6465,
+    -0.0347
+   ],
+   "c": [
+    0.2411,
+    0.8958,
+    -0.0137
+   ],
+   "faces": 18282
+  },
+  {
+   "node": "n5",
+   "name": "link_5",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    0.467,
+    0.6647,
+    -0.0246
+   ],
+   "c": [
+    0.3196,
+    0.914,
+    -0.0036
+   ],
+   "faces": 7982
+  },
+  {
+   "node": "n6",
+   "name": "link_6",
+   "part": "flange",
+   "parent": "n5",
+   "ex": [
+    0.527,
+    0.6461,
+    -0.0196
+   ],
+   "c": [
+    0.3797,
+    0.8953,
+    0.0014
+   ],
+   "faces": 1887
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.2281,
+    0.073,
+    0.0009
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+   ],
+   "anchor": [
+    -0.1305,
+    0.7172,
+    -0.0173
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n5"
+   ],
+   "anchor": [
+    0.3196,
+    0.914,
+    -0.0036
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  },
+  {
+   "part": "flange",
+   "nodes": [
+    "n6"
+   ],
+   "anchor": [
+    0.3797,
+    0.8953,
+    0.0014
+   ],
+   "fields": [
+    "payload_kg",
+    "reach_mm"
+   ]
+  }
+ ],
+ "joints": [
+  {
+   "name": "joint_1",
+   "type": "revolute",
+   "origin": [
+    -0.1436,
+    0.2022,
+    0.0013
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "limit": [
+    -2.9671,
+    2.9671
+   ],
+   "depth": 2,
+   "child": "n1",
+   "moves": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_2",
+   "type": "revolute",
+   "origin": [
+    -0.1186,
+    0.4,
+    -0.1103
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   "limit": [
+    -3.3161,
+    0.7854
+   ],
+   "depth": 3,
+   "child": "n2",
+   "moves": [
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_3",
+   "type": "revolute",
+   "origin": [
+    -0.1186,
+    0.86,
+    -0.0658
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   "limit": [
+    -2.0944,
+    2.7576
+   ],
+   "depth": 4,
+   "child": "n3",
+   "moves": [
+    "n3",
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_4",
+   "type": "revolute",
+   "origin": [
+    0.0149,
+    0.895,
+    0.0013
+   ],
+   "axis": [
+    -1.0,
+    -0.0,
+    0.0
+   ],
+   "limit": [
+    -3.4907,
+    3.4907
+   ],
+   "depth": 5,
+   "child": "n4",
+   "moves": [
+    "n4",
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_5",
+   "type": "revolute",
+   "origin": [
+    0.2964,
+    0.895,
+    -0.0474
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   "limit": [
+    -2.0944,
+    2.0944
+   ],
+   "depth": 6,
+   "child": "n5",
+   "moves": [
+    "n5",
+    "n6"
+   ]
+  },
+  {
+   "name": "joint_6",
+   "type": "revolute",
+   "origin": [
+    0.3582,
+    0.895,
+    0.0013
+   ],
+   "axis": [
+    -1.0,
+    -0.0,
+    0.0
+   ],
+   "limit": [
+    -6.1959,
+    6.1959
+   ],
+   "depth": 7,
+   "child": "n6",
+   "moves": [
+    "n6"
+   ]
+  }
+ ],
+ "source": "kuka-ros/kuka_robot_descriptions / kr13_r900_3",
+ "source_url": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf",
+ "license": "Apache-2.0: Apache License",
+ "provenance": {
+  "repository": "https://github.com/kuka-ros/kuka_robot_descriptions",
+  "commit": "5ddbc41ce8726fd680bcc19562d78bcabfbdf96d",
+  "file": "kuka_agilus_support/urdf/kr13_r900_3.urdf.xacro",
+  "format": "xacro",
+  "author": "KUKA (kuka_robot_descriptions)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T07:12:16Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "pose: initial joint positions from the ros2_control block of the source files joint_2=-1.5708, joint_3=1.5708",
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "colours: one main colour per part as shown in the maker's photo for base_link, link_6"
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "The base and tool flange use flat grey finishes. Small fasteners, connector details and markings are simplified.",
+   "zh": "底座和工具法兰采用灰色显示。小型紧固件、接口细节及标识经过简化。"
+  }
+ ],
+ "photo_resolution": [],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "376 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "pose: initial joint positions from the ros2_control block of the source files joint_2=-1.5708, joint_3=1.5708; colours: the source files store linear colour values; converted to display (sRGB) values; colours: one main colour per part as shown in the maker's photo for base_link, link_6"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.965 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

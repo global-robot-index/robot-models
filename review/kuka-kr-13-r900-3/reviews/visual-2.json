@@ -1,0 +1,153 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "77a88acce4f3",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fe79acbffeadPmE8wICQWiTa",
+ "started": "2027-01-01T07:13:09Z",
+ "seconds": 22,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/left.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The cylindrical base, rounded shoulder, tapered arm and horizontal logo-bearing forearm match the product photo in refs/01-photo.jpg. The pose differs."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The relative base, shoulder and arm proportions are plausible against refs/01-photo.jpg; the joints are posed differently."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "One articulated industrial arm is visible in both the model and the product photo."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible base, arm shells, wrist and tool flange are present; no gripper is shown in the product photo."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The links and flange appear connected in front.png and perspective.png."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "The shells are faceted but show no clear severe holes, spikes or shredded surfaces in the inspected assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The light arm and dark base are consistent with the product photo; flat grey finishes are disclosed."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "parts.png labels the base, arm, wrist and flange in sensible locations."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "exploded-perspective.png separates recognisable links along their assembly, without an unrelated distant piece."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded view exposes simple link surfaces; no added motors, gears or boards are apparent."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and mounting foot",
+    "same_shape": "yes",
+    "note": "Cylindrical pedestal, mounting plate and side box are consistent with refs/01-photo.jpg."
+   },
+   {
+    "part": "Body and shoulder housing",
+    "same_shape": "yes",
+    "note": "Rounded shoulder housing above the pedestal is consistent with the product photo."
+   },
+   {
+    "part": "Upper arm",
+    "same_shape": "yes",
+    "note": "The tapered link and rounded elbow cover match the general shape in the product photo, allowing for pose."
+   },
+   {
+    "part": "Forearm",
+    "same_shape": "yes",
+    "note": "The elongated housing and logo-bearing side cover correspond to the product photo."
+   },
+   {
+    "part": "Wrist and tool flange",
+    "same_shape": "yes",
+    "note": "The compact wrist and circular end flange are present in both; fine flange detail is simplified."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The product photo does not show the connector faces clearly enough for a shape comparison."
+   },
+   {
+    "part": "Covers",
+    "same_shape": "yes",
+    "note": "The principal rounded shoulder, elbow and forearm covers correspond in overall shape; small fasteners are simplified."
+   }
+  ],
+  "defects": [],
+  "sources_checked": [
+   "refs/01-photo.jpg",
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "renders/left.png"
+  ],
+  "summary": "The model matches the visible robot in the product photo in overall geometry and has no evident major visual defect."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The cylindrical base, rounded shoulder, tapered arm and horizontal logo-bearing forearm match the product photo in refs/01-photo.jpg. The pose differs.\"\n    },\n    \"proportions\": {\n      \"result\": \"pass\",\n      \"note\": \"The relative base, shoulder and arm proportions are plausible against refs/01-photo.jpg; the joints are posed differently.\"\n    },\n    \"limb_count\": {\n      \"result\": \"pass\",\n      \"note\": \"One articulated industrial arm is visible in both the model and the product photo.\"\n    },\n    \"completeness\": {\n      \"result\": \"pass\",\n      \"note\": \"The visible base, arm shells, wrist and tool flange are present; no gripper is shown in the product photo.\"\n    },\n    \"attachment\": {\n      \"result\": \"pass\",\n      \"note\": \"The links and flange appear connected in front.png and perspective.png.\"\n    },\n    \"mesh_quality\": {\n      \"result\": \"pass\",\n      \"note\": \"The shells are faceted but show no clear severe holes, spikes or shredded surfaces in the inspected assembled views.\"\n    },\n    \"materials\": {\n      \"result\": \"pass\",\n      \"note\": \"The light arm and dark base are consistent with the product photo; flat grey finishes are disclosed.\"\n    },\n    \"parts_labels\": {\n      \"result\": \"pass\",\n      \"note\": \"parts.png labels the base, arm, wrist and flange in sensible locations.\"\n    },\n    \"exploded_view\": {\n      \"result\": \"pass\",\n      \"note\": \"exploded-perspective.png separates recognisable links along their assembly, without an unrelated distant piece.\"\n    },\n    \"no_invented_internals\": {\n      \"result\": \"pass\",\n      \"note\": \"The exploded view exposes simple link surfaces; no added motors, gears or boards are apparent.\"\n    }\n  },\n  \"parts_check\": [\n    {\n      \"part\": \"Base and mounting foot\",\n      \"same_shape\": \"yes\",\n      \"note\": \"Cylindrical pedestal, mounting plate and side box are consistent with refs/01-photo.jpg.\"\n    },\n    {\n      \"part\": \"Body and shoulder housing\",\n      \"same_shape\": \"yes\",\n      \"note\": \"Rounded shoulder housing above the pedestal is consistent with the product photo.\"\n    },\n    {\n      \"part\": \"Upper arm\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The tapered link and rounded elbow cover match the general shape in the product photo, allowing for pose.\"\n    },\n    {\n      \"part\": \"Forearm\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The elongated housing and logo-bearing side cover correspond to the product photo.\"\n    },\n    {\n      \"part\": \"Wrist and tool flange\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The compact wrist and circular end flange are present in both; fine flange detail is simplified.\"\n    },\n    {\n      \"part\": \"Connectors and ports\",\n      \"same_shape\": \"not_visible\",\n      \"note\": \"The product photo does not show the connector faces clearly enough for a shape comparison.\"\n    },\n    {\n      \"part\": \"Covers\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The principal rounded shoulder, elbow and forearm covers correspond in overall shape; small fasteners are simplified.\"\n    }\n  ],\n  \"defects\": [],\n  \"sources_checked\": [\n    \"refs/01-photo.jpg\",\n    \"renders/front.png\",\n    \"renders/perspective.png\",\n    \"renders/parts.png\",\n    \"renders/exploded-perspective.png\",\n    \"renders/left.png\"\n  ],\n  \"summary\": \"The model matches the visible robot in the product photo in overall geometry and has no evident major visual defect.\"\n}",
+ "sandbox": true,
+ "listing_sha": "da90f3008840",
+ "evidence_basis": "dcc38231f380"
+}

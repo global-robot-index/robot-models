@@ -1,6 +1,6 @@
 # Robot 3D models
 
-309 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+311 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -166,7 +166,9 @@
 | [Kinova Gen3 lite](kinova-gen3-lite/) | Gen3 lite with 2-finger gripper | [Kinovarobotics/ros2_kortex](https://github.com/Kinovarobotics/ros2_kortex) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/kinova-gen3-lite#model3d) |
 | [Kinova Link 6](kinova-link-6/) | Link 6 (Kinova model file link6.urdf.xacro, no gripper) | [Kinovarobotics/ros2_link6](https://github.com/Kinovarobotics/ros2_link6) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/kinova-link-6#model3d) |
 | [KUKA KR 16 R2010-2](kuka-kr-16-r2010-2/) | KR 16 R2010-2 | [kuka-ros/kuka_robot_descriptions](https://github.com/kuka-ros/kuka_robot_descriptions) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/kuka-kr-16-r2010-2#model3d) |
+| [KUKA KR 20 R3100](kuka-kr-20-r3100/) | KR 20 R3100 | [kuka-ros/kuka_robot_descriptions](https://github.com/kuka-ros/kuka_robot_descriptions) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/kuka-kr-20-r3100#model3d) |
 | [KUKA KR 340 R3400-2](kuka-kr-340-r3400-2/) | KR 340 R3400-2 | [kuka-ros/kuka_robot_descriptions](https://github.com/kuka-ros/kuka_robot_descriptions) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/kuka-kr-340-r3400-2#model3d) |
+| [KUKA KR 35 R1840-3](kuka-kr-35-r1840-3/) | KR 35 R1840-3 | [kuka-ros/kuka_robot_descriptions](https://github.com/kuka-ros/kuka_robot_descriptions) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/kuka-kr-35-r1840-3#model3d) |
 | [KUKA KR 8 R2100-2 arc HW](kuka-kr-8-r2100-2-arc-hw/) | KR 8 R2100-2 arc HW | [kuka-ros/kuka_robot_descriptions](https://github.com/kuka-ros/kuka_robot_descriptions) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/kuka-kr-8-r2100-2-arc-hw#model3d) |
 | [KUKA KR AGILUS](kuka-kr-agilus/) | KR 10 R1100-2 (one type of the KR AGILUS family) | [kuka-ros/kuka_robot_descriptions](https://github.com/kuka-ros/kuka_robot_descriptions) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/kuka-kr-agilus#model3d) |
 | [KUKA KR CYBERTECH](kuka-kr-cybertech/) | KR 35 R1840-3 (one type of the KR CYBERTECH family) | [kuka-ros/kuka_robot_descriptions](https://github.com/kuka-ros/kuka_robot_descriptions) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/kuka-kr-cybertech#model3d) |

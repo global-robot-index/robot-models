@@ -1,7 +1,7 @@
 # KUKA KR 35 R1840-3 3D model
 
 **Model shown:** KR 35 R1840-3  
-Specs, photos and sources: [KUKA KR 35 R1840-3 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-35-r1840-3).  
+Interactive 3D, specs and sources: [KUKA KR 35 R1840-3 on Global Robot Index](https://globalrobotindex.com/en/robots/kuka-kr-35-r1840-3#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/kuka-kr-35-r1840-3) · [all KUKA robots](https://globalrobotindex.com/en/companies/kuka) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -27,7 +27,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =kuka-kr-35-r1840-3`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/kuka-kr-35-r1840-3--b1a79fdd9708.glb) (version `b1a79fdd9708`), or rebuild it with `python -m gri_models.build =kuka-kr-35-r1840-3`.
 - Size: 1.548 m tall, 216067 triangles, 1104 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/kuka-kr-35-r1840-3/`](../../review/kuka-kr-35-r1840-3/).

@@ -1,0 +1,448 @@
+{
+ "key": "kuka-kr-4-r600",
+ "model_version": "c5a1287b57fb",
+ "gri_listing": {
+  "slug": "kuka-kr-4-r600",
+  "name": "KR 4 R600",
+  "maker": "KUKA",
+  "maker_website": "https://www.kuka.com",
+  "family": null,
+  "category": "industrial-arm",
+  "category_labels": {
+   "name_en": "Industrial robot arms",
+   "name_zh": "工业机械臂"
+  },
+  "page": "https://globalrobotindex.com/en/robots/kuka-kr-4-r600",
+  "photo_source_page": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "additive manufacturing, applying/painting/glueing, assembly, handling, machine loading/unloading, measuring/inspection, palletizing/packaging, pick-and-place",
+   "confirmed_twice_on": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+  },
+  {
+   "field_key": "arm_type",
+   "value_text": "articulated, 6 rotary joints",
+   "confirmed_twice_on": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "PROFINET, EtherNet/IP, EtherCAT, 16 digital inputs and 16 digital outputs (with controller KR C5 micro; fieldbuses by software option, EtherCAT slave by external gateway)",
+   "confirmed_twice_on": "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kr_c5_micro_en.pdf"
+  },
+  {
+   "field_key": "controller",
+   "value_text": "KR C5 micro-2, KR C5 micro",
+   "confirmed_twice_on": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+  },
+  {
+   "field_key": "cycle_time_s",
+   "value_num": 0.4,
+   "unit": "s",
+   "value_text": "0.4 s (cycle path not stated)",
+   "confirmed_twice_on": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-4-agilus"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 6,
+   "unit": "axes",
+   "value_text": "6 axes",
+   "confirmed_twice_on": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP40, in-line wrist IP40",
+   "confirmed_twice_on": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+  },
+  {
+   "field_key": "joint_range",
+   "value_text": "A1 ±170°, A2 -195° / 40°, A3 -115° / 150°, A4 ±185°, A5 ±120°, A6 ±350°",
+   "confirmed_twice_on": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+  },
+  {
+   "field_key": "mounting",
+   "value_text": "floor, ceiling, wall, desired angle",
+   "confirmed_twice_on": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 55,
+   "unit": "°C",
+   "value_text": "0 to 55 °C",
+   "confirmed_twice_on": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 4,
+   "unit": "kg",
+   "value_text": "4 kg (rated; maximum 4.63 kg)",
+   "confirmed_twice_on": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-4-agilus"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 601,
+   "unit": "mm",
+   "value_text": "601 mm",
+   "confirmed_twice_on": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 0.02,
+   "unit": "mm",
+   "value_text": "±0.02 mm (my.kuka.com says 0.015 mm)",
+   "confirmed_twice_on": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-4-agilus"
+  },
+  {
+   "field_key": "software",
+   "value_text": "operation via KUKA smartPAD",
+   "confirmed_twice_on": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-4-agilus"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 27,
+   "unit": "kg",
+   "value_text": "about 27 kg",
+   "confirmed_twice_on": "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_robotrange_en.pdf"
+  }
+ ],
+ "asset": {
+  "variant_label": "KR 4 R600",
+  "options_shown": [],
+  "source_repository": "https://github.com/kuka-ros/kuka_robot_descriptions",
+  "commit": "5ddbc41ce8726fd680bcc19562d78bcabfbdf96d",
+  "file_in_repository": "kuka_agilus_support/urdf/kr4_r600.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "kr4_r600.urdf.xacro",
+   "name_attr": "kr4_r600",
+   "links": [
+    "world",
+    "base",
+    "base_link",
+    "flange",
+    "link_1",
+    "link_2",
+    "link_3",
+    "link_4",
+    "link_5",
+    "link_6",
+    "tool0"
+   ],
+   "joints": [
+    "base_link-base (fixed)",
+    "joint_1 (revolute)",
+    "joint_2 (revolute)",
+    "joint_3 (revolute)",
+    "joint_4 (revolute)",
+    "joint_5 (revolute)",
+    "joint_6 (revolute)",
+    "link6-flange (fixed)",
+    "link6-tool0 (fixed)",
+    "world-base_link (fixed)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "pose: initial joint positions from the ros2_control block of the source files joint_2=-1.5708, joint_3=1.5708",
+   "colours: the source files store linear colour values; converted to display (sRGB) values",
+   "colours: one main colour per part as shown in the maker's photo for base_link, link_6"
+  ],
+  "claims_to_verify": [
+   "kr4_r600_macro.xacro: with joints at zero, take the radial offset of J2, the J2–J3 spacing and the distance from J3 to the wrist centre (J4/J5 intersection) in the XZ plane. This gives 0 + 290 + hypot(310, 20) = 600.64 mm. The flange extends past that centre. The displayed pose is bent."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work "
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts",
+   "joints"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 3
+   },
+   {
+    "part": "wrist",
+    "components": 2
+   },
+   {
+    "part": "flange",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The base and tool flange use flat grey finishes. Small fasteners, connector details and markings are simplified.",
+   "The side opening and connectors under the wrist cover visible in some photos are not shown in this model."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/kuka-kr-4-r600-29ade03a16d9809afec54dcda231877b44f9ece964005dbdbe3c911437f468db.png",
+   "page": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.kuka.com/-/media/kuka-corporate/images/products/robots/kr-4-agilus/kuka-kr-4-agilus-small-robot-for-the-electronics-industry.jpg?rev=1be833a30bc04be2ad77b43fec3ccdf8&w=1900&hash=1B65048B864049312B168A69D27A1933",
+   "page": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-4-agilus",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.kuka.com/-/media/kuka-corporate/images/products/robots/cta-images/kr-4-agilus.png?rev=-1&w=767&hash=B21701C613D7175E12A4D5A413C20388",
+   "page": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-4-agilus",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/kuka-kr-4-r600/536add1c82fb5f9c1b7ffda917d62d893df1793c096c3bc762b800a38251dbac.webp",
+   "page": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US",
+   "note": "photo from GRI's media library (KUKA); may show another variant"
+  },
+  {
+   "file": "refs/05-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/kuka-kr-4-r600/519ea7cb55b3f4462311a647c75710111ea72a966a6ad38ecd6532b3f1316e0a.webp",
+   "page": "https://my.kuka.com/s/product/kr-4-r600/01t1i000001Vn3HAAS?language=en_US",
+   "note": "photo from GRI's media library (KUKA); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 0.698,
+  "overall_extent_m": [
+   0.653,
+   0.228
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 6,
+  "components": 7,
+  "joint_types": [
+   "revolute"
+  ],
+  "base_footprint_m": [
+   0.364,
+   0.192
+  ],
+  "base_footprint_note": "width x depth of the root link only (base_link)",
+  "reach_from_joint2_m": 0.511,
+  "reach_note": "farthest geometry point from the 2nd joint axis in the shipped (zero) pose"
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "7 nodes in GLB, 7 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "255 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "pose: initial joint positions from the ros2_control block of the source files joint_2=-1.5708, joint_3=1.5708; colours: the source files store linear colour values; converted to display (sRGB) values; colours: one main colour per part as shown in the maker's photo for base_link, link_6"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.698 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "262016 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.653 x 0.698 x 0.228 m vs manifest h 0.698"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "46886 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "7 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "7/7 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.74 m from centre (size 0.70 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "joints-valid",
+    "ok": true,
+    "level": "block",
+    "detail": "6 moving joints; unknown nodes 0"
+   },
+   {
+    "id": "joint-motion-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece while moving 0.57 m"
+   },
+   {
+    "id": "joints-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "1.4 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 46886,
+   "verts": 26433,
+   "meshes": 7,
+   "bytes": 262016,
+   "size": [
+    0.6531981825828552,
+    0.6981284618377686,
+    0.2279256135225296
+   ],
+   "minY": -0.028009427875938447,
+   "gpuMB": 1.4
+  }
+ }
+}

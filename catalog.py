@@ -3225,6 +3225,33 @@ CATALOG.append(dict(
 ))
 
 
+# KUKA's AGILUS files use nearly black materials for the base and output plate.
+# Keep all visual links; use the finish of the matching product photograph on these two.
+for _ag, _file, _type, _axes in (
+    ('kr-4-r600', 'kr4_r600', 'KR 4 R600', '0 + 290 + hypot(310, 20) = 600.64'),
+    ('kr-10-r1100-3', 'kr10_r1100_3', 'KR 10 R1100-3', '25 + 560 + hypot(515, 35) = 1101.19'),
+    ('kr-13-r900-3', 'kr13_r900_3', 'KR 13 R900-3', '25 + 460 + hypot(415, 35) = 901.47'),
+    ('kr-16-r1100-3', 'kr16_r1100_3', 'KR 16 R1100-3', '100 + 500 + hypot(500, 50) = 1102.49'),
+):
+    _limits = [dict(en='The base and tool flange use flat grey finishes. Small fasteners, connector details and markings are simplified.',
+                    zh='底座和工具法兰采用灰色显示。小型紧固件、接口细节及标识经过简化。')]
+    _diff = []
+    if _ag == 'kr-4-r600':
+        _limits.append(dict(en='The side opening and connectors under the wrist cover visible in some photos are not shown in this model.',
+                            zh='本模型未展示部分照片中可见的腕部侧孔及外罩下方的接口。'))
+        _diff.append(dict(part='connectors', kind='c', note='The KR 4 R600 visual meshes simplify the wrist ports. The omission is disclosed.'))
+    CATALOG.append(dict(
+        gri='kuka-' + _ag, cat='industrial-arm', variant=_type, author='KUKA (kuka_robot_descriptions)', origin='maker',
+        src=KUKA + f'kuka_agilus_support/urdf/{_file}.urdf.xacro',
+        opts=dict(cfg='ros2_control', colours_linear=True, part_colours={
+            r'^base_link$': (.56, .57, .59, 1), r'^link_6$': (.40, .41, .43, 1)}),
+        claims=[f'{_file}_macro.xacro: with joints at zero, take the radial offset of J2, the J2–J3 spacing '
+                f'and the distance from J3 to the wrist centre (J4/J5 intersection) in the XZ plane. '
+                f'This gives {_axes} mm. The flange extends past that centre. The displayed pose is bent.'],
+        limits=_limits, photo_resolution=_diff,
+    ))
+
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

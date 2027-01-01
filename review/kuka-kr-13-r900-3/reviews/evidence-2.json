@@ -1,0 +1,144 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "77a88acce4f3",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fe744daffeppziJCfwYJI607",
+ "started": "2027-01-01T07:13:31Z",
+ "seconds": 40,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr13_r900_3_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://my.kuka.com/s/product/kr-13-r9003/01tc1000005ojaJAAQ?language=en_US",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr13_r900_3.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/meshes/kr13_r900_3",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned source names the robot kr13_r900_3, matching KUKA KR 13 R900-3. The repository README says its names encode payload, reach and version, and lists this model as an Agilus. The maker product page returned a CSS error, so its specifications could not be independently read."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label KR 13 R900-3 matches the source robot and macro names; no optional equipment is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The Agilus package declares Apache-2.0, and its README explicitly includes URDF, configuration and mesh files. The inspected package and model mesh directories show no separate restrictive licence or mesh exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The repository's Apache-2.0 licence, section 2, permits public display, derivative works and distribution in source or object form. Section 4 requires licence and applicable notice preservation and change notices; facts.json states the source licence ships in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The source joint origins support the stated reach calculation: 25 + 460 + hypot(415, 35) is approximately 901.5 mm, consistent with the listing's 901 mm reach. The measured 739 mm is in the bent shipped pose, not maximum reach. No comparable height or footprint specification was supplied."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints, matching the listing's six axes. The supplied viewer checks report six moving joints and reversible motion; they do not independently establish the accuracy of the displayed motion throughout its range."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source contains seven visual link meshes and six revolute joints, consistent with the reported component groups and joints mode. The explode note describes visual link separation, not internal disassembly, and no optional equipment is claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr13_r900_3.urdf.xacro",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr13_r900_3_macro.xacro",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/meshes/kr13_r900_3",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/package.xml",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "https://my.kuka.com/s/product/kr-13-r9003/01tc1000005ojaJAAQ?language=en_US"
+  ],
+  "summary": "The pinned model matches the listing and has a permissive package licence, though the maker product page could not be read and the animation was assessed from supplied checks rather than visual inspection."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned source names the robot kr13_r900_3, matching KUKA KR 13 R900-3. The repository README says its names encode payload, reach and version, and lists this model as an Agilus. The maker product page returned a CSS error, so its specifications could not be independently read.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The label KR 13 R900-3 matches the source robot and macro names; no optional equipment is claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The Agilus package declares Apache-2.0, and its README explicitly includes URDF, configuration and mesh files. The inspected package and model mesh directories show no separate restrictive licence or mesh exclusion.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The repository's Apache-2.0 licence, section 2, permits public display, derivative works and distribution in source or object form. Section 4 requires licence and applicable notice preservation and change notices; facts.json states the source licence ships in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source joint origins support the stated reach calculation: 25 + 460 + hypot(415, 35) is approximately 901.5 mm, consistent with the listing's 901 mm reach. The measured 739 mm is in the bent shipped pose, not maximum reach. No comparable height or footprint specification was supplied.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source macro defines six revolute joints, matching the listing's six axes. The supplied viewer checks report six moving joints and reversible motion; they do not independently establish the accuracy of the displayed motion throughout its range.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The source contains seven visual link meshes and six revolute joints, consistent with the reported component groups and joints mode. The explode note describes visual link separation, not internal disassembly, and no optional equipment is claimed.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf\",\n    \"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr13_r900_3.urdf.xacro\",\n    \"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr13_r900_3_macro.xacro\",\n    \"https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md\",\n    \"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support\",\n    \"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/meshes/kr13_r900_3\",\n    \"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/package.xml\",\n    \"https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE\",\n    \"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE\",\n    \"https://my.kuka.com/s/product/kr-13-r9003/01tc1000005ojaJAAQ?language=en_US\"\n  ],\n  \"summary\": \"The pinned model matches the listing and has a permissive package licence, though the maker product page could not be read and the animation was assessed from supplied checks rather than visual inspection.\"\n}",
+ "sandbox": true,
+ "listing_sha": "da90f3008840",
+ "evidence_basis": "dcc38231f380"
+}

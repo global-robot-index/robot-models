@@ -1,0 +1,151 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "c5a1287b57fb",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fe7654bffeUb20w3fdCjPHa3",
+ "started": "2027-01-01T07:13:23Z",
+ "seconds": 37,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr4_r600_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce872/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-4-agilus",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/meshes/kr4_r600/visual",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr4_r600.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/meshes/kr4_r600",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned xacro names the robot kr4_r600; the repository identifies it as an Agilus model. KUKA identifies KR 4 R600 as a 4 kg, 601 mm-reach KR 4 AGILUS."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label KR 4 R600 matches the source robot and mesh directory. No options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The Agilus package declares Apache-2.0 and its README includes URDF and mesh files in the package. The inspected model and visual-mesh directories contain no separate licence or mesh exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form, including commercial use. Section 4 requires licence and applicable notice preservation and notices of changes; facts.json states that the repository LICENSE ships with the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "KUKA specifies 601 mm maximum reach. The source joint transforms support the claimed approximately 600.64 mm shoulder-to-wrist-centre length. The measured 511 mm is a geometry measurement in a bent pose, not maximum reach; the two are not directly comparable."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "KUKA specifies six axes; the source macro has six revolute joints. Facts report six moving viewer joints and enabled joint mode, consistent in count, although the actual animation was not independently viewed."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The seven source visual links support the stated base, arm, wrist and flange grouping. No accessory or internal hardware is claimed, and the explode note explicitly says the separation is not a disassembly procedure."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr4_r600.urdf.xacro",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr4_r600_macro.xacro",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/package.xml",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/meshes/kr4_r600",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/meshes/kr4_r600/visual",
+   "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-4-agilus"
+  ],
+  "summary": "The pinned source matches the listed KR 4 R600, has compatible Apache-2.0 terms, and presents no identified product-truth defect."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned xacro names the robot kr4_r600; the repository identifies it as an Agilus model. KUKA identifies KR 4 R600 as a 4 kg, 601 mm-reach KR 4 AGILUS.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The label KR 4 R600 matches the source robot and mesh directory. No options are claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The Agilus package declares Apache-2.0 and its README includes URDF and mesh files in the package. The inspected model and visual-mesh directories contain no separate licence or mesh exclusion.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form, including commercial use. Section 4 requires licence and applicable notice preservation and notices of changes; facts.json states that the repository LICENSE ships with the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"KUKA specifies 601 mm maximum reach. The source joint transforms support the claimed approximately 600.64 mm shoulder-to-wrist-centre length. The measured 511 mm is a geometry measurement in a bent pose, not maximum reach; the two are not directly comparable.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"KUKA specifies six axes; the source macro has six revolute joints. Facts report six moving viewer joints and enabled joint mode, consistent in count, although the actual animation was not independently viewed.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The seven source visual links support the stated base, arm, wrist and flange grouping. No accessory or internal hardware is claimed, and the explode note explicitly says the separation is not a disassembly procedure.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf\",\n    \"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr4_r600.urdf.xacro\",\n    \"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr4_r600_macro.xacro\",\n    \"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/package.xml\",\n    \"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md\",\n    \"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE\",\n    \"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support\",\n    \"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/meshes/kr4_r600\",\n    \"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/meshes/kr4_r600/visual\",\n    \"https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-4-agilus\"\n  ],\n  \"summary\": \"The pinned source matches the listed KR 4 R600, has compatible Apache-2.0 terms, and presents no identified product-truth defect.\"\n}",
+ "sandbox": true,
+ "listing_sha": "0e084c4635ab",
+ "evidence_basis": "4346204a3125"
+}

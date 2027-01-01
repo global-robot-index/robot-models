@@ -1,0 +1,151 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "831ded9ee8e5",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fe5d23fffeySDD2V9EyGU6LM",
+ "started": "2027-01-01T07:15:06Z",
+ "seconds": 35,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr10_r1100_3_macro.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://my.kuka.com/s/product/kr-10-r11003/01tc1000005ojaEAAQ?language=en_US",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr10_r1100_3.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/meshes/kr10_r1100_3",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned source names the robot kr10_r1100_3, and the repository README explains that its names encode payload, reach and version. It lists this model separately from kr10_r1100_2, matching the listing's KR 10 R1100-3 rather than the earlier generation."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source instantiates kuka_kr10_r1100_3_robot and references meshes under kr10_r1100_3; the label matches, and no options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned agilus package declares Apache-2.0, and its README identifies the package as containing both URDF and mesh files. The inspected package and model mesh directories show no separate restrictive licence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The repository's Apache-2.0 licence grants public display, derivative works and redistribution, including converted forms, subject to its notice and redistribution conditions. Facts state that the source licence file ships in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The listing gives 1101 mm reach, while the converted model measures 877 mm from joint 2 in its bent shipped pose; these are not equivalent measurements. The source joint offsets support the team's approximately 1101 mm reach calculation, but no comparable maximum-reach measurement of the converted model is provided."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source macro defines six revolute joints, matching the listing's six axes. Facts report six moving viewer joints and reversible motion; fixed flange and frame joints are not extra physical axes."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source contains base and six arm links and six revolute joints, consistent with the reported seven components and joint mode. The explode note describes visual link separation rather than internal disassembly, and no optional equipment is claimed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "refs/01-photo.jpg",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/meshes/kr10_r1100_3",
+   "https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/package.xml",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr10_r1100_3.urdf.xacro",
+   "https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr10_r1100_3_macro.xacro",
+   "https://my.kuka.com/s/product/kr-10-r11003/01tc1000005ojaEAAQ?language=en_US"
+  ],
+  "summary": "The source identity and licence are supported, and no fabrication is evident, but the converted model's maximum reach remains unverified because its measured pose is bent."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned source names the robot kr10_r1100_3, and the repository README explains that its names encode payload, reach and version. It lists this model separately from kr10_r1100_2, matching the listing's KR 10 R1100-3 rather than the earlier generation.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The source instantiates kuka_kr10_r1100_3_robot and references meshes under kr10_r1100_3; the label matches, and no options are claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned agilus package declares Apache-2.0, and its README identifies the package as containing both URDF and mesh files. The inspected package and model mesh directories show no separate restrictive licence.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The repository's Apache-2.0 licence grants public display, derivative works and redistribution, including converted forms, subject to its notice and redistribution conditions. Facts state that the source licence file ships in the package.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The listing gives 1101 mm reach, while the converted model measures 877 mm from joint 2 in its bent shipped pose; these are not equivalent measurements. The source joint offsets support the team's approximately 1101 mm reach calculation, but no comparable maximum-reach measurement of the converted model is provided.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The source macro defines six revolute joints, matching the listing's six axes. Facts report six moving viewer joints and reversible motion; fixed flange and frame joints are not extra physical axes.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The source contains base and six arm links and six revolute joints, consistent with the reported seven components and joint mode. The explode note describes visual link separation rather than internal disassembly, and no optional equipment is claimed.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"refs/01-photo.jpg\",\"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/urdf\",\"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support\",\"https://github.com/kuka-ros/kuka_robot_descriptions/tree/5ddbc41ce872/kuka_agilus_support/meshes/kr10_r1100_3\",\"https://github.com/kuka-ros/kuka_robot_descriptions/blob/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/README.md\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/LICENSE\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/package.xml\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr10_r1100_3.urdf.xacro\",\"https://raw.githubusercontent.com/kuka-ros/kuka_robot_descriptions/5ddbc41ce8726fd680bcc19562d78bcabfbdf96d/kuka_agilus_support/urdf/kr10_r1100_3_macro.xacro\",\"https://my.kuka.com/s/product/kr-10-r11003/01tc1000005ojaEAAQ?language=en_US\"],\"summary\":\"The source identity and licence are supported, and no fabrication is evident, but the converted model's maximum reach remains unverified because its measured pose is bent.\"}",
+ "sandbox": true,
+ "listing_sha": "eb7ebdfbf6b7",
+ "evidence_basis": "61d6a1aef44f"
+}
