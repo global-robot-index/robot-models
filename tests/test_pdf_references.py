@@ -1,4 +1,6 @@
+import hashlib
 import io
+import json
 from urllib.error import URLError
 
 import numpy as np
@@ -56,6 +58,26 @@ def test_fractional_point_drawing_fits_the_raster_limit(monkeypatch):
     fetch(monkeypatch, vector_pdf(width=1207.56, height=824.882))
     im, _ = refs.pdf_image(URL, full_page=True)
     assert im.size == (refs.MAX_SIDE, 684)
+
+
+def test_private_download_renders_only_pinned_pdf_not_stale_image(monkeypatch, tmp_path):
+    monkeypatch.setattr(refs, '_get', lambda *a, **kw: pytest.fail('unexpected network request'))
+    data = vector_pdf()
+    digest = hashlib.sha256(data).hexdigest()
+    src = tmp_path / 'sources' / f'{digest}.pdf'
+    src.parent.mkdir()
+    src.write_bytes(data)
+    model = entry(True)
+    model['ref_images'][0]['pdf_sha256'] = digest
+    assert not refs.collect(model, {}, tmp_path)
+    model['access'] = 'maker-cad'
+    ref, = refs.collect(model, {}, tmp_path)
+    assert ref['pdf_sha256'] == digest and ref['image_url'] == URL + '#page=1'
+    (tmp_path / 'refs.json').write_text(json.dumps([ref]))
+    src.write_bytes(vector_pdf(400))
+    assert not refs.collect(model, {}, tmp_path)
+    src.unlink()
+    assert not refs.collect(model, {}, tmp_path)
 
 
 def test_vector_only_page_preserves_diagram_legend_and_provenance(monkeypatch, tmp_path):

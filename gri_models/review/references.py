@@ -15,6 +15,7 @@ CPU only (urllib + Pillow).
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import http.cookiejar
 import io
@@ -103,7 +104,8 @@ def _reference_ok(im: Image.Image | None, full_page: bool = False) -> bool:
 
 
 def pdf_image(url: str, page: int = 0, index: int = 0, *,
-              full_page: bool = False, linked_from: str = '') -> tuple[Image.Image | None, str]:
+              full_page: bool = False, linked_from: str = '',
+              pinned: tuple[Path, str] | None = None) -> tuple[Image.Image | None, str]:
     """Extract an embedded image by default, or explicitly rasterize the complete page.
 
     Page/image indices are zero-based; provenance fragments are one-based. Full-page
@@ -111,7 +113,22 @@ def pdf_image(url: str, page: int = 0, index: int = 0, *,
     """
     if type(page) is not int or page < 0:
         raise ValueError('PDF page must be a nonnegative zero-based integer')
-    data = _get(url, 120, max_bytes=MAX_PDF_BYTES, **({'linked_from': linked_from} if linked_from else {}))
+    if pinned is not None:
+        # Some public download buttons issue short-lived redirects only in a
+        # browser. Keep the permanent link and the exact private review copy.
+        packet, digest = pinned
+        if (not re.fullmatch('[0-9a-f]{64}', digest) or not url.startswith('https://')
+                or linked_from or not full_page):
+            raise ValueError('expected a pinned HTTPS manual and full page')
+        path = packet / 'sources' / f'{digest}.pdf'
+        if path.resolve().parent != packet.resolve() / 'sources' or path.is_symlink() or not path.is_file():
+            raise ValueError('missing PDF in the model’s review sources')
+        with path.open('rb') as f:
+            data = f.read(MAX_PDF_BYTES + 1)
+        if hashlib.sha256(data).hexdigest() != digest:
+            raise ValueError('review PDF does not match the pinned download')
+    else:
+        data = _get(url, 120, max_bytes=MAX_PDF_BYTES, **({'linked_from': linked_from} if linked_from else {}))
     if len(data) > MAX_PDF_BYTES:
         raise ValueError('PDF exceeds download limit')
     src = _pdf_url(url, page, index, full_page)
@@ -419,18 +436,25 @@ def collect(entry: dict, robot: dict, out: Path, max_maker: int = 2) -> list[dic
         note = x.get('note', 'official image named by the production agent')
         try:
             if x.get('pdf'):
+                pin = x.get('pdf_sha256')
+                if 'pdf_sha256' in x and (entry.get('access') != 'maker-cad' or not page.startswith('https://')
+                                          or not isinstance(pin, str) or not pin):
+                    raise ValueError('pinned manual requires a private maker CAD packet and source page')
                 im, src = pdf_image(x['pdf'], x.get('pdf_page', 0), x.get('pdf_image', 0),
                                     full_page=x.get('pdf_full_page') is True,
+                                    **({'pinned': (out, pin)} if pin else {}),
                                     linked_from=page if x.get('linked_pdf') is True else '')
             else:
                 im, src = _image(_get(x['url'], 60)), x['url']
             if _reference_ok(im, bool(x.get('pdf')) and x.get('pdf_full_page') is True):
                 keep(im, 'maker', src, page, note)
+                if x.get('pdf') and x.get('pdf_sha256'):
+                    refs[-1]['pdf_sha256'] = x['pdf_sha256']
         except (urllib.error.URLError, TimeoutError, ConnectionError, ssl.SSLError) as exc:
             transient = (not isinstance(exc, urllib.error.HTTPError)
                          or exc.code in (408, 425, 429) or 500 <= exc.code <= 599)
             im = cached.get((src, page, note))
-            if transient and im is not None:
+            if transient and im is not None and 'pdf_sha256' not in x:
                 keep(im, 'maker', src, page, note)
                 refs[-1]['cache_fallback'] = True
                 refs[-1]['cache_fallback_reason'] = f'{type(exc).__name__}: {exc}'
