@@ -1,6 +1,6 @@
 # Robot 3D models
 
-325 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+326 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -197,6 +197,7 @@
 | [LinkerBot Linker Hand O30](linkerbot-linker-hand-o30/) | Linker Hand O30 (right; model files "linkerhand_O30i", revision 0803) | [linker-bot/linkerhand-urdf](https://github.com/linker-bot/linkerhand-urdf) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/linkerbot-linker-hand-o30#model3d) |
 | [LinkerBot Linker Hand O6](linkerbot-linker-hand-o6/) | Linker Hand O6 (right) | [linker-bot/linkerhand-urdf](https://github.com/linker-bot/linkerhand-urdf) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/linkerbot-linker-hand-o6#model3d) |
 | [Neuromeka Moby-RP](neuromeka-moby-rp/) | Moby-RP V3 with Indy7 — upstream moby_rp_v3; two depth cameras and two LiDARs | [neuromeka-robotics/moby-ros2](https://github.com/neuromeka-robotics/moby-ros2) | MIT AND Apache-2.0 | [robot page](https://globalrobotindex.com/en/robots/neuromeka-moby-rp) |
+| [New York University RUKA-v2](new-york-university-ruka-v2/) | RUKA-v2 – hand with parallel wrist | [ruka-hand-v2/RUKA-v2](https://github.com/ruka-hand-v2/RUKA-v2) | MIT | [3D view](https://globalrobotindex.com/en/robots/new-york-university-ruka-v2#model3d) |
 | [Noetix Robotics N2](noetix-n2/) | N2 maker simulation configuration (18 moving joints) | [Noetix-Robotics/noetix_n2_gym](https://github.com/Noetix-Robotics/noetix_n2_gym) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/noetix-n2#model3d) |
 | [OnRobot 2FG14 High-Payload Parallel Gripper](onrobot-2fg14-high-payload-parallel-gripper/) | 2FG14 (OnRobot model file "realmesh_onrobot_2fg14") | [OnRobot/onrobot-ros2](https://github.com/OnRobot/onrobot-ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/onrobot-2fg14-high-payload-parallel-gripper#model3d) |
 | [OnRobot 2FG7 Compact Parallel Gripper](onrobot-2fg7-compact-parallel-gripper/) | 2FG7 (OnRobot model file "realmesh_onrobot_2fg7") | [OnRobot/onrobot-ros2](https://github.com/OnRobot/onrobot-ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/onrobot-2fg7-compact-parallel-gripper#model3d) |

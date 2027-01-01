@@ -1,0 +1,151 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "57d454a37f4f",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f8d552affeYyGoRn2RBM0pNl",
+ "started": "2027-01-01T08:51:45Z",
+ "seconds": 40,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/urdf/mir.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/DFKI-NI/mir_robot/tree/0f3278539201/mir_description/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/DFKI-NI/mir_robot/blob/0f32785392019e19dc8919e573f63ab3c85b5c0c/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/DFKI-NI/mir_robot/blob/0f32785392019e19dc8919e573f63ab3c85b5c0c/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/DFKI-NI/mir_robot/tree/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/urdf/include/mir_v1.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/DFKI-NI/mir_robot/tree/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/DFKI-NI/mir_robot/tree/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/meshes/visual",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned DFKI README identifies its mir_250 configuration as MiR 250; facts.json records that argument for the conversion. The maker identifies MiR250 as a 250 kg-payload robot measuring 800 × 580 × 300 mm, consistent with the converted model."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label identifies a DFKI community MiR250 model, not a maker-supplied model. The README documents mir_type:=mir_250, and the xacro selects the corresponding base mesh; no optional top module is claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The repository root LICENSE and mir_description/package.xml identify BSD-3-Clause. The inspected description and visual-mesh directories show no separate mesh licence or exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned BSD licence permits redistribution and use with or without modification, subject to notice preservation and non-endorsement. Its text matches the licence excerpt stated to ship in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "facts.json reports approximately 800 × 580 × 307 mm; the maker specifies 800 × 580 × 300 mm. The 7 mm height difference is disclosed and within tolerance."
+   },
+   "dof_vs_specs": {
+    "result": "uncertain",
+    "note": "The source defines two actuated wheel joints and four caster assemblies with rotation and wheel joints. No comparable maker-published physical DoF count was found on the checked specifications page. The viewer is disclosed as static, has zero animated joints, and does not claim a hardware DoF count."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The source describes a base, two scanner links, two drive wheels and four caster assemblies, consistent with the 13 reported components. The viewer discloses its static, simplified and approximate nature and describes explode as visual separation, not disassembly."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/DFKI-NI/mir_robot/tree/0f3278539201/mir_description/urdf",
+   "https://github.com/DFKI-NI/mir_robot/blob/0f32785392019e19dc8919e573f63ab3c85b5c0c/README.md",
+   "https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/LICENSE",
+   "https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/package.xml",
+   "https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/urdf/mir.urdf.xacro",
+   "https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/urdf/include/mir_v1.urdf.xacro",
+   "https://github.com/DFKI-NI/mir_robot/tree/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description",
+   "https://github.com/DFKI-NI/mir_robot/tree/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/meshes",
+   "https://github.com/DFKI-NI/mir_robot/tree/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/meshes/visual",
+   "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  ],
+  "summary": "The disclosed static community model matches the MiR250 identity and dimensions and has a permissive source licence, though a maker-published physical DoF count was not established."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned DFKI README identifies its mir_250 configuration as MiR 250; facts.json records that argument for the conversion. The maker identifies MiR250 as a 250 kg-payload robot measuring 800 × 580 × 300 mm, consistent with the converted model.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The label identifies a DFKI community MiR250 model, not a maker-supplied model. The README documents mir_type:=mir_250, and the xacro selects the corresponding base mesh; no optional top module is claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The repository root LICENSE and mir_description/package.xml identify BSD-3-Clause. The inspected description and visual-mesh directories show no separate mesh licence or exclusion.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned BSD licence permits redistribution and use with or without modification, subject to notice preservation and non-endorsement. Its text matches the licence excerpt stated to ship in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"facts.json reports approximately 800 × 580 × 307 mm; the maker specifies 800 × 580 × 300 mm. The 7 mm height difference is disclosed and within tolerance.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The source defines two actuated wheel joints and four caster assemblies with rotation and wheel joints. No comparable maker-published physical DoF count was found on the checked specifications page. The viewer is disclosed as static, has zero animated joints, and does not claim a hardware DoF count.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The source describes a base, two scanner links, two drive wheels and four caster assemblies, consistent with the 13 reported components. The viewer discloses its static, simplified and approximate nature and describes explode as visual separation, not disassembly.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"https://github.com/DFKI-NI/mir_robot/tree/0f3278539201/mir_description/urdf\",\n    \"https://github.com/DFKI-NI/mir_robot/blob/0f32785392019e19dc8919e573f63ab3c85b5c0c/README.md\",\n    \"https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/LICENSE\",\n    \"https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/package.xml\",\n    \"https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/urdf/mir.urdf.xacro\",\n    \"https://raw.githubusercontent.com/DFKI-NI/mir_robot/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/urdf/include/mir_v1.urdf.xacro\",\n    \"https://github.com/DFKI-NI/mir_robot/tree/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description\",\n    \"https://github.com/DFKI-NI/mir_robot/tree/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/meshes\",\n    \"https://github.com/DFKI-NI/mir_robot/tree/0f32785392019e19dc8919e573f63ab3c85b5c0c/mir_description/meshes/visual\",\n    \"https://mobile-industrial-robots.com/products/robots/mir250/specifications\"\n  ],\n  \"summary\": \"The disclosed static community model matches the MiR250 identity and dimensions and has a permissive source licence, though a maker-published physical DoF count was not established.\"\n}",
+ "sandbox": true,
+ "listing_sha": "c7b3892491e7",
+ "evidence_basis": "9c4e4c101bec"
+}

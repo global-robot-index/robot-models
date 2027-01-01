@@ -1,0 +1,437 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "mir-mobile-industrial-robots-mir250",
+ "robot": "mir-mobile-industrial-robots-mir250",
+ "asset": false,
+ "options": [],
+ "category": "amr",
+ "variant": "MiR250 – DFKI community model",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 13,
+  "faces": 113694,
+  "bytes": 530332
+ },
+ "height_m": 0.307,
+ "size_m": [
+  0.8,
+  0.58,
+  0.307
+ ],
+ "faces": 113694,
+ "bytes": 530332,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0196,
+    0.2308,
+    0.0033
+   ],
+   "faces": 23208
+  },
+  {
+   "node": "n1",
+   "name": "front_laser_link",
+   "part": "sensor",
+   "parent": "n0",
+   "ex": [
+    0.2061,
+    0.0031,
+    -0.1415
+   ],
+   "c": [
+    0.3119,
+    0.2352,
+    -0.1974
+   ],
+   "faces": 8713
+  },
+  {
+   "node": "n2",
+   "name": "back_laser_link",
+   "part": "sensor",
+   "parent": "n0",
+   "ex": [
+    -0.2157,
+    0.0029,
+    0.1263
+   ],
+   "c": [
+    -0.3119,
+    0.2352,
+    0.1974
+   ],
+   "faces": 8713
+  },
+  {
+   "node": "n3",
+   "name": "left_wheel_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    -0.0151,
+    -0.1308,
+    -0.2048
+   ],
+   "c": [
+    0.0045,
+    0.1,
+    -0.2015
+   ],
+   "faces": 96
+  },
+  {
+   "node": "n4",
+   "name": "right_wheel_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    -0.0151,
+    -0.1308,
+    0.1982
+   ],
+   "c": [
+    0.0045,
+    0.1,
+    0.2015
+   ],
+   "faces": 96
+  },
+  {
+   "node": "n5",
+   "name": "fl_caster_rotation_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    0.1933,
+    -0.0816,
+    -0.1359
+   ],
+   "c": [
+    0.2916,
+    0.1159,
+    -0.188
+   ],
+   "faces": 18121
+  },
+  {
+   "node": "n6",
+   "name": "fl_caster_wheel_link",
+   "part": "wheel",
+   "parent": "n5",
+   "ex": [
+    0.1672,
+    -0.1351,
+    -0.1359
+   ],
+   "c": [
+    0.2655,
+    0.0625,
+    -0.188
+   ],
+   "faces": 96
+  },
+  {
+   "node": "n7",
+   "name": "fr_caster_rotation_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    0.1953,
+    -0.0825,
+    0.1326
+   ],
+   "c": [
+    0.2916,
+    0.1159,
+    0.188
+   ],
+   "faces": 18121
+  },
+  {
+   "node": "n8",
+   "name": "fr_caster_wheel_link",
+   "part": "wheel",
+   "parent": "n7",
+   "ex": [
+    0.1692,
+    -0.1359,
+    0.1326
+   ],
+   "c": [
+    0.2655,
+    0.0625,
+    0.188
+   ],
+   "faces": 96
+  },
+  {
+   "node": "n9",
+   "name": "bl_caster_rotation_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    -0.2066,
+    -0.0725,
+    -0.1206
+   ],
+   "c": [
+    -0.3081,
+    0.1159,
+    -0.188
+   ],
+   "faces": 18121
+  },
+  {
+   "node": "n10",
+   "name": "bl_caster_wheel_link",
+   "part": "wheel",
+   "parent": "n9",
+   "ex": [
+    -0.2327,
+    -0.1259,
+    -0.1206
+   ],
+   "c": [
+    -0.3342,
+    0.0625,
+    -0.188
+   ],
+   "faces": 96
+  },
+  {
+   "node": "n11",
+   "name": "br_caster_rotation_link",
+   "part": "wheel",
+   "parent": "n0",
+   "ex": [
+    -0.2083,
+    -0.073,
+    0.1174
+   ],
+   "c": [
+    -0.3081,
+    0.1159,
+    0.188
+   ],
+   "faces": 18121
+  },
+  {
+   "node": "n12",
+   "name": "br_caster_wheel_link",
+   "part": "wheel",
+   "parent": "n11",
+   "ex": [
+    -0.2344,
+    -0.1265,
+    0.1174
+   ],
+   "c": [
+    -0.3342,
+    0.0625,
+    0.188
+   ],
+   "faces": 96
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    0.0196,
+    0.2308,
+    0.0033
+   ],
+   "fields": []
+  },
+  {
+   "part": "sensor",
+   "nodes": [
+    "n1",
+    "n2"
+   ],
+   "anchor": [
+    0.3119,
+    0.2352,
+    -0.1974
+   ],
+   "fields": []
+  },
+  {
+   "part": "wheel",
+   "nodes": [
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12"
+   ],
+   "anchor": [
+    0.0045,
+    0.1,
+    0.2015
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "DFKI-NI/mir_robot / mir",
+ "source_url": "https://github.com/DFKI-NI/mir_robot/tree/0f3278539201/mir_description/urdf",
+ "license": "BSD-3-Clause: Copyright (c) 2018-2026, Martin Günther (DFKI GmbH) and contributors",
+ "provenance": {
+  "repository": "https://github.com/DFKI-NI/mir_robot",
+  "commit": "0f32785392019e19dc8919e573f63ab3c85b5c0c",
+  "file": "mir_description/urdf/mir.urdf.xacro",
+  "format": "xacro",
+  "author": "Martin Günther (DFKI GmbH) and contributors",
+  "origin": "community",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T08:50:49Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.48, 0.49, 0.52, 1]",
+   "motion: 10 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_wheel_joint, right_wheel_joint, fl_caster_rotation_joint, fl_caster_wheel_joint, fr_caster_rotation_joint, fr_caster_wheel_joint, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "BSD-3-Clause",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Copyright (c) 2018-2026, Martin Günther (DFKI GmbH) and contributors"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Static community model of the unloaded MiR250, without a top module. Corner scanners are approximate and project slightly above the deck. The model is about 307 mm high versus 300 mm specified. Wheels, caster brackets, lights, buttons, connectors and panel details are simplified and shown in grey. Its simulation mass differs from the robot’s published weight. This is not a navigation, clearance or load-planning model.",
+   "zh": "社区制作的空载 MiR250 静态模型，未安装顶部模块。角部扫描仪为近似外形，略高于顶板。模型高度约 307 毫米，厂家标称 300 毫米。车轮、脚轮支架、灯具、按钮、接口及面板细节有所简化，统一以灰色显示。仿真质量与公布的实机重量不同。不可用于导航、净空或负载规划。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Scanner",
+   "kind": "c",
+   "note": "Generic scanner shapes at approximate corner positions project 4 mm above the chassis in the community file."
+  },
+  {
+   "part": "Top deck",
+   "kind": "c",
+   "note": "The reference deck is flush. Generic scanner tops in the community model stand 4 mm proud at two opposite corners, as disclosed."
+  },
+  {
+   "part": "Light",
+   "kind": "c",
+   "note": "Signal lenses and illuminated strips are not separately rendered."
+  },
+  {
+   "part": "Wheel",
+   "kind": "c",
+   "note": "The community mesh has plain tyres, rims and caster forks."
+  },
+  {
+   "part": "Caster",
+   "kind": "c",
+   "note": "The caster bracket geometry has less detail than the manufacturer photo."
+  },
+  {
+   "part": "Port",
+   "kind": "c",
+   "note": "The panel features are shallow and the individual connector contacts are not resolved."
+  },
+  {
+   "part": "Connector",
+   "kind": "c",
+   "note": "The connector housings are simplified in the deck mesh."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "13 nodes in GLB, 13 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "517 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.48, 0.49, 0.52, 1]; motion: 10 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_wheel_joint, right_wheel_joint, fl_caster_rotation_joint, fl_caster_wheel_joint, fr_caster_rotation_joint, fr_caster_wheel_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.307 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

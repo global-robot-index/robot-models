@@ -1,0 +1,172 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "57d454a37f4f",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f8dc388ffebiHsee0c0Tgl6t",
+ "started": "2027-01-01T08:51:13Z",
+ "seconds": 31,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/underside.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The low rectangular deck, two-tier perimeter, corner scanners, side skirt and end cover match the unloaded MiR250 in refs/01-photo.jpg. The Hook references show an accessory configuration, not a required part of this unloaded model."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "The deck, low chassis, wheels and side covers have plausible relative proportions compared with refs/01-photo.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "The underside render shows four corner casters and two central wheels, with no apparent duplication. The reference does not expose every wheel simultaneously."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The main exterior assemblies of the unloaded robot are present. Lights, connectors and other small details are simplified as disclosed; no Hook top module is expected."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "The wheels, chassis and scanner links appear positioned with the body. The scanner geometry projects above the deck, as disclosed."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are apparent in the assembled views."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "Flat grey is appropriate for this engineering model, and the visitor limitation discloses the simplified colours and lights."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "In renders/parts.png, blue marks the base, orange the corner sensor links and green the wheels."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "In renders/exploded-perspective.png, the sensor and wheel assemblies separate around the recognizable chassis without an unrelated piece appearing."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The visible pieces resemble exterior chassis, sensor and wheel links; no added boards, gears or decorative internals are apparent."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Base and perimeter chassis",
+    "same_shape": "yes",
+    "note": "The low, rounded rectangular, two-tier chassis is consistent with refs/01-photo.jpg."
+   },
+   {
+    "part": "Top deck and mounting plates",
+    "same_shape": "yes",
+    "note": "The broad flat deck and paired mounting plates are recognizable, though small details are simplified."
+   },
+   {
+    "part": "Side and end covers",
+    "same_shape": "yes",
+    "note": "The large side skirt and tapered end cover have the same general shapes as the reference; panel details are simplified."
+   },
+   {
+    "part": "Corner scanners",
+    "same_shape": "no",
+    "note": "The model's scanner links project through and slightly above the deck in renders/perspective.png; the reference deck does not show these raised shapes. This is disclosed."
+   },
+   {
+    "part": "Wheels and caster brackets",
+    "same_shape": "no",
+    "note": "The reference shows detailed wheel rims and caster hardware; the model uses faceted wheels and simplified brackets, as disclosed."
+   },
+   {
+    "part": "Lights",
+    "same_shape": "no",
+    "note": "The reference has distinct bright rectangular lights; renders/front.png shows simplified grey regions instead, as disclosed."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "no",
+    "note": "The deck mounting holes are represented, but their connector details are simplified compared with refs/01-photo.jpg, as disclosed."
+   },
+   {
+    "part": "Arms, hands and head",
+    "same_shape": "not_visible",
+    "note": "The unloaded base reference has no arms, hands or head. The Hook assembly in the attached Hook references is an optional top module."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "Approximate corner scanner links protrude above the deck unlike the reference; this is disclosed to visitors.",
+    "where": "renders/perspective.png; refs/01-photo.jpg",
+    "fix_hint": "Retain the disclosure or replace the scanner geometry with a more faithful representation."
+   },
+   {
+    "severity": "minor",
+    "issue": "Wheel brackets, lights and connector details are simplified relative to the reference; this is disclosed to visitors.",
+    "where": "renders/front.png; renders/perspective.png; refs/01-photo.jpg",
+    "fix_hint": "Retain the disclosure or refine these details if a more detailed source becomes available."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "renders/underside.png",
+   "refs/01-photo.jpg",
+   "attached reference images"
+  ],
+  "summary": "The model recognizably represents the unloaded MiR250, with disclosed scanner and small-detail simplifications."
+ },
+ "raw": "   \"attachment\": {\n      \"result\": \"pass\",\n      \"note\": \"The wheels, chassis and scanner links appear positioned with the body. The scanner geometry projects above the deck, as disclosed.\"\n    },\n    \"mesh_quality\": {\n      \"result\": \"pass\",\n      \"note\": \"No severe holes, spikes or shredded surfaces are apparent in the assembled views.\"\n    },\n    \"materials\": {\n      \"result\": \"pass\",\n      \"note\": \"Flat grey is appropriate for this engineering model, and the visitor limitation discloses the simplified colours and lights.\"\n    },\n    \"parts_labels\": {\n      \"result\": \"pass\",\n      \"note\": \"In renders/parts.png, blue marks the base, orange the corner sensor links and green the wheels.\"\n    },\n    \"exploded_view\": {\n      \"result\": \"pass\",\n      \"note\": \"In renders/exploded-perspective.png, the sensor and wheel assemblies separate around the recognizable chassis without an unrelated piece appearing.\"\n    },\n    \"no_invented_internals\": {\n      \"result\": \"pass\",\n      \"note\": \"The visible pieces resemble exterior chassis, sensor and wheel links; no added boards, gears or decorative internals are apparent.\"\n    }\n  },\n  \"parts_check\": [\n    {\n      \"part\": \"Base and perimeter chassis\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The low, rounded rectangular, two-tier chassis is consistent with refs/01-photo.jpg.\"\n    },\n    {\n      \"part\": \"Top deck and mounting plates\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The broad flat deck and paired mounting plates are recognizable, though small details are simplified.\"\n    },\n    {\n      \"part\": \"Side and end covers\",\n      \"same_shape\": \"yes\",\n      \"note\": \"The large side skirt and tapered end cover have the same general shapes as the reference; panel details are simplified.\"\n    },\n    {\n      \"part\": \"Corner scanners\",\n      \"same_shape\": \"no\",\n      \"note\": \"The model's scanner links project through and slightly above the deck in renders/perspective.png; the reference deck does not show these raised shapes. This is disclosed.\"\n    },\n    {\n      \"part\": \"Wheels and caster brackets\",\n      \"same_shape\": \"no\",\n      \"note\": \"The reference shows detailed wheel rims and caster hardware; the model uses faceted wheels and simplified brackets, as disclosed.\"\n    },\n    {\n      \"part\": \"Lights\",\n      \"same_shape\": \"no\",\n      \"note\": \"The reference has distinct bright rectangular lights; renders/front.png shows simplified grey regions instead, as disclosed.\"\n    },\n    {\n      \"part\": \"Connectors and ports\",\n      \"same_shape\": \"no\",\n      \"note\": \"The deck mounting holes are represented, but their connector details are simplified compared with refs/01-photo.jpg, as disclosed.\"\n    },\n    {\n      \"part\": \"Arms, hands and head\",\n      \"same_shape\": \"not_visible\",\n      \"note\": \"The unloaded base reference has no arms, hands or head. The Hook assembly in the attached Hook references is an optional top module.\"\n    }\n  ],\n  \"defects\": [\n    {\n      \"severity\": \"minor\",\n      \"issue\": \"Approximate corner scanner links protrude above the deck unlike the reference; this is disclosed to visitors.\",\n      \"where\": \"renders/perspective.png; refs/01-photo.jpg\",\n      \"fix_hint\": \"Retain the disclosure or replace the scanner geometry with a more faithful representation.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"issue\": \"Wheel brackets, lights and connector details are simplified relative to the reference; this is disclosed to visitors.\",\n      \"where\": \"renders/front.png; renders/perspective.png; refs/01-photo.jpg\",\n      \"fix_hint\": \"Retain the disclosure or refine these details if a more detailed source becomes available.\"\n    }\n  ],\n  \"sources_checked\": [\n    \"renders/front.png\",\n    \"renders/perspective.png\",\n    \"renders/parts.png\",\n    \"renders/exploded-perspective.png\",\n    \"renders/underside.png\",\n    \"refs/01-photo.jpg\",\n    \"attached reference images\"\n  ],\n  \"summary\": \"The model recognizably represents the unloaded MiR250, with disclosed scanner and small-detail simplifications.\"\n}",
+ "sandbox": true,
+ "listing_sha": "c7b3892491e7",
+ "evidence_basis": "9c4e4c101bec"
+}

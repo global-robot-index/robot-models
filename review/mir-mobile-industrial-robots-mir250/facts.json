@@ -1,0 +1,460 @@
+{
+ "key": "mir-mobile-industrial-robots-mir250",
+ "model_version": "57d454a37f4f",
+ "gri_listing": {
+  "slug": "mir-mobile-industrial-robots-mir250",
+  "name": "MiR250",
+  "maker": "MiR (Mobile Industrial Robots)",
+  "maker_website": "https://mobile-industrial-robots.com",
+  "family": null,
+  "category": "amr",
+  "category_labels": {
+   "name_en": "AMR / AGV / mobile robots",
+   "name_zh": "移动机器人 AMR/AGV"
+  },
+  "page": "https://globalrobotindex.com/en/robots/mir-mobile-industrial-robots-mir250",
+  "photo_source_page": "https://mobile-industrial-robots.com/products/robots/mir250"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "internal transport of small and medium-sized loads, factory material handling, warehouse logistics",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "battery",
+   "value_text": "lithium-ion, at least 3000 full charging cycles",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "certifications",
+   "value_text": "ISO 3691-4, ISO 13849-1, ISO 13850, ITSDF B56-5, RIA R15.08-1, EN 61000-6-4, EN 61000-6-2, EN 12895 (designed to meet; ISO 3691-4 with exceptions)",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Wi-Fi 2.4 GHz and 5 GHz, Ethernet, 4 digital inputs, 4 digital outputs",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "800 × 580 × 300 mm (L × W × H)",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "ip_rating",
+   "value_text": "IP21",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "load_dimensions",
+   "value_text": "load surface 800 × 580 mm",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "max_slope",
+   "value_text": "±5% (at 0.5 m/s)",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "max_speed_ms",
+   "value_num": 2,
+   "unit": "m/s",
+   "value_text": "2 m/s",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "min_passage_mm",
+   "value_num": 800,
+   "unit": "mm",
+   "value_text": "800 mm (doorway, minimized footprint, muted protective fields; default doorway 1500 mm, corridor 1450 mm)",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 5,
+   "value_max": 40,
+   "unit": "°C",
+   "value_text": "5 to 40 °C (maximum temperature only up to 1 h)",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 250.0,
+   "unit": "kg"
+  },
+  {
+   "field_key": "positioning_accuracy_mm",
+   "value_num": 3,
+   "unit": "mm",
+   "value_text": "±3 mm (docking to VL-marker; moving to position ±60 mm X, ±85 mm Y)",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "runtime_h",
+   "value_num": 13,
+   "unit": "h",
+   "value_text": "up to 13 h (with maximum payload; no payload up to 17 h 30 min)",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "12 safety functions according to ISO 13849-1, 2 safety laser scanners, auxiliary emergency stop",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "2 SICK nanoScan3 safety laser scanners, 2 3D cameras, 8 proximity sensors",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+   "field_key": "software",
+   "value_text": "MiR Fleet software",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 94,
+   "unit": "kg",
+   "value_text": "94 kg",
+   "confirmed_twice_on": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  }
+ ],
+ "asset": {
+  "variant_label": "MiR250 – DFKI community model",
+  "options_shown": [],
+  "source_repository": "https://github.com/DFKI-NI/mir_robot",
+  "commit": "0f32785392019e19dc8919e573f63ab3c85b5c0c",
+  "file_in_repository": "mir_description/urdf/mir.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/DFKI-NI/mir_robot/tree/0f3278539201/mir_description/urdf",
+  "publisher_type": "community",
+  "names_inside_file": {
+   "file": "mir.urdf.xacro",
+   "name_attr": "mir",
+   "links": [
+    "base_footprint",
+    "base_link",
+    "imu_link",
+    "imu_frame",
+    "front_laser_link",
+    "back_laser_link",
+    "us_1_frame",
+    "us_2_frame",
+    "left_wheel_link",
+    "right_wheel_link",
+    "fl_caster_rotation_link",
+    "fl_caster_wheel_link",
+    "fr_caster_rotation_link",
+    "fr_caster_wheel_link",
+    "bl_caster_rotation_link",
+    "bl_caster_wheel_link",
+    "br_caster_rotation_link",
+    "br_caster_wheel_link",
+    "surface"
+   ],
+   "joints": [
+    "base_joint (fixed)",
+    "base_link_to_imu_joint (fixed)",
+    "imu_link_to_imu_frame_joint (fixed)",
+    "base_link_to_front_laser_joint (fixed)",
+    "base_link_to_back_laser_joint (fixed)",
+    "us_1_joint (fixed)",
+    "us_2_joint (fixed)",
+    "left_wheel_joint (continuous)",
+    "right_wheel_joint (continuous)",
+    "fl_caster_rotation_joint (continuous)",
+    "fl_caster_wheel_joint (continuous)",
+    "fr_caster_rotation_joint (continuous)",
+    "fr_caster_wheel_joint (continuous)",
+    "bl_caster_rotation_joint (continuous)",
+    "bl_caster_wheel_joint (continuous)",
+    "br_caster_rotation_joint (continuous)",
+    "br_caster_wheel_joint (continuous)",
+    "base_link_surface_joint (fixed)"
+   ],
+   "xacro_arguments_used": {
+    "mir_type": "mir_250"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.48, 0.49, 0.52, 1]",
+   "motion: 10 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_wheel_joint, right_wheel_joint, fl_caster_rotation_joint, fl_caster_wheel_joint, fr_caster_rotation_joint, fr_caster_wheel_joint, ...)"
+  ],
+  "claims_to_verify": [
+   "The DFKI-NI ROS project README explicitly documents mir_type:=mir_250. The xacro uses mir_250_base.stl, two drive wheels, four swivelling caster assemblies and two scanner meshes. Not the default mir_100.",
+   "Measured native unscaled 800.33 × 580.33 mm against the maker’s 800 × 580 mm. Tires on Z0, chassis top at 303 mm; simulated scanner geometry reaches 307.12 mm vs nominal 300 mm. Scanner positions are approximate, not for navigation. The URDF inertias total 106.64 kg, not the maker’s 94 kg. Static visual mesh only; inertia and motion data not exported."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "BSD-3-Clause",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright (c) 2018-2026, Martin Günther (DFKI GmbH) and contributors"
+  },
+  "licence_file_excerpt": "Copyright (c) 2018-2026, Martin Günther (DFKI GmbH) and contributors\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n   * Redistributions of source code must retain the above copyright\n     notice, this list of conditions and the following disclaimer.\n\n   * Redistributions in binary form must reproduce the above copyright\n     notice, this list of conditions and the following disclaimer in the\n     documentation and/or other materials provided with the distribution.\n\n   * Neither the name of the copyright holder nor the names of its\n     contributors may be used to endorse or promote products derived from\n     this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "sensor",
+    "components": 2
+   },
+   {
+    "part": "wheel",
+    "components": 10
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Static community model of the unloaded MiR250, without a top module. Corner scanners are approximate and project slightly above the deck. The model is about 307 mm high versus 300 mm specified. Wheels, caster brackets, lights, buttons, connectors and panel details are simplified and shown in grey. Its simulation mass differs from the robot’s published weight. This is not a navigation, clearance or load-planning model."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/mir-mobile-industrial-robots-mir250-559adbbb7f43dcf0f453324f617e3fb43254a5548a36ea4212d2b0789873956a.png",
+   "page": "https://mobile-industrial-robots.com/products/robots/mir250",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://a.storyblok.com/f/230581/2000x1248/71f728b230/mir250-transparent.png",
+   "page": "https://mobile-industrial-robots.com/products/robots/mir250",
+   "note": "MiR250 without shelf or load, showing the deck, wheels and opposite corner cut-outs."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://a.storyblok.com/f/230581/2000x1248/55feb0d3c2/mir250hook-transparent.png/m/fit-in/1920x1080/filters:format(webp)",
+   "page": "https://mobile-industrial-robots.com/products/applications/mir250-hook",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://a.storyblok.com/f/230581/2000x1248/55feb0d3c2/mir250hook-transparent.png/m/fit-in/3840x2160/filters:format(webp)",
+   "page": "https://mobile-industrial-robots.com/products/applications/mir250-hook",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/mir-mobile-industrial-robots-mir250/3a0cd8b05a89c2c49ef65e13fe5a745942e15fb507c86939b9624b4dfebe2d3c.webp",
+   "page": "https://mobile-industrial-robots.com/products/applications/mir250-hook",
+   "note": "photo from GRI's media library (Mobile Industrial Robots — image sourced from the manufacturer’s website); may show another variant"
+  },
+  {
+   "file": "refs/06-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/mir-mobile-industrial-robots-mir250/49f4b51ef6906a157345fd5ffabed29988b5ca042155ab7bb0ce2ddd90d1068f.webp",
+   "page": "https://mobile-industrial-robots.com/products/robots/mir250",
+   "note": "photo from GRI's media library (Mobile Industrial Robots — image sourced from the manufacturer’s website); may show another variant"
+  },
+  {
+   "file": "refs/07-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/Rw3Ok-cARE0/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=Rw3Ok-cARE0",
+   "note": "thumbnail of the video 'How Megatech Industries Supercharged Efficiency with 4 MiR250 Robots' (Mobile Industrial Robots, official channel); may show other robots, people or a mock-up"
+  }
+ ],
+ "measured": {
+  "height_m": 0.307,
+  "overall_extent_m": [
+   0.8,
+   0.58
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 13,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "13 nodes in GLB, 13 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "517 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "BSD-3-Clause -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.48, 0.49, 0.52, 1]; motion: 10 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_wheel_joint, right_wheel_joint, fl_caster_rotation_joint, fl_caster_wheel_joint, fr_caster_rotation_joint, fr_caster_wheel_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.307 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "530332 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "13 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.800 x 0.307 x 0.580 m vs manifest h 0.307"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "113694 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "13 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "13/13 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.72 m from centre (size 0.80 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "3.1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 113694,
+   "verts": 54629,
+   "meshes": 13,
+   "bytes": 530332,
+   "size": [
+    0.8003299832344055,
+    0.3071243464946747,
+    0.5803300142288208
+   ],
+   "minY": -0.07485128156540834,
+   "gpuMB": 3.1
+  }
+ }
+}

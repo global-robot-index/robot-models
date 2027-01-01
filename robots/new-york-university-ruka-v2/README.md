@@ -1,7 +1,7 @@
 # New York University RUKA-v2 3D model
 
 **Model shown:** RUKA-v2 – hand with parallel wrist  
-Specs, photos and sources: [New York University RUKA-v2 on Global Robot Index](https://globalrobotindex.com/en/robots/new-york-university-ruka-v2).  
+Interactive 3D, specs and sources: [New York University RUKA-v2 on Global Robot Index](https://globalrobotindex.com/en/robots/new-york-university-ruka-v2#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/new-york-university-ruka-v2) · [all New York University robots](https://globalrobotindex.com/en/companies/new-york-university) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -29,7 +29,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =new-york-university-ruka-v2`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/new-york-university-ruka-v2--c9a9b3110a15.glb) (version `c9a9b3110a15`), or rebuild it with `python -m gri_models.build =new-york-university-ruka-v2`.
 - Size: 0.234 m tall, 220000 triangles, 1136 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/new-york-university-ruka-v2/`](../../review/new-york-university-ruka-v2/).

@@ -3621,6 +3621,45 @@ CATALOG.append(dict(
 ))
 
 
+CATALOG.append(dict(
+    gri='mir-mobile-industrial-robots-mir250', cat='amr', variant='MiR250 – DFKI community model',
+    src='git:https://github.com/DFKI-NI/mir_robot@0f32785392019e19dc8919e573f63ab3c85b5c0c:mir_description/urdf/mir.urdf.xacro',
+    author='Martin Günther (DFKI GmbH) and contributors', origin='community', license='BSD-3-Clause', license_file='LICENSE',
+    opts=dict(motion=r'(?!)', xacro_args=dict(mir_type='mir_250'), colour=[.48, .49, .52, 1],
+              parts={r'laser': 'sensor', r'wheel|caster': 'wheel', r'base_link': 'base'}),
+    ref_images=[dict(
+        url='https://a.storyblok.com/f/230581/2000x1248/71f728b230/mir250-transparent.png',
+        page='https://mobile-industrial-robots.com/products/robots/mir250',
+        note='MiR250 without shelf or load, showing the deck, wheels and opposite corner cut-outs.')],
+    claims=[
+        'The DFKI-NI ROS project README explicitly documents mir_type:=mir_250. The xacro uses mir_250_base.stl, '
+        'two drive wheels, four swivelling caster assemblies and two scanner meshes. Not the default mir_100.',
+        'Measured native unscaled 800.33 × 580.33 mm against the maker’s 800 × 580 mm. '
+        'Tires on Z0, chassis top at 303 mm; simulated scanner geometry reaches 307.12 mm vs nominal 300 mm. '
+        'Scanner positions are approximate, not for navigation. The URDF inertias total 106.64 kg, not the '
+        'maker’s 94 kg. Static visual mesh only; inertia and motion data not exported.',
+    ],
+    photo_resolution=[
+        dict(part='Scanner', kind='c', note='Generic scanner shapes at approximate corner positions project 4 mm above the chassis in the community file.'),
+        dict(part='Top deck', kind='c', note='The reference deck is flush. Generic scanner tops in the community model stand 4 mm proud at two opposite corners, as disclosed.'),
+        dict(part='Light', kind='c', note='Signal lenses and illuminated strips are not separately rendered.'),
+        dict(part='Wheel', kind='c', note='The community mesh has plain tyres, rims and caster forks.'),
+        dict(part='Caster', kind='c', note='The caster bracket geometry has less detail than the manufacturer photo.'),
+        dict(part='Port', kind='c', note='The panel features are shallow and the individual connector contacts are not resolved.'),
+        dict(part='Connector', kind='c', note='The connector housings are simplified in the deck mesh.'),
+    ],
+    limits=[dict(
+        en='Static community model of the unloaded MiR250, without a top module. Corner scanners are approximate '
+           'and project slightly above the deck. The model is about 307 mm high versus 300 mm specified. '
+           'Wheels, caster brackets, lights, buttons, connectors and panel details are simplified and shown in grey. '
+           'Its simulation mass differs from the robot’s '
+           'published weight. This is not a navigation, clearance or load-planning model.',
+        zh='社区制作的空载 MiR250 静态模型，未安装顶部模块。角部扫描仪为近似外形，略高于顶板。'
+           '模型高度约 307 毫米，厂家标称 300 毫米。车轮、脚轮支架、灯具、按钮、接口及面板细节有所简化，统一以灰色显示。'
+           '仿真质量与公布的实机重量不同。'
+           '不可用于导航、净空或负载规划。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:
