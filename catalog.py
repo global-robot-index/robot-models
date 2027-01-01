@@ -4103,6 +4103,40 @@ CATALOG.append(dict(
            '未展示另配附件。固定姿态不代表关节限位或工作范围。')],
 ))
 
+CATALOG.append(dict(
+    gri='agilex-robotics-nero', cat='industrial-arm', variant='NERO seven-axis arm with AgileX parallel gripper',
+    src='git:https://github.com/agilexrobotics/agx_arm_urdf@680fa925cd00db7e2628563d2edc5540963045de:'
+        'nero/urdf/nero_with_gripper_description.xacro',
+    author='AgileX Robotics (MIT copyright: aalicecc)', origin='maker', source_label='AgileX Robotics / agx_arm_urdf – NERO',
+    license_file='LICENSE', review_source_tree=True,
+    opts=dict(xacro_mount='agx_arm_description/agx_arm_urdf', mesh_colours=True, neutral_floor=.27, motion=r'(?!)',
+              cfg={'joint2': .73, 'joint4': 1.49, 'joint7': -.65, 'gripper': .018}, yaw_deg=75,
+              parts={'^base_link$': 'base', '^link1$': 'shoulder', '^link[234]$': 'arm',
+                     '^link[567]$|flange': 'wrist', '^gripper': 'gripper'}),
+    ref_images=[
+        dict(page='https://www.agilex.ai/products/nero-7-dof-humanoid-robot-arm',
+             url='https://www.agilex.ai/raw/images/page-manage_69314a20866efa631c9812fa_1766369173408-476705878.jpg',
+             note='AgileX NERO product gallery: standalone arm with a bare tool end. The GRI photo shows the gripper option used in this model.'),
+        dict(page='https://www.agilex.ai/products/nero-7-dof-humanoid-robot-arm',
+             url='https://www.agilex.ai/raw/images/page-manage_69314a20866efa631c9812fa_1766462331939-767912070.jpg',
+             note='NERO dimension diagram: overall straight body length, not the working radius. The 86 mm base, yokes and wrist exclude the accessory gripper.')],
+    claims=[
+        'The NERO product page links the agilexrobotics GitHub organization. README_EN.md calls out this exact NERO gripper Xacro, '
+        'and gives its standalone package layout agx_arm_description/agx_arm_urdf. Root MIT licence, no separate mesh licence or NOTICE. '
+        'Original DAE visuals only, including the accessory from the same source; no Revo hands or PiPER parts.',
+        'Seven revolute axes, plus a separate gripper drive with two mimic slides. The control link has no geometry by design. '
+        'At zero the J2, J4 and J6 centres are 138, 448 and 718.01 mm above the mounting plane. '
+        'J2–J4 310 + J4–J6 270.01 = 580.01 mm against 580 rated. Base 86 mm high; four Ø5.4 mounting holes on a 70 × 70 mm pattern offset 5 mm from the first axis. '
+        'The manufacturer also pictures a bare actuator end and other tools. The simulated limits and inertia differ from the product table; neither is a visitor specification. '
+        'See sources/geometry.json for the comparison of the decoded GLB with the original rigid link transforms and mounting pattern.'],
+    photo_resolution=[dict(part=p, kind='c', note='Fine markings, status lights, sockets, bolts and finishes are simplified on the maker simulation.')
+                      for p in ('Markings', 'Logo', 'Lighting', 'Ports', 'Connector', 'Cables', 'Fasteners', 'Gripper pads')],
+    limits=[dict(en='Seven-axis NERO with the optional AgileX parallel gripper slightly open. The 580 mm reach is measured to the wrist, not the fingertips. '
+                    'This fixed pose does not show travel limits or load capacity. Markings, finishes, finger pads, lights, ports and fasteners are simplified. External cables are omitted.',
+                 zh='七轴 NERO 配选装的松灵平行夹爪，夹爪微张。580 毫米臂展按腕部计算，不含指尖。固定姿态不表示关节限位或负载能力。'
+                    '标识、表面处理、指垫、指示灯、接口与紧固件有所简化，未展示外接线缆。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

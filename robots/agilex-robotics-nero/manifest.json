@@ -1,0 +1,457 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "agilex-robotics-nero",
+ "robot": "agilex-robotics-nero",
+ "asset": false,
+ "options": [],
+ "category": "industrial-arm",
+ "variant": "NERO seven-axis arm with AgileX parallel gripper",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 12,
+  "faces": 220000,
+  "bytes": 1132960
+ },
+ "height_m": 0.4,
+ "size_m": [
+  0.267,
+  0.628,
+  0.4
+ ],
+ "faces": 220000,
+ "bytes": 1132960,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0725,
+    0.0502,
+    -0.2413
+   ],
+   "faces": 16144
+  },
+  {
+   "node": "n1",
+   "name": "link1",
+   "part": "shoulder",
+   "parent": "n0",
+   "ex": [
+    0.014,
+    0.0751,
+    -0.0266
+   ],
+   "c": [
+    0.0865,
+    0.1252,
+    -0.2679
+   ],
+   "faces": 22600
+  },
+  {
+   "node": "n2",
+   "name": "link2",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    -0.0229,
+    0.1612,
+    0.0287
+   ],
+   "c": [
+    0.0496,
+    0.2114,
+    -0.2126
+   ],
+   "faces": 83357
+  },
+  {
+   "node": "n3",
+   "name": "link3",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    -0.035,
+    0.2827,
+    0.1434
+   ],
+   "c": [
+    0.0374,
+    0.3329,
+    -0.0979
+   ],
+   "faces": 38948
+  },
+  {
+   "node": "n4",
+   "name": "link4",
+   "part": "arm",
+   "parent": "n3",
+   "ex": [
+    -0.0536,
+    0.2943,
+    0.2085
+   ],
+   "c": [
+    0.0189,
+    0.3445,
+    -0.0328
+   ],
+   "faces": 41086
+  },
+  {
+   "node": "n5",
+   "name": "link5",
+   "part": "wrist",
+   "parent": "n4",
+   "ex": [
+    -0.0789,
+    0.2172,
+    0.3062
+   ],
+   "c": [
+    -0.0064,
+    0.2673,
+    0.0649
+   ],
+   "faces": 36200
+  },
+  {
+   "node": "n6",
+   "name": "link6",
+   "part": "wrist",
+   "parent": "n5",
+   "ex": [
+    -0.0993,
+    0.156,
+    0.3807
+   ],
+   "c": [
+    -0.0268,
+    0.2062,
+    0.1394
+   ],
+   "faces": 15164
+  },
+  {
+   "node": "n7",
+   "name": "link7",
+   "part": "wrist",
+   "parent": "n6",
+   "ex": [
+    -0.0522,
+    0.1552,
+    0.3976
+   ],
+   "c": [
+    -0.0079,
+    0.2058,
+    0.1462
+   ],
+   "faces": 2986
+  },
+  {
+   "node": "n8",
+   "name": "flange_link",
+   "part": "wrist",
+   "parent": "n7",
+   "ex": [
+    -0.0906,
+    0.1551,
+    0.4296
+   ],
+   "c": [
+    -0.0312,
+    0.2058,
+    0.1656
+   ],
+   "faces": 13310
+  },
+  {
+   "node": "n9",
+   "name": "gripper_base",
+   "part": "gripper",
+   "parent": "n8",
+   "ex": [
+    -0.1078,
+    0.1563,
+    0.4825
+   ],
+   "c": [
+    -0.0484,
+    0.207,
+    0.2185
+   ],
+   "faces": 36756
+  },
+  {
+   "node": "n10",
+   "name": "gripper_link1",
+   "part": "gripper",
+   "parent": "n9",
+   "ex": [
+    -0.1439,
+    0.1544,
+    0.5171
+   ],
+   "c": [
+    -0.0807,
+    0.2053,
+    0.2494
+   ],
+   "faces": 2086
+  },
+  {
+   "node": "n11",
+   "name": "gripper_link2",
+   "part": "gripper",
+   "parent": "n9",
+   "ex": [
+    -0.094,
+    0.1557,
+    0.5305
+   ],
+   "c": [
+    -0.0361,
+    0.2064,
+    0.2614
+   ],
+   "faces": 2086
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    0.0725,
+    0.0502,
+    -0.2413
+   ],
+   "fields": [
+    "mounting",
+    "controller"
+   ]
+  },
+  {
+   "part": "shoulder",
+   "nodes": [
+    "n1"
+   ],
+   "anchor": [
+    0.0865,
+    0.1252,
+    -0.2679
+   ],
+   "fields": []
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n2",
+    "n3",
+    "n4"
+   ],
+   "anchor": [
+    0.0374,
+    0.3329,
+    -0.0979
+   ],
+   "fields": [
+    "joint_speed_dps",
+    "dof",
+    "force_sensing"
+   ]
+  },
+  {
+   "part": "wrist",
+   "nodes": [
+    "n5",
+    "n6",
+    "n7",
+    "n8"
+   ],
+   "anchor": [
+    -0.0268,
+    0.2062,
+    0.1394
+   ],
+   "fields": [
+    "repeatability_mm",
+    "max_tcp_speed_ms"
+   ]
+  },
+  {
+   "part": "gripper",
+   "nodes": [
+    "n9",
+    "n10",
+    "n11"
+   ],
+   "anchor": [
+    -0.0484,
+    0.207,
+    0.2185
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "AgileX Robotics / agx_arm_urdf – NERO / nero_with_gripper_description",
+ "source_url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/680fa925cd00/nero/urdf",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/agilexrobotics/agx_arm_urdf",
+  "commit": "680fa925cd00db7e2628563d2edc5540963045de",
+  "file": "nero/urdf/nero_with_gripper_description.xacro",
+  "format": "xacro",
+  "author": "AgileX Robotics (MIT copyright: aalicecc)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T12:16:25Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "ROS data repository mounted at agx_arm_description/agx_arm_urdf",
+   "colours: darkest neutral finishes lifted to display grey 0.27 for contrast",
+   "motion: 10 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, joint6, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Seven-axis NERO with the optional AgileX parallel gripper slightly open. The 580 mm reach is measured to the wrist, not the fingertips. This fixed pose does not show travel limits or load capacity. Markings, finishes, finger pads, lights, ports and fasteners are simplified. External cables are omitted.",
+   "zh": "七轴 NERO 配选装的松灵平行夹爪，夹爪微张。580 毫米臂展按腕部计算，不含指尖。固定姿态不表示关节限位或负载能力。标识、表面处理、指垫、指示灯、接口与紧固件有所简化，未展示外接线缆。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Markings",
+   "kind": "c",
+   "note": "Fine markings, status lights, sockets, bolts and finishes are simplified on the maker simulation."
+  },
+  {
+   "part": "Logo",
+   "kind": "c",
+   "note": "Fine markings, status lights, sockets, bolts and finishes are simplified on the maker simulation."
+  },
+  {
+   "part": "Lighting",
+   "kind": "c",
+   "note": "Fine markings, status lights, sockets, bolts and finishes are simplified on the maker simulation."
+  },
+  {
+   "part": "Ports",
+   "kind": "c",
+   "note": "Fine markings, status lights, sockets, bolts and finishes are simplified on the maker simulation."
+  },
+  {
+   "part": "Connector",
+   "kind": "c",
+   "note": "Fine markings, status lights, sockets, bolts and finishes are simplified on the maker simulation."
+  },
+  {
+   "part": "Cables",
+   "kind": "c",
+   "note": "Fine markings, status lights, sockets, bolts and finishes are simplified on the maker simulation."
+  },
+  {
+   "part": "Fasteners",
+   "kind": "c",
+   "note": "Fine markings, status lights, sockets, bolts and finishes are simplified on the maker simulation."
+  },
+  {
+   "part": "Gripper pads",
+   "kind": "c",
+   "note": "Fine markings, status lights, sockets, bolts and finishes are simplified on the maker simulation."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "12 nodes in GLB, 12 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1106 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "ROS data repository mounted at agx_arm_description/agx_arm_urdf; colours: darkest neutral finishes lifted to display grey 0.27 for contrast; motion: 10 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, joint6, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.4 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

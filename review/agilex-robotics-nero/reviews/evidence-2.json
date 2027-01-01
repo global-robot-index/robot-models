@@ -1,0 +1,152 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "5baa33eed3e1",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2ed1166dffeVg6iSkGq4023Qo",
+ "started": "2027-01-01T12:17:22Z",
+ "seconds": 32,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/geometry.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.agilex.ai/products/nero-7-dof-humanoid-robot-arm",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/nero/urdf/nero_with_gripper_description.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/README_EN.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/agilexrobotics/agx_arm_urdf/tree/680fa925cd00/nero/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/nero/urdf/nero_description.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/nero/urdf/nero_with_flange_description.xacro",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned AgileX repository identifies the source as NERO; the maker identifies NERO as a seven-axis, 3 kg-payload arm with 580 mm working radius. The source geometry and joint count are consistent with that product."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source Xacro includes the NERO arm and AGX gripper base and finger meshes, consistent with the seven-axis arm with parallel gripper label."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned README says the project, which includes URDF/Xacro and mesh resources, is MIT licensed. The supplied recursive tree lists no separate mesh licence or notice."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notices. The licence excerpt identified as shipped in the package matches the source."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The source URDF specifies 310 mm and 270.01 mm chain segments; sources/geometry.json reports the same distances in the converted model and a 70 mm square mounting pattern. These agree with the maker's 580 mm working radius and 70 × 70 mm mounting pattern. The posed bounding box is not directly comparable to straight-arm length."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source has seven revolute arm joints, matching the maker's seven DoF, plus a gripper control and two mimic slides. The converted model has no animated joints; the visitor limitation describes a fixed pose, and animation is not an enabled mode."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The described base, arm, wrist and gripper groups correspond to source links. The explode note calls the view visual separation rather than disassembly, and the fixed-pose and simplified-detail limitations are disclosed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "sources/geometry.json",
+   "refs/01-photo.jpg",
+   "refs/02-maker.jpg",
+   "refs/03-maker.jpg",
+   "https://github.com/agilexrobotics/agx_arm_urdf/tree/680fa925cd00/nero/urdf",
+   "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/nero/urdf/nero_with_gripper_description.xacro",
+   "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/nero/urdf/nero_with_flange_description.xacro",
+   "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/nero/urdf/nero_description.urdf",
+   "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/README_EN.md",
+   "https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/LICENSE",
+   "https://www.agilex.ai/products/nero-7-dof-humanoid-robot-arm"
+  ],
+  "summary": "The pinned model is consistent with the AgileX NERO and its disclosed gripper configuration, and the repository's MIT terms permit the intended use."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned AgileX repository identifies the source as NERO; the maker identifies NERO as a seven-axis, 3 kg-payload arm with 580 mm working radius. The source geometry and joint count are consistent with that product.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The source Xacro includes the NERO arm and AGX gripper base and finger meshes, consistent with the seven-axis arm with parallel gripper label.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned README says the project, which includes URDF/Xacro and mesh resources, is MIT licensed. The supplied recursive tree lists no separate mesh licence or notice.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned MIT licence permits use, modification, publication, distribution and sale, subject to retaining the copyright and permission notices. The licence excerpt identified as shipped in the package matches the source.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source URDF specifies 310 mm and 270.01 mm chain segments; sources/geometry.json reports the same distances in the converted model and a 70 mm square mounting pattern. These agree with the maker's 580 mm working radius and 70 × 70 mm mounting pattern. The posed bounding box is not directly comparable to straight-arm length.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source has seven revolute arm joints, matching the maker's seven DoF, plus a gripper control and two mimic slides. The converted model has no animated joints; the visitor limitation describes a fixed pose, and animation is not an enabled mode.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The described base, arm, wrist and gripper groups correspond to source links. The explode note calls the view visual separation rather than disassembly, and the fixed-pose and simplified-detail limitations are disclosed.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"sources/geometry.json\",\n    \"refs/01-photo.jpg\",\n    \"refs/02-maker.jpg\",\n    \"refs/03-maker.jpg\",\n    \"https://github.com/agilexrobotics/agx_arm_urdf/tree/680fa925cd00/nero/urdf\",\n    \"https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/nero/urdf/nero_with_gripper_description.xacro\",\n    \"https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/nero/urdf/nero_with_flange_description.xacro\",\n    \"https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/nero/urdf/nero_description.urdf\",\n    \"https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/README_EN.md\",\n    \"https://raw.githubusercontent.com/agilexrobotics/agx_arm_urdf/680fa925cd00/LICENSE\",\n    \"https://www.agilex.ai/products/nero-7-dof-humanoid-robot-arm\"\n  ],\n  \"summary\": \"The pinned model is consistent with the AgileX NERO and its disclosed gripper configuration, and the repository's MIT terms permit the intended use.\"\n}",
+ "sandbox": true,
+ "listing_sha": "a40895810f6b",
+ "evidence_basis": "21b4e6aecce7"
+}
