@@ -289,20 +289,42 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
             length = m['size_m'][(0, 2, 1)[i]] * 1000
             if abs(np.ptp(pts[:, i]) - length) > 1:
                 return False, 'surface length differs from the assembled model'
-            middle = pts[np.abs(pts[:, i] - (pts[:, i].min() + pts[:, i].max()) / 2) <= length / 6]
-            xy = np.delete(middle, i, axis=1)
+            # Some rotating outlets run halfway up the shank. Their drawings give
+            # both widths. Check the complete plug end separately, keeping a full
+            # third of the length for the four housing faces below the jaw slides.
+            center = (pts[:, i].min() + pts[:, i].max()) / 2
+            label = 'middle-third housing, excluding side connector'
+            if 'outlet_width_mm' in spec:
+                width = spec['outlet_width_mm']
+                want = spec['boxes'][0]['mm']
+                if (len(want) != 3 or not isinstance(width, (int, float)) or
+                        not np.isfinite(width) or width <= want[1]):
+                    return False, 'need the drawing width including the side outlet'
+                section = np.delete(pts, i, axis=1)
+                end = section[pts[:, i] <= pts[:, i].min() + length / 5]
+                if not len(end):
+                    return False, 'missing outlet end'
+                lateral = np.ptp(section, axis=0)
+                for sides in (lateral, np.ptp(end, axis=0)):
+                    if not all(abs(a-b) <= max(1, TOLERANCE*b) for a, b in
+                               zip(sorted(sides, reverse=True), [width, want[2]])):
+                        return False, 'outlet end or overall envelope differs from drawing'
+                center = pts[:, i].max() - length / 8 - length / 6
+                label = f'jaw-side third of housing, outlet end {max(lateral):.1f} vs {width:g} mm'
+            band = pts[np.abs(pts[:, i] - center) <= length / 6]
+            xy = np.delete(band, i, axis=1)
             if not len(xy):
-                return False, 'empty middle third of shank'
+                return False, 'empty shank section'
             for j in (0, 1):
                 for edge in (xy[:, j].min(), xy[:, j].max()):
-                    side = middle[abs(xy[:, j] - edge) <= .25]
+                    side = band[abs(xy[:, j] - edge) <= .25]
                     if (np.ptp(side[:, i]) < length * .28 or
                             np.ptp(np.delete(side, i, axis=1)[:, 1-j]) < .75 * np.ptp(xy[:, 1-j])):
                         return False, 'missing continuous rectangular housing faces'
             got = [length, *sorted(np.ptp(xy, axis=0), reverse=True)]
             want = spec['boxes'][0]['mm']
             ok = len(want) == 3 and all(abs(a-b) <= max(1, TOLERANCE*b) for a, b in zip(got, want))
-            return ok, (f"full length and middle-third housing, excluding side connector: "
+            return ok, (f"full length and {label}: "
                         f"{' × '.join(f'{x:.1f}' for x in got)} mm vs maker {want} mm; whole file {m['size_m']} m")
         if 'round_mount' in spec:
             ok, detail = _round_mount(verts, spec['round_mount'], spec['boxes'][0]['mm'])

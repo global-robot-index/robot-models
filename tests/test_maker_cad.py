@@ -193,6 +193,32 @@ def test_shank_checks_four_broad_faces_and_full_length():
     assert not mc.size_check(m, spec, points=np.vstack([pts, [0, 0, 20]]))[0]
 
 
+def test_side_plug_shank_checks_outlet_end():
+    import numpy as np
+    import trimesh
+    m = dict(robot='gripper', size_m=[.070, .029, .118])
+    spec = dict(measure='box', rectangular_shank='y', outlet_width_mm=70,
+                boxes=[dict(mm=[118, 55, 29])])
+    box = trimesh.creation.box([55, 118, 29])
+    bpts = trimesh.sample.sample_surface(box, 30000, seed=1)[0]
+    plug = trimesh.creation.box([15, 55, 15])
+    plug.apply_translation([-35, -31.5, 0])
+    ppts = trimesh.sample.sample_surface(plug, 3000, seed=2)[0]
+    pts = np.vstack([bpts, ppts])
+    assert mc.size_check(m, spec, points=pts)[0]
+    # removing the side outlet (plain box) fails the advertised 70 mm width
+    assert not mc.size_check(m, spec, points=bpts)[0]
+    # wrong depth fails
+    assert not mc.size_check(m, {**spec, 'boxes': [dict(mm=[118, 55, 20])]}, points=pts)[0]
+    # wrong housing width fails
+    assert not mc.size_check(m, {**spec, 'boxes': [dict(mm=[118, 50, 29])]}, points=pts)[0]
+    # a connector at the jaw (positive Y) end extends the length and fails
+    jaw = trimesh.creation.box([15, 20, 15])
+    jaw.apply_translation([0, 69, 0])
+    jpts = trimesh.sample.sample_surface(jaw, 2000, seed=3)[0]
+    assert not mc.size_check(m, spec, points=np.vstack([pts, jpts]))[0]
+
+
 def test_mounting_diameter_excludes_the_side_lead_but_checks_whole_length():
     import numpy as np
     m = {'robot': 'x', 'size_m': [.116, .068, .133]}

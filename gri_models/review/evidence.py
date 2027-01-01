@@ -222,7 +222,7 @@ def packet_renders_valid(out: Path) -> bool:
 
 def robot_row(slug: str) -> dict:
     rows = rest('GET', f'robots?select=id,slug,name_en,model_family,category_slug,image_url,image_source_url,'
-                        f'companies(name_en,website)&slug=eq.{slug}')
+                        f'categories(name_en,name_zh),companies(name_en,website)&slug=eq.{slug}')
     return rows[0] if rows else {}
 
 
@@ -369,6 +369,7 @@ def build(entry: dict) -> Path:
         'gri_listing': {'slug': robot.get('slug'), 'name': robot.get('name_en'), 'maker': company.get('name_en'),
                         'maker_website': company.get('website'), 'family': robot.get('model_family'),
                         'category': robot.get('category_slug'),
+                        'category_labels': robot.get('categories'),
                         'page': f"https://globalrobotindex.com/en/robots/{robot.get('slug')}",
                         'photo_source_page': robot.get('image_source_url')},
         'gri_specs': specs(robot['id']) if robot.get('id') else [],
@@ -729,7 +730,8 @@ def refresh_specs(entry: dict) -> bool:
     company = robot.get('companies') or {}
     facts['gri_listing'].update({'name': robot.get('name_en'), 'maker': company.get('name_en'),
                                  'maker_website': company.get('website'), 'family': robot.get('model_family'),
-                                 'category': robot.get('category_slug'), 'photo_source_page': robot.get('image_source_url')})
+                                 'category': robot.get('category_slug'), 'category_labels': robot.get('categories'),
+                                 'photo_source_page': robot.get('image_source_url')})
     facts['gri_specs'] = specs(robot['id']) if robot.get('id') else []
     names = model_names(entry)
     names_changed = 'error' not in names and facts['asset'].get('names_inside_file') != names
