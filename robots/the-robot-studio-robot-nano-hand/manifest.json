@@ -1,0 +1,1281 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "the-robot-studio-robot-nano-hand",
+ "robot": "the-robot-studio-robot-nano-hand",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "Robot Nano Hand – hand assembly 03e",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 60,
+  "faces": 219999,
+  "bytes": 1180472
+ },
+ "height_m": 0.221,
+ "size_m": [
+  0.103,
+  0.14,
+  0.221
+ ],
+ "faces": 219999,
+ "bytes": 1180472,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "NAUO35",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.008,
+    0.0654,
+    -0.0251
+   ],
+   "faces": 103615
+  },
+  {
+   "node": "n1",
+   "name": "NAUO34",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0242,
+    0.0786,
+    -0.0206
+   ],
+   "faces": 784
+  },
+  {
+   "node": "n2",
+   "name": "NAUO33",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0079,
+    0.0923,
+    -0.0302
+   ],
+   "faces": 784
+  },
+  {
+   "node": "n3",
+   "name": "NAUO32",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0098,
+    0.0995,
+    -0.0389
+   ],
+   "faces": 784
+  },
+  {
+   "node": "n4",
+   "name": "NAUO31",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0308,
+    0.0955,
+    -0.0388
+   ],
+   "faces": 784
+  },
+  {
+   "node": "n5",
+   "name": "NAUO30",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0324,
+    0.0544,
+    -0.0343
+   ],
+   "faces": 5096
+  },
+  {
+   "node": "n6",
+   "name": "NAUO29",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0298,
+    0.0252,
+    -0.031
+   ],
+   "faces": 5096
+  },
+  {
+   "node": "n7",
+   "name": "NAUO28",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0144,
+    0.0603,
+    -0.0355
+   ],
+   "faces": 5096
+  },
+  {
+   "node": "n8",
+   "name": "NAUO27",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0017,
+    0.0405,
+    -0.0278
+   ],
+   "faces": 5096
+  },
+  {
+   "node": "n9",
+   "name": "NAUO26",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0088,
+    0.0231,
+    -0.0202
+   ],
+   "faces": 5096
+  },
+  {
+   "node": "n10",
+   "name": "NAUO25",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0293,
+    0.0252,
+    -0.0327
+   ],
+   "faces": 1740
+  },
+  {
+   "node": "n11",
+   "name": "NAUO24",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0321,
+    0.0543,
+    -0.0361
+   ],
+   "faces": 1740
+  },
+  {
+   "node": "n12",
+   "name": "NAUO23",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0146,
+    0.0585,
+    -0.0356
+   ],
+   "faces": 1740
+  },
+  {
+   "node": "n13",
+   "name": "NAUO22",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0011,
+    0.0405,
+    -0.0295
+   ],
+   "faces": 1740
+  },
+  {
+   "node": "n14",
+   "name": "NAUO21",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0095,
+    0.0231,
+    -0.0219
+   ],
+   "faces": 1740
+  },
+  {
+   "node": "n15",
+   "name": "NAUO20",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0148,
+    0.0472,
+    -0.0381
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n16",
+   "name": "NAUO19",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0197,
+    0.0231,
+    -0.0217
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n17",
+   "name": "NAUO18",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0144,
+    0.0259,
+    -0.032
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n18",
+   "name": "NAUO17",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0212,
+    0.0707,
+    -0.0186
+   ],
+   "faces": 4282
+  },
+  {
+   "node": "n19",
+   "name": "NAUO16",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0247,
+    0.0641,
+    -0.0316
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n20",
+   "name": "NAUO15",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0028,
+    0.0429,
+    -0.0401
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n21",
+   "name": "NAUO14",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0057,
+    0.0844,
+    -0.0275
+   ],
+   "faces": 4282
+  },
+  {
+   "node": "n22",
+   "name": "NAUO13",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0088,
+    0.0771,
+    -0.0403
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n23",
+   "name": "NAUO12",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0234,
+    0.0248,
+    -0.0426
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n24",
+   "name": "NAUO11",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0116,
+    0.0916,
+    -0.0357
+   ],
+   "faces": 4282
+  },
+  {
+   "node": "n25",
+   "name": "NAUO10",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0093,
+    0.084,
+    -0.0485
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n26",
+   "name": "NAUO9",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0301,
+    0.0517,
+    -0.0472
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n27",
+   "name": "NAUO8",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.032,
+    0.0874,
+    -0.0358
+   ],
+   "faces": 4282
+  },
+  {
+   "node": "n28",
+   "name": "NAUO7",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0301,
+    0.0802,
+    -0.0489
+   ],
+   "faces": 70089
+  },
+  {
+   "node": "n29",
+   "name": "NAUO41",
+   "part": "thumb",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0233,
+    0.0347,
+    -0.0164
+   ],
+   "faces": 1840
+  },
+  {
+   "node": "n30",
+   "name": "NAUO40",
+   "part": "thumb",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0306,
+    0.0638,
+    0.0144
+   ],
+   "faces": 1778
+  },
+  {
+   "node": "n31",
+   "name": "NAUO39",
+   "part": "thumb",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0388,
+    0.1103,
+    0.0512
+   ],
+   "faces": 16740
+  },
+  {
+   "node": "n32",
+   "name": "NAUO38",
+   "part": "thumb",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0348,
+    0.0841,
+    0.0355
+   ],
+   "faces": 21018
+  },
+  {
+   "node": "n33",
+   "name": "NAUO37",
+   "part": "thumb",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0286,
+    0.0582,
+    0.0084
+   ],
+   "faces": 20958
+  },
+  {
+   "node": "n34",
+   "name": "NAUO36",
+   "part": "thumb",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0251,
+    0.044,
+    -0.0116
+   ],
+   "faces": 5608
+  },
+  {
+   "node": "n35",
+   "name": "NAUO47",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0345,
+    0.1111,
+    -0.021
+   ],
+   "faces": 3746
+  },
+  {
+   "node": "n36",
+   "name": "NAUO46",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.041,
+    0.1461,
+    -0.0139
+   ],
+   "faces": 3978
+  },
+  {
+   "node": "n37",
+   "name": "NAUO45",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0419,
+    0.165,
+    -0.0052
+   ],
+   "faces": 14540
+  },
+  {
+   "node": "n38",
+   "name": "NAUO44",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0386,
+    0.1421,
+    -0.0136
+   ],
+   "faces": 18730
+  },
+  {
+   "node": "n39",
+   "name": "NAUO43",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0337,
+    0.1124,
+    -0.022
+   ],
+   "faces": 15116
+  },
+  {
+   "node": "n40",
+   "name": "NAUO42",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0291,
+    0.0902,
+    -0.0247
+   ],
+   "faces": 2900
+  },
+  {
+   "node": "n41",
+   "name": "NAUO53",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0161,
+    0.1279,
+    -0.0314
+   ],
+   "faces": 3810
+  },
+  {
+   "node": "n42",
+   "name": "NAUO52",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0202,
+    0.1662,
+    -0.0224
+   ],
+   "faces": 4012
+  },
+  {
+   "node": "n43",
+   "name": "NAUO51",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0187,
+    0.1857,
+    -0.0095
+   ],
+   "faces": 14056
+  },
+  {
+   "node": "n44",
+   "name": "NAUO50",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.018,
+    0.1631,
+    -0.0217
+   ],
+   "faces": 17666
+  },
+  {
+   "node": "n45",
+   "name": "NAUO49",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0152,
+    0.1298,
+    -0.0325
+   ],
+   "faces": 15168
+  },
+  {
+   "node": "n46",
+   "name": "NAUO48",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0114,
+    0.1033,
+    -0.0344
+   ],
+   "faces": 3378
+  },
+  {
+   "node": "n47",
+   "name": "NAUO59",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0069,
+    0.1378,
+    -0.0433
+   ],
+   "faces": 3666
+  },
+  {
+   "node": "n48",
+   "name": "NAUO58",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0067,
+    0.179,
+    -0.0414
+   ],
+   "faces": 3890
+  },
+  {
+   "node": "n49",
+   "name": "NAUO57",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0089,
+    0.2021,
+    -0.035
+   ],
+   "faces": 15488
+  },
+  {
+   "node": "n50",
+   "name": "NAUO56",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0085,
+    0.1753,
+    -0.0397
+   ],
+   "faces": 18322
+  },
+  {
+   "node": "n51",
+   "name": "NAUO55",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.008,
+    0.1414,
+    -0.0449
+   ],
+   "faces": 13950
+  },
+  {
+   "node": "n52",
+   "name": "NAUO54",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0082,
+    0.1113,
+    -0.0442
+   ],
+   "faces": 2960
+  },
+  {
+   "node": "n53",
+   "name": "NAUO65",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0327,
+    0.1323,
+    -0.0449
+   ],
+   "faces": 3810
+  },
+  {
+   "node": "n54",
+   "name": "NAUO64",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0378,
+    0.1717,
+    -0.0425
+   ],
+   "faces": 4012
+  },
+  {
+   "node": "n55",
+   "name": "NAUO63",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0423,
+    0.1934,
+    -0.0356
+   ],
+   "faces": 14056
+  },
+  {
+   "node": "n56",
+   "name": "NAUO62",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0389,
+    0.1679,
+    -0.0408
+   ],
+   "faces": 17666
+  },
+  {
+   "node": "n57",
+   "name": "NAUO61",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0343,
+    0.1334,
+    -0.0461
+   ],
+   "faces": 15168
+  },
+  {
+   "node": "n58",
+   "name": "NAUO60",
+   "part": "fingers",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0309,
+    0.1073,
+    -0.0456
+   ],
+   "faces": 2924
+  },
+  {
+   "node": "n59",
+   "name": "NAUO1",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0029,
+    0.054,
+    -0.0487
+   ],
+   "faces": 90939
+  }
+ ],
+ "parts": [
+  {
+   "part": "palm",
+   "nodes": [
+    "n0",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15",
+    "n16",
+    "n17",
+    "n18",
+    "n19",
+    "n20",
+    "n21",
+    "n22",
+    "n23",
+    "n24",
+    "n25",
+    "n26",
+    "n27",
+    "n28",
+    "n59"
+   ],
+   "anchor": [
+    0.0146,
+    0.0585,
+    -0.0356
+   ],
+   "fields": [
+    "grip_force_n",
+    "payload_kg",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "fingers",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n35",
+    "n36",
+    "n37",
+    "n38",
+    "n39",
+    "n40",
+    "n41",
+    "n42",
+    "n43",
+    "n44",
+    "n45",
+    "n46",
+    "n47",
+    "n48",
+    "n49",
+    "n50",
+    "n51",
+    "n52",
+    "n53",
+    "n54",
+    "n55",
+    "n56",
+    "n57",
+    "n58"
+   ],
+   "anchor": [
+    0.0069,
+    0.1378,
+    -0.0433
+   ],
+   "fields": [
+    "dof",
+    "fingertip_force_n",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "thumb",
+   "nodes": [
+    "n29",
+    "n30",
+    "n31",
+    "n32",
+    "n33",
+    "n34"
+   ],
+   "anchor": [
+    0.0306,
+    0.0638,
+    0.0144
+   ],
+   "fields": [
+    "active_dof",
+    "fingertip_force_n"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "TheRobotStudio/robot-nano-hand / STEP",
+ "source_url": "https://github.com/TheRobotStudio/robot-nano-hand/tree/baace3d99f56/STEP",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/TheRobotStudio/robot-nano-hand",
+  "commit": "baace3d99f564c6b74bbcf2c29998a6f803a5c85",
+  "file": "STEP/Complete_Hand_06_Final_Print_03e.STEP",
+  "format": "step",
+  "author": "The Robot Studio (TRS)",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T09:18:19Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "source: STEP Complete_Hand_06_Final_Print_03e.STEP, tessellated with Open CASCADE (linear tolerance 0.035 mm-scale units, angular 0.18 rad)",
+   "kept 60 of 60 parts",
+   "colours: source colours replaced by one neutral finish [0.74, 0.75, 0.76, 1]",
+   "colours: one main colour per part as shown in the maker's photo for NAUO20, NAUO19, NAUO18, NAUO16, NAUO15, NAUO13, NAUO12, NAUO10, NAUO9, NAUO7"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "The hand assembly alone, from The Robot Studio’s STEP file. The four fingers are extended and the thumb projects forward. The demonstration stand, computer, camera, wiring and tendons are not included. Finishes are illustrative. This static view does not simulate movement or gesture recognition.",
+   "zh": "仅展示 The Robot Studio 的 STEP 手部总成。四指伸展，拇指向掌前突出。不包含演示台架、计算机、相机、线缆和肌腱。配色为示意。此静态视图不模拟运动或手势识别。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Stand",
+   "kind": "c",
+   "note": "Desktop stand and controller are separate equipment outside the complete hand STEP."
+  },
+  {
+   "part": "Thumb",
+   "kind": "c",
+   "note": "In the STEP the thumb points forward, whereas the demonstration shows the same hand with the thumb spread."
+  },
+  {
+   "part": "Wiring",
+   "kind": "c",
+   "note": "Servo wiring is not drawn in the STEP file."
+  },
+  {
+   "part": "Tendon",
+   "kind": "c",
+   "note": "No routed tendons in the assembly; the winches, horns and linkages are present."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "60 nodes in GLB, 60 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1152 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "source: STEP Complete_Hand_06_Final_Print_03e.STEP, tessellated with Open CASCADE (linear tolerance 0.035 mm-scale units, angular 0.18 rad); kept 60 of 60 parts; colours: source colours replaced by one neutral finish [0.74, 0.75, 0.76, 1]"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.221 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

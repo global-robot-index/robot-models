@@ -1,0 +1,134 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "3a060c6d7f60",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f74471bffeDX21CP30r5oPyZ",
+ "started": "2027-01-01T09:19:07Z",
+ "seconds": 34,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "grep"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/TheRobotStudio/robot-nano-hand/tree/baace3d99f56/STEP",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/TheRobotStudio/robot-nano-hand/baace3d99f564c6b74bbcf2c29998a6f803a5c85/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/TheRobotStudio/robot-nano-hand/baace3d99f564c6b74bbcf2c29998a6f803a5c85/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://vimeo.com/638657958",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.therobotstudio.com/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/TheRobotStudio/robot-nano-hand/baace3d99f564c6b74bbcf2c29998a6f803a5c85/3d%20printing/read_me.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/TheRobotStudio/robot-nano-hand/tree/baace3d99f564c6b74bbcf2c29998a6f803a5c85",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.therobotstudio.com/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "grep",
+   "target": "~/.local/share/opencode/tool-output/tool_2d08bf907001kuZcTsSch8l7Uk",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The maker identifies Robot Nano Hand as its open-source tendon-driven hand. Its robot-nano-hand repository contains the stated complete hand STEP at the pinned commit; the source header and part names in facts.json identify the 03e hand assembly. No different generation or size class is evidenced."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The label 'hand assembly 03e' matches Complete_Hand_06_Final_Print_03e.STEP and its product name in facts.json. No options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root MIT LICENSE and the STEP directory contains the stated assembly. The supplied recursive tree and source-file inspection report no separate STEP licence or restrictive wording."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence permits use, modification, publication, distribution and sale, provided its copyright and permission notices are retained. facts.json states that the matching licence ships with the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "facts.json reports a 0.221 m height and approximately 0.103 × 0.140 m overall extent in this pose, but provides no comparable listing dimension. The detailed source-coordinate claim was not independently verified."
+   },
+   "dof_vs_specs": {
+    "result": "uncertain",
+    "note": "The maker describes fingers that flex and spread but provides no Nano Hand DoF count in the checked page. The viewer has no animated joints and expressly states that the static view does not simulate movement; this does not imply zero physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The reported palm, finger and thumb groups align with the source product names in facts.json. The viewer discloses that the stand, computer, camera, wiring and tendons are absent, finishes are illustrative, and movement is not simulated. Detailed solid counts and coordinates in the production claim could not be independently confirmed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/TheRobotStudio/robot-nano-hand/tree/baace3d99f56/STEP",
+   "https://github.com/TheRobotStudio/robot-nano-hand/tree/baace3d99f564c6b74bbcf2c29998a6f803a5c85",
+   "https://raw.githubusercontent.com/TheRobotStudio/robot-nano-hand/baace3d99f564c6b74bbcf2c29998a6f803a5c85/README.md",
+   "https://raw.githubusercontent.com/TheRobotStudio/robot-nano-hand/baace3d99f564c6b74bbcf2c29998a6f803a5c85/LICENSE",
+   "https://raw.githubusercontent.com/TheRobotStudio/robot-nano-hand/baace3d99f564c6b74bbcf2c29998a6f803a5c85/3d%20printing/read_me.txt",
+   "https://www.therobotstudio.com/",
+   "https://vimeo.com/638657958"
+  ],
+  "summary": "The source identity and MIT licence support publication, while dimensions and physical DoF cannot be independently compared with published Nano Hand specifications."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The maker identifies Robot Nano Hand as its open-source tendon-driven hand. Its robot-nano-hand repository contains the stated complete hand STEP at the pinned commit; the source header and part names in facts.json identify the 03e hand assembly. No different generation or size class is evidenced.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The label 'hand assembly 03e' matches Complete_Hand_06_Final_Print_03e.STEP and its product name in facts.json. No options are claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository has a root MIT LICENSE and the STEP directory contains the stated assembly. The supplied recursive tree and source-file inspection report no separate STEP licence or restrictive wording.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned MIT licence permits use, modification, publication, distribution and sale, provided its copyright and permission notices are retained. facts.json states that the matching licence ships with the package.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"facts.json reports a 0.221 m height and approximately 0.103 × 0.140 m overall extent in this pose, but provides no comparable listing dimension. The detailed source-coordinate claim was not independently verified.\"},\"dof_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The maker describes fingers that flex and spread but provides no Nano Hand DoF count in the checked page. The viewer has no animated joints and expressly states that the static view does not simulate movement; this does not imply zero physical DoF.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The reported palm, finger and thumb groups align with the source product names in facts.json. The viewer discloses that the stand, computer, camera, wiring and tendons are absent, finishes are illustrative, and movement is not simulated. Detailed solid counts and coordinates in the production claim could not be independently confirmed.\"}},\"defects\":[],\"sources_checked\":[\"./facts.json\",\"https://github.com/TheRobotStudio/robot-nano-hand/tree/baace3d99f56/STEP\",\"https://github.com/TheRobotStudio/robot-nano-hand/tree/baace3d99f564c6b74bbcf2c29998a6f803a5c85\",\"https://raw.githubusercontent.com/TheRobotStudio/robot-nano-hand/baace3d99f564c6b74bbcf2c29998a6f803a5c85/README.md\",\"https://raw.githubusercontent.com/TheRobotStudio/robot-nano-hand/baace3d99f564c6b74bbcf2c29998a6f803a5c85/LICENSE\",\"https://raw.githubusercontent.com/TheRobotStudio/robot-nano-hand/baace3d99f564c6b74bbcf2c29998a6f803a5c85/3d%20printing/read_me.txt\",\"https://www.therobotstudio.com/\",\"https://vimeo.com/638657958\"],\"summary\":\"The source identity and MIT licence support publication, while dimensions and physical DoF cannot be independently compared with published Nano Hand specifications.\"}",
+ "sandbox": true,
+ "listing_sha": "782b3ae6d008",
+ "evidence_basis": "8fb1d04290cc"
+}

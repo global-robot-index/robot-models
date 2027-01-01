@@ -1,0 +1,394 @@
+{
+ "key": "the-robot-studio-robot-nano-hand",
+ "model_version": "3a060c6d7f60",
+ "gri_listing": {
+  "slug": "the-robot-studio-robot-nano-hand",
+  "name": "Robot Nano Hand",
+  "maker": "The Robot Studio",
+  "maker_website": null,
+  "family": null,
+  "category": "dexterous-hand",
+  "category_labels": {
+   "name_en": "Dexterous hands & grippers",
+   "name_zh": "灵巧手与夹爪"
+  },
+  "page": "https://globalrobotindex.com/en/robots/the-robot-studio-robot-nano-hand",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "learning robotic design, building a humanoid hand, learning AI programming",
+   "confirmed_twice_on": "https://www.therobotstudio.com"
+  },
+  {
+   "field_key": "drive",
+   "value_text": "tendon-driven",
+   "confirmed_twice_on": "https://www.therobotstudio.com"
+  }
+ ],
+ "asset": {
+  "variant_label": "Robot Nano Hand – hand assembly 03e",
+  "options_shown": [],
+  "source_repository": "https://github.com/TheRobotStudio/robot-nano-hand",
+  "commit": "baace3d99f564c6b74bbcf2c29998a6f803a5c85",
+  "file_in_repository": "STEP/Complete_Hand_06_Final_Print_03e.STEP",
+  "format": "step",
+  "source_folder_url": "https://github.com/TheRobotStudio/robot-nano-hand/tree/baace3d99f56/STEP",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "Complete_Hand_06_Final_Print_03e.STEP",
+   "format": "STEP",
+   "archive": null,
+   "header": "ISO-10303-21; HEADER; FILE_DESCRIPTION (( 'STEP AP203' ), '1' ); FILE_NAME ('Complete_Hand_06_Final_Print_03e.STEP', '2023-10-17T08:18:08', ( '' ), ( '' ), 'SwSTEP 2.0', 'SolidWorks 2018', '' ); FILE_SCHEMA (( 'CONFIG_CONTROL_DESIGN' )); ",
+   "product_names": [
+    "Tip_Section_17_01c_SLS_100",
+    "SCS0009_Servo_horn_Double_01",
+    "SCS0009_Servo_winch_02",
+    "Complete_Hand_06_Final_Print_03e",
+    "Tip_Section_17_01c_SLS_90",
+    "Mid_Section_17_01c_SLS_100",
+    "Long_Curved_Linkage_17_Thumb_01c_SLS",
+    "Finger_Test_17_Thumb_01c_Thumb",
+    "Knuckle_Cross_17_01c_SLS_90",
+    "Finger_Test_17_01c_SLS_Ring",
+    "Mid_Section_17_Thumb_03c_SLS",
+    "Thumb_Knuckle_Cross_06c_SLS",
+    "Short_Curved_Linkage_17_01c_SLS_105",
+    "Knuckle_Cross_17_01c_SLS_Fore",
+    "Mid_Section_17_01c_SLS_90",
+    "Knuckle_Section_17_01c_SLS_100",
+    "Finger_Test_17_01c_SLS_Fore",
+    "Inner_Palm_16_Final_Print_05e",
+    "Knuckle_Section_17_Thumb_01c_SLS",
+    "Knuckle_Cross_17_01c_SLS_Ring",
+    "Knuckle_Section_17_01c_SLS_90",
+    "Mid_Section_17_01c_SLS_105",
+    "Finger_Test_17_01c_SLS_90",
+    "Knuckle_Cross_17_01c_SLS_105",
+    "Knuckle_Pivot_13b",
+    "Long_Curved_Linkage_17_01c_SLS_90",
+    "Long_Curved_Linkage_17_01c_SLS_100",
+    "SCS0009_Servo_horn_Single_02_Trimmed",
+    "Short_Curved_Linkage_17_01c_SLS_100",
+    "Tip_Section_17_01c_SLS_105",
+    "Finger_Test_17_01c_SLS_105",
+    "Knuckle_Section_17_01c_SLS_105",
+    "Long_Curved_Linkage_17_01c_SLS_105",
+    "SCS0009_Servo_Cross_02_Trimmed",
+    "Short_Curved_Linkage_17_01c_SLS_90",
+    "Complete_Palm_03a_06",
+    "SCS0009",
+    "Tip_Section_17_Thumb_04c_SLS"
+   ],
+   "product_count": 38,
+   "restriction_wording_in_file": "none found (every text string in the file was searched for confidential, proprietary, non-commercial, internal-use and all-rights-reserved wording, English and Chinese)"
+  },
+  "import_notes": [
+   "source: STEP Complete_Hand_06_Final_Print_03e.STEP, tessellated with Open CASCADE (linear tolerance 0.035 mm-scale units, angular 0.18 rad)",
+   "kept 60 of 60 parts",
+   "colours: source colours replaced by one neutral finish [0.74, 0.75, 0.76, 1]",
+   "colours: one main colour per part as shown in the maker's photo for NAUO20, NAUO19, NAUO18, NAUO16, NAUO15, NAUO13, NAUO12, NAUO10, NAUO9, NAUO7"
+  ],
+  "claims_to_verify": [
+   "The Robot Studio embeds https://vimeo.com/638657958 in the Robot Nano Hand section. Co-developer Silicon Highway credits Rob Knight of The Robot Studio in its description. TheRobotStudio/robot-nano-hand contains one complete STEP, a 2023 AP203 millimetre assembly. Use that assembly alone, without mixing the different print revisions or stand parts in the STL directory.",
+   "Source coordinates in mm: Y -107.39 to +113.64 from palm base to longest finger, X -18.54 to +88.11, Z -122.29 to +19.43 including the forward thumb. All 60 terminal solids: two palm pieces, ten SCS0009 servos, winches and horns, four finger pivots, four six-piece finger groups and thumb assembly. Dimensions describe only this pose. No actuator performance, joint count or working tendon path inferred."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2021 TRS\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "git_tree": "a97e078517e02b266f54fb6bbda560a314bb3ef6",
+  "recursive_tree_entries": {
+   "3d printing/Boxed_Hand_06_Print_03 - BaseBox_08-1 SP_Leg_08-1.STL": "100644 blob faf844b88d5fb0692c37552f4688754233abe6fb",
+   "3d printing/Boxed_Hand_06_Print_03 - BaseBox_08-1 SP_Leg_08-2.STL": "100644 blob eaa2e944f531f3433885691fb539c0bb8a5df1de",
+   "3d printing/Boxed_Hand_06_Print_03 - BaseBox_08-1 SP_Leg_08-3.STL": "100644 blob 9106b80bb5e2d467d962fff7680730a98f37e6b0",
+   "3d printing/Boxed_Hand_06_Print_03 - BaseBox_08-1 SP_Leg_08-4.STL": "100644 blob d65d37d804d70210f8d429730c6c099bf6a73d77",
+   "3d printing/Boxed_Hand_06_Print_03 - BaseBox_08-1 TP_Base_08-1.STL": "100644 blob 8f3c48dd37af5874b573f6e4592cbe3c7124dfd0",
+   "3d printing/Boxed_Hand_06_Print_03 - BaseBox_08-1 TP_Front_Back_08-1.STL": "100644 blob dff5e9bf5c455e5128076d416e39da9f7754db5a",
+   "3d printing/Boxed_Hand_06_Print_03 - BaseBox_08-1 TP_Front_Back_08-2.STL": "100644 blob 22e36780e669b37cc29efb9fd3cee929540240f3",
+   "3d printing/Boxed_Hand_06_Print_03 - BaseBox_08-1 TP_Sides_08-1.STL": "100644 blob 058c3b54e7db5deeb2d15cb30ecd51b64ddad5a7",
+   "3d printing/Boxed_Hand_06_Print_03 - BaseBox_08-1 TP_Sides_08-2.STL": "100644 blob 5aac1f373e6d1fc07ec145f19dd35b2b54f5db11",
+   "3d printing/Boxed_Hand_06_Print_03 - Complete_Palm_03a_04-2.STL": "100644 blob 6e4715ce9ced5890f131d2efe6bbe221025ee9f5",
+   "3d printing/Boxed_Hand_06_Print_03 - Inner_Palm_16_Final_Print_05b-10.STL": "100644 blob f89acb6e228280b7cc23dc66154ede4f8daa4e2d",
+   "3d printing/Boxed_Hand_06_Print_03 - Inner_Palm_16_Final_Print_05b-7.STL": "100644 blob 680bcff7bc8fdfd9edc2bb94c3d3d91b6f9a6fdc",
+   "3d printing/Boxed_Hand_06_Print_03 - Inner_Palm_16_Final_Print_05b-8.STL": "100644 blob 6dfa7e1222df3bd2d0240672abfb539b539fdf41",
+   "3d printing/Boxed_Hand_06_Print_03 - Inner_Palm_16_Final_Print_05b-9.STL": "100644 blob f9f3a37abdd9350e81975a89d6e2009d19e0ab2a",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Cross_17_02-6.STL": "100644 blob 0b0226038b648f804647746dbfbbe01f382f2886",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Cross_17_02-7.STL": "100644 blob c954dc9f35bfe03219bb1f512c90bca03b156f9f",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Cross_17_02-8.STL": "100644 blob 8195403c0e0fb43425502d97bb5d7718cb62ffa4",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Cross_17_02-9.STL": "100644 blob 56abbb7728b25681a1b9e98ba4e0d4c90faf47a8",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Pivot_13-8.STL": "100644 blob 09d6e7d38706549c62a64ab7f26a2af7d5bcf5f4",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Section_17_02-6.STL": "100644 blob 47d943553c16bc880f78956e801df74daa9248cb",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Section_17_02-7.STL": "100644 blob fc46ebaf7ae8d8490e3fbf88f40eb11ed2da2f25",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Section_17_02-8.STL": "100644 blob b8031c5145ef670bfb74014647ced2a040241a00",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Section_17_02-9.STL": "100644 blob 42b98c2e47dbfeb9c10bd157540c0652e8da9b97",
+   "3d printing/Boxed_Hand_06_Print_03 - Knuckle_Section_17_Thumb_01-1.STL": "100644 blob 19840a0d1cc1176369da4965e6215b67c7fa2e9a",
+   "3d printing/Boxed_Hand_06_Print_03 - Long_Curved_Linkage_17_02-3.STL": "100644 blob a0ac7d16acf2be4eb0bd20ed161bcbd9febbee75",
+   "3d printing/Boxed_Hand_06_Print_03 - Long_Curved_Linkage_17_02-4.STL": "100644 blob 4abc5ad94c0d24709def8e2e67b158d6eab554b9",
+   "3d printing/Boxed_Hand_06_Print_03 - Long_Curved_Linkage_17_02-5.STL": "100644 blob 510b6aa9ac8ff0d21674376ae0b1208a964b43fb",
+   "3d printing/Boxed_Hand_06_Print_03 - Long_Curved_Linkage_17_02-6.STL": "100644 blob 9a173077ec2531fc06d6fcd125002962b54e5361",
+   "3d printing/Boxed_Hand_06_Print_03 - Long_Curved_Linkage_17_Thumb_01-1.STL": "100644 blob 8756ef66e2fbbb5c107fc6705cae461245f9eca9",
+   "3d printing/Boxed_Hand_06_Print_03 - Mid_Section_17_02-2.STL": "100644 blob a5808c0c1a594aeb8f770554d94dd40a97572cb7",
+   "3d printing/Boxed_Hand_06_Print_03 - Mid_Section_17_02-6.STL": "100644 blob bd4ffabdb7c7fa22a3c80dae92659d8bd2b2416d",
+   "3d printing/Boxed_Hand_06_Print_03 - Mid_Section_17_02-7.STL": "100644 blob ea42124a8f426218640ac73e785275a60ee1cb29",
+   "3d printing/Boxed_Hand_06_Print_03 - Mid_Section_17_02-8.STL": "100644 blob a7e51f9842964a7771dec95a8d66e715a2683366",
+   "3d printing/Boxed_Hand_06_Print_03 - Mid_Section_17_Thumb_03-1.STL": "100644 blob 4a4f129ae59ddd00e5c3e127cd61d8d8a6850142",
+   "3d printing/Boxed_Hand_06_Print_03 - SCS0009_Servo_winch_02-1.STL": "100644 blob b33b21406b25233cb5d7e92029a5157582704368",
+   "3d printing/Boxed_Hand_06_Print_03 - Short_Curved_Linkage_17_02-10.STL": "100644 blob 0af1ec5e7833a60df0e5fe35791070ddd9f7d202",
+   "3d printing/Boxed_Hand_06_Print_03 - Short_Curved_Linkage_17_02-7.STL": "100644 blob ca7af0fd4c736090c70b70938656f1370e915467",
+   "3d printing/Boxed_Hand_06_Print_03 - Short_Curved_Linkage_17_02-8.STL": "100644 blob f34ac26bbce65ed3bcd0da8e1587a220974e2a11",
+   "3d printing/Boxed_Hand_06_Print_03 - Short_Curved_Linkage_17_02-9.STL": "100644 blob 2193b8aef093627be5708ee8f83bee2fa388d39c",
+   "3d printing/Boxed_Hand_06_Print_03 - Thumb_Knuckle_Cross_06a-2.STL": "100644 blob a55ad41dbaa526faa209308e0ab9afa2036bfdeb",
+   "3d printing/Boxed_Hand_06_Print_03 - Tip_Section_17_02-5.STL": "100644 blob 6e93c94df44f053016fe9a3d87e0c41ae8faab3c",
+   "3d printing/Boxed_Hand_06_Print_03 - Tip_Section_17_02-6.STL": "100644 blob d30c4f6401f1e9a9fe4f3aead135a1892c92cc32",
+   "3d printing/Boxed_Hand_06_Print_03 - Tip_Section_17_02-7.STL": "100644 blob 2d056f65a97d3a2276c0d788f4a592f86307b710",
+   "3d printing/Boxed_Hand_06_Print_03 - Tip_Section_17_02-8.STL": "100644 blob 00258262a68cfc4e07dd03415741735b386f21b7",
+   "3d printing/Boxed_Hand_06_Print_03 - Tip_Section_17_Thumb_03-1.STL": "100644 blob 20fdc369d77c2be9fcd2c4028664c3c011f11fcd",
+   "3d printing/Boxed_Hand_06_Print_03 - Wrist_Bracket_05-1.STL": "100644 blob fb818ad0c43df09278108029fb3fdf845de06ab4",
+   "3d printing/Boxed_Hand_06_Print_03 - Wrist_Bracket_05-2.STL": "100644 blob d62e8dbca4c84b028bf2237331b752f0394add35",
+   "3d printing/read_me.txt": "100644 blob bd7fa2904e70f56cac1aa6907422d5b0b069ad18",
+   "LICENSE": "100644 blob 2709538791443b160f71190e8548b38e2f574dcf",
+   "README.md": "100644 blob ba938dba8007f37d6f93ad6d25b012277158a1ff",
+   "STEP/Complete_Hand_06_Final_Print_03e.STEP": "100644 blob 8ddaf3b2ea3380f628d3752ce8b6b4d4347ec099"
+  }
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "palm",
+    "components": 26
+   },
+   {
+    "part": "fingers",
+    "components": 28
+   },
+   {
+    "part": "thumb",
+    "components": 6
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The hand assembly alone, from The Robot Studio’s STEP file. The four fingers are extended and the thumb projects forward. The demonstration stand, computer, camera, wiring and tendons are not included. Finishes are illustrative. This static view does not simulate movement or gesture recognition."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://i.vimeocdn.com/video/1284118252-b5b3920e15e55e8e23d34c06bdbaa10b25ed20a7eda5fb2fa_1280x720?region=us",
+   "page": "https://www.therobotstudio.com/#robotnanohand",
+   "note": "Cover image of the Robot Nano Hand demonstration embedded by The Robot Studio. The hand is on the right, on a separate stand."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.therobotstudio.com/wp-content/uploads/2019/03/DSC_0557.jpg",
+   "page": "https://www.therobotstudio.com",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.therobotstudio.com/wp-content/uploads/2018/12/wall-paper-3-600x1200.jpg",
+   "page": "https://www.therobotstudio.com",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.221,
+  "overall_extent_m": [
+   0.103,
+   0.14
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 60,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "60 nodes in GLB, 60 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1152 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "source: STEP Complete_Hand_06_Final_Print_03e.STEP, tessellated with Open CASCADE (linear tolerance 0.035 mm-scale units, angular 0.18 rad); kept 60 of 60 parts; colours: source colours replaced by one neutral finish [0.74, 0.75, 0.76, 1]"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.221 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1180472 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "60 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.103 x 0.221 x 0.140 m vs manifest h 0.221"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=-0.000 z=-0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "220066 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "60 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "60/60 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.25 m from centre (size 0.22 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.2 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 220066,
+   "verts": 110146,
+   "meshes": 60,
+   "bytes": 1180472,
+   "size": [
+    0.10274472832679749,
+    0.22097936370846583,
+    0.13986940681934357
+   ],
+   "minY": -0.06691634897803,
+   "gpuMB": 6.2
+  }
+ }
+}

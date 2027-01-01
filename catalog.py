@@ -3743,6 +3743,41 @@ CATALOG.append(dict(
            '未显示内部驱动机构和线缆。仿真质量与标称的 620 克不同。此处不模拟质量、腱传动耦合或传感器功能。')],
 ))
 
+CATALOG.append(dict(
+    gri='the-robot-studio-robot-nano-hand', cat='dexterous-hand', variant='Robot Nano Hand – hand assembly 03e',
+    src='git:https://github.com/TheRobotStudio/robot-nano-hand@baace3d99f564c6b74bbcf2c29998a6f803a5c85:STEP/Complete_Hand_06_Final_Print_03e.STEP',
+    author='The Robot Studio (TRS)', origin='maker', license='MIT', license_file='LICENSE',
+    review_source_tree=True,
+    opts=dict(up='y', yaw_deg=190, step=dict(keep=r'^NAUO', tol=(.035, .18)),
+              colour=[.74, .75, .76, 1], part_colours={r'^NAUO([79]|1[0235689]|20)$': [.28, .29, .31, 1]},
+              parts={r'^NAUO(3[6-9]|4[01])$': 'thumb', r'^NAUO(4[2-9]|5[0-9]|6[0-5]|3[1-4])$': 'fingers',
+                     r'^NAUO': 'palm'}),
+    ref_images=[dict(
+        url='https://i.vimeocdn.com/video/1284118252-b5b3920e15e55e8e23d34c06bdbaa10b25ed20a7eda5fb2fa_1280x720?region=us',
+        page='https://www.therobotstudio.com/#robotnanohand',
+        note='Cover image of the Robot Nano Hand demonstration embedded by The Robot Studio. The hand is on the right, on a separate stand.')],
+    claims=[
+        'The Robot Studio embeds https://vimeo.com/638657958 in the Robot Nano Hand section. Co-developer '
+        'Silicon Highway credits Rob Knight of The Robot Studio in its description. TheRobotStudio/robot-nano-hand '
+        'contains one complete STEP, a 2023 AP203 millimetre assembly. Use that assembly alone, without mixing '
+        'the different print revisions or stand parts in the STL directory.',
+        'Source coordinates in mm: Y -107.39 to +113.64 from palm base to longest finger, X -18.54 to +88.11, '
+        'Z -122.29 to +19.43 including the forward thumb. All 60 terminal solids: two palm pieces, ten SCS0009 '
+        'servos, winches and horns, four finger pivots, four six-piece finger groups and thumb assembly. '
+        'Dimensions describe only this pose. No actuator performance, joint count or working tendon path inferred.'],
+    photo_resolution=[
+        dict(part='Stand', kind='c', note='Desktop stand and controller are separate equipment outside the complete hand STEP.'),
+        dict(part='Thumb', kind='c', note='In the STEP the thumb points forward, whereas the demonstration shows the same hand with the thumb spread.'),
+        dict(part='Wiring', kind='c', note='Servo wiring is not drawn in the STEP file.'),
+        dict(part='Tendon', kind='c', note='No routed tendons in the assembly; the winches, horns and linkages are present.')],
+    limits=[dict(
+        en='The hand assembly alone, from The Robot Studio’s STEP file. The four fingers are extended and the thumb '
+           'projects forward. The demonstration stand, computer, camera, wiring and tendons are not included. '
+           'Finishes are illustrative. This static view does not simulate movement or gesture recognition.',
+        zh='仅展示 The Robot Studio 的 STEP 手部总成。四指伸展，拇指向掌前突出。不包含演示台架、计算机、'
+           '相机、线缆和肌腱。配色为示意。此静态视图不模拟运动或手势识别。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

@@ -1,0 +1,155 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "3a060c6d7f60",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f749b6affeIXZEOWxYGgFRBD",
+ "started": "2027-01-01T09:18:45Z",
+ "seconds": 21,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The four linked fingers, oval palm features and articulated thumb in renders/perspective.png match the hand in refs/01-maker.jpg. The black hand in refs/02-maker.jpg appears to be a different design and is not used to judge identity."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "Finger lengths, palm and thumb proportions are plausible against refs/01-maker.jpg, allowing for the different thumb pose."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "renders/perspective.png shows four fingers and one thumb, consistent with refs/01-maker.jpg."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "The visible hand assembly is represented. The demonstration stand and tendons visible in refs/01-maker.jpg are omitted, as disclosed; fine details are difficult to verify in the photo."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/front.png and renders/perspective.png the digits and palm components appear positioned together; no clear floating or badly intersecting part is visible."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe holes, spikes or shredded surfaces are evident in the opened assembled and exploded renders."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "The illustrative flat grey finish is acceptable for this engineering view and is disclosed."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "renders/parts.png assigns blue to the four fingers, green to the thumb and orange to the palm assembly."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates the finger segments, thumb and palm pieces into a recognisable hand layout."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The visible linkage and actuator-like components fit the mechanical hand assembly; nothing clearly appears to be invented decorative or internal hardware."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Palm and covers",
+    "same_shape": "yes",
+    "note": "The oval features across the finger bases and central palm plate resemble refs/01-maker.jpg; small details are difficult to resolve."
+   },
+   {
+    "part": "Four fingers",
+    "same_shape": "yes",
+    "note": "The long segmented fingers and exposed linkages resemble the corresponding fingers in refs/01-maker.jpg."
+   },
+   {
+    "part": "Thumb",
+    "same_shape": "yes",
+    "note": "The segmented thumb has a comparable shape to refs/01-maker.jpg; its orientation differs with pose."
+   },
+   {
+    "part": "Wrist and mounting connection",
+    "same_shape": "not_visible",
+    "note": "The detailed connection to the stand is too small and obscured in refs/01-maker.jpg for a reliable shape comparison."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "Individual connectors or ports cannot be reliably compared in refs/01-maker.jpg."
+   },
+   {
+    "part": "Demonstration stand",
+    "same_shape": "no",
+    "note": "The stand visible in refs/01-maker.jpg is absent from the model; the visitor limitation explicitly says it is not included."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The demonstration stand and tendons visible in the maker's demonstration are absent; both omissions are disclosed to visitors.",
+    "where": "renders/perspective.png compared with refs/01-maker.jpg",
+    "fix_hint": "Retain the explicit hand-assembly-only and omitted-tendons disclosure."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "refs/01-maker.jpg",
+   "refs/02-maker.jpg"
+  ],
+  "summary": "The hand assembly matches the relevant maker photograph in its principal geometry, with the stand and tendons omitted as disclosed."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The four linked fingers, oval palm features and articulated thumb in renders/perspective.png match the hand in refs/01-maker.jpg. The black hand in refs/02-maker.jpg appears to be a different design and is not used to judge identity.\"},\"proportions\":{\"result\":\"pass\",\"note\":\"Finger lengths, palm and thumb proportions are plausible against refs/01-maker.jpg, allowing for the different thumb pose.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"renders/perspective.png shows four fingers and one thumb, consistent with refs/01-maker.jpg.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"The visible hand assembly is represented. The demonstration stand and tendons visible in refs/01-maker.jpg are omitted, as disclosed; fine details are difficult to verify in the photo.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In renders/front.png and renders/perspective.png the digits and palm components appear positioned together; no clear floating or badly intersecting part is visible.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe holes, spikes or shredded surfaces are evident in the opened assembled and exploded renders.\"},\"materials\":{\"result\":\"pass\",\"note\":\"The illustrative flat grey finish is acceptable for this engineering view and is disclosed.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"renders/parts.png assigns blue to the four fingers, green to the thumb and orange to the palm assembly.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates the finger segments, thumb and palm pieces into a recognisable hand layout.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The visible linkage and actuator-like components fit the mechanical hand assembly; nothing clearly appears to be invented decorative or internal hardware.\"}},\"parts_check\":[{\"part\":\"Palm and covers\",\"same_shape\":\"yes\",\"note\":\"The oval features across the finger bases and central palm plate resemble refs/01-maker.jpg; small details are difficult to resolve.\"},{\"part\":\"Four fingers\",\"same_shape\":\"yes\",\"note\":\"The long segmented fingers and exposed linkages resemble the corresponding fingers in refs/01-maker.jpg.\"},{\"part\":\"Thumb\",\"same_shape\":\"yes\",\"note\":\"The segmented thumb has a comparable shape to refs/01-maker.jpg; its orientation differs with pose.\"},{\"part\":\"Wrist and mounting connection\",\"same_shape\":\"not_visible\",\"note\":\"The detailed connection to the stand is too small and obscured in refs/01-maker.jpg for a reliable shape comparison.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"Individual connectors or ports cannot be reliably compared in refs/01-maker.jpg.\"},{\"part\":\"Demonstration stand\",\"same_shape\":\"no\",\"note\":\"The stand visible in refs/01-maker.jpg is absent from the model; the visitor limitation explicitly says it is not included.\"}],\"defects\":[{\"severity\":\"minor\",\"issue\":\"The demonstration stand and tendons visible in the maker's demonstration are absent; both omissions are disclosed to visitors.\",\"where\":\"renders/perspective.png compared with refs/01-maker.jpg\",\"fix_hint\":\"Retain the explicit hand-assembly-only and omitted-tendons disclosure.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"refs/01-maker.jpg\",\"refs/02-maker.jpg\"],\"summary\":\"The hand assembly matches the relevant maker photograph in its principal geometry, with the stand and tendons omitted as disclosed.\"}",
+ "sandbox": true,
+ "listing_sha": "782b3ae6d008",
+ "evidence_basis": "8fb1d04290cc"
+}
