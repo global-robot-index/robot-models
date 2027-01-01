@@ -1,7 +1,7 @@
 # New York University RUKA 3D model
 
 **Model shown:** RUKA – original five-finger hand  
-Specs, photos and sources: [New York University RUKA on Global Robot Index](https://globalrobotindex.com/en/robots/new-york-university-ruka).  
+Interactive 3D, specs and sources: [New York University RUKA on Global Robot Index](https://globalrobotindex.com/en/robots/new-york-university-ruka#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/new-york-university-ruka) · [all New York University robots](https://globalrobotindex.com/en/companies/new-york-university) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -29,7 +29,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =new-york-university-ruka`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/new-york-university-ruka--4805cd6ce9fa.glb) (version `4805cd6ce9fa`), or rebuild it with `python -m gri_models.build =new-york-university-ruka`.
 - Size: 0.223 m tall, 54310 triangles, 295 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/new-york-university-ruka/`](../../review/new-york-university-ruka/).

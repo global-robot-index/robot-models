@@ -1,7 +1,7 @@
 # Seed Robotics RH8D 3D model
 
 **Model shown:** RH8D – right hand with wrist, forearm and optional fingertip sensors  
-Specs, photos and sources: [Seed Robotics RH8D on Global Robot Index](https://globalrobotindex.com/en/robots/seed-robotics-rh8d).  
+Interactive 3D, specs and sources: [Seed Robotics RH8D on Global Robot Index](https://globalrobotindex.com/en/robots/seed-robotics-rh8d#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/seed-robotics-rh8d) · [all Seed Robotics robots](https://globalrobotindex.com/en/companies/seed-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -29,7 +29,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =seed-robotics-rh8d`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/seed-robotics-rh8d--65e24d885b11.glb) (version `65e24d885b11`), or rebuild it with `python -m gri_models.build =seed-robotics-rh8d`.
 - Size: 0.34 m tall, 220000 triangles, 998 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/seed-robotics-rh8d/`](../../review/seed-robotics-rh8d/).
