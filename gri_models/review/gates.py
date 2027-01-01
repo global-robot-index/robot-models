@@ -184,12 +184,13 @@ def evaluate(key: str, version: str) -> tuple[dict, str, str]:
     if internals == 'uncertain' and converted and er['no_fabrication'] == 'pass':
         internals = 'pass (settled by provenance: converted engineering description, no AI geometry)'
     hard_fail = m['fidelity']['level'] <= 2 and 'internals' in m['modes']
-    e_fail = hard_fail or 'fail' in er.values() or internals == 'fail' or any(
-        d.get('severity') == 'critical' for d in ((evi or {}).get('result') or {}).get('defects') or [])
+    evidence_defects = _serious(evi)
+    e_fail = hard_fail or 'fail' in er.values() or internals == 'fail' or bool(evidence_defects)
     e_pass = er['variant_label'] == 'pass' and er['no_fabrication'] == 'pass' and internals.startswith('pass')
     if photo:
-        e_pass = e_pass and all(x == 'pass' for x in er.values()) and not _serious(evi)
-    G['E'] = _g(False if e_fail else (True if e_pass else None), f'evidence: {er}; visual internals: {internals}', eby + vby)
+        e_pass = e_pass and all(x == 'pass' for x in er.values())
+    G['E'] = _g(False if e_fail else (True if e_pass else None),
+                '; '.join([f'evidence: {er}; visual internals: {internals}', *evidence_defects]), eby + vby)
     # F independence
     fam = {r['family'] for r in (vis, evi) if r}
     conflict = {vis['result']['verdict'], evi['result']['verdict']} == {'pass', 'fail'} if vis and evi else False

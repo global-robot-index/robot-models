@@ -211,6 +211,10 @@ def commons(query: str, n: int = 2) -> list[tuple[str, str]]:
 
 def upstream_renders(entry: dict) -> list[Path]:
     from ..sources.resolve import resolve
+    # Local maker downloads share a staging directory with other models and
+    # research images. Only the separately attributed references are evidence.
+    if entry.get('access') == 'maker-cad' and entry['src'].startswith('file:'):
+        return []
     try:
         res = resolve(entry['src'])
     except Exception:

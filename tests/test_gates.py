@@ -71,6 +71,15 @@ def test_all_gates_pass(pkg):
     assert all(G[k]['pass'] is True for k in 'ABCDEFGH')
 
 
+def test_evidence_pass_does_not_clear_major_reference_mismatch(pkg):
+    evidence = review('evidence', session='e1')
+    evidence['result']['defects'] = [{'severity': 'major', 'issue': 'Reference shows another model'}]
+    checks, stage, reason = pkg(evidence=evidence)
+    assert stage == 'corrections_required'
+    assert checks['E']['pass'] is False
+    assert 'Reference shows another model' in reason
+
+
 def test_photo_requires_reviewed_exterior_and_matching_approval(pkg, tmp_path):
     from gri_models.review import illustration as ill
 
