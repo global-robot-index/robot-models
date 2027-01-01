@@ -71,6 +71,7 @@ def test_one_hop_requires_even_single_character_variants(monkeypatch, suffix):
 @pytest.mark.parametrize('model, other, related, desired', [
     ('PiPER X', 'scout_PiPER.jpg?v=piper-x', 'PiPER-XL.png', 'PiPER_X-front.jpg'),
     ('myAGV Pro', 'myCobot-Pro.jpg', '13-myagv-mobile.png', 'myAGVPro.webp'),
+    ('JetArm', 'JetArm_Pro-1.png', 'jetarmPlus.jpg', 'JetArm_front.jpg'),
 ])
 def test_exact_product_page_can_contain_another_robot_in_the_series(monkeypatch, tmp_path, model, other, related, desired):
     page = 'https://maker.example/products/' + model.lower().replace(' ', '-')
