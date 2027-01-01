@@ -1,0 +1,505 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "carnegie-mellon-university-leap-hand",
+ "robot": "carnegie-mellon-university-leap-hand",
+ "asset": false,
+ "options": [],
+ "category": "dexterous-hand",
+ "variant": "LEAP Hand – original four-digit design",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 17,
+  "faces": 220000,
+  "bytes": 1174588
+ },
+ "height_m": 0.247,
+ "size_m": [
+  0.266,
+  0.127,
+  0.247
+ ],
+ "faces": 220000,
+ "bytes": 1174588,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "palm_lower",
+   "part": "palm",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0353,
+    0.0866,
+    0.0125
+   ],
+   "faces": 86942
+  },
+  {
+   "node": "n1",
+   "name": "mcp_joint",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    0.0153,
+    0.0531,
+    -0.0244
+   ],
+   "c": [
+    -0.0199,
+    0.1397,
+    -0.0119
+   ],
+   "faces": 32174
+  },
+  {
+   "node": "n2",
+   "name": "pip",
+   "part": "fingers",
+   "parent": "n1",
+   "ex": [
+    0.0178,
+    0.0945,
+    0.0036
+   ],
+   "c": [
+    -0.0187,
+    0.1598,
+    0.0017
+   ],
+   "faces": 21020
+  },
+  {
+   "node": "n3",
+   "name": "dip",
+   "part": "fingers",
+   "parent": "n2",
+   "ex": [
+    0.002,
+    0.1417,
+    0.008
+   ],
+   "c": [
+    -0.0283,
+    0.1885,
+    0.0044
+   ],
+   "faces": 30764
+  },
+  {
+   "node": "n4",
+   "name": "fingertip",
+   "part": "fingers",
+   "parent": "n3",
+   "ex": [
+    -0.0112,
+    0.1883,
+    0.0205
+   ],
+   "c": [
+    -0.0351,
+    0.2123,
+    0.0108
+   ],
+   "faces": 11252
+  },
+  {
+   "node": "n5",
+   "name": "mcp_joint_2",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    -0.0256,
+    0.0425,
+    -0.0062
+   ],
+   "c": [
+    -0.059,
+    0.1259,
+    0.0068
+   ],
+   "faces": 32174
+  },
+  {
+   "node": "n6",
+   "name": "pip_2",
+   "part": "fingers",
+   "parent": "n5",
+   "ex": [
+    -0.0232,
+    0.0838,
+    0.0218
+   ],
+   "c": [
+    -0.0578,
+    0.146,
+    0.0204
+   ],
+   "faces": 21020
+  },
+  {
+   "node": "n7",
+   "name": "dip_2",
+   "part": "fingers",
+   "parent": "n6",
+   "ex": [
+    -0.039,
+    0.1311,
+    0.0262
+   ],
+   "c": [
+    -0.0674,
+    0.1747,
+    0.023
+   ],
+   "faces": 30764
+  },
+  {
+   "node": "n8",
+   "name": "fingertip_2",
+   "part": "fingers",
+   "parent": "n7",
+   "ex": [
+    -0.0522,
+    0.1776,
+    0.0387
+   ],
+   "c": [
+    -0.0742,
+    0.1986,
+    0.0294
+   ],
+   "faces": 11252
+  },
+  {
+   "node": "n9",
+   "name": "mcp_joint_3",
+   "part": "fingers",
+   "parent": "n0",
+   "ex": [
+    -0.0628,
+    0.0256,
+    0.0129
+   ],
+   "c": [
+    -0.0981,
+    0.1122,
+    0.0254
+   ],
+   "faces": 32174
+  },
+  {
+   "node": "n10",
+   "name": "pip_3",
+   "part": "fingers",
+   "parent": "n9",
+   "ex": [
+    -0.0604,
+    0.067,
+    0.0409
+   ],
+   "c": [
+    -0.0969,
+    0.1323,
+    0.039
+   ],
+   "faces": 21020
+  },
+  {
+   "node": "n11",
+   "name": "dip_3",
+   "part": "fingers",
+   "parent": "n10",
+   "ex": [
+    -0.0762,
+    0.1142,
+    0.0453
+   ],
+   "c": [
+    -0.1065,
+    0.161,
+    0.0417
+   ],
+   "faces": 30764
+  },
+  {
+   "node": "n12",
+   "name": "fingertip_3",
+   "part": "fingers",
+   "parent": "n11",
+   "ex": [
+    -0.0894,
+    0.1607,
+    0.0578
+   ],
+   "c": [
+    -0.1133,
+    0.1848,
+    0.0481
+   ],
+   "faces": 11252
+  },
+  {
+   "node": "n13",
+   "name": "pip_4",
+   "part": "thumb",
+   "parent": "n0",
+   "ex": [
+    0.0438,
+    -0.0433,
+    -0.0157
+   ],
+   "c": [
+    0.0086,
+    0.0433,
+    -0.0032
+   ],
+   "faces": 21020
+  },
+  {
+   "node": "n14",
+   "name": "thumb_pip",
+   "part": "thumb",
+   "parent": "n13",
+   "ex": [
+    0.0925,
+    -0.0364,
+    -0.0247
+   ],
+   "c": [
+    0.0294,
+    0.0462,
+    -0.007
+   ],
+   "faces": 9376
+  },
+  {
+   "node": "n15",
+   "name": "thumb_dip",
+   "part": "thumb",
+   "parent": "n14",
+   "ex": [
+    0.1347,
+    -0.0216,
+    -0.0471
+   ],
+   "c": [
+    0.0535,
+    0.0547,
+    -0.0199
+   ],
+   "faces": 29028
+  },
+  {
+   "node": "n16",
+   "name": "thumb_fingertip",
+   "part": "thumb",
+   "parent": "n15",
+   "ex": [
+    0.1773,
+    -0.0062,
+    -0.0682
+   ],
+   "c": [
+    0.0893,
+    0.0677,
+    -0.0376
+   ],
+   "faces": 22238
+  }
+ ],
+ "parts": [
+  {
+   "part": "palm",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0353,
+    0.0866,
+    0.0125
+   ],
+   "fields": [
+    "grip_force_n",
+    "payload_kg",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "fingers",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12"
+   ],
+   "anchor": [
+    -0.0674,
+    0.1747,
+    0.023
+   ],
+   "fields": [
+    "dof",
+    "fingertip_force_n",
+    "tactile_sensing"
+   ]
+  },
+  {
+   "part": "thumb",
+   "nodes": [
+    "n13",
+    "n14",
+    "n15",
+    "n16"
+   ],
+   "anchor": [
+    0.0535,
+    0.0547,
+    -0.0199
+   ],
+   "fields": [
+    "active_dof",
+    "fingertip_force_n"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "leap-hand/LEAP_Hand_Sim / leap_hand",
+ "source_url": "https://github.com/leap-hand/LEAP_Hand_Sim/tree/150bc3d4b61f/assets/leap_hand",
+ "license": "MIT: Copyright 2023 Ananye Agarwal",
+ "provenance": {
+  "repository": "https://github.com/leap-hand/LEAP_Hand_Sim",
+  "commit": "150bc3d4b61fd6619193ba5a8ef209f3609ced89",
+  "file": "assets/leap_hand/robot.urdf",
+  "format": "urdf",
+  "author": "LEAP Hand team / Ananye Agarwal",
+  "origin": "lab",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T08:29:36Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.45, 0.46, 0.49, 1]",
+   "motion: 16 joints are excluded from animation by the package motion filter, which animates only the joints it matches (0, 1, 2, 3, 4, 5, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Copyright 2023 Ananye Agarwal"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Original research hand with three fingers and a thumb, shown open without an arm, test mount or external wiring. The simulation simplifies screws, connector contacts, cable ports, brackets and fingertip pads. A single grey finish replaces the simulation colours, including on the light tips. This static view does not model weight or grasp strength.",
+   "zh": "初代科研手，三根手指和拇指张开，不含机械臂、试验支架和外部布线。仿真文件简化了螺钉、接插件触点、接线口、支架和指垫。采用统一灰色代替仿真配色，浅色指尖也以灰色显示。静态展示不模拟重量或抓握力。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Connector",
+   "kind": "c",
+   "note": "The simulation does not show separate exposed connector contacts."
+  },
+  {
+   "part": "Port",
+   "kind": "c",
+   "note": "Fine details of the cable sockets are absent."
+  },
+  {
+   "part": "Bracket",
+   "kind": "c",
+   "note": "The servo brackets are simplified in the project STL files."
+  },
+  {
+   "part": "Fastener",
+   "kind": "c",
+   "note": "The simulation omits some individual screws and thread detail."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "17 nodes in GLB, 17 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1147 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.45, 0.46, 0.49, 1]; motion: 16 joints are excluded from animation by the package motion filter, which animates only the joints it matches (0, 1, 2, 3, 4, 5, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.247 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

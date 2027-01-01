@@ -1,0 +1,135 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "fe7457956dce",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fa0c2b4ffey0XJTZNj4eWIZs",
+ "started": "2027-01-01T08:30:32Z",
+ "seconds": 34,
+ "tools_used": [
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://v1.leaphand.com/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/leap-hand/LEAP_Hand_Sim/150bc3d4b61fd6619193ba5a8ef209f3609ced89/assets/leap_hand/robot.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/leap-hand/LEAP_Hand_Sim/150bc3d4b61fd6619193ba5a8ef209f3609ced89/LICENSE",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (404 GET https://raw.githubusercontent.com/leap-hand/LEAP_Hand_Sim/150bc3d4b61fd6619193ba5a8ef209f3609ced89/LICENSE)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://v1.leaphand.com/assembly",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/leap-hand/LEAP_Hand_Sim/tree/150bc3d4b61f/assets/leap_hand",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/leap-hand/LEAP_Hand_Sim/blob/150bc3d4b61fd6619193ba5a8ef209f3609ced89/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://v1.leaphand.com/parts",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/leap-hand/LEAP_Hand_Sim/git/trees/150bc3d4b61fd6619193ba5a8ef209f3609ced89?recursive=1",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/leap-hand/LEAP_Hand_Sim/150bc3d4b61fd6619193ba5a8ef209f3609ced89/LICENSE.txt",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The CMU project's original LEAP Hand page links the simulation repository, whose README identifies its URDF as the model for the 2023 LEAP Hand paper. The URDF's three finger branches and thumb match the project's assembly instructions."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source URDF contains three four-joint finger branches and a four-joint thumb branch, consistent with 'original four-digit design'; no options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository contains a root MIT licence and includes the referenced STL meshes alongside the URDF. Its complete file tree shows no separate mesh licence or exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned LICENSE.txt permits use, modification, publication, distribution and sale, subject to preserving the copyright and permission notice. The licence excerpt in facts.json matches the source text and is identified as the notice shipped in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The converted model measures 0.247 m high with 0.266 × 0.127 m overall extent, but the supplied listing has no comparable height, reach or footprint specification. The URDF does support the claimed 45.45 mm spacing between adjacent finger-base pivots."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The URDF has 16 revolute joints, numbered 0–15, and the maker's assembly table assigns those IDs across three fingers and the thumb. The parts page specifies 16 motors. The viewer has no animated joints, but its limitations identify it as a static view; no articulation mode is advertised."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The 17 source links support the stated palm, 12 finger-link and four thumb-link groups. The explode note describes visual separation rather than disassembly, and the limitations disclose simplified hardware, absent wiring and the static presentation."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "./facts.json",
+   "https://github.com/leap-hand/LEAP_Hand_Sim/tree/150bc3d4b61f/assets/leap_hand",
+   "https://github.com/leap-hand/LEAP_Hand_Sim/blob/150bc3d4b61fd6619193ba5a8ef209f3609ced89/README.md",
+   "https://raw.githubusercontent.com/leap-hand/LEAP_Hand_Sim/150bc3d4b61fd6619193ba5a8ef209f3609ced89/assets/leap_hand/robot.urdf",
+   "https://raw.githubusercontent.com/leap-hand/LEAP_Hand_Sim/150bc3d4b61fd6619193ba5a8ef209f3609ced89/LICENSE.txt",
+   "https://api.github.com/repos/leap-hand/LEAP_Hand_Sim/git/trees/150bc3d4b61fd6619193ba5a8ef209f3609ced89?recursive=1",
+   "https://v1.leaphand.com/",
+   "https://v1.leaphand.com/assembly",
+   "https://v1.leaphand.com/parts"
+  ],
+  "summary": "The source identifies the original CMU LEAP Hand and permits the proposed use; its static presentation is disclosed, though dimensions cannot be compared with a listed physical specification."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The CMU project's original LEAP Hand page links the simulation repository, whose README identifies its URDF as the model for the 2023 LEAP Hand paper. The URDF's three finger branches and thumb match the project's assembly instructions.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The source URDF contains three four-joint finger branches and a four-joint thumb branch, consistent with 'original four-digit design'; no options are claimed.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository contains a root MIT licence and includes the referenced STL meshes alongside the URDF. Its complete file tree shows no separate mesh licence or exclusion.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned LICENSE.txt permits use, modification, publication, distribution and sale, subject to preserving the copyright and permission notice. The licence excerpt in facts.json matches the source text and is identified as the notice shipped in the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"uncertain\",\n      \"note\": \"The converted model measures 0.247 m high with 0.266 × 0.127 m overall extent, but the supplied listing has no comparable height, reach or footprint specification. The URDF does support the claimed 45.45 mm spacing between adjacent finger-base pivots.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The URDF has 16 revolute joints, numbered 0–15, and the maker's assembly table assigns those IDs across three fingers and the thumb. The parts page specifies 16 motors. The viewer has no animated joints, but its limitations identify it as a static view; no articulation mode is advertised.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The 17 source links support the stated palm, 12 finger-link and four thumb-link groups. The explode note describes visual separation rather than disassembly, and the limitations disclose simplified hardware, absent wiring and the static presentation.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"./facts.json\",\n    \"https://github.com/leap-hand/LEAP_Hand_Sim/tree/150bc3d4b61f/assets/leap_hand\",\n    \"https://github.com/leap-hand/LEAP_Hand_Sim/blob/150bc3d4b61fd6619193ba5a8ef209f3609ced89/README.md\",\n    \"https://raw.githubusercontent.com/leap-hand/LEAP_Hand_Sim/150bc3d4b61fd6619193ba5a8ef209f3609ced89/assets/leap_hand/robot.urdf\",\n    \"https://raw.githubusercontent.com/leap-hand/LEAP_Hand_Sim/150bc3d4b61fd6619193ba5a8ef209f3609ced89/LICENSE.txt\",\n    \"https://api.github.com/repos/leap-hand/LEAP_Hand_Sim/git/trees/150bc3d4b61fd6619193ba5a8ef209f3609ced89?recursive=1\",\n    \"https://v1.leaphand.com/\",\n    \"https://v1.leaphand.com/assembly\",\n    \"https://v1.leaphand.com/parts\"\n  ],\n  \"summary\": \"The source identifies the original CMU LEAP Hand and permits the proposed use; its static presentation is disclosed, though dimensions cannot be compared with a listed physical specification.\"\n}",
+ "sandbox": true,
+ "listing_sha": "a287e5cb681e",
+ "evidence_basis": "777c0c334eec"
+}

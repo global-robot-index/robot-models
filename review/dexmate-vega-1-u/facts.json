@@ -1,0 +1,513 @@
+{
+ "key": "dexmate-vega-1-u",
+ "model_version": "e1f6060c98f2",
+ "gri_listing": {
+  "slug": "dexmate-vega-1-u",
+  "name": "Vega 1 U",
+  "maker": "Dexmate",
+  "maker_website": null,
+  "family": null,
+  "category": "humanoid",
+  "category_labels": {
+   "name_en": "Humanoid robots",
+   "name_zh": "人形机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/dexmate-vega-1-u",
+  "photo_source_page": "https://www.dexmate.ai/ko/product/vega-1-u"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "bimanual manipulation research, demonstration data collection, teaching, system integration",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "USB-A, USB-C, Ethernet, DisplayPort",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "NVIDIA Jetson Orin Nano",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "dof_arm",
+   "value_num": 7,
+   "unit": "DoF",
+   "value_text": "7 DoF",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "dof_total",
+   "value_num": 17,
+   "unit": "DoF",
+   "value_text": "17 DoF (arms 14, head 3)",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "gripper",
+   "value_text": "DexGripper S, DexGripper D, third-party end effectors (compatible options)",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "locomotion",
+   "value_text": "no mobile base",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 5,
+   "unit": "kg",
+   "value_text": "5 kg (per arm, in any pose)",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "sensing_suite",
+   "value_text": "head stereo RGB camera, gripper cameras, optional force/torque add-on",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "software",
+   "value_text": "Python, C++ and Rust APIs, URDF/USD models, fleet management, VR and exoskeleton teleoperation",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "corded, no onboard battery",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 22.7,
+   "unit": "kg",
+   "value_text": "22.7 kg (unit only, without stand)",
+   "confirmed_twice_on": "https://www.dexmate.ai/product/vega-1-u"
+  }
+ ],
+ "asset": {
+  "variant_label": "Vega 1 U – stand, wrist sensors and F5D6 hands",
+  "options_shown": [],
+  "source_repository": "https://github.com/dexmate-ai/dexmate-urdf",
+  "commit": "ffcc62500fea1e2e7600411b4ec9f3b420bb780a",
+  "file_in_repository": "robots/humanoid/vega_1u/vega_1u_f5d6.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/dexmate-ai/dexmate-urdf/tree/ffcc62500fea/robots/humanoid/vega_1u",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "vega_1u_f5d6.urdf",
+   "name_attr": "vega_1u_f5d6",
+   "links": [
+    "base_link",
+    "lift_link",
+    "torso_flip_link",
+    "arm_center",
+    "head_l1",
+    "head_l2",
+    "head_l3",
+    "zed_depth_frame",
+    "zed_left_camera",
+    "zed_right_camera",
+    "L_arm_l1",
+    "L_arm_l2",
+    "L_arm_l3",
+    "L_arm_l4",
+    "L_arm_l5",
+    "L_arm_l6",
+    "L_arm_l7",
+    "L_arm_l8",
+    "L_ee",
+    "R_arm_l1",
+    "R_arm_l2",
+    "R_arm_l3",
+    "R_arm_l4",
+    "R_arm_l5",
+    "R_arm_l6",
+    "R_arm_l7",
+    "R_arm_l8",
+    "R_ee",
+    "L_hand_base",
+    "L_th_l0",
+    "L_th_l1",
+    "L_th_l2",
+    "L_ff_l1",
+    "L_ff_l2",
+    "L_mf_l1",
+    "L_mf_l2",
+    "L_rf_l1",
+    "L_rf_l2",
+    "L_lf_l1",
+    "L_lf_l2",
+    "L_th_tip",
+    "L_ff_tip",
+    "L_mf_tip",
+    "L_rf_tip",
+    "L_lf_tip",
+    "R_hand_base",
+    "R_th_l0",
+    "R_th_l1",
+    "R_th_l2",
+    "R_ff_l1",
+    "R_ff_l2",
+    "R_mf_l1",
+    "R_mf_l2",
+    "R_rf_l1",
+    "R_rf_l2",
+    "R_lf_l1",
+    "R_lf_l2",
+    "R_th_tip",
+    "R_ff_tip",
+    "R_mf_tip"
+   ],
+   "joints": [
+    "Lift (prismatic)",
+    "torso_flip (revolute)",
+    "arm_center_j0 (fixed)",
+    "head_j1 (revolute)",
+    "head_j2 (revolute)",
+    "head_j3 (revolute)",
+    "zed_left_depth_mount (fixed)",
+    "zed_left_camera_mount (fixed)",
+    "zed_right_camera_mount (fixed)",
+    "L_arm_j1 (revolute)",
+    "L_arm_j2 (revolute)",
+    "L_arm_j3 (revolute)",
+    "L_arm_j4 (revolute)",
+    "L_arm_j5 (revolute)",
+    "L_arm_j6 (revolute)",
+    "L_arm_j7 (revolute)",
+    "L_arm_j8 (fixed)",
+    "L_ee_j0 (fixed)",
+    "R_arm_j1 (revolute)",
+    "R_arm_j2 (revolute)",
+    "R_arm_j3 (revolute)",
+    "R_arm_j4 (revolute)",
+    "R_arm_j5 (revolute)",
+    "R_arm_j6 (revolute)",
+    "R_arm_j7 (revolute)",
+    "R_arm_j8 (fixed)",
+    "R_ee_j0 (fixed)",
+    "L_hand_mount (fixed)",
+    "L_th_j0 (revolute)",
+    "L_th_j1 (revolute)",
+    "L_th_j2 (revolute)",
+    "L_ff_j1 (revolute)",
+    "L_ff_j2 (revolute)",
+    "L_mf_j1 (revolute)",
+    "L_mf_j2 (revolute)",
+    "L_rf_j1 (revolute)",
+    "L_rf_j2 (revolute)",
+    "L_lf_j1 (revolute)",
+    "L_lf_j2 (revolute)",
+    "L_th_tip_j0 (fixed)",
+    "L_ff_tip_j0 (fixed)",
+    "L_mf_tip_j0 (fixed)",
+    "L_rf_tip_j0 (fixed)",
+    "L_lf_tip_j0 (fixed)",
+    "R_hand_mount (fixed)",
+    "R_th_j0 (revolute)",
+    "R_th_j1 (revolute)",
+    "R_th_j2 (revolute)",
+    "R_ff_j1 (revolute)",
+    "R_ff_j2 (revolute)",
+    "R_mf_j1 (revolute)",
+    "R_mf_j2 (revolute)",
+    "R_rf_j1 (revolute)",
+    "R_rf_j2 (revolute)",
+    "R_lf_j1 (revolute)",
+    "R_lf_j2 (revolute)",
+    "R_th_tip_j0 (fixed)",
+    "R_ff_tip_j0 (fixed)",
+    "R_mf_tip_j0 (fixed)",
+    "R_rf_tip_j0 (fixed)"
+   ]
+  },
+  "import_notes": [
+   "colours: darkest neutral finishes lifted to display grey 0.24 for contrast",
+   "motion: 41 joints are excluded from animation by the package motion filter, which animates only the joints it matches (Lift, torso_flip, head_j1, head_j2, head_j3, L_arm_j1, ...)"
+  ],
+  "claims_to_verify": [
+   "Dexmate’s own Apache-licensed URDF collection explicitly lists vega_1u_f5d6.urdf as the upper body with F5D6 hands. This is not the full Vega or the 1 Pro. The _no_ft versions are separate.",
+   "48 visuals on 46 visible links (two visuals per hand base). 7 joints per arm and 3 head joints = 17. Lift and torso_flip describe stand adjustments; the two accessory hands have their own joints. No extra torso or mobile base drives. Native metres. Stand footprint 601 × 778 mm, camera top 1509 mm above the floor in this pose. The URDF masses include hardware and simulation parameters and do not measure the bare unit."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright 2025 Dexmate Inc."
+  },
+  "licence_file_excerpt": "== LICENSE ==\n\nCopyright 2025 Dexmate Inc.\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at:\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software\ndistributed under the License is distributed on an \"AS IS\" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\nSee the License for the specific language governing permissions and\nlimitations under the License.\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a wh\n[...]\n== additional licence declaration ==\n\nApache-2.0, as declared by the repository owner in the sources quoted below.\n- https://github.com/dexmate-ai/dexmate-urdf/blob/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/LICENSE: \"Copyright 2025 Dexmate Inc.\" and \"Licensed under the Apache License, Version 2.0\".\nCopyright notice: 2025 Dexmate Inc.\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not inclu",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 2
+   },
+   {
+    "part": "torso",
+    "components": 1
+   },
+   {
+    "part": "head",
+    "components": 3
+   },
+   {
+    "part": "arm",
+    "components": 16
+   },
+   {
+    "part": "hand",
+    "components": 24
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Upper body shown on its adjustable wheeled stand, with the optional wrist sensors and F5D6 hands. The hands have dark fingers and different joint covers from the white hands in the photo. The stand is not a powered mobile base. Its adjustments and the accessory fingers are outside the 17 head and arm axes. Static view. Dark finishes are lightened; camera lenses, logos, leads and controls are simplified. No external power cable or stand remote. The listed unit weight excludes the stand."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/dexmate-vega-1-u-9c53d40b270f22bfe7d86b0a0586f72cd809b8a4f2a80645da286e316b20ba4c.png",
+   "page": "https://www.dexmate.ai/ko/product/vega-1-u",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.sanity.io/images/b8xzly2c/production/f047e3620201bd2325ae6a7f4acdce1dd0b07f73-941x941.png?auto=format&fit=max&w=3840&q=75",
+   "page": "https://www.dexmate.ai/product/vega-1-u",
+   "note": "Vega 1 U, frontal photograph on the stand with five-finger hands."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.sanity.io/files/b8xzly2c/production/2f1ad2008f5ad390e6b3bbab080f6166ff33366a.pdf#page=1",
+   "page": "https://www.dexmate.ai/product/vega-1-u",
+   "note": "Vega 1 U specifications: upper body, stand, mounting and compatible tools."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.sanity.io/images/b8xzly2c/production/f2f64eabd6bd2386832bb9b6f650607a81e84cec-1920x1080.png?fm=jpg&q=95",
+   "page": "https://www.dexmate.ai/ko/product/vega-1-u",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://cdn.sanity.io/images/b8xzly2c/production/c9cc2854963ae98d39016fc2d5eb646d04e4499f-1254x1254.png?auto=format&fit=max&w=3840&q=75",
+   "page": "https://www.dexmate.ai/ko/product/vega-1-u",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/06-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/dexmate-vega-1-u/50a6f539b61a26afc31453fa61db792584d0de934247a6bcea0c37e8a3f74078.webp",
+   "page": "https://www.dexmate.ai/product/vega-1-u",
+   "note": "photo from GRI's media library (Dexmate); may show another variant"
+  },
+  {
+   "file": "refs/07-media.jpg",
+   "kind": "media",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/gallery/dexmate-vega-1-u/a5f8c535f786826662a0aee36489afb1d1d68067a3b7d01d304e3d11c976a3e0.webp",
+   "page": "https://www.dexmate.ai/product/vega-1-u",
+   "note": "photo from GRI's media library (Dexmate); may show another variant"
+  }
+ ],
+ "measured": {
+  "height_m": 1.509,
+  "overall_extent_m": [
+   0.775,
+   1.046
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 46,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "46 nodes in GLB, 46 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1138 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: darkest neutral finishes lifted to display grey 0.24 for contrast; motion: 41 joints are excluded from animation by the package motion filter, which animates only the joints it matches (Lift, torso_flip, head_j1, head_j2, head_j3, L_arm_j1, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.509 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1165712 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "46 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.775 x 1.509 x 1.046 m vs manifest h 1.509"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=-0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219895 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "46 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "46/46 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 1.65 m from centre (size 1.51 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.4 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219895,
+   "verts": 117911,
+   "meshes": 46,
+   "bytes": 1165712,
+   "size": [
+    0.7748461961746216,
+    1.50872802734375,
+    1.0462329983711243
+   ],
+   "minY": -0.3117212474152863,
+   "gpuMB": 6.4
+  }
+ }
+}

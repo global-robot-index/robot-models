@@ -1,0 +1,188 @@
+{
+ "role": "visual",
+ "protocol": 5,
+ "version": "e1f6060c98f2",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fa1502bffe1xJtlmDg9NlOo1",
+ "started": "2027-01-01T08:29:55Z",
+ "seconds": 24,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "renders/front.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/parts.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/01-photo.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/exploded-perspective.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/05-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "renders/closeup-hand.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The head, U-shaped upper body, shoulder covers and articulated arms match the product in refs/01-photo.jpg. The hands are a disclosed accessory variant."
+   },
+   "proportions": {
+    "result": "pass",
+    "note": "Head, body and arm segment proportions are plausible against refs/01-photo.jpg; the stand is only partly visible in refs/05-maker.jpg."
+   },
+   "limb_count": {
+    "result": "pass",
+    "note": "Two arms and two five-digit hands are visible; the wheeled stand is appropriate for this upper-body configuration."
+   },
+   "completeness": {
+    "result": "pass",
+    "note": "Head, upper body, both arms, hands and stand are present. Camera and small control details are simplified, and the absent external cable and stand remote are disclosed."
+   },
+   "attachment": {
+    "result": "pass",
+    "note": "In renders/perspective.png the arms, hands, head and stand appear connected in sensible positions."
+   },
+   "mesh_quality": {
+    "result": "pass",
+    "note": "No severe repeated holes, spikes or shredded surfaces are evident in the assembled views inspected."
+   },
+   "materials": {
+    "result": "pass",
+    "note": "Light body and dark head are consistent with the references. Dark hands differ from the listing photo but are disclosed."
+   },
+   "parts_labels": {
+    "result": "pass",
+    "note": "renders/parts.png assigns head, torso, arms, hands and base to the corresponding visible groups."
+   },
+   "exploded_view": {
+    "result": "pass",
+    "note": "renders/exploded-perspective.png separates the head, arm links, hands and stand along recognisable assembly paths."
+   },
+   "no_invented_internals": {
+    "result": "pass",
+    "note": "The exploded view shows separated exterior links and hand segments, with no apparent added motors, boards or gears."
+   }
+  },
+  "parts_check": [
+   {
+    "part": "Stand and base",
+    "same_shape": "not_visible",
+    "note": "refs/05-maker.jpg shows a stand, but the table obscures most of its shape; the full cross-base cannot be compared reliably."
+   },
+   {
+    "part": "Wheels",
+    "same_shape": "not_visible",
+    "note": "A caster is visible in refs/05-maker.jpg, but the view is too distant and obstructed to compare its shape with the model."
+   },
+   {
+    "part": "Upper body and torso cover",
+    "same_shape": "yes",
+    "note": "The central U-shaped shoulder structure and short body shell match the main form in refs/01-photo.jpg."
+   },
+   {
+    "part": "Head",
+    "same_shape": "yes",
+    "note": "White cap over a dark, stacked sensor head matches the overall form in refs/01-photo.jpg; lens details are simplified."
+   },
+   {
+    "part": "Left shoulder and upper arm",
+    "same_shape": "yes",
+    "note": "Rounded shoulder and tapered upper-arm cover have the same general shape as the reference."
+   },
+   {
+    "part": "Right shoulder and upper arm",
+    "same_shape": "yes",
+    "note": "Rounded shoulder and tapered upper-arm cover have the same general shape as the reference."
+   },
+   {
+    "part": "Left elbow and forearm",
+    "same_shape": "yes",
+    "note": "The forked elbow cover and long tapered forearm resemble refs/01-photo.jpg."
+   },
+   {
+    "part": "Right elbow and forearm",
+    "same_shape": "yes",
+    "note": "The forked elbow cover and long tapered forearm resemble refs/01-photo.jpg."
+   },
+   {
+    "part": "Wrists",
+    "same_shape": "yes",
+    "note": "The articulated wrist housings and cylindrical interfaces are broadly consistent with refs/01-photo.jpg; the model includes disclosed optional sensors."
+   },
+   {
+    "part": "Hands and finger covers",
+    "same_shape": "no",
+    "note": "renders/closeup-hand.png has dark fingers and different joint-cover shapes from the white hands in refs/01-photo.jpg. The listing identifies F5D6 hands and discloses this difference."
+   },
+   {
+    "part": "Connectors and ports",
+    "same_shape": "not_visible",
+    "note": "The inspected product photo does not show the rear connectors clearly enough for a shape comparison."
+   }
+  ],
+  "defects": [
+   {
+    "severity": "minor",
+    "issue": "The hand and finger-cover appearance differs from the white hands in the listing photo; this accessory variation is disclosed.",
+    "where": "renders/closeup-hand.png; refs/01-photo.jpg",
+    "fix_hint": "Retain the variant label and hand-difference disclosure alongside the viewer."
+   }
+  ],
+  "sources_checked": [
+   "renders/front.png",
+   "renders/perspective.png",
+   "renders/parts.png",
+   "renders/exploded-perspective.png",
+   "renders/closeup-hand.png",
+   "refs/01-photo.jpg",
+   "refs/05-maker.jpg"
+  ],
+  "summary": "The model matches the visible Vega 1 U upper-body geometry, with a disclosed hand-variant difference and limited reference visibility of the stand."
+ },
+ "raw": "ss\",\"note\":\"Head, body and arm segment proportions are plausible against refs/01-photo.jpg; the stand is only partly visible in refs/05-maker.jpg.\"},\"limb_count\":{\"result\":\"pass\",\"note\":\"Two arms and two five-digit hands are visible; the wheeled stand is appropriate for this upper-body configuration.\"},\"completeness\":{\"result\":\"pass\",\"note\":\"Head, upper body, both arms, hands and stand are present. Camera and small control details are simplified, and the absent external cable and stand remote are disclosed.\"},\"attachment\":{\"result\":\"pass\",\"note\":\"In renders/perspective.png the arms, hands, head and stand appear connected in sensible positions.\"},\"mesh_quality\":{\"result\":\"pass\",\"note\":\"No severe repeated holes, spikes or shredded surfaces are evident in the assembled views inspected.\"},\"materials\":{\"result\":\"pass\",\"note\":\"Light body and dark head are consistent with the references. Dark hands differ from the listing photo but are disclosed.\"},\"parts_labels\":{\"result\":\"pass\",\"note\":\"renders/parts.png assigns head, torso, arms, hands and base to the corresponding visible groups.\"},\"exploded_view\":{\"result\":\"pass\",\"note\":\"renders/exploded-perspective.png separates the head, arm links, hands and stand along recognisable assembly paths.\"},\"no_invented_internals\":{\"result\":\"pass\",\"note\":\"The exploded view shows separated exterior links and hand segments, with no apparent added motors, boards or gears.\"}},\"parts_check\":[{\"part\":\"Stand and base\",\"same_shape\":\"not_visible\",\"note\":\"refs/05-maker.jpg shows a stand, but the table obscures most of its shape; the full cross-base cannot be compared reliably.\"},{\"part\":\"Wheels\",\"same_shape\":\"not_visible\",\"note\":\"A caster is visible in refs/05-maker.jpg, but the view is too distant and obstructed to compare its shape with the model.\"},{\"part\":\"Upper body and torso cover\",\"same_shape\":\"yes\",\"note\":\"The central U-shaped shoulder structure and short body shell match the main form in refs/01-photo.jpg.\"},{\"part\":\"Head\",\"same_shape\":\"yes\",\"note\":\"White cap over a dark, stacked sensor head matches the overall form in refs/01-photo.jpg; lens details are simplified.\"},{\"part\":\"Left shoulder and upper arm\",\"same_shape\":\"yes\",\"note\":\"Rounded shoulder and tapered upper-arm cover have the same general shape as the reference.\"},{\"part\":\"Right shoulder and upper arm\",\"same_shape\":\"yes\",\"note\":\"Rounded shoulder and tapered upper-arm cover have the same general shape as the reference.\"},{\"part\":\"Left elbow and forearm\",\"same_shape\":\"yes\",\"note\":\"The forked elbow cover and long tapered forearm resemble refs/01-photo.jpg.\"},{\"part\":\"Right elbow and forearm\",\"same_shape\":\"yes\",\"note\":\"The forked elbow cover and long tapered forearm resemble refs/01-photo.jpg.\"},{\"part\":\"Wrists\",\"same_shape\":\"yes\",\"note\":\"The articulated wrist housings and cylindrical interfaces are broadly consistent with refs/01-photo.jpg; the model includes disclosed optional sensors.\"},{\"part\":\"Hands and finger covers\",\"same_shape\":\"no\",\"note\":\"renders/closeup-hand.png has dark fingers and different joint-cover shapes from the white hands in refs/01-photo.jpg. The listing identifies F5D6 hands and discloses this difference.\"},{\"part\":\"Connectors and ports\",\"same_shape\":\"not_visible\",\"note\":\"The inspected product photo does not show the rear connectors clearly enough for a shape comparison.\"}],\"defects\":[{\"severity\":\"minor\",\"issue\":\"The hand and finger-cover appearance differs from the white hands in the listing photo; this accessory variation is disclosed.\",\"where\":\"renders/closeup-hand.png; refs/01-photo.jpg\",\"fix_hint\":\"Retain the variant label and hand-difference disclosure alongside the viewer.\"}],\"sources_checked\":[\"renders/front.png\",\"renders/perspective.png\",\"renders/parts.png\",\"renders/exploded-perspective.png\",\"renders/closeup-hand.png\",\"refs/01-photo.jpg\",\"refs/05-maker.jpg\"],\"summary\":\"The model matches the visible Vega 1 U upper-body geometry, with a disclosed hand-variant difference and limited reference visibility of the stand.\"}",
+ "sandbox": true,
+ "listing_sha": "87f3543642f4",
+ "evidence_basis": "afdd68a434a2"
+}

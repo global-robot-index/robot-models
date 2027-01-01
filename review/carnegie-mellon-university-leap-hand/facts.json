@@ -1,0 +1,386 @@
+{
+ "key": "carnegie-mellon-university-leap-hand",
+ "model_version": "fe7457956dce",
+ "gri_listing": {
+  "slug": "carnegie-mellon-university-leap-hand",
+  "name": "LEAP Hand",
+  "maker": "Carnegie Mellon University",
+  "maker_website": null,
+  "family": null,
+  "category": "dexterous-hand",
+  "category_labels": {
+   "name_en": "Dexterous hands & grippers",
+   "name_zh": "灵巧手与夹爪"
+  },
+  "page": "https://globalrobotindex.com/en/robots/carnegie-mellon-university-leap-hand",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "active_dof",
+   "value_num": 16,
+   "unit": "DoF",
+   "value_text": "16 DoF (16 Dynamixel motors)",
+   "confirmed_twice_on": "https://v1.leaphand.com/parts"
+  },
+  {
+   "field_key": "applications",
+   "value_text": "robot learning research, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/pdf/2309.06440"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "USB, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/pdf/2309.06440"
+  },
+  {
+   "field_key": "drive",
+   "value_text": "Dynamixel motors, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/pdf/2309.06440"
+  },
+  {
+   "field_key": "finger_count",
+   "value_num": 4,
+   "unit": "fingers",
+   "value_text": "4 fingers, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/pdf/2309.06440"
+  },
+  {
+   "field_key": "material",
+   "value_text": "3D-printed PLA, plastic brackets, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/pdf/2309.06440"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 2,
+   "unit": "kg",
+   "value_text": "2 kg (static test on one fingertip for one hour), according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/pdf/2309.06440"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ROS, Python, C++, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/pdf/2309.06440"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "5 V, 30 A power supply",
+   "confirmed_twice_on": "https://v1.leaphand.com/parts"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 0.595,
+   "unit": "kg",
+   "value_text": "0.595 kg, according to arxiv.org",
+   "confirmed_twice_on": "https://arxiv.org/pdf/2309.06440"
+  }
+ ],
+ "asset": {
+  "variant_label": "LEAP Hand – original four-digit design",
+  "options_shown": [],
+  "source_repository": "https://github.com/leap-hand/LEAP_Hand_Sim",
+  "commit": "150bc3d4b61fd6619193ba5a8ef209f3609ced89",
+  "file_in_repository": "assets/leap_hand/robot.urdf",
+  "format": "urdf",
+  "source_folder_url": "https://github.com/leap-hand/LEAP_Hand_Sim/tree/150bc3d4b61f/assets/leap_hand",
+  "publisher_type": "lab",
+  "names_inside_file": {
+   "file": "robot.urdf",
+   "name_attr": "onshape",
+   "links": [
+    "palm_lower",
+    "mcp_joint",
+    "pip",
+    "dip",
+    "fingertip",
+    "mcp_joint_2",
+    "pip_2",
+    "dip_2",
+    "fingertip_2",
+    "mcp_joint_3",
+    "pip_3",
+    "dip_3",
+    "fingertip_3",
+    "pip_4",
+    "thumb_pip",
+    "thumb_dip",
+    "thumb_fingertip"
+   ],
+   "joints": [
+    "0 (revolute)",
+    "1 (revolute)",
+    "2 (revolute)",
+    "3 (revolute)",
+    "4 (revolute)",
+    "5 (revolute)",
+    "6 (revolute)",
+    "7 (revolute)",
+    "8 (revolute)",
+    "9 (revolute)",
+    "10 (revolute)",
+    "11 (revolute)",
+    "12 (revolute)",
+    "13 (revolute)",
+    "14 (revolute)",
+    "15 (revolute)"
+   ]
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.45, 0.46, 0.49, 1]",
+   "motion: 16 joints are excluded from animation by the package motion filter, which animates only the joints it matches (0, 1, 2, 3, 4, 5, ...)"
+  ],
+  "claims_to_verify": [
+   "The original LEAP Hand project links LEAP_Hand_Sim and the CMU paper at https://v1.leaphand.com/. The assembly table assigns Dynamixel IDs 0–3, 4–7 and 8–11 to the three fingers, 12–15 to the thumb. The URDF matches those four branches and labels, including pip_4 as the first thumb link.",
+   "Neutral native pose, 17 visible links including the palm. Adjacent finger pivots are 45.45 mm apart. Simulation inertias sum to 746 g, not the physical 595 g quoted by the project. No dynamics shown."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Copyright 2023 Ananye Agarwal"
+  },
+  "licence_file_excerpt": "Copyright 2023 Ananye Agarwal\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "palm",
+    "components": 1
+   },
+   {
+    "part": "fingers",
+    "components": 12
+   },
+   {
+    "part": "thumb",
+    "components": 4
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Original research hand with three fingers and a thumb, shown open without an arm, test mount or external wiring. The simulation simplifies screws, connector contacts, cable ports, brackets and fingertip pads. A single grey finish replaces the simulation colours, including on the light tips. This static view does not model weight or grasp strength."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://arxiv.org/pdf/2309.06440#page=1",
+   "page": "https://v1.leaphand.com/",
+   "note": "CMU project paper, Figure 1(a): the original LEAP Hand, three fingers and a thumb."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://v1.leaphand.com/static/assm_img/Thumb_7.jpg",
+   "page": "https://v1.leaphand.com/assembly",
+   "note": "Thumb assembly only. The white pad attaches to the distal servo."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://v1.leaphand.com/static/assm_img/PIP_6.jpg",
+   "page": "https://v1.leaphand.com/assembly",
+   "note": "Single finger assembly, with the tip, servo blocks and spacers."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "http://leaphand.com/static/videos/teaser.png",
+   "page": "https://v1.leaphand.com/parts",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.247,
+  "overall_extent_m": [
+   0.266,
+   0.127
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 17,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "17 nodes in GLB, 17 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1147 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.45, 0.46, 0.49, 1]; motion: 16 joints are excluded from animation by the package motion filter, which animates only the joints it matches (0, 1, 2, 3, 4, 5, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.247 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1174588 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "17 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.266 x 0.247 x 0.127 m vs manifest h 0.247"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219824 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "17 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "17/17 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.27 m from centre (size 0.27 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219824,
+   "verts": 108192,
+   "meshes": 17,
+   "bytes": 1174588,
+   "size": [
+    0.26632267236709595,
+    0.24748395383358002,
+    0.12730231136083603
+   ],
+   "minY": -0.03872958720517355,
+   "gpuMB": 6.1
+  }
+ }
+}

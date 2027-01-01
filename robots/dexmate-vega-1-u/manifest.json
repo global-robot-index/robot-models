@@ -1,0 +1,1044 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "dexmate-vega-1-u",
+ "robot": "dexmate-vega-1-u",
+ "asset": false,
+ "options": [],
+ "category": "humanoid",
+ "variant": "Vega 1 U – stand, wrist sensors and F5D6 hands",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 46,
+  "faces": 220000,
+  "bytes": 1165712
+ },
+ "height_m": 1.509,
+ "size_m": [
+  0.775,
+  1.046,
+  1.509
+ ],
+ "faces": 220000,
+ "bytes": 1165712,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0329,
+    0.0628,
+    -0.211
+   ],
+   "faces": 30696
+  },
+  {
+   "node": "n1",
+   "name": "lift_link",
+   "part": "base",
+   "parent": "n0",
+   "ex": [
+    -0.0017,
+    0.2419,
+    -0.0632
+   ],
+   "c": [
+    -0.0386,
+    0.8879,
+    -0.4265
+   ],
+   "faces": 5988
+  },
+  {
+   "node": "n2",
+   "name": "torso_flip_link",
+   "part": "torso",
+   "parent": "n1",
+   "ex": [
+    0.0011,
+    0.4828,
+    0.0037
+   ],
+   "c": [
+    -0.0338,
+    1.3022,
+    -0.3116
+   ],
+   "faces": 47456
+  },
+  {
+   "node": "n3",
+   "name": "head_l1",
+   "part": "head",
+   "parent": "n2",
+   "ex": [
+    0.0142,
+    0.555,
+    -0.0352
+   ],
+   "c": [
+    -0.0207,
+    1.3744,
+    -0.3505
+   ],
+   "faces": 14710
+  },
+  {
+   "node": "n4",
+   "name": "head_l2",
+   "part": "head",
+   "parent": "n3",
+   "ex": [
+    -0.0091,
+    0.599,
+    -0.0306
+   ],
+   "c": [
+    -0.0374,
+    1.406,
+    -0.3472
+   ],
+   "faces": 9841
+  },
+  {
+   "node": "n5",
+   "name": "head_l3",
+   "part": "head",
+   "parent": "n4",
+   "ex": [
+    -0.0019,
+    0.6712,
+    -0.0195
+   ],
+   "c": [
+    -0.0302,
+    1.4782,
+    -0.336
+   ],
+   "faces": 29752
+  },
+  {
+   "node": "n6",
+   "name": "L_arm_l1",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.2179,
+    0.5313,
+    0.024
+   ],
+   "c": [
+    0.1829,
+    1.3506,
+    -0.2912
+   ],
+   "faces": 14408
+  },
+  {
+   "node": "n7",
+   "name": "L_arm_l2",
+   "part": "arm",
+   "parent": "n6",
+   "ex": [
+    0.2413,
+    0.479,
+    0.0497
+   ],
+   "c": [
+    0.2064,
+    1.2984,
+    -0.2656
+   ],
+   "faces": 19210
+  },
+  {
+   "node": "n8",
+   "name": "L_arm_l3",
+   "part": "arm",
+   "parent": "n7",
+   "ex": [
+    0.2489,
+    0.3067,
+    0.1655
+   ],
+   "c": [
+    0.214,
+    1.126,
+    -0.1497
+   ],
+   "faces": 18163
+  },
+  {
+   "node": "n9",
+   "name": "L_arm_l4",
+   "part": "arm",
+   "parent": "n8",
+   "ex": [
+    0.2525,
+    0.2521,
+    0.2434
+   ],
+   "c": [
+    0.2175,
+    1.0715,
+    -0.0718
+   ],
+   "faces": 17537
+  },
+  {
+   "node": "n10",
+   "name": "L_arm_l5",
+   "part": "arm",
+   "parent": "n9",
+   "ex": [
+    0.2703,
+    0.1889,
+    0.3969
+   ],
+   "c": [
+    0.2354,
+    1.0083,
+    0.0816
+   ],
+   "faces": 11805
+  },
+  {
+   "node": "n11",
+   "name": "L_arm_l6",
+   "part": "arm",
+   "parent": "n10",
+   "ex": [
+    0.2916,
+    0.153,
+    0.4892
+   ],
+   "c": [
+    0.2567,
+    0.9724,
+    0.1739
+   ],
+   "faces": 15340
+  },
+  {
+   "node": "n12",
+   "name": "L_arm_l7",
+   "part": "arm",
+   "parent": "n11",
+   "ex": [
+    0.284,
+    0.155,
+    0.5467
+   ],
+   "c": [
+    0.2491,
+    0.9743,
+    0.2315
+   ],
+   "faces": 20977
+  },
+  {
+   "node": "n13",
+   "name": "L_arm_l8",
+   "part": "arm",
+   "parent": "n12",
+   "ex": [
+    0.2876,
+    0.1282,
+    0.5888
+   ],
+   "c": [
+    0.2525,
+    0.9488,
+    0.2717
+   ],
+   "faces": 7224
+  },
+  {
+   "node": "n14",
+   "name": "R_arm_l1",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    -0.1997,
+    0.5324,
+    0.0607
+   ],
+   "c": [
+    -0.2346,
+    1.3517,
+    -0.2546
+   ],
+   "faces": 14474
+  },
+  {
+   "node": "n15",
+   "name": "R_arm_l2",
+   "part": "arm",
+   "parent": "n14",
+   "ex": [
+    -0.2159,
+    0.479,
+    0.0897
+   ],
+   "c": [
+    -0.2508,
+    1.2984,
+    -0.2256
+   ],
+   "faces": 19210
+  },
+  {
+   "node": "n16",
+   "name": "R_arm_l3",
+   "part": "arm",
+   "parent": "n15",
+   "ex": [
+    -0.2082,
+    0.3067,
+    0.2055
+   ],
+   "c": [
+    -0.2432,
+    1.126,
+    -0.1097
+   ],
+   "faces": 18163
+  },
+  {
+   "node": "n17",
+   "name": "R_arm_l4",
+   "part": "arm",
+   "parent": "n16",
+   "ex": [
+    -0.2047,
+    0.2521,
+    0.2834
+   ],
+   "c": [
+    -0.2396,
+    1.0715,
+    -0.0318
+   ],
+   "faces": 17537
+  },
+  {
+   "node": "n18",
+   "name": "R_arm_l5",
+   "part": "arm",
+   "parent": "n17",
+   "ex": [
+    -0.1859,
+    0.189,
+    0.4368
+   ],
+   "c": [
+    -0.2208,
+    1.0083,
+    0.1216
+   ],
+   "faces": 11805
+  },
+  {
+   "node": "n19",
+   "name": "R_arm_l6",
+   "part": "arm",
+   "parent": "n18",
+   "ex": [
+    -0.1905,
+    0.1471,
+    0.5296
+   ],
+   "c": [
+    -0.2254,
+    0.9664,
+    0.2143
+   ],
+   "faces": 15293
+  },
+  {
+   "node": "n20",
+   "name": "R_arm_l7",
+   "part": "arm",
+   "parent": "n19",
+   "ex": [
+    -0.1729,
+    0.155,
+    0.5867
+   ],
+   "c": [
+    -0.2079,
+    0.9743,
+    0.2715
+   ],
+   "faces": 20977
+  },
+  {
+   "node": "n21",
+   "name": "R_arm_l8",
+   "part": "arm",
+   "parent": "n20",
+   "ex": [
+    -0.1693,
+    0.1282,
+    0.6288
+   ],
+   "c": [
+    -0.2044,
+    0.9488,
+    0.3117
+   ],
+   "faces": 7224
+  },
+  {
+   "node": "n22",
+   "name": "L_hand_base",
+   "part": "hand",
+   "parent": "n13",
+   "ex": [
+    0.3034,
+    0.1065,
+    0.7045
+   ],
+   "c": [
+    0.2683,
+    0.9271,
+    0.3874
+   ],
+   "faces": 72235
+  },
+  {
+   "node": "n23",
+   "name": "L_th_l0",
+   "part": "hand",
+   "parent": "n22",
+   "ex": [
+    0.2667,
+    0.1502,
+    0.6835
+   ],
+   "c": [
+    0.2316,
+    0.9707,
+    0.3664
+   ],
+   "faces": 1590
+  },
+  {
+   "node": "n24",
+   "name": "L_th_l1",
+   "part": "hand",
+   "parent": "n23",
+   "ex": [
+    0.2666,
+    0.1622,
+    0.7321
+   ],
+   "c": [
+    0.2316,
+    0.9761,
+    0.388
+   ],
+   "faces": 11534
+  },
+  {
+   "node": "n25",
+   "name": "L_th_l2",
+   "part": "hand",
+   "parent": "n24",
+   "ex": [
+    0.2596,
+    0.1657,
+    0.7814
+   ],
+   "c": [
+    0.2258,
+    0.979,
+    0.4291
+   ],
+   "faces": 25152
+  },
+  {
+   "node": "n26",
+   "name": "L_ff_l1",
+   "part": "hand",
+   "parent": "n22",
+   "ex": [
+    0.2955,
+    0.1246,
+    0.756
+   ],
+   "c": [
+    0.2604,
+    0.9451,
+    0.4389
+   ],
+   "faces": 6886
+  },
+  {
+   "node": "n27",
+   "name": "L_ff_l2",
+   "part": "hand",
+   "parent": "n26",
+   "ex": [
+    0.2704,
+    0.1146,
+    0.798
+   ],
+   "c": [
+    0.2424,
+    0.938,
+    0.469
+   ],
+   "faces": 21364
+  },
+  {
+   "node": "n28",
+   "name": "L_mf_l1",
+   "part": "hand",
+   "parent": "n22",
+   "ex": [
+    0.2979,
+    0.1033,
+    0.7554
+   ],
+   "c": [
+    0.2628,
+    0.9239,
+    0.4383
+   ],
+   "faces": 6496
+  },
+  {
+   "node": "n29",
+   "name": "L_mf_l2",
+   "part": "hand",
+   "parent": "n28",
+   "ex": [
+    0.2736,
+    0.0935,
+    0.798
+   ],
+   "c": [
+    0.244,
+    0.9163,
+    0.4712
+   ],
+   "faces": 21364
+  },
+  {
+   "node": "n30",
+   "name": "L_rf_l1",
+   "part": "hand",
+   "parent": "n22",
+   "ex": [
+    0.2973,
+    0.0828,
+    0.7481
+   ],
+   "c": [
+    0.2626,
+    0.9049,
+    0.4282
+   ],
+   "faces": 6886
+  },
+  {
+   "node": "n31",
+   "name": "L_rf_l2",
+   "part": "hand",
+   "parent": "n30",
+   "ex": [
+    0.2698,
+    0.0703,
+    0.788
+   ],
+   "c": [
+    0.2428,
+    0.8959,
+    0.4568
+   ],
+   "faces": 21740
+  },
+  {
+   "node": "n32",
+   "name": "L_lf_l1",
+   "part": "hand",
+   "parent": "n22",
+   "ex": [
+    0.2945,
+    0.0662,
+    0.7347
+   ],
+   "c": [
+    0.2594,
+    0.8868,
+    0.4176
+   ],
+   "faces": 6528
+  },
+  {
+   "node": "n33",
+   "name": "L_lf_l2",
+   "part": "hand",
+   "parent": "n32",
+   "ex": [
+    0.2677,
+    0.0549,
+    0.7754
+   ],
+   "c": [
+    0.2448,
+    0.8806,
+    0.4398
+   ],
+   "faces": 18640
+  },
+  {
+   "node": "n34",
+   "name": "R_hand_base",
+   "part": "hand",
+   "parent": "n21",
+   "ex": [
+    -0.1653,
+    0.1068,
+    0.7456
+   ],
+   "c": [
+    -0.2004,
+    0.9273,
+    0.4284
+   ],
+   "faces": 70800
+  },
+  {
+   "node": "n35",
+   "name": "R_th_l0",
+   "part": "hand",
+   "parent": "n34",
+   "ex": [
+    -0.1363,
+    0.15,
+    0.7196
+   ],
+   "c": [
+    -0.1714,
+    0.9705,
+    0.4025
+   ],
+   "faces": 1590
+  },
+  {
+   "node": "n36",
+   "name": "R_th_l1",
+   "part": "hand",
+   "parent": "n35",
+   "ex": [
+    -0.1184,
+    0.1625,
+    0.7646
+   ],
+   "c": [
+    -0.1634,
+    0.9761,
+    0.4225
+   ],
+   "faces": 11534
+  },
+  {
+   "node": "n37",
+   "name": "R_th_l2",
+   "part": "hand",
+   "parent": "n36",
+   "ex": [
+    -0.1045,
+    0.1659,
+    0.8125
+   ],
+   "c": [
+    -0.1519,
+    0.979,
+    0.4623
+   ],
+   "faces": 25152
+  },
+  {
+   "node": "n38",
+   "name": "R_ff_l1",
+   "part": "hand",
+   "parent": "n34",
+   "ex": [
+    -0.1484,
+    0.1245,
+    0.7948
+   ],
+   "c": [
+    -0.1835,
+    0.945,
+    0.4777
+   ],
+   "faces": 6886
+  },
+  {
+   "node": "n39",
+   "name": "R_ff_l2",
+   "part": "hand",
+   "parent": "n38",
+   "ex": [
+    -0.1162,
+    0.1151,
+    0.8319
+   ],
+   "c": [
+    -0.1604,
+    0.9384,
+    0.5043
+   ],
+   "faces": 21364
+  },
+  {
+   "node": "n40",
+   "name": "R_mf_l1",
+   "part": "hand",
+   "parent": "n34",
+   "ex": [
+    -0.1508,
+    0.1034,
+    0.7947
+   ],
+   "c": [
+    -0.1859,
+    0.924,
+    0.4776
+   ],
+   "faces": 6496
+  },
+  {
+   "node": "n41",
+   "name": "R_mf_l2",
+   "part": "hand",
+   "parent": "n40",
+   "ex": [
+    -0.1195,
+    0.093,
+    0.8322
+   ],
+   "c": [
+    -0.1617,
+    0.9159,
+    0.5066
+   ],
+   "faces": 21364
+  },
+  {
+   "node": "n42",
+   "name": "R_rf_l1",
+   "part": "hand",
+   "parent": "n34",
+   "ex": [
+    -0.1515,
+    0.0828,
+    0.7872
+   ],
+   "c": [
+    -0.1874,
+    0.9048,
+    0.4675
+   ],
+   "faces": 6886
+  },
+  {
+   "node": "n43",
+   "name": "R_rf_l2",
+   "part": "hand",
+   "parent": "n42",
+   "ex": [
+    -0.1175,
+    0.0709,
+    0.8219
+   ],
+   "c": [
+    -0.163,
+    0.8963,
+    0.4925
+   ],
+   "faces": 21740
+  },
+  {
+   "node": "n44",
+   "name": "R_lf_l1",
+   "part": "hand",
+   "parent": "n34",
+   "ex": [
+    -0.151,
+    0.0663,
+    0.7737
+   ],
+   "c": [
+    -0.1861,
+    0.8869,
+    0.4566
+   ],
+   "faces": 6528
+  },
+  {
+   "node": "n45",
+   "name": "R_lf_l2",
+   "part": "hand",
+   "parent": "n44",
+   "ex": [
+    -0.1176,
+    0.0534,
+    0.8085
+   ],
+   "c": [
+    -0.1679,
+    0.8798,
+    0.4756
+   ],
+   "faces": 18640
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0",
+    "n1"
+   ],
+   "anchor": [
+    -0.0329,
+    0.0628,
+    -0.211
+   ],
+   "fields": [
+    "locomotion",
+    "runtime_h"
+   ]
+  },
+  {
+   "part": "torso",
+   "nodes": [
+    "n2"
+   ],
+   "anchor": [
+    -0.0338,
+    1.3022,
+    -0.3116
+   ],
+   "fields": [
+    "runtime_h",
+    "battery_swappable",
+    "compute"
+   ]
+  },
+  {
+   "part": "head",
+   "nodes": [
+    "n3",
+    "n4",
+    "n5"
+   ],
+   "anchor": [
+    -0.0374,
+    1.406,
+    -0.3472
+   ],
+   "fields": [
+    "compute"
+   ]
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15",
+    "n16",
+    "n17",
+    "n18",
+    "n19",
+    "n20",
+    "n21"
+   ],
+   "anchor": [
+    0.2175,
+    1.0715,
+    -0.0718
+   ],
+   "fields": [
+    "payload_kg",
+    "peak_joint_torque_nm",
+    "dof_total"
+   ]
+  },
+  {
+   "part": "hand",
+   "nodes": [
+    "n22",
+    "n23",
+    "n24",
+    "n25",
+    "n26",
+    "n27",
+    "n28",
+    "n29",
+    "n30",
+    "n31",
+    "n32",
+    "n33",
+    "n34",
+    "n35",
+    "n36",
+    "n37",
+    "n38",
+    "n39",
+    "n40",
+    "n41",
+    "n42",
+    "n43",
+    "n44",
+    "n45"
+   ],
+   "anchor": [
+    0.2258,
+    0.979,
+    0.4291
+   ],
+   "fields": [
+    "dof_hand",
+    "payload_kg"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "dexmate-ai/dexmate-urdf / vega_1u",
+ "source_url": "https://github.com/dexmate-ai/dexmate-urdf/tree/ffcc62500fea/robots/humanoid/vega_1u",
+ "license": "Apache-2.0: Copyright 2025 Dexmate Inc.",
+ "provenance": {
+  "repository": "https://github.com/dexmate-ai/dexmate-urdf",
+  "commit": "ffcc62500fea1e2e7600411b4ec9f3b420bb780a",
+  "file": "robots/humanoid/vega_1u/vega_1u_f5d6.urdf",
+  "format": "urdf",
+  "author": "Dexmate Inc.",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T08:29:29Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: darkest neutral finishes lifted to display grey 0.24 for contrast",
+   "motion: 41 joints are excluded from animation by the package motion filter, which animates only the joints it matches (Lift, torso_flip, head_j1, head_j2, head_j3, L_arm_j1, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Copyright 2025 Dexmate Inc."
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Upper body shown on its adjustable wheeled stand, with the optional wrist sensors and F5D6 hands. The hands have dark fingers and different joint covers from the white hands in the photo. The stand is not a powered mobile base. Its adjustments and the accessory fingers are outside the 17 head and arm axes. Static view. Dark finishes are lightened; camera lenses, logos, leads and controls are simplified. No external power cable or stand remote. The listed unit weight excludes the stand.",
+   "zh": "展示安装于带轮可调支架上的上半身，配有可选腕部传感器和 F5D6 手。与照片中的白色手相比，此配置采用深色手指，关节外壳也有所不同。支架不是动力移动底盘，支架调节和选配手指不计入头部及双臂的 17 个自由度。静态展示，深色表面已提亮，镜头、标识、线缆及控制件有所简化，不含外接电源线和支架遥控器。标称主机重量不含支架。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Hands",
+   "kind": "c",
+   "note": "The white finger covers in the listing photograph are absent from the F5D6 option. The two F5D6 bases and all ten dark digits come from vega_1u_f5d6.urdf."
+  },
+  {
+   "part": "Camera",
+   "kind": "c",
+   "note": "The head has a dark visor without detailed stereo lens surfaces."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "46 nodes in GLB, 46 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "5 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1138 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: darkest neutral finishes lifted to display grey 0.24 for contrast; motion: 41 joints are excluded from animation by the package motion filter, which animates only the joints it matches (Lift, torso_flip, head_j1, head_j2, head_j3, L_arm_j1, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.509 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

@@ -3499,6 +3499,85 @@ CATALOG.extend([
 ])
 
 
+CATALOG.append(dict(
+    gri='dexmate-vega-1-u', cat='humanoid', variant='Vega 1 U – stand, wrist sensors and F5D6 hands',
+    src='git:https://github.com/dexmate-ai/dexmate-urdf@ffcc62500fea1e2e7600411b4ec9f3b420bb780a:'
+        'robots/humanoid/vega_1u/vega_1u_f5d6.urdf',
+    author='Dexmate Inc.', origin='maker', license='Apache-2.0', license_file='LICENSE',
+    declared_license=dict(spdx='Apache-2.0', holder='2025 Dexmate Inc.', where=[
+        'https://github.com/dexmate-ai/dexmate-urdf/blob/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/LICENSE: '
+        '"Copyright 2025 Dexmate Inc." and "Licensed under the Apache License, Version 2.0".']),
+    opts=dict(motion=r'(?!)', yaw_deg=-85, neutral_floor=.24,
+              cfg={'Lift': .13, 'L_arm_j1': 1.18, 'R_arm_j1': -1.18, 'L_arm_j4': -.92, 'R_arm_j4': -.92},
+              parts={r'^(base|lift)_link$': 'base', r'^torso_flip_': 'torso', r'^head_': 'head',
+                     r'^[LR]_arm_': 'arm', r'^[LR]_(hand|th|[fmrl]f)_': 'hand'}),
+    ref_images=[dict(
+        url='https://cdn.sanity.io/images/b8xzly2c/production/f047e3620201bd2325ae6a7f4acdce1dd0b07f73-941x941.png?auto=format&fit=max&w=3840&q=75',
+        page='https://www.dexmate.ai/product/vega-1-u', note='Vega 1 U, frontal photograph on the stand with five-finger hands.'),
+        dict(page='https://www.dexmate.ai/product/vega-1-u',
+             pdf='https://cdn.sanity.io/files/b8xzly2c/production/2f1ad2008f5ad390e6b3bbab080f6166ff33366a.pdf',
+             pdf_page=0, pdf_full_page=True, note='Vega 1 U specifications: upper body, stand, mounting and compatible tools.')],
+    claims=[
+        'Dexmate’s own Apache-licensed URDF collection explicitly lists vega_1u_f5d6.urdf as the upper body '
+        'with F5D6 hands. This is not the full Vega or the 1 Pro. The _no_ft versions are separate.',
+        '48 visuals on 46 visible links (two visuals per hand base). 7 joints per arm and 3 head joints = 17. '
+        'Lift and torso_flip describe stand '
+        'adjustments; the two accessory hands have their own joints. No extra torso or mobile base drives. '
+        'Native metres. Stand footprint 601 × 778 mm, camera top 1509 mm above the floor in this pose. '
+        'The URDF masses include hardware and simulation parameters and do not measure the bare unit.',
+    ],
+    photo_resolution=[
+        dict(part='Hands', kind='c', note='The white finger covers in the listing photograph are absent from '
+             'the F5D6 option. The two F5D6 bases and all ten dark digits come from vega_1u_f5d6.urdf.'),
+        dict(part='Camera', kind='c', note='The head has a dark visor without detailed stereo lens surfaces.'),
+    ],
+    limits=[dict(
+        en='Upper body shown on its adjustable wheeled stand, with the optional wrist sensors and F5D6 hands. '
+           'The hands have dark fingers and different joint covers from the white hands in the photo. '
+           'The stand is not a powered mobile base. Its adjustments and the accessory fingers are outside '
+           'the 17 head and arm axes. Static view. Dark finishes are lightened; camera lenses, logos, '
+           'leads and controls are simplified. No external power cable or stand remote. The listed unit weight excludes the stand.',
+        zh='展示安装于带轮可调支架上的上半身，配有可选腕部传感器和 F5D6 手。与照片中的白色手相比，'
+           '此配置采用深色手指，关节外壳也有所不同。支架不是动力移动底盘，'
+           '支架调节和选配手指不计入头部及双臂的 17 个自由度。静态展示，深色表面已提亮，镜头、标识、'
+           '线缆及控制件有所简化，不含外接电源线和支架遥控器。标称主机重量不含支架。')],
+))
+
+CATALOG.append(dict(
+    gri='carnegie-mellon-university-leap-hand', cat='dexterous-hand', variant='LEAP Hand – original four-digit design',
+    src='git:https://github.com/leap-hand/LEAP_Hand_Sim@150bc3d4b61fd6619193ba5a8ef209f3609ced89:assets/leap_hand/robot.urdf',
+    author='LEAP Hand team / Ananye Agarwal', origin='lab', license='MIT', license_file='LICENSE.txt',
+    opts=dict(motion=r'(?!)', upright=True, yaw_deg=-65, colour=[.45, .46, .49, 1],
+              parts={r'^palm': 'palm', r'^(thumb|pip_4)': 'thumb', r'^(mcp_joint|pip|dip|fingertip)': 'fingers'}),
+    ref_images=[dict(page='https://v1.leaphand.com/', pdf='https://arxiv.org/pdf/2309.06440',
+                     pdf_page=0, pdf_full_page=True, note='CMU project paper, Figure 1(a): the original LEAP Hand, three fingers and a thumb.'),
+                dict(page='https://v1.leaphand.com/assembly', url='https://v1.leaphand.com/static/assm_img/Thumb_7.jpg',
+                     note='Thumb assembly only. The white pad attaches to the distal servo.'),
+                dict(page='https://v1.leaphand.com/assembly', url='https://v1.leaphand.com/static/assm_img/PIP_6.jpg',
+                     note='Single finger assembly, with the tip, servo blocks and spacers.')],
+    claims=[
+        'The original LEAP Hand project links LEAP_Hand_Sim and the CMU paper at https://v1.leaphand.com/. '
+        'The assembly table assigns Dynamixel IDs 0–3, 4–7 and 8–11 to the three fingers, 12–15 to the thumb. '
+        'The URDF matches those four branches and labels, including pip_4 as the first thumb link.',
+        'Neutral native pose, 17 visible links including the palm. Adjacent finger pivots are 45.45 mm apart. '
+        'Simulation inertias sum to 746 g, not the physical 595 g quoted by the project. No dynamics shown.',
+    ],
+    photo_resolution=[
+        dict(part='Connector', kind='c', note='The simulation does not show separate exposed connector contacts.'),
+        dict(part='Port', kind='c', note='Fine details of the cable sockets are absent.'),
+        dict(part='Bracket', kind='c', note='The servo brackets are simplified in the project STL files.'),
+        dict(part='Fastener', kind='c', note='The simulation omits some individual screws and thread detail.'),
+    ],
+    limits=[dict(
+        en='Original research hand with three fingers and a thumb, shown open without an arm, test mount '
+           'or external wiring. The simulation simplifies screws, connector contacts, cable ports, brackets and fingertip pads. '
+           'A single grey finish replaces the simulation colours, including on the light tips. '
+           'This static view does not model weight or grasp strength.',
+        zh='初代科研手，三根手指和拇指张开，不含机械臂、试验支架和外部布线。仿真文件简化了螺钉、'
+           '接插件触点、接线口、支架和指垫。采用统一灰色代替仿真配色，浅色指尖也以灰色显示。静态展示不模拟重量或抓握力。')],
+))
+
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

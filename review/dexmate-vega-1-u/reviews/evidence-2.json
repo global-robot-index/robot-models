@@ -1,0 +1,136 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "e1f6060c98f2",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2fa0f05affeaVI0XbhhGvmdhI",
+ "started": "2027-01-01T08:30:20Z",
+ "seconds": 35,
+ "tools_used": [
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/dexmate-ai/dexmate-urdf/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/robots/humanoid/vega_1u/vega_1u_f5d6.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.dexmate.ai/product/vega-1-u",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/dexmate-ai/dexmate-urdf/blob/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/dexmate-ai/dexmate-urdf/blob/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/README.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/dexmate-ai/dexmate-urdf/tree/ffcc62500fea/robots/humanoid/vega_1u",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/dexmate-ai/dexmate-urdf/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/dexmate-ai/dexmate-urdf/git/trees/ffcc62500fea1e2e7600411b4ec9f3b420bb780a?recursive=1",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "Dexmate’s pinned README identifies vega_1u as the upper-body model and distinguishes it from the full-body Vega 1 and 1 Pro. The manufacturer identifies Vega 1 U as an upper-body bimanual manipulator with two 7-DoF arms; the source URDF matches that configuration."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The pinned README identifies the F5D6 end-effector variant and distinguishes the separate no-FT variants. The URDF contains the stand links and F5D6 hand meshes; the label identifies the stand, wrist sensors and hands."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository describes its robot models and visual meshes under Apache-2.0. The referenced stand, shared robot and F5D6 meshes are in that repository; its tree shows no separate mesh licence or exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form; section 4 imposes notice and licence conditions. package-LICENSE.txt includes the licence and Dexmate copyright notice. Preserve applicable notices and identify modified files as required."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The measured assembled height is 1.509 m, but the maker’s product page and supplied spec-sheet image give no comparable height or footprint; reach depends on mounting. The claimed 601 × 778 mm footprint could not be independently verified."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The maker specifies 17 DoF: 7 per arm and 3 in the head. The URDF has those joints plus stand adjustments and accessory-hand joints, including mimic joints. The reported zero animated joints is consistent with the visitor-facing 'Static view' disclosure and is not a claim of zero physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The URDF supports the depicted stand, head, arms and F5D6 hands. The visitor text distinguishes stand adjustments and hands from the 17 robot axes, says the stand is not a powered mobile base, and describes explode as visual link separation rather than disassembly."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "refs/03-maker.jpg",
+   "https://github.com/dexmate-ai/dexmate-urdf/tree/ffcc62500fea/robots/humanoid/vega_1u",
+   "https://github.com/dexmate-ai/dexmate-urdf/blob/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/README.md",
+   "https://github.com/dexmate-ai/dexmate-urdf/blob/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/LICENSE",
+   "https://raw.githubusercontent.com/dexmate-ai/dexmate-urdf/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/LICENSE",
+   "https://raw.githubusercontent.com/dexmate-ai/dexmate-urdf/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/robots/humanoid/vega_1u/vega_1u_f5d6.urdf",
+   "https://api.github.com/repos/dexmate-ai/dexmate-urdf/git/trees/ffcc62500fea1e2e7600411b4ec9f3b420bb780a?recursive=1",
+   "https://www.dexmate.ai/product/vega-1-u"
+  ],
+  "summary": "The maker’s source and licence support the identified static Vega 1 U variant, although its measured dimensions lack a comparable published specification."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"Dexmate’s pinned README identifies vega_1u as the upper-body model and distinguishes it from the full-body Vega 1 and 1 Pro. The manufacturer identifies Vega 1 U as an upper-body bimanual manipulator with two 7-DoF arms; the source URDF matches that configuration.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The pinned README identifies the F5D6 end-effector variant and distinguishes the separate no-FT variants. The URDF contains the stand links and F5D6 hand meshes; the label identifies the stand, wrist sensors and hands.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository describes its robot models and visual meshes under Apache-2.0. The referenced stand, shared robot and F5D6 meshes are in that repository; its tree shows no separate mesh licence or exclusion.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"Apache-2.0 section 2 permits public display, derivatives and distribution in source or object form; section 4 imposes notice and licence conditions. package-LICENSE.txt includes the licence and Dexmate copyright notice. Preserve applicable notices and identify modified files as required.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The measured assembled height is 1.509 m, but the maker’s product page and supplied spec-sheet image give no comparable height or footprint; reach depends on mounting. The claimed 601 × 778 mm footprint could not be independently verified.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The maker specifies 17 DoF: 7 per arm and 3 in the head. The URDF has those joints plus stand adjustments and accessory-hand joints, including mimic joints. The reported zero animated joints is consistent with the visitor-facing 'Static view' disclosure and is not a claim of zero physical DoF.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The URDF supports the depicted stand, head, arms and F5D6 hands. The visitor text distinguishes stand adjustments and hands from the 17 robot axes, says the stand is not a powered mobile base, and describes explode as visual link separation rather than disassembly.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"package-LICENSE.txt\",\"refs/03-maker.jpg\",\"https://github.com/dexmate-ai/dexmate-urdf/tree/ffcc62500fea/robots/humanoid/vega_1u\",\"https://github.com/dexmate-ai/dexmate-urdf/blob/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/README.md\",\"https://github.com/dexmate-ai/dexmate-urdf/blob/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/LICENSE\",\"https://raw.githubusercontent.com/dexmate-ai/dexmate-urdf/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/LICENSE\",\"https://raw.githubusercontent.com/dexmate-ai/dexmate-urdf/ffcc62500fea1e2e7600411b4ec9f3b420bb780a/robots/humanoid/vega_1u/vega_1u_f5d6.urdf\",\"https://api.github.com/repos/dexmate-ai/dexmate-urdf/git/trees/ffcc62500fea1e2e7600411b4ec9f3b420bb780a?recursive=1\",\"https://www.dexmate.ai/product/vega-1-u\"],\"summary\":\"The maker’s source and licence support the identified static Vega 1 U variant, although its measured dimensions lack a comparable published specification.\"}",
+ "sandbox": true,
+ "listing_sha": "87f3543642f4",
+ "evidence_basis": "afdd68a434a2"
+}
