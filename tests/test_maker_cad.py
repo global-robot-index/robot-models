@@ -39,6 +39,36 @@ def test_size_within_three_percent():
     assert not ok and '9.1' in why
 
 
+def test_actuator_diameter_uses_all_lugs_and_the_dimensioned_end_faces():
+    import numpy as np
+
+    def ring(radius, depth, angles):
+        return np.column_stack((radius * np.cos(angles), radius * np.sin(angles), np.full(len(angles), -depth)))
+
+    rim = ring(26, 0, np.arange(96) * (2 * np.pi / 96))
+    ears = (np.arange(8) + .5) * np.pi / 4
+    front, back = ring(44, 1.5, ears), ring(44, 34.5, ears)
+    cover = ring(34, 50.5, np.arange(32) * np.pi / 16)
+    dims = dict(pilot_diameter_mm=52, projection_mm=1.5, case_mm=33, overall_mm=50.5, length_from='flange')
+    spec = dict(measure='box', spec='dimensions_mm', text='88 × 88 × 49 mm', how='drawing',
+                sha256='a' * 64, lugged_actuator=dims)
+
+    def check(*parts, sha=spec['sha256'], live=spec['text']):
+        m = {'slug': 'motor', 'access': {'sha256': sha}}
+        return mc.size_check(m, spec, verts=(np.vstack(parts) + (2, 12, 8)) / 1000, live_text=lambda *_: live)[0]
+
+    full = rim, front, back, cover
+    assert check(*full)
+    assert not check(*full, sha='b' * 64)
+    assert not check(*full, live=None)
+    assert not check(rim, front[:-1], back, cover)
+    assert not check(rim, front, back - [0, 0, 1], cover)
+    assert not check(rim, front, back, cover, ring(44, 10, np.arange(8) * np.pi / 4))
+    assert not check(rim, front, back, cover - [0, 0, .6])
+    dims['length_from'] = 'pilot'
+    assert not check(*full)
+
+
 def test_size_needs_a_figure_and_matches_live_database():
     m = {'slug': 'x', 'size_m': [0.5, 0.5, 1.0]}
     assert not mc.size_check(m, None)[0]

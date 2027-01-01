@@ -264,6 +264,65 @@ def _round_mount(verts, end: str, box) -> tuple[bool, str]:
                 f"(limit {TOLERANCE * 100:g} % or 1 mm)")
 
 
+def _lugged_actuator(m, spec, verts, text):
+    """Eight mounting ears define a swept diameter, not two axis-aligned widths.
+
+    Use the output pilot as the datum. Check both ends of every ear, the
+    intervening recesses, pilot diameter, case depth and overall length against
+    the drawing as well as the live nominal dimensions. All inputs are in mm.
+    """
+    import numpy as np
+    d = spec['lugged_actuator']
+    sha = (m.get('access') or {}).get('sha256')
+    if not sha or sha != spec.get('sha256') or not spec.get('how') or not text or text != spec.get('text'):
+        return False, 'need matching STEP, drawing and live actuator dimensions'
+    nominal = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', text)]
+    if len(nominal) != 3 or nominal[0] != nominal[1] or min(nominal) <= 0:
+        return False, 'expected diameter × diameter × length'
+    dims = [d.get(k) for k in ('pilot_diameter_mm', 'projection_mm', 'case_mm', 'overall_mm')]
+    if not all(isinstance(x, (float, int)) and np.isfinite(x) and x > 0 for x in dims):
+        return False, 'incomplete actuator drawing dimensions'
+    pilot, lip, case, length = dims
+    v = np.asarray(verts, dtype=float) * 1000
+    if v.ndim != 2 or v.shape[1] != 3 or not v.size or not np.isfinite(v).all():
+        return False, 'missing actuator surface'
+    # Output points toward +Z in the viewer. The centre of the bounding box is
+    # not a reliable axis: a cable exit can project farther on one side.
+    z = v[:, 2].max() - v[:, 2]
+    xy = v[:, :2]
+    face = xy[z < .035]
+    centre = (face.min(0) + face.max(0)) / 2
+    x, y = (xy - centre).T
+    r = np.hypot(x, y)
+    angle = np.arctan2(y, x)
+    rim = (z < .035) & (np.abs(r - pilot / 2) <= .1)
+    if (not np.histogram(angle[rim], bins=24, range=(-np.pi, np.pi))[0].all()
+            or r[z < .035].max() > pilot / 2 + .1):
+        return False, 'incomplete circular output pilot or wrong diameter'
+    radius = nominal[0] / 2
+    # The nominal length can start on the flange or at the end of the pilot.
+    # Use only the dimension line specified by the drawing, never best fit.
+    if d.get('length_from') not in ('flange', 'pilot') or length <= case + lip:
+        return False, 'need the axial datum from the drawing'
+    axial = z.max() - lip if d['length_from'] == 'flange' else z.max()
+    if abs(z.max() - length) > .15 or abs(axial - nominal[2]) > max(1, TOLERANCE * nominal[2]):
+        return False, 'axial length differs from drawing or live figure'
+    if abs(r.max() - radius) > .15:
+        return False, 'outside lug radius differs from live figure'
+    for i in range(8):
+        phase = (angle - i * np.pi / 4) % (2 * np.pi)
+        ear = np.abs(phase - np.pi / 8) < np.deg2rad(3)
+        if r[ear].max(initial=0) < radius - .15:
+            return False, 'missing lug at the rated diameter'
+        for depth in (lip, lip + case):
+            if not (ear & (abs(z - depth) < .07) & (r >= radius - .45)).any():
+                return False, 'lug ends do not match the housing and pilot projection'
+        if r[np.minimum(phase, 2 * np.pi - phase) < np.deg2rad(1)].max(initial=0) >= radius - .15:
+            return False, 'no recess between mounting lugs'
+    return True, (f'eight-lug envelope Ø{2*r.max():.2f}, pilot Ø{pilot:g} projects {lip:g}, '
+                  f"case {case:g}, {axial:.2f} from {d['length_from']}, overall {z.max():.2f} mm; maker nominal {text}")
+
+
 def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None, live_text=db_text, points=None,
                workspace=None) -> tuple[bool, str]:
     """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
@@ -275,6 +334,8 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
         if now is not None and now != spec['text']:
             return False, f"catalog size '{spec['text']}' differs from the live {spec['spec']} '{now}'"
     if spec.get('measure') == 'box':
+        if 'lugged_actuator' in spec:
+            return _lugged_actuator(m, spec, verts, now if spec.get('text') else None)
         if 'rectangular_shank' in spec:
             # Dimensioned length includes jaws. The drawing gives the housing
             # cross-section away from the end-mounted strain relief and jaws.
