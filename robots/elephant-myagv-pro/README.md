@@ -1,7 +1,7 @@
 # Elephant Robotics myAGV Pro 3D model
 
 **Model shown:** myAGV Pro – Mecanum wheels and top LiDAR  
-Specs, photos and sources: [Elephant Robotics myAGV Pro on Global Robot Index](https://globalrobotindex.com/en/robots/elephant-myagv-pro).  
+Interactive 3D, specs and sources: [Elephant Robotics myAGV Pro on Global Robot Index](https://globalrobotindex.com/en/robots/elephant-myagv-pro#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/elephant-myagv-pro) · [all Elephant Robotics robots](https://globalrobotindex.com/en/companies/elephant-robotics) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -30,7 +30,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =elephant-myagv-pro`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/elephant-myagv-pro--9567701a7bf7.glb) (version `9567701a7bf7`), or rebuild it with `python -m gri_models.build =elephant-myagv-pro`.
 - Size: 0.258 m tall, 220000 triangles, 1115 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/elephant-myagv-pro/`](../../review/elephant-myagv-pro/).

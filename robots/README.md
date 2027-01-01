@@ -1,6 +1,6 @@
 # Robot 3D models
 
-339 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+340 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -83,6 +83,7 @@
 | [Doosan Robotics M1013](doosan-robotics-m1013/) | M1013 | [DoosanRobotics/doosan-robot2](https://github.com/DoosanRobotics/doosan-robot2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/doosan-robotics-m1013#model3d) |
 | [Doosan Robotics M1509](doosan-robotics-m1509/) | M1509 | [DoosanRobotics/doosan-robot2](https://github.com/DoosanRobotics/doosan-robot2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/doosan-robotics-m1509#model3d) |
 | [Doosan Robotics P3020](doosan-robotics-p3020/) | P3020 | [DoosanRobotics/doosan-robot2](https://github.com/DoosanRobotics/doosan-robot2) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/doosan-robotics-p3020#model3d) |
+| [Elephant Robotics myAGV Pro](elephant-myagv-pro/) | myAGV Pro – Mecanum wheels and top LiDAR | [elephantrobotics/agv_pro_ros2](https://github.com/elephantrobotics/agv_pro_ros2) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/elephant-myagv-pro#model3d) |
 | [Elephant Robotics myCobot 280 UNO](elephant-mycobot-280-uno/) | myCobot 280 UNO R4 – Arduino ROS 2 model on its mounting plate | [elephantrobotics/mycobot_ros2](https://github.com/elephantrobotics/mycobot_ros2) | BSD-2-Clause | [3D view](https://globalrobotindex.com/en/robots/elephant-mycobot-280-uno#model3d) |
 | [Elephant Robotics myCobot 320 M5](elephant-robotics-mycobot-320-m5/) | myCobot 320 M5 — maker 2022 bare six-axis arm | [elephantrobotics/mycobot_ros](https://github.com/elephantrobotics/mycobot_ros) | BSD-2-Clause | [3D view](https://globalrobotindex.com/en/robots/elephant-robotics-mycobot-320-m5#model3d) |
 | [Elephant Robotics myCobot 320 PI](elephant-robotics-mycobot-320-pi/) | myCobot 320 PI — maker 2022 bare six-axis arm | [elephantrobotics/mycobot_ros](https://github.com/elephantrobotics/mycobot_ros) | BSD-2-Clause | [3D view](https://globalrobotindex.com/en/robots/elephant-robotics-mycobot-320-pi#model3d) |
