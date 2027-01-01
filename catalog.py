@@ -3815,6 +3815,81 @@ CATALOG.append(dict(
            '外覆件不代表具备触觉感知能力。此静态视图不展示握力、动作或负载能力。')],
 ))
 
+CATALOG.append(dict(
+    gri='pal-robotics-tiago-pro', cat='mobile-manipulator',
+    variant='TIAGo Pro – dual arms with PAL Pro grippers, omnidirectional base',
+    src='git:https://github.com/pal-robotics/tiago_pro_robot@9a1fb8e48e7da22fe932c2dc1f8fc2528571c094:tiago_pro_description/robots/tiago_pro.urdf.xacro',
+    author='PAL Robotics', origin='maker', license='Apache-2.0', license_file='LICENSE',
+    opts=dict(packages={
+        **PAL_UTILS, 'pal_sea_arm_description': PAL_SEA + 'pal_sea_arm_description',
+        'tiago_pro_head_description': 'git:https://github.com/pal-robotics/tiago_pro_head_robot@fe6c976eb7a5ece1b449ca2afb268f9bfcb48e11:tiago_pro_head_description',
+        'omni_base_description': 'git:https://github.com/pal-robotics/omni_base_robot@b52da1405031e39b99c2df6fb5f68c7b6b33a6ed:omni_base_description',
+        'pal_pro_gripper_description': 'git:https://github.com/pal-robotics/pal_pro_gripper@5c27e306a582090e45238fe22e7a479b0daade77:pal_pro_gripper_description',
+        'realsense2_description': 'git:https://github.com/realsenseai/realsense-ros@960306819f45006ca3f903aa046bed32c509679a:realsense2_description'},
+        xacro_args=dict(camera_model='realsense-d435'), include_macro_notices=['realsense2_description'],
+        omit_material_include='$(find pal_urdf_utils)/urdf/materials.urdf.xacro',
+        motion=r'(?!)', yaw_deg=-55, colour=[.74, .76, .77, 1],
+        part_colours={r'^arm_|^gripper_': [.34, .35, .38, 1], r'^wheel_|^suspension_|^base_.*laser': [.28, .29, .31, 1],
+                      r'^head_screen|^head_front_camera': [.25, .27, .30, 1], r'^torso_fixed_column': [.41, .42, .45, 1]},
+        cfg=dict(torso_lift_joint=.195, gripper_left_finger_joint=.07, gripper_right_finger_joint=.07,
+                 arm_left_1_joint=.36, arm_left_2_joint=-1.45, arm_left_3_joint=.2, arm_left_4_joint=-1.68,
+                 arm_right_1_joint=-.36, arm_right_2_joint=-1.45, arm_right_3_joint=-.2, arm_right_4_joint=-1.68),
+        parts={r'^wheel_|^suspension_': 'wheel', r'^base_.*laser': 'sensor', r'^base_': 'base',
+               r'^torso_': 'torso', r'^arm_': 'arm', r'^gripper_': 'gripper', r'^head_': 'head'}),
+    ref_images=[
+        dict(page='https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html',
+             url='https://docs.pal-robotics.com/edge/_images/tiagopro-profiles.png',
+             note='PAL hardware overview: side profile of TIAGo Pro, two PAL Pro grippers and mecanum base.'),
+        dict(page='https://pal-robotics.com/robot/tiago-pro/',
+             url='https://pal-robotics.com/wp-content/uploads/2025/01/TechSpecs_TIAGoPro-ENG-scaled.webp',
+             note='Physical platform, 120–155 cm tall, 50 × 72 cm footprint and 23 DoF including grippers.'),
+        dict(page='https://tiago-pro-documentation.pal-robotics.com/tiago_pro/arms.html',
+             url='https://tiago-pro-documentation.pal-robotics.com/figures/tiago_pro/tiago_pro_arms.png',
+             note='Seven axes per arm, side and top views of spherical-wrist arm.')],
+    claims=[
+        'TIAGo Pro Xacro with two tiago-pro arms and PAL Pro grippers. No teleoperation arms. '
+        'The 23 axes count 14 arm joints, two independent gripper commands, two neck joints, one torso lift and four wheels. '
+        'The gripper bases use base_link_tc.stl. They contact the seventh links at both wrists in this pose.',
+        'Measured 716.29 × 497.21 mm base versus 72 × 50 cm. Height 1193.4 mm lowered, 1543.4 mm raised by the '
+        '350 mm torso slide. Displayed with 195 mm extension. '
+        'J1 to the tool frame in the neutral pose measures 918.58 mm. PAL quotes 92 cm vertical reach for the robot '
+        'on https://pal-robotics.com/robot/tiago-pro/ and 96 cm arm reach in its hardware overview. Neither is inferred '
+        'from this bent pose. ROS inertia entries total 62.45 kg; not equivalent to a published product weight.',
+        'The Head table at https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html specifies '
+        'Intel RealSense D435. Select the matching native camera_model:=realsense-d435 option. Its PAL cover '
+        'mesh and the camera box from the Apache-2.0 RealSense ROS macro are retained. '
+        'No camera CAD file is imported. The PAL utilities supply generic scanner visuals.',
+        'The separate materials.urdf.xacro palette has a noncommercial notice; the importer excludes that '
+        'include before expansion and applies independent greys. No force-torque plugins enabled. All 53 unique '
+        'included files in this expansion were checked separately. No link or joint definition changed. '
+        'The projecting rear tray is a connected 240 × 300 × 6 mm shell in the native torso_lift_link.stl. '
+        'The review packet contains xacro-audit.txt (input files, pins, licence checks and tray bounds), '
+        'entry-without-palette.xacro (top-level source after excluding the palette), expanded-robot.urdf, '
+        'torso-source.png (projections before conversion) and torso-source.stl (unaltered native Git blob '
+        '21821521551556c6205e2c35bb73483413a1cb21, tiago_pro_description/meshes/torso/torso_lift_link.stl).'],
+    photo_resolution=[
+        dict(part='Camera', kind='c', note='The source represents the camera with a box, with no individual lenses.'),
+        dict(part='Display', kind='c', note='The simulated head has a plain screen, without animated eyes.'),
+        dict(part='Head and face', kind='c', note='The head has a plain screen, no face graphics, and a camera box without individual lens detail.'),
+        dict(part='Wheel', kind='c', note='The wheel assemblies use surface meshes without individual roller motion.'),
+        dict(part='Torso', kind='c', note='The lift column is smooth; the concertina cover and separate controls are simplified.'),
+        dict(part='Body covers', kind='c', note='Chest, shoulder and lift cover seams are simplified in the PAL visual meshes.'),
+        dict(part='Chest and shoulder covers', kind='c', note='PAL supplies continuous outer shells with fewer seams than the physical panels.'),
+        dict(part='Connectors and ports', kind='c', note='The base has simplified connector shapes and lacks the two-tone panel finish.'),
+        dict(part='Tray', kind='c', note='The platform behind the shoulders is the notebook tray in the PAL torso mesh.'),
+        dict(part='Lift', kind='c', note='The ROS model represents the extensible bellows as a plain column.'),
+        dict(part='Gripper', kind='c', note='The PAL Pro grippers have simplified mounts, joint hardware and fingertip surfaces.'),
+        dict(part='Scanner', kind='c', note='Generic scanner shapes do not depict specific sensor internals or functions.')],
+    limits=[dict(
+        en='Static PAL ROS model in illustrative greys, torso raised 195 mm and arms bent. The rear tray is included. '
+           'The screen is blank. The D435 camera, scanners, chest and shoulder covers, lift bellows, gripper mounts, ports, '
+           'rollers and fasteners are simplified. '
+           'The model’s inertial values differ from the product’s weight. This view does not indicate working reach, '
+           'clearance, payload or sensing performance.',
+        zh='PAL 的 ROS 静态模型，以灰色示意，躯干升高 195 毫米，双臂弯曲，含后置托盘。屏幕未显示图像。D435 相机、扫描仪、胸部及肩部外壳、'
+           '升降波纹罩、夹爪安装座、接口、滚轮和紧固件有所简化。仿真惯性参数与产品重量不同。此图不表示工作范围、净空、负载或感知性能。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

@@ -1,0 +1,1329 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "pal-robotics-tiago-pro",
+ "robot": "pal-robotics-tiago-pro",
+ "asset": false,
+ "options": [],
+ "category": "mobile-manipulator",
+ "variant": "TIAGo Pro – dual arms with PAL Pro grippers, omnidirectional base",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 54,
+  "faces": 220000,
+  "bytes": 1238640
+ },
+ "height_m": 1.39,
+ "size_m": [
+  1.048,
+  1.138,
+  1.39
+ ],
+ "faces": 220000,
+ "bytes": 1238640,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_rear_laser_link",
+   "part": "sensor",
+   "parent": "n2",
+   "ex": [
+    -0.0034,
+    0.0633,
+    -0.2418
+   ],
+   "c": [
+    -0.1555,
+    0.2535,
+    -0.4764
+   ],
+   "faces": 2000
+  },
+  {
+   "node": "n1",
+   "name": "base_front_laser_link",
+   "part": "sensor",
+   "parent": "n2",
+   "ex": [
+    0.0193,
+    0.0577,
+    0.2425
+   ],
+   "c": [
+    -0.1258,
+    0.2535,
+    0.1366
+   ],
+   "faces": 2000
+  },
+  {
+   "node": "n2",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.1514,
+    0.1771,
+    -0.1846
+   ],
+   "faces": 12866
+  },
+  {
+   "node": "n3",
+   "name": "base_dock_link",
+   "part": "base",
+   "parent": "n2",
+   "ex": [
+    0.1427,
+    -0.0282,
+    0.2033
+   ],
+   "c": [
+    0.0598,
+    0.1353,
+    0.1164
+   ],
+   "faces": 1460
+  },
+  {
+   "node": "n4",
+   "name": "base_antenna_right_link",
+   "part": "base",
+   "parent": "n2",
+   "ex": [
+    -0.2034,
+    0.132,
+    -0.0516
+   ],
+   "c": [
+    -0.3548,
+    0.3091,
+    -0.2361
+   ],
+   "faces": 1500
+  },
+  {
+   "node": "n5",
+   "name": "base_antenna_left_link",
+   "part": "base",
+   "parent": "n2",
+   "ex": [
+    0.0218,
+    0.132,
+    -0.2093
+   ],
+   "c": [
+    -0.1296,
+    0.3091,
+    -0.3938
+   ],
+   "faces": 1500
+  },
+  {
+   "node": "n6",
+   "name": "suspension_front_right_link",
+   "part": "wheel",
+   "parent": "n2",
+   "ex": [
+    0.0126,
+    -0.0886,
+    0.2334
+   ],
+   "c": [
+    -0.135,
+    0.0616,
+    0.1195
+   ],
+   "faces": 1058
+  },
+  {
+   "node": "n7",
+   "name": "wheel_front_right_link",
+   "part": "wheel",
+   "parent": "n6",
+   "ex": [
+    -0.0339,
+    -0.0745,
+    0.2711
+   ],
+   "c": [
+    -0.1815,
+    0.0757,
+    0.1572
+   ],
+   "faces": 7197
+  },
+  {
+   "node": "n8",
+   "name": "suspension_front_left_link",
+   "part": "wheel",
+   "parent": "n2",
+   "ex": [
+    0.2153,
+    -0.0885,
+    0.0912
+   ],
+   "c": [
+    0.1293,
+    0.0616,
+    -0.0656
+   ],
+   "faces": 1058
+  },
+  {
+   "node": "n9",
+   "name": "wheel_front_left_link",
+   "part": "wheel",
+   "parent": "n8",
+   "ex": [
+    0.2666,
+    -0.0744,
+    0.0604
+   ],
+   "c": [
+    0.1806,
+    0.0757,
+    -0.0964
+   ],
+   "faces": 7197
+  },
+  {
+   "node": "n10",
+   "name": "suspension_rear_right_link",
+   "part": "wheel",
+   "parent": "n2",
+   "ex": [
+    -0.2178,
+    -0.0972,
+    -0.0748
+   ],
+   "c": [
+    -0.4101,
+    0.0616,
+    -0.2734
+   ],
+   "faces": 1058
+  },
+  {
+   "node": "n11",
+   "name": "wheel_rear_right_link",
+   "part": "wheel",
+   "parent": "n10",
+   "ex": [
+    -0.2692,
+    -0.0831,
+    -0.044
+   ],
+   "c": [
+    -0.4614,
+    0.0757,
+    -0.2426
+   ],
+   "faces": 7197
+  },
+  {
+   "node": "n12",
+   "name": "suspension_rear_left_link",
+   "part": "wheel",
+   "parent": "n2",
+   "ex": [
+    0.0047,
+    -0.0971,
+    -0.2303
+   ],
+   "c": [
+    -0.1458,
+    0.0616,
+    -0.4585
+   ],
+   "faces": 1058
+  },
+  {
+   "node": "n13",
+   "name": "wheel_rear_left_link",
+   "part": "wheel",
+   "parent": "n12",
+   "ex": [
+    0.0513,
+    -0.0829,
+    -0.268
+   ],
+   "c": [
+    -0.0993,
+    0.0757,
+    -0.4962
+   ],
+   "faces": 7197
+  },
+  {
+   "node": "n14",
+   "name": "torso_base_link",
+   "part": "torso",
+   "parent": "n2",
+   "ex": [
+    -0.0278,
+    0.154,
+    -0.0413
+   ],
+   "c": [
+    -0.1792,
+    0.331,
+    -0.2258
+   ],
+   "faces": 5388
+  },
+  {
+   "node": "n15",
+   "name": "torso_fixed_column_link",
+   "part": "torso",
+   "parent": "n2",
+   "ex": [
+    -0.0035,
+    0.2499,
+    -0.0055
+   ],
+   "c": [
+    -0.1567,
+    0.5557,
+    -0.1928
+   ],
+   "faces": 12
+  },
+  {
+   "node": "n16",
+   "name": "torso_lift_link",
+   "part": "torso",
+   "parent": "n14",
+   "ex": [
+    -0.025,
+    0.4039,
+    -0.0351
+   ],
+   "c": [
+    -0.1724,
+    0.9464,
+    -0.2106
+   ],
+   "faces": 18346
+  },
+  {
+   "node": "n17",
+   "name": "torso_head_link",
+   "part": "torso",
+   "parent": "n16",
+   "ex": [
+    -0.0073,
+    0.5485,
+    -0.0145
+   ],
+   "c": [
+    -0.1547,
+    1.0911,
+    -0.19
+   ],
+   "faces": 12
+  },
+  {
+   "node": "n18",
+   "name": "head_1_link",
+   "part": "head",
+   "parent": "n17",
+   "ex": [
+    -0.002,
+    0.6228,
+    -0.0082
+   ],
+   "c": [
+    -0.1495,
+    1.1653,
+    -0.1837
+   ],
+   "faces": 3815
+  },
+  {
+   "node": "n19",
+   "name": "head_2_link",
+   "part": "head",
+   "parent": "n18",
+   "ex": [
+    0.0157,
+    0.7841,
+    0.0169
+   ],
+   "c": [
+    -0.1317,
+    1.3266,
+    -0.1586
+   ],
+   "faces": 15576
+  },
+  {
+   "node": "n20",
+   "name": "head_screen_link",
+   "part": "head",
+   "parent": "n19",
+   "ex": [
+    0.0491,
+    0.7275,
+    0.0661
+   ],
+   "c": [
+    -0.0983,
+    1.27,
+    -0.1094
+   ],
+   "faces": 12
+  },
+  {
+   "node": "n21",
+   "name": "head_front_camera_link",
+   "part": "head",
+   "parent": "n19",
+   "ex": [
+    0.047,
+    0.8115,
+    0.0631
+   ],
+   "c": [
+    -0.1004,
+    1.3541,
+    -0.1124
+   ],
+   "faces": 12
+  },
+  {
+   "node": "n22",
+   "name": "arm_left_1_link",
+   "part": "arm",
+   "parent": "n16",
+   "ex": [
+    0.2189,
+    0.3603,
+    -0.0021
+   ],
+   "c": [
+    0.1223,
+    0.8937,
+    -0.1708
+   ],
+   "faces": 6721
+  },
+  {
+   "node": "n23",
+   "name": "arm_left_2_link",
+   "part": "arm",
+   "parent": "n22",
+   "ex": [
+    0.2343,
+    0.2639,
+    0.0448
+   ],
+   "c": [
+    0.1376,
+    0.7973,
+    -0.1239
+   ],
+   "faces": 5684
+  },
+  {
+   "node": "n24",
+   "name": "arm_left_3_link",
+   "part": "arm",
+   "parent": "n23",
+   "ex": [
+    0.2293,
+    0.0456,
+    -0.0625
+   ],
+   "c": [
+    0.1327,
+    0.5791,
+    -0.2311
+   ],
+   "faces": 5324
+  },
+  {
+   "node": "n25",
+   "name": "arm_left_4_link",
+   "part": "arm",
+   "parent": "n24",
+   "ex": [
+    0.2991,
+    -0.0074,
+    -0.0808
+   ],
+   "c": [
+    0.2024,
+    0.5261,
+    -0.2495
+   ],
+   "faces": 5684
+  },
+  {
+   "node": "n26",
+   "name": "arm_left_5_link",
+   "part": "arm",
+   "parent": "n25",
+   "ex": [
+    0.3816,
+    -0.1062,
+    0.1124
+   ],
+   "c": [
+    0.285,
+    0.4273,
+    -0.0563
+   ],
+   "faces": 4289
+  },
+  {
+   "node": "n27",
+   "name": "arm_left_6_link",
+   "part": "arm",
+   "parent": "n26",
+   "ex": [
+    0.457,
+    -0.0932,
+    0.1437
+   ],
+   "c": [
+    0.3604,
+    0.4403,
+    -0.025
+   ],
+   "faces": 3666
+  },
+  {
+   "node": "n28",
+   "name": "arm_left_7_link",
+   "part": "arm",
+   "parent": "n27",
+   "ex": [
+    0.4828,
+    -0.0841,
+    0.2232
+   ],
+   "c": [
+    0.3862,
+    0.4493,
+    0.0545
+   ],
+   "faces": 6973
+  },
+  {
+   "node": "n29",
+   "name": "gripper_left_base_link",
+   "part": "gripper",
+   "parent": "n28",
+   "ex": [
+    0.5166,
+    -0.0969,
+    0.2584
+   ],
+   "c": [
+    0.42,
+    0.4365,
+    0.0898
+   ],
+   "faces": 3372
+  },
+  {
+   "node": "n30",
+   "name": "gripper_left_base_finger_left_link",
+   "part": "gripper",
+   "parent": "n29",
+   "ex": [
+    0.5658,
+    -0.0992,
+    0.2673
+   ],
+   "c": [
+    0.4633,
+    0.4345,
+    0.0976
+   ],
+   "faces": 320
+  },
+  {
+   "node": "n31",
+   "name": "gripper_left_inner_finger_left_link",
+   "part": "gripper",
+   "parent": "n30",
+   "ex": [
+    0.5358,
+    -0.1148,
+    0.3041
+   ],
+   "c": [
+    0.4581,
+    0.429,
+    0.1104
+   ],
+   "faces": 5184
+  },
+  {
+   "node": "n32",
+   "name": "gripper_left_outer_finger_left_link",
+   "part": "gripper",
+   "parent": "n29",
+   "ex": [
+    0.5656,
+    -0.0998,
+    0.2682
+   ],
+   "c": [
+    0.4649,
+    0.4339,
+    0.0987
+   ],
+   "faces": 2346
+  },
+  {
+   "node": "n33",
+   "name": "gripper_left_fingertip_left_link",
+   "part": "gripper",
+   "parent": "n31",
+   "ex": [
+    0.5842,
+    -0.1262,
+    0.3284
+   ],
+   "c": [
+    0.5065,
+    0.4177,
+    0.1347
+   ],
+   "faces": 10772
+  },
+  {
+   "node": "n34",
+   "name": "gripper_left_base_finger_right_link",
+   "part": "gripper",
+   "parent": "n29",
+   "ex": [
+    0.5129,
+    -0.1148,
+    0.305
+   ],
+   "c": [
+    0.4169,
+    0.4215,
+    0.129
+   ],
+   "faces": 320
+  },
+  {
+   "node": "n35",
+   "name": "gripper_left_inner_finger_right_link",
+   "part": "gripper",
+   "parent": "n34",
+   "ex": [
+    0.5601,
+    -0.1088,
+    0.2897
+   ],
+   "c": [
+    0.4317,
+    0.4216,
+    0.1282
+   ],
+   "faces": 5184
+  },
+  {
+   "node": "n36",
+   "name": "gripper_left_outer_finger_right_link",
+   "part": "gripper",
+   "parent": "n29",
+   "ex": [
+    0.514,
+    -0.1148,
+    0.3051
+   ],
+   "c": [
+    0.4177,
+    0.4208,
+    0.1308
+   ],
+   "faces": 2346
+  },
+  {
+   "node": "n37",
+   "name": "gripper_left_fingertip_right_link",
+   "part": "gripper",
+   "parent": "n35",
+   "ex": [
+    0.571,
+    -0.1306,
+    0.3393
+   ],
+   "c": [
+    0.4426,
+    0.3998,
+    0.1779
+   ],
+   "faces": 10772
+  },
+  {
+   "node": "n38",
+   "name": "arm_right_1_link",
+   "part": "arm",
+   "parent": "n16",
+   "ex": [
+    -0.0432,
+    0.344,
+    0.2069
+   ],
+   "c": [
+    -0.1927,
+    0.8797,
+    0.0587
+   ],
+   "faces": 6721
+  },
+  {
+   "node": "n39",
+   "name": "arm_right_2_link",
+   "part": "arm",
+   "parent": "n38",
+   "ex": [
+    -0.0921,
+    0.2792,
+    0.2786
+   ],
+   "c": [
+    -0.2415,
+    0.8149,
+    0.1304
+   ],
+   "faces": 5684
+  },
+  {
+   "node": "n40",
+   "name": "arm_right_3_link",
+   "part": "arm",
+   "parent": "n39",
+   "ex": [
+    -0.1827,
+    0.0551,
+    0.2437
+   ],
+   "c": [
+    -0.3322,
+    0.5908,
+    0.0954
+   ],
+   "faces": 5324
+  },
+  {
+   "node": "n41",
+   "name": "arm_right_4_link",
+   "part": "arm",
+   "parent": "n40",
+   "ex": [
+    -0.1385,
+    -0.0227,
+    0.241
+   ],
+   "c": [
+    -0.288,
+    0.513,
+    0.0927
+   ],
+   "faces": 5684
+  },
+  {
+   "node": "n42",
+   "name": "arm_right_5_link",
+   "part": "arm",
+   "parent": "n41",
+   "ex": [
+    -0.0817,
+    -0.0935,
+    0.4547
+   ],
+   "c": [
+    -0.2311,
+    0.4423,
+    0.3065
+   ],
+   "faces": 4289
+  },
+  {
+   "node": "n43",
+   "name": "arm_right_6_link",
+   "part": "arm",
+   "parent": "n42",
+   "ex": [
+    -0.0043,
+    -0.1019,
+    0.4828
+   ],
+   "c": [
+    -0.1538,
+    0.4339,
+    0.3345
+   ],
+   "faces": 3666
+  },
+  {
+   "node": "n44",
+   "name": "arm_right_7_link",
+   "part": "arm",
+   "parent": "n43",
+   "ex": [
+    0.0294,
+    -0.0835,
+    0.5575
+   ],
+   "c": [
+    -0.12,
+    0.4523,
+    0.4092
+   ],
+   "faces": 6973
+  },
+  {
+   "node": "n45",
+   "name": "gripper_right_base_link",
+   "part": "gripper",
+   "parent": "n44",
+   "ex": [
+    0.0591,
+    -0.0987,
+    0.5955
+   ],
+   "c": [
+    -0.0904,
+    0.4371,
+    0.4472
+   ],
+   "faces": 3372
+  },
+  {
+   "node": "n46",
+   "name": "gripper_right_base_finger_left_link",
+   "part": "gripper",
+   "parent": "n45",
+   "ex": [
+    0.1047,
+    -0.1167,
+    0.6054
+   ],
+   "c": [
+    -0.0502,
+    0.4212,
+    0.456
+   ],
+   "faces": 320
+  },
+  {
+   "node": "n47",
+   "name": "gripper_right_inner_finger_left_link",
+   "part": "gripper",
+   "parent": "n46",
+   "ex": [
+    0.0742,
+    -0.1104,
+    0.6445
+   ],
+   "c": [
+    -0.056,
+    0.4214,
+    0.4697
+   ],
+   "faces": 5184
+  },
+  {
+   "node": "n48",
+   "name": "gripper_right_outer_finger_left_link",
+   "part": "gripper",
+   "parent": "n45",
+   "ex": [
+    0.1043,
+    -0.1169,
+    0.6064
+   ],
+   "c": [
+    -0.0489,
+    0.4203,
+    0.4573
+   ],
+   "faces": 2346
+  },
+  {
+   "node": "n49",
+   "name": "gripper_right_fingertip_left_link",
+   "part": "gripper",
+   "parent": "n47",
+   "ex": [
+    0.1171,
+    -0.1324,
+    0.6718
+   ],
+   "c": [
+    -0.0131,
+    0.3994,
+    0.4969
+   ],
+   "faces": 10772
+  },
+  {
+   "node": "n50",
+   "name": "gripper_right_base_finger_right_link",
+   "part": "gripper",
+   "parent": "n45",
+   "ex": [
+    0.053,
+    -0.1017,
+    0.645
+   ],
+   "c": [
+    -0.0955,
+    0.4346,
+    0.4889
+   ],
+   "faces": 320
+  },
+  {
+   "node": "n51",
+   "name": "gripper_right_inner_finger_right_link",
+   "part": "gripper",
+   "parent": "n50",
+   "ex": [
+    0.0978,
+    -0.1176,
+    0.6294
+   ],
+   "c": [
+    -0.0817,
+    0.429,
+    0.4884
+   ],
+   "faces": 5184
+  },
+  {
+   "node": "n52",
+   "name": "gripper_right_outer_finger_right_link",
+   "part": "gripper",
+   "parent": "n45",
+   "ex": [
+    0.054,
+    -0.102,
+    0.6451
+   ],
+   "c": [
+    -0.0948,
+    0.4341,
+    0.4908
+   ],
+   "faces": 2346
+  },
+  {
+   "node": "n53",
+   "name": "gripper_right_fingertip_right_link",
+   "part": "gripper",
+   "parent": "n51",
+   "ex": [
+    0.1041,
+    -0.1288,
+    0.6833
+   ],
+   "c": [
+    -0.0754,
+    0.4178,
+    0.5422
+   ],
+   "faces": 10772
+  }
+ ],
+ "parts": [
+  {
+   "part": "sensor",
+   "nodes": [
+    "n0",
+    "n1"
+   ],
+   "anchor": [
+    -0.1555,
+    0.2535,
+    -0.4764
+   ],
+   "fields": []
+  },
+  {
+   "part": "base",
+   "nodes": [
+    "n2",
+    "n3",
+    "n4",
+    "n5"
+   ],
+   "anchor": [
+    -0.1514,
+    0.1771,
+    -0.1846
+   ],
+   "fields": [
+    "base_payload_kg",
+    "runtime_h"
+   ]
+  },
+  {
+   "part": "wheel",
+   "nodes": [
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12",
+    "n13"
+   ],
+   "anchor": [
+    -0.4101,
+    0.0616,
+    -0.2734
+   ],
+   "fields": []
+  },
+  {
+   "part": "torso",
+   "nodes": [
+    "n14",
+    "n15",
+    "n16",
+    "n17"
+   ],
+   "anchor": [
+    -0.1567,
+    0.5557,
+    -0.1928
+   ],
+   "fields": []
+  },
+  {
+   "part": "head",
+   "nodes": [
+    "n18",
+    "n19",
+    "n20",
+    "n21"
+   ],
+   "anchor": [
+    -0.0983,
+    1.27,
+    -0.1094
+   ],
+   "fields": []
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n22",
+    "n23",
+    "n24",
+    "n25",
+    "n26",
+    "n27",
+    "n28",
+    "n38",
+    "n39",
+    "n40",
+    "n41",
+    "n42",
+    "n43",
+    "n44"
+   ],
+   "anchor": [
+    0.1376,
+    0.7973,
+    -0.1239
+   ],
+   "fields": [
+    "payload_kg",
+    "reach_mm"
+   ]
+  },
+  {
+   "part": "gripper",
+   "nodes": [
+    "n29",
+    "n30",
+    "n31",
+    "n32",
+    "n33",
+    "n34",
+    "n35",
+    "n36",
+    "n37",
+    "n45",
+    "n46",
+    "n47",
+    "n48",
+    "n49",
+    "n50",
+    "n51",
+    "n52",
+    "n53"
+   ],
+   "anchor": [
+    -0.0131,
+    0.3994,
+    0.4969
+   ],
+   "fields": [
+    "payload_kg"
+   ]
+  }
+ ],
+ "joints": [],
+ "source": "pal-robotics/tiago_pro_robot / tiago_pro",
+ "source_url": "https://github.com/pal-robotics/tiago_pro_robot/tree/9a1fb8e48e7d/tiago_pro_description/robots",
+ "license": "Apache-2.0: Apache License",
+ "provenance": {
+  "repository": "https://github.com/pal-robotics/tiago_pro_robot",
+  "commit": "9a1fb8e48e7da22fe932c2dc1f8fc2528571c094",
+  "file": "tiago_pro_description/robots/tiago_pro.urdf.xacro",
+  "format": "xacro",
+  "author": "PAL Robotics",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T09:33:55Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colour palette omitted before Xacro expansion: $(find pal_urdf_utils)/urdf/materials.urdf.xacro; display colours supplied separately",
+   "xacro package pal_urdf_utils taken from https://github.com/pal-robotics/pal_urdf_utils at f5871001173e",
+   "xacro package pal_sea_arm_description taken from https://github.com/pal-robotics/pal_sea_arm at 47558dd9cb16",
+   "xacro package tiago_pro_head_description taken from https://github.com/pal-robotics/tiago_pro_head_robot at fe6c976eb7a5",
+   "xacro package omni_base_description taken from https://github.com/pal-robotics/omni_base_robot at b52da1405031",
+   "xacro package pal_pro_gripper_description taken from https://github.com/pal-robotics/pal_pro_gripper at 5c27e306a582",
+   "xacro package realsense2_description taken from https://github.com/realsenseai/realsense-ros at 960306819f45",
+   "colours: source colours replaced by one neutral finish [0.74, 0.76, 0.77, 1]",
+   "colours: one main colour per part as shown in the maker's photo for head_front_camera_color_eye_frame, base_rear_laser_link, base_front_laser_link, suspension_front_right_link, wheel_front_right_link, suspension_front_left_link, wheel_front_left_link, suspension_rear_right_link, wheel_rear_right_link, suspension_rear_left_link, wheel_rear_left_link, torso_fixed_column_link, head_screen_link, head_front_camera_bottom_screw_frame, head_front_camera_link, arm_left_1_link, arm_left_2_link, arm_left_3_link, arm_left_4_link, arm_left_5_link, arm_left_6_link, arm_left_7_link, arm_left_tool_link, gripper_left_base_link, gripper_left_grasping_link, gripper_left_screw_left_link, gripper_left_base_finger_left_link, gripper_left_inner_finger_left_link, gripper_left_outer_finger_left_link, gripper_left_fingertip_left_link, gripper_left_screw_right_link, gripper_left_base_finger_right_link, gripper_left_inner_finger_right_link, gripper_left_outer_finger_right_link, gripper_left_fingertip_right_link, arm_right_1_link, arm_right_2_link, arm_right_3_link, arm_right_4_link, arm_right_5_link, arm_right_6_link, arm_right_7_link, arm_right_tool_link, gripper_right_base_link, gripper_right_grasping_link, gripper_right_screw_left_link, gripper_right_base_finger_left_link, gripper_right_inner_finger_left_link, gripper_right_outer_finger_left_link, gripper_right_fingertip_left_link, gripper_right_screw_right_link, gripper_right_base_finger_right_link, gripper_right_inner_finger_right_link, gripper_right_outer_finger_right_link, gripper_right_fingertip_right_link",
+   "motion: 37 joints are excluded from animation by the package motion filter, which animates only the joints it matches (wheel_front_right_joint, wheel_front_left_joint, wheel_rear_right_joint, wheel_rear_left_joint, torso_lift_joint, head_1_joint, ...)"
+  ],
+  "packages": [
+   {
+    "name": "pal_urdf_utils",
+    "repository": "https://github.com/pal-robotics/pal_urdf_utils",
+    "commit": "f5871001173e140b48d7a41debf04cc76babf1d2",
+    "path": ".",
+    "license": "Apache-2.0",
+    "notices": [
+     "LICENSE"
+    ]
+   },
+   {
+    "name": "pal_sea_arm_description",
+    "repository": "https://github.com/pal-robotics/pal_sea_arm",
+    "commit": "47558dd9cb16b7783a83b8d57acbefb4811facbd",
+    "path": "pal_sea_arm_description",
+    "license": "Apache-2.0",
+    "notices": [
+     "LICENSE"
+    ]
+   },
+   {
+    "name": "tiago_pro_head_description",
+    "repository": "https://github.com/pal-robotics/tiago_pro_head_robot",
+    "commit": "fe6c976eb7a5ece1b449ca2afb268f9bfcb48e11",
+    "path": "tiago_pro_head_description",
+    "license": "Apache-2.0",
+    "notices": [
+     "LICENSE.txt"
+    ]
+   },
+   {
+    "name": "omni_base_description",
+    "repository": "https://github.com/pal-robotics/omni_base_robot",
+    "commit": "b52da1405031e39b99c2df6fb5f68c7b6b33a6ed",
+    "path": "omni_base_description",
+    "license": "Apache-2.0",
+    "notices": [
+     "LICENSE"
+    ]
+   },
+   {
+    "name": "pal_pro_gripper_description",
+    "repository": "https://github.com/pal-robotics/pal_pro_gripper",
+    "commit": "5c27e306a582090e45238fe22e7a479b0daade77",
+    "path": "pal_pro_gripper_description",
+    "license": "Apache-2.0",
+    "notices": [
+     "LICENSE.txt"
+    ]
+   },
+   {
+    "name": "realsense2_description",
+    "repository": "https://github.com/realsenseai/realsense-ros",
+    "commit": "960306819f45006ca3f903aa046bed32c509679a",
+    "path": "realsense2_description",
+    "license": "Apache-2.0",
+    "notices": [
+     "LICENSE",
+     "NOTICE.md"
+    ]
+   }
+  ]
+ },
+ "license_info": {
+  "spdx": "Apache-2.0",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "Apache License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Static PAL ROS model in illustrative greys, torso raised 195 mm and arms bent. The rear tray is included. The screen is blank. The D435 camera, scanners, chest and shoulder covers, lift bellows, gripper mounts, ports, rollers and fasteners are simplified. The model’s inertial values differ from the product’s weight. This view does not indicate working reach, clearance, payload or sensing performance.",
+   "zh": "PAL 的 ROS 静态模型，以灰色示意，躯干升高 195 毫米，双臂弯曲，含后置托盘。屏幕未显示图像。D435 相机、扫描仪、胸部及肩部外壳、升降波纹罩、夹爪安装座、接口、滚轮和紧固件有所简化。仿真惯性参数与产品重量不同。此图不表示工作范围、净空、负载或感知性能。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Camera",
+   "kind": "c",
+   "note": "The source represents the camera with a box, with no individual lenses."
+  },
+  {
+   "part": "Display",
+   "kind": "c",
+   "note": "The simulated head has a plain screen, without animated eyes."
+  },
+  {
+   "part": "Head and face",
+   "kind": "c",
+   "note": "The head has a plain screen, no face graphics, and a camera box without individual lens detail."
+  },
+  {
+   "part": "Wheel",
+   "kind": "c",
+   "note": "The wheel assemblies use surface meshes without individual roller motion."
+  },
+  {
+   "part": "Torso",
+   "kind": "c",
+   "note": "The lift column is smooth; the concertina cover and separate controls are simplified."
+  },
+  {
+   "part": "Body covers",
+   "kind": "c",
+   "note": "Chest, shoulder and lift cover seams are simplified in the PAL visual meshes."
+  },
+  {
+   "part": "Chest and shoulder covers",
+   "kind": "c",
+   "note": "PAL supplies continuous outer shells with fewer seams than the physical panels."
+  },
+  {
+   "part": "Connectors and ports",
+   "kind": "c",
+   "note": "The base has simplified connector shapes and lacks the two-tone panel finish."
+  },
+  {
+   "part": "Tray",
+   "kind": "c",
+   "note": "The platform behind the shoulders is the notebook tray in the PAL torso mesh."
+  },
+  {
+   "part": "Lift",
+   "kind": "c",
+   "note": "The ROS model represents the extensible bellows as a plain column."
+  },
+  {
+   "part": "Gripper",
+   "kind": "c",
+   "note": "The PAL Pro grippers have simplified mounts, joint hardware and fingertip surfaces."
+  },
+  {
+   "part": "Scanner",
+   "kind": "c",
+   "note": "Generic scanner shapes do not depict specific sensor internals or functions."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "54 nodes in GLB, 54 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "7 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1209 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colour palette omitted before Xacro expansion: $(find pal_urdf_utils)/urdf/materials.urdf.xacro; display colours supplied separately; xacro package pal_urdf_utils taken from https://github.com/pal-robotics/pal_urdf_utils at f5871001173e; xacro package pal_sea_arm_description taken from https://github.com/pal-robotics/pal_sea_arm at 47558dd9cb16"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.39 m (need 0.03 < height < 4.0)"
+   },
+   {
+    "id": "height-vs-spec",
+    "ok": true,
+    "level": "warn",
+    "detail": "model 1.39 m vs GRI spec 1.55 m"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

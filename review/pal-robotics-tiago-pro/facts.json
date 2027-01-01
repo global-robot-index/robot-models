@@ -1,0 +1,682 @@
+{
+ "key": "pal-robotics-tiago-pro",
+ "model_version": "28381a3d5096",
+ "gri_listing": {
+  "slug": "pal-robotics-tiago-pro",
+  "name": "TIAGo Pro",
+  "maker": "PAL Robotics",
+  "maker_website": "https://pal-robotics.com",
+  "family": "TIAGo",
+  "category": "mobile-manipulator",
+  "category_labels": {
+   "name_en": "Mobile manipulators",
+   "name_zh": "复合机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/pal-robotics-tiago-pro",
+  "photo_source_page": "https://pal-robotics.com/es/robot/tiago-pro/"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "research, industry, artificial intelligence",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "battery",
+   "value_text": "2 × 36 V, 20 Ah",
+   "confirmed_twice_on": "https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html"
+  },
+  {
+   "field_key": "charging",
+   "value_text": "dock charging station (optional)",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "Wi-Fi 6, Bluetooth, Ethernet, USB 3, HDMI",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "Intel i5, 16 GB RAM, 512 GB SSD (optional: Intel i7, NVIDIA Jetson)",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "base footprint 50 × 72 cm",
+   "confirmed_twice_on": "https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 7,
+   "value_text": "7 axes per arm (two arms)",
+   "confirmed_twice_on": "https://tiago-pro-documentation.pal-robotics.com/tiago_pro/arms.html"
+  },
+  {
+   "field_key": "gripper",
+   "value_text": "2 PAL parallel grippers (optional: Allegro Hand 16 DoF)",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "height_cm",
+   "value_num": 155,
+   "unit": "cm",
+   "value_text": "155 cm (adjustable torso (150 or 155 cm); elsewhere the maker says 120 cm)",
+   "confirmed_twice_on": "https://pal-robotics.com/datasheet/TIAGo-Pro"
+  },
+  {
+   "field_key": "lift_height_mm",
+   "value_num": 350,
+   "unit": "mm",
+   "value_text": "350 mm (torso lift stroke)",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "max_speed_ms",
+   "value_num": 1,
+   "unit": "m/s",
+   "value_text": "1 m/s",
+   "confirmed_twice_on": "https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html"
+  },
+  {
+   "field_key": "navigation",
+   "value_text": "Nav2, laser range finders",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "operating_temp_c",
+   "value_num": 0,
+   "value_max": 40,
+   "unit": "°C",
+   "value_text": "0 to 40 °C",
+   "confirmed_twice_on": "https://docs.pal-robotics.com/edge/general/tiagopro/safety-regulations.html"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 3,
+   "unit": "kg",
+   "value_text": "3 kg (per arm, excluding end-effector)",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "reach_mm",
+   "value_num": 960,
+   "unit": "mm",
+   "value_text": "960 mm (per arm; vertical reach 92 cm on product page)",
+   "confirmed_twice_on": "https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html"
+  },
+  {
+   "field_key": "runtime_h",
+   "value_num": 4,
+   "unit": "h",
+   "value_text": "4 h (elsewhere the maker says 10 h)",
+   "confirmed_twice_on": "https://pal-robotics.com/datasheet/TIAGo-Pro"
+  },
+  {
+   "field_key": "safety_functions",
+   "value_text": "safety brakes on arm and torso joints, emergency stop button",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "2 laser range finders, RGB-D head camera, IMU, arm torque sensing, 4-microphone array (wrist 6-axis force/torque sensor optional)",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ROS 2, Ubuntu LTS, MoveIt2, Nav2, ros2_control, PAL SDK, PAL Web GUI",
+   "confirmed_twice_on": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 95,
+   "unit": "kg",
+   "value_text": "95 kg (elsewhere the maker says 80 kg)",
+   "confirmed_twice_on": "https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html"
+  }
+ ],
+ "asset": {
+  "variant_label": "TIAGo Pro – dual arms with PAL Pro grippers, omnidirectional base",
+  "options_shown": [],
+  "source_repository": "https://github.com/pal-robotics/tiago_pro_robot",
+  "commit": "9a1fb8e48e7da22fe932c2dc1f8fc2528571c094",
+  "file_in_repository": "tiago_pro_description/robots/tiago_pro.urdf.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/pal-robotics/tiago_pro_robot/tree/9a1fb8e48e7d/tiago_pro_description/robots",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "tiago_pro.urdf.xacro",
+   "name_attr": "tiago_pro",
+   "links": [
+    "sellion_link",
+    "eye_right_link",
+    "eye_left_link",
+    "head_front_camera_color_eye_frame",
+    "base_rear_laser_link",
+    "base_front_laser_link",
+    "virtual_base_laser_link",
+    "base_imu_link",
+    "base_link",
+    "base_footprint",
+    "base_dock_link",
+    "base_antenna_right_link",
+    "base_antenna_left_link",
+    "suspension_front_right_link",
+    "wheel_front_right_link",
+    "suspension_front_left_link",
+    "wheel_front_left_link",
+    "suspension_rear_right_link",
+    "wheel_rear_right_link",
+    "suspension_rear_left_link",
+    "wheel_rear_left_link",
+    "torso_base_link",
+    "torso_fixed_column_link",
+    "torso_lift_link",
+    "torso_head_link",
+    "torso_arm_left_link",
+    "torso_arm_right_link",
+    "head_1_link",
+    "head_2_link",
+    "head_screen_link",
+    "head_front_camera_bottom_screw_frame",
+    "head_front_camera_link",
+    "arm_left_1_link",
+    "arm_left_2_link",
+    "arm_left_3_link",
+    "arm_left_4_link",
+    "arm_left_5_link",
+    "arm_left_6_link",
+    "arm_left_7_link",
+    "arm_left_tool_link",
+    "gripper_left_base_link",
+    "gripper_left_grasping_link",
+    "gripper_left_screw_left_link",
+    "gripper_left_base_finger_left_link",
+    "gripper_left_inner_finger_left_link",
+    "gripper_left_outer_finger_left_link",
+    "gripper_left_fingertip_left_link",
+    "gripper_left_screw_right_link",
+    "gripper_left_base_finger_right_link",
+    "gripper_left_inner_finger_right_link",
+    "gripper_left_outer_finger_right_link",
+    "gripper_left_fingertip_right_link",
+    "arm_right_1_link",
+    "arm_right_2_link",
+    "arm_right_3_link",
+    "arm_right_4_link",
+    "arm_right_5_link",
+    "arm_right_6_link",
+    "arm_right_7_link",
+    "arm_right_tool_link"
+   ],
+   "joints": [
+    "sellion_joint (fixed)",
+    "eye_right_joint (fixed)",
+    "eye_left_joint (fixed)",
+    "color_eye_joint (fixed)",
+    "base_rear_laser_joint (fixed)",
+    "base_front_laser_joint (fixed)",
+    "virtual_base_laser_joint (fixed)",
+    "base_imu_joint (fixed)",
+    "base_footprint_joint (fixed)",
+    "base_dock (fixed)",
+    "base_antenna_right_joint (fixed)",
+    "base_antenna_left_joint (fixed)",
+    "suspension_front_right_joint (fixed)",
+    "wheel_front_right_joint (continuous)",
+    "suspension_front_left_joint (fixed)",
+    "wheel_front_left_joint (continuous)",
+    "suspension_rear_right_joint (fixed)",
+    "wheel_rear_right_joint (continuous)",
+    "suspension_rear_left_joint (fixed)",
+    "wheel_rear_left_joint (continuous)",
+    "torso_fixed_joint (fixed)",
+    "torso_fixed_column_joint (fixed)",
+    "torso_lift_joint (prismatic)",
+    "torso_head_joint (fixed)",
+    "torso_arm_left_joint (fixed)",
+    "torso_arm_right_joint (fixed)",
+    "head_1_joint (revolute)",
+    "head_2_joint (revolute)",
+    "head_screen_joint (fixed)",
+    "head_front_camera_joint (fixed)",
+    "head_front_camera_link_joint (fixed)",
+    "arm_left_1_joint (revolute)",
+    "arm_left_2_joint (revolute)",
+    "arm_left_3_joint (revolute)",
+    "arm_left_4_joint (revolute)",
+    "arm_left_5_joint (revolute)",
+    "arm_left_6_joint (revolute)",
+    "arm_left_7_joint (revolute)",
+    "arm_left_tool_joint (fixed)",
+    "gripper_left_base_joint (fixed)",
+    "gripper_left_grasping_frame_joint (fixed)",
+    "gripper_left_finger_joint (prismatic)",
+    "gripper_left_base_finger_left_joint (fixed)",
+    "gripper_left_inner_finger_left_joint (revolute)",
+    "gripper_left_outer_finger_left_joint (revolute)",
+    "gripper_left_fingertip_left_joint (revolute)",
+    "gripper_left_finger_right_joint (prismatic)",
+    "gripper_left_base_finger_right_joint (fixed)",
+    "gripper_left_inner_finger_right_joint (revolute)",
+    "gripper_left_outer_finger_right_joint (revolute)",
+    "gripper_left_fingertip_right_joint (revolute)",
+    "arm_right_1_joint (revolute)",
+    "arm_right_2_joint (revolute)",
+    "arm_right_3_joint (revolute)",
+    "arm_right_4_joint (revolute)",
+    "arm_right_5_joint (revolute)",
+    "arm_right_6_joint (revolute)",
+    "arm_right_7_joint (revolute)",
+    "arm_right_tool_joint (fixed)",
+    "gripper_right_base_joint (fixed)"
+   ],
+   "xacro_arguments_used": {
+    "camera_model": "realsense-d435"
+   },
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "colour palette omitted before Xacro expansion: $(find pal_urdf_utils)/urdf/materials.urdf.xacro; display colours supplied separately",
+   "xacro package pal_urdf_utils taken from https://github.com/pal-robotics/pal_urdf_utils at f5871001173e",
+   "xacro package pal_sea_arm_description taken from https://github.com/pal-robotics/pal_sea_arm at 47558dd9cb16",
+   "xacro package tiago_pro_head_description taken from https://github.com/pal-robotics/tiago_pro_head_robot at fe6c976eb7a5",
+   "xacro package omni_base_description taken from https://github.com/pal-robotics/omni_base_robot at b52da1405031",
+   "xacro package pal_pro_gripper_description taken from https://github.com/pal-robotics/pal_pro_gripper at 5c27e306a582",
+   "xacro package realsense2_description taken from https://github.com/realsenseai/realsense-ros at 960306819f45",
+   "colours: source colours replaced by one neutral finish [0.74, 0.76, 0.77, 1]",
+   "colours: one main colour per part as shown in the maker's photo for head_front_camera_color_eye_frame, base_rear_laser_link, base_front_laser_link, suspension_front_right_link, wheel_front_right_link, suspension_front_left_link, wheel_front_left_link, suspension_rear_right_link, wheel_rear_right_link, suspension_rear_left_link, wheel_rear_left_link, torso_fixed_column_link, head_screen_link, head_front_camera_bottom_screw_frame, head_front_camera_link, arm_left_1_link, arm_left_2_link, arm_left_3_link, arm_left_4_link, arm_left_5_link, arm_left_6_link, arm_left_7_link, arm_left_tool_link, gripper_left_base_link, gripper_left_grasping_link, gripper_left_screw_left_link, gripper_left_base_finger_left_link, gripper_left_inner_finger_left_link, gripper_left_outer_finger_left_link, gripper_left_fingertip_left_link, gripper_left_screw_right_link, gripper_left_base_finger_right_link, gripper_left_inner_finger_right_link, gripper_left_outer_finger_right_link, gripper_left_fingertip_right_link, arm_right_1_link, arm_right_2_link, arm_right_3_link, arm_right_4_link, arm_right_5_link, arm_right_6_link, arm_right_7_link, arm_right_tool_link, gripper_right_base_link, gripper_right_grasping_link, gripper_right_screw_left_link, gripper_right_base_finger_left_link, gripper_right_inner_finger_left_link, gripper_right_outer_finger_left_link, gripper_right_fingertip_left_link, gripper_right_screw_right_link, gripper_right_base_finger_right_link, gripper_right_inner_finger_right_link, gripper_right_outer_finger_right_link, gripper_right_fingertip_right_link",
+   "motion: 37 joints are excluded from animation by the package motion filter, which animates only the joints it matches (wheel_front_right_joint, wheel_front_left_joint, wheel_rear_right_joint, wheel_rear_left_joint, torso_lift_joint, head_1_joint, ...)"
+  ],
+  "geometry_from_other_repositories": [
+   {
+    "name": "pal_urdf_utils",
+    "repository": "https://github.com/pal-robotics/pal_urdf_utils",
+    "commit": "f5871001173e140b48d7a41debf04cc76babf1d2",
+    "path": ".",
+    "license": "Apache-2.0",
+    "notices": [
+     {
+      "file": "LICENSE",
+      "text": "== https://github.com/pal-robotics/pal_urdf_utils LICENSE (at f5871001173e) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any"
+     }
+    ]
+   },
+   {
+    "name": "pal_sea_arm_description",
+    "repository": "https://github.com/pal-robotics/pal_sea_arm",
+    "commit": "47558dd9cb16b7783a83b8d57acbefb4811facbd",
+    "path": "pal_sea_arm_description",
+    "license": "Apache-2.0",
+    "notices": [
+     {
+      "file": "LICENSE",
+      "text": "== https://github.com/pal-robotics/pal_sea_arm LICENSE (at 47558dd9cb16) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any mo"
+     }
+    ]
+   },
+   {
+    "name": "tiago_pro_head_description",
+    "repository": "https://github.com/pal-robotics/tiago_pro_head_robot",
+    "commit": "fe6c976eb7a5ece1b449ca2afb268f9bfcb48e11",
+    "path": "tiago_pro_head_description",
+    "license": "Apache-2.0",
+    "notices": [
+     {
+      "file": "LICENSE.txt",
+      "text": "== https://github.com/pal-robotics/tiago_pro_head_robot LICENSE.txt (at fe6c976eb7a5) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Wo"
+     }
+    ]
+   },
+   {
+    "name": "omni_base_description",
+    "repository": "https://github.com/pal-robotics/omni_base_robot",
+    "commit": "b52da1405031e39b99c2df6fb5f68c7b6b33a6ed",
+    "path": "omni_base_description",
+    "license": "Apache-2.0",
+    "notices": [
+     {
+      "file": "LICENSE",
+      "text": "== https://github.com/pal-robotics/omni_base_robot LICENSE (at b52da1405031) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and an"
+     }
+    ]
+   },
+   {
+    "name": "pal_pro_gripper_description",
+    "repository": "https://github.com/pal-robotics/pal_pro_gripper",
+    "commit": "5c27e306a582090e45238fe22e7a479b0daade77",
+    "path": "pal_pro_gripper_description",
+    "license": "Apache-2.0",
+    "notices": [
+     {
+      "file": "LICENSE.txt",
+      "text": "== https://github.com/pal-robotics/pal_pro_gripper LICENSE.txt (at 5c27e306a582) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work an"
+     }
+    ]
+   },
+   {
+    "name": "realsense2_description",
+    "repository": "https://github.com/realsenseai/realsense-ros",
+    "commit": "960306819f45006ca3f903aa046bed32c509679a",
+    "path": "realsense2_description",
+    "license": "Apache-2.0",
+    "notices": [
+     {
+      "file": "LICENSE",
+      "text": "== https://github.com/realsenseai/realsense-ros LICENSE (at 960306819f45) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any m"
+     },
+     {
+      "file": "NOTICE.md",
+      "text": "== https://github.com/realsenseai/realsense-ros NOTICE.md (at 960306819f45) ==\n\n﻿# **RealSense™ ROS Wrapper Third Party Programs**\n## This file specifies all 3rd party SW components used for RealSense™ ROS Wrapper and the inbound license for each of these 3rd party components.\n\n# **Apache License 2.0 Third Party Programs**\n\n|Component|Home Page|License|copyright|\n| :- | :- | :- | :- |\n|librealsense2|<p><https://github.com/realsenseai/librealsense/></p><p></p>|Apache License 2.0|None|\n|Rclcpp|<p><https://github.com/ros2/rclcpp></p><p> </p>|Apache License 2.0|None|\n|rclcpp\\_components|<p><https://github.com/ros2/rclcpp></p><p> </p>|Apache License 2.0|None|\n|builtin\\_interfaces|<p><https://github.com/ros2/rcl_interfaces></p><p></p>|Apache License 2.0|None|\n|cv\\_bridge|<p><https://github.com/ros-perception/vision_opencv></p><p> </p>|Apache License 2.0|None|\n|geometry\\_msgs|<p><https://github.com/ros2/common_interfaces></p><p> </p>|Apache License 2.0|None|\n|nav\\_msgs|<p><https://github.com/ros2/common_interfaces></p><p> </p>|Apache License 2.0|None|\n|std\\_msgs|<p><https://github.com/ros2/common_interfaces></p><p> </p>|Apache License 2.0|None|\n|sensor\\_msgs|<https://github.com/ros2/common_interfaces>|Apache License 2.0|None|\n|ament\\_cmake|<p><https://github.com/ament/ament_cmake></p><p></p>|Apache License 2.0|None|\n|rosidl\\_default\\_generators|<p><https://github.com/ros2/rosidl_defaults></p><p></p>|Apache License 2.0|None|\n|launch\\_pytest|<p><https://github.com/ros2/launch></p><p></p>|Apache License 2.0|None|\n|ros\\_environment|<p><https://github.com/ros/ros_environment></p><p></p>|Apache License 2.0|None|\n|ros2topic|<p><https://github.com/ros2/ros2cli></p><p></p>|Apache License 2.0|None|\n|<p>rosidl\\_default\\_runtime</p><p></p>|<p><https://github.com/ros2/rosidl_defaults></p><p></p>|Apache License 2.0|None|\n|launch\\_ros|<p><https://github.com/ros2/launch_ros></p><p></p>|Apache License 2.0|None|\n|ament\\_lint\\_auto|<p><https://github.com/ament/ament_lint/></p><p></p>|Apache License 2.0|None|\n|ament\\_lint\\_common|<p><https://github.com/ament/ament_lint/></p><p></p>|Apache License 2.0|None|\n|ament\\_cmake\\_gtest|<p><https://github.com/ament/ament_cmake></p><p></p>|Apache License 2.0|None|\n|launch\\_testing|<p><https://github.com/ros2/launch></p><p></p>|Apache License 2.0|None|\n|sensor\\_msgs\\_py|<p><https://github.com/ros2/common_interfaces></p><p></p>|Apache License 2.0|None|\n|Open CV|<p><https://github.com/opencv/opencv/></p><p></p>|Apache License 2.0|<p>Copyright (C)"
+     }
+    ]
+   }
+  ],
+  "claims_to_verify": [
+   "TIAGo Pro Xacro with two tiago-pro arms and PAL Pro grippers. No teleoperation arms. The 23 axes count 14 arm joints, two independent gripper commands, two neck joints, one torso lift and four wheels. The gripper bases use base_link_tc.stl. They contact the seventh links at both wrists in this pose.",
+   "Measured 716.29 × 497.21 mm base versus 72 × 50 cm. Height 1193.4 mm lowered, 1543.4 mm raised by the 350 mm torso slide. Displayed with 195 mm extension. J1 to the tool frame in the neutral pose measures 918.58 mm. PAL quotes 92 cm vertical reach for the robot on https://pal-robotics.com/robot/tiago-pro/ and 96 cm arm reach in its hardware overview. Neither is inferred from this bent pose. ROS inertia entries total 62.45 kg; not equivalent to a published product weight.",
+   "The Head table at https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html specifies Intel RealSense D435. Select the matching native camera_model:=realsense-d435 option. Its PAL cover mesh and the camera box from the Apache-2.0 RealSense ROS macro are retained. No camera CAD file is imported. The PAL utilities supply generic scanner visuals.",
+   "The separate materials.urdf.xacro palette has a noncommercial notice; the importer excludes that include before expansion and applies independent greys. No force-torque plugins enabled. All 53 unique included files in this expansion were checked separately. No link or joint definition changed. The projecting rear tray is a connected 240 × 300 × 6 mm shell in the native torso_lift_link.stl. The review packet contains xacro-audit.txt (input files, pins, licence checks and tray bounds), entry-without-palette.xacro (top-level source after excluding the palette), expanded-robot.urdf, torso-source.png (projections before conversion) and torso-source.stl (unaltered native Git blob 21821521551556c6205e2c35bb73483413a1cb21, tiago_pro_description/meshes/torso/torso_lift_link.stl)."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "Apache-2.0",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "Apache License"
+  },
+  "licence_file_excerpt": "== https://github.com/pal-robotics/tiago_pro_robot LICENSE ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or\n[...]\n== https://github.com/pal-robotics/pal_urdf_utils LICENSE (at f5871001173e) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any\n[...]\n== https://github.com/pal-robotics/pal_sea_arm LICENSE (at 47558dd9cb16) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any mo\n[...]\n== https://github.com/pal-robotics/tiago_pro_head_robot LICENSE.txt (at fe6c976eb7a5) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Wo\n[...]\n== https://github.com/pal-robotics/omni_base_robot LICENSE (at b52da1405031) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and an\n[...]\n== https://github.com/pal-robotics/pal_pro_gripper LICENSE.txt (at 5c27e306a582) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work an\n[...]\n== https://github.com/realsenseai/realsense-ros LICENSE (at 960306819f45) ==\n\nApache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any m\n[...]\n== https://github.com/realsenseai/realsense-ros NOTICE.md (at 960306819f45) ==\n\n﻿# **RealSense™ ROS Wrapper Third Party Programs**\n## This file specifies all 3rd party SW components used for RealSense™ ROS Wrapper and the inbound license for each of these 3rd party components.\n\n# **Apache License 2.0 Third Party Programs**\n\n|Component|Home Page|License|copyright|\n| :- | :- | :- | :- |\n|librealsense2|<p><https://github.com/realsenseai/librealsense/></p><p></p>|Apache License 2.0|None|\n|Rclcpp|<p><https://github.com/ros2/rclcpp></p><p> </p>|Apache License 2.0|None|\n|rclcpp\\_components|<p><https://github.com/ros2/rclcpp></p><p> </p>|Apache License 2.0|None|\n|builtin\\_interfaces|<p><https://github.com/ros2/rcl_interfaces></p><p></p>|Apache License 2.0|None|\n|cv\\_bridge|<p><https://github.com/ros-perception/vision_opencv></p><p> </p>|Apache License 2.0|None|\n|geometry\\_msgs|<p><https://github.com/ros2/common_interfaces></p><p> </p>|Apache License 2.0|None|\n|nav\\_msgs|<p><https://github.com/ros2/common_interfaces></p><p> </p>|Apache License 2.0|None|\n|std\\_msgs|<p><https://github.com/ros2/common_interfaces></p><p> </p>|Apache License 2.0|None|\n|sensor\\_msgs|<https://github.com/ros2/common_interfaces>|Apache License 2.0|None|\n|ament\\_cmake|<p><https://github.com/ament/ament_cmake></p><p></p>|Apache License 2.0|None|\n|rosidl\\_default\\_generators|<p><https://github.com/ros2/rosidl_defaults></p><p></p>|Apache License 2.0|None|\n|launch\\_pytest|<p><https://github.com/ros2/launch></p><p></p>|Apache License 2.0|None|\n|ros\\_environment|<p><https://github.com/ros/ros_environment></p><p></p>|Apache License 2.0|None|\n|ros2topic|<p><https://github.com/ros2/ros2cli></p><p></p>|Apache License 2.0|None|\n|<p>rosidl\\_default\\_runtime</p><p></p>|<p><https://github.com/ros2/rosidl_defaults></p><p></p>|Apache License 2.0|None|\n|launch\\_ros|<p><https://github.com/ros2/launch_ros></p><p></p>|Apache License 2.0|None|\n|ament\\_lint\\_auto|<p><https://github.com/ament/ament_lint/></p><p></p>|Apache License 2.0|None|\n|ament\\_lint\\_common|<p><https://github.com/ament/ament_lint/></p><p></p>|Apache License 2.0|None|\n|ament\\_cmake\\_gtest|<p><https://github.com/ament/ament_cmake></p><p></p>|Apache License 2.0|None|\n|launch\\_testing|<p><https://github.com/ros2/launch></p><p></p>|Apache License 2.0|None|\n|sensor\\_msgs\\_py|<p><https://github.com/ros2/common_interfaces></p><p></p>|Apache License 2.0|None|\n|Open CV|<p><https://github.com/opencv/opencv/></p><p></p>|Apache License 2.0|<p>Copyright (C)",
+  "package_licence_file": "package-LICENSE.txt"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "sensor",
+    "components": 2
+   },
+   {
+    "part": "base",
+    "components": 4
+   },
+   {
+    "part": "wheel",
+    "components": 8
+   },
+   {
+    "part": "torso",
+    "components": 4
+   },
+   {
+    "part": "head",
+    "components": 4
+   },
+   {
+    "part": "arm",
+    "components": 14
+   },
+   {
+    "part": "gripper",
+    "components": 18
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Static PAL ROS model in illustrative greys, torso raised 195 mm and arms bent. The rear tray is included. The screen is blank. The D435 camera, scanners, chest and shoulder covers, lift bellows, gripper mounts, ports, rollers and fasteners are simplified. The model’s inertial values differ from the product’s weight. This view does not indicate working reach, clearance, payload or sensing performance."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/pal-robotics-tiago-pro-352fbaf6ad97332725b09f72223874dd8499ec10ff5452337d5186f3fef298d8.png",
+   "page": "https://pal-robotics.com/es/robot/tiago-pro/",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://docs.pal-robotics.com/edge/_images/tiagopro-profiles.png",
+   "page": "https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html",
+   "note": "PAL hardware overview: side profile of TIAGo Pro, two PAL Pro grippers and mecanum base."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://pal-robotics.com/wp-content/uploads/2025/01/TechSpecs_TIAGoPro-ENG-scaled.webp",
+   "page": "https://pal-robotics.com/robot/tiago-pro/",
+   "note": "Physical platform, 120–155 cm tall, 50 × 72 cm footprint and 23 DoF including grippers."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://tiago-pro-documentation.pal-robotics.com/figures/tiago_pro/tiago_pro_arms.png",
+   "page": "https://tiago-pro-documentation.pal-robotics.com/tiago_pro/arms.html",
+   "note": "Seven axes per arm, side and top views of spherical-wrist arm."
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://pal-robotics.com/wp-content/uploads/2025/01/FeturedImage_TPRO-scaled.webp",
+   "page": "https://pal-robotics.com/es/robot/tiago-pro/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/06-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://pal-robotics.com/wp-content/uploads/2025/09/Robot_TIAGo-Pro.webp",
+   "page": "https://pal-robotics.com/es/robot/tiago-pro/",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/07-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/PC7Vuh00sfA/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=PC7Vuh00sfA",
+   "note": "thumbnail of the video 'PAL Robotics | TIAGo Pro  - Empowering Mobile Manipulation' (PALRobotics, official channel); may show other robots, people or a mock-up"
+  },
+  {
+   "file": "refs/08-video.jpg",
+   "kind": "video",
+   "image_url": "https://i.ytimg.com/vi/jya06FFONyg/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=jya06FFONyg",
+   "note": "thumbnail of the video 'PAL Robotics | Teleoperation TIAGo Pro' (PALRobotics, official channel); may show other robots, people or a mock-up"
+  }
+ ],
+ "measured": {
+  "height_m": 1.39,
+  "overall_extent_m": [
+   1.048,
+   1.138
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 54,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "54 nodes in GLB, 54 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "7 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1209 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "Apache-2.0 -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colour palette omitted before Xacro expansion: $(find pal_urdf_utils)/urdf/materials.urdf.xacro; display colours supplied separately; xacro package pal_urdf_utils taken from https://github.com/pal-robotics/pal_urdf_utils at f5871001173e; xacro package pal_sea_arm_description taken from https://github.com/pal-robotics/pal_sea_arm at 47558dd9cb16"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "1.39 m (need 0.03 < height < 4.0)"
+   },
+   {
+    "id": "height-vs-spec",
+    "ok": true,
+    "level": "warn",
+    "detail": "model 1.39 m vs GRI spec 1.55 m"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1238640 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "54 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 1.048 x 1.390 x 1.138 m vs manifest h 1.39"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219818 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "54 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "54/54 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 1.49 m from centre (size 1.39 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.6 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219818,
+   "verts": 122359,
+   "meshes": 54,
+   "bytes": 1238640,
+   "size": [
+    1.047776699066162,
+    1.3901997804641724,
+    1.1383827924728394
+   ],
+   "minY": -0.29948352605599915,
+   "gpuMB": 6.6
+  }
+ }
+}

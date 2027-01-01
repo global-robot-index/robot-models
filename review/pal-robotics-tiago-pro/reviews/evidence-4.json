@@ -1,0 +1,301 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "28381a3d5096",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f65d041ffecyp4faDfND80aY",
+ "started": "2027-01-01T09:34:55Z",
+ "seconds": 67,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "grep",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "xacro-audit.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "entry-without-palette.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "torso-source.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/pal-robotics/tiago_pro_robot/tree/9a1fb8e48e7d/tiago_pro_description/robots",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://pal-robotics.com/robot/tiago-pro/",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "grep",
+   "target": "expanded-robot.urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/pal-robotics/tiago_pro_robot/9a1fb8e48e7da22fe932c2dc1f8fc2528571c094/tiago_pro_description/robots/tiago_pro.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/pal-robotics/pal_urdf_utils/f5871001173e140b48d7a41debf04cc76babf1d2/urdf/materials.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/pal-robotics/tiago_pro_head_robot/tree/fe6c976eb7a5ece1b449ca2afb268f9bfcb48e11/tiago_pro_head_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/pal-robotics/pal_sea_arm/tree/47558dd9cb16b7783a83b8d57acbefb4811facbd/pal_sea_arm_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/pal-robotics/pal_urdf_utils/tree/f5871001173e140b48d7a41debf04cc76babf1d2",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/pal-robotics/omni_base_robot/tree/b52da1405031e39b99c2df6fb5f68c7b6b33a6ed/omni_base_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/realsenseai/realsense-ros/tree/960306819f45006ca3f903aa046bed32c509679a/realsense2_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/pal-robotics/pal_pro_gripper/tree/5c27e306a582090e45238fe22e7a479b0daade77/pal_pro_gripper_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "package-LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/pal-robotics/tiago_pro_robot/9a1fb8e48e7d/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/pal-robotics/pal_urdf_utils/f5871001173e/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/pal-robotics/pal_sea_arm/47558dd9cb16/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/pal-robotics/tiago_pro_head_robot/fe6c976eb7a5/LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/realsenseai/realsense-ros/960306819f45/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/pal-robotics/omni_base_robot/b52da1405031/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/pal-robotics/pal_pro_gripper/5c27e306a582/LICENSE.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/realsenseai/realsense-ros/960306819f45/NOTICE.md",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/pal-robotics/pal_pro_gripper/git/trees/5c27e306a582090e45238fe22e7a479b0daade77?recursive=1",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/pal-robotics/tiago_pro_robot/git/trees/9a1fb8e48e7da22fe932c2dc1f8fc2528571c094?recursive=1",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://api.github.com/repos/pal-robotics/pal_sea_arm/git/trees/47558dd9cb16b7783a83b8d57acbefb4811facbd?recursive=1",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "PAL's pinned source names the robot tiago_pro and defaults to two tiago-pro arms. PAL's product page identifies TIAGo Pro as a dual-arm mobile manipulator with 7 DoF and 3 kg payload per arm."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source defaults to a PAL Pro gripper on each arm; expanded-robot.urdf contains both gripper bases and their joints. PAL describes the base as omnidirectional."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repositories provide Apache-2.0 licences, and the audited asset list identifies the source meshes and description files. The separately restricted CC-BY-NC-ND materials palette is excluded from entry-without-palette.xacro; independent display finishes are used instead."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "Apache-2.0 section 2 permits public display, derivatives and distribution. package-LICENSE.txt contains the repository licences and RealSense NOTICE. Preserve applicable notices and identify modifications when distributing."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The measured shipped height is 1.39 m, within PAL's documented 1.20–1.50 m range and about 10% below the listing's 1.55 m. The reported whole-model extents include the arms and cannot independently establish the 50 × 72 cm base footprint or working reach."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The source has seven revolute joints per arm, matching PAL's 2 × 7 specification. The expanded URDF uses mimic joints for coupled gripper parts. The GRI view is explicitly disclosed as static, with no animation mode; zero animated joints is not a claim of zero physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The disclosed static view, visual-link explode note and component groups are consistent with the source description. torso-source.png shows a projecting plate in the supplied source-mesh projection, while PAL lists a detachable laptop tray. The camera and other simplifications are disclosed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "package-LICENSE.txt",
+   "xacro-audit.txt",
+   "entry-without-palette.xacro",
+   "expanded-robot.urdf",
+   "torso-source.png",
+   "https://github.com/pal-robotics/tiago_pro_robot/tree/9a1fb8e48e7d/tiago_pro_description/robots",
+   "https://raw.githubusercontent.com/pal-robotics/tiago_pro_robot/9a1fb8e48e7da22fe932c2dc1f8fc2528571c094/tiago_pro_description/robots/tiago_pro.urdf.xacro",
+   "https://pal-robotics.com/robot/tiago-pro/",
+   "https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html",
+   "https://github.com/pal-robotics/pal_urdf_utils/tree/f5871001173e140b48d7a41debf04cc76babf1d2",
+   "https://github.com/pal-robotics/pal_sea_arm/tree/47558dd9cb16b7783a83b8d57acbefb4811facbd/pal_sea_arm_description",
+   "https://github.com/pal-robotics/tiago_pro_head_robot/tree/fe6c976eb7a5ece1b449ca2afb268f9bfcb48e11/tiago_pro_head_description",
+   "https://github.com/pal-robotics/omni_base_robot/tree/b52da1405031e39b99c2df6fb5f68c7b6b33a6ed/omni_base_description",
+   "https://github.com/pal-robotics/pal_pro_gripper/tree/5c27e306a582090e45238fe22e7a479b0daade77/pal_pro_gripper_description",
+   "https://github.com/realsenseai/realsense-ros/tree/960306819f45006ca3f903aa046bed32c509679a/realsense2_description",
+   "https://raw.githubusercontent.com/pal-robotics/pal_urdf_utils/f5871001173e140b48d7a41debf04cc76babf1d2/urdf/materials.urdf.xacro",
+   "https://raw.githubusercontent.com/pal-robotics/tiago_pro_robot/9a1fb8e48e7d/LICENSE",
+   "https://raw.githubusercontent.com/pal-robotics/pal_urdf_utils/f5871001173e/LICENSE",
+   "https://raw.githubusercontent.com/pal-robotics/pal_sea_arm/47558dd9cb16/LICENSE",
+   "https://raw.githubusercontent.com/pal-robotics/tiago_pro_head_robot/fe6c976eb7a5/LICENSE.txt",
+   "https://raw.githubusercontent.com/pal-robotics/omni_base_robot/b52da1405031/LICENSE",
+   "https://raw.githubusercontent.com/pal-robotics/pal_pro_gripper/5c27e306a582/LICENSE.txt",
+   "https://raw.githubusercontent.com/realsenseai/realsense-ros/960306819f45/LICENSE",
+   "https://raw.githubusercontent.com/realsenseai/realsense-ros/960306819f45/NOTICE.md",
+   "https://api.github.com/repos/pal-robotics/tiago_pro_robot/git/trees/9a1fb8e48e7da22fe932c2dc1f8fc2528571c094?recursive=1",
+   "https://api.github.com/repos/pal-robotics/pal_sea_arm/git/trees/47558dd9cb16b7783a83b8d57acbefb4811facbd?recursive=1",
+   "https://api.github.com/repos/pal-robotics/pal_pro_gripper/git/trees/5c27e306a582090e45238fe22e7a479b0daade77?recursive=1"
+  ],
+  "summary": "The asset matches PAL's TIAGo Pro dual-arm configuration, with permissible source licences and an appropriately disclosed static view; footprint and working reach were not independently established from the reported whole-model extents."
+ },
+ "raw": "ntains the repository licences and RealSense NOTICE. Preserve applicable notices and identify modifications when distributing.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The measured shipped height is 1.39 m, within PAL's documented 1.20–1.50 m range and about 10% below the listing's 1.55 m. The reported whole-model extents include the arms and cannot independently establish the 50 × 72 cm base footprint or working reach.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The source has seven revolute joints per arm, matching PAL's 2 × 7 specification. The expanded URDF uses mimic joints for coupled gripper parts. The GRI view is explicitly disclosed as static, with no animation mode; zero animated joints is not a claim of zero physical DoF.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The disclosed static view, visual-link explode note and component groups are consistent with the source description. torso-source.png shows a projecting plate in the supplied source-mesh projection, while PAL lists a detachable laptop tray. The camera and other simplifications are disclosed.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"package-LICENSE.txt\",\n    \"xacro-audit.txt\",\n    \"entry-without-palette.xacro\",\n    \"expanded-robot.urdf\",\n    \"torso-source.png\",\n    \"https://github.com/pal-robotics/tiago_pro_robot/tree/9a1fb8e48e7d/tiago_pro_description/robots\",\n    \"https://raw.githubusercontent.com/pal-robotics/tiago_pro_robot/9a1fb8e48e7da22fe932c2dc1f8fc2528571c094/tiago_pro_description/robots/tiago_pro.urdf.xacro\",\n    \"https://pal-robotics.com/robot/tiago-pro/\",\n    \"https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview.html\",\n    \"https://github.com/pal-robotics/pal_urdf_utils/tree/f5871001173e140b48d7a41debf04cc76babf1d2\",\n    \"https://github.com/pal-robotics/pal_sea_arm/tree/47558dd9cb16b7783a83b8d57acbefb4811facbd/pal_sea_arm_description\",\n    \"https://github.com/pal-robotics/tiago_pro_head_robot/tree/fe6c976eb7a5ece1b449ca2afb268f9bfcb48e11/tiago_pro_head_description\",\n    \"https://github.com/pal-robotics/omni_base_robot/tree/b52da1405031e39b99c2df6fb5f68c7b6b33a6ed/omni_base_description\",\n    \"https://github.com/pal-robotics/pal_pro_gripper/tree/5c27e306a582090e45238fe22e7a479b0daade77/pal_pro_gripper_description\",\n    \"https://github.com/realsenseai/realsense-ros/tree/960306819f45006ca3f903aa046bed32c509679a/realsense2_description\",\n    \"https://raw.githubusercontent.com/pal-robotics/pal_urdf_utils/f5871001173e140b48d7a41debf04cc76babf1d2/urdf/materials.urdf.xacro\",\n    \"https://raw.githubusercontent.com/pal-robotics/tiago_pro_robot/9a1fb8e48e7d/LICENSE\",\n    \"https://raw.githubusercontent.com/pal-robotics/pal_urdf_utils/f5871001173e/LICENSE\",\n    \"https://raw.githubusercontent.com/pal-robotics/pal_sea_arm/47558dd9cb16/LICENSE\",\n    \"https://raw.githubusercontent.com/pal-robotics/tiago_pro_head_robot/fe6c976eb7a5/LICENSE.txt\",\n    \"https://raw.githubusercontent.com/pal-robotics/omni_base_robot/b52da1405031/LICENSE\",\n    \"https://raw.githubusercontent.com/pal-robotics/pal_pro_gripper/5c27e306a582/LICENSE.txt\",\n    \"https://raw.githubusercontent.com/realsenseai/realsense-ros/960306819f45/LICENSE\",\n    \"https://raw.githubusercontent.com/realsenseai/realsense-ros/960306819f45/NOTICE.md\",\n    \"https://api.github.com/repos/pal-robotics/tiago_pro_robot/git/trees/9a1fb8e48e7da22fe932c2dc1f8fc2528571c094?recursive=1\",\n    \"https://api.github.com/repos/pal-robotics/pal_sea_arm/git/trees/47558dd9cb16b7783a83b8d57acbefb4811facbd?recursive=1\",\n    \"https://api.github.com/repos/pal-robotics/pal_pro_gripper/git/trees/5c27e306a582090e45238fe22e7a479b0daade77?recursive=1\"\n  ],\n  \"summary\": \"The asset matches PAL's TIAGo Pro dual-arm configuration, with permissible source licences and an appropriately disclosed static view; footprint and working reach were not independently established from the reported whole-model extents.\"\n}",
+ "sandbox": true,
+ "listing_sha": "6641735b2585",
+ "evidence_basis": "a50228b40bd2"
+}
