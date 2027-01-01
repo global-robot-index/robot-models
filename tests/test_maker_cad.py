@@ -39,6 +39,37 @@ def test_size_within_three_percent():
     assert not ok and '9.1' in why
 
 
+def test_servo_size_checks_housing_separately_from_ears_and_output_shaft():
+    import numpy as np
+    import trimesh
+
+    def check(shaft_x=6, wall=24, bottom=0, span=32, live='24 × 12 × 27 mm'):
+        def box(size, pos):
+            return trimesh.creation.box(extents=size).apply_translation(pos)
+
+        slotted = trimesh.util.concatenate([
+            box((wall, 27-bottom, 12), (0, (27+bottom)/2, 0)),
+            box((span, 2, 12), (0, 18, 0)),
+            trimesh.creation.cylinder(radius=2, height=5).apply_transform(
+                trimesh.transformations.rotation_matrix(np.pi/2, [1, 0, 0])).apply_translation((shaft_x, 29.5, 0)),
+            box((2, 1, 2), (0, .5, 0)),
+        ]).apply_translation((10, 8, 13))
+        spec = dict(measure='box', spec='dimensions_mm', text='24 × 12 × 27 mm', how='drawing',
+                    sha256='a' * 64, servo_housing=dict(span_mm=32, shaft_mm=5, rear_mm=0,
+                                                       axis_offset_mm=6, overall_mm=32))
+        return mc.size_check({'slug': 'servo', 'access': {'sha256': 'a' * 64}}, spec,
+                             verts=slotted.vertices / 1000, live_text=lambda *_: live,
+                             points=trimesh.sample.sample_surface(slotted, 30000, seed=7)[0])[0]
+
+    assert check()
+    assert not check(live=None)
+    assert not check(span=30)
+    # Same outside envelope, different shaft, housing or rear face.
+    assert not check(shaft_x=8)
+    assert not check(wall=22)
+    assert not check(bottom=1)
+
+
 def test_actuator_diameter_uses_all_lugs_and_the_dimensioned_end_faces():
     import numpy as np
 

@@ -323,6 +323,74 @@ def _lugged_actuator(m, spec, verts, text):
                   f"case {case:g}, {axial:.2f} from {d['length_from']}, overall {z.max():.2f} mm; maker nominal {text}")
 
 
+def _servo_housing(m, spec, verts, points, text) -> tuple[bool, str]:
+    """Measure a servo's six case planes and check the projecting shaft and mounting ears separately.
+
+    Input is Y-up, along the output shaft. The nominal housing is not the
+    envelope across the ears. Never search for a subset that fits the nominal
+    height: the drawing defines both end faces relative to the extreme points.
+    """
+    import numpy as np
+    sha = (m.get('access') or {}).get('sha256')
+    if (not sha or sha != spec.get('sha256') or not spec.get('how') or
+            spec.get('spec') != 'dimensions_mm' or not text or text != spec.get('text')):
+        return False, 'need matching STEP, drawing and live servo dimensions'
+    nominal = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', text)]
+    if len(nominal) != 3 or min(nominal) <= 0:
+        return False, 'expected servo case width × depth × height'
+    d = spec['servo_housing']
+    dims = [d.get(k) for k in ('span_mm', 'shaft_mm', 'rear_mm', 'axis_offset_mm', 'overall_mm')]
+    if not all(isinstance(x, (int, float)) and np.isfinite(x) and x >= 0 for x in dims):
+        return False, 'incomplete servo drawing'
+    span, shaft, rear, offset, overall = dims
+    width, depth, height = nominal
+    if not (span >= width - .2 and shaft > 0 and 0 < offset < width / 2 and
+            abs(overall - shaft - rear - height) <= max(1, TOLERANCE * height)):
+        return False, 'drawing datums inconsistent with the nominal servo'
+    v = np.asarray(verts, dtype=float) * 1000
+    pts = np.asarray(points, dtype=float)
+    if any(a.ndim != 2 or a.shape[1] != 3 or not a.size or not np.isfinite(a).all() for a in (v, pts)):
+        return False, 'missing servo surface'
+    lo, hi = v.min(0), v.max(0)
+    if np.any(np.abs(hi - lo - [span, overall, depth]) > [.25, .25, .35]):
+        return False, 'servo envelope including ears, shaft or rear projection differs from drawing'
+    # Opposing walls are the dominant planes on either side, not the sparse
+    # extremities of a mounting tab or the tips of individual fasteners.
+    centre = (lo + hi) / 2
+    walls = []
+    for axis, transverse, want, across in ((0, 2, width, depth), (2, 0, depth, width)):
+        pair = []
+        for sign in (-1, 1):
+            side = pts[(pts[:, axis] - centre[axis]) * sign > 0]
+            if not len(side):
+                return False, 'missing servo side'
+            levels, count = np.unique(side[:, axis].round(2), return_counts=True)
+            plane = levels[count.argmax()]
+            band = side[np.abs(side[:, axis] - plane) <= .025]
+            if (len(band) < .002 * len(pts) or np.ptp(band[:, 1]) < .65 * height
+                    or np.ptp(band[:, transverse]) < .65 * across):
+                return False, 'missing continuous servo wall'
+            pair.append(plane)
+        gap = pair[1] - pair[0]
+        if abs(gap - want) > min(.5, TOLERANCE * want):
+            return False, 'servo side walls differ from nominal dimensions'
+        walls.append(gap)
+    bottom, top = lo[1] + rear, hi[1] - shaft
+    for plane in (bottom, top):
+        cap = pts[np.abs(pts[:, 1] - plane) <= .035]
+        if (len(cap) < .005 * len(pts) or np.ptp(cap[:, 0]) < .4 * width or np.ptp(cap[:, 2]) < .6 * depth):
+            return False, 'missing servo end face at drawing datum'
+    tip = v[v[:, 1] >= hi[1] - .35]
+    axis = (tip.min(0) + tip.max(0)) / 2
+    measured = walls[0] / 2 - abs(axis[0] - centre[0])
+    if (abs(top - bottom - height) > max(1, TOLERANCE * height)
+            or abs(measured - offset) > .25 or abs(axis[2] - centre[2]) > .2
+            or max(np.ptp(tip[:, [0, 2]], 0)) >= depth * .65):
+        return False, 'servo case height or output shaft position differs from drawing'
+    return True, (f'case walls {walls[0]:.2f} × {walls[1]:.2f} × {top-bottom:.2f} mm vs {text}; '
+                  f'output offset {measured:.2f}, overall span {hi[0]-lo[0]:.2f}, height {hi[1]-lo[1]:.2f} mm')
+
+
 def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None, live_text=db_text, points=None,
                workspace=None) -> tuple[bool, str]:
     """The model's size within 3 % of a figure the maker publishes (the live figure in the GRI database)."""
@@ -334,6 +402,8 @@ def size_check(m: dict, spec: dict | None, live=db_figure, verts=None, zero=None
         if now is not None and now != spec['text']:
             return False, f"catalog size '{spec['text']}' differs from the live {spec['spec']} '{now}'"
     if spec.get('measure') == 'box':
+        if 'servo_housing' in spec:
+            return _servo_housing(m, spec, verts, points, now if spec.get('text') else None)
         if 'lugged_actuator' in spec:
             return _lugged_actuator(m, spec, verts, now if spec.get('text') else None)
         if 'rectangular_shank' in spec:
