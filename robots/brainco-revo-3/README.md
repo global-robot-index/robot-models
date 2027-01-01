@@ -1,7 +1,7 @@
 # BrainCo Revo 3 3D model
 
 **Model shown:** Revo 3 U21 – 21-axis Basic right hand (UBR1)  
-Specs, photos and sources: [BrainCo Revo 3 on Global Robot Index](https://globalrobotindex.com/en/robots/brainco-revo-3).  
+Interactive 3D, specs and sources: [BrainCo Revo 3 on Global Robot Index](https://globalrobotindex.com/en/robots/brainco-revo-3#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/brainco-revo-3) · [all BrainCo robots](https://globalrobotindex.com/en/companies/brainco) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -29,7 +29,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =brainco-revo-3`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/brainco-revo-3--3e8fe633f1de.glb) (version `3e8fe633f1de`), or rebuild it with `python -m gri_models.build =brainco-revo-3`.
 - Size: 0.231 m tall, 220000 triangles, 1186 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/brainco-revo-3/`](../../review/brainco-revo-3/).

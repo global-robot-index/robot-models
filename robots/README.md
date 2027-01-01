@@ -1,6 +1,6 @@
 # Robot 3D models
 
-330 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+331 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@
 | [Booster Robotics K1](booster-k1/) | K1 (22 DoF) | [BoosterRobotics/booster_assets](https://github.com/BoosterRobotics/booster_assets) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/booster-k1#model3d) |
 | [Booster Robotics T1](booster-t1/) | T1 | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/booster-t1#model3d) |
 | [Boston Dynamics Spot](boston-dynamics-spot/) | Spot (no arm) | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/boston-dynamics-spot#model3d) |
+| [BrainCo Revo 3](brainco-revo-3/) | Revo 3 U21 – 21-axis Basic right hand (UBR1) | [BrainCoTech/brainco-description](https://github.com/BrainCoTech/brainco-description) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/brainco-revo-3#model3d) |
 | [Carnegie Mellon University LEAP Hand](carnegie-mellon-university-leap-hand/) | LEAP Hand – original four-digit design | [leap-hand/LEAP_Hand_Sim](https://github.com/leap-hand/LEAP_Hand_Sim) | MIT | [3D view](https://globalrobotindex.com/en/robots/carnegie-mellon-university-leap-hand#model3d) |
 | [Clearpath Robotics Dingo](clearpath-robotics-dingo/) | Dingo-O (DO100) — standard bare four-mecanum-wheel platform | [global-robot-index/robot-models](https://github.com/global-robot-index/robot-models) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/clearpath-robotics-dingo#model3d) |
 | [Clearpath Robotics Husky A300](clearpath-robotics-husky-a300/) | Husky A300 — standard outdoor wheels, both bumpers and top plate | [global-robot-index/robot-models](https://github.com/global-robot-index/robot-models) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/clearpath-robotics-husky-a300#model3d) |
