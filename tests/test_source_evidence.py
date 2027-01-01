@@ -12,6 +12,28 @@ from gri_models import copyleft, publish
 from gri_models.review import evidence, reviewers, state
 
 
+def test_pinned_tree_includes_upstream_notices_outside_checkout(tmp_path):
+    def git(*args):
+        return subprocess.check_output(['git', '-C', str(tmp_path), *args], text=True).strip()
+
+    git('init', '-q')
+    folder = tmp_path / 'assets' / 'meshes'
+    folder.mkdir(parents=True)
+    notice = folder / 'NOTICE.txt'
+    notice.write_text('Additional attribution')
+    git('add', 'assets')
+    git('-c', 'user.name=Test', '-c', 'user.email=test@example.org', 'commit', '-qm', 'original')
+    pin = git('rev-parse', 'HEAD')
+    git('rm', '-q', 'assets/meshes/NOTICE.txt')
+    git('-c', 'user.name=Test', '-c', 'user.email=test@example.org', 'commit', '-qm', 'removed')
+    result = evidence.pinned_tree(tmp_path, pin)
+    assert result['git_tree'] == git('rev-parse', pin + '^{tree}')
+    assert result['recursive_tree_entries']['assets/meshes/NOTICE.txt'].endswith(
+        git('rev-parse', pin + ':assets/meshes/NOTICE.txt'))
+    with pytest.raises(ValueError):
+        evidence.pinned_tree(tmp_path, 'HEAD')
+
+
 def archive_bytes(members):
     buffer = io.BytesIO()
     with tarfile.open(fileobj=buffer, mode='w:gz') as archive:

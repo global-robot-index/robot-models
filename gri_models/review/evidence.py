@@ -260,6 +260,22 @@ def step_names(path, member=None) -> dict:
                                                         'non-commercial, internal-use and all-rights-reserved wording, English and Chinese)'}
 
 
+def pinned_tree(repo: Path, commit: str) -> dict:
+    """All upstream files for a small open package, including paths outside a sparse checkout."""
+    if not re.fullmatch(r'[0-9a-f]{40}', commit):
+        raise ValueError('source tree requires a pinned Git commit')
+    git = ['git', '--no-replace-objects', '-C', str(repo)]
+    tree = subprocess.check_output([*git, 'rev-parse', commit + '^{tree}'], text=True).strip()
+    raw = subprocess.check_output([*git, 'ls-tree', '-rz', tree])
+    if not raw or len(raw) > 64_000:
+        raise ValueError('expected a small, nonempty source tree; never truncate a notice search')
+    paths = {}
+    for item in raw.rstrip(b'\0').split(b'\0'):
+        meta, name = item.decode('utf-8').split('\t', 1)
+        paths[name] = meta
+    return {'git_tree': tree, 'recursive_tree_entries': paths}
+
+
 def model_names(entry: dict) -> dict:
     """Names written inside the source file (robot / model name, link and joint names)."""
     from ..sources.resolve import resolve
@@ -407,6 +423,12 @@ def build(entry: dict) -> Path:
         'technical_checks': {'build': [c for c in m['verification']['checks']],
                              'viewer': chk.get('checks', []), 'stats': chk.get('stats', {})},
     }
+    if entry.get('review_source_tree'):
+        from ..sources.resolve import resolve
+        if m.get('access') or not entry['src'].startswith('git:https://github.com/'):
+            raise ValueError('only include trees of public GitHub packages')
+        res = resolve(entry['src'])
+        facts['licence'].update(pinned_tree(res.repo_dir, m['provenance']['commit']))
     if (m.get('license_info') or {}).get('spdx') == 'GPL-3.0' and m.get('corresponding_source'):
         facts['corresponding_source'] = source_packet(m, out)
     if m.get('access'):
