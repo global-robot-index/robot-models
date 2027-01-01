@@ -1,0 +1,207 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "912f37b69ccd",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2e6e1e13ffeXaTZhcJb4U7Ig5",
+ "started": "2027-01-01T14:05:28Z",
+ "seconds": 35,
+ "tools_used": [
+  "read",
+  "glob",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "glob",
+   "target": "**/*",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ClawPi/fcc6053c1955e01686718bfc4b7daeafa50f6756/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ClawPi/fcc6053c1955e01686718bfc4b7daeafa50f6756/src/simulations/clawpi_description/urdf/clawpi.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.hiwonder.com/products/clawpi-ros2",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.hiwonder.com/products/clawpi-ros2)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/ClawPi/tree/fcc6053c1955/src/simulations/clawpi_description/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/lfs.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/geometry.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/native-base.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/mecanum.xacro.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/base_link.STL.pointer.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/lidar_link.STL.pointer.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/package.xml.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/claw_link.STL.pointer.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/complete-git-tree.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/ClawPi/tree/fcc6053c1955e01686718bfc4b7daeafa50f6756/src/simulations/clawpi_description",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://wiki.hiwonder.com/projects/ClawPi/en/latest/docs/1.%20ClawPi%20User%20Manual.html",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The pinned Hiwonder source names the robot clawpi and includes mecanum.xacro. The maker’s ClawPi manual describes the same Mecanum-wheel ROS car; the Ultimate Kit has LiDAR and a gripper, consistent with the source and reference image."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source defines base, LiDAR and claw mesh links, and the renders show a Mecanum chassis with the scanner and front claw fitted. The maker’s manual documents this combination for ClawPi Ultimate."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root MIT licence, and the three referenced meshes are in its clawpi_description package. The package licence field is an unfilled TODO, not a conflicting restriction; no separate mesh exclusion was identified in the checked package evidence."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The pinned MIT licence permits modification, publication, distribution and sale, provided its copyright and permission notices are included. facts.json identifies the shipped LICENSE as a copy of that licence."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The recorded native assembly span is approximately 313.85 × 169.94 × 170.31 mm against the listing’s 313.5 × 170 × 170 mm. The shipped viewer’s rotated bounding box is approximately 321 × 190 × 170 mm, within the stated tolerance."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The maker documents a 2-DoF camera pan-tilt and a 2-DoF arm with gripper, whereas mecanum.xacro has fixed joints only. The visitor disclosure says the real camera moves and the view is static; no articulation mode is advertised. Zero animated joints is therefore not presented as zero physical DoF."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The three visual links support the base, sensor and gripper groups, and the explode note calls the separation visual rather than a disassembly procedure. The disclosed omissions are consistent with the base projection and maker reference photo."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "sources/lfs.json",
+   "sources/geometry.json",
+   "sources/native-base.png",
+   "sources/mecanum.xacro.txt",
+   "sources/package.xml.txt",
+   "sources/base_link.STL.pointer.txt",
+   "sources/lidar_link.STL.pointer.txt",
+   "sources/claw_link.STL.pointer.txt",
+   "sources/complete-git-tree.txt",
+   "refs/02-maker.jpg",
+   "sheet.png",
+   "https://github.com/Hiwonder/ClawPi/tree/fcc6053c1955/src/simulations/clawpi_description/urdf",
+   "https://github.com/Hiwonder/ClawPi/tree/fcc6053c1955e01686718bfc4b7daeafa50f6756/src/simulations/clawpi_description",
+   "https://raw.githubusercontent.com/Hiwonder/ClawPi/fcc6053c1955e01686718bfc4b7daeafa50f6756/src/simulations/clawpi_description/urdf/clawpi.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/ClawPi/fcc6053c1955e01686718bfc4b7daeafa50f6756/LICENSE",
+   "https://wiki.hiwonder.com/projects/ClawPi/en/latest/docs/1.%20ClawPi%20User%20Manual.html",
+   "https://www.hiwonder.com/products/clawpi-ros2 (fetch returned HTTP 429)"
+  ],
+  "summary": "The pinned maker model matches the listed ClawPi configuration and has a permissive repository licence; its static presentation and visible omissions are disclosed."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The pinned Hiwonder source names the robot clawpi and includes mecanum.xacro. The maker’s ClawPi manual describes the same Mecanum-wheel ROS car; the Ultimate Kit has LiDAR and a gripper, consistent with the source and reference image.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The source defines base, LiDAR and claw mesh links, and the renders show a Mecanum chassis with the scanner and front claw fitted. The maker’s manual documents this combination for ClawPi Ultimate.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The pinned repository has a root MIT licence, and the three referenced meshes are in its clawpi_description package. The package licence field is an unfilled TODO, not a conflicting restriction; no separate mesh exclusion was identified in the checked package evidence.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The pinned MIT licence permits modification, publication, distribution and sale, provided its copyright and permission notices are included. facts.json identifies the shipped LICENSE as a copy of that licence.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The recorded native assembly span is approximately 313.85 × 169.94 × 170.31 mm against the listing’s 313.5 × 170 × 170 mm. The shipped viewer’s rotated bounding box is approximately 321 × 190 × 170 mm, within the stated tolerance.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The maker documents a 2-DoF camera pan-tilt and a 2-DoF arm with gripper, whereas mecanum.xacro has fixed joints only. The visitor disclosure says the real camera moves and the view is static; no articulation mode is advertised. Zero animated joints is therefore not presented as zero physical DoF.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The three visual links support the base, sensor and gripper groups, and the explode note calls the separation visual rather than a disassembly procedure. The disclosed omissions are consistent with the base projection and maker reference photo.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"sources/lfs.json\",\"sources/geometry.json\",\"sources/native-base.png\",\"sources/mecanum.xacro.txt\",\"sources/package.xml.txt\",\"sources/base_link.STL.pointer.txt\",\"sources/lidar_link.STL.pointer.txt\",\"sources/claw_link.STL.pointer.txt\",\"sources/complete-git-tree.txt\",\"refs/02-maker.jpg\",\"sheet.png\",\"https://github.com/Hiwonder/ClawPi/tree/fcc6053c1955/src/simulations/clawpi_description/urdf\",\"https://github.com/Hiwonder/ClawPi/tree/fcc6053c1955e01686718bfc4b7daeafa50f6756/src/simulations/clawpi_description\",\"https://raw.githubusercontent.com/Hiwonder/ClawPi/fcc6053c1955e01686718bfc4b7daeafa50f6756/src/simulations/clawpi_description/urdf/clawpi.xacro\",\"https://raw.githubusercontent.com/Hiwonder/ClawPi/fcc6053c1955e01686718bfc4b7daeafa50f6756/LICENSE\",\"https://wiki.hiwonder.com/projects/ClawPi/en/latest/docs/1.%20ClawPi%20User%20Manual.html\",\"https://www.hiwonder.com/products/clawpi-ros2 (fetch returned HTTP 429)\"],\"summary\":\"The pinned maker model matches the listed ClawPi configuration and has a permissive repository licence; its static presentation and visible omissions are disclosed.\"}",
+ "sandbox": true,
+ "listing_sha": "8184f0a1b533",
+ "evidence_basis": "0d75d92a8c61"
+}

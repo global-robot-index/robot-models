@@ -4272,6 +4272,80 @@ CATALOG.append(dict(
            '展开范围和高度随站姿变化。传感器外壳、舵机和紧固件已简化，未显示独立镜头、侧面接口组、线缆、屏幕内容和独立配件。')],
 ))
 
+CATALOG.append(dict(
+    gri='hiwonder-armpi-ultra', cat='education', variant='ArmPi Ultra – arm with depth camera and gripper',
+    src='git:https://github.com/Hiwonder/ArmPi-Ultra@25e62ae59d6b2aaa7626e698b885b1be344464fe:'
+        'simulations/armpi_ultra_description/urdf/armpi_ultra.xacro',
+    author='Hiwonder', origin='maker', source_label='Hiwonder ArmPi Ultra – ROS 2', license='MIT', license_file='LICENSE',
+    opts=dict(motion=r'(?!)', yaw_deg=7, cfg=dict(joint2=.40, joint3=-1.20, joint4=-1.10, r_joint=.95),
+              colour=[.57, .60, .66, 1], part_colours={r'^link[1-4]$': [.27, .61, .84, 1]},
+              parts={r'base_link': 'base', r'camera': 'sensor', r'gripper|^[rl]_': 'gripper', r'^link': 'arm'}),
+    ref_images=[
+        dict(page='https://wiki.hiwonder.com/projects/ArmPi-Ultra/en/latest/docs/1.ArmPi_Ultra_User_Manual.html',
+             url='https://wiki.hiwonder.com/projects/ArmPi-Ultra/en/latest/assets/1.BkOA2_cJ.webp',
+             note='ArmPi Ultra with the wide depth camera at the wrist. A separate monocular camera is pictured later in the manual.'),
+    ],
+    claims=[
+        'Hiwonder’s ROS 2 display.launch.py selects armpi_ultra.xacro, not the separate standalone CAD-export URDF. '
+        'All fourteen visual links are retained. Five arm axes and one gripper drive; five other gripper joints follow r_joint. '
+        'The root MIT licence names Hiwonder, the package licence field is a TODO placeholder. No external components.',
+        'With the arm straight and r_joint at 0.95 radians the maker geometry measures 288.45 × 177.07 × 449.58 mm '
+        'versus the published 288 × 177 × 450 mm. This same jaw opening is used in the bent pose. '
+        'The pose and unscaled link-by-link checks on the final GLB are in sources/geometry.json. '
+        'The native base STL and its orthographic projections in sources/ show that the open space beneath the '
+        'board cover is present in the original geometry. The circuit boards and their ports are not included.'],
+    photo_resolution=[dict(part=x, kind='c', note='Original camera and gripper housings, simplified lenses, linkage details, '
+                           'black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent.')
+                      for x in ('Base', 'Arm', 'Gripper', 'Camera', 'Depth camera', 'Jaws', 'Wiring', 'Ports',
+                                'Claw', 'Lens', 'Servos', 'Fasteners', 'Electronics', 'Cables', 'Circuit board')],
+    limits=[dict(
+        en='ArmPi Ultra with the wide depth camera. The five arm axes and one gripper drive are held still. '
+           'The listed 450 mm height refers to an upright arm; this one is bent. Blue and grey distinguish the main parts. '
+           'The base cover is shown without the circuit boards and ports beneath it. The camera face has no individual lenses. '
+           'Servo housings, finger links and fasteners are simplified. Loose cables are omitted.',
+        zh='这是配宽幅深度相机的 ArmPi Ultra。机械臂五轴和夹爪的一个驱动均静态展示。标称高度 450 毫米对应直立姿态，'
+           '此处机械臂弯曲。蓝灰两色用于区分主要部件。底座保留外罩，未显示罩内电路板和接口，也未单独显示镜头和线缆。'
+           '舵机外壳、夹爪连杆和紧固件已简化。')],
+))
+
+CATALOG.append(dict(
+    gri='hiwonder-clawpi', cat='education', variant='ClawPi – Mecanum chassis with LiDAR and front claw',
+    src='git:https://github.com/Hiwonder/ClawPi@fcc6053c1955e01686718bfc4b7daeafa50f6756:'
+        'src/simulations/clawpi_description/urdf/clawpi.xacro',
+    author='Hiwonder', origin='maker', source_label='Hiwonder ClawPi – ROS 2', license='MIT', license_file='LICENSE',
+    opts=dict(motion=r'(?!)', yaw_deg=7, colour=[.61, .64, .68, 1],
+              parts={r'base_link': 'base', r'lidar': 'sensor', r'claw': 'gripper'}),
+    ref_images=[
+        dict(page='https://wiki.hiwonder.com/projects/ClawPi/en/latest/docs/1.%20ClawPi%20User%20Manual.html',
+             url='https://wiki.hiwonder.com/projects/ClawPi/en/latest/assets/image03.ChA7AGmU.webp',
+             note='Fully equipped ClawPi with front claw and upper laser scanner, third kit pictured in the user manual.'),
+    ],
+    claims=[
+        'The official ClawPi ROS 2 package includes mecanum.xacro from clawpi.xacro. The Git LFS pointers for '
+        'base_link, lidar_link and claw_link match the downloaded STL sizes and SHA-256 values. See sources/lfs.json '
+        'and the original pointer files. Only this package is used. Its licence field is a TODO template; the root '
+        'MIT licence credits Hiwonder. The manual and product photo show the configuration with both accessories.',
+        'The single base_link.STL omits the exposed board stack, side ports and screen graphics. See '
+        'sources/native-base.stl and its unmodified silhouette projections in sources/native-base.png. '
+        'No other file in this package supplies those missing electronics. They are explicitly identified as absent.',
+        'Three fixed visual links. In the native frame the full assembly is 313.85 × 169.94 × 170.31 mm vs '
+        '313.5 × 170 × 170 mm. The viewer turns the whole car. Measured span and final GLB vertex checks in sources/geometry.json.'],
+    photo_resolution=[dict(part=x, kind='c', note='The original static ROS model combines wheels and equipment into '
+                           'the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, '
+                           'side ports, screen graphics and loose wiring are absent from the native base mesh.')
+                      for x in ('Camera', 'Wheels', 'Electronics', 'Chassis', 'Screen', 'Display', 'Claw', 'LiDAR',
+                                'Sensor', 'Cables', 'Circuit board', 'Fasteners', 'Wiring', 'Rollers', 'Ports',
+                                'Board stack', 'Exposed board stack', 'Side ports', 'Connectors')],
+    limits=[dict(
+        en='ClawPi with the front claw and LiDAR fitted. The grey model separates the claw and scanner from the chassis. '
+           'The wheels and camera stay with the body. The real camera can pan and tilt; this view is static. '
+           'The maker model omits the exposed circuit board stack and side ports visible below the scanner, '
+           'the screen graphics and the wiring. Rollers, optics and fasteners are simplified.',
+        zh='这是安装前夹爪和激光雷达的 ClawPi。灰色模型将夹爪、雷达与底盘分开，车轮和相机随车身显示。'
+           '实机相机可水平和俯仰转动，此处仅静态展示。厂商模型未包含雷达下方外露的多层电路板和侧面接口，也未显示屏幕内容和线缆。'
+           '滚子、光学件和紧固件已简化。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

@@ -1,0 +1,317 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "hiwonder-clawpi",
+ "robot": "hiwonder-clawpi",
+ "asset": false,
+ "options": [],
+ "category": "education",
+ "variant": "ClawPi – Mecanum chassis with LiDAR and front claw",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 3,
+  "faces": 194404,
+  "bytes": 1043924
+ },
+ "height_m": 0.17,
+ "size_m": [
+  0.321,
+  0.19,
+  0.17
+ ],
+ "faces": 194404,
+ "bytes": 1043924,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.0394,
+    0.0508,
+    -0.0033
+   ],
+   "faces": 187239
+  },
+  {
+   "node": "n1",
+   "name": "lidar_link",
+   "part": "sensor",
+   "parent": "n0",
+   "ex": [
+    -0.032,
+    0.0972,
+    0.006
+   ],
+   "c": [
+    -0.0715,
+    0.148,
+    0.0028
+   ],
+   "faces": 1628
+  },
+  {
+   "node": "n2",
+   "name": "claw_link",
+   "part": "gripper",
+   "parent": "n0",
+   "ex": [
+    0.13,
+    -0.0225,
+    -0.0108
+   ],
+   "c": [
+    0.0906,
+    0.0284,
+    -0.0141
+   ],
+   "faces": 5537
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.0394,
+    0.0508,
+    -0.0033
+   ],
+   "fields": []
+  },
+  {
+   "part": "sensor",
+   "nodes": [
+    "n1"
+   ],
+   "anchor": [
+    -0.0715,
+    0.148,
+    0.0028
+   ],
+   "fields": []
+  },
+  {
+   "part": "gripper",
+   "nodes": [
+    "n2"
+   ],
+   "anchor": [
+    0.0906,
+    0.0284,
+    -0.0141
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "Hiwonder ClawPi – ROS 2 / clawpi",
+ "source_url": "https://github.com/Hiwonder/ClawPi/tree/fcc6053c1955/src/simulations/clawpi_description/urdf",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/Hiwonder/ClawPi",
+  "commit": "fcc6053c1955e01686718bfc4b7daeafa50f6756",
+  "file": "src/simulations/clawpi_description/urdf/clawpi.xacro",
+  "format": "xacro",
+  "author": "Hiwonder",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T14:04:31Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.61, 0.64, 0.68, 1]",
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "ClawPi with the front claw and LiDAR fitted. The grey model separates the claw and scanner from the chassis. The wheels and camera stay with the body. The real camera can pan and tilt; this view is static. The maker model omits the exposed circuit board stack and side ports visible below the scanner, the screen graphics and the wiring. Rollers, optics and fasteners are simplified.",
+   "zh": "这是安装前夹爪和激光雷达的 ClawPi。灰色模型将夹爪、雷达与底盘分开，车轮和相机随车身显示。实机相机可水平和俯仰转动，此处仅静态展示。厂商模型未包含雷达下方外露的多层电路板和侧面接口，也未显示屏幕内容和线缆。滚子、光学件和紧固件已简化。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Camera",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Wheels",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Electronics",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Chassis",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Screen",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Display",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Claw",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "LiDAR",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Sensor",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Cables",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Circuit board",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Fasteners",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Wiring",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Rollers",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Ports",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Board stack",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Exposed board stack",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Side ports",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  },
+  {
+   "part": "Connectors",
+   "kind": "c",
+   "note": "The original static ROS model combines wheels and equipment into the chassis. Plain grey finish, simplified optics and rollers. The exposed board stack, side ports, screen graphics and loose wiring are absent from the native base mesh."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "3 nodes in GLB, 3 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1019 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.61, 0.64, 0.68, 1]; motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.17 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

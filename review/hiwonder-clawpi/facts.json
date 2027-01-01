@@ -1,0 +1,347 @@
+{
+ "key": "hiwonder-clawpi",
+ "model_version": "912f37b69ccd",
+ "gri_listing": {
+  "slug": "hiwonder-clawpi",
+  "name": "ClawPi",
+  "maker": "Hiwonder",
+  "maker_website": "https://www.hiwonder.com",
+  "family": null,
+  "category": "education",
+  "category_labels": {
+   "name_en": "Education & toy robots",
+   "name_zh": "教育与娱乐机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/hiwonder-clawpi",
+  "photo_source_page": "https://www.hiwonder.com/products/clawpi-ros2"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "AI and robotics education, autonomous driving, visual object tracking",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  },
+  {
+   "field_key": "battery",
+   "value_text": "2200 mAh",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  },
+  {
+   "field_key": "camera",
+   "value_text": "480P camera, 2DOF pan-tilt, vertical 130°, horizontal 180°",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "Raspberry Pi 5",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "313.5 × 170 × 170 mm",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  },
+  {
+   "field_key": "edu_type",
+   "value_text": "ROS2 AI robot car",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  },
+  {
+   "field_key": "programming",
+   "value_text": "Python",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "TOF LiDAR, HD camera",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ROS 2, Python, OpenCV, MediaPipe, YOLO26, OpenClaw AI agent",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 1.13,
+   "unit": "kg",
+   "value_text": "1.13 kg (Ultimate Kit)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/clawpi-ros2"
+  }
+ ],
+ "asset": {
+  "variant_label": "ClawPi – Mecanum chassis with LiDAR and front claw",
+  "options_shown": [],
+  "source_repository": "https://github.com/Hiwonder/ClawPi",
+  "commit": "fcc6053c1955e01686718bfc4b7daeafa50f6756",
+  "file_in_repository": "src/simulations/clawpi_description/urdf/clawpi.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/Hiwonder/ClawPi/tree/fcc6053c1955/src/simulations/clawpi_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "clawpi.xacro",
+   "name_attr": "clawpi",
+   "links": [
+    "base_footprint",
+    "base_link",
+    "imu_link",
+    "lidar_link",
+    "lidar_frame",
+    "claw_link"
+   ],
+   "joints": [
+    "base_footprint_to_base_link (fixed)",
+    "imu_joint (fixed)",
+    "lidar_joint (fixed)",
+    "lidar_frame_joint (fixed)",
+    "claw_joint (fixed)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.61, 0.64, 0.68, 1]",
+   "motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+  ],
+  "claims_to_verify": [
+   "The official ClawPi ROS 2 package includes mecanum.xacro from clawpi.xacro. The Git LFS pointers for base_link, lidar_link and claw_link match the downloaded STL sizes and SHA-256 values. See sources/lfs.json and the original pointer files. Only this package is used. Its licence field is a TODO template; the root MIT licence credits Hiwonder. The manual and product photo show the configuration with both accessories.",
+   "The single base_link.STL omits the exposed board stack, side ports and screen graphics. See sources/native-base.stl and its unmodified silhouette projections in sources/native-base.png. No other file in this package supplies those missing electronics. They are explicitly identified as absent.",
+   "Three fixed visual links. In the native frame the full assembly is 313.85 × 169.94 × 170.31 mm vs 313.5 × 170 × 170 mm. The viewer turns the whole car. Measured span and final GLB vertex checks in sources/geometry.json."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 Hiwonder\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "sensor",
+    "components": 1
+   },
+   {
+    "part": "gripper",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "ClawPi with the front claw and LiDAR fitted. The grey model separates the claw and scanner from the chassis. The wheels and camera stay with the body. The real camera can pan and tilt; this view is static. The maker model omits the exposed circuit board stack and side ports visible below the scanner, the screen graphics and the wiring. Rollers, optics and fasteners are simplified."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/hiwonder-clawpi-fb0428ba1e7a733297756b086d762c028d86eebe501488d1372d096cbc7dbdc3.png",
+   "page": "https://www.hiwonder.com/products/clawpi-ros2",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://wiki.hiwonder.com/projects/ClawPi/en/latest/assets/image03.ChA7AGmU.webp",
+   "page": "https://wiki.hiwonder.com/projects/ClawPi/en/latest/docs/1.%20ClawPi%20User%20Manual.html",
+   "note": "Fully equipped ClawPi with front claw and upper laser scanner, third kit pictured in the user manual."
+  }
+ ],
+ "measured": {
+  "height_m": 0.17,
+  "overall_extent_m": [
+   0.321,
+   0.19
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 3,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "3 nodes in GLB, 3 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1019 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.61, 0.64, 0.68, 1]; motion: 0 joints are excluded from animation by the package motion filter, which animates only the joints it matches ()"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.17 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1043924 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "3 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.321 x 0.170 x 0.190 m vs manifest h 0.17"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "194404 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "3 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "3/3 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.23 m from centre (size 0.32 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "5.5 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 194404,
+   "verts": 99026,
+   "meshes": 3,
+   "bytes": 1043924,
+   "size": [
+    0.3206855356693268,
+    0.1703108698129654,
+    0.18981486558914185
+   ],
+   "minY": -0.03973209313905751,
+   "gpuMB": 5.5
+  }
+ }
+}

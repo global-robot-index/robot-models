@@ -1,0 +1,386 @@
+{
+ "key": "hiwonder-armpi-ultra",
+ "model_version": "ffff2686ec88",
+ "gri_listing": {
+  "slug": "hiwonder-armpi-ultra",
+  "name": "ArmPi Ultra",
+  "maker": "Hiwonder",
+  "maker_website": "https://www.hiwonder.com",
+  "family": null,
+  "category": "education",
+  "category_labels": {
+   "name_en": "Education & toy robots",
+   "name_zh": "教育与娱乐机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/hiwonder-armpi-ultra",
+  "photo_source_page": "https://www.hiwonder.com/products/armpi-ultra"
+ },
+ "gri_specs": [
+  {
+   "field_key": "applications",
+   "value_text": "intelligent transport, smart home assistant, waste sorting, item sorting",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "camera",
+   "value_text": "USB monocular camera or Aurora depth camera (depending on version)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "USB 2.0 ×2, USB 3.0 ×2, serial port",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "STM32F103RBT6 controller",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "dimensions_mm",
+   "value_text": "288 × 177 × 450 mm",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "edu_type",
+   "value_text": "desktop AI vision robotic arm for ROS education",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "material",
+   "value_text": "all-metal structure, anodized surface",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "programming",
+   "value_text": "Python, C, C++, JavaScript",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "3D depth camera",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "servo_count",
+   "value_num": 6,
+   "unit": "servos",
+   "value_text": "6 servos",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ROS2, PC software, iOS / Android app",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "7.4 V DC, 6 A",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 1.47,
+   "unit": "kg",
+   "value_text": "1.47 kg (Standard kit)",
+   "confirmed_twice_on": "https://www.hiwonder.com/products/armpi-ultra"
+  }
+ ],
+ "asset": {
+  "variant_label": "ArmPi Ultra – arm with depth camera and gripper",
+  "options_shown": [],
+  "source_repository": "https://github.com/Hiwonder/ArmPi-Ultra",
+  "commit": "25e62ae59d6b2aaa7626e698b885b1be344464fe",
+  "file_in_repository": "simulations/armpi_ultra_description/urdf/armpi_ultra.xacro",
+  "format": "xacro",
+  "source_folder_url": "https://github.com/Hiwonder/ArmPi-Ultra/tree/25e62ae59d6b/simulations/armpi_ultra_description/urdf",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "armpi_ultra.xacro",
+   "name_attr": "armpi_ultra",
+   "links": [
+    "base_link",
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "gripper_link",
+    "end_effector_link",
+    "camera_connet_link",
+    "r_link",
+    "l_link",
+    "l_in_link",
+    "l_out_link",
+    "r_in_link",
+    "r_out_link"
+   ],
+   "joints": [
+    "joint1 (revolute)",
+    "joint2 (revolute)",
+    "joint3 (revolute)",
+    "joint4 (revolute)",
+    "joint5 (revolute)",
+    "gripper_joint (fixed)",
+    "end_effector_joint (fixed)",
+    "camera_connet_joint (fixed)",
+    "r_joint (revolute)",
+    "l_joint (revolute)",
+    "l_in_joint (revolute)",
+    "l_out_joint (revolute)",
+    "r_in_joint (revolute)",
+    "r_out_joint (revolute)"
+   ],
+   "xacro_arguments_used": {},
+   "expanded_from": "names read from the URDF produced by expanding the xacro with these arguments"
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.57, 0.6, 0.66, 1]",
+   "colours: one main colour per part as shown in the maker's photo for link1, link2, link3, link4",
+   "motion: 11 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, r_joint, ...)"
+  ],
+  "claims_to_verify": [
+   "Hiwonder’s ROS 2 display.launch.py selects armpi_ultra.xacro, not the separate standalone CAD-export URDF. All fourteen visual links are retained. Five arm axes and one gripper drive; five other gripper joints follow r_joint. The root MIT licence names Hiwonder, the package licence field is a TODO placeholder. No external components.",
+   "With the arm straight and r_joint at 0.95 radians the maker geometry measures 288.45 × 177.07 × 449.58 mm versus the published 288 × 177 × 450 mm. This same jaw opening is used in the bent pose. The pose and unscaled link-by-link checks on the final GLB are in sources/geometry.json. The native base STL and its orthographic projections in sources/ show that the open space beneath the board cover is present in the original geometry. The circuit boards and their ports are not included."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT License"
+  },
+  "licence_file_excerpt": "MIT License\n\nCopyright (c) 2026 Hiwonder\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 5
+   },
+   {
+    "part": "gripper",
+    "components": 7
+   },
+   {
+    "part": "sensor",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "ArmPi Ultra with the wide depth camera. The five arm axes and one gripper drive are held still. The listed 450 mm height refers to an upright arm; this one is bent. Blue and grey distinguish the main parts. The base cover is shown without the circuit boards and ports beneath it. The camera face has no individual lenses. Servo housings, finger links and fasteners are simplified. Loose cables are omitted."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/hiwonder-armpi-ultra-712c7eac8d94f39c64ec929109867c25bb98b4b1154edf9464ed17a13bda7366.png",
+   "page": "https://www.hiwonder.com/products/armpi-ultra",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://wiki.hiwonder.com/projects/ArmPi-Ultra/en/latest/assets/1.BkOA2_cJ.webp",
+   "page": "https://wiki.hiwonder.com/projects/ArmPi-Ultra/en/latest/docs/1.ArmPi_Ultra_User_Manual.html",
+   "note": "ArmPi Ultra with the wide depth camera at the wrist. A separate monocular camera is pictured later in the manual."
+  }
+ ],
+ "measured": {
+  "height_m": 0.291,
+  "overall_extent_m": [
+   0.41,
+   0.192
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 14,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "14 nodes in GLB, 14 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1111 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.57, 0.6, 0.66, 1]; colours: one main colour per part as shown in the maker's photo for link1, link2, link3, link4; motion: 11 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, r_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.291 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1138644 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "14 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.410 x 0.291 x 0.192 m vs manifest h 0.291"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=-0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "220090 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "14 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "14/14 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.38 m from centre (size 0.41 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 220090,
+   "verts": 108776,
+   "meshes": 14,
+   "bytes": 1138644,
+   "size": [
+    0.4097534418106079,
+    0.2911156415939331,
+    0.19155728816986084
+   ],
+   "minY": -0.04171393007645326,
+   "gpuMB": 6.1
+  }
+ }
+}

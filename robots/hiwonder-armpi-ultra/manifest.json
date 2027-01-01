@@ -1,0 +1,507 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "hiwonder-armpi-ultra",
+ "robot": "hiwonder-armpi-ultra",
+ "asset": false,
+ "options": [],
+ "category": "education",
+ "variant": "ArmPi Ultra – arm with depth camera and gripper",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 14,
+  "faces": 220000,
+  "bytes": 1138644
+ },
+ "height_m": 0.291,
+ "size_m": [
+  0.41,
+  0.192,
+  0.291
+ ],
+ "faces": 220000,
+ "bytes": 1138644,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    0.0077,
+    0.0264,
+    -0.0035
+   ],
+   "faces": 127590
+  },
+  {
+   "node": "n1",
+   "name": "link1",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.0072,
+    0.053,
+    -0.0016
+   ],
+   "c": [
+    0.0149,
+    0.0793,
+    -0.005
+   ],
+   "faces": 31378
+  },
+  {
+   "node": "n2",
+   "name": "link2",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    -0.0088,
+    0.1175,
+    -0.0026
+   ],
+   "c": [
+    -0.001,
+    0.1439,
+    -0.0061
+   ],
+   "faces": 20114
+  },
+  {
+   "node": "n3",
+   "name": "link3",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.0158,
+    0.2028,
+    -0.0062
+   ],
+   "c": [
+    0.0236,
+    0.2292,
+    -0.0096
+   ],
+   "faces": 77120
+  },
+  {
+   "node": "n4",
+   "name": "link4",
+   "part": "arm",
+   "parent": "n3",
+   "ex": [
+    0.072,
+    0.2102,
+    -0.0089
+   ],
+   "c": [
+    0.0798,
+    0.2366,
+    -0.0123
+   ],
+   "faces": 45794
+  },
+  {
+   "node": "n5",
+   "name": "link5",
+   "part": "arm",
+   "parent": "n4",
+   "ex": [
+    0.1209,
+    0.2012,
+    -0.0147
+   ],
+   "c": [
+    0.1,
+    0.2328,
+    -0.0147
+   ],
+   "faces": 2376
+  },
+  {
+   "node": "n6",
+   "name": "gripper_link",
+   "part": "gripper",
+   "parent": "n5",
+   "ex": [
+    0.1569,
+    0.1666,
+    -0.0131
+   ],
+   "c": [
+    0.1271,
+    0.2067,
+    -0.0136
+   ],
+   "faces": 6847
+  },
+  {
+   "node": "n7",
+   "name": "camera_connet_link",
+   "part": "sensor",
+   "parent": "n4",
+   "ex": [
+    0.114,
+    0.2508,
+    -0.0142
+   ],
+   "c": [
+    0.1217,
+    0.2772,
+    -0.0177
+   ],
+   "faces": 25974
+  },
+  {
+   "node": "n8",
+   "name": "r_link",
+   "part": "gripper",
+   "parent": "n6",
+   "ex": [
+    0.1828,
+    0.2061,
+    0.0033
+   ],
+   "c": [
+    0.1394,
+    0.2255,
+    -0.0057
+   ],
+   "faces": 384
+  },
+  {
+   "node": "n9",
+   "name": "l_link",
+   "part": "gripper",
+   "parent": "n6",
+   "ex": [
+    0.1709,
+    0.1996,
+    -0.0479
+   ],
+   "c": [
+    0.1352,
+    0.2258,
+    -0.0336
+   ],
+   "faces": 485
+  },
+  {
+   "node": "n10",
+   "name": "l_in_link",
+   "part": "gripper",
+   "parent": "n6",
+   "ex": [
+    0.1945,
+    0.1746,
+    -0.045
+   ],
+   "c": [
+    0.1572,
+    0.2131,
+    -0.039
+   ],
+   "faces": 260
+  },
+  {
+   "node": "n11",
+   "name": "l_out_link",
+   "part": "gripper",
+   "parent": "n10",
+   "ex": [
+    0.2363,
+    0.1591,
+    -0.0679
+   ],
+   "c": [
+    0.1824,
+    0.2038,
+    -0.0529
+   ],
+   "faces": 1601
+  },
+  {
+   "node": "n12",
+   "name": "r_in_link",
+   "part": "gripper",
+   "parent": "n6",
+   "ex": [
+    0.2047,
+    0.1761,
+    -0.0021
+   ],
+   "c": [
+    0.1611,
+    0.2135,
+    -0.0057
+   ],
+   "faces": 260
+  },
+  {
+   "node": "n13",
+   "name": "r_out_link",
+   "part": "gripper",
+   "parent": "n12",
+   "ex": [
+    0.2506,
+    0.1601,
+    0.0097
+   ],
+   "c": [
+    0.1896,
+    0.2036,
+    0.0016
+   ],
+   "faces": 1608
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    0.0077,
+    0.0264,
+    -0.0035
+   ],
+   "fields": []
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5"
+   ],
+   "anchor": [
+    0.0236,
+    0.2292,
+    -0.0096
+   ],
+   "fields": []
+  },
+  {
+   "part": "gripper",
+   "nodes": [
+    "n6",
+    "n8",
+    "n9",
+    "n10",
+    "n11",
+    "n12",
+    "n13"
+   ],
+   "anchor": [
+    0.1611,
+    0.2135,
+    -0.0057
+   ],
+   "fields": []
+  },
+  {
+   "part": "sensor",
+   "nodes": [
+    "n7"
+   ],
+   "anchor": [
+    0.1217,
+    0.2772,
+    -0.0177
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "Hiwonder ArmPi Ultra – ROS 2 / armpi_ultra",
+ "source_url": "https://github.com/Hiwonder/ArmPi-Ultra/tree/25e62ae59d6b/simulations/armpi_ultra_description/urdf",
+ "license": "MIT: MIT License",
+ "provenance": {
+  "repository": "https://github.com/Hiwonder/ArmPi-Ultra",
+  "commit": "25e62ae59d6b2aaa7626e698b885b1be344464fe",
+  "file": "simulations/armpi_ultra_description/urdf/armpi_ultra.xacro",
+  "format": "xacro",
+  "author": "Hiwonder",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T14:04:25Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.57, 0.6, 0.66, 1]",
+   "colours: one main colour per part as shown in the maker's photo for link1, link2, link3, link4",
+   "motion: 11 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, r_joint, ...)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT License"
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "ArmPi Ultra with the wide depth camera. The five arm axes and one gripper drive are held still. The listed 450 mm height refers to an upright arm; this one is bent. Blue and grey distinguish the main parts. The base cover is shown without the circuit boards and ports beneath it. The camera face has no individual lenses. Servo housings, finger links and fasteners are simplified. Loose cables are omitted.",
+   "zh": "这是配宽幅深度相机的 ArmPi Ultra。机械臂五轴和夹爪的一个驱动均静态展示。标称高度 450 毫米对应直立姿态，此处机械臂弯曲。蓝灰两色用于区分主要部件。底座保留外罩，未显示罩内电路板和接口，也未单独显示镜头和线缆。舵机外壳、夹爪连杆和紧固件已简化。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Base",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Arm",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Gripper",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Camera",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Depth camera",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Jaws",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Wiring",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Ports",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Claw",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Lens",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Servos",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Fasteners",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Electronics",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Cables",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  },
+  {
+   "part": "Circuit board",
+   "kind": "c",
+   "note": "Original camera and gripper housings, simplified lenses, linkage details, black servos and fasteners; display colours by link, circuit boards, side ports and wiring absent."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "14 nodes in GLB, 14 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1111 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.57, 0.6, 0.66, 1]; colours: one main colour per part as shown in the maker's photo for link1, link2, link3, link4; motion: 11 joints are excluded from animation by the package motion filter, which animates only the joints it matches (joint1, joint2, joint3, joint4, joint5, r_joint, ...)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.291 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

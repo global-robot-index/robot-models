@@ -1,0 +1,206 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "ffff2686ec88",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2e6df09cffeNy07YkyuxOc4x3",
+ "started": "2027-01-01T14:05:39Z",
+ "seconds": 41,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "webfetch",
+  "grep",
+  "read",
+  "read",
+  "read"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": ".",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/geometry.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/urdf/armpi_ultra.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/LICENSE",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.hiwonder.com/products/armpi-ultra",
+   "ok": false,
+   "note": "StatusCode: non 2xx status code (429 GET https://www.hiwonder.com/products/armpi-ultra)"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/ArmPi-Ultra/tree/25e62ae59d6b/simulations/armpi_ultra_description/urdf",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "preview-still.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/urdf/gripper.urdf.xacro",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/launch/display.launch.py",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/package.xml",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://wiki.hiwonder.com/projects/ArmPi-Ultra/en/latest/docs/1.ArmPi_Ultra_User_Manual.html",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://github.com/Hiwonder/ArmPi-Ultra/tree/25e62ae59d6b/simulations/armpi_ultra_description/meshes",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "grep",
+   "target": "sources/complete-git-tree.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/README.md.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sources/native-base.png",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "sheet.png",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The maker’s pinned xacro names the robot armpi_ultra, and its repository README describes Hiwonder’s ArmPi Ultra desktop arm with six servos. The model’s form and upright dimensions are consistent with the listing."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The source includes a camera visual and gripper links; the rendered model shows a wide camera and gripper. Hiwonder’s manual lists a depth camera for the Standard and Advanced kits."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The pinned repository has a root MIT licence; the inspected mesh directory and source-tree inventory show no separate mesh licence. The package.xml licence field is a TODO placeholder, not an exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The MIT licence permits use, modification, publication, distribution and sale, provided the copyright and permission notices are retained. Facts state the licence copy ships with the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "sources/geometry.json reports an upright source span of 288.45 × 177.07 × 449.58 mm, consistent with the listed 288 × 177 × 450 mm. The shipped model is bent, explaining its lower measured height."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The xacro has five arm revolute joints; the gripper xacro has one drive joint and five mimics, consistent with the maker README’s six servos. The displayed model is static, and the visitor limitation expressly says the axes and gripper drive are held still."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The parts correspond to source visual links, and the explode note describes visual separation rather than disassembly. The missing boards, ports, camera lenses and cables are disclosed; the native-base projection supports the empty space under the cover."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "sources/geometry.json",
+   "sources/complete-git-tree.txt",
+   "sources/README.md.txt",
+   "sources/native-base.png",
+   "preview-still.png",
+   "sheet.png",
+   "refs/02-maker.jpg",
+   "https://github.com/Hiwonder/ArmPi-Ultra/tree/25e62ae59d6b/simulations/armpi_ultra_description/urdf",
+   "https://github.com/Hiwonder/ArmPi-Ultra/tree/25e62ae59d6b/simulations/armpi_ultra_description/meshes",
+   "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/LICENSE",
+   "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/urdf/armpi_ultra.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/urdf/gripper.urdf.xacro",
+   "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/launch/display.launch.py",
+   "https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/package.xml",
+   "https://wiki.hiwonder.com/projects/ArmPi-Ultra/en/latest/docs/1.ArmPi_Ultra_User_Manual.html",
+   "https://www.hiwonder.com/products/armpi-ultra (fetch returned HTTP 429)"
+  ],
+  "summary": "The maker’s source, MIT licence, measured geometry and disclosed static presentation support publication; the product page itself was unavailable, but the maker’s manual and repository were accessible."
+ },
+ "raw": "{\n  \"verdict\": \"pass\",\n  \"criteria\": {\n    \"identity\": {\n      \"result\": \"pass\",\n      \"note\": \"The maker’s pinned xacro names the robot armpi_ultra, and its repository README describes Hiwonder’s ArmPi Ultra desktop arm with six servos. The model’s form and upright dimensions are consistent with the listing.\"\n    },\n    \"variant_label\": {\n      \"result\": \"pass\",\n      \"note\": \"The source includes a camera visual and gripper links; the rendered model shows a wide camera and gripper. Hiwonder’s manual lists a depth camera for the Standard and Advanced kits.\"\n    },\n    \"licence_covers_asset\": {\n      \"result\": \"pass\",\n      \"note\": \"The pinned repository has a root MIT licence; the inspected mesh directory and source-tree inventory show no separate mesh licence. The package.xml licence field is a TODO placeholder, not an exclusion.\"\n    },\n    \"licence_permits_use\": {\n      \"result\": \"pass\",\n      \"note\": \"The MIT licence permits use, modification, publication, distribution and sale, provided the copyright and permission notices are retained. Facts state the licence copy ships with the package.\"\n    },\n    \"dimensions_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"sources/geometry.json reports an upright source span of 288.45 × 177.07 × 449.58 mm, consistent with the listed 288 × 177 × 450 mm. The shipped model is bent, explaining its lower measured height.\"\n    },\n    \"dof_vs_specs\": {\n      \"result\": \"pass\",\n      \"note\": \"The xacro has five arm revolute joints; the gripper xacro has one drive joint and five mimics, consistent with the maker README’s six servos. The displayed model is static, and the visitor limitation expressly says the axes and gripper drive are held still.\"\n    },\n    \"no_fabrication\": {\n      \"result\": \"pass\",\n      \"note\": \"The parts correspond to source visual links, and the explode note describes visual separation rather than disassembly. The missing boards, ports, camera lenses and cables are disclosed; the native-base projection supports the empty space under the cover.\"\n    }\n  },\n  \"defects\": [],\n  \"sources_checked\": [\n    \"facts.json\",\n    \"sources/geometry.json\",\n    \"sources/complete-git-tree.txt\",\n    \"sources/README.md.txt\",\n    \"sources/native-base.png\",\n    \"preview-still.png\",\n    \"sheet.png\",\n    \"refs/02-maker.jpg\",\n    \"https://github.com/Hiwonder/ArmPi-Ultra/tree/25e62ae59d6b/simulations/armpi_ultra_description/urdf\",\n    \"https://github.com/Hiwonder/ArmPi-Ultra/tree/25e62ae59d6b/simulations/armpi_ultra_description/meshes\",\n    \"https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/LICENSE\",\n    \"https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/urdf/armpi_ultra.xacro\",\n    \"https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/urdf/gripper.urdf.xacro\",\n    \"https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/launch/display.launch.py\",\n    \"https://raw.githubusercontent.com/Hiwonder/ArmPi-Ultra/25e62ae59d6b2aaa7626e698b885b1be344464fe/simulations/armpi_ultra_description/package.xml\",\n    \"https://wiki.hiwonder.com/projects/ArmPi-Ultra/en/latest/docs/1.ArmPi_Ultra_User_Manual.html\",\n    \"https://www.hiwonder.com/products/armpi-ultra (fetch returned HTTP 429)\"\n  ],\n  \"summary\": \"The maker’s source, MIT licence, measured geometry and disclosed static presentation support publication; the product page itself was unavailable, but the maker’s manual and repository were accessible.\"\n}",
+ "sandbox": true,
+ "listing_sha": "dcd3d9a834dd",
+ "evidence_basis": "45b26bf6b7c7"
+}
