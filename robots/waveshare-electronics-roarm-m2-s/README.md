@@ -1,7 +1,7 @@
 # Waveshare RoArm-M2-S 3D model
 
 **Model shown:** RoArm-M2-S with gripper (EM0)  
-Specs, photos and sources: [Waveshare RoArm-M2-S on Global Robot Index](https://globalrobotindex.com/en/robots/waveshare-electronics-roarm-m2-s).  
+Interactive 3D, specs and sources: [Waveshare RoArm-M2-S on Global Robot Index](https://globalrobotindex.com/en/robots/waveshare-electronics-roarm-m2-s#model3d).  
 See also: [中文页面](https://globalrobotindex.com/zh/robots/waveshare-electronics-roarm-m2-s) · [all Waveshare robots](https://globalrobotindex.com/en/companies/waveshare) · [all 3D models](https://globalrobotindex.com/en/3d-models).
 
 ## Original source (credit)
@@ -30,7 +30,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 ## Package
 
 - [`manifest.json`](manifest.json): parts, joints, explode directions, source, licence and checks.
-- `model.glb` (not stored in git): rebuild it with `python -m gri_models.build =waveshare-electronics-roarm-m2-s`.
+- `model.glb` (not stored in git): [download the live file](https://globalrobotindex.com/models/waveshare-electronics-roarm-m2-s--e16e8c9ac5dd.glb) (version `e16e8c9ac5dd`), or rebuild it with `python -m gri_models.build =waveshare-electronics-roarm-m2-s`.
 - Size: 0.381 m tall, 220000 triangles, 1023 KB.
 - Fidelity: level 3, engineering description.
 - Independent review records: [`review/waveshare-electronics-roarm-m2-s/`](../../review/waveshare-electronics-roarm-m2-s/).

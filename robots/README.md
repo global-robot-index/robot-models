@@ -1,6 +1,6 @@
 # Robot 3D models
 
-333 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
+335 packages. Each folder credits its original source in full and holds the licence notices. The interactive models are on [Global Robot Index](https://globalrobotindex.com/en/3d-models).
 
 | Robot | Model shown | Original source | Licence | Live on GRI |
 |---|---|---|---|---|
@@ -308,6 +308,8 @@
 | [Universal Robots UR3e](universal-robots-ur3e/) | UR3e | [UniversalRobots/Universal_Robots_ROS2_Description](https://github.com/UniversalRobots/Universal_Robots_ROS2_Description) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/universal-robots-ur3e#model3d) |
 | [Universal Robots UR5e](universal-robots-ur5e/) | UR5e | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/universal-robots-ur5e#model3d) |
 | [Universal Robots UR7e](universal-robots-ur7e/) | UR7e | [UniversalRobots/Universal_Robots_ROS2_Description](https://github.com/UniversalRobots/Universal_Robots_ROS2_Description) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/universal-robots-ur7e#model3d) |
+| [Waveshare RoArm-M1](waveshare-electronics-roarm-m1/) | RoArm-M1 with gripper | [https://files.waveshare.com/upload/f/fb/Roarm_ws.zip](https://files.waveshare.com/upload/f/fb/Roarm_ws.zip) | MIT | [3D view](https://globalrobotindex.com/en/robots/waveshare-electronics-roarm-m1#model3d) |
+| [Waveshare RoArm-M2-S](waveshare-electronics-roarm-m2-s/) | RoArm-M2-S with gripper (EM0) | [https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip](https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip) | MIT | [3D view](https://globalrobotindex.com/en/robots/waveshare-electronics-roarm-m2-s#model3d) |
 | [Xiaomi CyberDog 2](xiaomi-cyberdog-2/) | CyberDog 2 (standing pose) | [MiRoboticsLab/cyberdog_simulator](https://github.com/MiRoboticsLab/cyberdog_simulator) | Apache-2.0 | [3D view](https://globalrobotindex.com/en/robots/xiaomi-cyberdog-2#model3d) |
 | [Yaskawa Motoman AR2010](yaskawa-motoman-ar2010/) | AR2010 (Yaskawa model file "ar2010") | [Yaskawa-Global/motoman_ros2_support_packages](https://github.com/Yaskawa-Global/motoman_ros2_support_packages) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/yaskawa-motoman-ar2010#model3d) |
 | [Yaskawa Motoman GP110](yaskawa-motoman-gp110/) | GP110 (Yaskawa model file "gp110") | [Yaskawa-Global/motoman_ros2_support_packages](https://github.com/Yaskawa-Global/motoman_ros2_support_packages) | BSD-3-Clause | [3D view](https://globalrobotindex.com/en/robots/yaskawa-motoman-gp110#model3d) |
