@@ -1,0 +1,291 @@
+{
+ "schema": "gri-robot-package/1",
+ "slug": "waveshare-electronics-roarm-m2-s",
+ "robot": "waveshare-electronics-roarm-m2-s",
+ "asset": false,
+ "options": [],
+ "category": "education",
+ "variant": "RoArm-M2-S with gripper (EM0)",
+ "model": {
+  "file": "model.glb",
+  "format": "glb",
+  "compression": "EXT_meshopt_compression",
+  "units": "m",
+  "up": "+y",
+  "ground": "y=0",
+  "nodes": 5,
+  "faces": 220000,
+  "bytes": 1047720
+ },
+ "height_m": 0.381,
+ "size_m": [
+  0.37,
+  0.085,
+  0.381
+ ],
+ "faces": 220000,
+ "bytes": 1047720,
+ "fidelity": {
+  "level": 3,
+  "key": "engineering-description",
+  "label": "Engineering description"
+ },
+ "modes": [
+  "orbit",
+  "explode",
+  "parts"
+ ],
+ "bodies": [
+  {
+   "node": "n0",
+   "name": "base_link",
+   "part": "base",
+   "parent": null,
+   "ex": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "c": [
+    -0.1312,
+    0.037,
+    0.0017
+   ],
+   "faces": 280460
+  },
+  {
+   "node": "n1",
+   "name": "l1_link",
+   "part": "arm",
+   "parent": "n0",
+   "ex": [
+    0.0023,
+    0.076,
+    -0.0018
+   ],
+   "c": [
+    -0.1289,
+    0.113,
+    -0.0001
+   ],
+   "faces": 126604
+  },
+  {
+   "node": "n2",
+   "name": "l2_link",
+   "part": "arm",
+   "parent": "n1",
+   "ex": [
+    0.003,
+    0.2086,
+    -0.0019
+   ],
+   "c": [
+    -0.1282,
+    0.2455,
+    -0.0002
+   ],
+   "faces": 82208
+  },
+  {
+   "node": "n3",
+   "name": "l3_link",
+   "part": "arm",
+   "parent": "n2",
+   "ex": [
+    0.164,
+    0.3213,
+    -0.0043
+   ],
+   "c": [
+    0.0328,
+    0.3583,
+    -0.0026
+   ],
+   "faces": 172928
+  },
+  {
+   "node": "n4",
+   "name": "l4_link",
+   "part": "gripper",
+   "parent": "n3",
+   "ex": [
+    0.2707,
+    0.32,
+    -0.0033
+   ],
+   "c": [
+    0.1395,
+    0.3569,
+    -0.0016
+   ],
+   "faces": 22704
+  }
+ ],
+ "parts": [
+  {
+   "part": "base",
+   "nodes": [
+    "n0"
+   ],
+   "anchor": [
+    -0.1312,
+    0.037,
+    0.0017
+   ],
+   "fields": []
+  },
+  {
+   "part": "arm",
+   "nodes": [
+    "n1",
+    "n2",
+    "n3"
+   ],
+   "anchor": [
+    -0.1282,
+    0.2455,
+    -0.0002
+   ],
+   "fields": []
+  },
+  {
+   "part": "gripper",
+   "nodes": [
+    "n4"
+   ],
+   "anchor": [
+    0.1395,
+    0.3569,
+    -0.0016
+   ],
+   "fields": []
+  }
+ ],
+ "joints": [],
+ "source": "Waveshare RoArm-M2-S ROS 2 / roarm",
+ "source_url": "https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip",
+ "license": "MIT: MIT, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.",
+ "provenance": {
+  "repository": "https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip",
+  "commit": "1acef1b5f7a90fd2b341c5ac718f5b9cc3dcfcac3859f4fac35ca0ac197a67d2",
+  "file": "Roarm_ws_em0.zip",
+  "archive_member": "roarm_ws_em0/src/roarm/urdf/roarm.urdf",
+  "archive_sha256": "1acef1b5f7a90fd2b341c5ac718f5b9cc3dcfcac3859f4fac35ca0ac197a67d2",
+  "format": "urdf",
+  "author": "Waveshare",
+  "origin": "maker",
+  "converted": {
+   "tool": "gri-models 0.2.1",
+   "at": "2027-01-01T09:54:08Z"
+  },
+  "ai": {
+   "used": false
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.57, 0.6, 0.64, 1]",
+   "colours: one main colour per part as shown in the maker's photo for base_link, l4_link",
+   "motion: 4 joints are excluded from animation by the package motion filter, which animates only the joints it matches (base_to_L1, L1_to_L2, L2_to_L3, L3_to_L4)"
+  ]
+ },
+ "license_info": {
+  "spdx": "MIT",
+  "status": "allowed",
+  "file": "LICENSE",
+  "attribution": "MIT, as declared by the repository owner in the sources quoted below; the repository has no separate licence file."
+ },
+ "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+ "limitations": [
+  {
+   "en": "Waveshare links this four-axis file as its M2-S gripper model. The package description and a launch comment say M1, but the links and jaw match the M2-S drawing. One jaw is part of the forearm. The table clamp and loose wiring are absent. Electronics, ports and fasteners are simplified. Static pose, illustrative colours.",
+   "zh": "微雪将此四轴文件列为 M2-S 夹爪模型。软件包描述和启动文件注释写作 M1，连杆与夹爪尺寸则与 M2-S 图纸吻合。一侧夹爪与前臂一体，不含桌夹和外接布线。电子元件、端口和紧固件有所简化。姿态固定，颜色为示意。"
+  }
+ ],
+ "photo_resolution": [
+  {
+   "part": "Arm",
+   "kind": "c",
+   "note": "The arm follows the right-angle pose in the lower dimension drawing."
+  },
+  {
+   "part": "Gripper",
+   "kind": "c",
+   "note": "The fixed jaw is part of the forearm; the moving finger is separate."
+  },
+  {
+   "part": "Table clamp",
+   "kind": "c",
+   "note": "The maker package shows the stacked base without the table clamp."
+  },
+  {
+   "part": "Base and mounting clamp",
+   "kind": "c",
+   "note": "The stacked base ends at the foot plate. The separate clamp in the drawing is absent as disclosed."
+  },
+  {
+   "part": "Wiring",
+   "kind": "c",
+   "note": "Loose wiring is absent from the original file."
+  },
+  {
+   "part": "Connectors and ports",
+   "kind": "c",
+   "note": "Board connectors and small fittings are simplified."
+  }
+ ],
+ "verification": {
+  "status": "auto-checked",
+  "checks": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "5 nodes in GLB, 5 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1023 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.57, 0.6, 0.64, 1]; colours: one main colour per part as shown in the maker's photo for base_link, l4_link; motion: 4 joints are excluded from animation by the package motion filter, which animates only the joints it matches (base_to_L1, L1_to_L2, L2_to_L3, L3_to_L4)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.381 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "reviewed_by": null,
+  "reviewed_at": null
+ }
+}

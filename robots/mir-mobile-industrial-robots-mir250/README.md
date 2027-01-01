@@ -18,7 +18,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 
 ## What Global Robot Index changed
 
-- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Converted to one glTF file (GLB) with simplified, compressed meshes and colours adapted for display.
 - Links grouped into 3 component groups (base, sensor, wheel) for the 3D viewer; 0 documented joints kept.
 - Colours: source colours replaced by one neutral finish [0.48, 0.49, 0.52, 1]
 - Motion: 10 joints are excluded from animation by the package motion filter, which animates only the joints it matches (left_wheel_joint, right_wheel_joint, fl_caster_rotation_joint, fl_caster_wheel_joint, fr_caster_rotation_joint, fr_caster_wheel_joint, ...)

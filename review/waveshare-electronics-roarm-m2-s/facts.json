@@ -1,0 +1,414 @@
+{
+ "key": "waveshare-electronics-roarm-m2-s",
+ "model_version": "e16e8c9ac5dd",
+ "gri_listing": {
+  "slug": "waveshare-electronics-roarm-m2-s",
+  "name": "RoArm-M2-S",
+  "maker": "Waveshare Electronics",
+  "maker_website": "https://www.waveshare.com",
+  "family": null,
+  "category": "education",
+  "category_labels": {
+   "name_en": "Education & toy robots",
+   "name_zh": "教育与娱乐机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/waveshare-electronics-roarm-m2-s",
+  "photo_source_page": "https://www.waveshare.com/wiki/RoArm-M2-S_3._Drive_Nodes_to_Control_Real-world_Robotic_Arm"
+ },
+ "gri_specs": [
+  {
+   "field_key": "battery",
+   "value_text": "3S lithium battery (supported, not included)",
+   "confirmed_twice_on": "https://www.waveshare.com/product/roarm-m2-s.htm"
+  },
+  {
+   "field_key": "camera",
+   "value_text": "supports installing a camera, camera holder included",
+   "confirmed_twice_on": "https://www.waveshare.com/product/roarm-m2-s.htm"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "2.4G WiFi, ESP-NOW, USB, UART",
+   "confirmed_twice_on": "https://www.waveshare.com/product/roarm-m2-s.htm"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "ESP32-WROOM-32, dual core, 240 MHz",
+   "confirmed_twice_on": "https://www.waveshare.com/product/roarm-m2-s.htm"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 4,
+   "unit": "DoF",
+   "value_text": "4 DoF",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M2-S"
+  },
+  {
+   "field_key": "material",
+   "value_text": "carbon fiber, 5052 aluminum alloy",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M2-S"
+  },
+  {
+   "field_key": "programming",
+   "value_text": "JSON commands, Python, Arduino IDE",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M2-S"
+  },
+  {
+   "field_key": "repeatability_mm",
+   "value_num": 4,
+   "unit": "mm",
+   "value_text": "±4 mm (approx., unidirectional, under the same load)",
+   "confirmed_twice_on": "https://www.waveshare.com/product/roarm-m2-s.htm"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "12-bit magnetic joint encoders, 9-DOF IMU",
+   "confirmed_twice_on": "https://www.waveshare.com/product/roarm-m2-s.htm"
+  },
+  {
+   "field_key": "servo_count",
+   "value_num": 5,
+   "unit": "servos",
+   "value_text": "5 servos",
+   "confirmed_twice_on": "https://www.waveshare.com/product/roarm-m2-s.htm"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ROS 2 Humble, open-source control code",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M2-S"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "7-12.6 V DC, 12 V 5 A power supply recommended",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M2-S"
+  },
+  {
+   "field_key": "weight_kg",
+   "value_num": 0.826,
+   "unit": "kg",
+   "value_text": "0.826 kg (±15 g, without table edge clamp)",
+   "confirmed_twice_on": "https://www.waveshare.com/product/roarm-m2-s.htm"
+  }
+ ],
+ "asset": {
+  "variant_label": "RoArm-M2-S with gripper (EM0)",
+  "options_shown": [],
+  "source_repository": "https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip",
+  "commit": "1acef1b5f7a90fd2b341c5ac718f5b9cc3dcfcac3859f4fac35ca0ac197a67d2",
+  "file_in_repository": "Roarm_ws_em0.zip",
+  "format": "urdf",
+  "archive_member": "roarm_ws_em0/src/roarm/urdf/roarm.urdf",
+  "archive_sha256": "1acef1b5f7a90fd2b341c5ac718f5b9cc3dcfcac3859f4fac35ca0ac197a67d2",
+  "source_folder_url": "https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "roarm.urdf",
+   "name_attr": "physics",
+   "links": [
+    "base_link",
+    "l1_link",
+    "l2_link",
+    "l3_link",
+    "l4_link"
+   ],
+   "joints": [
+    "base_to_L1 (revolute)",
+    "L1_to_L2 (revolute)",
+    "L2_to_L3 (revolute)",
+    "L3_to_L4 (revolute)"
+   ]
+  },
+  "import_notes": [
+   "colours: source colours replaced by one neutral finish [0.57, 0.6, 0.64, 1]",
+   "colours: one main colour per part as shown in the maker's photo for base_link, l4_link",
+   "motion: 4 joints are excluded from animation by the package motion filter, which animates only the joints it matches (base_to_L1, L1_to_L2, L2_to_L3, L3_to_L4)"
+  ],
+  "claims_to_verify": [
+   "https://www.waveshare.com/wiki/RoArm-M2-S links this exact ZIP under “RoArm-M2-S gripper ROS2 package”. The package.xml description and a launch comment say M1. The actual M1 has eleven bodies, five independent axes, 168.86 and 127.94 mm links and a cross foot. This EM0 archive has five bodies, four joints, a stacked electronics base and a fixed jaw on L3 with a moving jaw on L4. Only src/roarm geometry is used.",
+   "At 90 degrees elbow: 123.06 mm from foot to shoulder; elbow offset 30 mm and rise 236.82 mm. Elbow to jaw pivot 215.99 mm and fixed tip projects 67.85 mm beyond it: 283.84 mm as on the gripper drawing. The SHA-256 pins the source ZIP. The EM1 wrist tool and the Pro variant are not used."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT, as declared by the repository owner in the sources quoted below; the repository has no separate licence file."
+  },
+  "licence_file_excerpt": "MIT, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.\n- Waveshare RoArm-M2-S gripper ROS2 package, roarm_ws_em0/src/roarm/package.xml: <license>MIT</license>. The description still reads “The URDF model of RoArm-M1”; the M2-S download and geometry are identified below.\n- https://www.waveshare.com/wiki/RoArm-M2-S links Roarm_ws_em0.zip as the gripper model; its four-axis URDF and 236.82 mm link distinguish it from the five-axis M1.\nCopyright notice: none is given in the repository.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and\nassociated documentation files (the \"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial\nportions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO\nEVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE\nUSE OR OTHER DEALINGS IN THE SOFTWARE.\n",
+  "ros_package": {
+   "original_text_files": {
+    "original-package.xml.txt": "roarm_ws_em0/src/roarm/package.xml",
+    "original-roarm.urdf.txt": "roarm_ws_em0/src/roarm/urdf/roarm.urdf"
+   },
+   "archive_members": [
+    "roarm_ws_em0/src/roarm/CMakeLists.txt",
+    "roarm_ws_em0/src/roarm/launch/roarm.launch.py",
+    "roarm_ws_em0/src/roarm/meshes/L1.stl",
+    "roarm_ws_em0/src/roarm/meshes/L2.stl",
+    "roarm_ws_em0/src/roarm/meshes/L3.stl",
+    "roarm_ws_em0/src/roarm/meshes/L4.stl",
+    "roarm_ws_em0/src/roarm/meshes/base.stl",
+    "roarm_ws_em0/src/roarm/package.xml",
+    "roarm_ws_em0/src/roarm/rviz/rviz_basic_settings.rviz",
+    "roarm_ws_em0/src/roarm/urdf/roarm.urdf",
+    "roarm_ws_em0/src/serial_ctrl/package.xml",
+    "roarm_ws_em0/src/serial_ctrl/resource/serial_ctrl",
+    "roarm_ws_em0/src/serial_ctrl/serial_ctrl/__init__.py",
+    "roarm_ws_em0/src/serial_ctrl/serial_ctrl/serial_ctrl_py.py",
+    "roarm_ws_em0/src/serial_ctrl/setup.cfg",
+    "roarm_ws_em0/src/serial_ctrl/setup.py",
+    "roarm_ws_em0/src/serial_ctrl/test/test_copyright.py",
+    "roarm_ws_em0/src/serial_ctrl/test/test_flake8.py",
+    "roarm_ws_em0/src/serial_ctrl/test/test_pep257.py"
+   ]
+  }
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 3
+   },
+   {
+    "part": "gripper",
+    "components": 1
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "Waveshare links this four-axis file as its M2-S gripper model. The package description and a launch comment say M1, but the links and jaw match the M2-S drawing. One jaw is part of the forearm. The table clamp and loose wiring are absent. Electronics, ports and fasteners are simplified. Static pose, illustrative colours."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-photo.jpg",
+   "kind": "photo",
+   "image_url": "https://ajwvkxclddofaxvanhmj.supabase.co/storage/v1/object/public/media/robots/waveshare-electronics-roarm-m2-s-0eea43300b2ceb9c649de8e3aa0e43ec21b3fe6cc48ee1d66376860324e8afd3.png",
+   "page": "https://www.waveshare.com/wiki/RoArm-M2-S_3._Drive_Nodes_to_Control_Real-world_Robotic_Arm",
+   "note": "GRI listing photo, cut out from the maker's website; may show another variant or a costume"
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/r/o/roarm-m2-s-1.jpg",
+   "page": "https://www.waveshare.com/roarm-m2-s.htm",
+   "note": "RoArm-M2-S with standard gripper."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.waveshare.com/img/devkit/accBoard/RoArm-M2-S/RoArm-M2-S-details-size.jpg",
+   "page": "https://www.waveshare.com/roarm-m2-s.htm",
+   "note": "RoArm-M2 dimensions. The lower view shows the gripper, the upper view the other tool."
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.waveshare.com/w/upload/8/80/RoArm-M2-S.jpg",
+   "page": "https://www.waveshare.com/wiki/RoArm-M2-S_1._How_to_Install_ROS2",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/05-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.waveshare.com/w/upload/thumb/8/80/RoArm-M2-S.jpg/300px-RoArm-M2-S.jpg",
+   "page": "https://www.waveshare.com/wiki/RoArm-M2-S_1._How_to_Install_ROS2",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.381,
+  "overall_extent_m": [
+   0.37,
+   0.085
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 5,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "5 nodes in GLB, 5 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "3 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1023 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "colours: source colours replaced by one neutral finish [0.57, 0.6, 0.64, 1]; colours: one main colour per part as shown in the maker's photo for base_link, l4_link; motion: 4 joints are excluded from animation by the package motion filter, which animates only the joints it matches (base_to_L1, L1_to_L2, L2_to_L3, L3_to_L4)"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.381 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1047720 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "5 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.370 x 0.381 x 0.085 m vs manifest h 0.381"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219824 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "5 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "5/5 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.42 m from centre (size 0.38 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219824,
+   "verts": 109208,
+   "meshes": 5,
+   "bytes": 1047720,
+   "size": [
+    0.3698043078184128,
+    0.38053515553474426,
+    0.08522000163793564
+   ],
+   "minY": -0.045126800284297525,
+   "gpuMB": 6.1
+  }
+ }
+}

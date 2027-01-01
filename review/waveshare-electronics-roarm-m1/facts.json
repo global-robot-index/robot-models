@@ -1,0 +1,423 @@
+{
+ "key": "waveshare-electronics-roarm-m1",
+ "model_version": "e6a197a6c496",
+ "gri_listing": {
+  "slug": "waveshare-electronics-roarm-m1",
+  "name": "RoArm-M1",
+  "maker": "Waveshare Electronics",
+  "maker_website": "https://www.waveshare.com",
+  "family": null,
+  "category": "education",
+  "category_labels": {
+   "name_en": "Education & toy robots",
+   "name_zh": "教育与娱乐机器人"
+  },
+  "page": "https://globalrobotindex.com/en/robots/waveshare-electronics-roarm-m1",
+  "photo_source_page": null
+ },
+ "gri_specs": [
+  {
+   "field_key": "camera",
+   "value_text": "can be mounted on the gripper",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M1"
+  },
+  {
+   "field_key": "communication",
+   "value_text": "2.4G WiFi, Bluetooth 4.2, ESP-NOW, UART, USB Type-C",
+   "confirmed_twice_on": "https://www.waveshare.com/roarm-m1.htm"
+  },
+  {
+   "field_key": "compute",
+   "value_text": "ESP32-WROOM-32",
+   "confirmed_twice_on": "https://www.waveshare.com/roarm-m1.htm"
+  },
+  {
+   "field_key": "dof",
+   "value_num": 5,
+   "unit": "DoF",
+   "value_text": "5 DoF (including gripper clamping)",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M1"
+  },
+  {
+   "field_key": "edu_type",
+   "value_text": "desktop robotic arm kit",
+   "confirmed_twice_on": "https://www.waveshare.com/roarm-m1.htm"
+  },
+  {
+   "field_key": "material",
+   "value_text": "aluminum body, carbon fiber arm, stainless steel gripper",
+   "confirmed_twice_on": "https://www.waveshare.com/roarm-m1.htm"
+  },
+  {
+   "field_key": "payload_kg",
+   "value_num": 0.3,
+   "unit": "kg",
+   "value_text": "0.3 kg (at 360 mm; 850 g at 120 mm)",
+   "confirmed_twice_on": "https://www.waveshare.com/roarm-m1.htm"
+  },
+  {
+   "field_key": "programming",
+   "value_text": "JSON commands via USB serial port, ROS 2",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M1"
+  },
+  {
+   "field_key": "sensors",
+   "value_text": "servo feedback of position, voltage, current, temperature, load",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M1"
+  },
+  {
+   "field_key": "servo_count",
+   "value_num": 5,
+   "unit": "servos",
+   "value_text": "5 servos",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M1_Tutorial_VII:_Assembly_Graphics_Tutorial"
+  },
+  {
+   "field_key": "software",
+   "value_text": "ROS 2 demo, inverse kinematics, URDF model",
+   "confirmed_twice_on": "https://www.waveshare.com/wiki/RoArm-M1"
+  },
+  {
+   "field_key": "supply_voltage",
+   "value_text": "12 V DC (12 V 5 A power supply optional)",
+   "confirmed_twice_on": "https://www.waveshare.com/roarm-m1.htm"
+  }
+ ],
+ "asset": {
+  "variant_label": "RoArm-M1 with gripper",
+  "options_shown": [],
+  "source_repository": "https://files.waveshare.com/upload/f/fb/Roarm_ws.zip",
+  "commit": "1482f379f5eb2529d70ef5033d59cc1122482f61fca0d9bdb4e42a95c338964a",
+  "file_in_repository": "Roarm_ws.zip",
+  "format": "urdf",
+  "archive_member": "roarm_ws/src/roarm/urdf/roarm.urdf",
+  "archive_sha256": "1482f379f5eb2529d70ef5033d59cc1122482f61fca0d9bdb4e42a95c338964a",
+  "source_folder_url": "https://files.waveshare.com/upload/f/fb/Roarm_ws.zip",
+  "publisher_type": "maker",
+  "names_inside_file": {
+   "file": "roarm.urdf",
+   "name_attr": "physics",
+   "links": [
+    "base_link",
+    "l1_link",
+    "l2_link",
+    "l3_link",
+    "l4_link",
+    "l5_1_A_link",
+    "l5_1_B_link",
+    "l5_2_A_link",
+    "l5_2_B_link",
+    "l5_3_A_link",
+    "l5_3_B_link"
+   ],
+   "joints": [
+    "base_to_L1 (revolute)",
+    "L1_to_L2 (revolute)",
+    "L2_to_L3 (revolute)",
+    "L3_to_L4 (revolute)",
+    "L4_to_L5_1_A (revolute)",
+    "L4_to_L5_1_B (revolute)",
+    "L4_to_L5_2_A (revolute)",
+    "L4_to_L5_2_B (revolute)",
+    "L5_1_A_to_L5_3_A (revolute)",
+    "L5_1_B_to_L5_3_B (revolute)"
+   ]
+  },
+  "import_notes": [
+   "mimic chains flattened to actuated leaders: L5_1_B_to_L5_3_B",
+   "colours: source colours replaced by one neutral finish [0.59, 0.62, 0.66, 1]",
+   "colours: one main colour per part as shown in the maker's photo for base_link, l5_1_A_link, l5_1_B_link, l5_2_A_link, l5_2_B_link, l5_3_A_link, l5_3_B_link",
+   "motion: 10 joints are excluded from animation by the package motion filter, which animates only the joints it matches (base_to_L1, L1_to_L2, L2_to_L3, L3_to_L4, L4_to_L5_1_A, L4_to_L5_1_B, ...)"
+  ],
+  "claims_to_verify": [
+   "The ROS2 Package on https://www.waveshare.com/wiki/RoArm-M1 contains the roarm model and its eleven STL files. The archive SHA-256 is the source revision. Only src/roarm is used, not the separate controller. Five independent joints including clamping. Five more joints follow the gripper driver.",
+   "Original metres: 163.25 mm wide mounting foot, shoulder offset 41.051 mm. The two link lengths are hypot(119.401,119.401) = 168.859 mm and hypot(90.485,90.455) = 127.944 mm. The open linkage spans 161.4 mm. The source shoulder height of 115.4 mm is 0.34 mm below the drawing. All axes retain the maker placement."
+  ]
+ },
+ "licence": {
+  "detected": {
+   "spdx": "MIT",
+   "status": "allowed",
+   "file": "LICENSE",
+   "attribution": "MIT, as declared by the repository owner in the sources quoted below; the repository has no separate licence file."
+  },
+  "licence_file_excerpt": "MIT, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.\n- Waveshare RoArm-M1 ROS2 Package, roarm_ws/src/roarm/package.xml: <description>The URDF model of RoArm-M1</description> and <license>MIT</license>.\nCopyright notice: none is given in the repository.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and\nassociated documentation files (the \"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial\nportions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO\nEVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE\nUSE OR OTHER DEALINGS IN THE SOFTWARE.\n",
+  "ros_package": {
+   "original_text_files": {
+    "original-package.xml.txt": "roarm_ws/src/roarm/package.xml",
+    "original-roarm.urdf.txt": "roarm_ws/src/roarm/urdf/roarm.urdf"
+   },
+   "archive_members": [
+    "roarm_ws/src/roarm/CMakeLists.txt",
+    "roarm_ws/src/roarm/launch/roarm.launch.py",
+    "roarm_ws/src/roarm/meshes/L1.stl",
+    "roarm_ws/src/roarm/meshes/L2.stl",
+    "roarm_ws/src/roarm/meshes/L3.stl",
+    "roarm_ws/src/roarm/meshes/L4.stl",
+    "roarm_ws/src/roarm/meshes/L5_1_A.stl",
+    "roarm_ws/src/roarm/meshes/L5_1_B.stl",
+    "roarm_ws/src/roarm/meshes/L5_2_A.stl",
+    "roarm_ws/src/roarm/meshes/L5_2_B.stl",
+    "roarm_ws/src/roarm/meshes/L5_3_A.stl",
+    "roarm_ws/src/roarm/meshes/L5_3_B.stl",
+    "roarm_ws/src/roarm/meshes/base.stl",
+    "roarm_ws/src/roarm/package.xml",
+    "roarm_ws/src/roarm/rviz/rviz_basic_settings.rviz",
+    "roarm_ws/src/roarm/urdf/roarm.urdf",
+    "roarm_ws/src/serial_ctrl/package.xml",
+    "roarm_ws/src/serial_ctrl/resource/serial_ctrl",
+    "roarm_ws/src/serial_ctrl/serial_ctrl/__init__.py",
+    "roarm_ws/src/serial_ctrl/serial_ctrl/serial_ctrl_py.py",
+    "roarm_ws/src/serial_ctrl/setup.cfg",
+    "roarm_ws/src/serial_ctrl/setup.py",
+    "roarm_ws/src/serial_ctrl/test/test_copyright.py",
+    "roarm_ws/src/serial_ctrl/test/test_flake8.py",
+    "roarm_ws/src/serial_ctrl/test/test_pep257.py"
+   ]
+  }
+ },
+ "model_on_gri": {
+  "fidelity": {
+   "level": 3,
+   "key": "engineering-description",
+   "label": "Engineering description"
+  },
+  "modes_enabled": [
+   "orbit",
+   "explode",
+   "parts"
+  ],
+  "component_groups": [
+   {
+    "part": "base",
+    "components": 1
+   },
+   {
+    "part": "arm",
+    "components": 3
+   },
+   {
+    "part": "wrist",
+    "components": 1
+   },
+   {
+    "part": "gripper",
+    "components": 6
+   }
+  ],
+  "explode_note": "Visual separation of the documented links; not a disassembly procedure.",
+  "limitations_shown_to_visitors": [
+   "The gripper is open as in the dimension drawing. The arm is shown in a fixed pose. The ROS model shows the bracket beside the base without its external electronics or loose wiring. Ports and fasteners are simplified. Colours are illustrative."
+  ]
+ },
+ "reference_images": [
+  {
+   "file": "refs/01-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.waveshare.com/media/catalog/product/cache/1/image/560x560/9df78eab33525d08d6e5fb8d27136e95/r/o/roarm-m1-1.jpg",
+   "page": "https://www.waveshare.com/roarm-m1.htm",
+   "note": "RoArm-M1 on its cross-shaped base, fingers together."
+  },
+  {
+   "file": "refs/02-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.waveshare.com/img/devkit/accBoard/RoArm-M1/RoArm-M1-details-size.jpg",
+   "page": "https://www.waveshare.com/roarm-m1.htm",
+   "note": "RoArm-M1 dimension drawing with fingers spread."
+  },
+  {
+   "file": "refs/03-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.waveshare.com/w/upload/thumb/1/11/RoArm-M1_assembly01.png/500px-RoArm-M1_assembly01.png",
+   "page": "https://www.waveshare.com/wiki/RoArm-M1_Tutorial_VII:_Assembly_Graphics_Tutorial",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  },
+  {
+   "file": "refs/04-maker.jpg",
+   "kind": "maker",
+   "image_url": "https://www.waveshare.com/w/upload/1/11/RoArm-M1_assembly01.png",
+   "page": "https://www.waveshare.com/wiki/RoArm-M1_Tutorial_VII:_Assembly_Graphics_Tutorial",
+   "note": "image published on the maker's page (product shot, may be a variant or an accessory)"
+  }
+ ],
+ "measured": {
+  "height_m": 0.302,
+  "overall_extent_m": [
+   0.347,
+   0.176
+  ],
+  "overall_extent_note": "width x depth of the whole model in the shipped pose, including arms or legs that stick out; not the base footprint",
+  "moving_joints": 0,
+  "components": 11,
+  "joint_types": []
+ },
+ "technical_checks": {
+  "build": [
+   {
+    "id": "component-boundaries",
+    "ok": true,
+    "level": "block",
+    "detail": "11 nodes in GLB, 11 in manifest"
+   },
+   {
+    "id": "parts",
+    "ok": true,
+    "level": "block",
+    "detail": "4 parts"
+   },
+   {
+    "id": "explode-finite",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "joint-pivots-inside",
+    "ok": true,
+    "level": "warn",
+    "detail": ""
+   },
+   {
+    "id": "size",
+    "ok": true,
+    "level": "block",
+    "detail": "1043 KB"
+   },
+   {
+    "id": "licence",
+    "ok": true,
+    "level": "block",
+    "detail": "MIT -> allowed"
+   },
+   {
+    "id": "meshes-complete",
+    "ok": true,
+    "level": "block",
+    "detail": "mimic chains flattened to actuated leaders: L5_1_B_to_L5_3_B; colours: source colours replaced by one neutral finish [0.59, 0.62, 0.66, 1]; colours: one main colour per part as shown in the maker's photo for base_link, l5_1_A_link, l5_1_B_link, l5_2_A_link, l5_2_B_link, l5_3_A_link, l5_3_B_link"
+   },
+   {
+    "id": "plausible-scale",
+    "ok": true,
+    "level": "block",
+    "detail": "0.302 m (need 0.03 < height < 4.0)"
+   }
+  ],
+  "viewer": [
+   {
+    "id": "loads",
+    "ok": true,
+    "level": "block",
+    "detail": "1069004 bytes"
+   },
+   {
+    "id": "nodes-present",
+    "ok": true,
+    "level": "block",
+    "detail": "11 meshes; missing none; orphan meshes 0"
+   },
+   {
+    "id": "unique-ids",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "finite-geometry",
+    "ok": true,
+    "level": "block",
+    "detail": ""
+   },
+   {
+    "id": "vertex-colours",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes use their material colour (no COLOR_0)"
+   },
+   {
+    "id": "scale-matches-manifest",
+    "ok": true,
+    "level": "block",
+    "detail": "GLB 0.347 x 0.302 x 0.176 m vs manifest h 0.302"
+   },
+   {
+    "id": "grounded",
+    "ok": true,
+    "level": "block",
+    "detail": "lowest point y=0.0000 m"
+   },
+   {
+    "id": "centred",
+    "ok": true,
+    "level": "warn",
+    "detail": "centre x=0.000 z=0.000"
+   },
+   {
+    "id": "duplicate-geometry",
+    "ok": true,
+    "level": "warn",
+    "detail": "0 faces in meshes duplicated at the same place"
+   },
+   {
+    "id": "face-budget",
+    "ok": true,
+    "level": "block",
+    "detail": "219575 faces (budget 250000)"
+   },
+   {
+    "id": "draw-calls",
+    "ok": true,
+    "level": "block",
+    "detail": "11 meshes (budget 400)"
+   },
+   {
+    "id": "selectable",
+    "ok": true,
+    "level": "block",
+    "detail": "0 meshes outside any part; empty parts none"
+   },
+   {
+    "id": "rest-is-original",
+    "ok": true,
+    "level": "block",
+    "detail": "max deviation 0.00e+0"
+   },
+   {
+    "id": "explode-separates",
+    "ok": true,
+    "level": "block",
+    "detail": "11/11 meshes move > 1% of size"
+   },
+   {
+    "id": "explode-in-frame",
+    "ok": true,
+    "level": "block",
+    "detail": "farthest piece 0.33 m from centre (size 0.35 m)"
+   },
+   {
+    "id": "explode-reversible",
+    "ok": true,
+    "level": "block",
+    "detail": "return-to-rest deviation 0.00e+0"
+   },
+   {
+    "id": "mobile-memory",
+    "ok": true,
+    "level": "block",
+    "detail": "6.1 MB estimated GPU buffers"
+   }
+  ],
+  "stats": {
+   "faces": 219575,
+   "verts": 107708,
+   "meshes": 11,
+   "bytes": 1069004,
+   "size": [
+    0.3473315089941025,
+    0.30197954177856445,
+    0.17631325125694275
+   ],
+   "minY": -0.036707321360150195,
+   "gpuMB": 6.1
+  }
+ }
+}

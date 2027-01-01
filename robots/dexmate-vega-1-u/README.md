@@ -18,7 +18,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 
 ## What Global Robot Index changed
 
-- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Converted to one glTF file (GLB) with simplified, compressed meshes and colours adapted for display.
 - Links grouped into 5 component groups (base, torso, head, arm, hand) for the 3D viewer; 0 documented joints kept.
 - Colours: darkest neutral finishes lifted to display grey 0.24 for contrast
 - Motion: 41 joints are excluded from animation by the package motion filter, which animates only the joints it matches (Lift, torso_flip, head_j1, head_j2, head_j3, L_arm_j1, ...)

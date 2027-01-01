@@ -17,7 +17,7 @@ OUT = WEBSITE / 'public' / 'licenses' / '3d-models.txt'
 BAR = '=' * 66
 # modification notice (e.g. Apache-2.0 4(b), OpenAtom Open Hardware Licence 3.1(3))
 CHANGES = ('Changes: modified by Global Robot Index - converted to glTF (GLB), meshes simplified and '
-           'compressed, colours taken from the source materials, shown in a documented joint pose, '
+           'compressed, colours adapted for display, shown in a documented pose, '
            'links grouped (and in a few models split, or tiny construction shapes removed) for the 3D viewer.')
 
 

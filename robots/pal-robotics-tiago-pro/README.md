@@ -24,7 +24,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 
 ## What Global Robot Index changed
 
-- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Converted to one glTF file (GLB) with simplified, compressed meshes and colours adapted for display.
 - Links grouped into 7 component groups (sensor, base, wheel, torso, head, arm, gripper) for the 3D viewer; 0 documented joints kept.
 - Colour palette omitted before Xacro expansion: $(find pal_urdf_utils)/urdf/materials.urdf.xacro; display colours supplied separately
 - Xacro package pal_urdf_utils taken from https://github.com/pal-robotics/pal_urdf_utils at f5871001173e

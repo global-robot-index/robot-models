@@ -18,7 +18,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 
 ## What Global Robot Index changed
 
-- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Converted to one glTF file (GLB) with simplified, compressed meshes and colours adapted for display.
 - Links grouped into 4 component groups (base, arm, wrist, flange) for the 3D viewer; 6 documented joints kept.
 - Pose: initial joint positions from the ros2_control block of the source files joint_2=-1.5708, joint_3=1.5708
 - Colours: the source files store linear colour values; converted to display (sRGB) values

@@ -18,7 +18,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 
 ## What Global Robot Index changed
 
-- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Converted to one glTF file (GLB) with simplified, compressed meshes and colours adapted for display.
 - Links grouped into 3 component groups (palm, fingers, thumb) for the 3D viewer; 0 documented joints kept.
 - Source: STEP Complete_Hand_06_Final_Print_03e.STEP, tessellated with Open CASCADE (linear tolerance 0.035 mm-scale units, angular 0.18 rad)
 - Kept 60 of 60 parts

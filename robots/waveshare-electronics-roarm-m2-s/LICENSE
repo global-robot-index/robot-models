@@ -1,0 +1,19 @@
+MIT, as declared by the repository owner in the sources quoted below; the repository has no separate licence file.
+- Waveshare RoArm-M2-S gripper ROS2 package, roarm_ws_em0/src/roarm/package.xml: <license>MIT</license>. The description still reads “The URDF model of RoArm-M1”; the M2-S download and geometry are identified below.
+- https://www.waveshare.com/wiki/RoArm-M2-S links Roarm_ws_em0.zip as the gripper model; its four-axis URDF and 236.82 mm link distinguish it from the five-axis M1.
+Copyright notice: none is given in the repository.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.

@@ -18,7 +18,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 
 ## What Global Robot Index changed
 
-- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Converted to one glTF file (GLB) with simplified, compressed meshes and colours adapted for display.
 - Links grouped into 4 component groups (base, sensor, arm, gripper) for the 3D viewer; 0 documented joints kept.
 - Xacro environment properties fixed for this variant: {'MACHINE_TYPE': 'ROSOrin_Mecanum_Pro', 'LIDAR_TYPE': 'SCLIDAR'}
 - Colours: source colours replaced by one neutral finish [0.68, 0.72, 0.76, 1]

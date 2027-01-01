@@ -18,7 +18,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 
 ## What Global Robot Index changed
 
-- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Converted to one glTF file (GLB) with simplified, compressed meshes and colours adapted for display.
 - Links grouped into 3 component groups (palm, fingers, thumb) for the 3D viewer; 0 documented joints kept.
 - Colours: one main colour per part as shown in the maker's photo for right_palm_led_link
 - Motion: 21 joints are excluded from animation by the package motion filter, which animates only the joints it matches (right_middle_MPR_joint, right_middle_MCP_joint, right_middle_PIP_joint, right_middle_DIP_joint, right_thumb_CMP_joint, right_thumb_CMR_joint, ...)

@@ -1,0 +1,120 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "e16e8c9ac5dd",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f535647ffexjwFNb9mUoSSLw",
+ "started": "2027-01-01T09:55:06Z",
+ "seconds": 22,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "original-package.xml.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "original-roarm.urdf.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/03-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip",
+   "ok": false,
+   "note": "Unsupported fetched file content type: application/zip"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.waveshare.com/wiki/RoArm-M2-S",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.waveshare.com/product/roarm-m2-s.htm",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "Waveshare links the exact EM0 ZIP as the RoArm-M2-S gripper ROS2 package. Although original-package.xml.txt describes it as M1, the URDF has four joints and a 236.82 mm link, consistent with Waveshare's 4-DoF M2-S and its dimension drawing. The conflicting label is disclosed to visitors."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "Waveshare identifies EM0 as the gripper package, distinct from its EM1 wrist package; the URDF references the five meshes in that package."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The roarm package declaration says MIT, and the URDF references meshes within that same package. The supplied archive inventory shows no separate mesh licence or exclusion."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The package declares MIT. The licence text supplied in facts.json permits use, modification, publication and distribution subject to preserving its notice; no original copyright notice is reported in the package."
+   },
+   "dimensions_vs_specs": {
+    "result": "pass",
+    "note": "The URDF's 236.82 mm joint offset matches the maker drawing. Its 215.99 mm forearm-to-jaw pivot offset plus the drawing's 67.85 mm jaw projection equals the drawing's 283.84 mm; the shipped pose's 381 mm height is not directly comparable to the drawing's different pose."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The URDF has four revolute joints, consistent with Waveshare's 4-DoF description, including the gripper end joint. GRI reports no animated joints and discloses a static pose; no animation mode is listed."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The five source links correspond to the five reported components. The explode note describes visual link separation rather than disassembly, and the limitations disclose simplification, missing clamp and wiring, static pose and illustrative colours."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "original-package.xml.txt",
+   "original-roarm.urdf.txt",
+   "refs/02-maker.jpg",
+   "refs/03-maker.jpg",
+   "https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip (fetch attempted; binary ZIP unsupported)",
+   "https://www.waveshare.com/wiki/RoArm-M2-S",
+   "https://www.waveshare.com/product/roarm-m2-s.htm"
+  ],
+  "summary": "The maker's EM0 gripper package and its dimensions support the M2-S identification despite a conflicting M1 package description, and the package declares MIT."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"Waveshare links the exact EM0 ZIP as the RoArm-M2-S gripper ROS2 package. Although original-package.xml.txt describes it as M1, the URDF has four joints and a 236.82 mm link, consistent with Waveshare's 4-DoF M2-S and its dimension drawing. The conflicting label is disclosed to visitors.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"Waveshare identifies EM0 as the gripper package, distinct from its EM1 wrist package; the URDF references the five meshes in that package.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The roarm package declaration says MIT, and the URDF references meshes within that same package. The supplied archive inventory shows no separate mesh licence or exclusion.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The package declares MIT. The licence text supplied in facts.json permits use, modification, publication and distribution subject to preserving its notice; no original copyright notice is reported in the package.\"},\"dimensions_vs_specs\":{\"result\":\"pass\",\"note\":\"The URDF's 236.82 mm joint offset matches the maker drawing. Its 215.99 mm forearm-to-jaw pivot offset plus the drawing's 67.85 mm jaw projection equals the drawing's 283.84 mm; the shipped pose's 381 mm height is not directly comparable to the drawing's different pose.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The URDF has four revolute joints, consistent with Waveshare's 4-DoF description, including the gripper end joint. GRI reports no animated joints and discloses a static pose; no animation mode is listed.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The five source links correspond to the five reported components. The explode note describes visual link separation rather than disassembly, and the limitations disclose simplification, missing clamp and wiring, static pose and illustrative colours.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"original-package.xml.txt\",\"original-roarm.urdf.txt\",\"refs/02-maker.jpg\",\"refs/03-maker.jpg\",\"https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip (fetch attempted; binary ZIP unsupported)\",\"https://www.waveshare.com/wiki/RoArm-M2-S\",\"https://www.waveshare.com/product/roarm-m2-s.htm\"],\"summary\":\"The maker's EM0 gripper package and its dimensions support the M2-S identification despite a conflicting M1 package description, and the package declares MIT.\"}",
+ "sandbox": true,
+ "listing_sha": "5ff3778f27e9",
+ "evidence_basis": "0082cd9e42c8"
+}

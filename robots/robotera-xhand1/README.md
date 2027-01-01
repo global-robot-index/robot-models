@@ -19,7 +19,7 @@ All credit for the geometry goes to the authors above. If you reuse this model, 
 
 ## What Global Robot Index changed
 
-- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken from the source materials.
+- Converted to one glTF file (GLB) with simplified, compressed meshes and colours adapted for display.
 - Links grouped into 3 component groups (palm, thumb, fingers) for the 3D viewer; 0 documented joints kept.
 - Colours: the source files store linear colour values; converted to display (sRGB) values
 - Colours: one main colour per part as shown in the maker's photo for left_hand_thumb_sensor_link, left_hand_index_sensor_link, left_hand_mid_sensor_link, left_hand_ring_sensor_link, left_hand_pinky_sensor_link

@@ -110,8 +110,7 @@ def page(key: str, m: dict, name: str, live: str | None) -> str:
     L += ['', 'All credit for the geometry goes to the authors above. If you reuse this model, keep the '
           '[LICENSE](LICENSE) file with it.', '']
     L += ['## What Global Robot Index changed', '']
-    L.append('- Converted to one compressed glTF file (GLB): meshes simplified and compressed, colours taken '
-             'from the source materials.')
+    L.append('- Converted to one glTF file (GLB) with simplified, compressed meshes and colours adapted for display.')
     L.append(f'- Links grouped into {len(m.get("parts") or [])} component groups '
              f'({", ".join(x["part"] for x in m.get("parts") or [])}) for the 3D viewer; '
              f'{len(m.get("joints") or [])} documented joints kept.')

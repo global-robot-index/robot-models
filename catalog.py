@@ -3931,6 +3931,85 @@ CATALOG.append(dict(
            '此静态视图不能用于判断电子元件型号，也不模拟行驶、抓取或感知。')],
 ))
 
+CATALOG.append(dict(
+    gri='waveshare-electronics-roarm-m1', cat='education', variant='RoArm-M1 with gripper',
+    src='roszip:https://files.waveshare.com/upload/f/fb/Roarm_ws.zip@1482f379f5eb2529d70ef5033d59cc1122482f61fca0d9bdb4e42a95c338964a!roarm_ws/src/roarm/urdf/roarm.urdf',
+    author='Waveshare', origin='maker', source_label='Waveshare RoArm-M1 ROS 2',
+    declared_license=dict(spdx='MIT', where=[
+        'Waveshare RoArm-M1 ROS2 Package, roarm_ws/src/roarm/package.xml: '
+        '<description>The URDF model of RoArm-M1</description> and <license>MIT</license>.']),
+    opts=dict(cfg={'L1_to_L2': .65, 'L2_to_L3': -1.5, 'L3_to_L4': -.9}, motion=r'(?!)',
+              yaw_deg=-90, colour=[.59, .62, .66, 1],
+              part_colours={r'^(?:base|l5_)': [.45, .48, .52, 1]},
+              parts={r'^base': 'base', r'^l[123]_': 'arm', r'^l4_': 'wrist', r'^l5_': 'gripper'}),
+    ref_images=[
+        dict(page='https://www.waveshare.com/roarm-m1.htm',
+             url='https://www.waveshare.com/media/catalog/product/cache/1/image/560x560/9df78eab33525d08d6e5fb8d27136e95/r/o/roarm-m1-1.jpg',
+             note='RoArm-M1 on its cross-shaped base, fingers together.'),
+        dict(page='https://www.waveshare.com/roarm-m1.htm',
+             url='https://www.waveshare.com/img/devkit/accBoard/RoArm-M1/RoArm-M1-details-size.jpg',
+             note='RoArm-M1 dimension drawing with fingers spread.')],
+    claims=[
+        'The ROS2 Package on https://www.waveshare.com/wiki/RoArm-M1 contains the roarm model and its eleven STL files. '
+        'The archive SHA-256 is the source revision. Only src/roarm is used, not the separate controller. '
+        'Five independent joints including clamping. Five more joints follow the gripper driver.',
+        'Original metres: 163.25 mm wide mounting foot, shoulder offset 41.051 mm. The two link lengths are '
+        'hypot(119.401,119.401) = 168.859 mm and hypot(90.485,90.455) = 127.944 mm. The open linkage spans 161.4 mm. '
+        'The source shoulder height of 115.4 mm is 0.34 mm below the drawing. All axes retain the maker placement.'],
+    photo_resolution=[
+        dict(part='Gripper', kind='c', note='Both fingers are open as in the dimension drawing, not closed as in the photo.'),
+        dict(part='Base electronics', kind='c', note='The original base mesh shows a bracket without the full external electronics.'),
+        dict(part='Arm', kind='c', note='A static bent pose uses the original shoulder, elbow and wrist joint coordinates.'),
+        dict(part='Wiring', kind='c', note='The ROS model omits trailing wires.'),
+        dict(part='Connectors and ports', kind='c', note='Small fittings on the board and servos are simplified.')],
+    limits=[dict(
+        en='The gripper is open as in the dimension drawing. The arm is shown in a fixed pose. The ROS model shows '
+           'the bracket beside the base without its external electronics or loose wiring. Ports and fasteners are simplified. Colours are illustrative.',
+        zh='夹爪按尺寸图张开，机械臂姿态固定。ROS 模型显示底座侧面的支架，未显示其外接电子元件和布线。端口和紧固件有所简化。颜色为示意。')],
+))
+
+CATALOG.append(dict(
+    gri='waveshare-electronics-roarm-m2-s', cat='education', variant='RoArm-M2-S with gripper (EM0)',
+    src='roszip:https://files.waveshare.com/wiki/RoArm-M2-S/Roarm_ws_em0.zip@1acef1b5f7a90fd2b341c5ac718f5b9cc3dcfcac3859f4fac35ca0ac197a67d2!roarm_ws_em0/src/roarm/urdf/roarm.urdf',
+    author='Waveshare', origin='maker', source_label='Waveshare RoArm-M2-S ROS 2',
+    declared_license=dict(spdx='MIT', where=[
+        'Waveshare RoArm-M2-S gripper ROS2 package, roarm_ws_em0/src/roarm/package.xml: <license>MIT</license>. '
+        'The description still reads “The URDF model of RoArm-M1”; the M2-S download and geometry are identified below.',
+        'https://www.waveshare.com/wiki/RoArm-M2-S links Roarm_ws_em0.zip as the gripper model; '
+        'its four-axis URDF and 236.82 mm link distinguish it from the five-axis M1.']),
+    opts=dict(cfg={'L2_to_L3': 1.5707963267948966}, motion=r'(?!)', yaw_deg=0, colour=[.57, .60, .64, 1],
+              part_colours={r'^(?:base|l4_)': [.43, .46, .50, 1]},
+              parts={r'^base': 'base', r'^l[123]_': 'arm', r'^l4_': 'gripper'}),
+    ref_images=[
+        dict(page='https://www.waveshare.com/roarm-m2-s.htm',
+             url='https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/r/o/roarm-m2-s-1.jpg',
+             note='RoArm-M2-S with standard gripper.'),
+        dict(page='https://www.waveshare.com/roarm-m2-s.htm',
+             url='https://www.waveshare.com/img/devkit/accBoard/RoArm-M2-S/RoArm-M2-S-details-size.jpg',
+             note='RoArm-M2 dimensions. The lower view shows the gripper, the upper view the other tool.')],
+    claims=[
+        'https://www.waveshare.com/wiki/RoArm-M2-S links this exact ZIP under “RoArm-M2-S gripper ROS2 package”. '
+        'The package.xml description and a launch comment say M1. The actual M1 has eleven bodies, five independent '
+        'axes, 168.86 and 127.94 mm links and a cross foot. This EM0 archive has five bodies, four joints, a stacked '
+        'electronics base and a fixed jaw on L3 with a moving jaw on L4. Only src/roarm geometry is used.',
+        'At 90 degrees elbow: 123.06 mm from foot to shoulder; elbow offset 30 mm and rise 236.82 mm. '
+        'Elbow to jaw pivot 215.99 mm and fixed tip projects 67.85 mm beyond it: 283.84 mm as on the gripper drawing. '
+        'The SHA-256 pins the source ZIP. The EM1 wrist tool and the Pro variant are not used.'],
+    photo_resolution=[
+        dict(part='Arm', kind='c', note='The arm follows the right-angle pose in the lower dimension drawing.'),
+        dict(part='Gripper', kind='c', note='The fixed jaw is part of the forearm; the moving finger is separate.'),
+        dict(part='Table clamp', kind='c', note='The maker package shows the stacked base without the table clamp.'),
+        dict(part='Base and mounting clamp', kind='c', note='The stacked base ends at the foot plate. The separate clamp in the drawing is absent as disclosed.'),
+        dict(part='Wiring', kind='c', note='Loose wiring is absent from the original file.'),
+        dict(part='Connectors and ports', kind='c', note='Board connectors and small fittings are simplified.')],
+    limits=[dict(
+        en='Waveshare links this four-axis file as its M2-S gripper model. The package description and a launch comment '
+           'say M1, but the links and jaw match the M2-S drawing. One jaw is part of the forearm. The table clamp and '
+           'loose wiring are absent. Electronics, ports and fasteners are simplified. Static pose, illustrative colours.',
+        zh='微雪将此四轴文件列为 M2-S 夹爪模型。软件包描述和启动文件注释写作 M1，连杆与夹爪尺寸则与 M2-S 图纸吻合。'
+           '一侧夹爪与前臂一体，不含桌夹和外接布线。电子元件、端口和紧固件有所简化。姿态固定，颜色为示意。')],
+))
+
 # Entries of the class "built from the maker's public CAD file" live outside this public repository
 # (untracked file, see docs/maker-cad.md); without it the catalog is unchanged.
 try:

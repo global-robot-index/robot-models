@@ -1,0 +1,112 @@
+{
+ "role": "evidence",
+ "protocol": 5,
+ "version": "e6a197a6c496",
+ "model": "openai/gpt-6.1-terra",
+ "family": "gpt",
+ "session": "ses_d2f539169ffeHufmv0IE2rr2Xs",
+ "started": "2027-01-01T09:54:51Z",
+ "seconds": 20,
+ "tools_used": [
+  "read",
+  "read",
+  "read",
+  "read",
+  "webfetch",
+  "webfetch",
+  "webfetch"
+ ],
+ "tool_log": [
+  {
+   "tool": "read",
+   "target": "./facts.json",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "original-package.xml.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "original-roarm.urdf.txt",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "read",
+   "target": "refs/02-maker.jpg",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.waveshare.com/roarm-m1.htm",
+   "ok": true,
+   "note": null
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://files.waveshare.com/upload/f/fb/Roarm_ws.zip",
+   "ok": false,
+   "note": "Unsupported fetched file content type: application/zip"
+  },
+  {
+   "tool": "webfetch",
+   "target": "https://www.waveshare.com/wiki/RoArm-M1",
+   "ok": true,
+   "note": null
+  }
+ ],
+ "errors": [],
+ "result": {
+  "verdict": "pass",
+  "criteria": {
+   "identity": {
+    "result": "pass",
+    "note": "The maker's RoArm-M1 wiki links the specified ROS2 ZIP, and original-package.xml.txt describes its roarm package as 'The URDF model of RoArm-M1'. The URDF's five independent joints match the maker's five-DoF description."
+   },
+   "variant_label": {
+    "result": "pass",
+    "note": "The URDF contains six L5 gripper links and their joints, consistent with 'RoArm-M1 with gripper'; no additional options are claimed."
+   },
+   "licence_covers_asset": {
+    "result": "pass",
+    "note": "The copied package.xml declares MIT for the roarm package, and the URDF references its eleven package-local meshes. The supplied member inventory lists no separate mesh licence. The ZIP itself could not be inspected with webfetch because it is binary."
+   },
+   "licence_permits_use": {
+    "result": "pass",
+    "note": "The package declares MIT; the supplied GRI licence excerpt includes permission to use, modify, publish, distribute and sell, subject to preserving the copyright and permission notices. The excerpt states that the source supplied no copyright notice."
+   },
+   "dimensions_vs_specs": {
+    "result": "uncertain",
+    "note": "The maker drawing gives 168.86 mm and 127.92 mm arm segments, consistent with the URDF joint offsets, but the measured 302 mm height and 347 × 176 mm overall extent are pose-dependent and have no directly comparable listing dimensions. Mesh-dependent claims such as the 163.25 mm foot could not be independently checked."
+   },
+   "dof_vs_specs": {
+    "result": "pass",
+    "note": "The URDF has five non-mimic revolute joints and five coupled gripper joints; the maker specifies five physical DoF including clamping. The GRI model has zero animated joints and explicitly says the arm is shown in a fixed pose."
+   },
+   "no_fabrication": {
+    "result": "pass",
+    "note": "The four component groups total eleven links, matching the URDF's base, arm, wrist and six gripper links. Explode is described as visual separation, and the fixed pose and omitted electronics and wiring are disclosed."
+   }
+  },
+  "defects": [],
+  "sources_checked": [
+   "facts.json",
+   "original-package.xml.txt",
+   "original-roarm.urdf.txt",
+   "refs/02-maker.jpg",
+   "https://www.waveshare.com/wiki/RoArm-M1",
+   "https://www.waveshare.com/roarm-m1.htm",
+   "https://files.waveshare.com/upload/f/fb/Roarm_ws.zip (fetch attempted; binary content unsupported)"
+  ],
+  "summary": "The maker-linked model and MIT package declaration support publication, although the converted model's overall dimensions cannot be directly compared with the available specifications."
+ },
+ "raw": "{\"verdict\":\"pass\",\"criteria\":{\"identity\":{\"result\":\"pass\",\"note\":\"The maker's RoArm-M1 wiki links the specified ROS2 ZIP, and original-package.xml.txt describes its roarm package as 'The URDF model of RoArm-M1'. The URDF's five independent joints match the maker's five-DoF description.\"},\"variant_label\":{\"result\":\"pass\",\"note\":\"The URDF contains six L5 gripper links and their joints, consistent with 'RoArm-M1 with gripper'; no additional options are claimed.\"},\"licence_covers_asset\":{\"result\":\"pass\",\"note\":\"The copied package.xml declares MIT for the roarm package, and the URDF references its eleven package-local meshes. The supplied member inventory lists no separate mesh licence. The ZIP itself could not be inspected with webfetch because it is binary.\"},\"licence_permits_use\":{\"result\":\"pass\",\"note\":\"The package declares MIT; the supplied GRI licence excerpt includes permission to use, modify, publish, distribute and sell, subject to preserving the copyright and permission notices. The excerpt states that the source supplied no copyright notice.\"},\"dimensions_vs_specs\":{\"result\":\"uncertain\",\"note\":\"The maker drawing gives 168.86 mm and 127.92 mm arm segments, consistent with the URDF joint offsets, but the measured 302 mm height and 347 × 176 mm overall extent are pose-dependent and have no directly comparable listing dimensions. Mesh-dependent claims such as the 163.25 mm foot could not be independently checked.\"},\"dof_vs_specs\":{\"result\":\"pass\",\"note\":\"The URDF has five non-mimic revolute joints and five coupled gripper joints; the maker specifies five physical DoF including clamping. The GRI model has zero animated joints and explicitly says the arm is shown in a fixed pose.\"},\"no_fabrication\":{\"result\":\"pass\",\"note\":\"The four component groups total eleven links, matching the URDF's base, arm, wrist and six gripper links. Explode is described as visual separation, and the fixed pose and omitted electronics and wiring are disclosed.\"}},\"defects\":[],\"sources_checked\":[\"facts.json\",\"original-package.xml.txt\",\"original-roarm.urdf.txt\",\"refs/02-maker.jpg\",\"https://www.waveshare.com/wiki/RoArm-M1\",\"https://www.waveshare.com/roarm-m1.htm\",\"https://files.waveshare.com/upload/f/fb/Roarm_ws.zip (fetch attempted; binary content unsupported)\"],\"summary\":\"The maker-linked model and MIT package declaration support publication, although the converted model's overall dimensions cannot be directly compared with the available specifications.\"}",
+ "sandbox": true,
+ "listing_sha": "6375e54a748f",
+ "evidence_basis": "10f37ba168ec"
+}
