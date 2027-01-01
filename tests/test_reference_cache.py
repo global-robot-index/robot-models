@@ -8,6 +8,7 @@ import pytest
 from PIL import Image
 
 from gri_models.review import references as refs
+from gri_models.review.references import maker_pages
 
 
 URL = 'https://maker.example/rm65.png'
@@ -57,6 +58,14 @@ def test_family_navigation_does_not_identify_a_variant(monkeypatch):
     page = 'https://maker.example/products/piper'
     fetch(monkeypatch, b'<img src="/piper_navigation_bar.jpg?width=1200"><img src="/piper-x.jpg">')
     assert refs.page_images(page, refs.tokens('PiPER X')) == [(2, 'https://maker.example/piper-x.jpg')]
+
+
+@pytest.mark.parametrize('suffix', ['X', '2'])
+def test_one_hop_requires_even_single_character_variants(monkeypatch, suffix):
+    page = 'https://maker.example/series'
+    url = f'https://maker.example/products/piper-{suffix.lower()}-6-dof'
+    fetch(monkeypatch, f'<a href="/products/piper-6-dof"></a><a href="{url}"></a>'.encode())
+    assert maker_pages({'name_en': f'PiPER {suffix}', 'image_source_url': page}) == [url, page]
 
 
 def test_reach_digits_in_media_ids_are_not_model_references(monkeypatch):

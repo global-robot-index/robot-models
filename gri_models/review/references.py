@@ -281,7 +281,9 @@ def maker_pages(robot: dict, extra: list[str] | None = None) -> list[str]:
     pages = pages[:3 + len(extra or [])]
     name = robot.get('name_en') or ''
     toks = tokens(name)
-    words = [w for w in re.split(r'[^a-z0-9]+', name.lower()) if len(w) >= 2]
+    # A one-letter or one-digit variant is significant in a product URL
+    # (PiPER X vs PiPER). It must accompany a strong model token.
+    words = [w for w in re.split(r'[^a-z0-9]+', name.lower()) if w]
     at = len(extra or [])  # pages named in the catalog stay first
     for pg in pages[:2] + ([site] if site else []):  # one hop: series/home page -> the model's own page
         pages[at:at] = [u for u in product_links(pg, toks, words=words) if u not in pages]
