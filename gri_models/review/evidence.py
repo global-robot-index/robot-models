@@ -312,6 +312,10 @@ def joint_axes(entry: dict) -> dict:
     spec = (entry.get('opts') or {}).get('size_check') or {}
     if spec.get('measure') != 'cad_axes':
         return {}
+    if spec.get('projected'):
+        return {'reach_from_joint_axes': {
+            'radial_projections_mm': spec['dims_mm'], 'sum_mm': round(sum(spec['dims_mm']), 1),
+            'published_reach_mm': spec['figure_mm'], 'file_sha256': spec['sha256'], 'how': spec['how']}}
     return {'reach_from_joint_axes': {
         'distances_mm': spec['dims_mm'], 'sum_mm': round(sum(spec['dims_mm']), 1), 'published_reach_mm': spec['figure_mm'],
         'file_sha256': spec['sha256'],

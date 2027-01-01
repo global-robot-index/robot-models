@@ -181,6 +181,7 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
 
     drop     [{'match': regex, 'why': text}] removes parts by name; each rule must match something.
              Set workspace=True on one rule to measure a full swept solid before removal.
+             workspace_origin_mm is the independently measured axis in the native horizontal plane.
     keep     regex: parts that are never removed by the automatic rules (a name like 'pin' that is real hardware).
     colours  {regex: rgba} for parts the maker photos show with a clear colour; default_colour for the rest.
     join_shell_colour  opt in to joining split caps and walls with identical vertices, in this RGBA.
@@ -251,7 +252,12 @@ def load(path: str | Path, up: str = 'z', unit_scale: float = 1.0, member: str |
             # In the original assembly frame: four independently measured radii
             # and the farthest point. A bounding box alone would also fit a cube.
             plane = [0, 2] if up == 'y' else [0, 1]
-            xy = parts[hit[0]].vertices[:, plane] * 1000
+            origin = np.asarray(r.get('workspace_origin_mm', (0, 0)), dtype=float)
+            if origin.shape != (2,) or not np.isfinite(origin).all():
+                raise ValueError('workspace_origin_mm must be two finite coordinates')
+            if origin.any():
+                notes.append(f'workspace measured about the base axis at {origin.tolist()} mm in the source plane')
+            xy = parts[hit[0]].vertices[:, plane] * 1000 - origin
             workspace = dict(name=names[hit[0]], radii_mm=[
                 *(-xy.min(axis=0)), *xy.max(axis=0), np.linalg.norm(xy, axis=1).max()])
         for k in hit:

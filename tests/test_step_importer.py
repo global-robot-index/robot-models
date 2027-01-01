@@ -75,6 +75,16 @@ def test_joint_limited_workspace(monkeypatch, tmp_path, up):
     assert not check(volume, scale=.95)
     assert not check(volume.copy().apply_translation([.012, 0, 0]))
     assert not check(box((3, 3, 3)))  # four extremes match, radial distance does not
+    # A drawing can use a displaced assembly datum. It must agree with the
+    # declared shaft centre, not an origin fitted to whatever solid was found.
+    rule['workspace_origin_mm'] = [12, -50]
+    assert not check(volume)
+    shifted = volume.copy().apply_translation([.012, 0, -.050] if up == 'y' else [.012, -.050, 0])
+    assert check(shifted)
+    assert not check(shifted.copy().apply_scale(.99))
+    rule['workspace_origin_mm'] = [np.nan, 0]
+    with pytest.raises(ValueError, match='two finite coordinates'):
+        check(shifted)
 
 
 def test_level_tilted_assembly(monkeypatch, tmp_path):
